@@ -1,0 +1,86 @@
+{
+  "code": "FC02/017",
+  "id": 32017,
+  "base": "BT08/001",
+  "ability_table": "BT09",
+  "name": "Super Dimensional Robo, Diard",
+  "name_jp": "超次元ロボ ダイヤード",
+  "reading_jp": "超次元ロボ ダイヤード",
+  "flavor": "",
+  "illustrator": "コガラツ",
+  "art": "../../art/printed/FC02_017_en.png",
+  "art_jp": "../../art/printed/FC02_017_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-LBT01/056#1",
+      "entries": {
+        "steps[0].costs[0]": "BT03/002#1:steps[0].costs[1]",
+        "steps[0].effects[2]": "BT09/007#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[1].conditions[0]",
+        "steps[1].conditions[1]",
+        "steps[1].effects[0]",
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "steps": 1,
+        "steps[0].selects[0].zone": "0x50009",
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 127,
+        "steps[0].selects[0].grade": 3,
+        "steps[0].selects[0].grade_compare": 5,
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 127,
+        "steps[0].effects[2].target": "0x3b0000",
+        "steps[0].effects[2].amount": 4000,
+        "steps[0].effects[2].duration": 1,
+        "circle": 1
+      },
+      "_note": "DZ-LBT01/056#1 (ACT [cost]: search a card, ride it as STAND = action 132, shuffle): LB4, [put one of your Dimensional Robo rear-guards into your soul]: a grade 3 Dimensional Robo ridden as STAND, it gets +4000 EOT (0x3B)",
+      "text": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[Choose one of your rear-guards with \"Dimensional Robo\" in its card name, and put it into your soul] Search your deck for up to one grade 3 card with \"Dimensional Robo\" in its card name, ride it as {STAND}, shuffle your deck, and that unit gets {POWER}4000 until end of turn.",
+      "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[あなたのカード名に「次元ロボ」を含むリアガードを１枚選び、ソウルに置く]あなたの山札からカード名に「次元ロボ」を含むグレード３のカードを１枚まで探し、{STAND}でライドし、その山札をシャッフルし、そのターン中、そのユニットの{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "BT04/004#1",
+      "text": "{AUTO}{{VC}}:At the beginning of your attack step, if this unit's {i:11} is 15000 or greater, this unit gets {CRIT}1 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：あなたのアタックステップ開始時、このユニットのパワーが15000以上なら、そのバトル中、このユニットの{CRIT}１。",
+      "_todo": true,
+      "_preview": "same text as BT04/004#1"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "-",
+    "img": "FC02_017EN",
+    "base_score": 208
+  }
+}

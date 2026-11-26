@@ -1,0 +1,54 @@
+{
+  "code": "G-BT05/049",
+  "id": 22049,
+  "base": "BT09/065",
+  "ability_table": "BT09",
+  "name": "Tankman Mode Interrupt",
+  "name_jp": "タンクマン・モード・インタラプト",
+  "reading_jp": "タンクマン・モード・インタラプト",
+  "flavor": "",
+  "illustrator": "パトリシア",
+  "art": "../../art/printed/G-BT05_049_en.png",
+  "art_jp": "../../art/printed/G-BT05_049_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 2,
+    "power": 7000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:7581#0",
+      "_note": "Super mod row G-BT05/049#0 (their card 7581), imported as is; remapped steps[1].selects[0].filter = 8, steps[1].selects[0].filter_value = 61",
+      "set": {
+        "steps[1].selects[0].filter": 8,
+        "steps[1].selects[0].filter_value": 61
+      },
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {RC}, you may pay the cost. If you do, draw two cards. Choose a card with the oracle ability from your hand, and you may discard it. If you do not, choose two cards from your hand, and discard them.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{RC}に登場した時、コストを払ってよい。払ったら、２枚引く。手札から神託能力を持つカードを１枚選び、捨ててよい。捨てないなら、手札から２枚選び、捨てる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT05_049EN",
+    "base_score": 209
+  }
+}

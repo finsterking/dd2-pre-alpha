@@ -1,0 +1,86 @@
+{
+  "code": "G-TCB02/004",
+  "id": 23304,
+  "base": "BT09/009",
+  "ability_table": "BT09",
+  "name": "Ambush Demon Stealth Rogue, Yasuie Tenma",
+  "name_jp": "伏魔忍鬼 ヤスイエ・テンマ",
+  "reading_jp": "伏魔忍鬼 ヤスイエ・テンマ",
+  "flavor": "",
+  "illustrator": "増田幹生",
+  "art": "../../art/printed/G-TCB02_004_en.png",
+  "art_jp": "../../art/printed/G-TCB02_004_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 42,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:31382#1",
+      "_note": "Super mod row G-TCB02/004#1 (their card 31382), imported as is; remapped steps[0].costs[0].filter_value = 23304, steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002; grant of hidden row 2 restored",
+      "set": {
+        "steps[0].costs[0].filter_value": 23304,
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002"
+      },
+      "_close": "exact",
+      "text": "{ACT}{{VC}}{1/TURN}{GB:2}:[Choose a face down card named \"Ambush Demon Stealth Rogue, Yasuie Tenma\" from your G zone, and turn it face up] Until end of turn, this unit gets \"Shadowstitch-{AUTO}{{VC}}:[{CB:1}] At the end of the battle that your unit attacked a vanguard, if that attack did not hit, you may pay the cost. If you do, search your deck for up to one card with the same card name as the unit that attacked, call it to {RC}, and shuffle your deck.\".",
+      "text_jp": "{ACT}【{VC}】{1/TURN}{GB:2}：[Ｇゾーンから裏の「伏魔忍鬼 ヤスイエ・テンマ」を１枚選び、表にする]そのターン中、このユニットは『影縫-{AUTO}【{VC}】：[{CB:1}]あなたのユニットがヴァンガードにアタックしたバトルの終了時、そのアタックがヒットしていなかったら、コストを払ってよい。払ったら、山札からアタックしたユニットと同名のカードを１枚まで探し、{RC}にコールし、山札をシャッフルする。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:31382#2",
+      "steps": {
+        "1": "super:31382#3:0"
+      },
+      "set": {
+        "steps": 2,
+        "keyword": 68,
+        "steps[0].conditions[0].kind": 1077,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].target": "0x2e0000",
+        "steps[0].effects[0].action": 174,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].amount2": 0,
+        "steps[1].selects[0].zone": "0x5007f"
+      },
+      "_note": "Super row 31382#2 (granted Shadowstitch: end of the battle your unit attacked a VG (37), not hit (1077), CB1): their 909 -> remember the attacker (174 on the event card 0x2E) + row 3's search on 0x5007F (same name as the unit chosen before, BT08/028#1), call, shuffle",
+      "_close": "ok (inferred: event 37's event card = the attacker)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "gtcb02_004",
+    "base_score": 209
+  }
+}

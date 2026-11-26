@@ -1,0 +1,55 @@
+{
+  "code": "G-CHB02/059",
+  "id": 24309,
+  "base": "BT08/047",
+  "ability_table": "BT09",
+  "name": "Metalborg, Jet Sider",
+  "name_jp": "鋼闘機 ジェットサイダー",
+  "reading_jp": "鋼闘機 ジェットサイダー",
+  "flavor": "",
+  "illustrator": "石田バル",
+  "art": "../../art/printed/G-CHB02_059_en.png",
+  "art_jp": "../../art/printed/G-CHB02_059_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15522#0",
+      "set": {
+        "steps[1].selects[0].filter": 909,
+        "steps[1].selects[0].filter_value": 1
+      },
+      "_note": "Super row 15522#0: [SB1] look at four, a card with a Legion ACT (filter 909) to hand, the rest to the drop zone",
+      "_close": "exact (filter 909, gc1_live.c 10.6.198)",
+      "text": "{AUTO}:[{SB:1}] When this unit is placed on {RC}, you may pay the cost. If you do, look at four cards from the top of your deck, search for up to one card with the Legion ability from among them, reveal it, put it into your hand, and put the rest into your drop zone.",
+      "text_jp": "{AUTO}：[{SB:1}]このユニットが{RC}に登場した時、コストを払ってよい。払ったら、あなたの山札の上から４枚見て、双闘能力を持つカードを１枚まで探し、公開し、手札に加え、残りのカードをドロップゾーンに置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCHB02_059EN",
+    "base_score": 208
+  }
+}

@@ -1,0 +1,52 @@
+{
+ "total": {
+  "vs greedy (same deck)": [
+   8,
+   6,
+   6,
+   1,
+   1,
+   0.0
+  ],
+  "vs CPU decks": [
+   8,
+   5,
+   6,
+   1,
+   0,
+   1.0
+  ]
+ },
+ "rates": {
+  "lua|greedy": {
+   "attack below the target's power": 0.125,
+   "lethal hit taken (no shield)": 0.125,
+   "over-guard >= 10000": 0.25,
+   "main ended with empty circles + callable units": 0.25
+  },
+  "lua+superall|greedy": {
+   "attack below the target's power": 0.375,
+   "lethal hit taken (no shield)": 0.125,
+   "over-guard >= 10000": 0.5,
+   "main ended with empty circles + callable units": 0.375
+  },
+  "lua|cpu": {
+   "attack below the target's power": 0.375,
+   "lethal hit taken (no shield)": 0.25,
+   "over-guard >= 10000": 0.625,
+   "main ended with empty circles + callable units": 0.75
+  },
+  "lua+superall|cpu": {
+   "attack below the target's power": 0.25,
+   "lethal hit taken (no shield)": 0.125,
+   "over-guard >= 10000": 1.0,
+   "main ended with empty circles + callable units": 1.125
+  }
+ },
+ "counters": {
+  "shieldwrap": 3456,
+  "posfull": 1,
+  "vinnoride": 17
+ },
+ "crashes": 0
+}

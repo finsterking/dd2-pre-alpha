@@ -1,0 +1,75 @@
+{
+  "code": "G-CB04/005",
+  "id": 23455,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Prospatheia Idea-drone",
+  "name_jp": "全身全霊の理想巨兵",
+  "reading_jp": "全身全霊の理想巨兵",
+  "flavor": "",
+  "illustrator": "タカヤマトシアキ",
+  "art": "../../art/printed/G-CB04_005_en.png",
+  "art_jp": "../../art/printed/G-CB04_005_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 11,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14615#0",
+      "set": {
+        "keyword": 16,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 254,
+        "steps[0].conditions[1].zone": "0x20000e",
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0
+      },
+      "_note": "Super row 14615#0: VC 1/turn GB2, your unit put on GC (428) while the opponent's vanguard attacks (254 on 0x20000e) -> SB1 + bind a grade <= 2 guardian, +15000 EOB",
+      "_close": "exact",
+      "text": "{AUTO}{{VC}}{1/TURN}{GB:2}:[{SB:1} & Choose one of your grade 2 or less guardians, and bind it face up] When your unit is put on {GC} during the battle that your opponent's vanguard attacked, you may pay the cost. If you do, this unit gets {POWER}15000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】{1/TURN}{GB:2}：[{SB:1}，あなたのグレード２以下のガーディアンを１枚選び、表でバインドする]相手のヴァンガードがアタックしたバトル中、あなたのユニットが{GC}に置かれた時、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}15000。",
+      "_hand": true
+    },
+    {
+      "from": "super:14615#1",
+      "_note": "Super mod row G-CB04/005#1 (their card 14615), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{{VC}}{GB:1}:[{CB:1} & Choose a card from your drop zone, and bind it face up] At the end of your turn, you may pay the cost. If you do, {SC:1}, choose one of your rear-guards, and bind it face up. If a card was bound, your opponent chooses one of his or her rear-guards, and puts it on the bottom of his or her deck.",
+      "text_jp": "{AUTO}【{VC}】{GB:1}：[{CB:1}，ドロップゾーンから１枚選び、表でバインドする]あなたのターンの終了時、コストを払ってよい。払ったら、{SC:1}し、あなたのリアガードを１枚選び、表でバインドする。バインドしたら、相手は自分のリアガードを１枚選び、山札の下に置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Colossus"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GCB04_005EN",
+    "base_score": 139
+  }
+}

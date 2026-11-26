@@ -1,0 +1,86 @@
+{
+  "code": "G-BT08/S06",
+  "id": 22786,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Carnivorous Megatrick, Prana",
+  "name_jp": "獣花の大奇術 プラーナ",
+  "reading_jp": "獣花の大奇術 プラーナ",
+  "flavor": "",
+  "illustrator": "叶之明",
+  "art": "../../art/printed/G-BT08_S06_en.png",
+  "art_jp": "../../art/printed/G-BT08_S06_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:14297#1",
+      "set": {
+        "steps[1].selects[0].filter": 8,
+        "steps[1].selects[0].filter_value": 28,
+        "steps[0].effects_count": 0,
+        "steps[1].selects[0].number": 62521346,
+        "steps[2].effects[0].target": "0x6b0000",
+        "steps[2].effects[0].action": 88,
+        "steps[2].effects[0].amount": 2,
+        "steps[2].effects[0].duration": 1
+      },
+      "_note": "Super row 14297#1: call up to 954 (face-up G zone cards) magia cards from the soul; end of turn row #2 as imported; end-of-turn row #2 given to the called units (88 on 0x6B, g_grants Phoeniciax shape)",
+      "_close": "exact (number 954, G test engine)",
+      "text": "Magia-{ACT}{{VC}}{1/TURN}:[{CB:1} & Choose a face down card from your G zone, and turn it face up & Choose a card from your hand, and put it into your soul] Choose up to the same number of cards with the magia ability from your soul as the number of face up cards in your G zone, and call them to separate {RC}. At the end of that turn, if the number of face up cards named \"Carnivorous Megatrick, Prana\" in your G zone is one or less, put the units called with this effect into your soul, and if it is two or more, choose any number of units called with this effect, and put them into your soul.",
+      "text_jp": "奇術-{ACT}【{VC}】{1/TURN}：[{CB:1}，Ｇゾーンから裏のカードを１枚選び、表にする，手札から１枚選び、ソウルに置く]ソウルから奇術能力を持つカードをＧゾーンの表のカードと同じ枚数まで選び、別々の{RC}にコールする。そのターンの終了時、あなたのＧゾーンの表の「獣花の大奇術 プラーナ」が１枚以下なら、この効果でコールされたユニットをソウルに置き、２枚以上なら、この効果でコールされたユニットを好きな枚数選び、ソウルに置く。",
+      "_hand": true
+    },
+    {
+      "from": "super:14297#2",
+      "_note": "Super row 14297#2 given to each called unit: end of turn on RC, face-up Prana <= 1 -> this unit into the soul, >= 2 -> you may put this unit into the soul",
+      "set": {
+        "steps[0].effects[0].cond_filter_value": 22678,
+        "steps[1].conditions[0].filter_value": 22678,
+        "kind": 0,
+        "triggers[0].event": 70,
+        "triggers[0].scope": 2,
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[1].selects[0].zone": "0x210000",
+        "steps[1].selects[0].number": "0x10001",
+        "steps[1].selects[0].chooser": 256,
+        "steps[1].selects[0].filters": 0,
+        "steps[1].selects[0].filter": 0,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[1].selects[0].filter2": 0,
+        "steps[1].selects[0].filter2_value": 0,
+        "steps[1].selects[0].grade": 0,
+        "steps[1].selects[0].grade_compare": 0
+      },
+      "_close": "exact (g_grants Phoeniciax shape)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT08/008"
+}

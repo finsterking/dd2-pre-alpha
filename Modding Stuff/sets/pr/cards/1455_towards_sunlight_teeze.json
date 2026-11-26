@@ -1,0 +1,83 @@
+{
+  "code": "D-PR/1455",
+  "id": 13704,
+  "base": "DZ-BT08/017",
+  "name": "Towards Sunlight! Teeze",
+  "name_jp": "光射す方へ! ティーゼ",
+  "reading_jp": "トゥワーズ・サンライト! ティーゼ",
+  "flavor": "",
+  "flavor_jp": "目指すのは、あたたかな光に満ちた舞台。",
+  "illustrator": "フォンズ",
+  "art": "art/D-PR_1032EN.png",
+  "art_jp": "art/D-PR_1455_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Lyrical Monasterio",
+    "grade": 2,
+    "power": 10000,
+    "shield": 5000,
+    "rarity": 17,
+    "race": 61,
+    "race2": 0,
+    "skill": 2,
+    "persona": 0,
+    "attack": "Bubble"
+  },
+  "copies": 4,
+  "_worker": "D_ks_st_lm",
+  "_printings": [
+    "D-PR/1456"
+  ],
+  "abilities": [
+    {
+      "from": "DZ-BT01/079#0",
+      "text": "{AUTO}:When this unit is rode upon by a grade 3 card with \"Marlean\" in its card name, call this card to {RC}.",
+      "text_jp": "{AUTO}：このユニットが「マリレーン」を含むグレード３にライドされた時、このカードを{RC}にコールする。",
+      "set": {
+        "triggers[0].filter_value": 221
+      },
+      "_note": "Boulder Axe Dragon DZ-BT01/079#0 (event 173|0x50000 + trigger grade 3: rode upon by a grade 3 card with part X; select this card 0x230000 number mode 2, call) with part 221 Marlean."
+    },
+    {
+      "from": "DZ-BT03/024#2",
+      "text": "{CONT}{{RC}}:If you have a grade 3 or greater vanguard with \"Marlean\" in its card name, this unit gets {POWER}5000. If your opponent's vanguard is grade 3 or greater, it gets {POWER}10000 instead of 5000. (Active on opponent's turn too)",
+      "text_jp": "{CONT}【{RC}】：あなたのヴァンガードが「マリレーン」を含むグレード３以上なら、このユニットの{POWER}5000。相手のヴァンガードがグレード３以上なら、5000ではなく10000。(相手ターンも有効)",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT01/079#1:steps[0].conditions[0]",
+        "steps[1].conditions[0]": "DZ-BT01/079#1:steps[0].conditions[0]"
+      },
+      "set": {
+        "steps[0].conditions[0].filter_value": 221,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[1].conditions[0].filter_value": 221,
+        "steps[1].conditions[0].count_compare": "0x10000",
+        "steps[0].effects[0].duration": 0,
+        "steps[1].effects[0].duration": 0
+      },
+      "_note": "Showered Applause Dragon DZ-BT03/024#2 (CONT {RC}: step 0 X AND opponent vanguard NOT grade 3+ -> +5000; step 1 X AND opponent vanguard grade 3+ -> +10000) with X = grade 3+ vanguard with part 221 Marlean (zone 0x20009, AND-joined), durations 0 (active on the opponent's turn too). Converter fix: the \"+\" signs of \"instead of +5000\" (EN, JP), as in the game's DZ-BT03/024."
+    },
+    {
+      "from": "DZ-BT02/011#1",
+      "text": "{AUTO}{{RC}}:At the end of the battle this unit attacked, if you have a grade 3 or greater vanguard with \"Marlean\" in its card name, {COST}[put this unit into soul & put a card with \"Marlean\" in its card name from drop or bind zone on the bottom of the deck], and draw a card.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがアタックしたバトル終了時、あなたのヴァンガードが「マリレーン」を含むグレード３以上なら、{COST}[このユニットをソウルに置き、ドロップかバインドゾーンから「マリレーン」を含むカードを１枚山札の下に置く]ことで、１枚引く。",
+      "entries": {
+        "steps[0].costs[0]": "DZ-BT02/011#1:steps[0].costs[1]",
+        "steps[0].costs[1]": "DZ-BT02/071#0:steps[0].costs[1]"
+      },
+      "clear": [
+        "steps[0].effects[1]",
+        "steps[1]"
+      ],
+      "set": {
+        "steps[0].conditions[0].filter_value": 221,
+        "steps[0].costs[1].zone": "0x940001",
+        "steps[0].costs[1].filter_value": 221,
+        "steps[0].costs[1].grade": 0,
+        "steps[0].costs[1].grade_compare": 0
+      },
+      "_note": "Nilberis DZ-BT02/011#1 (event 11 end of the battle this unit attacked, {RC}, grade 3+ vanguard with part 221 Marlean; draw 1) with COST [put this unit into soul (0x10004 zone 0x210000) & put a card with \"Marlean\" from drop or bind zone on the bottom of the deck (Zenshin DZ-BT02/071 cost 0x1000b, zone 0x940001 = drop or bind zone as Gear Parrot DZ-SS11/023 selects, filter 2 = 221)]; the look/top-bottom part removed."
+    }
+  ],
+  "_status": "exact",
+  "_test": "#2: cost zone 0x94 (drop or bind zone) is used by real selects only (Gear Parrot DZ-SS11/023): check a Marlean card in the bind zone can pay it."
+}

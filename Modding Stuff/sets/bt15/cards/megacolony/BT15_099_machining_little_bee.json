@@ -1,0 +1,72 @@
+{
+  "code": "BT15/099",
+  "id": 17699,
+  "base": "BT02/078",
+  "ability_table": "BT09",
+  "name": "Machining Little Bee",
+  "name_jp": "マシニング・リトルビー",
+  "reading_jp": "マシニング・リトルビー",
+  "flavor": "The criminal society is hardworking. The only problem is their direction.",
+  "illustrator": "たにめそ",
+  "art": "../../art/printed/BT15_099_en.png",
+  "art_jp": "../../art/printed/BT15_099_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 23,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 3,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT02/048#0",
+      "steps": {
+        "1": "D-BT12/020#0:1"
+      },
+      "entries": {
+        "steps[0].selects[0]": "BT09/092#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT01/008#1:steps[0].effects[0]"
+      },
+      "set": {
+        "steps": 2,
+        "steps[0].selects[0].zone": "0x30006",
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 116,
+        "steps[1].conditions[0].count": 1,
+        "steps[1].effects[0].amount": 3000
+      },
+      "_note": "BT02/048#0 (ACT RC [put this unit into soul]); step 0: BT09/092#0's up-to-one select on your other rear-guards (0x30006) with part 116 \"Machining\" -> {STAND} (action 17, BT01/008#1); step 1 = D-BT12/020#0's step 1 ('if you {STAND} N units, they get +X'): condition kind 7 on 0x570000 (units stood by this ability) >= 1, that unit +3000 until end of turn. Recheck 2026-11-15: the +3000 was in step 0 on the chosen unit, so choosing a unit that was already {STAND} (the usual case in the main phase) still gave +3000",
+      "text": "{ACT}{{RC}}:[Put this unit into your soul] You may choose another rear-guard with \"Machining\" in its card name, and {STAND} it. If a unit {STAND} this way, that unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】：[このユニットをソウルに置く]他のあなたのカード名に「マシニング」を含むリアガードを１枚選び、{STAND}してよい。{STAND}したら、そのターン中、そのユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Insect"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT15_099EN",
+    "base_score": 203
+  }
+}

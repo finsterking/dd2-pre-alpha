@@ -1,0 +1,81 @@
+{
+  "code": "G-LD02/002",
+  "id": 22527,
+  "base": "BT01/004",
+  "ability_table": "BT09",
+  "name": "Supreme Heavenly Emperor Dragon, Vortex Desire",
+  "name_jp": "覇天皇竜 ボーテックス・デザイア",
+  "reading_jp": "覇天皇竜 ボーテックス・デザイア",
+  "flavor": "",
+  "illustrator": "DaisukeIzuka",
+  "art": "../../art/printed/G-LD02_002_en.png",
+  "art_jp": "../../art/printed/G-LD02_002_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 60,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:26419#1",
+      "_note": "Super row 26419#1 (VC attacks a vanguard, may turn a face-down G card face up -> grant row 2 until end of that battle, action 88)",
+      "_close": "exact",
+      "set": {},
+      "text": "{AUTO}{{VC}}:[Choose a face down card from your G zone, and turn it face up] When this unit attacks a vanguard, you may pay the cost. If you do, until end of that battle, this unit gets \"{AUTO}{{VC}}:When this unit's attack hits, for each <<Flame Dragon>> on your {VC}, choose up to one of your opponent's grade 2 or less rear-guards, and retire it.\".",
+      "text_jp": "{AUTO}【{VC}】：[Ｇゾーンから裏のカードを１枚選び、表にする]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、そのバトル中、このユニットは『{AUTO}【{VC}】：このユニットのアタックがヒットした時、{VC}の〈フレイムドラゴン〉１枚につき、相手のグレード２以下のリアガードを１枚まで選び、退却させる。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:26419#2",
+      "steps": {
+        "2": "super:26419#2:1"
+      },
+      "set": {
+        "steps": 3,
+        "steps[0].effects_count": 0,
+        "steps[2].conditions_count": 1,
+        "steps[2].conditions[0].kind": 5,
+        "steps[2].conditions[0].zone": "0x360006",
+        "steps[2].conditions[0].filters": 1,
+        "steps[2].conditions[0].filter": 7,
+        "steps[2].conditions[0].filter_value": 60
+      },
+      "_note": "granted row 2 (VC, this unit's attack hits): Super row 26419#2 without their 905 'for each <Flame Dragon> on your VC' counter. The cards on the VC = this unit (a Flame Dragon: a G unit keeps its race) + the heart, so: step 1 retire up to one of the opponent's grade 2 or less rear-guards (select 0x3000e filter 19 = 2); step 2 = the same, if the heart is a Flame Dragon (condition 5 on zone 0x360006 = the heart, filter 7 race 60)",
+      "_close": "exact: one retire per Flame Dragon card on the VC (this unit + a Flame Dragon heart = two)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Flame Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "LD",
+    "img": "GLD02_002EN",
+    "base_score": 203
+  }
+}

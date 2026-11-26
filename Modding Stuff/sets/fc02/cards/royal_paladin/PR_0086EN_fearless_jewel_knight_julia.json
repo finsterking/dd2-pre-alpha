@@ -1,0 +1,84 @@
+{
+  "code": "PR/0086EN",
+  "id": 32097,
+  "base": "BT01/001",
+  "ability_table": "BT09",
+  "name": "Fearless Jewel Knight, Julia",
+  "name_jp": "敢然の宝石騎士 ジュリア",
+  "reading_jp": "敢然の宝石騎士 ジュリア",
+  "flavor": "",
+  "illustrator": "碧風羽",
+  "art": "../../art/printed/PR_0086EN_en.png",
+  "art_jp": "../../art/printed/PR_0086EN_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/002#0",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].join": 1,
+        "triggers[0].event": 123,
+        "triggers[1].join": 0,
+        "triggers[1].event": 0,
+        "steps[0].selects[0].number": "0x770002",
+        "steps[0].selects[0].place": 0,
+        "steps[0].selects[0].grade": 0,
+        "steps[0].selects[0].grade_compare": 0,
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 192,
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "circle_count": 1,
+        "circle": 1,
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x20001"
+      },
+      "_note": "BT04/002#0 (deck search, call, shuffle) on event 123: LB4, [CB2] (may pay), end of the battle this unit attacked a vanguard: as many Jewel Knight cards as this unit's critical (select count 119) called to separate RCs (place 0 as retail EB02/001; 2026-11-15, was place 1 = open RCs only), shuffle",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]"
+      },
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:2}] At the end of the battle that this unit attacked a vanguard, you may pay the cost. If you do, search your deck for the number of cards equal to this unit's {i:12} with \"Jewel Knight\" in its card name, call them to separate {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:2}] At the end of the battle that this unit attacked a vanguard, you may pay the cost. If you do, search your deck for the number of cards equal to this unit's [Critical] with \"Jewel Knight\" in its card name, call them to separate {RC}, and shuffle your deck.",
+      "_hand": true
+    },
+    {
+      "from": "BT02/004#0",
+      "text": "{AUTO}{{VC}}:When this unit attacks a vanguard, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}{{VC}}:When this unit attacks a vanguard, this unit gets {POWER}3000 until end of that battle.",
+      "_todo": true,
+      "_preview": "same text as BT02/004#0"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0086",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "dd2-set-mod/v1",
+  "overlay_mode": "additive",
+  "target_exe_sha256": "e5a4d4bbecd8d403235b90e549beacaa0b1319f716b7398211070985bcf226e1",
+  "asset_root": "assets",
+  "roles": [
+    "navigator",
+    "deck_fighter"
+  ],
+  "id": "ex_fighters",
+  "name": "Vanguard EX + ZERO fighters",
+  "version": "0.1.0",
+  "enabled": true,
+  "priority": 52,
+  "requires": [
+    "shared",
+    "dd2_rp_fighters",
+    "fighters"
+  ],
+  "content_counts": {
+    "cards": 0,
+    "abilities": 0,
+    "packs": 0,
+    "fighters": 49
+  },
+  "cpu_opponents": true,
+  "resource_overrides": {
+    "table/common/sound/snddata_win.tbb": "resources/table/common/sound/snddata_win.tbb",
+    "table/fight/fight_voice/fight_voice.tbb": "resources/table/fight/fight_voice/fight_voice.tbb",
+    "table/menu/fighters_note/fighters_note.tbb": "resources/table/menu/fighters_note/fighters_note.tbb",
+    "table/achievement/achievement.tbb": "resources/table/achievement/achievement.tbb",
+    "table/common/chara_color/chara_color.tbb": "resources/table/common/chara_color/chara_color.tbb",
+    "table/common/common.mbb": "resources/table/common/common.mbb",
+    "language/en/table/common/common.mbb": "resources/language/en/table/common/common.mbb",
+    "language/zhch/table/common/common.mbb": "resources/language/zhch/table/common/common.mbb",
+    "language/zhtw/table/common/common.mbb": "resources/language/zhtw/table/common/common.mbb",
+    "table/fight/fight_cardlink/fight_cardlink.tbb": "resources/table/fight/fight_cardlink/fight_cardlink.tbb",
+    "ui/menu/fightmenu/fightmenu.gtx": "resources/ui/menu/fightmenu/fightmenu.gtx",
+    "ui/menu/fightmenu/fightmenu.tpc": "resources/ui/menu/fightmenu/fightmenu.tpc"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "code": "BT17/034",
+  "id": 12734,
+  "base": "BT08/030",
+  "ability_table": "BT09",
+  "name": "Ancient Dragon, Tyrannobite",
+  "name_jp": "古代竜 ティラノバイト",
+  "reading_jp": "古代竜 ティラノバイト",
+  "flavor": "",
+  "illustrator": "イトウヨウイチ",
+  "art": "../../art/printed/BT17_034_en.png",
+  "art_jp": "../../art/printed/BT17_034_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 10,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 41,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-BT08/027#1",
+      "set": {
+        "triggers[0].event": 144,
+        "triggers[0].scope": 0,
+        "steps[0].conditions[0].filter_value": 219
+      },
+      "_note": "D-BT08/027#1 (soul -> drop, [CB1], call this card to RC) on BT02/034#0's event 144 (put into the drop zone from RC), any turn, vanguard condition name part 219",
+      "text": "{AUTO}:[{CB:1}] When this unit is put into the drop zone from {RC}, if you have a vanguard with \"Ancient Dragon\" in its card name, you may pay the cost. If you do, call this card to {RC}.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{RC}からドロップゾーンに置かれた時、あなたのカード名に「古代竜」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、このカードを{RC}にコールする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dinodragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT17_034EN",
+    "base_score": 208
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "code": "G-CHB02/037",
+  "id": 24287,
+  "base": "BT09/013",
+  "ability_table": "BT09",
+  "name": "Fullmark Gorilla",
+  "name_jp": "フルマーク・ゴリラ",
+  "reading_jp": "フルマーク・ゴリラ",
+  "flavor": "",
+  "illustrator": "yuukoo009",
+  "art": "../../art/printed/G-CHB02_037_en.png",
+  "art_jp": "../../art/printed/G-CHB02_037_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 55,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_close": "INEXACT: text only: no row for 'if this unit is hit, it does not retire' (their 435)",
+      "text": "{CONT}{{RC}}{GB:2}:If this unit is hit, it does not retire.",
+      "text_jp": "{CONT}【{RC}】{GB:2}：このユニットはヒットされても退却しない。",
+      "_hand": true
+    },
+    {
+      "from": "super:15500#1",
+      "_note": "Super mod row G-CHB02/037#1 (their card 15500), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002",
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002"
+      },
+      "text": "{CONT}{{RC}}{GB:1}:Resist (This unit cannot be chosen by the effects of your opponent's cards)",
+      "text_jp": "{CONT}【{RC}】{GB:1}：抵抗（相手のカードの効果で選ばれない）",
+      "_hand": true
+    },
+    {
+      "from": "super:15500#2",
+      "_note": "Super mod row G-CHB02/037#2 (their card 15500), imported as is",
+      "text": "{ACT}{{RC}}:[{CB:1}] This unit cannot be retired by card effects until end of turn.",
+      "text_jp": "{ACT}【{RC}】：[{CB:1}]そのターン中、このユニットはカードの効果で退却しない。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCHB02_037EN",
+    "base_score": 189
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "code": "D-BT11/EX11",
+  "id": 18011,
+  "base": "D-BT11/047",
+  "name": "Machine Gun Punches",
+  "name_jp": "ヒャクレツケン",
+  "reading_jp": "ヒャクレツケン",
+  "flavor": "Showers the opponent with consecutive hits at blinding speed, then deals a finishing blow at the end.",
+  "flavor_jp": "",
+  "illustrator": "©SEGA",
+  "art": "art/D-BT13_EX11_en.png",
+  "art_jp": "art/D-BT11_EX11_jp.png",
+  "illust_art": "art/D-BT13_EX11_en.png",
+  "illust_crop": "80,56,270,270",
+  "stats": {
+    "nation": "Stoicheia",
+    "grade": 3,
+    "power": 0,
+    "shield": 0,
+    "race": 79,
+    "race2": 0,
+    "rarity": 2,
+    "persona": 0
+  },
+  "copies": 4,
+  "_collab": "mushiking",
+  "_card_kind": "Set Order",
+  "_en_print": "D-BT13/EX11EN",
+  "_note": "Attack set order. Its ability is not triggered by itself: the crest EX20 #3 \"uses\" it ({REST} it as a cost when a <Mushi> attacks). The crest forbids playing set orders, but without the crest this is an ordinary set order: give it the bare play row too (DZ-BT07/081#0). Bullet values: registry.json \"mushi_attack_cards\".",
+  "abilities": [
+    {
+      "from": "D-BT07/073#1",
+      "entries": {
+        "steps[0].conditions[0]": "D-BT07/073#1:steps[1].conditions[0]",
+        "steps[0].effects[0]": "D-BT11/033#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "D-BT11/033#0:steps[0].effects[0]",
+        "steps[0].effects[2]": "D-BT03/068#0:steps[1].effects[1]"
+      },
+      "clear": [
+        "steps[0].selects[0]",
+        "steps[1]"
+      ],
+      "set": {
+        "keyword": 0,
+        "triggers[0].event": 650,
+        "steps[0].effects[0].target": "0x200000",
+        "steps[0].effects[0].cond_kind": 1210,
+        "steps[0].effects[0].cond_count": 20,
+        "steps[0].effects[1].target": "0x200000",
+        "steps[0].effects[1].cond_kind": 1211,
+        "steps[0].effects[1].cond_count": 79,
+        "steps[0].effects[2].cond_kind": 1212,
+        "steps[0].effects[2].cond_count": 18011,
+        "steps[0].effects[2].amount": 2,
+        "steps[0].conditions[0].kind": 1213,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "_note": "Operate-shaped AUTO {Order Zone} (Freischutz D-BT07/073#1, circle 8) without the Operate keyword, trigger = engine event 650 \"this Attack is used\", fired only by the crest EX20 #3 (action 591) at the card it {REST}ed. step 0 (no step condition, so the AUTO always resolves): {POWER}5000 until end of turn on the attacking unit (target 0x200000 = the battle's attacker) once per bullet that holds, each effect with its own cond_kind: engine 1210 = the attacker's printed Skill >= cond_count, 1211 = its Finishing Attack is race cond_count; third bullet: effects[2] (cond_kind 1212 = Super Finishing Attack \"Machine Gun Punches\") puts the \"at the end of that battle\" helper #2 on this card (action 25 amount 2 duration 2, target this card 0x230000, as the order Ambush Killsmoke D-BT03/068 does). v10.6.98 (user 2026-11-13: the Attack cards resolved twice): step 0 has the engine condition 1213 \"this card's use is waiting\" (set by action 591, taken by the first effect of this ability), so one use resolves this AUTO once.",
+      "text": "Attack-{AUTO}{Order Zone}:When this Attack is used, perform all of the following according to the attacking unit.\n･Skill20 or greater-That attacking unit gets {POWER}5000 until end of turn.\n･Finishing Attack is Hitting-That attacking unit gets {POWER}5000 until end of turn.\n･Super Finishing Attack is “Machine Gun Punches”-At the end of the battle this Attack was used, {COST}[{CB:1}], {STAND} the unit that attacked, until end of turn, it gets drive 2, {COST}[discard a \"Machine Gun Punches\" from hand], and it gets drive 1.",
+      "text_jp": "わざ－{AUTO}【オーダーゾーン】：このわざが使われた時、アタックしているユニットにより以下すべてを行う。\n・テクニック20以上‐そのターン中、そのアタックしているユニットの{POWER}5000。\n・必殺わざがダゲキ‐そのターン中、そのアタックしているユニットの{POWER}5000。\n・超必殺わざが“ヒャクレツケン”‐このわざが使われたバトル終了時、{COST}[{CB:1}]することで、そのアタックしていたユニットを{STAND}させ、そのターン中、ドライブ２し、さらに{COST}[手札から「ヒャクレツケン」を１枚捨てる]ことで、さらにドライブ１。"
+    },
+    {
+      "from": "DZ-BT07/081#0",
+      "_note": "the bare set order play row (kind 4, no steps, no text) every real set order has (Moon Gate DZ-BT07/081#0): without the crest this is an ordinary set order that can be played; with the crest EX20 its status 550 forbids playing it"
+    },
+    {
+      "from": "DZ-BT01/001#2",
+      "entries": {
+        "steps[0].costs[0]": "DZ-BT01/001#0:steps[0].costs[0]",
+        "steps[1].costs[0]": "D-BT03/104#0:steps[0].costs[0]",
+        "steps[1].effects[0]": "DZ-BT01/001#2:steps[0].effects[1]",
+        "steps[1].conditions[0]": "D-BT07/073#1:steps[1].conditions[0]"
+      },
+      "set": {
+        "steps[0].effects[0].target": "0x200000",
+        "steps[0].effects[1].target": "0x200000",
+        "steps[1].costs[0].filter_value": 18011,
+        "steps[1].effects[0].target": "0x200000",
+        "steps[1].effects[0].amount": 1,
+        "steps[1].conditions[0].kind": 208,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 0
+      },
+      "_note": "hidden helper (kind 0, event 16 \"at the end of that battle\" = Varga Dragres DZ-BT01/001#2: {STAND} + drive -2 until end of turn), on \"the unit that attacked\" (0x200000, the battle's attacker, still set at the end of the battle) with the printed costs: step 0 {COST}[{CB:1}] (declined = nothing happens), step 1 only if a Counter Blast was paid in this ability (kind 208) {COST}[discard a \"Machine Gun Punches\" from hand] -> drive +1 until end of turn (action 23)"
+    }
+  ],
+  "_status": "exact",
+  "_engine": "event 650, conditions 1210 / 1211 / 1212 / 1213 (DLL v10.6.98 (collab_mk.c)); used through the crest EX20 (action 591)",
+  "_test": "Tarandus (EX01) attacks, rest Machine Gun Punches: +5000 twice; at the end of that battle the prompt for [CB1]: paid = Tarandus stands with drive -2 (a vanguard with Twin Drive then checks 0 times), then the prompt to discard a Machine Gun Punches: paid = drive -1 in total (one drive check). Another <Mushi> attacking with it gets +5000 for Skill and (Elephant / Five Horned) for Hitting, and no end-of-battle prompt. Each use resolves ONCE: one set of cost prompts, the power / effect applied once per bullet."
+}

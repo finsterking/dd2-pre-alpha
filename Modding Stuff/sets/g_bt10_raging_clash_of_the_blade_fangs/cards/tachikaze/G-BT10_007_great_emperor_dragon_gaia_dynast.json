@@ -1,0 +1,115 @@
+{
+  "code": "G-BT10/007",
+  "id": 25107,
+  "base": "BT08/016",
+  "ability_table": "BT09",
+  "name": "Great Emperor Dragon, Gaia Dynast",
+  "name_jp": "大帝竜 ガイアダイナスト",
+  "reading_jp": "大帝竜 ガイアダイナスト",
+  "flavor": "",
+  "illustrator": "lack",
+  "art": "../../art/printed/G-BT10_007_en.png",
+  "art_jp": "../../art/printed/G-BT10_007_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 10,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 41,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:15577#1",
+      "_note": "Super mod row G-BT10/007#1 (their card 15577), imported as is; remapped steps[2].conditions[0].kind = 59, steps[2].conditions[0].zone = 0, steps[2].conditions[0].subject_value = 0, steps[2].conditions[0].count = 0, steps[2].conditions[0].count_compare = 0, steps[2].effects[0].action = 88, steps[2].effects[0].amount = __STATE1__, steps[2].effects_count = 2, steps[2].effects[1].index = 1, steps[2].effects[1].action = 919, steps[2].effects[1].target = 0x210000",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "steps[2].conditions[0].kind": 59,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].subject_value": 0,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].conditions[0].count_compare": 0,
+        "steps[2].effects[0].action": 88,
+        "steps[2].effects[0].amount": 4,
+        "steps[2].effects_count": 2,
+        "steps[2].effects[1].index": 1,
+        "steps[2].effects[1].action": 919,
+        "steps[2].effects[1].target": "0x210000",
+        "steps[1].selects[0].chooser": 256
+      },
+      "_close": "exact (Engorge as G-TCB01: chooser 256 = choose one or more; probe c3b_bt10_engorge_probe.py)",
+      "text": "{AUTO}{{VC}}:Engorge",
+      "text_jp": "{AUTO}【{VC}】：暴喰",
+      "_hand": true
+    },
+    {
+      "from": "super:15577#2",
+      "_note": "Super mod row G-BT10/007#2 (their card 15577), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002, steps[0].conditions[1].kind = 1074, steps[0].conditions[1].count = 0, steps[0].conditions[1].count_compare = 0",
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002",
+        "steps[0].conditions[1].kind": 1074,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0
+      },
+      "text": "{AUTO}{{VC}}{GB:3}:When your rear-guard is retired by this unit, you may {CB:1}. If you do, call that card to {RC}, that unit and this unit get {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】{GB:3}：このユニットがあなたのリアガードを退却させた時、{CB:1}を払ってよい。払ったら、そのカードを{RC}にコールし、そのターン中、そのユニットとこのユニットの{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "super:15577#3",
+      "_note": "Super mod row G-BT10/007#3 (their card 15577), imported as is; remapped triggers[0].event = 915, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0, steps[0].costs[0].filter_value = 25107",
+      "set": {
+        "triggers[0].event": 915,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].costs[0].filter_value": 25107
+      },
+      "text": "{AUTO}{{VC}}:[Choose a face down \"Great Emperor Dragon, Gaia Dynast\" from your G zone, and turn it face up] When this unit becomes engorged, you may pay the cost. If you do, choose one of your rear-guards, retire all rear-guards in the same column as that unit, and {CC:1}.",
+      "text_jp": "{AUTO}【{VC}】：[あなたのＧゾーンから裏の「大帝竜 ガイアダイナスト」を１枚選び、表にする]このユニットが暴喰状態になった時、コストを払ってよい。払ったら、あなたのリアガードを１枚選び、そのユニットと同じ縦列にいるリアガードすべてを退却させ、{CC:1}。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 201,
+        "kind": 0
+      },
+      "_note": "engorged (state 1) marker row: keyword 201",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dinodragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GBT10_007EN",
+    "base_score": 188
+  }
+}

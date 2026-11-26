@@ -1,0 +1,73 @@
+{
+  "code": "G-CHB02/042",
+  "id": 24292,
+  "base": "BT09/091",
+  "ability_table": "BT09",
+  "name": "Gifted Bear",
+  "name_jp": "ギフテッド・ベア",
+  "reading_jp": "ギフテッド・ベア",
+  "flavor": "",
+  "illustrator": "パトリシア",
+  "art": "../../art/printed/G-CHB02_042_en.png",
+  "art_jp": "../../art/printed/G-CHB02_042_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15505#0",
+      "_note": "Super mod row G-CHB02/042#0 (their card 15505), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:15505#1",
+      "set": {
+        "steps[0].selects[0].filter_value": 467,
+        "steps[1].selects[0].filter_value": 467,
+        "steps[1].selects[0].filters": 1,
+        "steps[1].selects[0].filter2": 0,
+        "steps[1].selects[0].filter2_value": 0
+      },
+      "_note": "Super row 15505#1: [REST this] reveal an Honorary Professor from hand; search an Honorary Professor, hand, shuffle, discard 1, retire this at end of turn",
+      "_close": "INEXACT: the searched card need not have a different name from the revealed one",
+      "text": "{ACT}{{RC}}:[{REST} this unit] Choose a card with \"Honorary Professor\" in its card name from your hand, and you may reveal it. If you do, search your deck for up to one card with a different card name from that card and \"Honorary Professor\" in its card name, reveal it, put it into your hand, shuffle your deck, choose a card from your hand, discard it, and at the end of that turn, retire this unit.",
+      "text_jp": "{ACT}【{RC}】：[このユニットを{REST}する]あなたの手札から「特別名誉博士」を含むカードを１枚選び、公開してよい。公開したら、あなたの山札から、そのカードと別名の「特別名誉博士」を含むカードを１枚まで探し、公開し、手札に加え、山札をシャッフルし、手札から１枚選び、捨て、そのターンの終了時、このユニットを退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "super:15505#2",
+      "_note": "Super mod hidden row G-CHB02/042#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCHB02_042EN",
+    "base_score": 209
+  }
+}

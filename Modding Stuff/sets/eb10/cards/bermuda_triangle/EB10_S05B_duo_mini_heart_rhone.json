@@ -1,0 +1,63 @@
+{
+  "code": "EB10/S05B",
+  "id": 16865,
+  "base": "EB02/005",
+  "ability_table": "BT09",
+  "name": "Duo Mini Heart, Rhone",
+  "name_jp": "Duo 小さな秘密 ローヌ",
+  "reading_jp": "Duo 小さな秘密 ローヌ",
+  "flavor": "",
+  "illustrator": "Nardack",
+  "art": "../../art/printed/EB10_S05B_en.png",
+  "art_jp": "../../art/printed/EB10_S05B_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB02/005#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+        "steps[0].selects[0]": "EB02/005#0:steps[0].selects[0]",
+        "steps[0].selects[1]": "BT07/017#1:steps[1].selects[0]",
+        "steps[0].effects[0]": "BT02/020#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "D-LBT01/045#0:steps[0].effects[0]",
+        "steps[0].effects[2]": "D-LBT01/045#0:steps[0].effects[1]"
+      },
+      "set": {
+        "steps": 1,
+        "steps[0].selects[1].number": "0x10001",
+        "steps[0].selects[1].chooser": 256,
+        "steps[0].selects[1].place": 0,
+        "steps[0].effects[1].target": "0x1c0000",
+        "steps[0].effects[1].action": 11,
+        "steps[0].effects[2].target": 1,
+        "steps[0].effects[2].action": 12,
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 407,
+        "steps[0].conditions[0].filter_value": 21
+      },
+      "_note": "EB02/005#0 frame: VC/RC: attack hits a vanguard (event 14), Bermuda Triangle vanguard, [CB1 - card with Duo] (may pay), another Bermuda Triangle rear-guard; ONE step like D-LBT01/045: select 0 = the rear-guard, select 1 = deck card(s) with its name (zone low 0x1F = last card chosen in select 0, picked before anything moves), effects: list 0 back to hand (28), list 1 (0x1c0000) revealed to the hand, shuffle. Was 2 steps: the game purges chosen-list cards that moved before every select, so after the return the step-1 search matched nothing.",
+      "text": "{AUTO}{{VC}/{RC}}:[{CB:1}-card with \"Duo\" in its card name] When this unit's attack hits a vanguard, if you have a <<Bermuda Triangle>> vanguard, you may pay the cost. If you do, choose one of your other <<Bermuda Triangle>> rear-guards, return it to your hand, search your deck for up to one card with the same name as that unit, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[{CB:1}-カード名に「Duo」を含むカード]このユニットのアタックがヴァンガードにヒットした時、あなたの《バミューダ△》のヴァンガードがいるなら、コストを払ってよい。払ったら、他のあなたの《バミューダ△》のリアガードを１枚選び、手札に戻し、あなたの山札からそのユニットと同名のカードを１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "EB10/005B"
+}

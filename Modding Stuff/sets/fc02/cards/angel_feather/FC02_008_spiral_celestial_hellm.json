@@ -1,0 +1,105 @@
+{
+  "code": "FC02/008",
+  "id": 32008,
+  "base": "BT09/005",
+  "ability_table": "BT09",
+  "name": "Spiral Celestial, Hellm",
+  "name_jp": "螺旋の守護天使 ヘルエム",
+  "reading_jp": "螺旋の守護天使 ヘルエム",
+  "flavor": "",
+  "illustrator": "ひと和",
+  "art": "../../art/printed/FC02_008_en.png",
+  "art_jp": "../../art/printed/FC02_008_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 4,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 9,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/057#0",
+      "steps": {
+        "1": "BT01/059#0:0"
+      },
+      "entries": {
+        "steps[0].costs[1]": "BT06/002#0:steps[0].costs[0]",
+        "steps[0].selects[0]": "BT02/048#0:steps[1].selects[0]",
+        "steps[0].effects[0]": "D-LBT01/016#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT09/007#0:steps[0].effects[0]",
+        "steps[1].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[1].effects[0]": "BT09/007#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[1].selects[0]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": 1,
+        "steps": 2,
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].costs[1].filters": 0,
+        "steps[0].costs[1].filter": 0,
+        "steps[0].costs[1].filter_value": 0,
+        "steps[0].selects[0].zone": "0x70002",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[1].amount": 5000,
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[0].zone": "0x70002",
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].filter": 1,
+        "steps[1].conditions[0].filter_value": 32008,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 0,
+        "steps[1].effects[0].target": "0x210000"
+      },
+      "_note": "BT02/057#0's ACT frame (LB4, once per turn) with [CB1 & put a card from your hand into your damage zone] (BT06/002#0's cost, no clan): a face up damage card (0x70002) into your hand, +5000 EOT; then a face up Spiral Celestial, Hellm in your damage zone: +1 critical EOT",
+      "text": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:1} & Choose a card from your hand, and put it into your damage zone] Choose a face up card from your damage zone, put it into your hand, this unit gets {POWER}5000 until end of turn, and if you have a face up card named \"Spiral Celestial, Hellm\" in your damage zone, this unit gets {CRIT}1 until end of turn. This ability cannot be used for the rest of that turn.",
+      "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:1}，あなたの手札から１枚選び、ダメージゾーンに置く]あなたのダメージゾーンから表のカードを１枚選び、手札に加え、そのターン中、このユニットの{POWER}5000し、あなたのダメージゾーンに表の「螺旋の守護天使 ヘルエム」があるなら、そのターン中、このユニットの{CRIT}１。そのターン中、この能力は使えなくなる。",
+      "_hand": true
+    },
+    {
+      "from": "BT02/057#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].effects[0].amount": 2000,
+        "steps[0].costs[0].cost": "0x10001"
+      },
+      "_note": "BT02/057#0 (ACT [CB1] +1000 EOT) on VC only: [CB1], +2000",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]"
+      },
+      "text": "{ACT}{{VC}}:[{CB:1}] This unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{ACT}【{VC}】：[{CB:1}]そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "-",
+    "img": "FC02_008EN",
+    "base_score": 189
+  }
+}

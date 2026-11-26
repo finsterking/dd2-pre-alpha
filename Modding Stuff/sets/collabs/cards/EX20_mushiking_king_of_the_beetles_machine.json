@@ -1,0 +1,121 @@
+{
+  "code": "D-BT11/EX20",
+  "id": 18020,
+  "base": "D-SS10/T01",
+  "name": "Mushiking: King of the Beetles Machine",
+  "name_jp": "甲虫王者 ムシキング 筐体",
+  "reading_jp": "コウチュウオウジャ ムシキング キョウタイ",
+  "flavor": "",
+  "flavor_jp": "",
+  "illustrator": "©SEGA",
+  "art": "art/D-BT13_EX20_en_portrait.png",
+  "art_jp": "art/D-BT11_EX20_jp_portrait.png",
+  "illust_art": "art/D-BT13_EX20_en.png",
+  "_art_note": "printed landscape: face = the print turned 90 degrees clockwise (fetch_images.py), illustration = a crop of the landscape print",
+  "illust_crop": "296,10,506,247",
+  "stats": {
+    "nation": "Stoicheia",
+    "race": 0,
+    "race2": 0
+  },
+  "copies": 0,
+  "token": {
+    "row": 5,
+    "count": 1,
+    "position": 21,
+    "kind": 0
+  },
+  "_note": "CREST (card type 23 from the base Dragheart, Luard D-SS10/T01): not owned and not in a deck; one copy sits in the fight token table and \"you get a ... crest\" moves it to the crest zone (effect target 0x280001 + target_filter 1 = this id, action 200, as D-SS03/003). See registry.json \"crest\".",
+  "_collab": "mushiking",
+  "_card_kind": "Others",
+  "_en_print": "D-BT13/EX20EN",
+  "abilities": [
+    {
+      "from": "D-SS10/T01#0",
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "steps[0].effects[0].action": 594
+      },
+      "_note": "crest CONT (Dragheart, Luard D-SS10/T01#0: no circle, effects on your player card 0x260001) with one effect: engine action 594 = status 550 \"you cannot play set orders, and set orders are only put into your order zone by this card's ability\" (order play check + order-zone gate). \"You cannot ride cards other than <Mushi>\" = the ride lock table of engine/collab_mk.c, row {18020, 78}: while this crest is in your crest zone only cards of race 78 pass the game's ride check (ride phase, ride deck, rides by effects). The game's own ride restriction (action 202) cannot say \"other than a race\" (it has no \"not this race\" filter).",
+      "text": "{CONT}:You cannot ride cards other than <Mushi>, cannot play set orders, and can only put set orders into the order zone with this crest's ability.",
+      "text_jp": "{CONT}：あなたは、〈ムシ〉以外のカードにライドできず、セットオーダーをプレイできず、このクレストの能力以外でオーダーゾーンにセットオーダーを置けない。"
+    },
+    {
+      "from": "D-BT07/071#0",
+      "clear": [
+        "steps[0].effects[2]"
+      ],
+      "set": {
+        "triggers[0].event": 651,
+        "steps[0].selects[0].zone": "0x1500fd",
+        "steps[0].selects[0].filters": 3,
+        "steps[0].selects[0].filter": "0x20007",
+        "steps[0].selects[0].filter_value": 79,
+        "steps[0].selects[0].filter2": "0x20007",
+        "steps[0].selects[0].filter2_value": 80,
+        "steps[0].selects[0].filter3": 7,
+        "steps[0].selects[0].filter3_value": 81,
+        "steps[0].selects[0].grade": 0,
+        "steps[0].selects[0].grade_compare": 0,
+        "steps[0].selects[0].number": "0x30017"
+      },
+      "_note": "Blitz Programmer, Strazer D-BT07/071#0 (\"search your deck or hand for up to one ..., put it into your order zone, and if you searched your deck, shuffle\": select zone 0x15 deck + hand, chooser 256, action 84, shuffle with cond_kind 76) without its draw; trigger = engine event 651 \"you get this crest\" (fired when FightActGetCrest has put the crest into the crest zone); the select: up to three cards (number 0x30017 = the game's \"up to N cards with different grades\", Synfol DZ-BT03/089) among race 79 OR 80 OR 81, and zone low 0xFD (engine) adds \"at most one card per filter pair\" = one Hitting, one Pinching and one Throwing Attack at most, all with different grades, in one choice",
+      "text": "{AUTO}:When you get this crest, search your deck or hand for up to one Hitting Attack, Pinching Attack, and Throwing Attack each with different grades, put them into your order zone, and if you searched the deck, shuffle the deck.",
+      "text_jp": "{AUTO}：このクレストを得た時、あなたの、山札か手札から、それぞれ異なるグレードの、ダゲキわざ、ハサミわざ、ナゲわざカードをそれぞれ１枚まで探し、オーダーゾーンに置き、山札から探したら、山札をシャッフルする。"
+    },
+    {
+      "from": "D-LBT01/003#0",
+      "steps": {
+        "0": "D-BT07/030#0:0",
+        "1": "D-BT07/030#0:1"
+      },
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "circle_count": 0,
+        "circle": 0,
+        "steps[1].selects[0].filters": 2,
+        "steps[1].selects[0].filter": "0x20007",
+        "steps[1].selects[0].filter_value": 78,
+        "steps[1].selects[0].filter2": 175,
+        "steps[1].selects[0].filter2_value": 1
+      },
+      "_note": "Sylvan Horned Beast, Seroll D-BT07/030#0 ({COST}[{SB:1}], look at the top five, choose up to one from among them (0x1a0000, chooser 256), reveal it and put it into hand (action 11), shuffle) without its vanguard condition, under the {ACT}{1/TURN} header of Loronerol D-LBT01/003#0 with no circle (= from the crest zone, like the crests' other rows; the Energy Generator crest has an {ACT} there too); the card filter: race 78 <Mushi> OR (0x20007) engine filter 175 = an Attack card (race 79 / 80 / 81)",
+      "text": "{ACT}{1/TURN}:{COST}[{SB:1}], look at the top five cards of your deck, choose up to one <Mushi> or Attack card from among them, reveal and put it into hand, and shuffle the deck.",
+      "text_jp": "{ACT}{1/TURN}：{COST}[{SB:1}]することで、あなたの山札を上から５枚見て、〈ムシ〉かわざカードを１枚まで選び、公開して手札に加え、山札をシャッフルする。"
+    },
+    {
+      "from": "D-SS01/005#0",
+      "entries": {
+        "steps[0].costs[0]": "DZ-BT08/028#1:steps[0].costs[1]",
+        "steps[0].effects[0]": "D-BT11/033#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].selects[0]"
+      ],
+      "set": {
+        "circle_count": 0,
+        "circle": 0,
+        "triggers[0].filter": 7,
+        "triggers[0].filter_value": 78,
+        "steps[0].costs[0].zone": "0xa001b",
+        "steps[0].costs[0].filter": 175,
+        "steps[0].costs[0].filter_value": 1,
+        "steps[0].costs[0].grade_compare": 2,
+        "steps[0].effects[0].target": 1,
+        "steps[0].effects[0].action": 591,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0
+      },
+      "_note": "Blaze Maiden, Mirin D-SS01/005#0 (event 46 \"your unit ... attacks\", trigger filter on the attacker) from the crest zone (no circle) with trigger filter race 78 <Mushi>; {COST}[{REST} an Attack card with grade <= your vanguard in the order zone] = Kettensagen Racher DZ-BT08/028#1 cost \"{REST} an Arena in the order zone\" (zone 0xa order zone, cost 0x10006; only {STAND} cards can pay it) with zone low 0x1b + grade_compare 2 (grade <= your vanguard's, as D-BT06/087#2) and engine filter 175 (an Attack card); effect = engine action 591 amount 0: \"use that card's Attack\" = event 650 is fired at the card paid for cost part 0, so exactly that card's own \"When this Attack is used\" AUTO triggers and resolves next. One optional AUTO per attack; a rested Attack card cannot be chosen; they stand again in your stand phase like every card in the order zone (the game's stand phase query stands query zone 12).",
+      "text": "{AUTO}:When your <Mushi> attacks, {COST}[{REST} an Attack card with grade less than or equal to your vanguard in the order zone], and use that card's Attack.",
+      "text_jp": "{AUTO}：あなたの〈ムシ〉がアタックした時、{COST}[オーダーゾーンの、あなたのヴァンガードのグレード以下のわざカードを１枚{REST}させる]ことで、そのカードのわざを使う。"
+    }
+  ],
+  "_status": "exact",
+  "_engine": "#0 action 594 / status 550 + ride lock table row {18020, 78}; #1 event 651 + zone low 0xFD; #2 filter 175; #3 filter 175 + action 591 (event 650) (DLL v10.6.96 (collab_mk.c))",
+  "_test": "1. Ride a grade 1 <Mushi> over EX10: the crest is gained and asks to choose up to three Attack cards from deck / hand: one Hitting, one Pinching, one Throwing at most and never two of the same grade (a second card of a chosen type or grade is greyed); they go to the order zone and the deck is shuffled if it was searched. 2. With the crest: only <Mushi> can be ridden (ride deck, hand, effects); set orders in hand are not playable; normal / blitz orders are. 3. Main phase: the crest's ACT (click the crest) [SB1], look at five, take up to one <Mushi> or Attack card, once a turn. 4. When a <Mushi> attacks (vanguard or rear-guard): prompt to {REST} one standing Attack card with grade <= the vanguard's; that card's ability then resolves. A rested Attack card is not offered for the next attack and stands again in your stand phase. 5. A CPU with this deck does not hang on these prompts."
+}

@@ -1,0 +1,108 @@
+{
+  "code": "EB06/002",
+  "id": 17462,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "PR♥ISM-Promise, Labrador",
+  "name_jp": "PR♥ISM-P ラブラドル",
+  "reading_jp": "PR♥ISM-P ラブラドル",
+  "flavor": "",
+  "illustrator": "ワダアルコ",
+  "art": "../../art/printed/EB06_002_en.png",
+  "art_jp": "../../art/printed/EB06_002_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-LBT04/007#1",
+      "entries": {
+        "steps[1].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[1].effects[0]": "BT06/001#0:steps[0].effects[0]",
+        "steps[1].effects[1]": "EB01/034#2:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "steps": 2,
+        "triggers[0].event": 12,
+        "steps[0].selects[0].number": "0x30002",
+        "steps[1].conditions[0].zone": "0x6b0000",
+        "steps[1].conditions[0].filters": 0,
+        "steps[1].conditions[0].filter": 0,
+        "steps[1].conditions[0].filter_value": 0,
+        "steps[1].conditions[0].count": 3,
+        "steps[1].conditions[0].count_compare": 1,
+        "steps[1].effects[0].amount": 10000,
+        "steps[1].effects[1].target": "0x210000",
+        "steps[1].effects[1].duration": 2
+      },
+      "_note": "D-LBT04/007#1 (retail: when this unit attacks, up to two PR♥ISM units from the hand to separate open RC; select filters part 101 + card kind unit, place 1, chooser 256) with LB4, event 12, up to three, no cost; step 1: if this ability called three units (kind 7 count on zone 0x6b0000) this unit +10000 / +1 critical until end of that battle. 0.1.4's own select (no card-kind filter) never prompted (user 2026-11-04)",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):When this unit attacks a vanguard, you may choose up to three cards with \"PR♥ISM\" in its card name from your hand, and call them to separate open {RC}. If you called three cards, this unit gets {POWER}10000/{CRIT}1 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：このユニットがヴァンガードにアタックした時、あなたの手札からカード名に「PR♥ISM」を含むカードを３枚まで選び、ユニットのいない別々の{RC}にコールしてよい。３枚コールしたら、そのバトル中、このユニットの{POWER}10000/{CRIT}１。",
+      "_hand": true
+    },
+    {
+      "from": "BT02/059#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "EB02/005#0:steps[0].effects[0]",
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle": 1,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 101,
+        "steps[0].conditions[0].zone": "0x30001",
+        "steps[0].conditions[0].filter": 2,
+        "steps[0].conditions[0].filter_value": 101,
+        "steps[0].selects[0].zone": "0x30001",
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 101,
+        "steps[0].selects[0].number": "0x10001"
+      },
+      "_note": "BT02/059#0 (ACT) on VC, [CB1 of a card with PR♥ISM in its name] (cost filter 2 part 101, as BT11/060): one of your PR♥ISM rear-guards back to the hand (action 28). Step-0 condition: you have a PR♥ISM rear-guard, so the ACT is not offered without one (user 2026-11-04: it was)",
+      "text": "{ACT}{{VC}}:[{CB:1}-card with \"PR♥ISM\" in its card name] Choose one of your rear-guards with \"PR♥ISM\" in its card name, and return it to your hand.",
+      "text_jp": "{ACT}【{VC}】：[{CB:1}-カード名に「PR♥ISM」を含むカード]あなたのカード名に「PR♥ISM」を含むリアガードを１枚選び、手札に戻す。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "_note": "Lord (BT09/002#2)",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "EB06_002EN",
+    "base_score": 183
+  }
+}

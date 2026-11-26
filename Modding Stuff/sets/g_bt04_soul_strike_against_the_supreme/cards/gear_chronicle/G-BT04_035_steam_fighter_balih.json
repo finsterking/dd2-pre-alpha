@@ -1,0 +1,94 @@
+{
+  "code": "G-BT04/035",
+  "id": 31775,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Steam Fighter, Balih",
+  "name_jp": "スチームファイター バリフ",
+  "reading_jp": "スチームファイター バリフ",
+  "flavor": "",
+  "illustrator": "じんてつ",
+  "art": "../../art/printed/G-BT04_035_en.png",
+  "art_jp": "../../art/printed/G-BT04_035_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 14,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:6015#0",
+      "_note": "Super mod row G-BT04/035#0 (their card 6015), imported as is",
+      "text": "{AUTO}{{RC}}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):[{CB:1}] When this unit's attack hits a vanguard, you may pay the cost. If you do, choose one of your opponent's rear-guards in the front row, and your opponent puts that unit to the bottom of his or her deck.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}（あなたの {VC}かＧゾーンに表のＧユニットが１枚以上で有効）：[{CB:1}]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、相手の前列のリアガードを１枚選び、相手はそのユニットを山札の下に置く。",
+      "_hand": true
+    },
+    {
+      "from": "super:6015#1",
+      "_note": "Super mod row G-BT04/035#1 (their card 6015): gives the hidden ACT row 2 (action 363 amount 2)",
+      "_close": "exact (gives hidden row 2)",
+      "set": {
+        "steps[0].effects[0].action": 363
+      },
+      "text": "{AUTO}{{VC}}:During your turn, when your G unit {i:30}, choose one of your vanguards, until end of turn, it gets \"{ACT}{{VC}}{1/TURN}:[{CB:1}] Search your deck for up to one \"Chronojet Dragon\", place it on your {VC} as a heart, and shuffle your deck. If you placed a card, choose a heart card named \"Steam Fighter, Balih\" from your {VC}, and put it on the bottom of your deck.\".",
+      "text_jp": "{AUTO}【{VC}】：あなたのターン中、あなたのＧユニットが{i:30}した時、あなたのヴァンガードを１枚選び、そのターン中、『{ACT}【{VC}】{1/TURN}：[{CB:1}]あなたの山札から「クロノジェット・ドラゴン」を１枚まで探し、 {VC}にハーツ状態で置き、その山札をシャッフルする。置いたら、あなたの {VC}からハーツ状態の「スチームファイター バリフ」を１枚選び、山札の下に置く。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:6015#2",
+      "set": {
+        "steps": 2,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 963,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].amount2": 0,
+        "steps[0].effects[1].target": 1,
+        "steps[0].effects[1].action": 12,
+        "steps[0].effects[1].amount": 0,
+        "steps[0].effects[1].amount2": 0,
+        "steps[0].effects[2].target": 0,
+        "steps[0].effects[2].action": 0,
+        "steps[0].effects[2].amount": 0,
+        "steps[0].effects[2].amount2": 0,
+        "steps[1].conditions_count": 0,
+        "steps[1].costs_count": 0,
+        "steps[1].selects_count": 0,
+        "steps[1].effects_count": 1,
+        "steps[1].effects[0].target": 0,
+        "steps[1].effects[0].action": 965,
+        "steps[1].effects[0].amount": 31775,
+        "steps[1].effects[0].amount2": 0
+      },
+      "_note": "Super hidden row 6015#2 (granted ACT): CB1, deck search up to one Chronojet Dragon placed on your VC as a heart (963), shuffle, then your Balih hearts to the deck bottom (965)",
+      "_close": "exact (963 / 965, gfix-engine-6; shortcut: every Balih heart goes, no prompt - after a Stride there is one)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gearoid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT04_035EN",
+    "base_score": 139
+  }
+}

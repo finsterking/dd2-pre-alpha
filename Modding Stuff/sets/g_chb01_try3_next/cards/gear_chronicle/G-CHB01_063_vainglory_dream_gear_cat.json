@@ -1,0 +1,59 @@
+{
+  "code": "G-CHB01/063",
+  "id": 24163,
+  "base": "BT03/047",
+  "ability_table": "BT09",
+  "name": "Vainglory-dream Gear Cat",
+  "name_jp": "邯鄲の夢のギアキャット",
+  "reading_jp": "邯鄲の夢のギアキャット",
+  "flavor": "",
+  "illustrator": "古賀あずさ",
+  "art": "../../art/printed/G-CHB01_063_en.png",
+  "art_jp": "../../art/printed/G-CHB01_063_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 13,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:5111#0",
+      "set": {
+        "triggers[0].event": 911,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "_note": "Super row 5111#0 (RC 1/turn GB1: another unit may get +10000 EOT, then ...) on event 911 (gbt01.c: opponent's RG put into the deck by your other card)",
+      "_close": "shortcut (gbt01.c): deck bottom only and not by this card itself; every G-BT02 deck-put is to the bottom",
+      "_source": "G-BT02/069 #0 (g_bt02_soaring_ascent_of_gale_and_blossom)",
+      "text": "{AUTO}{{RC}}{1/TURN}{GB:1}:When your opponent's rear-guard is put into his or her deck due to an effect from one of your cards, choose one of your other units, and you may have it get {POWER}10000 until end of turn. If you do, return this unit to your deck, and shuffle your deck. (This can only be played the first time it activates in a turn)",
+      "text_jp": "{AUTO}【{RC}】{1/TURN}{GB:1}：あなたのカードの効果で、相手のリアガードが山札に置かれた時、他のあなたのユニットを１枚選び、そのターン中、{POWER}10000してよい。{POWER}10000したら、このユニットを山札に戻し、あなたの山札をシャッフルする。（各ターンで１回目のみ発動できる）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "GCHB01_063EN",
+    "base_score": 999
+  },
+  "_source": "g_bt02_soaring_ascent_of_gale_and_blossom G-BT02/069"
+}

@@ -1,0 +1,102 @@
+{
+  "code": "FC02/006",
+  "id": 32006,
+  "base": "BT05/004",
+  "ability_table": "BT09",
+  "name": "Halberd Revenger, Peredur",
+  "name_jp": "斧槍の撃退者 ペレドゥール",
+  "reading_jp": "斧槍の撃退者 ペレドゥール",
+  "flavor": "",
+  "illustrator": "Morechand",
+  "art": "../../art/printed/FC02_006_en.png",
+  "art_jp": "../../art/printed/FC02_006_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB02/008#0",
+      "entries": {
+        "steps[0].costs[1]": "BT04/001#1:steps[0].costs[1]",
+        "steps[0].effects[1]": "EB01/034#2:steps[0].effects[1]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": "0x10000",
+        "circle_count": 1,
+        "circle": 1,
+        "triggers[0].event": 12,
+        "steps[0].costs[1].cost": "0x20007",
+        "steps[0].costs[1].filters": 1,
+        "steps[0].costs[1].filter": 2,
+        "steps[0].costs[1].filter_value": 218,
+        "steps[0].effects[0].amount": 10000,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].duration": 2
+      },
+      "_note": "EB02/008#0 ([CB1] attacks) on VC, event 12, LB4, + retire two Revenger rear-guards (cost 0x20007 part 218): +10000 / +1 critical EOB",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:1} & Choose two of your rear-guards with \"Revenger\" in its card name, and retire them] When this unit attacks a vanguard, you may pay the cost. If you do, this unit gets {POWER}10000/{CRIT}1 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:1}，あなたのカード名に「撃退者」を含むリアガードを２枚選び、退却させる]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、そのバトル中、{POWER}10000/{CRIT}１。",
+      "_hand": true
+    },
+    {
+      "from": "BT04/002#0",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].join": 1,
+        "triggers[0].event": 1,
+        "triggers[1].join": 0,
+        "triggers[1].event": 0,
+        "steps[0].selects[0].number": "0x10002",
+        "steps[0].selects[0].place": 3,
+        "steps[0].selects[0].grade": 1,
+        "steps[0].selects[0].grade_compare": 2,
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 218
+      },
+      "_note": "BT04/002#0 (deck search, call, shuffle) on event 1: placed on VC, [CB1 of Revenger cards] (may pay): up to one grade 1 or less card called to RC in the same column as this unit (place 3)",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]"
+      },
+      "text": "{AUTO}:[{CB:1}-card with \"Revenger\" in its card name] When this unit is placed on {VC}, you may pay the cost. If you do, search your deck for up to one grade 1 or less card, call it to {RC} in the same column as this unit, and shuffle your deck.",
+      "text_jp": "{AUTO}：[{CB:1}-カード名に「撃退者」を含むカード]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、あなたの山札からグレード１以下のカードを１枚まで探し、このユニットと同じ縦列の{RC}にコールし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "-",
+    "img": "FC02_006EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "code": "D-PR/1385",
+  "id": 13676,
+  "base": "DZ-SD06/001",
+  "name": "Imagine This! Snapshot with Marlean! Miss Downer",
+  "name_jp": "イメージしろ！マリレーンとのチェキ会を！ ダウナーお姉さん",
+  "reading_jp": "イメージシロ！マリレーントノチェキカイヲ！ ダウナーオネエサン",
+  "flavor": "",
+  "flavor_jp": "いいか少年、イメージしろ。<br/>イメージは君の力になるのだよ。",
+  "illustrator": "©山鷹　景／小学館",
+  "art": "art/DZ-SS15_023EN.png",
+  "art_jp": "art/D-PR_1385_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Lyrical Monasterio",
+    "grade": 3,
+    "power": 13000,
+    "shield": 0,
+    "rarity": 17,
+    "race": 57,
+    "race2": 0,
+    "skill": 3,
+    "persona": 1,
+    "attack": "Sound1"
+  },
+  "copies": 4,
+  "_worker": "D_ks_st_lm",
+  "_printings": [],
+  "abilities": [
+    {
+      "from": "DZ-BT07/019#0",
+      "text": "{CONT}{{VC}/Deck/Soul}:This card is also regarded as \"Love Call, Marlean\".",
+      "text_jp": "{CONT}【{VC}/山札/ソウル】：このカードは「満場一体 マリレーン」としても扱う。",
+      "clear": [
+        "steps[1]"
+      ],
+      "set": {
+        "circle_count": 3,
+        "circle": "0xd0001",
+        "circle2": 7,
+        "steps[0].effects[0].amount": 660
+      },
+      "_note": "Sephirogila DZ-BT07/019#0 step 0 (CONT {VC}/Deck: this card 0x230000 action 236 \"also regarded as\" card id) with circles {VC}/Deck/Soul (circle 0xd0001 + circle2 7, as D-BT11/042) and card 660 = Love Call, Marlean; its ride restriction step removed."
+    },
+    {
+      "from": "D-PR/859#1",
+      "text": "{AUTO}{Hand}:At the end of the battle a \"Love Call, Marlean\" on your {VC} attacked, {COST}[{SB:2}], ride this card as {STAND}, until end of turn, it gets drive 1, and you cannot ride from hand. At the end of that turn, choose a \"Love Call, Marlean\" from your soul, and ride it as {REST}.",
+      "text_jp": "{AUTO}【手札】：あなたの{VC}の「満場一体 マリレーン」がアタックしたバトル終了時、{COST}[{SB:2}]することで、このカードを{STAND}でライドし、そのターン中、ドライブ１し、あなたは手札からライドできない。そのターン終了時、あなたのソウルから「満場一体 マリレーン」を１枚選び、{REST}でライドする。",
+      "steps": {
+        "1": "DZ-SS11/007#0:4"
+      },
+      "entries": {
+        "steps[0].effects[1]": "D-SS05/011#3:steps[0].effects[1]",
+        "steps[0].effects[2]": "DZ-BT03/099#0:steps[1].effects[2]"
+      },
+      "clear": [
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter_value": 660,
+        "steps[0].costs[0].cost": "0x20002",
+        "steps[0].effects[2].replace": 3,
+        "steps[0].effects[2].replace_value": 660,
+        "steps[1].effects[0].amount": 3
+      },
+      "_note": "Blaster Blade, The Vanguard!!! D-PR/859#1 ({AUTO}{Hand}, event 142 end of the battle your vanguard attacked, here with trigger filter 1 = 660 \"Love Call, Marlean\" on the event card; COST [SB2]; select this card 0x230000 number 0x1000c, action 132 ride as {STAND}) + White Wings D-SS05/011#3 drive -1 on the ridden card (0x3b0000 action 23 amount -1, until end of turn) + Hoppop DZ-BT03/099 \"you cannot ride\" (0x260001 action 77) restricted by its replace pair to cards with a different name from 660 (filter 3) + step 1 = Vyrgilla DZ-SS11/007#0:4 (0x210000 action 65: at the end of that turn -> hidden #3). Converter fix: drive -1 had lost its minus (EN, JP; the game's U+E071 as D-SS05/011)."
+    },
+    {
+      "from": "DZ-BT05/083#0",
+      "text": "{ACT}{Soul}:If you have a grade 3 or greater vanguard with \"Marlean\" in its card name, and your card with the same card name as this card was not bound this turn, {COST}[bind this card], and you get \"All of your front row units get {POWER}5000.\" until end of turn. If you persona rode this turn, {CC:1} or {EC:3}.",
+      "text_jp": "{ACT}【ソウル】：あなたのヴァンガードが「マリレーン」を含むグレード３以上で、このターンにこのカードと同名のあなたのカードがバインドされていないなら、{COST}[このカードをバインドする]ことで、そのターン中、あなたは『あなたの前列のユニットすべての{POWER}5000。』を得る。このターンにあなたがペルソナライドしているなら、{CC:1}か{EC:3}。",
+      "steps": {
+        "1": "DZ-BT01/039#1:1"
+      },
+      "entries": {
+        "steps[0].conditions[1]": "DZ-BT02/024#1:steps[0].conditions[1]",
+        "steps[0].effects[0]": "D-BT05/007#0:steps[0].effects[0]",
+        "steps[1].conditions[0]": "DZ-SS11/026#2:steps[2].conditions[0]"
+      },
+      "set": {
+        "steps[0].conditions[0].filter_value": 221,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].kind": 1001,
+        "steps[0].conditions[1].subject": 38,
+        "steps[0].conditions[1].subject_value": 0,
+        "steps[0].conditions[1].filters": 1,
+        "steps[0].conditions[1].filter": 1,
+        "steps[0].conditions[1].filter_value": 13676,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].effects[0].amount": 4
+      },
+      "_note": "Desire Devil, Inpukku DZ-BT05/083#0 ({ACT}{Soul}: grade 3+ vanguard with part 221 Marlean; COST [bind this card 0x10009]) + engine condition 1001 (NOT \"this turn\" history type 38 Bind, any source, of a card with the same name as this card = filter 1 own id 13676; as Galactolus DZ-BT11/093) in step 0; you get the hidden CONT #4 until end of turn (Tamayura D-BT05/007#0: 0x260001 action 18); step 1 = Virile Core Dragon DZ-BT01/039#1:1 ({CC:1} or {EC:3} choice, labels 1558/1559) if you persona rode this turn (kind 218)."
+    },
+    {
+      "from": "DZ-SS11/007#2",
+      "entries": {
+        "steps[0].selects[0]": "D-PR/555#1:steps[0].selects[0]"
+      },
+      "set": {
+        "steps[0].selects[0].filter_value": 660
+      },
+      "_note": "hidden #3 (delayed, registered by #1 step 1): Vyrgilla DZ-SS11/007#2 (event 35 end of that turn) choosing from your soul (D-PR/555#1 select zone 0x80001, filter 1 = 660 Love Call, Marlean, number 0x1000c) and riding it as {REST} (action 167)."
+    },
+    {
+      "from": "D-BT05/007#3",
+      "_note": "hidden #4 (the player gets it from #2): Tamayura D-BT05/007#3 = all of your front row units (0xc0007) get +5000."
+    }
+  ],
+  "_base": "base = Love Call, Marlean DZ-SD06/001 (the card it is also regarded as: Lyrical G3 persona unit, attack animation)",
+  "choices": [
+    {
+      "ability": 2,
+      "step": 1,
+      "label_ids": [
+        1558,
+        1559
+      ],
+      "options": [
+        {
+          "en": "{CC:1}.",
+          "jp": "{CC:1}する。"
+        },
+        {
+          "en": "{EC:3}.",
+          "jp": "{EC:3}する。"
+        }
+      ]
+    }
+  ],
+  "_status": "approx: #1 \"you cannot ride from hand\" = you cannot ride cards with a name other than \"Love Call, Marlean\" until end of turn (any zone; the end-of-turn ride of Love Call from soul stays possible); the game has no \"from hand\" ride restriction",
+  "_test": "#1: Love Call attacks -> pay SB2 from hand: Miss Downer rides as STAND with drive 1 (twin drive -1), a 2nd copy cannot ride; at end of turn Love Call rides back from soul as REST. #2: bind from soul once per turn per name."
+}

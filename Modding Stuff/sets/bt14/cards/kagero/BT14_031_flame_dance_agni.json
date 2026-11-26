@@ -1,0 +1,68 @@
+{
+  "code": "BT14/031",
+  "id": 17331,
+  "base": "BT01/005",
+  "ability_table": "BT09",
+  "name": "Flame Dance, Agni",
+  "name_jp": "炎神闘舞 アグニ",
+  "reading_jp": "炎神闘舞 アグニ",
+  "flavor": "",
+  "illustrator": "竜徹",
+  "art": "../../art/printed/BT14_031_en.png",
+  "art_jp": "../../art/printed/BT14_031_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 52,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT08/046#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "triggers[0].event": 12,
+        "steps[0].conditions[0].count": 12000,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps[0].effects[0].amount": 10000
+      },
+      "_note": "BT08/046#0 (battle opponent's power) on VC, attacks a vanguard, 12000 or greater, +10000",
+      "text": "{AUTO}{{VC}}:When this unit attacks a vanguard, if this unit's battle opponent's {i:11} is 12000 or greater, this unit gets {POWER}10000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットがヴァンガードにアタックした時、バトル相手のパワーが12000以上なら、そのバトル中、このユニットの{POWER}10000。",
+      "_hand": true
+    },
+    {
+      "from": "BT04/010#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 8
+      },
+      "text": "{AUTO}{{RC}}:When this unit attacks a vanguard, if you have a <<Kagero>> vanguard, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがヴァンガードにアタックした時、あなたの《かげろう》のヴァンガードがいるなら、そのバトル中、このユニットの{POWER}2000。",
+      "_todo": true,
+      "_auto": "same shape as BT04/010#0: <<Shadow Paladin>>-><<Kagero>> at steps[0].conditions[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT14_031EN",
+    "base_score": 203
+  }
+}

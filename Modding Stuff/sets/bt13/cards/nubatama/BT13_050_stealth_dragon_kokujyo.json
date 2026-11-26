@@ -1,0 +1,55 @@
+{
+  "code": "BT13/050",
+  "id": 14880,
+  "base": "BT01/068",
+  "ability_table": "BT09",
+  "name": "Stealth Dragon, Kokujyo",
+  "name_jp": "忍竜 コクジョウ",
+  "reading_jp": "忍竜 コクジョウ",
+  "flavor": "",
+  "illustrator": "イトウヨウイチ",
+  "art": "../../art/printed/BT13_050_en.png",
+  "art_jp": "../../art/printed/BT13_050_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 2,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/015#0",
+      "set": {
+        "triggers[0].event": 900,
+        "steps[0].conditions[0].filter_value": 9,
+        "steps[0].effects[0].amount": 2000
+      },
+      "_note": "BT02/015#0 (AUTO RC, <<clan>> vanguard, this unit +N until end of turn; the frame of the original author's event-590 cards) on engine event 900 (10.6.91 oppbind.c: during your turn, your opponent's card is put into his or her bind zone, any card and any cause, fired per bound card from the bind act), Nubatama vanguard, +2000. Until 0.1.12 a CONT approximation (+2000 per bound card while they stay bound)",
+      "text": "{AUTO}{{RC}}:During your turn, when your opponent's card is placed in his or her bind zone, if you have a <<Nubatama>> vanguard, this unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：あなたのターン中、相手のカードがバインドゾーンに置かれた時、あなたの《ぬばたま》のヴァンガードがいるなら、そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT13_050EN",
+    "base_score": 183
+  }
+}

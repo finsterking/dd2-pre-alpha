@@ -1,0 +1,118 @@
+{
+  "code": "G-TCB01/006",
+  "id": 22216,
+  "base": "BT08/016",
+  "ability_table": "BT09",
+  "name": "Absolute Ruler, Gluttony Dogma",
+  "name_jp": "絶対王者 グラトニードグマ",
+  "reading_jp": "絶対王者 グラトニードグマ",
+  "flavor": "",
+  "illustrator": "前河悠一",
+  "art": "../../art/printed/G-TCB01_006_en.png",
+  "art_jp": "../../art/printed/G-TCB01_006_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 10,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 41,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:26072#1",
+      "_note": "Super mod row G-TCB01/006#1 (their card 26072), imported as is; remapped steps[2].conditions[0].kind = 59, steps[2].conditions[0].zone = 0, steps[2].conditions[0].subject_value = 0, steps[2].conditions[0].count = 0, steps[2].conditions[0].count_compare = 0, steps[2].effects[0].action = 88, steps[2].effects[0].amount = __STATE1__, steps[2].effects_count = 2, steps[2].effects[1].index = 1, steps[2].effects[1].action = 919, steps[2].effects[1].target = 0x210000",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "steps[2].conditions[0].kind": 59,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].subject_value": 0,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].conditions[0].count_compare": 0,
+        "steps[2].effects[0].action": 88,
+        "steps[2].effects[0].amount": 4,
+        "steps[2].effects_count": 2,
+        "steps[2].effects[1].index": 1,
+        "steps[2].effects[1].action": 919,
+        "steps[2].effects[1].target": "0x210000"
+      },
+      "text": "{AUTO}{{VC}/{RC}}:Engorge",
+      "text_jp": "{AUTO}【{VC}/{RC}】：暴喰",
+      "_hand": true
+    },
+    {
+      "from": "super:26072#2",
+      "_note": "Super mod row G-TCB01/006#2 (their card 26072), imported as is; remapped triggers[0].grade = 0, triggers[0].event = 915, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0, steps[0].costs[0].filter_value = 22216, steps[0].conditions[0].kind = 1078, steps[0].conditions[0].zone = 0, steps[0].conditions[0].grade = 0, steps[0].conditions[0].subject_value = 0",
+      "set": {
+        "triggers[0].grade": 0,
+        "triggers[0].event": 915,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].costs[0].filter_value": 22216,
+        "steps[0].conditions[0].kind": 1078,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].subject_value": 0
+      },
+      "text": "{AUTO}{{VC}}{GB:2}:[Choose a face down card named \"Absolute Ruler, Gluttony Dogma\" from your G zone, and turn it face up] When this unit becomes engorged, if the number of units retired during this turn due to the effect of this unit's engorge ability is three or more, you may pay the cost. If you do, until end of turn, this unit gets {POWER}10000, and \"{AUTO}{{VC}}{1/TURN}:At the end of the battle that this unit attacked, if the number of units retired during this turn due to the effect of this unit's engorge ability is five or more, {STAND} this unit, and this unit gets drive -1 until end of turn.\".",
+      "text_jp": "{AUTO}【{VC}】{GB:2}：[Ｇゾーンから裏の「絶対王者 グラトニードグマ」を１枚選び、表にする]このユニットが暴喰状態になった時、このユニットの暴喰能力の効果で、このターンに退却させたユニットが３枚以上なら、コストを払ってよい。払ったら、そのターン中、このユニットの{POWER}10000し、『{AUTO}【{VC}】{1/TURN}：このユニットがアタックしたバトルの終了時、このユニットの暴喰能力の効果で、このターンに退却させたユニットが５枚以上なら、このユニットを{STAND}し、そのターン中、このユニットのドライブ－１。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:26072#3",
+      "_note": "Super mod hidden row G-TCB01/006#3 (granted)",
+      "set": {
+        "steps[0].conditions[0].kind": 1078,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].subject_value": 0
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 201,
+        "kind": 0
+      },
+      "_note": "engorged (state 1) marker row: keyword 201",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dinodragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "gtcb01_006",
+    "base_score": 188
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "code": "G-BT07/001",
+  "id": 23001,
+  "base": "BT09/006",
+  "ability_table": "BT09",
+  "name": "Sunrise Ray Radiant Sword, Gurguit",
+  "name_jp": "旭光剣爛 グルグウィント",
+  "reading_jp": "旭光剣爛 グルグウィント",
+  "flavor": "",
+  "illustrator": "えびら",
+  "art": "../../art/printed/G-BT07_001_en.png",
+  "art_jp": "../../art/printed/G-BT07_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:31145#1",
+      "_note": "Super mod row G-BT07/001#1 (their card 31145), imported as is; remapped keyword = 16, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[1].kind = 1000, steps[0].conditions[1].zone = 0, steps[0].conditions[1].subject = 50, steps[0].effects[0].action = 918, steps[0].effects[0].cond_kind = 0",
+      "set": {
+        "keyword": 16,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 1000,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].subject": 50,
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "{ACT}{{VC}}{GB:2} Unite (This ability is active if you have called two or more cards to {RC} or {GC} during this turn):[{CB:1} & {SB:2}] This unit gets {POWER}5000 for each of your rear-guards until end of turn. Choose up to five of your rear-guards, and they get {POWER}5000 until end of turn.",
+      "text_jp": "{ACT}【{VC}】{GB:2}結束（このターン中、あなたが{RC}か{GC}に２枚以上コールしていれば有効）：[{CB:1}，{SB:2}]そのターン中、あなたのリアガード１枚につき、このユニットの{POWER}5000。あなたのリアガードを５枚まで選び、そのターン中、{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 59
+      },
+      "_close": "exact",
+      "_note": "Unite marker row: keyword 59 (filter 8 = 59 reads it; the Unite row itself carries GB = 15 / 16)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "GBT07_001EN",
+    "base_score": 209
+  }
+}

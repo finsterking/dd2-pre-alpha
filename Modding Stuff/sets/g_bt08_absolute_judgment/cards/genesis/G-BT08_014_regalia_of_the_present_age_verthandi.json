@@ -1,0 +1,86 @@
+{
+  "code": "G-BT08/014",
+  "id": 22684,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Regalia of the Present Age, Verthandi",
+  "name_jp": "今世の神器 ヴェルザンディ",
+  "reading_jp": "今世の神器 ヴェルザンディ",
+  "flavor": "",
+  "illustrator": "なかざき冬",
+  "art": "../../art/printed/G-BT08_014_en.png",
+  "art_jp": "../../art/printed/G-BT08_014_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 52,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14467#0",
+      "_note": "Super mod row G-BT08/014#0 (their card 14467), imported as is",
+      "text": "{ACT}{{VC}}{1/TURN}:[{SB:3}-cards with \"Regalia\" in its card name] Choose up to three units in your front row, and until end of turn, they get \"{AUTO}{{VC}/{RC}}:When this unit's attack hits a vanguard, look at two cards from the top of your deck, put one card from among them into your hand, and put the remaining one card into your soul.\".",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{SB:3}-「神器」を含むカード]あなたの前列のユニットを３枚まで選び、そのターン中、『{AUTO}【{VC}/{RC}】：このユニットのアタックがヴァンガードにヒットした時、山札の上から２枚見て、１枚を手札に加え、残りの１枚をソウルに置く。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:14467#1",
+      "_note": "Super mod row G-BT08/014#1 (their card 14467), imported as is; remapped triggers[0].filter = 2, triggers[0].filter_value = 58",
+      "set": {
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 58
+      },
+      "_close": "exact (test engine event 958)",
+      "text": "{AUTO}{{VC}}:During your turn, when your unit with \"Regalia\" in its original card name {i:30}, choose one of your vanguards, and until end of turn, it gets \"{AUTO}{{VC}}:When your card is put into your soul, choose up to three units with \"Regalia\" in its card name in your front row, and they get {POWER}1000 until end of turn.\".",
+      "text_jp": "{AUTO}【{VC}】：あなたのターン中、あなたの「神器」を元々含むユニットが{i:30}した時、あなたのヴァンガードを１枚選び、そのターン中、『{AUTO}【{VC}】：あなたのカードがソウルに置かれた時、あなたの前列の「神器」を含むユニットを３枚まで選び、そのターン中、{POWER}1000。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:14467#2",
+      "_note": "Super mod hidden row G-BT08/014#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:14467#3",
+      "set": {
+        "triggers[0].event": 958,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "_note": "Super row 14467#3 on event 958: your card into your soul -> up to three Regalia (part 58) front row units +1000",
+      "_close": "exact (test engine event 958)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT08_014EN",
+    "base_score": 139
+  }
+}

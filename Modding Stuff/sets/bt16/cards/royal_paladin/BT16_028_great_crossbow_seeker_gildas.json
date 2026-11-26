@@ -1,0 +1,74 @@
+{
+  "code": "BT16/028",
+  "id": 17828,
+  "base": "BT01/002",
+  "ability_table": "BT09",
+  "name": "Great Crossbow Seeker, Gildas",
+  "name_jp": "弩弓の探索者 ギルダス",
+  "reading_jp": "弩弓の探索者 ギルダス",
+  "flavor": "",
+  "illustrator": "種田和宏",
+  "art": "../../art/printed/BT16_028_en.png",
+  "art_jp": "../../art/printed/BT16_028_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/002#0",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].join": 1,
+        "triggers[0].event": 908,
+        "triggers[1].join": 0,
+        "triggers[1].event": 0,
+        "steps[0].selects[0].number": "0x10002",
+        "steps[0].selects[0].place": 0,
+        "steps[0].selects[0].grade": 0,
+        "steps[0].selects[0].grade_compare": 0,
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 404,
+        "circle_count": 1,
+        "circle": 2,
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x10001"
+      },
+      "_note": "BT04/002#0 (deck search, call, shuffle) on event 908: [CB1] (may pay), up to one Seeker (part 404) called",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]"
+      },
+      "text": "{AUTO}{{RC}}:[{CB:1}] When your vanguard Legion, you may pay the cost. If you do, search your deck for up to one card with \"Seeker\" in its card name, call it to {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}]あなたのヴァンガードが双闘した時、コストを払ってよい。払ったら、あなたの山札からカード名に「探索者」を含むカードを１枚まで探し、{RC}にコールし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT16_028EN",
+    "base_score": 203
+  }
+}

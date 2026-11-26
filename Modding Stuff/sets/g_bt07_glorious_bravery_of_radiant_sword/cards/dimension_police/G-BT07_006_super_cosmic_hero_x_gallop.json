@@ -1,0 +1,64 @@
+{
+  "code": "G-BT07/006",
+  "id": 23006,
+  "base": "BT08/001",
+  "ability_table": "BT09",
+  "name": "Super Cosmic Hero, X-gallop",
+  "name_jp": "超宇宙勇機 エクスギャロップ",
+  "reading_jp": "超宇宙勇機 エクスギャロップ",
+  "flavor": "",
+  "illustrator": "安達洋介",
+  "art": "../../art/printed/G-BT07_006_en.png",
+  "art_jp": "../../art/printed/G-BT07_006_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:31152#1",
+      "_note": "Super mod row G-BT07/006#1 (their card 31152), imported as is; remapped steps[1].effects[0].replace_value = 23006, keyword = 16, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "steps[1].effects[0].replace_value": 23006,
+        "keyword": 16,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "Burst-{AUTO}{{VC}}{GB:2}:[{CB:1} & Choose a face down card from your G zone, and turn it face up] When this unit attacks a vanguard, if this unit's {i:11} is 35000 or greater, you may pay the cost. If you do, this unit gets drive +1 until end of that battle. If this unit's {i:11} is 40000 or greater, all of the rear-guards in your front row get {POWER}4000 for each face up card named \"Super Cosmic Hero, X-gallop\" in your G zone until end of turn.",
+      "text_jp": "超爆-{AUTO}【{VC}】{GB:2}：[{CB:1}，Ｇゾーンから裏のカードを１枚選び、表にする]このユニットがヴァンガードにアタックした時、このユニットのパワーが35000以上なら、コストを払ってよい。払ったら、そのバトル中、このユニットのドライブ＋１。このユニットのパワーが40000以上なら、そのターン中、Ｇゾーンの表の「超宇宙勇機 エクスギャロップ」１枚につき、あなたの前列のリアガードすべての{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GBT07_006EN",
+    "base_score": 208
+  }
+}

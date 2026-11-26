@@ -1,0 +1,74 @@
+{
+  "code": "BT16/070",
+  "id": 17870,
+  "base": "BT05/063",
+  "ability_table": "BT09",
+  "name": "Seeker, Bouquet Paros",
+  "name_jp": "探索者 ブーケパロス",
+  "reading_jp": "探索者 ブーケパロス",
+  "flavor": "",
+  "illustrator": "chibi",
+  "art": "../../art/printed/BT16_070_en.png",
+  "art_jp": "../../art/printed/BT16_070_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/002#0",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].join": 1,
+        "triggers[0].event": 30,
+        "triggers[1].join": 0,
+        "triggers[1].event": 0,
+        "steps[0].selects[0].number": "0x10002",
+        "steps[0].selects[0].place": 0,
+        "steps[0].selects[0].grade": 1,
+        "steps[0].selects[0].grade_compare": 2,
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].effects[0].action": 29,
+        "circle_count": 1,
+        "circle": 2,
+        "flags": "0x10000"
+      },
+      "_note": "BT04/002#0 (deck search, call, shuffle) on event 30: [retire this unit] (may pay), up to one grade 1 or less card called as REST (action 29)",
+      "entries": {
+        "steps[0].costs[0]": "BT01/016#1:steps[0].costs[1]"
+      },
+      "text": "{AUTO}{{RC}}:[Retire this unit] When an attack hits a vanguard during the battle this unit boosted ({i:38}), you may pay the cost. If you do, search your deck for up to one grade 1 or less card, call it to {RC} as {REST}, and shuffle your deck.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットを退却させる]このユニットが{i:38}（ブースト）したバトル中、アタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、あなたの山札からグレード１以下のカードを１枚まで探し、{RC}に{REST}でコールし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "BT16_070EN",
+    "base_score": 243
+  }
+}

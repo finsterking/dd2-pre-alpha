@@ -1,0 +1,93 @@
+{
+  "code": "G-TCB01/067",
+  "id": 22277,
+  "base": "BT01/074",
+  "ability_table": "BT09",
+  "name": "Cobalt Impulse",
+  "name_jp": "コバルト・インパルス",
+  "reading_jp": "コバルト・インパルス",
+  "flavor": "",
+  "illustrator": "葛谷荘人",
+  "art": "../../art/printed/G-TCB01_067_en.png",
+  "art_jp": "../../art/printed/G-TCB01_067_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 65,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26125#0",
+      "_note": "Super mod row G-TCB01/067#0 (their card 26125), imported as is; remapped steps[0].effects[0].action = 88, steps[0].effects[0].amount = __STATE2__",
+      "set": {
+        "steps[0].effects[0].action": 88,
+        "steps[0].effects[0].amount": 2
+      },
+      "text": "{AUTO}:Charge (When this unit is placed on {RC} due to an effect, you may have it become charging for that turn. If you do, put it on the bottom of your deck at the end of its battle)",
+      "text_jp": "{AUTO}：突撃（効果で{RC}に登場したターン中、突撃状態にしてよい。そうしたら、参加したバトル終了時に山札の下に置く）",
+      "_hand": true
+    },
+    {
+      "from": "super:26125#1",
+      "_note": "Super mod row G-TCB01/067#1 (their card 26125), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].filters = 1, steps[0].conditions[0].filter = 8, steps[0].conditions[0].filter_value = 202, steps[0].conditions[0].subject_value = 0, steps[1].conditions[0].kind = 7, steps[1].conditions[0].filters = 1, steps[1].conditions[0].filter = 8, steps[1].conditions[0].filter_value = 202, steps[1].conditions[0].subject_value = 0",
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 8,
+        "steps[0].conditions[0].filter_value": 202,
+        "steps[0].conditions[0].subject_value": 0,
+        "steps[1].conditions[0].kind": 7,
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].filter": 8,
+        "steps[1].conditions[0].filter_value": 202,
+        "steps[1].conditions[0].subject_value": 0
+      },
+      "text": "{AUTO}{{RC}}{GB:1}:When this unit's attack hits a vanguard, if this unit is charging, draw a card, choose one of your opponent's rear-guards, and retire it.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：このユニットのアタックがヴァンガードにヒットした時、このユニットが突撃状態なら、１枚引き、相手のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "D-LBT03/001#1",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "keyword": 202,
+        "triggers[0].join": 3,
+        "triggers[0].event": 299,
+        "triggers[1].join": 2,
+        "triggers[1].event": 21,
+        "triggers[2].join": 2,
+        "triggers[2].event": 417
+      },
+      "_note": "charging (state 2) marker row: keyword 202, end of its battle -> deck bottom (D-LBT03/001#1)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "gtcb01_067",
+    "base_score": 203
+  }
+}

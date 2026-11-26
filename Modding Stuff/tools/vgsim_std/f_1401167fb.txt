@@ -1,0 +1,66 @@
+; sub_1401167d0  0x1401167d0-0x1401167eb  (189 bytes, in 3 pieces: 0x1401167eb-0x14011686a, 0x14011686a-0x14011688d)
+  1401167d0  push rbx
+  1401167d2  sub rsp, 0x20
+  1401167d6  mov eax, dword ptr [rcx + 0x5c]
+  1401167d9  mov rbx, rcx
+  1401167dc  shr eax, 0xa
+  1401167df  test al, 1
+  1401167e1  je loc_1401167eb
+  1401167e3  xor eax, eax
+  1401167e5  add rsp, 0x20
+  1401167e9  pop rbx
+  1401167ea  ret
+; ---- piece 2 of 3: 0x1401167eb-0x14011686a (same function, placed apart by the compiler)
+loc_1401167eb:
+  1401167eb  mov qword ptr [rsp + 0x30], rsi
+  1401167f0  mov r9b, 1
+  1401167f3  xor r8d, r8d
+  1401167f6  mov qword ptr [rsp + 0x38], rdi
+  1401167fb  mov edx, 0x5e
+  140116800  add rcx, 0x68
+  140116804  call 0x140112a30                                     ; sub_140112a30
+  140116809  lea rcx, [rbx + 0x68]
+  14011680d  test al, al
+  14011680f  je loc_14011681d
+  140116811  mov edx, 0x5e
+  140116816  call 0x140112660                                     ; sub_140112660
+  14011681b  jmp loc_14011684a
+loc_14011681d:
+  14011681d  mov r9b, 1
+  140116820  xor r8d, r8d
+  140116823  mov edx, 0xb2
+  140116828  call 0x140112a30                                     ; sub_140112a30
+  14011682d  test al, al
+  14011682f  je loc_140116841
+  140116831  mov edx, 0xb2
+  140116836  lea rcx, [rbx + 0x68]
+  14011683a  call 0x1401126a0                                     ; sub_1401126a0
+  14011683f  jmp loc_14011684a
+loc_140116841:
+  140116841  lea rcx, [rbx + 0x18]
+  140116845  call 0x140276ad0                                     ; sub_140276ad0
+loc_14011684a:
+  14011684a  mov esi, eax
+  14011684c  mov eax, dword ptr [rbx + 0x5c]
+  14011684f  shr eax, 0xa
+  140116852  test al, 1
+  140116854  je loc_14011686a
+  140116856  mov rdi, qword ptr [rsp + 0x38]
+  14011685b  xor eax, eax
+  14011685d  add eax, esi
+  14011685f  mov rsi, qword ptr [rsp + 0x30]
+  140116864  add rsp, 0x20
+  140116868  pop rbx
+  140116869  ret
+; ---- piece 3 of 3: 0x14011686a-0x14011688d (same function, placed apart by the compiler)
+loc_14011686a:
+  14011686a  xor r8d, r8d
+  14011686d  lea rcx, [rbx + 0x68]
+  140116871  mov edx, 2
+  140116876  call 0x1401128a0                                     ; status_sum
+  14011687b  mov rdi, qword ptr [rsp + 0x38]
+  140116880  add eax, esi
+  140116882  mov rsi, qword ptr [rsp + 0x30]
+  140116887  add rsp, 0x20
+  14011688b  pop rbx
+  14011688c  ret

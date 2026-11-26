@@ -1,0 +1,73 @@
+{
+  "code": "G-BT10/101",
+  "id": 25201,
+  "base": "BT05/009",
+  "ability_table": "BT09",
+  "name": "Alstroemeria Flower Maiden, Elana",
+  "name_jp": "百合水仙の花乙女 エルアナ",
+  "reading_jp": "百合水仙の花乙女 エルアナ",
+  "flavor": "",
+  "illustrator": "ゆきさめ",
+  "art": "../../art/printed/G-BT10_101_en.png",
+  "art_jp": "../../art/printed/G-BT10_101_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 54,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15761#0",
+      "_note": "Super mod row G-BT10/101#0 (their card 15761), imported as is; remapped triggers[0].event = 64, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 1, triggers[0].filter2 = 0, triggers[0].filter2_value = 0, triggers[0].filter_value = 25201, steps[0].effects[0].target_filter = 8, steps[0].effects[0].target_filter_value = 52",
+      "set": {
+        "triggers[0].event": 64,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[0].filter_value": 25201,
+        "steps[0].effects[0].target_filter": 8,
+        "steps[0].effects[0].target_filter_value": 52
+      },
+      "text": "Bloom-{AUTO}{{VC}/{RC}}:When your other unit with the same card name as this unit is placed on {RC}, choose all of your units with the bloom ability, and until end of turn, they get \"Boost ({i:38})\".",
+      "text_jp": "開花-{AUTO}【{VC}/{RC}】：このユニットと同名の他のあなたのユニットが{RC}に登場した時、あなたの開花能力を持つユニットをすべて選び、そのターン中、『ブースト』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only: Super row 15761#1 flagged",
+      "_close": "INEXACT: text only (filter 9 value 0x29800000 is not a card id (a Super-only meaning: G sentinels' 0x2000002))",
+      "text": "{AUTO}{{VC}}{1/TURN}:When your unit is placed on {RC}, if you have another unit with the same card name as that unit, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】{1/TURN}：あなたのユニットが{RC}に登場した時、そのユニットと同名の他のあなたのユニットがいるなら、そのターン中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT10_101EN",
+    "base_score": 203
+  }
+}

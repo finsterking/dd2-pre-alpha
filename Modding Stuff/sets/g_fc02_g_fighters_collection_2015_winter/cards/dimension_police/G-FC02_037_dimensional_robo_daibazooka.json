@@ -1,0 +1,71 @@
+{
+  "code": "G-FC02/037",
+  "id": 22187,
+  "base": "BT08/009",
+  "ability_table": "BT09",
+  "name": "Dimensional Robo, Daibazooka",
+  "name_jp": "次元ロボ ダイバズーカ",
+  "reading_jp": "次元ロボ ダイバズーカ",
+  "flavor": "",
+  "illustrator": "Hirokorin",
+  "art": "../../art/printed/G-FC02_037_en.png",
+  "art_jp": "../../art/printed/G-FC02_037_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:25961#0",
+      "_note": "Super mod row G-FC02/037#0 (their card 25961), imported as is; remapped steps[0].conditions[0].filter_value = 456",
+      "set": {
+        "steps[0].conditions[0].filter_value": 456
+      },
+      "text": "{AUTO}{{RC}}:When this unit attacks, if you have a vanguard with \"Kaiser\" in its card name, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがアタックした時、あなたの「カイザー」を含むヴァンガードがいるなら、そのバトル中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:25961#1",
+      "_note": "Super mod row G-FC02/037#1 (their card 25961), imported as is; remapped steps[0].conditions[0].filter_value = 456",
+      "set": {
+        "steps[0].conditions[0].filter_value": 456
+      },
+      "text": "{CONT}Trigger Zone:If you have a vanguard with \"Kaiser\" in its card name, this card gets grade +1, and \"{AUTO}:When your drive check reveals this card, {CC:1}/{SC:1}.\".",
+      "text_jp": "{CONT}【トリガーゾーン】：あなたの「カイザー」を含むヴァンガードがいるなら、このカードのグレード＋１し、『{AUTO}：あなたのドライブチェックでこのカードがでた時、{CC:1}/{SC:1}。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:25961#2",
+      "_note": "Super mod hidden row G-FC02/037#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "gfc02_037",
+    "base_score": 208
+  }
+}

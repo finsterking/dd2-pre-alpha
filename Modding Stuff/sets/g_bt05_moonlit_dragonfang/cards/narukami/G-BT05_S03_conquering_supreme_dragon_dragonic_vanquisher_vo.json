@@ -1,0 +1,73 @@
+{
+  "code": "G-BT05/S03",
+  "id": 22123,
+  "base": "BT09/008",
+  "ability_table": "BT09",
+  "name": "Conquering Supreme Dragon, Dragonic Vanquisher \"VOLTAGE\"",
+  "name_jp": "征天覇竜 ドラゴニック・ヴァンキッシャー “VOLTAGE”",
+  "reading_jp": "征天覇竜 ドラゴニック・ヴァンキッシャー “VOLTAGE”",
+  "flavor": "",
+  "illustrator": "安達洋介",
+  "art": "../../art/printed/G-BT05_S03_en.png",
+  "art_jp": "../../art/printed/G-BT05_S03_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 31,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:7537#1",
+      "_note": "Super row 7537#1: [a face-down VOLTAGE face up] grants #2 (hit: opponent retires one, bind up to two from their drop) and #3 (CONT GB3 during your turn: front row +3000 per card in the opponent's bind zone, action 918) EOT",
+      "_close": "exact (918 CONT, G test engine)",
+      "set": {
+        "steps[0].costs[0].filter_value": 22005
+      },
+      "text": "{ACT}{{VC}}{1/TURN}:[Choose a face down card named \"Conquering Supreme Dragon, Dragonic Vanquisher \"VOLTAGE\"\" from your G zone, and turn it face up] Until end of turn, this unit gets \"{AUTO}{{VC}}:When this unit's attack hits a vanguard, your opponent chooses one of his or her rear-guards, retires it, and you choose up to two cards from your opponent's drop zone, and bind them face up.\" and \"{CONT}{{VC}}{GB:3}:During your turn, all of the units in your front row get {POWER}3000 for each card in your opponent's bind zone.\".",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[Ｇゾーンから裏の「征天覇竜 ドラゴニック・ヴァンキッシャー“VOLTAGE”」を１枚選び、表にする]そのターン中、このユニットは『{AUTO}【{VC}】：このユニットのアタックがヴァンガードにヒットした時、相手は自分のリアガードを１枚選び、退却させ、あなたは相手のドロップゾーンから２枚まで選び、表でバインドする。』『{CONT}【{VC}】{GB:3}：あなたのターン中、相手のバインドゾーンのカード１枚につき、あなたの前列のユニットすべての{POWER}3000。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:7537#2",
+      "_note": "Super mod hidden row G-BT05/005#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:7537#3",
+      "set": {
+        "keyword": 31,
+        "steps[0].conditions_count": 0,
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "_note": "Super row 7537#3: CONT VC GB3 (keyword 31) during your turn (duration 0x80000), front row +3000 per card in the opponent's bind zone via action 918 (G test engine)",
+      "_close": "exact (918 CONT, G test engine)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT05/005"
+}

@@ -1,0 +1,67 @@
+{
+  "code": "G-CMB01/S01",
+  "id": 31951,
+  "base": "BT03/018",
+  "ability_table": "BT09",
+  "name": "Transmigratory Dragon, Holy Squire Dragon",
+  "name_jp": "転生竜 ホーリースクワイヤ・ドラゴン",
+  "reading_jp": "転生竜 ホーリースクワイヤ・ドラゴン",
+  "flavor": "",
+  "illustrator": "DESIGN: コシミズマコト ILLUST: ショースケ",
+  "art": "../../art/printed/G-CMB01_S01_en.png",
+  "art_jp": "../../art/printed/G-CMB01_S01_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 22,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:7206#1",
+      "_note": "Super mod row G-CMB01/002#1 (their card 7206), imported as is; remapped steps[0].costs[0].filter_value = 31902, steps[0].conditions[0].kind = 5, steps[0].conditions[0].zone = 0x360006",
+      "set": {
+        "steps[0].costs[0].filter_value": 31902,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x360006"
+      },
+      "text": "{ACT}{{VC}}{1/TURN}:[Choose a face down card named \"Transmigratory Dragon, Holy Squire Dragon\" from your G zone, and turn it face up] If you have a heart card with \"Alfred\" in its card name, unlock all of your locked cards, and until end of turn, this unit gets \"{CONT}{{VC}}:During your turn, all of your rear-guards get {POWER}2000.\" and \"{CONT}{{VC}}{GB:3}(This ability is active if you have three or more face up G units in total on your {VC} or G zone):During your turn, this unit gets {POWER}3000 for each of your rear-guards.\".",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[あなたのＧゾーンから裏の「転生竜 ホーリースクワイヤ・ドラゴン」を１枚選び、表にする]あなたのカード名に「アルフレッド」を含むハーツカードがあるなら、あなたの呪縛カードをすべて解呪し、そのターン中、このユニットは『{CONT}【{VC}】：あなたのターン中、あなたのリアガードすべての{POWER}2000。』『{CONT}【{VC}】{GB:3}（あなたの{VC}かＧゾーンに表のＧユニットが３枚以上で有効）：あなたのターン中、あなたのリアガード1枚につき、このユニットの{POWER}3000。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:7206#2",
+      "_note": "Super mod hidden row G-CMB01/002#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:7206#3",
+      "_note": "Super mod hidden row G-CMB01/002#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-CMB01/002"
+}

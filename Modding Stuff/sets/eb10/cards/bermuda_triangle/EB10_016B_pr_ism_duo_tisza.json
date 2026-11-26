@@ -1,0 +1,61 @@
+{
+  "code": "EB10/016B",
+  "id": 16816,
+  "base": "EB02/014",
+  "ability_table": "BT09",
+  "name": "PR♥ISM-Duo, Tisza",
+  "name_jp": "PR♥ISM-Duo ティサ",
+  "reading_jp": "PR♥ISM-Duo ティサ",
+  "flavor": "",
+  "illustrator": "みよしの",
+  "art": "../../art/printed/EB10_016B_en.png",
+  "art_jp": "../../art/printed/EB10_016B_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT08/091#0",
+      "set": {
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 101
+      },
+      "_note": "BT08/091#0 (RC: attack hits a vanguard in the battle this boosted a <<clan>>: may return this unit to hand) boosting a unit with PR♥ISM (part 101)",
+      "text": "{AUTO}{{RC}}:When an attack hits a vanguard during the battle this unit boosted ({i:38}) a unit with \"PR♥ISM\" in its card name, you may return this unit to your hand.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがカード名に「PR♥ISM」を含むユニットを{i:38}（ブースト）したバトル中、アタックがヴァンガードにヒットした時、このユニットを手札に戻してよい。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "EB10_016EN-B",
+    "base_score": 203
+  }
+}

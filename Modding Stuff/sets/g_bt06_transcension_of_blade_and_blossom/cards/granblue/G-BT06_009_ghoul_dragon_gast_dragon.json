@@ -1,0 +1,75 @@
+{
+  "code": "G-BT06/009",
+  "id": 22329,
+  "base": "BT06/013",
+  "ability_table": "BT09",
+  "name": "Ghoul Dragon, Gast Dragon",
+  "name_jp": "悪霊竜 ガストドラゴン",
+  "reading_jp": "悪霊竜 ガストドラゴン",
+  "flavor": "",
+  "illustrator": "木下勇樹",
+  "art": "../../art/printed/G-BT06_009_en.png",
+  "art_jp": "../../art/printed/G-BT06_009_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 20,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 20,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26158#0",
+      "_note": "Super mod row G-BT06/009#0 (their card 26158), imported as is",
+      "text": "{AUTO}:Hollow (When this unit is placed on {RC}, you may have it become hollowed. If you do, retire it at the end of turn)",
+      "text_jp": "{AUTO}：亡霊（{RC}に登場時、亡霊状態にしてよい。そうしたら、ターン終了時に退却）",
+      "_hand": true
+    },
+    {
+      "from": "super:26158#1",
+      "_note": "Super mod row G-BT06/009#1 (their card 26158), imported as is; remapped steps[0].costs[0].cost = 131084",
+      "set": {
+        "steps[0].costs[0].cost": 131084
+      },
+      "text": "{AUTO}{{RC}}{GB:1}:[Put two cards from the top of your deck into the drop zone] When this unit attacks a vanguard, you may pay the cost. If you do, this unit gets {POWER}3000 until end of that battle. Then, if this unit is hollowed, this unit gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[山札の上から２枚をドロップゾーンに置く]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}3000。さらに、このユニットが亡霊状態なら、そのバトル中、このユニットの{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "super:26158#2",
+      "_note": "Super mod row G-BT06/009#2 (their card 26158), imported as is",
+      "text": "{ACT}Drop zone:[{CB:1} & Choose one of your grade 2 or greater rear-guards, and retire it] Call this card to {RC}.",
+      "text_jp": "{ACT}【ドロップゾーン】：[{CB:1}，あなたのグレード２以上のリアガードを１枚選び、退却させる]このカードを{RC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:26158#3",
+      "_note": "Super mod hidden row G-BT06/009#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Ghost"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GBT06_009EN",
+    "base_score": 203
+  }
+}

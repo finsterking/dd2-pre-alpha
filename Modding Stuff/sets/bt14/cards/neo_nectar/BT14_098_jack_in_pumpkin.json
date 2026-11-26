@@ -1,0 +1,58 @@
+{
+  "code": "BT14/098",
+  "id": 17398,
+  "base": "BT08/062",
+  "ability_table": "BT09",
+  "name": "Jack in Pumpkin",
+  "name_jp": "ジャッキーン・パンプキン",
+  "reading_jp": "ジャッキーン・パンプキン",
+  "flavor": "",
+  "illustrator": "樹人",
+  "art": "../../art/printed/BT14_098_en.png",
+  "art_jp": "../../art/printed/BT14_098_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 51,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0005#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 25,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 16,
+        "steps[0].costs[0].filter_value": 25,
+        "steps[0].effects[0].amount": 4000
+      },
+      "_note": "PR/0005#0 with clan 25, [CB1] filtered to the clan, +4000 (as BT13/063)",
+      "text": "{AUTO}{{VC}/{RC}}:[{CB:1}-<<Neo Nectar>>] When this unit attacks, if you have a <<Neo Nectar>> vanguard, you may pay the cost. If you do, this unit gets {POWER}4000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[{CB:1}-《ネオネクタール》]このユニットがアタックした時、あなたの《ネオネクタール》のヴァンガードがいるなら、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dryad"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT14_098EN",
+    "base_score": 208
+  }
+}

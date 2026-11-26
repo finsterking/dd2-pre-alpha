@@ -1,0 +1,84 @@
+{
+  "code": "G-CHB02/028",
+  "id": 24278,
+  "base": "EB05/032",
+  "ability_table": "BT09",
+  "name": "Bell-ringing Miko, Ouka",
+  "name_jp": "振鈴の斎女 オウカ",
+  "reading_jp": "振鈴の斎女 オウカ",
+  "flavor": "",
+  "illustrator": "喜久屋めがね",
+  "art": "../../art/printed/G-CHB02_028_en.png",
+  "art_jp": "../../art/printed/G-CHB02_028_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15399#0",
+      "set": {
+        "steps[1].conditions[0].filter": 8,
+        "steps[1].conditions[0].filter_value": 61,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "_note": "Super row 15399#0: GB1 Oracle, [retire this unit], a vanguard with oracle (filter 8 = 61): a rear-guard gets row #1 until end of turn",
+      "_close": "exact",
+      "text": "{ACT}{{RC}}{GB:1} Oracle (Active when you have five or more cards in your hand):[Retire this unit] If you have a vanguard with the oracle ability, choose one of your rear-guards, and until end of turn, it gets \"{AUTO}{{RC}}:When this unit attacks, until end of that battle, your opponent cannot call grade 0 cards from hand to {GC}.\".",
+      "text_jp": "{ACT}【{RC}】{GB:1}神託（あなたの手札が５枚以上で有効）：[このユニットを退却させる]あなたの神託能力を持つヴァンガードがいるなら、あなたのリアガードを１枚選び、そのターン中、『{AUTO}【{RC}】：このユニットがアタックした時、そのバトル中、相手はグレード０のカードを自分の手札から{GC}にコールできない。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:15399#1",
+      "set": {
+        "steps[0].effects[0].action": 281,
+        "steps[0].effects[0].amount": 0
+      },
+      "_note": "row 1: when this unit attacks, retail action 281 amount 0 on the opponent until end of that battle",
+      "_close": "exact (as G-BT07/040)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 61
+      },
+      "_close": "exact",
+      "_note": "Oracle marker row: keyword 61 (filter 8 = 61 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "R",
+    "img": "GCHB02_028EN",
+    "base_score": 227
+  }
+}

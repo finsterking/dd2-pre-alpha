@@ -1,0 +1,81 @@
+{
+  "code": "G-CB01/006",
+  "id": 31686,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Sincere Girl, Liddy",
+  "name_jp": "ひたむき少女 リディ",
+  "reading_jp": "ひたむき少女 リディ",
+  "flavor": "",
+  "illustrator": "春夏冬ゆう",
+  "art": "../../art/printed/G-CB01_006_en.png",
+  "art_jp": "../../art/printed/G-CB01_006_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:5723#0",
+      "_note": "Super mod row G-CB01/006#0 (their card 5723), imported as is; remapped steps = 1; granted row 4 -> ours 3; granted row 4 -> ours 3",
+      "clear": [
+        "steps[1].effects[0]",
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "steps": 1,
+        "steps[0].effects[0].amount": 3,
+        "steps[0].effects[1].amount": 3
+      },
+      "text": "{AUTO}{{VC}/{RC}}:Harmony (When your other unit is placed in the same column as this unit, both units become in harmony until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：♪♪（他のあなたのユニットが同じ縦列に登場した時、そのターン中、双方を♪♪状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:5723#1",
+      "_note": "Super mod row G-CB01/006#1 (their card 5723), imported as is",
+      "text": "{CONT}{{VC}}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):During your turn, this unit gets {POWER}5000 for each of your units in harmony.",
+      "text_jp": "{CONT}【{VC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）：あなたのターン中、あなたの♪♪状態のユニット１枚につき、このユニットの{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "super:5723#2",
+      "_note": "Super mod row G-CB01/006#2 (their card 5723), imported as is",
+      "text": "{AUTO}:[{CB:1} & {SB:1}] When this unit is placed on {VC}, you may pay the cost. If you do, look at five cards from the top of your deck, search for up to one card with the harmony ability from among them, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}：[{CB:1}，{SB:1}]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、あなたの山札の上から５枚見て、♪♪能力を持つカードを１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "super:5723#4",
+      "_note": "Super mod hidden row G-CB01/006#4 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GCB01_006EN",
+    "base_score": 183
+  }
+}

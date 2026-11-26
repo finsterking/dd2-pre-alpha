@@ -1,0 +1,134 @@
+{
+  "code": "TD12/001",
+  "id": 14601,
+  "base": "BT08/001",
+  "ability_table": "BT09",
+  "name": "Super Dimensional Robo, Daikaiser",
+  "name_jp": "超次元ロボ ダイカイザー",
+  "reading_jp": "超次元ロボ ダイカイザー",
+  "flavor": "",
+  "illustrator": "大張正己(STUDIO G-1NEO)",
+  "art": "../../art/printed/TD12_001_en.png",
+  "art_jp": "../../art/printed/TD12_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "BigSlash"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB01/034#2",
+      "steps": {
+        "1": "EB01/034#2:0"
+      },
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].effects[2]": "BT08/039#1:steps[0].effects[1]",
+        "steps[1].effects[0]": "DZ-BT08/053#0:steps[0].effects[1]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": "0x10000",
+        "triggers[0].filter_value": 14,
+        "steps[0].costs_count": 1,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].effects_count": 3,
+        "steps[0].effects[0].amount": 10000,
+        "steps[0].effects[2].amount": 3,
+        "steps": 2,
+        "steps[1].effects_count": 1,
+        "steps[1].effects[0].amount": 4,
+        "steps[1].selects_count": 0
+      },
+      "text": "{AUTO}{LB:4}(This ability is active if you have four or more damage):[{CB:1}] When a <<Dimension Police>> rides this unit, you may pay the cost. If you do, choose your vanguard, and until end of turn, that unit gets {POWER}10000/{CRIT}1, and \"{AUTO}{{VC}}:When this unit's drive check reveals a grade 3 <<Dimension Police>>, choose one of your opponent's guardians, retire it, and that unit's effects with \"cannot be hit\" is nullified.\".",
+      "text_jp": "{AUTO}{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:1}]《ディメンジョンポリス》がこのユニットにライドした時、コストを払ってよい。払ったら、あなたのヴァンガードを１枚選び、そのターン中、{POWER}10000/{CRIT}１し、『{AUTO}【{VC}】：このユニットのドライブチェックでグレード３の《ディメンジョンポリス》が出た時、相手のガーディアンを１枚選び、退却させ、そのユニットの『ヒットされない』を含む効果をすべて無効にする。』を与える。",
+      "_note": "hand: EB01/034#2 (event 5 rode upon, no circle = works from the soul, trigger filter 16 = 14 Dimension Police) + LB4 header (keyword 26, active 1/4) + cost CB1 (BT02/057#0 entry) + flag 0x10000; step 0: choose your vanguard (0x20001), +10000 / crit +1 / grant hidden row #3 (BT08/039#1 action 88, until end of turn); step 1 (only runs if the cost was paid, as real BT05/012#0, EB03/014#1): grant hidden row #4 to your vanguard with the real DZ-BT08/053#0 entry (target 0x20001 = your vanguard, action 88, until end of turn), so the vanguard is not chosen a second time (recheck 2026-11-03; was a second 'choose your vanguard' select)"
+    },
+    {
+      "from": "BT02/009#1",
+      "set": {
+        "triggers[0].filter_value": 14,
+        "steps[0].effects[0].amount": 2000
+      },
+      "text": "{AUTO}{{VC}}:When this unit is boosted ({i:38}) by a <<Dimension Police>>, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットが《ディメンジョンポリス》に{i:38}（ブースト）された時、そのバトル中、このユニットの{POWER}2000。",
+      "_todo": true,
+      "_auto": "same shape as BT02/009#1: <<Spike Brothers>>-><<Dimension Police>> at triggers[0].filter_value; 3000->2000 at steps[0].effects[0].amount"
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    },
+    {
+      "from": "PR/0003#0",
+      "steps": {
+        "0": "D-BT03/009#0:1"
+      },
+      "entries": {
+        "steps[0].effects[0]": "D-BT03/009#0:steps[1].effects[0]"
+      },
+      "set": {
+        "kind": 0,
+        "triggers[0].filter_value": 14,
+        "steps[0].conditions_count": 0,
+        "steps[0].selects[0].zone": "0x5f000e",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].effects_count": 1
+      },
+      "text": "",
+      "text_jp": "",
+      "_note": "hidden kind-0 row #3 granted by #0: PR/0003#0 trigger ({VC}, event 0x5010d drive check reveals grade = 3, trigger filter 16 = 14) + D-BT03/009#0 step 1 retire entry; select = your opponent's guardian (zone 0x5f000e, number 0x10001, mandatory 'choose one', as DZ-BT09/008 #2 and DZ-BT11/105; recheck 2026-11-03: chooser 256 = 'up to one' removed)",
+      "_hidden": true
+    },
+    {
+      "from": "D-SS02/021#0",
+      "set": {
+        "kind": 0,
+        "circle": 1,
+        "triggers[0].join": 1,
+        "triggers[0].event": "0x0102014d",
+        "triggers[1].join": 0,
+        "triggers[1].event": 0,
+        "steps[0].effects[0].action": 440,
+        "triggers[1].scope": 0,
+        "triggers[1].card": 0,
+        "triggers[1].index": 0
+      },
+      "_note": "hidden row #4 granted to the vanguard: the guardian this unit retired, its cannot be hit is nullified",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "TD12_001EN",
+    "base_score": 208
+  }
+}

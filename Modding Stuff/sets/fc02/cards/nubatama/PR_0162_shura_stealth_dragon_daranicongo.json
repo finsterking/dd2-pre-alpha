@@ -1,0 +1,106 @@
+{
+  "code": "PR/0162",
+  "id": 32078,
+  "base": "BT01/068",
+  "ability_table": "BT09",
+  "name": "Shura Stealth Dragon, Daranicongo",
+  "name_jp": "修羅忍竜 ダラニコンゴウ",
+  "reading_jp": "修羅忍竜 ダラニコンゴウ",
+  "flavor": "",
+  "illustrator": "Hirokorin",
+  "art": "../../art/printed/PR_0162_en.png",
+  "art_jp": "../../art/printed/PR_0162_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 2,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/018#1",
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].effects[1]": "BT01/004#1:steps[0].effects[1]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].conditions[0].kind": 1093,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].amount": 2000,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].action": 88,
+        "steps[0].effects[1].amount": 1,
+        "steps[0].effects[1].duration": 2
+      },
+      "_note": "Legion Campaign promo (EN): BT04/018#1 on RC (attacks a vanguard), your vanguard is Legion (1013): +2000 EOB and hidden row #1 granted to this unit until end of that battle (action 88, duration 2)",
+      "text": "{AUTO}{{RC}}:When this unit attacks a vanguard, and your vanguard is Legion, until end of that battle, this unit gets {POWER}2000 and \"{AUTO}{{RC}}:[{SB:1}] When this unit's attack hits a vanguard, you may pay the cost. If you do, choose up to two cards from your opponent's bind zone, and put them into his or her drop zone.\".",
+      "text_jp": "{AUTO}{{RC}}:When this unit attacks a vanguard, and your vanguard is [Legion], until end of that battle, this unit gets {POWER}2000 and \"{AUTO}{{RC}}:[{SB:1}] When this unit's attack hits a vanguard, you may pay the cost. If you do, choose up to two cards from your opponent's bind zone, and put them into his or her drop zone.\".",
+      "_hand": true
+    },
+    {
+      "from": "BT04/013#0",
+      "entries": {
+        "steps[0].costs[0]": "PR/0005#0:steps[0].costs[0]",
+        "steps[0].selects[0]": "BT04/013#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "D-LBT01/016#0:steps[0].effects[0]"
+      },
+      "set": {
+        "kind": 0,
+        "flags": "0x10000",
+        "circle_count": 1,
+        "circle": 2,
+        "triggers[0].join": 1,
+        "triggers[0].event": 14,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].costs[0].cost": "0x10002",
+        "steps[0].selects[0].zone": "0x9000e",
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].selects[0].number": "0x20001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 20,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0
+      },
+      "_note": "hidden row #1 (granted by #0 until end of that battle): RC, this unit's attack hits a vanguard (event 14), [SB1] (may pay): up to two cards of your opponent's bind zone (0x9000e) into their drop zone (action 20)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0162",
+    "base_score": 183
+  },
+  "_jp_pr": null
+}

@@ -1,0 +1,716 @@
+{
+ "deck": "170",
+ "games": 100,
+ "wins": 68,
+ "rounds": [
+  {
+   "round": 1,
+   "games": 10,
+   "wins": 5,
+   "tested": [
+    "patch guard_enough5",
+    "act_yes BT12/023 1",
+    "patch no_reride3",
+    "patch boost_vanguard"
+   ],
+   "kept": [],
+   "at": "2026-11-11 09:58"
+  },
+  {
+   "round": 2,
+   "games": 10,
+   "wins": 7,
+   "tested": [
+    "patch guard_enough5",
+    "patch boost_vanguard",
+    "act_no BT12/023 1"
+   ],
+   "kept": [
+    "patch guard_enough5"
+   ],
+   "at": "2026-11-11 09:59"
+  },
+  {
+   "round": 3,
+   "games": 10,
+   "wins": 9,
+   "tested": [
+    "patch no_reride3",
+    "yes BT12/001 1"
+   ],
+   "kept": [],
+   "at": "2026-11-11 10:00"
+  },
+  {
+   "round": 4,
+   "games": 10,
+   "wins": 5,
+   "tested": [
+    "patch boost_vanguard",
+    "no BT12/001 0"
+   ],
+   "kept": [],
+   "at": "2026-11-13 09:11"
+  },
+  {
+   "round": 5,
+   "games": 10,
+   "wins": 8,
+   "tested": [
+    "yes BT12/001 1"
+   ],
+   "kept": [],
+   "at": "2026-11-13 09:11"
+  },
+  {
+   "round": 6,
+   "games": 10,
+   "wins": 5,
+   "tested": [],
+   "kept": [],
+   "at": "2026-11-13 09:12"
+  },
+  {
+   "round": 7,
+   "games": 10,
+   "wins": 7,
+   "tested": [
+    "patch no_reride3"
+   ],
+   "kept": [],
+   "at": "2026-11-13 09:13"
+  },
+  {
+   "round": 8,
+   "games": 10,
+   "wins": 9,
+   "tested": [
+    "no BT12/011 1"
+   ],
+   "kept": [],
+   "at": "2026-11-18 17:23"
+  },
+  {
+   "round": 9,
+   "games": 10,
+   "wins": 5,
+   "tested": [
+    "patch call_front"
+   ],
+   "kept": [],
+   "at": "2026-11-18 17:24"
+  },
+  {
+   "round": 10,
+   "games": 10,
+   "wins": 8,
+   "tested": [
+    "no BT12/011 1"
+   ],
+   "kept": [],
+   "at": "2026-11-18 17:25"
+  }
+ ],
+ "mistakes": {
+  "coach main: chose call to back, better act (BT12/023 #1 Frontline Revenger, Claudas)": {
+   "times": 5,
+   "games": 5,
+   "gap": 25.49,
+   "cand": [
+    "act_yes",
+    "BT12/023",
+    1
+   ],
+   "last": 97
+  },
+  "coach ride: chose no ride, better ride": {
+   "times": 38,
+   "games": 30,
+   "gap": 1043.02,
+   "cand": null,
+   "last": 97
+  },
+  "coach main: chose call to front, better end main phase": {
+   "times": 8,
+   "games": 8,
+   "gap": 99.59,
+   "cand": null,
+   "last": 83
+  },
+  "coach ab_select: chose pick, better pick (TD10/001 #0 Illusionary Revenger, Mordred Phantom)": {
+   "times": 7,
+   "games": 7,
+   "gap": 113.38,
+   "cand": null,
+   "last": 78
+  },
+  "coach ab_circle: chose circle, better circle (BT12/010 #0 Dark Cloak Revenger, Tartu)": {
+   "times": 1,
+   "games": 1,
+   "gap": 7.65,
+   "cand": null,
+   "last": 2
+  },
+  "coach main: chose end main phase, better call to back": {
+   "times": 25,
+   "games": 19,
+   "gap": 542.84,
+   "cand": [
+    "patch",
+    "boost_vanguard"
+   ],
+   "last": 82
+  },
+  "coach attack: chose VG attacks VG unboosted, better RG attacks VG boosted": {
+   "times": 4,
+   "games": 3,
+   "gap": 94.64,
+   "cand": null,
+   "last": 96
+  },
+  "coach main: chose act, better call to back (BT12/023 #1 Frontline Revenger, Claudas)": {
+   "times": 3,
+   "games": 3,
+   "gap": 11.45,
+   "cand": [
+    "act_no",
+    "BT12/023",
+    1
+   ],
+   "last": 67
+  },
+  "coach ride: chose ride, better no ride": {
+   "times": 13,
+   "games": 13,
+   "gap": 112.88,
+   "cand": [
+    "patch",
+    "no_reride3"
+   ],
+   "last": 96
+  },
+  "coach main: chose call to back, better call to front": {
+   "times": 2,
+   "games": 2,
+   "gap": 11.37,
+   "cand": null,
+   "last": 54
+  },
+  "coach guard: chose guard, better no (more) guard": {
+   "times": 29,
+   "games": 21,
+   "gap": 580.67,
+   "cand": null,
+   "last": 95
+  },
+  "coach ab_use: chose yes, better no (BT12/011 #1 Dark Revenger, Mac Lir)": {
+   "times": 4,
+   "games": 4,
+   "gap": 138.68,
+   "cand": [
+    "no",
+    "BT12/011",
+    1
+   ],
+   "last": 95
+  },
+  "coach guard: chose intercept, better no (more) guard": {
+   "times": 5,
+   "games": 5,
+   "gap": 159.68,
+   "cand": null,
+   "last": 64
+  },
+  "coach ride: chose ride, better ride": {
+   "times": 9,
+   "games": 9,
+   "gap": 65.02,
+   "cand": null,
+   "last": 94
+  },
+  "coach main: chose call to front, better call to front": {
+   "times": 13,
+   "games": 12,
+   "gap": 321.89,
+   "cand": null,
+   "last": 71
+  },
+  "coach ab_cost: chose cost, better cost (BT12/001 #0 Revenger, Raging Form Dragon)": {
+   "times": 16,
+   "games": 15,
+   "gap": 411.0,
+   "cand": null,
+   "last": 70
+  },
+  "coach ab_use: chose no, better yes (BT12/001 #1 Revenger, Raging Form Dragon)": {
+   "times": 10,
+   "games": 7,
+   "gap": 190.58,
+   "cand": [
+    "yes",
+    "BT12/001",
+    1
+   ],
+   "last": 69
+  },
+  "coach main: chose end main phase, better call to front": {
+   "times": 23,
+   "games": 21,
+   "gap": 453.25,
+   "cand": [
+    "patch",
+    "call_front"
+   ],
+   "last": 94
+  },
+  "coach attack: chose VG attacks VG boosted, better RG attacks VG boosted": {
+   "times": 9,
+   "games": 9,
+   "gap": 179.63,
+   "cand": null,
+   "last": 86
+  },
+  "coach trigger: chose power to a standing unit, better power to a standing unit": {
+   "times": 4,
+   "games": 4,
+   "gap": 78.66,
+   "cand": null,
+   "last": 81
+  },
+  "coach main: chose swap, better call to back": {
+   "times": 3,
+   "games": 2,
+   "gap": 148.98,
+   "cand": null,
+   "last": 28
+  },
+  "coach guard: chose guard, better guard": {
+   "times": 5,
+   "games": 5,
+   "gap": 74.77,
+   "cand": null,
+   "last": 88
+  },
+  "coach ab_circle: chose circle, better circle (BT12/023 #1 Frontline Revenger, Claudas)": {
+   "times": 3,
+   "games": 3,
+   "gap": 24.89,
+   "cand": null,
+   "last": 23
+  },
+  "coach main: chose end main phase, better act (BT12/023 #1 Frontline Revenger, Claudas)": {
+   "times": 5,
+   "games": 5,
+   "gap": 26.33,
+   "cand": [
+    "act_yes",
+    "BT12/023",
+    1
+   ],
+   "last": 94
+  },
+  "coach main: chose call to back, better end main phase": {
+   "times": 7,
+   "games": 6,
+   "gap": 37.22,
+   "cand": null,
+   "last": 84
+  },
+  "coach guard: chose no (more) guard, better intercept": {
+   "times": 2,
+   "games": 2,
+   "gap": 15.88,
+   "cand": null,
+   "last": 85
+  },
+  "coach attack: chose RG attacks VG unboosted, better RG attacks VG boosted": {
+   "times": 2,
+   "games": 2,
+   "gap": 38.99,
+   "cand": null,
+   "last": 49
+  },
+  "coach ab_use: chose yes, better no (TD10/001 #0 Illusionary Revenger, Mordred Phantom)": {
+   "times": 1,
+   "games": 1,
+   "gap": 5.89,
+   "cand": [
+    "no",
+    "TD10/001",
+    0
+   ],
+   "last": 19
+  },
+  "coach ab_circle: chose circle, better circle (TD10/001 #0 Illusionary Revenger, Mordred Phantom)": {
+   "times": 5,
+   "games": 5,
+   "gap": 82.14,
+   "cand": null,
+   "last": 66
+  },
+  "coach main: chose call to front, better call to back": {
+   "times": 9,
+   "games": 8,
+   "gap": 118.64,
+   "cand": null,
+   "last": 93
+  },
+  "coach attack: chose end battle, better RG attacks VG unboosted": {
+   "times": 1,
+   "games": 1,
+   "gap": 1.17,
+   "cand": null,
+   "last": 20
+  },
+  "coach attack: chose VG attacks VG unboosted, better RG attacks VG unboosted": {
+   "times": 3,
+   "games": 3,
+   "gap": 62.78,
+   "cand": null,
+   "last": 89
+  },
+  "coach trigger: chose power to a standing unit, better power to the attacker": {
+   "times": 10,
+   "games": 10,
+   "gap": 290.71,
+   "cand": null,
+   "last": 82
+  },
+  "coach ab_use: chose yes, better no (BT12/001 #0 Revenger, Raging Form Dragon)": {
+   "times": 3,
+   "games": 3,
+   "gap": 134.0,
+   "cand": [
+    "no",
+    "BT12/001",
+    0
+   ],
+   "last": 70
+  },
+  "coach attack: chose RG attacks VG unboosted, better VG attacks VG boosted": {
+   "times": 5,
+   "games": 4,
+   "gap": 48.33,
+   "cand": null,
+   "last": 87
+  },
+  "coach ab_select: chose pick, better stop (BT12/023 #1 Frontline Revenger, Claudas)": {
+   "times": 2,
+   "games": 2,
+   "gap": 29.27,
+   "cand": null,
+   "last": 99
+  },
+  "coach attack: chose RG attacks VG unboosted, better VG attacks VG unboosted": {
+   "times": 1,
+   "games": 1,
+   "gap": 7.15,
+   "cand": null,
+   "last": 33
+  },
+  "coach guard: chose no (more) guard, better guard": {
+   "times": 3,
+   "games": 3,
+   "gap": 12.07,
+   "cand": null,
+   "last": 62
+  },
+  "coach attack: chose RG attacks VG boosted, better VG attacks VG boosted": {
+   "times": 2,
+   "games": 2,
+   "gap": 15.84,
+   "cand": null,
+   "last": 75
+  },
+  "coach main: chose call to back, better call to back": {
+   "times": 9,
+   "games": 9,
+   "gap": 215.51,
+   "cand": null,
+   "last": 94
+  },
+  "coach guard: chose guard, better intercept": {
+   "times": 1,
+   "games": 1,
+   "gap": 1.48,
+   "cand": null,
+   "last": 36
+  },
+  "coach main: chose swap, better end main phase": {
+   "times": 1,
+   "games": 1,
+   "gap": 15.43,
+   "cand": null,
+   "last": 36
+  },
+  "coach guard: chose intercept, better guard": {
+   "times": 1,
+   "games": 1,
+   "gap": 8.52,
+   "cand": null,
+   "last": 41
+  },
+  "coach main: chose call to front, better act (BT12/023 #1 Frontline Revenger, Claudas)": {
+   "times": 4,
+   "games": 4,
+   "gap": 4.93,
+   "cand": [
+    "act_yes",
+    "BT12/023",
+    1
+   ],
+   "last": 81
+  },
+  "coach main: chose swap, better call to front": {
+   "times": 1,
+   "games": 1,
+   "gap": 50.37,
+   "cand": null,
+   "last": 67
+  },
+  "coach attack: chose RG attacks VG boosted, better VG attacks RG unboosted": {
+   "times": 1,
+   "games": 1,
+   "gap": 7.33,
+   "cand": null,
+   "last": 67
+  },
+  "coach attack: chose VG attacks VG unboosted, better RG attacks RG unboosted": {
+   "times": 1,
+   "games": 1,
+   "gap": 16.55,
+   "cand": null,
+   "last": 67
+  },
+  "coach attack: chose RG attacks RG unboosted, better RG attacks VG unboosted": {
+   "times": 1,
+   "games": 1,
+   "gap": 95.59,
+   "cand": null,
+   "last": 67
+  },
+  "coach attack: chose VG attacks VG boosted, better RG attacks VG unboosted": {
+   "times": 2,
+   "games": 2,
+   "gap": 15.62,
+   "cand": null,
+   "last": 77
+  },
+  "coach ab_cost: chose cost, better cost (BT12/011 #1 Dark Revenger, Mac Lir)": {
+   "times": 1,
+   "games": 1,
+   "gap": 40.42,
+   "cand": null,
+   "last": 84
+  },
+  "coach ab_use: chose no, better yes (BT12/010 #0 Dark Cloak Revenger, Tartu)": {
+   "times": 1,
+   "games": 1,
+   "gap": 8.67,
+   "cand": [
+    "yes",
+    "BT12/010",
+    0
+   ],
+   "last": 85
+  },
+  "coach main: chose act, better end main phase (BT12/023 #1 Frontline Revenger, Claudas)": {
+   "times": 2,
+   "games": 2,
+   "gap": 31.36,
+   "cand": [
+    "act_no",
+    "BT12/023",
+    1
+   ],
+   "last": 92
+  },
+  "coach g_assist: chose g_assist, better g_assist": {
+   "times": 1,
+   "games": 1,
+   "gap": 1.31,
+   "cand": null,
+   "last": 88
+  },
+  "coach main: chose act, better call to front (BT12/023 #1 Frontline Revenger, Claudas)": {
+   "times": 1,
+   "games": 1,
+   "gap": 1.27,
+   "cand": [
+    "act_no",
+    "BT12/023",
+    1
+   ],
+   "last": 98
+  }
+ },
+ "tested": {
+  "patch guard_enough5": {
+   "seen": 6,
+   "n": 200,
+   "base": 138,
+   "with": 147,
+   "up": 11,
+   "down": 2,
+   "z": 2.5,
+   "at_game": 20,
+   "tries": 2,
+   "seeds": [
+    131,
+    137
+   ],
+   "confirm": [
+    150,
+    158,
+    200
+   ],
+   "z2": 2.31,
+   "kept": true
+  },
+  "act_yes BT12/023 1": {
+   "seen": 3,
+   "n": 200,
+   "base": 132,
+   "with": 110,
+   "up": 14,
+   "down": 36,
+   "z": -3.11,
+   "at_game": 10,
+   "tries": 1,
+   "seeds": [
+    31,
+    37
+   ],
+   "kept": false
+  },
+  "patch no_reride3": {
+   "seen": 10,
+   "n": 200,
+   "base": 161,
+   "with": 144,
+   "up": 6,
+   "down": 23,
+   "z": -3.16,
+   "at_game": 70,
+   "tries": 3,
+   "seeds": [
+    231,
+    237
+   ],
+   "kept": false
+  },
+  "patch boost_vanguard": {
+   "seen": 10,
+   "n": 200,
+   "base": 161,
+   "with": 168,
+   "up": 13,
+   "down": 6,
+   "z": 1.61,
+   "at_game": 40,
+   "tries": 3,
+   "seeds": [
+    231,
+    237
+   ],
+   "kept": false
+  },
+  "act_no BT12/023 1": {
+   "seen": 2,
+   "n": 200,
+   "base": 136,
+   "with": 132,
+   "up": 12,
+   "down": 16,
+   "z": -0.76,
+   "at_game": 20,
+   "tries": 1,
+   "seeds": [
+    31,
+    37
+   ],
+   "kept": false
+  },
+  "yes BT12/001 1": {
+   "seen": 4,
+   "n": 200,
+   "base": 158,
+   "with": 158,
+   "up": 3,
+   "down": 3,
+   "z": 0.0,
+   "at_game": 50,
+   "tries": 2,
+   "seeds": [
+    131,
+    137
+   ],
+   "kept": false
+  },
+  "no BT12/001 0": {
+   "seen": 2,
+   "n": 200,
+   "base": 155,
+   "with": 150,
+   "up": 4,
+   "down": 9,
+   "z": -1.39,
+   "at_game": 40,
+   "tries": 1,
+   "seeds": [
+    31,
+    37
+   ],
+   "kept": false
+  },
+  "no BT12/011 1": {
+   "seen": 4,
+   "n": 200,
+   "base": 172,
+   "with": 162,
+   "up": 1,
+   "down": 11,
+   "z": -2.89,
+   "at_game": 100,
+   "tries": 2,
+   "seeds": [
+    131,
+    137
+   ],
+   "kept": false
+  },
+  "patch call_front": {
+   "seen": 20,
+   "n": 200,
+   "base": 154,
+   "with": 154,
+   "up": 0,
+   "down": 0,
+   "z": 0.0,
+   "at_game": 90,
+   "tries": 1,
+   "seeds": [
+    31,
+    37
+   ],
+   "kept": false
+  }
+ },
+ "kept": {
+  "rules": [],
+  "picks": [],
+  "patches": []
+ },
+ "learned": [
+  [
+   "patch",
+   "guard_enough5"
+  ]
+ ],
+ "file_sig": "override:9ad6fa6bdca6",
+ "name": "170 Illusionary Revenger, Mordred Phantom (vintage)",
+ "ai": 6170,
+ "reg": "vintage",
+ "p2": "greedy",
+ "vs": "170"
+}

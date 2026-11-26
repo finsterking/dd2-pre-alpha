@@ -1,0 +1,75 @@
+{
+  "code": "G-BT06/014",
+  "id": 22334,
+  "base": "BT02/019",
+  "ability_table": "BT09",
+  "name": "Extreme Battler, Headstrong-battle",
+  "name_jp": "メチャバトラー ガチバトール",
+  "reading_jp": "メチャバトラー ガチバトール",
+  "flavor": "",
+  "illustrator": "たにめそ",
+  "art": "../../art/printed/G-BT06_014_en.png",
+  "art_jp": "../../art/printed/G-BT06_014_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26162#0",
+      "_note": "Super mod row G-BT06/014#0 (their card 26162), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:26162#1",
+      "_note": "Super mod row G-BT06/014#1 (their card 26162), imported as is",
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose up to one of your vanguards that is being attacked, and that unit cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}：[手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされているヴァンガードを１枚まで選び、そのバトル中、そのユニットは、ヒットされない。",
+      "_hand": true
+    },
+    {
+      "from": "super:26162#2",
+      "_note": "Super mod row G-BT06/014#2 (their card 26162), imported as is; remapped steps[0].conditions[0].filter_value = 22334",
+      "set": {
+        "steps[0].conditions[0].filter_value": 22334
+      },
+      "text": "{AUTO}{GB:1}:When this unit is placed on {GC}, if there is a card named \"Extreme Battler, Gachibatall\" in your drop zone, choose up to one of your rear-guards, and until end of turn, it gets \"{AUTO}{{RC}}:[{CB:1}] At the beginning of the guard step of the battle that your vanguard was attacked, you may pay the cost. If you do, move this unit to your {GC} as {REST}, and this unit gets Shield+10000 until end of that battle.",
+      "text_jp": "{AUTO}{GB:1}：このユニットが{GC}に登場した時、ドロップゾーンに「メチャバトラー ガチバトール」があるなら、あなたのリアガードを１枚まで選び、そのターン中、『{AUTO}【{RC}】：[{CB:1}]あなたのヴァンガードがアタックされたバトルのガードステップ開始時、コストを払ってよい。払ったら、このユニットを{GC}に{REST}で移動し、そのバトル中、このユニットの{SHIELD}10000。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:26162#3",
+      "_note": "Super mod hidden row G-BT06/014#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT06_014EN",
+    "base_score": 203
+  }
+}

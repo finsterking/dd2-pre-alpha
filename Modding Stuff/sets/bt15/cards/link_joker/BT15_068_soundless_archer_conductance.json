@@ -1,0 +1,53 @@
+{
+  "code": "BT15/068",
+  "id": 17668,
+  "base": "BT09/031",
+  "ability_table": "BT09",
+  "name": "Soundless Archer, Conductance",
+  "name_jp": "無音の射手 コンダクタンス",
+  "reading_jp": "無音の射手 コンダクタンス",
+  "flavor": "I told you didn't I? You will only get Jokers.",
+  "illustrator": "山﨑奈苗",
+  "art": "../../art/printed/BT15_068_en.png",
+  "art_jp": "../../art/printed/BT15_068_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 28,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/009#0",
+      "set": {
+        "triggers[0].filter_value": 15
+      },
+      "text": "{AUTO}{{VC}}:When this unit's drive check reveals a <<Link Joker>>, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットのドライブチェックで《リンクジョーカー》がでた時、そのバトル中、このユニットの{POWER}2000。",
+      "_todo": true,
+      "_auto": "same shape as BT04/009#0: <<Shadow Paladin>>-><<Link Joker>> at triggers[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyberoid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT15_068EN",
+    "base_score": 139
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "code": "G-CB01/022",
+  "id": 31702,
+  "base": "EB02/014",
+  "ability_table": "BT09",
+  "name": "First Lesson, Akari",
+  "name_jp": "はじめての楽譜 アカリ",
+  "reading_jp": "はじめての楽譜 アカリ",
+  "flavor": "",
+  "illustrator": "はま",
+  "art": "../../art/printed/G-CB01_022_en.png",
+  "art_jp": "../../art/printed/G-CB01_022_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:5742#0",
+      "_note": "Super mod row G-CB01/022#0 (their card 5742), imported as is",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_hand": true
+    },
+    {
+      "from": "super:5742#1",
+      "_note": "Super mod row G-CB01/022#1 (their card 5742), imported as is; remapped steps = 1; granted row 4 -> ours 3; granted row 4 -> ours 3",
+      "clear": [
+        "steps[1].effects[0]",
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "steps": 1,
+        "steps[0].effects[0].amount": 3,
+        "steps[0].effects[1].amount": 3
+      },
+      "text": "{AUTO}{{VC}/{RC}}:Harmony (When your other unit is placed in the same column as this unit, both units become in harmony until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：♪♪（他のあなたのユニットが同じ縦列に登場した時、そのターン中、双方を♪♪状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:5742#2",
+      "_note": "Super mod row G-CB01/022#2 (their card 5742), imported as is; granted row 5 -> ours 4",
+      "set": {
+        "steps[0].effects[0].amount": 4
+      },
+      "text": "{CONT}{{RC}}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):If this unit is in harmony, this unit gets \"{ACT}{{RC}}:[Put this unit into your soul] Choose one of your other rear-guards, return it to your hand, and draw a card.\".",
+      "text_jp": "{CONT}【{RC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）：このユニットが♪♪状態なら、このユニットは『{ACT}【{RC}】：[このユニットをソウルに置く]他のあなたのリアガードを１枚選び、手札に戻し、１枚引く。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:5742#4",
+      "_note": "Super mod hidden row G-CB01/022#4 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:5742#5",
+      "_note": "Super mod hidden row G-CB01/022#5 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCB01_022EN",
+    "base_score": 203
+  }
+}

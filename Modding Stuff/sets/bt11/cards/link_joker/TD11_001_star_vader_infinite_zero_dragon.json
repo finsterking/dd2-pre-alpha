@@ -1,0 +1,85 @@
+{
+  "code": "TD11/001",
+  "id": 13601,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Star-vader, Infinite Zero Dragon",
+  "name_jp": "星輝兵 インフィニットゼロ・ドラゴン",
+  "reading_jp": "星輝兵 インフィニットゼロ・ドラゴン",
+  "flavor": "",
+  "illustrator": "前河悠一",
+  "art": "../../art/printed/TD11_001_en.png",
+  "art_jp": "../../art/printed/TD11_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 25,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "BlackRing"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB01/034#2",
+      "steps": {
+        "0": "D-SS04/001#1:0",
+        "1": "D-SS04/001#1:0",
+        "2": "EB01/034#2:0"
+      },
+      "clear": [
+        "steps[0].costs[0]",
+        "steps[0].costs[1]",
+        "steps[1].costs[0]",
+        "steps[1].costs[1]",
+        "steps[2].effects[1]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "triggers[0].filter_value": 15,
+        "steps[0].selects[0].zone": "0x3000f",
+        "steps[1].selects[0].zone": "0x30010",
+        "steps[2].effects[0].amount": 10000
+      },
+      "text": "{AUTO}{LB:4}(This ability is active if you have four or more damage):When a <<Link Joker>> rides this unit, choose a rear-guard from your opponent's front row and back row, lock them, and choose your vanguard, and that unit gets {POWER}10000 until end of turn. (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "text_jp": "{AUTO}{LB:4}（あなたのダメージが４枚以上で有効）：《リンクジョーカー》がこのユニットにライドした時、相手の、前列と後列のリアガードを１枚ずつ選び、呪縛し、あなたのヴァンガードを１枚選び、そのターン中、{POWER}10000。（呪縛されたカードは、裏向きになり何もできない。持ち主のターンの終わりに表に戻る）",
+      "_hand": true
+    },
+    {
+      "from": "BT04/018#1",
+      "text": "{AUTO}{{VC}}:When this unit attacks a vanguard, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}2000。",
+      "_todo": true,
+      "_preview": "same text as BT04/018#1"
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "TD11_001EN",
+    "base_score": 139
+  }
+}

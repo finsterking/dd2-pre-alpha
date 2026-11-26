@@ -1,0 +1,81 @@
+{
+  "code": "D-PR/1388",
+  "id": 13678,
+  "base": "DZ-BT08/003",
+  "name": "Dragritter, Khaleem",
+  "name_jp": "ドラグリッター カリーム",
+  "reading_jp": "ドラグリッター カリーム",
+  "flavor": "",
+  "flavor_jp": "閃くは断頭の刃。空を裂き、地を抉る雷。",
+  "illustrator": "狩屋カルコ",
+  "art": "art/D-PR_985EN.png",
+  "art_jp": "art/D-PR_1388_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Dragon Empire",
+    "grade": 1,
+    "power": 8000,
+    "shield": 5000,
+    "rarity": 17,
+    "race": 89,
+    "race2": 0,
+    "skill": 1,
+    "persona": 0,
+    "attack": "Thrust_Thunder"
+  },
+  "copies": 4,
+  "_worker": "C_de_ds_bg",
+  "_printings": [
+    "D-PR/1389"
+  ],
+  "abilities": [
+    {
+      "from": "DZ-BT06/021#0",
+      "entries": {
+        "steps[1].conditions[0]": "DZ-BT06/021#0:steps[0].conditions[0]",
+        "steps[1].conditions[1]": "DZ-SS11/021#0:steps[0].conditions[0]",
+        "steps[1].effects[0]": "DZ-SS11/021#0:steps[0].effects[0]",
+        "steps[1].effects[1]": "DZ-SS11/021#0:steps[0].effects[1]"
+      },
+      "set": {
+        "steps": 2,
+        "steps[1].conditions[0].count_compare": "0x10000",
+        "steps[1].conditions[1].filter_value": 87
+      },
+      "_note": "CONT, no circle. Step 0 = Kasin DZ-BT06/021#0: if you have a vanguard with only <<Narukami>> for its clan (kind 85 count 12), this card is only from <<Narukami>> (action 318 amount 12). Step 1 ('Then', so it also needs the Narukami condition, CR 11.2.5): Narukami-only vanguard AND grade 3 or greater vanguard with \"Vermillion\" (87) (Wearbolt DZ-SS11/021#0 condition) -> this card gets the hidden AUTOs #1 and #2 (action 88 amounts 1 and 2 on 0x230000, as Wearbolt).",
+      "text": "{CONT}:If you have a vanguard with only 《Narukami》 for its clan, this card is only from 《Narukami》. Then, if you have a grade 3 or greater vanguard with \"Vermillion\" in its card name, this card gets all of the following.\n･{AUTO}:When this unit is placed on {RC}, look at the top three cards of your deck, choose up to one card from among them, discard it, and shuffle the deck.\n･{AUTO}{{RC}}:When this unit boosts a vanguard, {COST}[{CB:1}], choose one of your front row rear-guards, bind it, and draw a card.",
+      "text_jp": "{CONT}：あなたのヴァンガードのクランが《なるかみ》のみなら、このカードは《なるかみ》のみに属する。さらにあなたのヴァンガードが「ヴァーミリオン」を含むグレード３以上なら、このカードは以下すべてを得る。\n・{AUTO}：このユニットが{RC}に登場した時、あなたの山札を上から３枚見て、１枚まで選び、捨て、山札をシャッフルする。\n・{AUTO}【{RC}】：このユニットがヴァンガードをブーストした時、{COST}[{CB:1}]することで、あなたの前列のリアガードを１枚選び、バインドし、１枚引く。"
+    },
+    {
+      "from": "D-BT13/015#0",
+      "set": {
+        "kind": 0,
+        "triggers[0].event": 2,
+        "steps[0].effects[0].target_number": 3
+      },
+      "_note": "hidden AUTO granted by #0: Philander D-BT13/015#0 (look at the top N, choose up to one, discard it, shuffle) with event 2 'placed on RC' and the top three."
+    },
+    {
+      "from": "D-BT06/015#0",
+      "entries": {
+        "steps[0].effects[1]": "D-BT10/009#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[1]"
+      ],
+      "set": {
+        "kind": 0,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].selects[0].zone": "0x30007",
+        "steps[0].selects[0].grade": 0,
+        "steps[0].selects[0].grade_compare": 0,
+        "steps[0].effects[0].action": 49,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps": 1
+      },
+      "_note": "hidden AUTO RC granted by #0: Sucuse D-BT06/015#0 frame (event 41 'this unit boosts a vanguard'), COST [CB1], choose one of your front row rear-guards (0x30007), bind it (action 49), draw a card."
+    }
+  ],
+  "_status": "exact"
+}

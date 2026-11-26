@@ -1,0 +1,194 @@
+{
+  "code": "DZ-BT05/EX07",
+  "id": 18107,
+  "base": "DZ-BT05/099",
+  "name": "Cute Change, Love",
+  "name_jp": "キュートにチェンジ　ラブ",
+  "reading_jp": "キュートニチェンジ　ラブ",
+  "flavor": "",
+  "flavor_jp": "",
+  "illustrator": "©SEGA",
+  "art": "art/DZ-BT05_EX07_jp.png",
+  "art_jp": "art/DZ-BT05_EX07_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Keter Sanctuary",
+    "grade": 1,
+    "power": 8000,
+    "shield": 5000,
+    "race": 83,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "persona": 0,
+    "attack": "HeartMeteorite"
+  },
+  "copies": 4,
+  "_collab": "loveberry",
+  "_card_kind": "Normal Unit",
+  "_written": {
+    "hair_makeup": {
+      "code": "DZ-BT05/EX12",
+      "id": 18112,
+      "name": "Silky Long"
+    },
+    "dress_up": {
+      "code": "DZ-BT05/EX23",
+      "id": 18123,
+      "name": "Fitted Tee Girl"
+    },
+    "footwear": {
+      "code": "DZ-BT05/EX31",
+      "id": 18131,
+      "name": "Pastel Love Sneakers"
+    }
+  },
+  "abilities": [
+    {
+      "from": "DZ-BT08/007#0",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT05/031#0:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "DZ-BT05/031#0:steps[0].conditions[1]"
+      },
+      "set": {
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].filters": 2,
+        "steps[0].conditions[0].filter": 7,
+        "steps[0].conditions[0].filter_value": 83,
+        "steps[0].conditions[0].filter2": 2,
+        "steps[0].conditions[0].filter2_value": 301,
+        "steps[0].conditions[0].filter3": 0,
+        "steps[0].conditions[0].filter3_value": 0,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].zone": "0x490001",
+        "steps[0].conditions[1].filters": 3,
+        "steps[0].conditions[1].filter": "0x20001",
+        "steps[0].conditions[1].filter_value": 18112,
+        "steps[0].conditions[1].filter2": "0x20001",
+        "steps[0].conditions[1].filter2_value": 18123,
+        "steps[0].conditions[1].filter3": 1,
+        "steps[0].conditions[1].filter3_value": 18131,
+        "steps[0].conditions[1].grade": 0,
+        "steps[0].conditions[1].grade_compare": 0,
+        "steps[0].conditions[1].kind": 72,
+        "steps[0].conditions[1].count": 2,
+        "steps[0].conditions[1].count_compare": 1,
+        "steps[0].effects[0].duration": "0x80000",
+        "circle_count": 2,
+        "circle": "0x20001"
+      },
+      "text": "{CONT}:If your vanguard is a <Fashionable Witch> with \"Love\" in its card name, this card gets all of the following based on how many different Fashion Magic Cards in your order zone match this card.\n･One or more different cards - {AUTO}{{RC}}:When this unit boosts, choose up to one card from your drop, and put it into soul.\n･Two or more different cards - {CONT}{{VC}/{RC}}:During your turn, this unit gets {POWER}5000.\n･Three or more different cards - {AUTO}{{RC}}:At the end of the battle this unit boosted, if you did not {i:18} this turn, {CC:1}.",
+      "text_jp": "{CONT}：あなたのヴァンガードが「ラブ」を含む〈オシャレ魔女〉なら、あなたのオーダーゾーンにある、このカードに書かれているオシャレまほうカードと同名のカードの種類により、このカードは以下すべてを得る。\n・１種類以上‐{AUTO}【{RC}】：このユニットがブーストした時、あなたのドロップから１枚まで選び、ソウルに置く。\n・２種類以上‐{CONT}【{VC}/{RC}】：あなたのターン中、このユニットの{POWER}5000。\n・３種類以上‐{AUTO}【{RC}】：このユニットがブーストしたバトル終了時、このターンにあなたが{i:18}していないなら、{CC:1}。",
+      "_note": "Printed as ONE bulleted {CONT} (\"this card gets all of the following\"): row #0 carries the whole text and is itself one of the bullets, row #1 is the text-only list of the written cards, the other bullets are text-less rows after it. Every bullet is an innate row with the printed condition in its own step 0 (a false step-0 condition = the card does not have that ability: an AUTO does not trigger, a CONT step does not apply), the layout the real Nilberis DZ-BT02/011#1 uses and that needs no grant status. #0 itself = the second bullet ({CONT}{VC}/{RC}: during your turn {POWER}+5000). Step 0 conditions: \"Love\" <Fashionable Witch> vanguard AND the tier. Tier condition = the game's \"N or more cards with different card names\" count (kind 72, as \"your order zone has three or more different set orders\" DZ-BT05/031#0) on your order zone (0x490001) with the three written cards as name filters joined with OR (filter 1 | 0x20000, as D-BT02/065#0): Silky Long 18112, Fitted Tee Girl 18123, Pastel Love Sneakers 18131."
+    },
+    {
+      "from": "DZ-BT07/081#1",
+      "_note": "text-only row: the three Fashion Magic Cards written on this card (printed as banners in the picture; JP list head / EN list tail). Ids in \"_written\" and registry.json \"fashion_magic_written\".",
+      "text": "Hair & Makeup Card: Silky Long\nDress Up Card: Fitted Tee Girl\nFootwear Card: Pastel Love Sneakers",
+      "text_jp": "ヘア＆メイクアップカード：さらさらロング\nドレスアップカード：ピタTガール\nフットウェアカード：パステルラブスニーカー"
+    },
+    {
+      "from": "DZ-BT01/012#1",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT05/031#0:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "DZ-BT05/031#0:steps[0].conditions[1]",
+        "steps[0].selects[0]": "DZ-BT06/008#1:steps[1].selects[0]",
+        "steps[0].effects[0]": "DZ-BT06/008#1:steps[1].effects[0]"
+      },
+      "set": {
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].filters": 2,
+        "steps[0].conditions[0].filter": 7,
+        "steps[0].conditions[0].filter_value": 83,
+        "steps[0].conditions[0].filter2": 2,
+        "steps[0].conditions[0].filter2_value": 301,
+        "steps[0].conditions[0].filter3": 0,
+        "steps[0].conditions[0].filter3_value": 0,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].zone": "0x490001",
+        "steps[0].conditions[1].filters": 3,
+        "steps[0].conditions[1].filter": "0x20001",
+        "steps[0].conditions[1].filter_value": 18112,
+        "steps[0].conditions[1].filter2": "0x20001",
+        "steps[0].conditions[1].filter2_value": 18123,
+        "steps[0].conditions[1].filter3": 1,
+        "steps[0].conditions[1].filter3_value": 18131,
+        "steps[0].conditions[1].grade": 0,
+        "steps[0].conditions[1].grade_compare": 0,
+        "steps[0].conditions[1].kind": 72,
+        "steps[0].conditions[1].count": 1,
+        "steps[0].conditions[1].count_compare": 1,
+        "circle_count": 1,
+        "circle": 2,
+        "triggers[0].event": 7,
+        "triggers[0].grade": 0,
+        "flags": 0,
+        "steps[0].selects[0].chooser": 256
+      },
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "_note": "first bullet, text-less innate {AUTO}{RC}, event 7 \"when this unit boosts\": choose up to one card from your drop (Doreen DZ-BT06/008#1's select 0x60001 + \"up to\" chooser 256) and put it into soul (action 22)."
+    },
+    {
+      "from": "D-PR/862#1",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT05/031#0:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "DZ-BT05/031#0:steps[0].conditions[1]",
+        "steps[0].conditions[2]": "D-PR/862#1:steps[0].conditions[0]"
+      },
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].filters": 2,
+        "steps[0].conditions[0].filter": 7,
+        "steps[0].conditions[0].filter_value": 83,
+        "steps[0].conditions[0].filter2": 2,
+        "steps[0].conditions[0].filter2_value": 301,
+        "steps[0].conditions[0].filter3": 0,
+        "steps[0].conditions[0].filter3_value": 0,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].zone": "0x490001",
+        "steps[0].conditions[1].filters": 3,
+        "steps[0].conditions[1].filter": "0x20001",
+        "steps[0].conditions[1].filter_value": 18112,
+        "steps[0].conditions[1].filter2": "0x20001",
+        "steps[0].conditions[1].filter2_value": 18123,
+        "steps[0].conditions[1].filter3": 1,
+        "steps[0].conditions[1].filter3_value": 18131,
+        "steps[0].conditions[1].grade": 0,
+        "steps[0].conditions[1].grade_compare": 0,
+        "steps[0].conditions[1].kind": 72,
+        "steps[0].conditions[1].count": 3,
+        "steps[0].conditions[1].count_compare": "0x10001",
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "_note": "third bullet, text-less innate {AUTO}{RC}: Construct Golem D-PR/862#1 (event 21 \"at the end of the battle this unit boosted\", its step condition kind 104 \"you did not Counter-Charge this turn\", Counter-Charge 1 = choose a face down damage card 0x70003 + action 6) without its boosted-unit trigger filter and its cost; conditions = vanguard AND tier AND kind 104."
+    }
+  ],
+  "name_parts": {
+    "301": {
+      "en": "Love",
+      "jp": "ラブ"
+    }
+  },
+  "_status": "exact",
+  "_engine": "none (plain game data)",
+  "_test": "Only with a \"Love\" <Fashionable Witch> vanguard. 1 different written card -> when it boosts, choose up to one card from the drop into the soul (you may choose none); 2 -> +5000 during your turn; 3 -> at the end of the battle it boosted, Counter-Charge 1 if you have not Counter-Charged this turn (a second booster of the same kind, or the same one after a restand, does nothing more that turn)."
+}

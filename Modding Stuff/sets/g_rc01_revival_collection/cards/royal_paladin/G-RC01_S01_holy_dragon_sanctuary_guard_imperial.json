@@ -1,0 +1,124 @@
+{
+  "code": "G-RC01/S01",
+  "id": 24071,
+  "base": "BT03/018",
+  "ability_table": "BT09",
+  "name": "Holy Dragon, Sanctuary Guard Imperial",
+  "name_jp": "神聖竜 サンクチュアリガード・インペリアル",
+  "reading_jp": "神聖竜 サンクチュアリガード・インペリアル",
+  "flavor": "",
+  "illustrator": "中村エイト",
+  "art": "../../art/printed/G-RC01_S01_en.png",
+  "art_jp": "../../art/printed/G-RC01_S01_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 22,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "[Stride]-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] [Stride] this card on your {VC} from face down.",
+      "_hand": true
+    },
+    {
+      "from": "BT02/057#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]",
+        "steps[0].selects[0]": "BT01/002#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT08/039#1:steps[0].effects[1]",
+        "steps[0].effects[1]": "BT08/039#1:steps[0].effects[1]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "flags": 1,
+        "steps[0].conditions[0].zone": "0x360006",
+        "steps[0].conditions[0].filter_value": 435,
+        "steps[0].selects[0].zone": "0x30009",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].grade": 1,
+        "steps[0].selects[0].grade_compare": 2,
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].amount": 2,
+        "steps[0].effects[0].duration": 1,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].amount": 3,
+        "steps[0].effects[1].duration": 1
+      },
+      "_note": "ACT VC 1/turn [CB1] (BT02/057#0 frame): heart with Sanctuary Guard (kind 5 on 0x360006, part 435), choose one of your grade 1 or less rear-guards (0x30009 grade <= 1), it gets hidden #2 (CONT) and #3 (AUTO) until end of turn (action 88 x2, BT08/039#1)",
+      "text": "{ACT}{{VC}}{1/TURN}:[{CB:1}] If you have a heart card with \"Sanctuary Guard\" in its card name, choose one of your grade 1 or less rear-guards, and until end of turn, it gets \"{CONT}{{RC}}:This unit gets {POWER}3000 for each of your grade 1 or less rearguards.\" and \"{AUTO}{{RC}}:When this unit's attack hits a vanguard, choose one of your vanguards, and it gets {POWER}10000/{CRIT}1.\".",
+      "text_jp": "{ACT}{{VC}}{1/TURN}:[{CB:1}] If you have a heart card with \"Sanctuary Guard\" in its card name, choose one of your grade 1 or less rear-guards, and until end of turn, it gets \"{CONT}{{RC}}:This unit gets {POWER}3000 for each of your grade 1 or less rearguards.\" and \"{AUTO}{{RC}}:When this unit's attack hits a vanguard, choose one of your vanguards, and it gets {POWER}10000/{CRIT}1.\".",
+      "_hand": true
+    },
+    {
+      "from": "super:1480#0",
+      "set": {
+        "circle": 2,
+        "keyword": 0,
+        "active_kind": 0,
+        "active_value": 0,
+        "steps[0].effects[0].cond_filters": 0,
+        "steps[0].effects[0].cond_filter": 0,
+        "steps[0].effects[0].cond_filter_value": 0,
+        "steps[0].effects[1].cond_filters": 0,
+        "steps[0].effects[1].cond_filter": 0,
+        "steps[0].effects[1].cond_filter_value": 0,
+        "steps[0].effects[2].cond_filters": 0,
+        "steps[0].effects[2].cond_filter": 0,
+        "steps[0].effects[2].cond_filter_value": 0,
+        "steps[1].effects[0].cond_filters": 0,
+        "steps[1].effects[0].cond_filter": 0,
+        "steps[1].effects[0].cond_filter_value": 0,
+        "steps[1].effects[1].cond_filters": 0,
+        "steps[1].effects[1].cond_filter": 0,
+        "steps[1].effects[1].cond_filter_value": 0
+      },
+      "_note": "granted #2: CONT RC +3000 for each of your grade 1 or less rear-guards = MT01/001#0's Super row (super:1480#0: five +3000 effects on 'grade <= 1 rear-guards >= 1..5', cond zone 0x30009) on RC, its LB4 and Royal Paladin filter cleared",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT04/052#0",
+      "entries": {
+        "steps[0].effects[1]": "BT09/007#0:steps[0].effects[1]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].selects[0].zone": "0x20001",
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].effects[0].amount": 10000,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].amount": 1,
+        "steps[0].effects[1].duration": 1
+      },
+      "_note": "granted #3: AUTO RC this unit's attack hits a vanguard (event 14, BT04/052#0): choose one of your vanguards (0x20001), +10000 and +1 critical until end of turn",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-RC01/001"
+}

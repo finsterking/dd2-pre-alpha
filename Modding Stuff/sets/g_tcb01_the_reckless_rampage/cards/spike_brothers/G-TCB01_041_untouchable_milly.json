@@ -1,0 +1,102 @@
+{
+  "code": "G-TCB01/041",
+  "id": 22251,
+  "base": "BT02/010",
+  "ability_table": "BT09",
+  "name": "Untouchable, Milly",
+  "name_jp": "高嶺の花 ミリー",
+  "reading_jp": "高嶺の花 ミリー",
+  "flavor": "",
+  "illustrator": "田所哲平",
+  "art": "../../art/printed/G-TCB01_041_en.png",
+  "art_jp": "../../art/printed/G-TCB01_041_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 64,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26104#0",
+      "_note": "Super mod row G-TCB01/041#0 (their card 26104), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:26104#1",
+      "_note": "Super mod row G-TCB01/041#1 (their card 26104), imported as is",
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose up to one of your vanguards that is being attacked, and that unit cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}：[手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされているヴァンガードを１枚まで選び、そのバトル中、そのユニットは、ヒットされない。",
+      "_hand": true
+    },
+    {
+      "from": "super:26104#2",
+      "_note": "Super mod row G-TCB01/041#2 (their card 26104), imported as is; remapped steps[0].effects[0].action = 88, steps[0].effects[0].amount = __STATE2__",
+      "set": {
+        "steps[0].effects[0].action": 88,
+        "steps[0].effects[0].amount": 4
+      },
+      "text": "{AUTO}:Charge (When this unit is placed on {RC} due to an effect, you may have it become charging for that turn. If you do, put it on the bottom of your deck at the end of its battle)",
+      "text_jp": "{AUTO}：突撃（効果で{RC}に登場したターン中、突撃状態にしてよい。そうしたら、参加したバトル終了時に山札の下に置く）",
+      "_hand": true
+    },
+    {
+      "from": "super:26104#3",
+      "_note": "Super mod row G-TCB01/041#3 (their card 26104), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].filters = 1, steps[0].conditions[0].filter = 8, steps[0].conditions[0].filter_value = 202, steps[0].conditions[0].subject_value = 0",
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 8,
+        "steps[0].conditions[0].filter_value": 202,
+        "steps[0].conditions[0].subject_value": 0
+      },
+      "text": "{AUTO}{{RC}}{GB:1}:[Choose a card from your hand, and discard it] When this unit's attack hits a vanguard, if this unit is charging, you may pay the cost. If you do, return this unit to your hand.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[手札から１枚選び、捨てる]このユニットのアタックがヴァンガードにヒットした時、このユニットが突撃状態なら、コストを払ってよい。払ったら、このユニットを手札に戻す。",
+      "_hand": true
+    },
+    {
+      "from": "D-LBT03/001#1",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "keyword": 202,
+        "triggers[0].join": 3,
+        "triggers[0].event": 299,
+        "triggers[1].join": 2,
+        "triggers[1].event": 21,
+        "triggers[2].join": 2,
+        "triggers[2].event": 417
+      },
+      "_note": "charging (state 2) marker row: keyword 202, end of its battle -> deck bottom (D-LBT03/001#1)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Workeroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "gtcb01_041",
+    "base_score": 203
+  }
+}

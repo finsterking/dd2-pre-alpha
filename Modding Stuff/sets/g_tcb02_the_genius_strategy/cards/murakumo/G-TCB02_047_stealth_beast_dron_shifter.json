@@ -1,0 +1,67 @@
+{
+  "code": "G-TCB02/047",
+  "id": 23347,
+  "base": "BT09/047",
+  "ability_table": "BT09",
+  "name": "Stealth Beast, Dron Shifter",
+  "name_jp": "忍獣 ドロンシフター",
+  "reading_jp": "忍獣 ドロンシフター",
+  "flavor": "",
+  "illustrator": "サカヤギ",
+  "art": "../../art/printed/G-TCB02_047_en.png",
+  "art_jp": "../../art/printed/G-TCB02_047_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 65,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31423#0",
+      "_note": "Super mod row G-TCB02/047#0 (their card 31423), imported as is; remapped steps[1].conditions[0].filter_value = 484; grant of hidden row 1 restored",
+      "set": {
+        "steps[1].conditions[0].filter_value": 484
+      },
+      "_close": "exact",
+      "text": "{ACT}{{RC}}{1/TURN}:[{CB:1}] If you have a vanguard with \"Dueling Dragon\" in its card name, choose one of your units. If you have another unit with the same card name as that unit, choose up to two of your rear-guards, and until end of turn, they get {POWER}2000, and \"{CONT}{{RC}} This unit can attack your opponent's vanguard from the back row.\".",
+      "text_jp": "{ACT}【{RC}】{1/TURN}：[{CB:1}]あなたの「決闘龍」を含むヴァンガードがいるなら、あなたのユニットを１枚選ぶ。そのユニットと同名の他のあなたのユニットがいるなら、あなたのリアガードを２枚まで選び、そのターン中、{POWER}2000し、『{CONT}【{RC}】：このユニットは後列からヴァンガードにアタックできる。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:31423#1",
+      "set": {
+        "steps[0].effects[0].action": 21,
+        "steps[0].effects[0].amount2": 0
+      },
+      "_note": "Super row 31423#1 (granted RC CONT): their 924 -> retail 21 (attack from any back RC, D-BT04/013#1)",
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "gtcb02_047",
+    "base_score": 209
+  }
+}

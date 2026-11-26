@@ -1,0 +1,72 @@
+{
+  "code": "G-TD09/001",
+  "id": 23561,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Metapulsar, Huang-long",
+  "name_jp": "超刻龍 ファンロン",
+  "reading_jp": "超刻龍 ファンロン",
+  "flavor": "",
+  "illustrator": "KAZTO FURUYA",
+  "art": "../../art/printed/G-TD09_001_en.png",
+  "art_jp": "../../art/printed/G-TD09_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 12,
+    "race2": 34,
+    "rarity": 7,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "(This card cannot be in your main deck)",
+      "text_jp": "（Ｇユニットはメインデッキに入れることができない）",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_note": "the Stride rule's text; its row (kind 8, cost 0x3001b, DZ-BT06/005#0) is on paragraph #0, as on retail DZ-BT06/005",
+      "_close": "exact: Stride works from the #0 row (engine gunits.c, user-confirmed 2026-10-30 on G-TD01/001)",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。（超越した時、ハーツ１枚のパワーとカード名を得る。このユニットは、ターンの終わりに表で戻る）",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "text": "(When this card strides, it gains the power and card name of one heart. At the end of the turn, return it face up)",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]このユニットがヴァンガードにアタックしたバトルの終了時、コストを払ってよい。払ったら、バインドゾーンからグレード１以上の表のカードを１枚選び、手札に加えるか{RC}にコールする。",
+      "_todo": true,
+      "_placeholder": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Dragon",
+      "Zodiac Time Beast"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD09_001EN",
+    "base_score": 139
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "code": "BT16/112",
+  "id": 17912,
+  "base": "BT09/100",
+  "ability_table": "BT09",
+  "name": "War Drum Brawler, Haoka",
+  "name_jp": "戦鼓の喧嘩屋 ハオカー",
+  "reading_jp": "戦鼓の喧嘩屋 ハオカー",
+  "flavor": "",
+  "illustrator": "山﨑奈苗",
+  "art": "../../art/printed/BT16_112_en.png",
+  "art_jp": "../../art/printed/BT16_112_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 35,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/002#1",
+      "entries": {
+        "steps[0].costs[0]": "BT01/016#1:steps[0].costs[1]",
+        "steps[0].selects[0]": "BT01/002#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT01/033#1:steps[0].effects[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "circle": 2,
+        "triggers[0].event": "0x1110047",
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 902,
+        "steps[0].selects[0].filter_value": 0
+      },
+      "_note": "DZ-BT06/002#1 (event 71: your opponent's rear-guard retired during your turn) + marker 0x111 (engine 10.6.138: your turn, the opponent's card left a FRONT-row RC, the circle is noted) on RC with [retire this unit] (BT01/016#1's cost, may pay): one of your opponent's rear-guards in the same column as that RC (select filter 902) retired",
+      "_close": "exact: marker 0x111 = front row + your turn, filter 902 = the noted RC's column (approxfix.c)",
+      "text": "{AUTO}{{RC}}:[Retire this unit] During your turn, when your opponent's rear-guard in the front row is put into the drop zone, you may pay the cost. If you do, choose one of your opponent's rear-guard in the same column as the {RC} that card was on, and retire it.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットを退却させる]あなたのターン中、相手の前列のリアガードがドロップゾーンに置かれた時、コストを払ってよい。払ったら、そのカードがあった{RC}と同じ縦列にいる相手のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Sylph"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "BT16_112EN",
+    "base_score": 249
+  }
+}

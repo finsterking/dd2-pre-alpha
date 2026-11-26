@@ -1,0 +1,77 @@
+; sub_140136110  0x140136110-0x1401361ee  (222 bytes)
+  140136110  mov qword ptr [rsp + 8], rbx
+  140136115  push rdi
+  140136116  sub rsp, 0x20
+  14013611a  mov rdi, rcx
+  14013611d  movzx ebx, dx
+  140136120  movzx ecx, dx
+  140136123  call 0x140126390                                     ; sub_140126390
+  140136128  test al, al
+  14013612a  je loc_140136197
+  14013612c  movzx ecx, bx
+  14013612f  call 0x140125f20                                     ; sub_140125f20
+  140136134  xor r8d, r8d
+  140136137  cmp eax, -1
+  14013613a  jne loc_140136141
+  14013613c  mov ecx, r8d
+  14013613f  jmp loc_14013614f
+loc_140136141:
+  140136141  movsxd rcx, eax
+  140136144  shl rcx, 7
+  140136148  add rcx, qword ptr [rdi + 0x9a50]
+loc_14013614f:
+  14013614f  test rcx, rcx
+  140136152  je loc_140136197
+  140136154  mov r9d, dword ptr [rcx + 0x14]
+  140136158  movzx r10d, word ptr [rcx + 4]
+  14013615d  test r9d, r9d
+  140136160  jle loc_140136190
+  140136162  mov rdx, r8
+loc_140136165:
+  140136165  mov rax, qword ptr [rcx + 0x20]
+  140136169  add rax, rdx
+  14013616c  je loc_140136181
+  14013616e  mov eax, dword ptr [rax + 0x320]
+  140136174  shr eax, 0xa
+  140136177  test al, 1
+  140136179  je loc_140136181
+  14013617b  mov r10d, 4
+loc_140136181:
+  140136181  inc r8d
+  140136184  add rdx, 0xb98
+  14013618b  cmp r8d, r9d
+  14013618e  jl loc_140136165
+loc_140136190:
+  140136190  cmp r10w, 4
+  140136195  je loc_1401361d4
+loc_140136197:
+  140136197  movzx ecx, bx
+  14013619a  call 0x1401261b0                                     ; sub_1401261b0
+  14013619f  test al, al
+  1401361a1  jne loc_1401361e1
+  1401361a3  mov rcx, qword ptr [rdi + 0x9a18]
+  1401361aa  mov r9b, 1
+  1401361ad  add rcx, 0x68
+  1401361b1  xor r8d, r8d
+  1401361b4  mov edx, 0x1b
+  1401361b9  call 0x140112a30                                     ; sub_140112a30
+  1401361be  test al, al
+  1401361c0  je loc_1401361d4
+  1401361c2  cmp bx, 2
+  1401361c6  sete al
+  1401361c9  mov rbx, qword ptr [rsp + 0x30]
+  1401361ce  add rsp, 0x20
+  1401361d2  pop rdi
+  1401361d3  ret
+loc_1401361d4:
+  1401361d4  xor al, al
+  1401361d6  mov rbx, qword ptr [rsp + 0x30]
+  1401361db  add rsp, 0x20
+  1401361df  pop rdi
+  1401361e0  ret
+loc_1401361e1:
+  1401361e1  mov rbx, qword ptr [rsp + 0x30]
+  1401361e6  mov al, 1
+  1401361e8  add rsp, 0x20
+  1401361ec  pop rdi
+  1401361ed  ret

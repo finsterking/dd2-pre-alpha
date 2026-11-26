@@ -1,0 +1,79 @@
+{
+  "code": "G-FC03/041",
+  "id": 22582,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Chainsaw Megatrick, Furnival",
+  "name_jp": "鎖鋸の大奇術 ファーニバル",
+  "reading_jp": "鎖鋸の大奇術 ファーニバル",
+  "flavor": "",
+  "illustrator": "榊原璃子",
+  "art": "../../art/printed/G-FC03_041_en.png",
+  "art_jp": "../../art/printed/G-FC03_041_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31136#0",
+      "_note": "Super mod row G-FC03/041#0 (their card 31136), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "{i:60}(Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "{i:60}（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンの表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:31136#1",
+      "set": {
+        "steps[2].conditions[0].zone": "0x1b0000"
+      },
+      "_note": "Super row 31136#1 (placed on GC: look at three, one into soul; it is grade >= 1 -> shield +5000, the rest to the deck bottom): their 0x1f0000 (cards this ability CALLED) -> 0x1b0000 (step 1's choice)",
+      "_close": "exact",
+      "text": "{AUTO}:When this unit is placed on {GC}, look at three cards from the top of your deck, search for one card from among them, put it into your soul, and put the rest on the bottom of your deck in any order. If the card put into your soul with this effect is grade 1 or greater, this unit gets {SHIELD}5000 until end of that battle.",
+      "text_jp": "{AUTO}：このユニットが{GC}に登場した時、山札の上から３枚見て、１枚探し、ソウルに置き、残りのカードを山札の下に好きな順番で置く。この効果でソウルに置いたカードがグレード１以上なら、そのバトル中、このユニットの{SHIELD}5000。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "RR",
+    "img": "gfc03_041",
+    "base_score": 189
+  }
+}

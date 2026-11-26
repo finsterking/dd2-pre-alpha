@@ -1,0 +1,71 @@
+{
+  "code": "G-BT05/086",
+  "id": 22086,
+  "base": "BT09/042",
+  "ability_table": "BT09",
+  "name": "Nightmare Doll, Leslie",
+  "name_jp": "ナイトメアドール れすりー",
+  "reading_jp": "ナイトメアドール れすりー",
+  "flavor": "",
+  "illustrator": "yuu",
+  "art": "../../art/printed/G-BT05_086_en.png",
+  "art_jp": "../../art/printed/G-BT05_086_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 64,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:8135#0",
+      "set": {
+        "triggers[1].filter2": 0,
+        "triggers[1].filter2_value": 0,
+        "triggers[0].join": 1,
+        "triggers[0].event": 916,
+        "triggers[0].scope": 0,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter_value": 15402,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[1].join": 0,
+        "triggers[1].scope": 0,
+        "triggers[1].event": 0,
+        "triggers[1].grade": 0,
+        "triggers[1].filters": 0,
+        "triggers[1].filter": 0,
+        "triggers[1].filter_value": 0
+      },
+      "_note": "Super row 8135#0 on event 916 (otherev.c E16: your rear-guard into your soul, any cause) + filter 1 Alice",
+      "_close": "exact (E16 event 916 + filter 1 Alice name, probe c2_bt05_a_probe.py)",
+      "text": "{AUTO}{{RC}}:When your card named \"Nightmare Doll, Alice\" is put into your soul from {RC}, {STAND} this unit.",
+      "text_jp": "{AUTO}【{RC}】：あなたの「ナイトメアドール ありす」が{RC}からソウルに置かれた時、このユニットを{STAND}する。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Workeroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT05_086EN",
+    "base_score": 209
+  }
+}

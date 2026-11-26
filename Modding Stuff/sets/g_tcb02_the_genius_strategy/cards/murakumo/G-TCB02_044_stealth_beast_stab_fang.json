@@ -1,0 +1,67 @@
+{
+  "code": "G-TCB02/044",
+  "id": 23344,
+  "base": "BT09/021",
+  "ability_table": "BT09",
+  "name": "Stealth Beast, Stab Fang",
+  "name_jp": "忍獣 スタッブファング",
+  "reading_jp": "忍獣 スタッブファング",
+  "flavor": "",
+  "illustrator": "麻谷知世",
+  "art": "../../art/printed/G-TCB02_044_en.png",
+  "art_jp": "../../art/printed/G-TCB02_044_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 65,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31420#0",
+      "_note": "Super mod row G-TCB02/044#0 (their card 31420), imported as is; remapped steps[0].conditions[0].filter_value = 484, steps[0].selects[0].filter_value = 23344; delayed row held by this card (65 on 0x210000, retail shape)",
+      "set": {
+        "steps[0].conditions[0].filter_value": 484,
+        "steps[0].selects[0].filter_value": 23344,
+        "steps[1].effects[2].target": "0x210000"
+      },
+      "text": "{AUTO}:[{CB:1}] When this unit is placed in the left column of the front row, if you have a vanguard with \"Dueling Dragon\" in its card name, you may pay the cost. If you do, choose one of your units not named \"Stealth Beast, Stab Fang\", search your deck for up to one card with the same card name as that unit, call it to {RC}, shuffle your deck, and at the end of that turn, put the unit called with this effect on the bottom of your deck.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが前列の左列に登場した時、あなたの「決闘龍」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、「忍獣 スタッブファング」以外のあなたのユニットを１枚選び、山札からそのユニットと同名のカードを１枚まで探し、{RC}にコールし、山札をシャッフルし、そのターンの終了時、この効果でコールされたユニットを山札の下に置く。",
+      "_hand": true
+    },
+    {
+      "from": "super:31420#1",
+      "_note": "Super mod hidden row G-TCB02/044#1 (granted); acts on 0x6b0000 (retail BT02/039 / BT05/012 shape)",
+      "set": {
+        "steps[0].effects[0].target": "0x6b0000"
+      },
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "gtcb02_044",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "code": "G-CHB02/023",
+  "id": 24273,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Goddess of Astrology, Yasaka",
+  "name_jp": "推命の女神 ヤサカ",
+  "reading_jp": "推命の女神 ヤサカ",
+  "flavor": "",
+  "illustrator": "めろん22",
+  "art": "../../art/printed/G-CHB02_023_en.png",
+  "art_jp": "../../art/printed/G-CHB02_023_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 52,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15394#0",
+      "_note": "Super mod row G-CHB02/023#0 (their card 15394), imported as is; remapped steps[2].conditions[1].filter = 8, steps[2].conditions[1].filter_value = 61",
+      "set": {
+        "steps[2].conditions[1].filter": 8,
+        "steps[2].conditions[1].filter_value": 61
+      },
+      "text": "{AUTO}{{VC}/{RC}}Oracle (Active when you have five or more cards in your hand):[{SB:1}] When this unit's attack hits a vanguard, you may pay the cost. If you do, draw a card, choose a card from your hand, discard it, and if you discarded a card with the oracle ability, {CC:1}/{SC:1}.",
+      "text_jp": "{AUTO}【{VC}/{RC}】神託（あなたの手札が５枚以上で有効）：[{SB:1}]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、１枚引き、あなたの手札から１枚選び、捨て、神託能力を持つカードを捨てたら、{CC:1}/{SC:1}。",
+      "_hand": true
+    },
+    {
+      "from": "super:15394#1",
+      "_note": "Super mod row G-CHB02/023#1 (their card 15394), imported as is; remapped steps[1].selects[0].filter = 8, steps[1].selects[0].filter_value = 61",
+      "set": {
+        "steps[1].selects[0].filter": 8,
+        "steps[1].selects[0].filter_value": 61
+      },
+      "text": "{AUTO}:[{CB:1} & {SB:1}] When this unit is placed on {VC}, you may pay the cost. If you do, look at five cards from the top of your deck, search for up to one card with the oracle ability from among them, reveal it, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}：[{CB:1}，{SB:1}]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、あなたの山札の上から５枚見て、神託能力を持つカードを１枚まで探し、公開し、手札に加え、山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 61
+      },
+      "_close": "exact",
+      "_note": "Oracle marker row: keyword 61 (filter 8 = 61 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCHB02_023EN",
+    "base_score": 209
+  }
+}

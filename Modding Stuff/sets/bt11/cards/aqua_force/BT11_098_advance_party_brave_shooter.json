@@ -1,0 +1,71 @@
+{
+  "code": "BT11/098",
+  "id": 13298,
+  "base": "BT09/028",
+  "ability_table": "BT09",
+  "name": "Advance Party Brave Shooter",
+  "name_jp": "先陣のブレイブ・シューター",
+  "reading_jp": "先陣のブレイブ・シューター",
+  "flavor": "",
+  "illustrator": "かわすみ",
+  "art": "../../art/printed/BT11_098_en.png",
+  "art_jp": "../../art/printed/BT11_098_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 1,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Gun"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT04/036#0",
+      "entries": {
+        "steps[0].conditions[1]": "BT04/010#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].conditions[0].zone": "0x30004",
+        "steps[0].conditions[0].count": 2,
+        "steps[0].conditions[0].count_compare": 2,
+        "steps[0].conditions[1].filter_value": 22,
+        "steps[0].effects[0].amount": 3000,
+        "triggers[0].event": 7
+      },
+      "text": "{AUTO}{{RC}}:When this unit boosts ({i:38}), if you have an <<Aqua Force>> vanguard, and the number of {REST} rear-guards you have is two or less, the boosted ({i:38}) unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットが{i:38}（ブースト）した時、あなたの《アクアフォース》のヴァンガードがいて、あなたの{REST}しているリアガードが２枚以下なら、そのバトル中、{i:38}（ブースト）されているユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Aquaroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT11_098EN",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "code": "BT16/041",
+  "id": 17841,
+  "base": "BT09/039",
+  "ability_table": "BT09",
+  "name": "Brawler, Yojin",
+  "name_jp": "喧嘩屋 ヨウジン",
+  "reading_jp": "喧嘩屋 ヨウジン",
+  "flavor": "",
+  "illustrator": "三好載克",
+  "art": "../../art/printed/BT16_041_en.png",
+  "art_jp": "../../art/printed/BT16_041_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 50,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT01/033#1",
+      "entries": {
+        "steps[0].selects[0]": "DZ-BT03/096#0:steps[0].selects[0]"
+      },
+      "set": {
+        "circle": 2,
+        "triggers[0].event": 908,
+        "steps[0].selects[0].chooser": 256
+      },
+      "_note": "BT01/033#1 on RC, event 908 (your vanguard performed Legion): up to one of your opponent's front row rear-guards retired",
+      "text": "{AUTO}{{RC}}:When your vanguard Legion, choose up to one rear-guard in your opponent's front row, and retire it.",
+      "text_jp": "{AUTO}【{RC}】：あなたのヴァンガードが双闘した時、相手の前列のリアガードを１枚まで選び、退却させる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dragonman"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT16_041EN",
+    "base_score": 209
+  }
+}

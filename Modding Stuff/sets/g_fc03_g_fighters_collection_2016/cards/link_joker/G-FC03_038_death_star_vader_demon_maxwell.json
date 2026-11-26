@@ -1,0 +1,75 @@
+{
+  "code": "G-FC03/038",
+  "id": 22579,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Death Star-vader, Demon Maxwell",
+  "name_jp": "滅星輝兵 デモンマクスウェル",
+  "reading_jp": "滅星輝兵 デモンマクスウェル",
+  "flavor": "",
+  "illustrator": "ToMo",
+  "art": "../../art/printed/G-FC03_038_en.png",
+  "art_jp": "../../art/printed/G-FC03_038_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 24,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31133#0",
+      "_note": "Super mod row G-FC03/038#0 (their card 31133), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "{i:60}(Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "{i:60}（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンの表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:31133#1",
+      "_note": "Super mod row G-FC03/038#1 (their card 31133), imported as is",
+      "text": "{AUTO}:[Choose a unit in your back row, and lock it] When this unit is placed on {GC}, you may pay the cost. If you do, this unit gets {SHIELD}5000 until end of that battle.",
+      "text_jp": "{AUTO}：[あなたの後列のユニットを１枚選び、呪縛する]このユニットが{GC}に登場した時、コストを払ってよい。払ったら、そのバトル中、このユニットの{SHIELD}5000。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Golem"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "RR",
+    "img": "gfc03_038",
+    "base_score": 119
+  }
+}

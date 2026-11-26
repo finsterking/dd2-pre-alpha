@@ -1,0 +1,75 @@
+{
+  "code": "BT14/048",
+  "id": 17348,
+  "base": "BT01/044",
+  "ability_table": "BT09",
+  "name": "Security Jewel Knight, Alwain",
+  "name_jp": "厳戒の宝石騎士 アルウィーン",
+  "reading_jp": "厳戒の宝石騎士 アルウィーン",
+  "flavor": "",
+  "illustrator": "Morechand",
+  "art": "../../art/printed/BT14_048_en.png",
+  "art_jp": "../../art/printed/BT14_048_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/048#0",
+      "entries": {
+        "steps[0].costs[0]": "BT09/047#0:steps[0].costs[1]",
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+        "steps[1].selects[0]": "BT09/092#0:steps[0].selects[0]",
+        "steps[1].effects[0]": "BT09/092#0:steps[0].effects[0]"
+      },
+      "set": {
+        "steps[0].costs[0].zone": "0x60009",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 275,
+        "steps[0].costs[0].grade": 3,
+        "steps[0].costs[0].grade_compare": 5,
+        "steps[0].costs[0].cost": "0x1000b",
+        "steps[0].conditions[0].filter_value": 2,
+        "steps[1].conditions[0].filter_value": 2,
+        "steps[1].selects[0].zone": "0x10009",
+        "steps[1].selects[0].filter": 2,
+        "steps[1].selects[0].filter_value": 275,
+        "steps[1].selects[0].grade": 3,
+        "steps[1].selects[0].grade_compare": 5,
+        "steps[1].selects[0].chooser": 0,
+        "steps[1].effects[0].amount": 5000
+      },
+      "_note": "BT02/048#0 (ACT RC, cost in step 0, clan 2 vanguard in step 1): cost = a grade 3 card with part 275 from the drop zone to the deck bottom (cost 0xB, zone 0x60009 = 3 exactly); a grade 3 unit with the part +5000 EOT. BT02/048#0's own step-1 condition is a Spike Brothers (16) vanguard: until 0.1.6 it was left at 16, so the cost was paid and nothing happened (review 2026-11-04)",
+      "_close": "exe-checked 2026-11-07 (notes/vgsim_exe_verify_20261107.md): cost candidates come from the cost selector for every type (0x1402dcd80); type 0xB = pay kind 0xc FightActReturnDeck",
+      "text": "{ACT}{{RC}}:[Choose a grade 3 card with \"Ashlei\" in its card name from your drop zone, and put it on the bottom of your deck] If you have a <<Royal Paladin>> vanguard, choose one of your grade 3 units with \"Ashlei\" in its card name, and that unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】：[あなたのドロップゾーンからカード名に「アシュレイ」を含むグレード３のカードを１枚選び、山札の下に置く]あなたの《ロイヤルパラディン》のヴァンガードがいるなら、あなたのカード名に「アシュレイ」を含むグレード３のユニットを１枚選び、そのターン中、{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT14_048EN",
+    "base_score": 203
+  }
+}

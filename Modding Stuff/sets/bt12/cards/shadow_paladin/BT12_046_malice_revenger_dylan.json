@@ -1,0 +1,54 @@
+{
+  "code": "BT12/046",
+  "id": 14246,
+  "base": "BT04/045",
+  "ability_table": "BT09",
+  "name": "Malice Revenger, Dylan",
+  "name_jp": "悪意の撃退者 ディラン",
+  "reading_jp": "悪意の撃退者 ディラン",
+  "flavor": "",
+  "illustrator": "touge666",
+  "art": "../../art/printed/BT12_046_en.png",
+  "art_jp": "../../art/printed/BT12_046_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "DarkMagic"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/053#0",
+      "set": {
+        "triggers[0].filter_value": 14201
+      },
+      "text": "{AUTO}{{RC}}:[{SB:1}] When this unit boosts ({i:38}) a unit named \"Revenger, Raging Form Dragon\", you may pay the cost. If you do, the boosted ({i:38}) unit gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：[{SB:1}]このユニットが「撃退者 レイジングフォーム・ドラゴン」を{i:38}（ブースト）した時、コストを払ってよい。払ったら、そのバトル中、{i:38}（ブースト）されたユニットの{POWER}5000。",
+      "_todo": true,
+      "_auto": "same shape as BT06/053#0: \"Circular Saw, Kiriel\"->\"Revenger, Raging Form Dragon\" at triggers[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT12_046EN",
+    "base_score": 203
+  }
+}

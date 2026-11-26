@@ -1,0 +1,70 @@
+{
+  "code": "EB12/023",
+  "id": 9723,
+  "base": "BT09/030",
+  "ability_table": "BT09",
+  "name": "Exorcism Regalia, Shiny Angel",
+  "name_jp": "祓いの神器 シャイニー・エンジェル",
+  "reading_jp": "祓いの神器 シャイニー・エンジェル",
+  "flavor": "",
+  "illustrator": "伊藤未生",
+  "art": "../../art/printed/EB12_023_en.png",
+  "art_jp": "../../art/printed/EB12_023_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 9,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "entries": {
+        "steps[0].selects[0]": "BT06/028#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT07/066#1:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "flags": 0,
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 58,
+        "steps[0].selects[0].number": "0x30001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 22,
+        "steps[0].effects[0].target_filters": 0,
+        "steps[0].effects[0].target_filter": 0,
+        "steps[0].effects[0].target_filter_value": 0
+      },
+      "_note": "BT04/013#0 frame (placed on RC, no cost): up to 3 cards with part 58 from your drop zone (BT06/028#0's select) into your soul (action 22 on the chosen cards)",
+      "text": "{AUTO}:When this unit is placed on {RC}, choose up to three cards with \"Regalia\" in its card name from your drop zone, and put them into your soul.",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時、あなたのドロップゾーンからカード名に「神器」を含むカードを３枚まで選び、ソウルに置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "EB12_023EN",
+    "base_score": 139
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "code": "BT12/001",
+  "id": 14201,
+  "base": "BT05/004",
+  "ability_table": "BT09",
+  "name": "Revenger, Raging Form Dragon",
+  "name_jp": "撃退者 レイジングフォーム・ドラゴン",
+  "reading_jp": "撃退者 レイジングフォーム・ドラゴン",
+  "flavor": "",
+  "illustrator": "DaisukeIzuka",
+  "art": "../../art/printed/BT12_001_en.png",
+  "art_jp": "../../art/printed/BT12_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "WildFire_Dark"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0092#5",
+      "steps": {
+        "1": "EB01/034#2:0"
+      },
+      "entries": {
+        "steps[0].costs[0]": "BT09/007#0:steps[0].costs[1]"
+      },
+      "clear": [
+        "steps[0].effects[1]",
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": "0x10000",
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 218,
+        "steps[0].costs[0].cost": "0x30007",
+        "steps[0].selects[0].zone": "0x40055",
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].selects[0].number": "0x1000c",
+        "steps[0].effects[0].action": 132,
+        "steps[1].effects[0].amount": 10000,
+        "steps[0].selects[0].chooser": 256
+      },
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[Choose three of your rear-guards with \"Revenger\" in its card name, and retire them] At the end of the battle that this unit attacked, you may pay the cost. If you do, choose up to one \"Revenger, Raging Form Dragon\" from your hand, ride it as {STAND}, and choose your vanguard, and that unit gets {POWER}10000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[あなたのカード名に「撃退者」を含むリアガードを３枚選び、退却させる]このユニットがアタックしたバトルの終了時、コストを払ってよい。払ったら、あなたの手札から「撃退者 レイジングフォーム・ドラゴン」を１枚まで選び、{STAND}でライドし、あなたのヴァンガードを１枚選び、そのターン中、{POWER}10000。",
+      "_note": "PR/0092#5 (event 11, end of the battle this unit attacked, VC) + LB4 header; cost [retire three Revenger RGs] = BT09/007#0 retire cost (zone 0x30001, type 7) with count 3 and filter 2 = 218 (name-part filtered retire cost: real BT08/004#1 'Musketeer'; Phantom Blaster Dragon BT04/001#1 = the same cost with clan 5); select = hand + same name as this card (0x40055), number mode 0xC + chooser 256 (up to one) -> ride as {STAND} (action 132), exactly the real DZ-LBT01/008#0 / D-BT06/010#0 ride-from-hand select; step 1 = choose your vanguard, +10000 until end of turn (EB01/034#2 step 0)"
+    },
+    {
+      "from": "EB02/008#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 1
+      },
+      "_note": "EB02/008#0 ([CB1] attacks, +3000) on VC only",
+      "text": "{AUTO}{{VC}}:[{CB:1}] When this unit attacks, you may pay the cost. If you do, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]このユニットがアタックした時、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "BT12_001EN",
+    "base_score": 203
+  }
+}

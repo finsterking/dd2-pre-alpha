@@ -1,0 +1,64 @@
+{
+  "code": "BT16/055",
+  "id": 17855,
+  "base": "BT09/025",
+  "ability_table": "BT09",
+  "name": "Blue Storm Marine General, Ianis",
+  "name_jp": "蒼嵐水将 イアニス",
+  "reading_jp": "蒼嵐水将 イアニス",
+  "flavor": "",
+  "illustrator": "ひと和",
+  "art": "../../art/printed/BT16_055_en.png",
+  "art_jp": "../../art/printed/BT16_055_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 1,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "TD07/005#0",
+      "clear": [
+        "steps[0].conditions[1]"
+      ],
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].kind": 53,
+        "steps[0].conditions[0].count": 3,
+        "steps[0].conditions[0].count_compare": 1
+      },
+      "_note": "TD07/005#0 (attack hits a vanguard, event 14, draw) on RC, third battle or more (kind 53), no clan condition",
+      "text": "{AUTO}{{RC}}:When this unit's attack hits a vanguard, if it is the third battle of that turn or more, draw a card.",
+      "text_jp": "{AUTO}【{RC}】：このユニットのアタックがヴァンガードにヒットした時、そのターンで３回目以降のバトル中なら、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Aquaroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT16_055EN",
+    "base_score": 209
+  }
+}

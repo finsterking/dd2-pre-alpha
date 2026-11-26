@@ -1,0 +1,60 @@
+{
+  "code": "BT15/078",
+  "id": 17678,
+  "base": "BT07/014",
+  "ability_table": "BT09",
+  "name": "Silver Thorn, Upright Lion",
+  "name_jp": "銀の茨 アップライト・ライオン",
+  "reading_jp": "銀の茨 アップライト・ライオン",
+  "flavor": "The secret to be a top-class tamer is to not get eaten.",
+  "illustrator": "萩谷薫",
+  "art": "../../art/printed/BT15_078_en.png",
+  "art_jp": "../../art/printed/BT15_078_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 16,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT07/004#1",
+      "entries": {
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle": 2,
+        "triggers[0].event": 906,
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 252,
+        "steps[0].conditions[0].filter_value": 18
+      },
+      "_note": "BT07/004#1 (VC: your Pale Moon placed on RC from soul, event 395 -> +3000 EOT) on RC with a Silver Thorn unit (part 252) and a Pale Moon vanguard, on engine event 906 (10.6.92 otherev.c: the game's 395 for your OTHER units only; until 0.1.16 on 395, which also took this unit itself)",
+      "text": "{AUTO}{{RC}}:When another of your units with \"Silver Thorn\" in its card name is placed on {RC} from soul, if you have a <<Pale Moon>> vanguard, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：他のあなたのカード名に「銀の茨」を含むユニットがソウルから{RC}に登場した時、あなたの《ペイルムーン》のヴァンガードがいるなら、そのターン中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Chimera"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT15_078EN",
+    "base_score": 207
+  }
+}

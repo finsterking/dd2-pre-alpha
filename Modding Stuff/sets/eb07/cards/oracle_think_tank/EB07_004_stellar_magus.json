@@ -1,0 +1,122 @@
+{
+  "code": "EB07/004",
+  "id": 14654,
+  "base": "BT09/029",
+  "ability_table": "BT09",
+  "name": "Stellar Magus",
+  "name_jp": "ステラ・メイガス",
+  "reading_jp": "ステラ・メイガス",
+  "flavor": "",
+  "illustrator": "田所哲平",
+  "art": "../../art/printed/EB07_004_en.png",
+  "art_jp": "../../art/printed/EB07_004_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "AerialMagicCircle"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT01/059#0",
+      "steps": {
+        "1": "BT04/039#0:0",
+        "2": "BT06/004#0:1",
+        "3": "BT06/004#0:3",
+        "4": "BT01/059#0:0"
+      },
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]"
+      },
+      "clear": [
+        "steps[0].selects[0]",
+        "steps[0].effects[0]",
+        "steps[3].effects[1]"
+      ],
+      "set": {
+        "steps": 5,
+        "circle_count": 2,
+        "circle": "0x20001",
+        "triggers[0].event": 12,
+        "flags": "0x10000",
+        "steps[0].conditions[0].filter_value": 3,
+        "steps[0].costs_count": 1,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].selects_count": 0,
+        "steps[0].effects_count": 0,
+        "steps[1].conditions_count": 1,
+        "steps[1].conditions[0].kind": 1050,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].filters": 0,
+        "steps[1].conditions[0].filter": 0,
+        "steps[1].conditions[0].filter_value": 0,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 0,
+        "steps[2].conditions_count": 1,
+        "steps[2].conditions[0].kind": 1051,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].filters": 0,
+        "steps[2].conditions[0].filter": 0,
+        "steps[2].conditions[0].filter_value": 0,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].conditions[0].count_compare": 0,
+        "steps[1].selects[0].filters": 1,
+        "steps[1].selects[0].filter": 16,
+        "steps[1].selects[0].filter_value": 3,
+        "steps[1].selects[0].number": "0x10001",
+        "steps[1].selects[0].chooser": 0,
+        "steps[1].effects_count": 1,
+        "steps[1].effects[0].action": 520,
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].amount": 0,
+        "steps[3].conditions_count": 1,
+        "steps[3].conditions[0].kind": 1052,
+        "steps[3].conditions[0].zone": 0,
+        "steps[3].conditions[0].filters": 0,
+        "steps[3].conditions[0].filter": 0,
+        "steps[3].conditions[0].filter_value": 0,
+        "steps[3].conditions[0].count": 0,
+        "steps[3].conditions[0].count_compare": 0,
+        "steps[4].conditions_count": 1,
+        "steps[4].conditions[0].kind": 1053,
+        "steps[4].conditions[0].zone": 0,
+        "steps[4].conditions[0].filters": 0,
+        "steps[4].conditions[0].filter": 0,
+        "steps[4].conditions[0].filter_value": 0,
+        "steps[4].conditions[0].count": 0,
+        "steps[4].conditions[0].count_compare": 0,
+        "steps[3].selects[0].place": 0,
+        "steps[3].selects[0].number": "0x10001",
+        "steps[3].effects_count": 1,
+        "steps[3].effects[0].action": 10
+      },
+      "_note": "CB1 on attack; declare (engine declare.c), reveal; right: to hand, wrong: a damage face up",
+      "text": "{AUTO}{{VC}/{RC}}:[{CB:1}] When this unit attacks a vanguard, if you have an <<Oracle Think Tank>> vanguard, you may pay the cost. If you do, declare an <<Oracle Think Tank>> card name, and reveal the top card of your deck. If the revealed card is the card you declared, put that card into your hand, and if it is not, choose a card from your damage zone, and turn it face up.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[{CB:1}]このユニットがヴァンガードにアタックした時、あなたの《オラクルシンクタンク》のヴァンガードがいるなら、コストを払ってよい。払ったら、《オラクルシンクタンク》のカード名を１つ宣言し、あなたの山札の上を公開する。そのカードが宣言したカードなら、そのカードを手札に加え、違うなら、あなたのダメージゾーンから１枚選び、表にする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "EB07_004EN",
+    "base_score": 209
+  }
+}

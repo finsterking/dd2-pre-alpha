@@ -1,0 +1,60 @@
+{
+  "code": "BT12/065",
+  "id": 14265,
+  "base": "BT09/070",
+  "ability_table": "BT09",
+  "name": "Singularity Sniper",
+  "name_jp": "特異点を射抜く者",
+  "reading_jp": "特異点を射抜く者",
+  "flavor": "",
+  "illustrator": "touge666",
+  "art": "../../art/printed/BT12_065_en.png",
+  "art_jp": "../../art/printed/BT12_065_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 27,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "BlackBowArrow"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT08/061#0",
+      "entries": {
+        "steps[0].selects[0]": "D-SS04/001#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "D-SS04/001#1:steps[0].effects[0]",
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "D-SS04/T01#3:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle": 2,
+        "steps[0].conditions[0].filter_value": 15
+      },
+      "text": "{AUTO}{{RC}}:When this unit's attack hits a vanguard, if you have a <<Link Joker>> vanguard and your opponent has a locked card, choose one of your opponent's rear-guards, and lock it (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "text_jp": "{AUTO}【{RC}】：このユニットのアタックがヴァンガードにヒットした時、あなたの《リンクジョーカー》のヴァンガードがいて、相手の呪縛（ロック）カードがあるなら、相手のリアガードを１枚選び、呪縛する。（呪縛されたカードは、裏向きになり何もできない。持ち主のターンの終わりに表に戻る）",
+      "_note": "BT08/061#0 (RC, event 14 this unit's attack hits a vanguard): <<Link Joker>> vanguard (BT04/010#0, clan 15) AND your opponent has a locked card (D-SS04/T01#3's condition: kind 5 on 0x10065) -> one of your opponent's rear-guards locked (D-SS04/001#1). zone 0x10065 = your opponent's locked cards (zone-low qualifier 0x65 in the exe: player = opponent, locked flag; 0x64 = your locked cards, 0x66 = any player's; real D-SS04/T01#3 \"unlock all of your opponent's locked cards\" checks 0x10065 / targets 0xc0065, DZ-BT06/FFR18 \"any player's locked cards\" selects 0x10066). Rechecked 2026-11-03: was kind 162 \"any player has a locked card\""
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Fairy"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT12_065EN",
+    "base_score": 139
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "code": "BT13/S06",
+  "id": 14956,
+  "base": "BT08/001",
+  "ability_table": "BT09",
+  "name": "Original Saver, Zero",
+  "name_jp": "創世英雄 ゼロ",
+  "reading_jp": "創世英雄 ゼロ",
+  "flavor": "",
+  "illustrator": "村枝賢一",
+  "art": "../../art/printed/BT13_S06_en.png",
+  "art_jp": "../../art/printed/BT13_S06_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 6,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB01/034#2",
+      "steps": {
+        "1": "BT08/002#0:0"
+      },
+      "clear": [
+        "steps[0].effects[1]",
+        "steps[1].costs[0]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "steps": 2,
+        "triggers[0].filter_value": 14,
+        "steps[0].effects[0].amount": 10000,
+        "steps[1].effects[0].action": 1,
+        "steps[1].effects[0].amount": -5000,
+        "steps[1].effects[0].amount2": 0
+      },
+      "_note": "Break Ride template EB01/034#2: your vanguard +10000, opponent's vanguard -5000 EOT (BT08/002#0's select)",
+      "text": "{AUTO}{LB:4}(This ability is active if you have four or more damage):When a <<Dimension Police>> rides this unit, choose your vanguard, and until end of turn, that unit gets {POWER}10000 and choose one of your opponent's vanguard, and until end of turn, that unit gets {i:11}5000.",
+      "text_jp": "{AUTO}{LB:4}（あなたのダメージが４枚以上で有効）：《ディメンジョンポリス》がこのユニットにライドした時、あなたのヴァンガードを１枚選び、そのターン中、{POWER}10000し、相手のヴァンガードを１枚選び、そのターン中、{i:11}5000。",
+      "_hand": true
+    },
+    {
+      "from": "BT02/009#1",
+      "set": {
+        "triggers[0].filter_value": 14,
+        "steps[0].effects[0].amount": 2000
+      },
+      "text": "{AUTO}{{VC}}:When this unit is boosted ({i:38}) by a <<Dimension Police>>, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットが《ディメンジョンポリス》に{i:38}（ブースト）された時、そのバトル中、このユニットの{POWER}2000。",
+      "_todo": true,
+      "_auto": "same shape as BT02/009#1: <<Spike Brothers>>-><<Dimension Police>> at triggers[0].filter_value; 3000->2000 at steps[0].effects[0].amount"
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "BT13/006"
+}

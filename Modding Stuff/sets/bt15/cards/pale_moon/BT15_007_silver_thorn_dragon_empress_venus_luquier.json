@@ -1,0 +1,101 @@
+{
+  "code": "BT15/007",
+  "id": 17607,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Silver Thorn Dragon Empress, Venus Luquier",
+  "name_jp": "銀の茨の竜女皇 ヴィーナス・ルキエ",
+  "reading_jp": "銀の茨の竜女皇 ヴィーナス・ルキエ",
+  "flavor": "Come with me, my Silver Thorn Servants!",
+  "illustrator": "雅",
+  "art": "../../art/printed/BT15_007_en.png",
+  "art_jp": "../../art/printed/BT15_007_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 7,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT07/004#0",
+      "steps": {
+        "1": "BT07/004#0:0"
+      },
+      "entries": {
+        "steps[0].effects[0]": "BT03/055#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].selects[0]",
+        "steps[1].costs[0]"
+      ],
+      "set": {
+        "flags": 1,
+        "steps": 2,
+        "steps[0].costs[0].cost": "0x20001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 252,
+        "steps[0].effects[0].amount": 2,
+        "steps[1].selects[0].zone": "0x800E3",
+        "steps[1].selects[0].filters": 2,
+        "steps[1].selects[0].filter": "0x10010",
+        "steps[1].selects[0].filter_value": 18,
+        "steps[1].selects[0].filter2": 10,
+        "steps[1].selects[0].filter2_value": 1,
+        "steps[1].selects[0].filter3": 0,
+        "steps[1].selects[0].filter3_value": 0,
+        "steps[1].selects[0].grade": 6,
+        "steps[1].selects[0].grade_compare": 2,
+        "steps[1].selects[0].place": 0,
+        "steps[1].selects[0].number": "0x50022",
+        "steps[1].selects[0].chooser": 256
+      },
+      "_note": "BT07/004#0 (Luquier: ACT VC LB4 [CB3], Pale Moon cards from the soul to separate RCs) with [CB2 of Silver Thorn cards], once per turn. Two steps (review 2026-11-05: a step chooses before its effects run, so in one step the two charged cards could not be chosen): step 0 Soul-Charge 2, step 1 (BT07/004#0's step without its cost) up to five Pale Moon units with the sum of their grades 6 or less (zone low 0xFD = engine 10.6.86 total-grade select with the fixed X = grade 6, compare 2, number mode 0x22; place 0 = separate RCs as BT07/004), called to separate RCs",
+      "_close": "2026-11-06: was zone low 0x77 + place 4. In game nothing could be called (user report): the game's 0x77 takes X from the last history-0x11 card (none here -> matches nothing) and place 4 is Alden's 'same column'. Now 0xFD (engine 10.6.86). Check in game: the sum stays <= 6 while picking.",
+      "text": "{ACT}{{VC}}{LB:4} (This ability is active if you have four or more damage):[{CB:2}-card with \"Silver Thorn\" in its card name] Soul-Charge 2, choose up to five <<Pale Moon>> cards with the sum of their grades being 6 or less from your soul, and call them to separate {RC}. This ability cannot be used for the rest of that turn.",
+      "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:2}-カード名に「銀の茨」を含むカード]{SC:2}し、あなたのソウルから《ペイルムーン》をグレードの合計が６以下になるように５枚まで選び、別々の{RC}にコールする。そのターン中、この能力は使えなくなる。",
+      "_hand": true
+    },
+    {
+      "from": "BT04/001#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 16203,
+        "steps[0].effects[0].amount": 2000
+      },
+      "text": "{CONT}{{VC}}:If you have a card named \"Silver Thorn Dragon Tamer, Luquier\" in your soul, this unit gets {POWER}2000.",
+      "text_jp": "{CONT}【{VC}】：あなたのソウルに「銀の茨の竜使い ルキエ」があるなら、このユニットの{POWER}2000。",
+      "_todo": true,
+      "_auto": "same shape as BT04/001#0: \"Blaster Dark\"->\"Silver Thorn Dragon Tamer, Luquier\" at steps[0].conditions[0].filter_value; 1000->2000 at steps[0].effects[0].amount"
+    },
+    {
+      "from": "BT09/002#2",
+      "_note": "Lord (BT09/002#2)",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack )",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "BT15_007EN",
+    "base_score": 209
+  }
+}

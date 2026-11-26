@@ -1,0 +1,68 @@
+{
+  "code": "G-BT06/065",
+  "id": 22385,
+  "base": "BT04/050",
+  "ability_table": "BT09",
+  "name": "Mage of the Rogue Eye, Arsur",
+  "name_jp": "鬼眼の魔道士 アルスル",
+  "reading_jp": "鬼眼の魔道士 アルスル",
+  "flavor": "",
+  "illustrator": "田口美穂",
+  "art": "../../art/printed/G-BT06_065_en.png",
+  "art_jp": "../../art/printed/G-BT06_065_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26363#0",
+      "set": {
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "_note": "Super row 26363#0 without cond 1074: GB1 CONT, retired for a cost counts as two (action 68)",
+      "_close": "exact: action 68 amount 2 (retail cost_weight)",
+      "text": "{CONT}{{RC}}{GB:1}:While you are retiring your rear-guards for the cost of your unit's ability, retiring this unit may be regarded as retiring two rear-guards.",
+      "text_jp": "{CONT}【{RC}】{GB:1}：あなたのユニットの能力のコストであなたのリアガードを退却させる際、このユニットを２枚分としてよい。",
+      "_hand": true
+    },
+    {
+      "from": "super:26363#1",
+      "_note": "Super mod row G-BT06/065#1 (their card 26363), imported as is; remapped steps[0].conditions[0].kind = 1074, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "steps[0].conditions[0].kind": 1074,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}:When this unit is put into the drop zone from {RC} for the cost of your unit's ability, return this card to your deck, and shuffle your deck.",
+      "text_jp": "{AUTO}：あなたのユニットの能力のコストで、このユニットが{RC}からドロップゾーンに置かれた時、このカードを山札に戻し、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "GBT06_065EN",
+    "base_score": 223
+  }
+}

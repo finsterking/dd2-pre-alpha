@@ -1,0 +1,59 @@
+; vanguard_of  0x140135ed0-0x140135f69  (153 bytes)
+; returns the vanguard's card RECORD (card id at +0)
+  140135ed0  push rbx
+  140135ed2  sub rsp, 0x20
+  140135ed6  mov rbx, rcx
+  140135ed9  mov ecx, 1
+  140135ede  call 0x140126390                                     ; sub_140126390
+  140135ee3  test al, al
+  140135ee5  je loc_140135f58
+  140135ee7  mov ecx, 1
+  140135eec  call 0x140125f20                                     ; sub_140125f20
+  140135ef1  cmp eax, -1
+  140135ef4  jne loc_140135efb
+  140135ef6  xor r9d, r9d
+  140135ef9  jmp loc_140135f09
+loc_140135efb:
+  140135efb  movsxd r9, eax
+  140135efe  shl r9, 7
+  140135f02  add r9, qword ptr [rbx + 0x9a50]
+loc_140135f09:
+  140135f09  test r9, r9
+  140135f0c  je loc_140135f58
+  140135f0e  mov r8d, dword ptr [r9 + 0x14]
+  140135f12  xor ecx, ecx
+  140135f14  test r8d, r8d
+  140135f17  jle loc_140135f58
+  140135f19  nop dword ptr [rax]
+loc_140135f20:
+  140135f20  test ecx, ecx
+  140135f22  js loc_140135f39
+  140135f24  cmp ecx, r8d
+  140135f27  jge loc_140135f39
+  140135f29  movsxd rax, ecx
+  140135f2c  imul rdx, rax, 0xb98
+  140135f33  add rdx, qword ptr [r9 + 0x20]
+  140135f37  jmp loc_140135f3b
+loc_140135f39:
+  140135f39  xor edx, edx
+loc_140135f3b:
+  140135f3b  cmp dword ptr [rdx + 0x324], 1
+  140135f42  jne loc_140135f51
+  140135f44  mov eax, dword ptr [rdx + 0x320]
+  140135f4a  shr eax, 0xd
+  140135f4d  test al, 1
+  140135f4f  je loc_140135f60
+loc_140135f51:
+  140135f51  inc ecx
+  140135f53  cmp ecx, r8d
+  140135f56  jl loc_140135f20
+loc_140135f58:
+  140135f58  xor eax, eax
+  140135f5a  add rsp, 0x20
+  140135f5e  pop rbx
+  140135f5f  ret
+loc_140135f60:
+  140135f60  mov rax, rdx
+  140135f63  add rsp, 0x20
+  140135f67  pop rbx
+  140135f68  ret

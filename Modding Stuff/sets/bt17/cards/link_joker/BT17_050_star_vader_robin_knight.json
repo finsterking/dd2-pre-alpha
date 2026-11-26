@@ -1,0 +1,83 @@
+{
+  "code": "BT17/050",
+  "id": 12750,
+  "base": "BT08/026",
+  "ability_table": "BT09",
+  "name": "Star-vader, Robin Knight",
+  "name_jp": "星輝兵 ロビンナイト",
+  "reading_jp": "星輝兵 ロビンナイト",
+  "flavor": "",
+  "illustrator": "ねじ太",
+  "art": "../../art/printed/BT17_050_en.png",
+  "art_jp": "../../art/printed/BT17_050_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 26,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "_note": "BT12/033#1 (ACT RC [CB1 & soul]: your opponent has a locked card: lock one) with 1013 instead of the clan vanguard, a front row rear-guard (0x3000f), and step 2 = D-SS04/001#1's lock step on the back row (0x30010)",
+      "steps": {
+        "2": "D-SS04/001#1:0"
+      },
+      "clear": [
+        "steps[2].costs[0]",
+        "steps[2].costs[1]"
+      ],
+      "entries": {
+        "steps[1].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].costs[1]": "BT02/057#0:steps[0].costs[0]",
+        "steps[1].conditions[1]": "D-SS04/T01#3:steps[0].conditions[0]",
+        "steps[1].selects[0]": "D-SS04/001#1:steps[0].selects[0]",
+        "steps[1].effects[0]": "D-SS04/001#1:steps[0].effects[0]"
+      },
+      "set": {
+        "steps": 3,
+        "steps[1].conditions[0].kind": 1093,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].filters": 0,
+        "steps[1].conditions[0].filter": 0,
+        "steps[1].conditions[0].filter_value": 15,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 0,
+        "steps[1].selects[0].zone": "0x3000f",
+        "steps[2].selects[0].zone": "0x30010"
+      },
+      "from": "BT02/048#0",
+      "text": "{ACT}{{RC}}:[{CB:1} & Put this unit into your soul] If your vanguard is Legion, and your opponent has a locked card, choose a rear-guard in your opponent's front row and back row, and lock them. (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "text_jp": "{ACT}【{RC}】：[{CB:1}，このユニットをソウルに置く]あなたのヴァンガードが双闘していて、相手の呪縛カードがあるなら、相手の、前列と後列の、リアガードを１枚ずつ選び、呪縛する。（呪縛されたカードは、裏向きになり何もできない。持ち主のターンの終わりに表に戻る）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT17_050EN",
+    "base_score": 138
+  }
+}

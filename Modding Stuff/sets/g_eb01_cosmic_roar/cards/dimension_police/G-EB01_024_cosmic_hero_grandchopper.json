@@ -1,0 +1,56 @@
+{
+  "code": "G-EB01/024",
+  "id": 31264,
+  "base": "BT08/047",
+  "ability_table": "BT09",
+  "name": "Cosmic Hero, Grandchopper",
+  "name_jp": "宇宙勇機 グランチョッパー",
+  "reading_jp": "宇宙勇機 グランチョッパー",
+  "flavor": "",
+  "illustrator": "魔界の住民",
+  "art": "../../art/printed/G-EB01_024_en.png",
+  "art_jp": "../../art/printed/G-EB01_024_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:5181#0",
+      "set": {
+        "triggers[0].event": 912,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "_note": "Super row 5181#0 (RC 1/turn [CB1], may pay: power 11000+ -> up to two other units +4000 EOT) on event 912 (this unit's power increased by your card's effect, gpower.c)",
+      "text": "{AUTO}{{RC}}{1/TURN}:[{CB:1}] When this unit's {i:11} is increased due to an effect from one of your cards, if this unit's {i:11} is 11000 or greater, you may pay the cost. If you do, choose up to two of your other units, and they get {POWER}4000 until end of turn. (It does not activate from increases due to boosting or guarding)",
+      "text_jp": "{AUTO}【{RC}】{1/TURN}：[{CB:1}]あなたのカードの効果で、このユニットのパワーが増加した時、このユニットのパワーが11000以上なら、コストを払ってよい。払ったら、他のあなたのユニットを２枚まで選び、そのターン中、{POWER}4000。（ブーストとガードによる増加では発動しない）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "geb01_024",
+    "base_score": 208
+  }
+}

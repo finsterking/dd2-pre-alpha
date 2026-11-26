@@ -1,0 +1,60 @@
+{
+  "code": "BT12/038",
+  "id": 14238,
+  "base": "BT07/019",
+  "ability_table": "BT09",
+  "name": "Amon's Follower, Fools Palm",
+  "name_jp": "アモンの眷族 フールズ・パーム",
+  "reading_jp": "アモンの眷族 フールズ・パーム",
+  "flavor": "",
+  "illustrator": "チェロキー",
+  "art": "../../art/printed/BT12_038_en.png",
+  "art_jp": "../../art/printed/BT12_038_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Slash_Dark"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT07/006#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT03/006#1:steps[1].conditions[0]"
+      },
+      "clear": [
+        "steps[0].conditions[1]"
+      ],
+      "set": {
+        "steps[0].conditions[0].filter_value": 17
+      },
+      "_note": "BT07/006#0 ([discard] placed on RC -> draw) with DI in soul >= 6",
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {RC}, if the number of <<Dark Irregulars>> in your soul is six or more, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}：[あなたの手札から１枚選び、捨てる]このユニットが{RC}に登場した時、あなたのソウルの《ダークイレギュラーズ》が６枚以上なら、コストを払ってよい。払ったら、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT12_038EN",
+    "base_score": 207
+  }
+}

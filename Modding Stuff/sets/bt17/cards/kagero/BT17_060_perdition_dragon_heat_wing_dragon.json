@@ -1,0 +1,69 @@
+{
+  "code": "BT17/060",
+  "id": 12760,
+  "base": "BT01/005",
+  "ability_table": "BT09",
+  "name": "Perdition Dragon, Heat Wing Dragon",
+  "name_jp": "煉獄竜 ヒートウイング・ドラゴン",
+  "reading_jp": "煉獄竜 ヒートウイング・ドラゴン",
+  "flavor": "",
+  "illustrator": "塚本陽子",
+  "art": "../../art/printed/BT17_060_en.png",
+  "art_jp": "../../art/printed/BT17_060_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 60,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT03/039#0",
+      "entries": {
+        "steps[0].selects[0]": "BT01/002#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT01/033#1:steps[0].effects[0]",
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]"
+      },
+      "set": {
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].selects[0].zone": "0x30012",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 0,
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x10001",
+        "circle_count": 2,
+        "circle": "0x20001"
+      },
+      "clear": [],
+      "_note": "BT03/039#0 (RC: your vanguard's drive check reveals a grade 3, event 0x5012f) on VC/RC without the clan, [CB1] (may pay): one of your opponent's rear-guards in this unit's column retired",
+      "_close": "exe-checked 2026-11-09 (notes/vgsim/guess_audit_20261109.md): event 303 is dispatcher case 0x1402d52f0 'your card (this one too)', so it also fires for this unit on VC; the exe trigger check honours the grade",
+      "text": "{AUTO}{{VC}/{RC}}:[{CB:1}] When your vanguard's drive check reveals a grade 3 card, you may pay the cost. If you do, choose one of your opponent's rear-guards in the same column as this unit, and retire it.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[{CB:1}]あなたのヴァンガードのドライブチェックでグレード３のカードがでた時、コストを払ってよい。払ったら、このユニットと同じ縦列にいる相手のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Flame Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT17_060EN",
+    "base_score": 203
+  }
+}

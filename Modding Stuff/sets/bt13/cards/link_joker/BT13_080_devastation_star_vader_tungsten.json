@@ -1,0 +1,57 @@
+{
+  "code": "BT13/080",
+  "id": 14910,
+  "base": "BT09/070",
+  "ability_table": "BT09",
+  "name": "Devastation Star-vader, Tungsten",
+  "name_jp": "撃滅の星輝兵 タングステン",
+  "reading_jp": "撃滅の星輝兵 タングステン",
+  "flavor": "",
+  "illustrator": "藤ちょこ",
+  "art": "../../art/printed/BT13_080_en.png",
+  "art_jp": "../../art/printed/BT13_080_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 28,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/010#0",
+      "entries": {
+        "steps[0].conditions[0]": "D-SS04/T01#3:steps[0].conditions[0]"
+      },
+      "set": {
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].amount": 4000
+      },
+      "_note": "BT04/010#0 with 'your opponent has a locked card' (kind 5 zone 0x10065, D-SS04/T01#3), +4000. Until 0.1.15 kind 162 (your own rear-guards in the game)",
+      "text": "{AUTO}{{RC}}:When this unit attacks a vanguard, if your opponent has a locked card, this unit gets {POWER}4000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがヴァンガードにアタックした時、相手の呪縛カードがあるなら、そのバトル中、このユニットの{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyberoid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT13_080EN",
+    "base_score": 139
+  }
+}

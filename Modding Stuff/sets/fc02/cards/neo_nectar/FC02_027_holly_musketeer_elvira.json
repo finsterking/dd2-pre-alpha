@@ -1,0 +1,103 @@
+{
+  "code": "FC02/027",
+  "id": 32027,
+  "base": "BT05/009",
+  "ability_table": "BT09",
+  "name": "Holly Musketeer, Elvira",
+  "name_jp": "柊の銃士 エルヴィーラ",
+  "reading_jp": "柊の銃士 エルヴィーラ",
+  "flavor": "",
+  "illustrator": "おにねこ",
+  "art": "../../art/printed/FC02_027_en.png",
+  "art_jp": "../../art/printed/FC02_027_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 54,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT03/041#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[1]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": "0x10000",
+        "triggers[0].event": 261,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 167,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].effects[0].target": "0x210000"
+      },
+      "_note": "BT03/041#0 (VC: your unit placed on RC + trigger filter) on event 261 (your unit placed on RC by your card's ability), Musketeer (part 167), LB4, [CB1] (may pay): +1 critical EOT",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:1}] When your card with \"Musketeer\" in its card name is placed on {RC} due to an effect from one of your cards, you may pay the cost. If you do, this unit gets {CRIT}1 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:1}]あなたのカードの効果で、あなたのカード名に「銃士」を含むカードが{RC}に登場した時、コストを払ってよい。払ったら、そのターン中、このユニットの{CRIT}１。",
+      "_hand": true
+    },
+    {
+      "from": "BT02/057#0",
+      "steps": {
+        "1": "EB03/014#1:0",
+        "2": "EB03/014#1:1"
+      },
+      "entries": {
+        "steps[0].costs[0]": "PR/0005#0:steps[0].costs[0]",
+        "steps[0].costs[1]": "BT04/001#1:steps[0].costs[1]",
+        "steps[3].effects[0]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].effects[0]",
+        "steps[1].conditions[0]",
+        "steps[1].costs[0]"
+      ],
+      "set": {
+        "steps": 4,
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].costs[0].cost": "0x10002",
+        "steps[0].costs[1].cost": "0x10007",
+        "steps[0].costs[1].filters": 1,
+        "steps[0].costs[1].filter": 2,
+        "steps[0].costs[1].filter_value": 167,
+        "steps[1].effects[0].target_number": 5,
+        "steps[2].selects[0].filter": 2,
+        "steps[2].selects[0].filter_value": 167,
+        "steps[2].selects[0].number": "0x10002",
+        "steps[2].selects[0].place": 0,
+        "steps[3].effects[0].target": 1
+      },
+      "_note": "BT02/057#0's ACT frame on VC with [SB1 & retire one of your Musketeer rear-guards] and EB03/014#1's look / call steps: look at five, up to one Musketeer called, shuffle",
+      "text": "{ACT}{{VC}}:[{SB:1} & Choose one of your rear-guards with \"Musketeer\" in its card name, and retire it] Look at five cards from the top of your deck, search for up to one card with \"Musketeer\" in its card name from among them, call it to {RC}, and shuffle your deck.",
+      "text_jp": "{ACT}【{VC}】：[{SB:1}，あなたのカード名に「銃士」を含むリアガードを１枚選び、退却させる]あなたの山札の上から５枚見て、カード名に「銃士」を含むカードを１枚まで探し、{RC}にコールし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "-",
+    "img": "FC02_027EN",
+    "base_score": 203
+  }
+}

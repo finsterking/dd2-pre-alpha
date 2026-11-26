@@ -1,0 +1,65 @@
+{
+  "code": "TD16/009",
+  "id": 17769,
+  "base": "BT09/037",
+  "ability_table": "BT09",
+  "name": "Rebellion Liberator, Polyus",
+  "name_jp": "抗いの解放者 ポリウス",
+  "reading_jp": "抗いの解放者 ポリウス",
+  "flavor": "",
+  "illustrator": "五浦マリ",
+  "art": "../../art/printed/TD16_009_en.png",
+  "art_jp": "../../art/printed/TD16_009_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT08/087#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "triggers[0].event": 2,
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x10006",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 2,
+        "steps[0].conditions[0].filter_value": 193,
+        "steps[0].conditions[0].count": 4,
+        "steps[0].conditions[0].count_compare": 1
+      },
+      "_note": "BT08/087#0 ([discard] ..., may pay: draw) on event 2 (placed on RC), four or more other units with Liberator (kind 7 on 0x10006, part 193)",
+      "text": "{AUTO}{{RC}}:[Choose a card from your hand, and discard it] When this unit is placed on {RC}, if the number of other vanguard or rear-guards you have with \"Liberator\" in its card name is four or more, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}：[あなたの手札から１枚選び、捨てる]このユニットが{RC}に登場した時、他のあなたのカード名に「解放者」を含む、ヴァンガードかリアガードが４枚以上なら、コストを払ってよい。払ったら、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "TD16_009EN",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "code": "BT13/060",
+  "id": 14890,
+  "base": "BT09/100",
+  "ability_table": "BT09",
+  "name": "Stealth Fiend, Mashiromomen",
+  "name_jp": "忍妖 マシロモメン",
+  "reading_jp": "忍妖 マシロモメン",
+  "flavor": "",
+  "illustrator": "Morechand",
+  "art": "../../art/printed/BT13_060_en.png",
+  "art_jp": "../../art/printed/BT13_060_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 20,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/059#0",
+      "set": {
+        "steps[0].selects[0].filter_value": 9
+      },
+      "text": "{ACT}{{RC}}:[Put this unit into your soul] Choose up to one of your <<Nubatama>>, and that unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】：[このユニットをソウルに置く]あなたの《ぬばたま》を１枚まで選び、そのターン中、{POWER}3000。",
+      "_todo": true,
+      "_auto": "same shape as BT02/059#0: <<Royal Paladin>>-><<Nubatama>> at steps[0].selects[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Ghost"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "BT13_060EN",
+    "base_score": 179
+  }
+}

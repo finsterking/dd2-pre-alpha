@@ -1,0 +1,62 @@
+{
+  "code": "G-CHB01/S11",
+  "id": 24211,
+  "base": "BT05/009",
+  "ability_table": "BT09",
+  "name": "Rubellum Lily Splendorous Musketeer, Myra",
+  "name_jp": "姫小百合の精華銃士 マイラ",
+  "reading_jp": "姫小百合の精華銃士 マイラ",
+  "flavor": "",
+  "illustrator": "COGA",
+  "art": "../../art/printed/G-CHB01_S11_en.png",
+  "art_jp": "../../art/printed/G-CHB01_S11_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 54,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:14907#1",
+      "_note": "Super mod row G-CHB01/018#1 (their card 14907), imported as is; remapped steps[1].conditions[0].kind = 5, steps[1].conditions[0].zone = 0x360006",
+      "set": {
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[0].zone": "0x360006"
+      },
+      "text": "{ACT}{{VC}}{1/TURN}{GB:2}:[{SB:1} & Choose a face down card with \"Musketeer\" in its card name from your G zone, and turn it face up] If you have a heart card with \"Musketeer\" in its card name, until end of turn, this unit gets \"{AUTO}{{VC}}:When your unit with \"Musketeer\" in its card name is placed on {RC}, for each of your rear-guards with \"Musketeer\" in its card name, the unit that was placed gets {POWER}2000 until end of turn.\".",
+      "text_jp": "{ACT}【{VC}】{1/TURN}{GB:2}：[{SB:1}，あなたのＧゾーンから裏の「銃士」を含むカードを１枚選び、表にする]あなたの「銃士」を含むハーツカードがあるなら、そのターン中、このユニットは『{AUTO}【{VC}】：あなたの「銃士」を含むユニットが{RC}に登場した時、あなたの「銃士」を含むリアガード１枚につき、そのターン中、その登場したユニットの{POWER}2000。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:14907#2",
+      "_note": "Super mod hidden row G-CHB01/018#2 (granted)",
+      "set": {
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-CHB01/018"
+}

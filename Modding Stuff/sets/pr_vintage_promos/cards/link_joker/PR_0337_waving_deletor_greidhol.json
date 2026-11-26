@@ -1,0 +1,72 @@
+{
+  "code": "PR/0337",
+  "id": 27022,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Waving Deletor, Greidhol",
+  "name_jp": "波動する根絶者 グレイドール",
+  "reading_jp": "波動する根絶者 グレイドール",
+  "flavor": "",
+  "illustrator": "伊藤彰",
+  "art": "../../art/printed/PR_0337_en.png",
+  "art_jp": "../../art/printed/PR_0337_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 6,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26051#0",
+      "_note": "Super mod row PR/0337#0 (their card 26051), imported as is; remapped steps[0].costs[0].filter_value = 20905, steps[0].costs[1].filter_value = 406, steps[0].effects[0].action = 905, steps[0].effects[0].duration = 4, steps[0].effects[0].target = 0x2000e, steps[0].effects[0].amount = 0",
+      "clear": [
+        "steps[0].effects[1]",
+        "steps[0].effects[2]"
+      ],
+      "set": {
+        "steps[0].costs[0].filter_value": 31905,
+        "steps[0].costs[1].filter_value": 406,
+        "steps[0].effects[0].action": 905,
+        "steps[0].effects[0].duration": 4,
+        "steps[0].effects[0].target": "0x2000e",
+        "steps[0].effects[0].amount": 0
+      },
+      "text": "{ACT}{{VC}}{1/TURN}:[{SB:1}-card named \"Docking Deletor, Greion\" & Choose one of your rear-guards with \"Deletor\" in its card name, and retire it] Delete all of your opponent's vanguards. Your opponent chooses a card from his or her drop zone, and binds it face down (vanish delete).",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{SB:1}-「絆の根絶者 グレイヲン」，あなたのカード名に「根絶者」を含むリアガードを１枚選び、退却させる]相手のヴァンガードをすべてデリートし、相手は自分のドロップゾーンから１枚選び、裏でバインド（バニッシュデリート）する。",
+      "_hand": true
+    },
+    {
+      "from": "super:26051#1",
+      "_note": "Super mod row PR/0337#1 (their card 26051), imported as is; remapped steps[1].selects[0].filter_value = 20905",
+      "set": {
+        "steps[1].selects[0].filter_value": 31905
+      },
+      "text": "{AUTO}{{VC}}:[{CB:1}] When this unit's attack hits a vanguard, you may pay the cost. If you do, look at five cards from the top of your deck, search for up to one card named \"Docking Deletor, Greion\" from among them, put it into your soul, shuffle your deck, choose up to one of your opponent's rear-guards in the front row, retire it, your opponent chooses a card from his or her drop zone, and binds it face down (vanish delete).",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、あなたの山札の上から５枚見て、「絆の根絶者 グレイヲン」を１枚選び、ソウルに置き、その山札をシャッフルし、相手の前列のリアガードを１枚まで選び、退却させ、相手は自分のドロップゾーンから１枚選び、裏でバインド（バニッシュデリート）する。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Alien"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0337",
+    "base_score": 139
+  }
+}

@@ -1,0 +1,23 @@
+; sub_140133770  0x140133770-0x1401337bd  (77 bytes)
+  140133770  push rbx
+  140133772  sub rsp, 0x20
+  140133776  mov rbx, rcx
+  140133779  mov r9b, 1
+  14013377c  mov rcx, qword ptr [rcx + 0x9a18]
+  140133783  xor r8d, r8d
+  140133786  add rcx, 0x68
+  14013378a  mov edx, 0x35
+  14013378f  call 0x140112a30                                     ; sub_140112a30
+  140133794  test al, al
+  140133796  je loc_1401337b2
+  140133798  mov rcx, qword ptr [rbx + 0x9a18]
+  14013379f  mov edx, 0x35
+  1401337a4  add rcx, 0x68
+  1401337a8  add rsp, 0x20
+  1401337ac  pop rbx
+  1401337ad  jmp 0x1401126a0                                      ; sub_1401126a0
+loc_1401337b2:
+  1401337b2  mov eax, 1
+  1401337b7  add rsp, 0x20
+  1401337bb  pop rbx
+  1401337bc  ret

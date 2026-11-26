@@ -1,0 +1,90 @@
+{
+  "code": "BT17/054",
+  "id": 12754,
+  "base": "BT08/011",
+  "ability_table": "BT09",
+  "name": "Peony Musketeer, Toure",
+  "name_jp": "牡丹の銃士 トゥーレ",
+  "reading_jp": "牡丹の銃士 トゥーレ",
+  "flavor": "",
+  "illustrator": "萩谷薫",
+  "art": "../../art/printed/BT17_054_en.png",
+  "art_jp": "../../art/printed/BT17_054_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "entries": {
+        "steps[0].costs[0]": "BT04/001#1:steps[0].costs[1]",
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[3].effects[0]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps[0].costs[0].zone": "0x30006",
+        "steps[0].costs[0].cost": "0x10007",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 167,
+        "steps[0].conditions[0].kind": 1093,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps": 4,
+        "steps[1].effects[0].target_number": 4,
+        "steps[2].selects[0].zone": "0x1a0000",
+        "steps[2].selects[0].number": "0x10002",
+        "steps[2].selects[0].place": 0,
+        "steps[2].selects[0].chooser": 256,
+        "steps[2].selects[0].filters": 1,
+        "steps[2].selects[0].filter": 2,
+        "steps[2].selects[0].filter_value": 167,
+        "steps[3].effects[0].target": 1
+      },
+      "clear": [
+        "steps[0].selects[0]",
+        "steps[0].effects[0]",
+        "steps[1].conditions[0]",
+        "steps[1].costs[0]"
+      ],
+      "_note": "BT04/013#0 frame (placed on RC) [retire another Musketeer rear-guard (0x30006)] (may pay), 1013; then FC02/027#1's steps: look at four, up to one Musketeer to RC, shuffle",
+      "steps": {
+        "1": "EB03/014#1:0",
+        "2": "EB03/014#1:1"
+      },
+      "text": "{AUTO}:[Choose another of your rear-guards with \"Musketeer\" in its card name, and retire it] When this unit is placed on {RC}, if your vanguard is Legion, you may pay the cost. If you do, look at four cards from the top of your deck, search for up to one card with \"Musketeer\" in its card name from among them, call it to {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}：[他のあなたのカード名に「銃士」を含むリアガードを１枚選び、退却させる]このユニットが{RC}に登場した時、あなたのヴァンガードが双闘しているなら、コストを払ってよい。払ったら、あなたの山札の上から４枚見て、カード名に「銃士」を含むカードを１枚まで探し、{RC}にコールし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT17_054EN",
+    "base_score": 208
+  }
+}

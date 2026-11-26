@@ -1,0 +1,60 @@
+{
+  "code": "G-FC01/031",
+  "id": 31501,
+  "base": "BT01/004",
+  "ability_table": "BT09",
+  "name": "Divine Dragon Knight, Zahm",
+  "name_jp": "神龍騎士 ザーム",
+  "reading_jp": "神龍騎士 ザーム",
+  "flavor": "",
+  "illustrator": "ぴよ",
+  "art": "../../art/printed/G-FC01_031_en.png",
+  "art_jp": "../../art/printed/G-FC01_031_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを {VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:5401#1",
+      "_note": "Super mod row G-FC01/031#1 (their card 5401), imported as is; remapped triggers[0].filter_value = 31501",
+      "set": {
+        "triggers[0].filter_value": 31501
+      },
+      "text": "{AUTO}{{VC}}:[{CB:1}] When your opponent's rear-guard is retired due to an effect from one of your other cards, you may pay the cost. If you do, choose one of your opponent's rear-guards, and retire it.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]他のあなたのカードの効果で、相手のリアガードが退却した時、コストを払ってよい。払ったら、相手のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "gfc01_031",
+    "base_score": 203
+  }
+}

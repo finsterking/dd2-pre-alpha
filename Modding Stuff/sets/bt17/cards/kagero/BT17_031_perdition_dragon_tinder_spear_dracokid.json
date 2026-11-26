@@ -1,0 +1,81 @@
+{
+  "code": "BT17/031",
+  "id": 12731,
+  "base": "BT01/016",
+  "ability_table": "BT09",
+  "name": "Perdition Dragon, Tinder Spear Dracokid",
+  "name_jp": "煉獄竜 ティンダースピア・ドラコキッド",
+  "reading_jp": "煉獄竜 ティンダースピア・ドラコキッド",
+  "flavor": "",
+  "illustrator": "椿春雨",
+  "art": "../../art/printed/BT17_031_en.png",
+  "art_jp": "../../art/printed/BT17_031_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 60,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "D-LBT01/053#0",
+      "entries": {
+        "steps[0].effects[0]": "BT01/033#1:steps[0].effects[0]",
+        "steps[0].effects[1]": "DZ-BT06/098#1:steps[0].effects[0]",
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "steps[0].effects[0].target": "0x30012",
+        "triggers[0].join": 1,
+        "triggers[0].event": 30,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].conditions[0].kind": 1093,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "clear": [],
+      "_note": "D-LBT01/053#0's RC frame on event 30 (an attack hits a vanguard in the battle this boosted) [CB1] (may pay), 1013: retire (15) all of your opponent's rear-guards in this unit's column (0x30012), this unit into the soul",
+      "text": "{AUTO}{{RC}}:[{CB:1}] When an attack hits a vanguard during the battle this unit boosted ({i:38}), if your vanguard is Legion, you may pay the cost. If you do, retire all of your opponent's rear-guards in the same column as this unit, and put this unit into your soul.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}]このユニットが{i:38}（ブースト）したバトル中、アタックがヴァンガードにヒットした時、あなたのヴァンガードが双闘しているなら、コストを払ってよい。払ったら、このユニットと同じ縦列にいる相手のリアガードをすべて退却させ、このユニットをソウルに置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Flame Dragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT17_031EN",
+    "base_score": 203
+  }
+}

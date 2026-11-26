@@ -1,0 +1,62 @@
+{
+  "code": "PR/0373",
+  "id": 27368,
+  "base": "BT02/043",
+  "ability_table": "BT09",
+  "name": "Cheer Girl, Lucy",
+  "name_jp": "チアガール ルーシー",
+  "reading_jp": "チアガール ルーシー",
+  "flavor": "",
+  "illustrator": "Hirokorin",
+  "art": "../../art/printed/PR_0373_en.png",
+  "art_jp": "../../art/printed/PR_0373_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15151#0",
+      "_note": "Super mod row PR/0373#0 (their card 15151), imported as is; remapped steps[0].conditions[0].filter = 8, steps[0].conditions[0].filter_value = 63",
+      "set": {
+        "steps[0].conditions[0].filter": 8,
+        "steps[0].conditions[0].filter_value": 63
+      },
+      "text": "{AUTO}{{RC}}{GB:1}:When this unit boosts ({i:38}) a rear-guard with the charge ability, the boosted ({i:38}) unit gets {POWER}5000 until end of that battle, and at the end of that battle, put that unit on the bottom of your deck.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：このユニットが突撃能力を持つリアガードをブーストした時、そのバトル中、ブーストされたユニットの{POWER}5000し、そのバトルの終了時、そのユニットを山札の下に置く。",
+      "_hand": true
+    },
+    {
+      "from": "super:15151#1",
+      "_note": "Super mod hidden row PR/0373#1 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0373",
+    "base_score": 203
+  }
+}

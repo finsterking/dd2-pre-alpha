@@ -1,0 +1,57 @@
+; build_card_query  0x1400b9740-0x1400b9804  (196 bytes)
+; selector -> card query: zones, qualifiers, then filter pairs
+  1400b9740  mov qword ptr [rsp + 8], rbx
+  1400b9745  mov qword ptr [rsp + 0x10], rbp
+  1400b974a  mov qword ptr [rsp + 0x18], rsi
+  1400b974f  mov qword ptr [rsp + 0x20], rdi
+  1400b9754  push r14
+  1400b9756  sub rsp, 0x30
+  1400b975a  mov rdi, qword ptr [rsp + 0x60]
+  1400b975f  mov rsi, r9
+  1400b9762  mov r14, r8
+  1400b9765  mov rbx, rdx
+  1400b9768  movzx ebp, cx
+  1400b976b  test rdi, rdi
+  1400b976e  je loc_1400b97e9
+  1400b9770  mov rcx, rdi
+  1400b9773  call 0x14011af50                                     ; sub_14011af50
+  1400b9778  mov rdx, rbx
+  1400b977b  mov word ptr [rdi], bp
+  1400b977e  mov rcx, rdi
+  1400b9781  call 0x14011b9c0                                     ; sub_14011b9c0
+  1400b9786  mov rax, qword ptr [rip + 0xb43c63]                  ; 0x140bfd3f0 g_game
+  1400b978d  mov r9, rsi
+  1400b9790  mov rdx, rbx
+  1400b9793  mov qword ptr [rsp + 0x20], rdi
+  1400b9798  movzx ecx, bp
+  1400b979b  mov r8d, dword ptr [rax + 0x33dc]
+  1400b97a2  mov dword ptr [rdi + 0x644], r8d
+  1400b97a9  mov r8, r14
+  1400b97ac  call 0x1400b8980                                     ; zone_high_resolve
+  1400b97b1  mov r9, rsi
+  1400b97b4  mov qword ptr [rsp + 0x20], rdi
+  1400b97b9  mov r8, r14
+  1400b97bc  mov rdx, rbx
+  1400b97bf  movzx ecx, bp
+  1400b97c2  call 0x1400b5f50                                     ; zone_low_qualifiers
+  1400b97c7  xor ebx, ebx
+  1400b97c9  cmp dword ptr [rsi + 4], ebx
+  1400b97cc  jle loc_1400b97e9
+  1400b97ce  nop
+loc_1400b97d0:
+  1400b97d0  movsxd rax, ebx
+  1400b97d3  mov rdx, rdi
+  1400b97d6  inc rax
+  1400b97d9  lea rcx, [rsi + rax*8]
+  1400b97dd  call 0x1400b9060                                     ; query_filter_pair
+  1400b97e2  inc ebx
+  1400b97e4  cmp ebx, dword ptr [rsi + 4]
+  1400b97e7  jl loc_1400b97d0
+loc_1400b97e9:
+  1400b97e9  mov rbx, qword ptr [rsp + 0x40]
+  1400b97ee  mov rbp, qword ptr [rsp + 0x48]
+  1400b97f3  mov rsi, qword ptr [rsp + 0x50]
+  1400b97f8  mov rdi, qword ptr [rsp + 0x58]
+  1400b97fd  add rsp, 0x30
+  1400b9801  pop r14
+  1400b9803  ret

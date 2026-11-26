@@ -1,0 +1,71 @@
+{
+  "code": "G-TD12/009",
+  "id": 25029,
+  "base": "BT08/014",
+  "ability_table": "BT09",
+  "name": "Ravishing Maiden, Penelope",
+  "name_jp": "光華の乙女 ペネロペ",
+  "reading_jp": "光華の乙女 ペネロペ",
+  "flavor": "",
+  "illustrator": "齋藤タヶオ",
+  "art": "../../art/printed/G-TD12_009_en.png",
+  "art_jp": "../../art/printed/G-TD12_009_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15103#0",
+      "_note": "Super mod row G-TD12/009#0 (their card 15103), imported as is; remapped triggers[0].event = 64, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 1, triggers[0].filter2 = 0, triggers[0].filter2_value = 0, triggers[0].filter_value = 25029",
+      "set": {
+        "triggers[0].event": 64,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[0].filter_value": 25029
+      },
+      "text": "Bloom-{AUTO}{{RC}}:[{SB:1}] When your other unit with the same card name as this unit is placed on {RC}, you may pay the cost. If you do, choose up to three of your rear-guards, and until end of turn, they get {POWER}2000, and \"{AUTO}{{RC}}{GB:1}:When this unit boosts ({i:38}) a unit with the bloom ability, this unit gets {POWER}2000 until end of that battle.\".",
+      "text_jp": "開花-{AUTO}【{RC}】：[{SB:1}]このユニットと同名の他のあなたのユニットが{RC}に登場した時、コストを払ってよい。払ったら、あなたのリアガードを３枚まで選び、そのターン中、{POWER}2000し、『{AUTO}【{RC}】{GB:1}：このユニットが開花能力を持つユニットをブーストした時、そのバトル中、このユニットの{POWER}2000。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:15103#1",
+      "_note": "Super mod hidden row G-TD12/009#1 (granted)",
+      "set": {
+        "steps[0].conditions[0].filter": 8,
+        "steps[0].conditions[0].filter_value": 52
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD12_009EN",
+    "base_score": 208
+  }
+}

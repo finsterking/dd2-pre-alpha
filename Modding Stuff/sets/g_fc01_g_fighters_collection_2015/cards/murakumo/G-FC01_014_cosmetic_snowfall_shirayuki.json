@@ -1,0 +1,110 @@
+{
+  "code": "G-FC01/014",
+  "id": 31484,
+  "base": "BT09/009",
+  "ability_table": "BT09",
+  "name": "Cosmetic Snowfall, Shirayuki",
+  "name_jp": "淡雪化粧 シラユキ",
+  "reading_jp": "淡雪化粧 シラユキ",
+  "flavor": "",
+  "illustrator": "伊咲ウタ",
+  "art": "../../art/printed/G-FC01_014_en.png",
+  "art_jp": "../../art/printed/G-FC01_014_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 20,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを {VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:5384#1",
+      "set": {
+        "steps[2].conditions[0].filter_value": 430,
+        "steps[3].conditions[0].filter_value": 430,
+        "steps[2].conditions[0].kind": 5,
+        "steps[2].conditions[0].zone": "0x360006",
+        "steps[3].conditions[0].kind": 6,
+        "steps[3].conditions[0].zone": "0x360006",
+        "steps[0].selects[0].zone": "0x360006",
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[2].effects[0].action": 88,
+        "steps[2].effects[0].target": "0x6b0000",
+        "steps[2].effects[0].amount": 2,
+        "steps[2].effects[0].duration": 1,
+        "steps[3].effects[0].action": 88,
+        "steps[3].effects[0].target": "0x6b0000",
+        "steps[3].effects[0].amount": 3,
+        "steps[3].effects[0].duration": 1,
+        "steps[3].conditions[0].count_compare": 0
+      },
+      "_note": "Super row 5384#1 (placed on VC: choose a heart card, a same-name card from the deck to RC; Shirayuki heart: the end-of-turn return / bottom): their heart select (zone 0x760001 + filter 9) -> 0x360006. 2026-11-18 g_grants.py: the end-of-turn part is given to the called units (action 88 on 0x6B), not scheduled",
+      "text": "{AUTO}:When this unit is placed on {VC}, choose one of your heart cards, search your deck for up to one card with the same card name as that card, call it to {RC}, shuffle your deck, and if you have a heart card with \"Shirayuki\" in its card name, at the end of that turn, return the unit called with this effect to your hand, choose a card from your hand, discard it, and if you do not, at the end of that turn, put the unit called with this effect on the bottom of your deck.",
+      "text_jp": "{AUTO}：このユニットが {VC}に登場した時、あなたのハーツカードを１枚選び、あなたの山札からそのカードと同名のカードを１枚まで探し、 {RC}にコールし、その山札をシャッフルし、あなたのカード名に「シラユキ」を含むハーツカードがあるなら、そのターンの終了時、この効果でコールされたユニットを手札に戻し、あなたの手札から1枚選び、捨て、ないなら、そのターンの終了時、この効果でコールされたユニットを山札の下に置く。",
+      "_hand": true
+    },
+    {
+      "from": "super:5384#2",
+      "_note": "Super mod hidden row G-FC01/014#2 (granted). 2026-11-18 g_grants.py: given to each called unit: event 70 on RC, acting on this unit",
+      "set": {
+        "kind": 0,
+        "triggers[0].event": 70,
+        "triggers[0].scope": 2,
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].target": "0x210000"
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:5384#3",
+      "_note": "Super mod hidden row G-FC01/014#3 (granted). 2026-11-18 g_grants.py: given to each called unit: event 70 on RC, acting on this unit",
+      "set": {
+        "kind": 0,
+        "triggers[0].event": 70,
+        "triggers[0].scope": 2,
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].target": "0x210000"
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Ghost"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "gfc01_014",
+    "base_score": 209
+  }
+}

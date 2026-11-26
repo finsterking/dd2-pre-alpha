@@ -1,0 +1,112 @@
+{
+  "code": "G-BT03/040",
+  "id": 31570,
+  "base": "BT07/005",
+  "ability_table": "BT09",
+  "name": "Psychic of Storm, Rigil",
+  "name_jp": "風塵の異能者 リギル",
+  "reading_jp": "風塵の異能者 リギル",
+  "flavor": "",
+  "illustrator": "伊藤未生",
+  "art": "../../art/printed/G-BT03_040_en.png",
+  "art_jp": "../../art/printed/G-BT03_040_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/007#0",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT04/002#1:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].conditions[2]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "BT09/047#0:steps[0].costs[1]",
+        "steps[0].selects[0]": "BT04/075#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT04/002#0:steps[0].effects[0]",
+        "steps[0].effects[2]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "keyword": 0,
+        "active_kind": 0,
+        "active_value": 0,
+        "flags": 0,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].kind": 1007,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].conditions[2].zone": "0x60001",
+        "steps[0].conditions[2].filters": 0,
+        "steps[0].conditions[2].filter": 0,
+        "steps[0].conditions[2].filter_value": 0,
+        "steps[0].conditions[2].count": 4,
+        "steps[0].conditions[2].count_compare": 1,
+        "steps[0].costs[0].zone": "0x60001",
+        "steps[0].costs[0].cost": "0x4000b",
+        "steps[0].selects[0].filter_value": 30088,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 442,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].action": 441
+      },
+      "_note": "Legion (TD14's legion_act: DZ-BT09/008#0's shape on BT09/007#0's ACT VC frame, no LB): opponent's vanguard grade 3+, 1007, four or more drop cards; four drop cards to the deck bottom; up to one Psychic of Dust, Izaya (id 30088) from the deck: 442, 441, shuffle",
+      "text": "{ACT}{{VC}}:{i:55} \"Psychic of Dust, Izaya\" (If your opponent's vanguard is grade 3 or greater, this unit may return four cards from your drop zone into your deck once, search your deck for the specified card, and Legion)",
+      "text_jp": "{ACT}【{VC}】：{i:55} 「砂塵の異能者 イザヤ」（相手ヴァンガードがグレード３以上なら、このユニットは１度だけドロップゾーンから４枚山札に戻し、山札から指定カードを探し、双闘できる）",
+      "_hand": true
+    },
+    {
+      "from": "super:5477#1",
+      "_note": "Super mod row G-BT03/040#1 (their card 5477), imported as is; remapped steps[0].conditions[0].kind = 1006, steps[1].conditions[0].kind = 1006",
+      "set": {
+        "steps[0].conditions[0].kind": 1006,
+        "steps[1].conditions[0].kind": 1006
+      },
+      "text": "{AUTO}{{VC}}:[{CB:2}] When this unit attacks a vanguard, if this unit is Legion, and if the number of cards in your soul is ten or more, you may pay the cost. If you do, choose two of your opponent's rear-guards, and retire them. Then, if the number of cards in your soul is fifteen or more, choose one of your opponent's rear-guards, and retire it.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:2}]このユニットがヴァンガードにアタックした時、このユニットが双闘していて、あなたのソウルが10枚以上なら、コストを払ってよい。払ったら、相手のリアガードを２枚選び、退却させる。さらに、あなたのソウルが15枚以上なら、相手のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "super:5477#2",
+      "_note": "Super mod row G-BT03/040#2 (their card 5477), imported as is",
+      "text": "{ACT}{{VC}}{1/TURN}:[{SB:1}-card with the same card name as a unit on your {VC}]{SC:5}.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{SB:1}-あなたの{VC}にいるユニットと同名のカード]{SC:5}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT03_040EN",
+    "base_score": 207
+  }
+}

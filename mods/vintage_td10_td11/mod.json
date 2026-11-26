@@ -1,0 +1,51 @@
+﻿{
+    "schema":  "dd2-set-mod/v1",
+    "id":  "vintage_td10_td11",
+    "name":  "Vintage TD10 Purgatory Revenger + TD11 Star-vader Invasion (preview)",
+    "version":  "0.1.19",
+    "enabled":  true,
+    "priority":  11,
+    "overlay_mode":  "additive",
+    "target_exe_sha256":  "e5a4d4bbecd8d403235b90e549beacaa0b1319f716b7398211070985bcf226e1",
+    "content_counts":  {
+                           "cards":  34,
+                           "abilities":  28,
+                           "packs":  0
+                       },
+    "asset_root":  "assets",
+    "requires":  [
+                     "shared"
+                 ],
+    "set_id":  "TD10",
+    "card_id_range":  [
+                          13501,
+                          13617
+                      ],
+    "fragments":  {
+                      "cards":  "data/cards.json",
+                      "abilities":  "data/abilities.json"
+                  },
+    "precompiled_card_rows":  {
+                                  "file":  "compiled/card_rows.bin",
+                                  "row_size":  172,
+                                  "sha256":  "5be5929605393c884dc48e5809b8be51e1ea9563aa5358c190467ae5c8b634f2"
+                              },
+    "precompiled_ability_rows":  {
+                                     "file":  "compiled/ability_rows.bin",
+                                     "row_size":  7144,
+                                     "sha256":  "a92769618410bbdeeca760865f3acd532e1ef3fe3f88b4f0ccc04fc05986cb29"
+                                 },
+    "name_parts":  {
+                       "217":  {
+                                   "en":  "Star-vader",
+                                   "jp":  "星輝兵"
+                               },
+                       "218":  {
+                                   "en":  "Revenger",
+                                   "jp":  "撃退者"
+                               }
+                   },
+    "notes":  [
+                  "0.1.19: PREVIEW for in-game testing; abilities not on a game row are text-only placeholders (Modding Stuff/notes/bt11_plan_20261029.md). Name parts 214+ are this project\u0027s; renumber when handing the set to the original author."
+              ]
+}

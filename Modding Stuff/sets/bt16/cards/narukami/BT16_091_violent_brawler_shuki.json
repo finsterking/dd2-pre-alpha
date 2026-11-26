@@ -1,0 +1,65 @@
+{
+  "code": "BT16/091",
+  "id": 17891,
+  "base": "BT09/039",
+  "ability_table": "BT09",
+  "name": "Violent Brawler, Shuki",
+  "name_jp": "粗暴の喧嘩屋 シュウギ",
+  "reading_jp": "粗暴の喧嘩屋 シュウギ",
+  "flavor": "",
+  "illustrator": "茶壱",
+  "art": "../../art/printed/BT16_091_en.png",
+  "art_jp": "../../art/printed/BT16_091_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/007#0",
+      "set": {
+        "triggers[0].join": 1,
+        "triggers[0].event": 2,
+        "triggers[1].join": 0,
+        "triggers[1].event": 0,
+        "steps[0].conditions[0].kind": 1093,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].selects[0].number": "0x20001",
+        "steps[0].selects[0].chooser": 256
+      },
+      "_note": "BT06/007#0 (an opponent's rear-guard cannot intercept EOT) on event 2, condition 1013, up to two",
+      "text": "{AUTO}:When this unit is placed on {RC}, if your vanguard is Legion, choose up to two of your opponent's rear-guards, and those units cannot intercept ({i:37}) until end of turn.",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時、あなたのヴァンガードが双闘しているなら、相手のリアガードを２枚まで選び、そのターン中、そのユニットは{i:37}（インターセプト）できない。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT16_091EN",
+    "base_score": 209
+  }
+}

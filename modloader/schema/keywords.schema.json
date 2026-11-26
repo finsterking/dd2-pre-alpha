@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dd2mod.local/schema/keywords.schema.json",
+  "title": "Dear Days 2 keyword registry",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "display", "backend"],
+    "properties": {
+      "id": { "type": "string", "pattern": "^[a-z][a-z0-9_.-]*$" },
+      "display": { "type": "string" },
+      "reminder": { "type": "string" },
+      "backend": { "enum": ["alias", "vm", "native"] },
+      "tags": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+      "state": {
+        "type": "object",
+        "properties": {
+          "scope": { "enum": ["card", "unit", "player", "fight"] },
+          "lifetime": { "enum": ["ability", "battle", "turn", "while_zone", "fight"] },
+          "serializable": { "type": "boolean", "default": true }
+        },
+        "additionalProperties": true
+      },
+      "programs": { "type": "array", "items": { "type": "object" } },
+      "entrypoint": { "type": "string" }
+    },
+    "additionalProperties": true
+  }
+}
+

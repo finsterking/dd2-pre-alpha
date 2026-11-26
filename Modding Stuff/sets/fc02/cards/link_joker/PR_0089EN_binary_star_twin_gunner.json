@@ -1,0 +1,104 @@
+{
+  "code": "PR/0089EN",
+  "id": 32098,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Binary Star Twin Gunner",
+  "name_jp": "連星のツインガンナー",
+  "reading_jp": "連星のツインガンナー",
+  "flavor": "",
+  "illustrator": "touge666",
+  "art": "../../art/printed/PR_0089EN_en.png",
+  "art_jp": "../../art/printed/PR_0089EN_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 28,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/057#0",
+      "steps": {},
+      "entries": {
+        "steps[0].costs[1]": "PR/0005#0:steps[0].costs[0]",
+        "steps[0].selects[0]": "DZ-BT03/096#0:steps[0].selects[0]",
+        "steps[0].selects[1]": "DZ-BT03/096#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "D-SS04/001#1:steps[0].effects[0]",
+        "steps[0].effects[1]": "D-SS04/001#1:steps[0].effects[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].costs[0].cost": "0x20001",
+        "steps[0].costs[1].cost": "0x20002",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].selects[1].zone": "0x30010",
+        "steps[0].selects[1].number": "0x10001",
+        "steps[0].selects[1].chooser": 256,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 242,
+        "steps[0].effects[1].target": "0x1c0000",
+        "steps[0].effects[1].action": 242
+      },
+      "_note": "promo (EN): BT02/057#0's ACT frame (LB4, [CB2 & SB2]): one front row (0x3000f) and one back row (0x30010) rear-guard of your opponent locked (action 242, D-SS04/001#1)",
+      "text": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:2} & {SB:2}] Choose a rear-guard from your opponent's front row and back row, and lock them. (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "text_jp": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:2} & Soul-Blast 2] Choose a rear-guard from your opponent's front row and back row, and lock them. (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "_hand": true
+    },
+    {
+      "from": "EB02/008#0",
+      "entries": {
+        "steps[0].costs[0]": "BT03/002#1:steps[0].costs[1]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "circle_count": 1,
+        "circle": 1,
+        "triggers[0].event": 12,
+        "steps[0].costs[0].cost": "0x10004",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 16,
+        "steps[0].costs[0].filter_value": 15,
+        "steps[0].effects[0].amount": 5000
+      },
+      "_note": "promo (EN): EB02/008#0 on VC, event 12, [put one of your Link Joker rear-guards into the soul] (may pay): +5000 EOB",
+      "text": "{AUTO}{{VC}}:[Choose one of your <<Link Joker>> rear-guards, and put it into your soul] When this unit attacks a vanguard, you may pay the cost. If you do, this unit gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}{{VC}}:[Choose one of your <<Link Joker>> rear-guards, and put it into your soul] When this unit attacks a vanguard, you may pay the cost. If you do, this unit gets {POWER}5000 until end of that battle.",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyberoid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0089",
+    "base_score": 139
+  }
+}

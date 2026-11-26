@@ -1,0 +1,89 @@
+{
+  "code": "G-TD02/001",
+  "id": 31021,
+  "base": "BT03/018",
+  "ability_table": "BT09",
+  "name": "Shrouded Divine Knight, Gablade",
+  "name_jp": "朧の聖騎士 ガブレード",
+  "reading_jp": "朧の聖騎士 ガブレード",
+  "flavor": "",
+  "illustrator": "lack",
+  "art": "../../art/printed/G-TD02_001_en.png",
+  "art_jp": "../../art/printed/G-TD02_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "text": "(This card cannot be in your main deck)",
+      "text_jp": "（Ｇユニットはメインデッキに入れることができない）",
+      "_todo": true,
+      "_auto": "same shape as DZ-BT06/005#0"
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_note": "the Stride rule's text; its row (kind 8, cost 0x3001b, DZ-BT06/005#0) is on paragraph #0, as on retail DZ-BT06/005",
+      "_close": "exact: Stride works from the #0 row (engine gunits.c, user-confirmed 2026-10-30 on G-TD01/001)",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down. (When this card strides, it gains the power and card name of one heart. At the end of the turn, return it face up)",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように1枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。（超越した時、ハーツ１枚のパワーとカード名を得る。このユニットは、ターンの終わりに表で戻る）",
+      "_hand": true
+    },
+    {
+      "from": "BT04/002#0",
+      "clear": [
+        "steps[0].conditions[0]",
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "triggers[0].join": 1,
+        "triggers[0].event": 14,
+        "triggers[1].join": 0,
+        "triggers[1].event": 0,
+        "steps[0].selects[0].number": "0x10002",
+        "steps[0].selects[0].place": 0,
+        "steps[0].selects[0].grade": 2,
+        "steps[0].selects[0].grade_compare": 1,
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "circle_count": 1,
+        "circle": 1
+      },
+      "_note": "BT04/002#0 (deck search, call, shuffle) on event 14: VC: attack hits a vanguard, up to one grade 2 or greater card",
+      "entries": {},
+      "text": "{AUTO}{{VC}}:When this unit's attack hits a vanguard, search your deck for up to one grade 2 or greater card, call it to {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}【{VC}】：このユニットのアタックがヴァンガードにヒットした時、あなたの山札からグレード２以上のカードを１枚まで探し、{RC}にコールし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD02_001EN",
+    "base_score": 203
+  }
+}

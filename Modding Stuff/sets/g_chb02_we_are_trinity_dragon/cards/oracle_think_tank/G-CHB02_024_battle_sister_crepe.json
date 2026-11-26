@@ -1,0 +1,75 @@
+{
+  "code": "G-CHB02/024",
+  "id": 24274,
+  "base": "BT09/029",
+  "ability_table": "BT09",
+  "name": "Battle Sister, Crepe",
+  "name_jp": "バトルシスター くれーぷ",
+  "reading_jp": "バトルシスター くれーぷ",
+  "flavor": "",
+  "illustrator": "椿春雨",
+  "art": "../../art/printed/G-CHB02_024_en.png",
+  "art_jp": "../../art/printed/G-CHB02_024_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15395#0",
+      "_note": "Super mod row G-CHB02/024#0 (their card 15395), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{CONT}{{RC}}{GB:1} Oracle (Active when you have five or more cards in your hand):This unit gets {POWER}2000.",
+      "text_jp": "{CONT}【{RC}】{GB:1}神託（あなたの手札が５枚以上で有効）：このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:15395#1",
+      "_note": "Super mod row G-CHB02/024#1 (their card 15395), imported as is",
+      "text": "{AUTO}{{RC}}:[{CB:1}]‐card with \"Battle Sister\" in its card name] When this unit's attack hits a vanguard, if you have a grade 3 or greater vanguard with \"Battle Sister\" in its card name, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}-「バトルシスター」を含むカード]このユニットのアタックがヴァンガードにヒットした時、あなたの「バトルシスター」を含むグレード３以上のヴァンガードがいるなら、コストを払ってよい。払ったら、１枚引く。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 61
+      },
+      "_close": "exact",
+      "_note": "Oracle marker row: keyword 61 (filter 8 = 61 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCHB02_024EN",
+    "base_score": 209
+  }
+}

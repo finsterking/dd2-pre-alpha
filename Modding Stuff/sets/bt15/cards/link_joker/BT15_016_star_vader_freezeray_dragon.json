@@ -1,0 +1,77 @@
+{
+  "code": "BT15/016",
+  "id": 17616,
+  "base": "BT09/031",
+  "ability_table": "BT09",
+  "name": "Star-vader, Freezeray Dragon",
+  "name_jp": "星輝兵 フリーズレイ・ドラゴン",
+  "reading_jp": "星輝兵 フリーズレイ・ドラゴン",
+  "flavor": "I shall reward you, for your arrogance.",
+  "illustrator": "イシバシヨウスケ",
+  "art": "../../art/printed/BT15_016_en.png",
+  "art_jp": "../../art/printed/BT15_016_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 25,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/015#0",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "circle_count": 1,
+        "circle": 1,
+        "triggers[0].event": 590,
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "BT02/015#0 (AUTO, this unit +N until end of turn; the original author's BT12/063 frame) on VC with LB4 and no vanguard condition, on engine event 590 (bt12_e1.c: your opponent's rear-guard is locked due to an effect from one of your cards, one trigger per locked rear-guard): +3000 per lock. Until 0.1.15 a CONT approximation (+3000 while any card is locked)",
+      "text": "{AUTO}{{VC}}{LB:4} (This ability is active if you have four or more damage): When your opponent's rear-guard is locked due to an effect from one of your cards, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：あなたのカードの効果で、相手のリアガードが呪縛された時、そのターン中、このユニットの{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/033#1",
+      "entries": {
+        "steps[0].effects[0]": "D-SS04/001#1:steps[0].effects[0]"
+      },
+      "set": {
+        "triggers[0].event": 391,
+        "steps[0].selects[0].zone": "0x3000e",
+        "steps[0].selects[0].chooser": 256
+      },
+      "_note": "BT01/033#1 (VC AUTO: choose a rear-guard) on event 391 (a card put into your damage zone, BT13/009): up to one opponent's rear-guard locked (action 242)",
+      "text": "{AUTO}{{VC}}: When a card is put into your damage zone, choose up to one of your opponent's rear-guards, and lock it. (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "text_jp": "{AUTO}【{VC}】：あなたのカードがダメージゾーンに置かれた時、相手のリアガードを１枚まで選び、呪縛する。（呪縛されたカードは裏向きになり何もできない。持ち主のターンの終わりに表に戻る）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "BT15_016EN",
+    "base_score": 139
+  }
+}

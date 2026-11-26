@@ -1,0 +1,76 @@
+{
+  "code": "MB/064",
+  "id": 27328,
+  "base": "BT09/018",
+  "ability_table": "BT09",
+  "name": "Mysterious Creator",
+  "name_jp": "ミステリアス・クリエイター",
+  "reading_jp": "ミステリアス・クリエイター",
+  "flavor": "",
+  "illustrator": "xiaji",
+  "art": "../../art/printed/MB_064_en.png",
+  "art_jp": "../../art/printed/MB_064_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 29,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17268#0",
+      "_note": "Super mod row MB/064#0 (their card 17268), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{{VC}/{RC}}{GB:1}:When this unit attacks a vanguard, this unit gets {POWER}4000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】{GB:1}：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only: Super row 17268#1 flagged",
+      "_close": "INEXACT: text only (action 905 amount 131073 / None: no mapping)",
+      "text": "Magia-{AUTO}:[{CB:1}] When this unit is placed on {RC} from soul, you may pay the cost. If you do, choose a card from your soul, call it to another {RC} in the same column as this unit, and at the end of that turn, put that unit into your soul.",
+      "text_jp": "奇術-{AUTO}：[{CB:1}]このユニットがソウルから{RC}に登場した時、コストを払ってよい。払ったら、あなたのソウルから１枚選び、このユニットと同じ縦列の他の{RC}にコールし、そのターンの終了時、そのユニットをソウルに置く。",
+      "_hand": true
+    },
+    {
+      "from": "super:17268#2",
+      "_note": "Super mod hidden row MB/064#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Succubus"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "mb_064",
+    "base_score": 209
+  }
+}

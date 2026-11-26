@@ -1,0 +1,61 @@
+{
+  "code": "BT12/012",
+  "id": 14212,
+  "base": "BT09/037",
+  "ability_table": "BT09",
+  "name": "Barcgal Liberator",
+  "name_jp": "ばーくがる・解放者",
+  "reading_jp": "ばーくがる・解放者",
+  "flavor": "",
+  "illustrator": "石田バル",
+  "art": "../../art/printed/BT12_012_en.png",
+  "art_jp": "../../art/printed/BT12_012_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Fang_Light"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT07/042#1",
+      "clear": [
+        "steps[0].costs[0]",
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 263,
+        "steps[1].selects[0].filter": 2,
+        "steps[1].selects[0].filter_value": 193
+      },
+      "text": "{AUTO}{{RC}}:When an attack hits a vanguard during the battle that this unit boosted ({i:38}) \"Blaster Blade Liberator\", look at up to three cards from the top of your deck, search for up to one card with \"Liberator\" in its card name from among them, call it to a {RC} as {REST}, and put the rest on the bottom of your deck in any order.",
+      "text_jp": "{AUTO}【{RC}】：このユニットが「ブラスター・ブレード・解放者」を{i:38}（ブースト）したバトル中、アタックがヴァンガードにヒットした時、あなたの山札の上から３枚まで見て、カード名に「解放者」を含むカードを１枚まで探し、{REST}で{RC}にコールし、残りのカードを山札の下に好きな順番で置く。",
+      "_note": "BT07/042#1 (Spring Breeze Messenger: event 30 attack hits a vanguard in the battle this unit boosted, look at up to three, up to one called to {RC} as {REST} (action 29, select mode 2, no place = any RC), the rest to the bottom in any order) without its cost; trigger filter 2 = 263 on the boosted unit (name part \"Blaster Blade Liberator\", event 30 trigger filter as BT10/026#1 / BT06/041#1; the part matches both printings BT10/S12 and TD08/006), search filter 2 = 193 (Liberator) instead of clan 6"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "BT12_012EN",
+    "base_score": 209
+  }
+}

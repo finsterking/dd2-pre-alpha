@@ -1,0 +1,212 @@
+{
+  "code": "BT14/015",
+  "id": 17315,
+  "base": "BT09/009",
+  "ability_table": "BT09",
+  "name": "Covert Demonic Dragon, Hyakki Vogue \"Яeverse\"",
+  "name_jp": "隠密魔竜 ヒャッキヴォーグ “Я”",
+  "reading_jp": "隠密魔竜 ヒャッキヴォーグ “Я”",
+  "flavor": "",
+  "illustrator": "DaisukeIzuka",
+  "art": "../../art/printed/BT14_015_en.png",
+  "art_jp": "../../art/printed/BT14_015_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/007#0",
+      "entries": {
+        "steps[0].costs[0]": "D-SS04/001#1:steps[0].costs[1]",
+        "steps[0].selects[0]": "BT09/092#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/092#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].costs[1]",
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 16,
+        "steps[0].costs[0].filter_value": 11,
+        "steps[0].costs[0].cost": "0x20022",
+        "steps[0].selects[0].zone": "0x10001",
+        "steps[0].selects[0].filter": 1,
+        "steps[0].selects[0].filter_value": 17315,
+        "steps[0].selects[0].number": "0x30001",
+        "steps[0].effects[0].amount": 10000
+      },
+      "_note": "BT09/007#0 (ACT VC LB4) with [lock two Murakumo rear-guards]: up to three of your units named this card +10000 EOT",
+      "text": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[Choose two of your <<Murakumo>> rear-guards, and lock them] Choose up to three of your \"Covert Demonic Dragon, Hyakki Vogue \"Яeverse\"\", and those units get {POWER}10000 until end of turn. (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[あなたの《むらくも》のリアガードを２枚選び、呪縛する]あなたの「隠密魔竜 ヒャッキヴォーグ “Я”」を３枚まで選び、そのターン中、{POWER}10000。（呪縛されたカードは、裏向きになり何もできない。持ち主のターンの終わりに表に戻る）",
+      "_hand": true
+    },
+    {
+      "from": "BT09/022#0",
+      "entries": {
+        "steps[1].selects[0]": "BT09/047#0:steps[0].selects[0]"
+      },
+      "clear": [
+        "steps[0].conditions[0]",
+        "steps[0].selects[0]"
+      ],
+      "set": {
+        "flags": "0x10000",
+        "triggers[0].join": 1,
+        "triggers[0].event": 1,
+        "triggers[1].join": 0,
+        "triggers[1].event": 0,
+        "steps[0].costs[0].cost": "0x20001",
+        "steps[1].selects[0].filter_value": 17315,
+        "steps[2].effects[0].amount": 3
+      },
+      "_note": "BT09/022#0 on event 1 (placed on VC), [CB2]: a card named this card from the deck to RC, shuffle, hidden row #3 returns it to the hand at the end of the turn",
+      "text": "{AUTO}:[{CB:2}] When this unit is placed on {VC}, you may pay the cost. If you do, search your deck for up to one card named \"Covert Demonic Dragon, Hyakki Vogue \"Яeverse\"\", call it to {RC}, shuffle your deck, and at the end of that turn, return that unit to your hand.",
+      "text_jp": "{AUTO}：[{CB:2}]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、あなたの山札から「隠密魔竜 ヒャッキヴォーグ “Я”」を１枚まで探し、{RC}にコールし、その山札をシャッフルし、そのターンの終了時、そのユニットを手札に戻す。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    },
+    {
+      "from": "BT09/022#1",
+      "set": {
+        "steps[0].effects[0].action": 28,
+        "steps[0].effects[0].target": "0x6b0000"
+      },
+      "_note": "hidden row #3: the called unit back to the hand at the end of the turn",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT09/019#2",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].amount": 15,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 17600
+      },
+      "_note": "hidden: on RC, this unit is also a <<Link Joker>> (BT09/019#2, action 382 on this card) while your vanguard is named as card 17600 (Omega Glendios / Яeverse Cradle grant it to Я rear-guards)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT09/019#2",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].amount": 15,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 17606
+      },
+      "_note": "hidden: on RC, this unit is also a <<Link Joker>> (BT09/019#2, action 382 on this card) while your vanguard is named as card 17606 (Omega Glendios / Яeverse Cradle grant it to Я rear-guards)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT09/019#2",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].amount": 15,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 32018
+      },
+      "_note": "hidden: on RC, this unit is also a <<Link Joker>> (BT09/019#2, action 382 on this card) while your vanguard is Edict Star-vader, Halcion (FC02/018 #1)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "DZ-BT07/116#1",
+      "entries": {
+        "steps[0].effects[1]": "DZ-BT04/071#0:steps[0].effects[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "steps[0].effects_count": 2,
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 32018,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0
+      },
+      "_note": "hidden CONT on RC (FC02/018 #0): while your vanguard is Halcion and you have four or more damage, this unit gets Boost (action 19, DZ-BT07/116#1) and Intercept (action 70, DZ-BT04/071#0)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT02/056#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "triggers[0].join": 2,
+        "triggers[0].event": 6,
+        "triggers[1].join": 2,
+        "triggers[1].event": 26,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 32018
+      },
+      "_note": "hidden AUTO (FC02/018 #0): when this unit is placed on GC (event 6) or intercepts (event 26) while your vanguard is Halcion with four or more damage, it gets 5000 Shield until end of that battle (BT02/056#0)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "BT14_015EN",
+    "base_score": 209
+  }
+}

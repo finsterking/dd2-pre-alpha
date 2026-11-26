@@ -1,0 +1,70 @@
+{
+  "code": "G-BT08/S25",
+  "id": 22805,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Dragon Masquerade, Harri",
+  "name_jp": "仮面の神竜使い ハリー",
+  "reading_jp": "仮面の神竜使い ハリー",
+  "flavor": "",
+  "illustrator": "叶之明",
+  "art": "../../art/printed/G-BT08_S25_en.png",
+  "art_jp": "../../art/printed/G-BT08_S25_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 7,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:7534#1",
+      "_note": "Super mod row G-BT05/002#1 (their card 7534), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002. 2026-11-18 g_grants.py: the end-of-turn part is given to the called units (action 88 on 0x6B), not scheduled",
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002",
+        "steps[0].effects[1].action": 88,
+        "steps[0].effects[1].target": "0x6b0000",
+        "steps[0].effects[1].amount": 2,
+        "steps[0].effects[1].duration": 1
+      },
+      "text": "Magia-{AUTO}{{VC}}{GB:3}:[{CB:2} & Choose one of your rear-guards, and put it into your soul] When this unit attacks a vanguard, you may pay the cost. If you do, choose up to three cards from your soul, and call them to separate RC. Then, if you have five or more rear-guards, your opponent chooses two of his or her rear-guards, and puts them into his or her soul. At the end of that turn, put the units called with this effect into your soul.",
+      "text_jp": "奇術-{AUTO}【{VC}】{GB:3}：[{CB:2}，あなたのリアガードを１枚選び、ソウルに置く]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、ソウルから３枚まで選び、別々の{RC}にコール。さらに、あなたのリアガードが５枚以上なら、相手は自分のリアガードを２枚選び、自分のソウルに置く。そのターンの終了時、この効果でコールしたユニットをソウルに置く。",
+      "_hand": true
+    },
+    {
+      "from": "super:7534#2",
+      "_note": "Super mod hidden row G-BT05/002#2 (granted). 2026-11-18 g_grants.py: given to each called unit: event 70 on RC, acting on this unit",
+      "set": {
+        "kind": 0,
+        "triggers[0].event": 70,
+        "triggers[0].scope": 2,
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].target": "0x210000"
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT05/002"
+}

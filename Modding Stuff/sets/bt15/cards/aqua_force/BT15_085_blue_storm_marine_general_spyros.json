@@ -1,0 +1,72 @@
+{
+  "code": "BT15/085",
+  "id": 17685,
+  "base": "BT09/025",
+  "ability_table": "BT09",
+  "name": "Blue Storm Marine General, Spyros",
+  "name_jp": "蒼嵐水将 スピロス",
+  "reading_jp": "蒼嵐水将 スピロス",
+  "flavor": "Too slow, too slow! You have to get in 2 hits before breakfast!",
+  "illustrator": "ともひと",
+  "art": "../../art/printed/BT15_085_en.png",
+  "art_jp": "../../art/printed/BT15_085_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 1,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "TD07/002#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "TD07/002#0:steps[0].conditions[0]",
+        "steps[0].effects[0]": "PR/0079#0:steps[0].effects[0]"
+      },
+      "set": {
+        "flags": "0x10001",
+        "circle": 2,
+        "triggers[0].event": 123,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 401,
+        "steps[0].conditions[0].zone": "0x20009",
+        "steps[0].conditions[0].filter_value": 22,
+        "steps[0].conditions[0].grade": 3,
+        "steps[0].conditions[0].grade_compare": 1,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].count": 2,
+        "steps[0].conditions[1].count_compare": 2
+      },
+      "_note": "TD07/002#0 frame on RC, event 123 (end of the battle this unit attacked a vanguard): [CB1 of a Blue Storm card] (may), grade 3 or greater Aqua Force vanguard (zone 0x20009) and battle number 2 or less (kind 53 compare 2): STAND this unit; flag 1 = once per turn",
+      "text": "{AUTO}{{RC}}:[{CB:1}-card with \"Blue Storm\" in its card name] At the end of the battle that this unit attacked a vanguard, if you have a grade 3 or greater <<Aqua Force>> vanguard, and it is the first or second battle of that turn, you may pay the cost. If you do, {STAND} this unit. This ability cannot be used for the rest of that turn.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}-カード名に「蒼嵐」を含むカード]このユニットがヴァンガードにアタックしたバトルの終了時、あなたのグレード３以上の《アクアフォース》のヴァンガードがいて、そのターンで、１回目か２回目のバトル中なら、コストを払ってよい。払ったら、このユニットを{STAND}する。そのターン中、この能力は使えなくなる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Aquaroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT15_085EN",
+    "base_score": 209
+  }
+}

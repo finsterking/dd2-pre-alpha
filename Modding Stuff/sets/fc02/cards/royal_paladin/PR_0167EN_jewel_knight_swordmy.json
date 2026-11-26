@@ -1,0 +1,75 @@
+{
+  "code": "PR/0167EN",
+  "id": 32092,
+  "base": "BT01/002",
+  "ability_table": "BT09",
+  "name": "Jewel Knight, Swordmy",
+  "name_jp": "宝石騎士 そーどみー",
+  "reading_jp": "宝石騎士 そーどみー",
+  "flavor": "",
+  "illustrator": "百瀬寿",
+  "art": "../../art/printed/PR_0167EN_en.png",
+  "art_jp": "../../art/printed/PR_0167EN_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/002#0",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].join": 1,
+        "triggers[0].event": 2,
+        "triggers[1].join": 0,
+        "triggers[1].event": 0,
+        "steps[0].selects[0].number": "0x10002",
+        "steps[0].selects[0].place": 0,
+        "steps[0].selects[0].grade": 1,
+        "steps[0].selects[0].grade_compare": 2,
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 192,
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 192
+      },
+      "_note": "BT04/002#0 (deck search, call, shuffle) on event 2: [CB1 of a Jewel Knight card] (may pay): up to one grade 1 or less Jewel Knight card from the deck called, shuffle",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]"
+      },
+      "text": "{AUTO}:[{CB:1}-card with \"Jewel Knight\" in its card name] When this unit is placed on {RC}, you may pay the cost. If you do, search your deck for up to one grade 1 or less card with \"Jewel Knight\" in its card name, call it to {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}:[{CB:1}-card with \"Jewel Knight\" in its card name] When this unit is placed on {RC}, you may pay the cost. If you do, search your deck for up to one grade 1 or less card with \"Jewel Knight\" in its card name, call it to {RC}, and shuffle your deck.",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0167",
+    "base_score": 203
+  }
+}

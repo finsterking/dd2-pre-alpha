@@ -1,0 +1,82 @@
+{
+  "code": "G-FC03/016",
+  "id": 22557,
+  "base": "BT09/009",
+  "ability_table": "BT09",
+  "name": "Ambush Demon Stealth Dragon, Onibibu Radar",
+  "name_jp": "伏魔忍竜 オニビブレーダー",
+  "reading_jp": "伏魔忍竜 オニビブレーダー",
+  "flavor": "",
+  "illustrator": "中村エイト",
+  "art": "../../art/printed/G-FC03_016_en.png",
+  "art_jp": "../../art/printed/G-FC03_016_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:12733#1",
+      "_note": "Super row 12733#1 (placed on VC: up to one hand card to RC; one of your rear-guards +2000 and row 2 until end of turn, action 18)",
+      "_close": "exact",
+      "set": {},
+      "text": "{AUTO}:When this unit is placed on {VC}, choose up to one card from your hand, and call it to {RC}. Choose one of your rear-guards, and until end of turn, that unit gets {POWER}2000, and \"{CONT}{{RC}}:This unit can attack a vanguard from the back row.\".",
+      "text_jp": "{AUTO}：このユニットが{VC}に登場した時、手札から１枚まで選び、{RC}にコールする。あなたのリアガードを１枚選び、そのターン中、そのユニットの{POWER}2000し、『{CONT}【{RC}】：このユニットは後列からヴァンガードにアタックできる。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT12/005#3",
+      "set": {
+        "circle": 2,
+        "steps[0].effects_count": 1,
+        "steps[0].effects[0].cond_kind": 0,
+        "steps[0].effects[0].cond_zone": 0,
+        "steps[0].effects[0].cond_grade": 0,
+        "steps[0].effects[0].cond_count": 0,
+        "steps[0].effects[0].replace_value": 0,
+        "steps[0].effects[0].amount2": 0,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 158,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0
+      },
+      "_note": "granted row 2 (RC CONT): action 158 = status 78 AttackVanguardFromBCGradeGE, grade >= 0 = any vanguard (retail D-LBT02/018#0 uses amount 3)",
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "gfc03_016",
+    "base_score": 209
+  }
+}

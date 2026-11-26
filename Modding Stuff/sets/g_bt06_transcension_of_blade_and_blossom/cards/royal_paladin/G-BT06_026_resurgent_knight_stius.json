@@ -1,0 +1,83 @@
+{
+  "code": "G-BT06/026",
+  "id": 22346,
+  "base": "BT03/036",
+  "ability_table": "BT09",
+  "name": "Resurgent Knight, Stius",
+  "name_jp": "再起の騎士 スティウス",
+  "reading_jp": "再起の騎士 スティウス",
+  "flavor": "",
+  "illustrator": "かわすみ",
+  "art": "../../art/printed/G-BT06_026_en.png",
+  "art_jp": "../../art/printed/G-BT06_026_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26168#0",
+      "_note": "Super mod row G-BT06/026#0 (their card 26168), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:26168#1",
+      "_note": "Super mod row G-BT06/026#1 (their card 26168), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{ACT}{{RC}}{GB:1} Brave (This ability is active when you have three or less cards in your hand):[Put this unit into your soul] Choose up to one of your other rear-guards, and until end of turn, it gets {POWER}5000, and \"{AUTO}{{RC}}:At the end of your turn, return this unit to your hand.\".",
+      "text_jp": "{ACT}【{RC}】{GB:1}勇敢（手札が３枚以下で有効）：[このユニットをソウルに置く]他のあなたのリアガードを１枚まで選び、そのターン中、{POWER}5000し、『{AUTO}【{RC}】：あなたのターンの終了時、このユニットを手札に戻す。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:26168#2",
+      "_note": "Super mod hidden row G-BT06/026#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 57
+      },
+      "_close": "exact",
+      "_note": "Brave marker row: keyword 57 (filter 8 = 57 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT06_026EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "code": "BT12/S12",
+  "id": 14412,
+  "base": "BT04/024",
+  "ability_table": "BT09",
+  "name": "Blaster Dark Revenger",
+  "name_jp": "ブラスター・ダーク・撃退者",
+  "reading_jp": "ブラスター・ダーク・撃退者",
+  "flavor": "",
+  "illustrator": "伊藤彰",
+  "art": "../../art/printed/BT12_S12_en.png",
+  "art_jp": "../../art/printed/BT12_S12_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Slash_Dark"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0087#0",
+      "set": {
+        "steps[0].conditions[0].filter": 2,
+        "steps[0].conditions[0].filter_value": 218
+      },
+      "_note": "PR/0087#0 (placed on VC or RC, [CB2], <<Narukami>> vanguard -> retire an opponent's front row RG 0x3000f) with the vanguard condition = name part 218 \"Revenger\" (filter 2) instead of clan 12",
+      "text": "{AUTO}:[{CB:2}] When this unit is placed on {VC} or {RC}, if you have a vanguard with \"Revenger\" in its card name, you may pay the cost. If you do, choose one of your opponent's rear-guards in the front row, and retire it.",
+      "text_jp": "{AUTO}：[{CB:2}]このユニットが{VC}か{RC}に登場した時、あなたのカード名に「撃退者」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、相手の前列のリアガードを1枚選び、退却させる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "TD10/006"
+}

@@ -1,0 +1,53 @@
+{
+  "code": "BT15/057",
+  "id": 17657,
+  "base": "BT01/005",
+  "ability_table": "BT09",
+  "name": "Demonic Dragon Berserker, Houkenyasha",
+  "name_jp": "魔竜戦鬼 ホウケンヤシャ",
+  "reading_jp": "魔竜戦鬼 ホウケンヤシャ",
+  "flavor": "Every victory is the foundation to the next!",
+  "illustrator": "前河悠一",
+  "art": "../../art/printed/BT15_057_en.png",
+  "art_jp": "../../art/printed/BT15_057_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 50,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT08/059#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 8
+      },
+      "text": "{AUTO}{{VC}/{RC}}:[Choose a card from your hand, and discard it] When this unit's attack hits, if you have a <<Kagero>> vanguard, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[あなたの手札から１枚選び、捨てる]このユニットのアタックがヒットした時、あなたの《かげろう》のヴァンガードがいるなら、コストを払ってよい。払ったら、１枚引く。",
+      "_todo": true,
+      "_auto": "same shape as BT08/059#0: <<Neo Nectar>>-><<Kagero>> at steps[0].conditions[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dragonman"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT15_057EN",
+    "base_score": 203
+  }
+}

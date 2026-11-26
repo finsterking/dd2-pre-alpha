@@ -1,0 +1,81 @@
+{
+  "code": "G-TCB01/036",
+  "id": 22246,
+  "base": "BT01/020",
+  "ability_table": "BT09",
+  "name": "Great Villainess, Dhampir Lily",
+  "name_jp": "大悪女 ダンピール・リリィ",
+  "reading_jp": "大悪女 ダンピール・リリィ",
+  "flavor": "",
+  "illustrator": "たにめそ",
+  "art": "../../art/printed/G-TCB01_036_en.png",
+  "art_jp": "../../art/printed/G-TCB01_036_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 4,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:26100#1",
+      "_note": "Super row 26100#1 with its grant of hidden row #2",
+      "_close": "exact",
+      "set": {
+        "steps[0].selects[0].filter": 8,
+        "steps[0].selects[0].filter_value": 63
+      },
+      "text": "{AUTO}{{VC}}:When this unit's attack hits a vanguard, choose up to one card from your hand with the charge ability, call it to {RC}, and until end of turn, that unit gets {POWER}5000, and \"{AUTO}:When this unit is put into your deck from {RC}, draw a card.\".",
+      "text_jp": "{AUTO}【{VC}】：このユニットのアタックがヴァンガードにヒットした時、手札から突撃能力を持つカードを１枚まで選び、{RC}にコールし、そのターン中、そのユニットの{POWER}5000し、『{AUTO}：このユニットが{RC}から山札に置かれた時、１枚引く。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:26100#2",
+      "set": {
+        "triggers[0].event": 445,
+        "triggers[0].scope": 0,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 907,
+        "triggers[0].filter_value": "0x100",
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0
+      },
+      "_note": "Super row 26100#2 (sub-event 22) on event 445 + filter 907 0x100 (now in the deck)",
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Vampire"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "gtcb01_036",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,136 @@
+"""End-of-turn parts the game loses, given to the called units instead (2026-11-18). Used by the G sets' hand_encodings.py
+after HAND / HIDDEN are built, so apply_hand keeps the fix.
+
+Lost in game: a delayed row (action 65) held on "this card" (0x23) by a G unit, which returns to the G zone at the end of
+the turn (G-BT02/033 Phoeniciax, user in game 2026-11-18; vgsim glint L1), or held by a card its own cost moved
+(BT13/048 Gadriel 2026-11-12, BT15/079 2026-11-15). The fix (Phoeniciax G-BT02/033 #1/#2 shape, installed 2026-11-18):
+the scheduling effect becomes action 88 on 0x6B (the units this ability called), until end of turn; the hidden row becomes
+event 70 (end of turn) on RC acting on "this unit" (0x210000). Time Leap cards use time_leap(grant=True) instead.
+
+    from g_grants import apply_grants
+    apply_grants(HAND, HIDDEN)
+"""
+HIDDEN_SET = {"kind": 0, "triggers[0].event": 70, "triggers[0].scope": 2, "circle_count": 1, "circle": 2}
+THIS = {"steps[0].effects[0].target": "0x210000"}
+NO_SELECT = ({"steps[0].selects_count": 0, **THIS}, ["steps[0].selects[0]"])
+
+# code: (paragraph, [(step, effect, hidden index)], {hidden index: (set, clear)}, extra set on the paragraph)
+GRANTS = {
+    "G-BT03/032": (1, [(1, 2, 2)], {2: NO_SELECT}, {}),                     # Ushimitsu Train (G unit)
+    "G-BT05/002": (1, [(0, 1, 2)], {2: (THIS, [])}, {}),                    # Harri (G unit)
+    "G-FC01/008": (1, [(1, 2, 2)], {2: ({**THIS, "steps[1].selects[0].zone": "0x90002", "steps[1].selects[0].filter": 905,
+                                         "steps[1].selects[0].filter_value": 0, "steps[1].selects[0].number": "0x10002",
+                                         "steps[1].conditions[0].kind": 61}, [])},     # "if you put a card on the bottom"
+                   # Epoch-maker (G unit): the bound card is remembered (tleap.c 914) and called back by filter 905, since a
+                   # given row has no "bound with this effect" record
+                   # their condition 227 is ours "put into soul" (retail DZ-BT02/005), never true here: "If you do" = 133
+                   # (>= 1 card bound by this ability), the deck bottom = 61 (>= 1 returned to the deck)
+                   {"steps[0].effects_count": 2, "steps[0].effects[1].index": 1, "steps[0].effects[1].action": 914,
+                    "steps[1].conditions[0].kind": 133}),
+    "G-FC01/014": (1, [(2, 0, 2), (3, 0, 3)], {2: (THIS, []), 3: (THIS, [])}, {}),   # Shirayuki (G unit)
+    "G-TD07/001": (2, [(2, 0, 3)], {3: (THIS, [])}, {}),                    # Amanda (G unit)
+    "G-BT03/080": (1, [(1, 2, 2)], {2: (THIS, [])}, {}),                    # Onifundo (cost returns it to hand)
+    "G-BT03/081": (0, [(1, 2, 1)], {1: NO_SELECT}, {}),                     # Hiden Scroll (cost: deck top)
+    "G-CB02/035": (1, [(0, 2, 2)], {2: (THIS, [])}, {}),                    # Mitros (cost: soul)
+    "G-TD06/014": (1, [(1, 0, 2)], {2: (THIS, [])}, {}),                    # Chrono Dran (cost: soul)
+    "G-BT06/016": (1, [(2, 0, 3)], {3: (THIS, [])}, {}),                    # Mephisto (G unit): called soul cards back at end of turn
+    "G-BT06/036": (0, [(1, 0, 2)], {2: (THIS, [])}, {}),                    # Cat Knight (calls itself from the soul; #1 shares row 2,
+                                                                            # its schedule is rewritten in the set's hand_encodings)
+    "G-BT06/091": (1, [(0, 1, 2)], {2: (THIS, [])}, {}),                    # Nightrunner (calls itself from the drop)
+    "G-BT06/018": (2, [(2, 0, 3)], {3: (THIS, [])}, {}),                    # Hoop Master (on GC, gone after the battle)
+    "G-BT06/S10": (2, [(2, 0, 3)], {3: (THIS, [])}, {}),
+}
+# Super condition 227 kept by the import: ours counts put-into-soul results (retail DZ-BT02/005) with compare 0 = always true
+# here, so the printed "if" was dropped. {code: {ability index: set}}
+CONDS = {
+    "G-BT04/082": {0: {"steps[2].conditions[0].kind": 61, "steps[2].conditions[0].count": 10,      # Dreaming Dragon: "if ten
+                       "steps[2].conditions[0].count_compare": 1}},                                 # or more were returned"
+    # Diablo's given row: "if two were not retired" (opponent's retires < 2). 163 counts EVERY retire of this resolution,
+    # the cost's three of your rear-guards too (vgsim pay 7 -> RES_RETIRE; exe store kind 8 with costs), so < 2 never held
+    # (user bug 2026-11-21: opponent could still guard): 3 (cost, always exactly three) + 2 -> total < 5 (gfix-sets-b)
+    "G-LD01/001": {2: {"steps[1].conditions[0].kind": 163, "steps[1].conditions[0].count": 5,
+                       "steps[1].conditions[0].count_compare": 4}},
+}
+NOTE = ". 2026-11-18 g_grants.py: the end-of-turn part is given to the called units (action 88 on 0x6B), not scheduled"
+HNOTE = ". 2026-11-18 g_grants.py: given to each called unit: event 70 on RC, acting on this unit"
+
+
+# 2026-11-19 (user: "You pick it", CR 10.27.5.1): every Legion leader gets a hidden AUTO row that lets its player choose which heart
+# gives the G unit its name and power after a Stride onto it in Legion. Added at BUILD time by donor_build.build_specs for every
+# card whose text has a Legion ACT (the vgsim / engine filter 909 pattern), so no set's encodings change and new sets get it.
+# Event 186 "when your G unit strides" reaches a heart's VC rows (retail DZ-BT06/FFR17#1 Chronojet, the base row); condition:
+# 2+ grade-3-or-less cards on the VC circle (zone 0x360000 + filter 19 <= 3: leader + heart mate; the G unit is grade 4); choose one -> action 948
+# (gunits.c, engine 10.6.200 / add-on vt49): that card is the G unit's heart. A CPU player keeps the engine's rule pick.
+LEGION_HEART_ROW = {
+    "from": "DZ-BT06/FFR17#1",
+    "entries": {"steps[0].conditions[0]": "DZ-BT04/002#1:steps[1].conditions[0]"},
+    "clear": ["steps[0].costs[0]"],
+    "set": {"flags": 0,
+            # zone 0x360000 never reads a selector's grade field (exe oracle, c2-sets-b 2026-11-19): the G unit (grade 4) is
+            # kept out with FILTER 19 (grade <= value, pair builder kind 19 -> grade criterion)
+            "steps[0].conditions[0].zone": "0x360000", "steps[0].conditions[0].filters": 1,
+            "steps[0].conditions[0].filter": 19, "steps[0].conditions[0].filter_value": 3,
+            "steps[0].conditions[0].count": 2, "steps[0].conditions[0].count_compare": 1,
+            "steps[0].selects[0].zone": "0x360000", "steps[0].selects[0].filters": 1, "steps[0].selects[0].filter": 19,
+            "steps[0].selects[0].filter_value": 3,
+            "steps[0].selects[0].number": "0x10001", "steps[0].selects[0].chooser": 0,
+            "steps[0].effects[0].target": "0x1b0000", "steps[0].effects[0].action": 948},
+    "_note": "2026-11-19 g_grants.legion_heart_row: Stride onto this unit in Legion: choose the heart (action 948)",
+}
+
+
+def legion_heart_row(ns):
+    """donor_build.build_specs: add LEGION_HEART_ROW to a card with a Legion ACT (once). True when added."""
+    import copy
+    import re
+    act = re.compile(r"\{ACT\}\{\{VC\}\}:(\{i:5[5-9]\}|\[?Legion)")
+    if not ns.abilities or not ns.ability_texts:
+        return False
+    if not any(act.search((t or {}).get("en") or "") for t in ns.ability_texts):
+        return False
+    if any(isinstance(a, dict) and a.get("_note") == LEGION_HEART_ROW["_note"] for a in ns.abilities):
+        return False
+    ns.abilities.append(copy.deepcopy(LEGION_HEART_ROW))
+    ns.ability_texts.append({"en": None, "jp": None})
+    return True
+
+
+def apply_grants(hand, hidden):
+    for code, (para, sched, hid, extra) in GRANTS.items():
+        if code not in hand:
+            continue
+        enc = hand[code][para]
+        enc["set"] = dict(enc.get("set", {}))
+        for s, e, h in sched:
+            enc["set"].update({f"steps[{s}].effects[{e}].action": 88, f"steps[{s}].effects[{e}].target": "0x6b0000",
+                               f"steps[{s}].effects[{e}].amount": h, f"steps[{s}].effects[{e}].duration": 1})
+        enc["set"].update(extra)
+        enc["_note"] = enc.get("_note", "") + NOTE
+        printed = len(hand[code])
+        for h, (st, clear) in hid.items():
+            row = hidden[code][h - printed]
+            row["set"] = {**row.get("set", {}), **HIDDEN_SET, **st}
+            if clear:
+                row["clear"] = sorted(set(row.get("clear", [])) | set(clear))
+            row["_note"] = row.get("_note", "") + HNOTE
+    for code, rows in CONDS.items():
+        if code not in hand:
+            continue
+        for idx, st in rows.items():
+            enc = hand[code][idx] if idx < len(hand[code]) else hidden[code][idx - len(hand[code])]
+            enc["set"] = {**enc.get("set", {}), **st}
+            enc["_note"] = enc.get("_note", "") + ". 2026-11-18 g_grants.py: their condition 227 -> the printed count"
+
+
+if __name__ == "__main__":
+    hand = {"G-BT03/081": {0: {"from": "super:5681#0"}}}
+    hidden = {"G-BT03/081": [{"from": "super:5681#1"}]}
+    apply_grants(hand, hidden)
+    assert hand["G-BT03/081"][0]["set"]["steps[1].effects[2].action"] == 88
+    assert hidden["G-BT03/081"][0]["set"]["triggers[0].event"] == 70 and hidden["G-BT03/081"][0]["clear"] == ["steps[0].selects[0]"]
+    from types import SimpleNamespace
+    lg = SimpleNamespace(abilities=[{"from": "X"}], ability_texts=[{"en": "{ACT}{{VC}}:{i:55} (Legion)", "jp": None}])
+    assert legion_heart_row(lg) and not legion_heart_row(lg) and lg.abilities[-1]["set"]["steps[0].effects[0].action"] == 948
+    plain = SimpleNamespace(abilities=[{"from": "X"}], ability_texts=[{"en": "{ACT}{{RC}}:draw", "jp": None}])
+    assert not legion_heart_row(plain) and len(plain.abilities) == 1
+    print("g_grants self check ok")

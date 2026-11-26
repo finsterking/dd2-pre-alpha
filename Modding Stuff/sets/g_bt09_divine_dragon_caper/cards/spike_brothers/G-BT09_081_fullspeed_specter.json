@@ -1,0 +1,111 @@
+{
+  "code": "G-BT09/081",
+  "id": 22901,
+  "base": "EB03/003",
+  "ability_table": "BT09",
+  "name": "Fullspeed Specter",
+  "name_jp": "フルスピード・スペクター",
+  "reading_jp": "フルスピード・スペクター",
+  "flavor": "",
+  "illustrator": "葛谷荘人",
+  "art": "../../art/printed/G-BT09_081_en.png",
+  "art_jp": "../../art/printed/G-BT09_081_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 20,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14818#0",
+      "_note": "Super mod row G-BT09/081#0 (their card 14818), imported as is; remapped steps[0].effects[0].action = 88, steps[0].effects[0].amount = __STATE2__, steps[0].effects_count = 2, steps[0].effects[1].index = 1, steps[0].effects[1].action = 949, steps[0].effects[1].amount = 2, steps[0].effects[1].target = 0x210000",
+      "set": {
+        "steps[0].effects[0].action": 88,
+        "steps[0].effects[0].amount": 2,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].action": 949,
+        "steps[0].effects[1].amount": 2,
+        "steps[0].effects[1].target": "0x210000"
+      },
+      "text": "{AUTO}:Charge (During the turn this unit is placed on {RC} due to an effect, you may have it become charging. If you do, put it on the bottom of your deck at the end of its battle)",
+      "text_jp": "{AUTO}：突撃（効果で{RC}に登場したターン中、突撃状態にしてよい。そうしたら、参加したバトル終了時に山札の下に置く）",
+      "_hand": true
+    },
+    {
+      "from": "super:14818#1",
+      "_note": "Super mod row G-BT09/081#1 (their card 14818), imported as is; remapped triggers[0].grade = 0, triggers[0].event = 948, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0",
+      "set": {
+        "triggers[0].grade": 0,
+        "triggers[0].event": 948,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].effects[1].amount": 3
+      },
+      "_close": "exact (event 948, G test engine)",
+      "text": "{AUTO}{{RC}}{GB:1}:{CB:1} When this unit becomes charging, you may pay the cost. If you do, until end of turn, this unit gets {POWER}4000, and \"{CONT}{{RC}}:This unit can attack a vanguard from the back row.\".",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[{CB:1}]このユニットが突撃状態になった時、コストを払ってよい。払ったら、そのターン中、このユニットの{POWER}4000し、『{CONT}【{RC}】：このユニットは後列からヴァンガードにアタックできる。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "D-LBT03/001#1",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "keyword": 202,
+        "triggers[0].join": 3,
+        "triggers[0].event": 299,
+        "triggers[1].join": 2,
+        "triggers[1].event": 21,
+        "triggers[2].join": 2,
+        "triggers[2].event": 417
+      },
+      "_note": "charging (state 2) marker row: keyword 202, end of its battle -> deck bottom (D-LBT03/001#1)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT12/005#3",
+      "set": {
+        "circle": 2,
+        "steps[0].effects_count": 1,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 158,
+        "steps[0].effects[0].amount": 0
+      },
+      "_note": "granted row 3 (RC CONT): action 158 = status 78, can attack a vanguard (grade >= 0) from the back row",
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Ghost"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT09_081EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "code": "G-BT06/019",
+  "id": 22339,
+  "base": "BT02/003",
+  "ability_table": "BT09",
+  "name": "Witch Doctor of Languor, Negrolazy",
+  "name_jp": "倦怠の呪術師 ネグロレイジー",
+  "reading_jp": "倦怠の呪術師 ネグロレイジー",
+  "flavor": "",
+  "illustrator": "三好載克",
+  "art": "../../art/printed/G-BT06_019_en.png",
+  "art_jp": "../../art/printed/G-BT06_019_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 20,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 42,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:12522#0",
+      "_note": "Super mod row G-BT06/019#0 (their card 12522), imported as is",
+      "text": "{AUTO}:Hollow (When this unit is placed on {RC}, you may have it become hollowed. If you do, retire it at the end of turn)",
+      "text_jp": "{AUTO}：亡霊（{RC}に登場時、亡霊状態にしてよい。そうしたら、ターン終了時に退却）",
+      "_hand": true
+    },
+    {
+      "from": "super:12522#1",
+      "_note": "Super mod row G-BT06/019#1 (their card 12522), imported as is; remapped steps[0].selects[0].filter2_value = 22339",
+      "set": {
+        "steps[0].selects[0].filter2_value": 22339
+      },
+      "text": "{AUTO}{GB:1}:[{CB:1} & {SB:1}] When this unit is placed on {RC}, if you have a vanguard with \"Nightrose\" in its card name, you may pay the cost. If you do, choose up to one grade 2 or less card not named \"Witch Doctor of Langour, Negrolazy\" from your drop zone, call it to {RC}, and until end of turn, this unit gets {POWER}2000, and \"{AUTO}:When this unit is put into your drop zone due to the effect of a hollow ability, {CC:1}/{SC:1}.\".",
+      "text_jp": "{AUTO}{GB:1}：[{CB:1}，{SB:1}]このユニットが{RC}に登場した時、あなたの「ナイトローゼ」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、ドロップゾーンから「倦怠の呪術師 ネグロレイジー」以外のグレード２以下のカードを１枚まで選び、{RC}にコールし、そのターン中、このユニットの{POWER}2000し、『{AUTO}：亡霊能力の効果で、このユニットがドロップゾーンに置かれた時、{CC:1}/{SC:1}。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:12522#2",
+      "_note": "Super mod hidden row G-BT06/019#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:12522#3",
+      "_note": "Super mod hidden row G-BT06/019#3 (granted); event 412 (this hollowed unit retired from RC), no 1074",
+      "set": {
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "triggers[0].event": 412
+      },
+      "_close": "INEXACT (shortcut): a hollowed unit retired by any other effect counts too",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT06_019EN",
+    "base_score": 203
+  }
+}

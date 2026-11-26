@@ -1,0 +1,132 @@
+{
+  "code": "G-CHB02/001",
+  "id": 24251,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "State Affair Subjugation Deity, Kamususanoo",
+  "name_jp": "枢機の征討神 カムスサノオ",
+  "reading_jp": "枢機の征討神 カムスサノオ",
+  "flavor": "",
+  "illustrator": "萩谷薫",
+  "art": "../../art/printed/G-CHB02_001_en.png",
+  "art_jp": "../../art/printed/G-CHB02_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 52,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:15369#1",
+      "_note": "Super mod row G-CHB02/001#1 (their card 15369), imported as is; remapped keyword = 16, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 16,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{CONT}{{VC}}{GB:2} Oracle (Active when you have five or more cards in your hand):This unit gets {POWER}5000/{CRIT}1.",
+      "text_jp": "{CONT}【{VC}】{GB:2}神託（あなたの手札が５枚以上で有効）：このユニットの{POWER}5000/{CRIT}１。",
+      "_hand": true
+    },
+    {
+      "from": "super:15369#2",
+      "steps": {
+        "1": "super:15369#2:0"
+      },
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002",
+        "steps": 2,
+        "steps[0].effects[0].target": 1,
+        "steps[0].effects[0].action": 5,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].amount2": 0,
+        "steps[0].effects[0].cond_zone": "0x40001",
+        "steps[0].effects[0].cond_kind": "0x20007",
+        "steps[0].effects[0].cond_count": 4,
+        "steps[0].effects[1].target": 1,
+        "steps[0].effects[1].action": 5,
+        "steps[0].effects[1].amount": 1,
+        "steps[0].effects[1].cond_zone": "0x40001",
+        "steps[0].effects[1].cond_kind": "0x20007",
+        "steps[0].effects[1].cond_count": 4,
+        "steps[0].effects_count": 3,
+        "steps[0].effects[2].index": 2,
+        "steps[0].effects[2].target": 1,
+        "steps[0].effects[2].action": 5,
+        "steps[0].effects[2].amount": 1,
+        "steps[0].effects[2].cond_zone": "0x40001",
+        "steps[0].effects[2].cond_kind": "0x20007",
+        "steps[0].effects[2].cond_count": 4,
+        "steps[1].conditions_count": 0,
+        "steps[1].costs_count": 0,
+        "steps[1].effects[0].target": 1,
+        "steps[1].effects[0].action": 5,
+        "steps[1].effects[0].amount": 1,
+        "steps[1].effects[0].amount2": 0,
+        "steps[1].effects[0].cond_zone": "0x40001",
+        "steps[1].effects[0].cond_kind": "0x20007",
+        "steps[1].effects[0].cond_count": 4,
+        "steps[1].effects[1].target": 1,
+        "steps[1].effects[1].action": 5,
+        "steps[1].effects[1].amount": 1,
+        "steps[1].effects[1].cond_zone": "0x40001",
+        "steps[1].effects[1].cond_kind": "0x20007",
+        "steps[1].effects[1].cond_count": 4
+      },
+      "clear": [
+        "steps[1].conditions[0]",
+        "steps[1].conditions[1]",
+        "steps[1].costs[0]"
+      ],
+      "_note": "Super row 15369#2 (GB2, placed on VC, hand <= 4, CB2): their 938 -> five draws, each with the entry condition hand <= 4 (stops at five cards)",
+      "_close": "exact if the entry condition is read at each draw (vgsim does; the exe's entry wrapper 0x1402df430 is per effect)",
+      "text": "{AUTO}{GB:2}:{CB:2} When this unit is placed on {VC}, if the number of cards in your hand is four or less, you may pay the cost. If you do, draw until your hand has five cards.",
+      "text_jp": "{AUTO}{GB:2}：[{CB:2}]このユニットが{VC}に登場した時、あなたの手札が４枚以下なら、コストを払ってよい。払ったら、手札が５枚になるまで引く。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 61
+      },
+      "_close": "exact",
+      "_note": "Oracle marker row: keyword 61 (filter 8 = 61 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "GCHB02_001EN",
+    "base_score": 209
+  }
+}

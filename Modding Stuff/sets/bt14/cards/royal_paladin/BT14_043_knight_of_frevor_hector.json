@@ -1,0 +1,53 @@
+{
+  "code": "BT14/043",
+  "id": 17343,
+  "base": "BT01/001",
+  "ability_table": "BT09",
+  "name": "Knight of Frevor, Hector",
+  "name_jp": "鋭気の騎士 エクター",
+  "reading_jp": "鋭気の騎士 エクター",
+  "flavor": "",
+  "illustrator": "増田幹生",
+  "art": "../../art/printed/BT14_043_en.png",
+  "art_jp": "../../art/printed/BT14_043_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/009#0",
+      "set": {
+        "triggers[0].filter_value": 2
+      },
+      "text": "{AUTO}{{VC}}:When this unit's drive check reveals a <<Royal Paladin>>, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットのドライブチェックで《ロイヤルパラディン》がでた時、そのバトル中、このユニットの{POWER}2000。",
+      "_todo": true,
+      "_auto": "same shape as BT04/009#0: <<Shadow Paladin>>-><<Royal Paladin>> at triggers[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT14_043EN",
+    "base_score": 203
+  }
+}

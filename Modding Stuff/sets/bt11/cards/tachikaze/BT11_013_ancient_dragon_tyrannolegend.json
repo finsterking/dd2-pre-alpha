@@ -1,0 +1,96 @@
+{
+  "code": "BT11/013",
+  "id": 13213,
+  "base": "BT08/016",
+  "ability_table": "BT09",
+  "name": "Ancient Dragon, Tyrannolegend",
+  "name_jp": "古代竜 ティラノレジェンド",
+  "reading_jp": "古代竜 ティラノレジェンド",
+  "flavor": "",
+  "illustrator": "竜徹",
+  "art": "../../art/printed/BT11_013_en.png",
+  "art_jp": "../../art/printed/BT11_013_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 10,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 41,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Fang"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0082#0",
+      "entries": {
+        "steps[0].effects[1]": "BT09/007#0:steps[0].effects[1]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "circle_count": 1,
+        "circle": 1,
+        "triggers[0].event": 12,
+        "steps[0].costs[0].zone": "0x30001",
+        "steps[0].costs[0].cost": "0x30007",
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 219,
+        "steps[0].effects[0].amount": 10000,
+        "steps[0].effects[1].duration": 2
+      },
+      "_note": "PR/0082#0 as VC only, LB4, event 12 (attacks a vanguard); cost retire three of your RGs (0x30001, 0x30007) with name part 219; +10000 and BT09/007#0's +1 crit, until end of battle",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[Choose three of your rear-guards with \"Ancient Dragon\" in its card name, and retire them] When this unit attacks a vanguard, you may pay the cost. If you do, this unit gets {POWER}10000/{CRIT}1 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[あなたのカード名に「古代竜」を含むリアガードを３枚選び、退却させる]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}10000/{CRIT}１。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/007#0",
+      "clear": [
+        "steps[0].costs[1]",
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "keyword": 0,
+        "active_kind": 0,
+        "active_value": 0,
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 219,
+        "steps[0].effects[0].amount": 5000
+      },
+      "_note": "BT09/007#0 ACT (VC) without LB4 / the retire cost / the crit: [CB2] filtered to name part 219 (filtered Counter Blast: cost filters, code-verified for BT10) -> +5000 until end of turn",
+      "_close": "exe-checked 2026-11-07 (notes/vgsim_exe_verify_20261107.md): cost candidates come from the cost selector for every type, so a cost filter limits a Counter Blast too (cost_req_candidates 0x1402dcd80)",
+      "text": "{ACT}{{VC}}:[{CB:2}-card with \"Ancient Dragon\" in its card name] This unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{ACT}【{VC}】：[{CB:2}-カード名に「古代竜」を含むカード]そのターン中、このユニットの{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dinodragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "BT11_013EN",
+    "base_score": 188
+  }
+}

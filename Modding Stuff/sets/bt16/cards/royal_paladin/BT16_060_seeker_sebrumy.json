@@ -1,0 +1,60 @@
+{
+  "code": "BT16/060",
+  "id": 17860,
+  "base": "BT01/043",
+  "ability_table": "BT09",
+  "name": "Seeker, Sebrumy",
+  "name_jp": "探索者 せぶるみー",
+  "reading_jp": "探索者 せぶるみー",
+  "flavor": "",
+  "illustrator": "近藤途轍",
+  "art": "../../art/printed/BT16_060_en.png",
+  "art_jp": "../../art/printed/BT16_060_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/089#0",
+      "set": {
+        "triggers[0].event": 12,
+        "steps[0].conditions[0].zone": "0x10007",
+        "steps[0].conditions[0].count": 3,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 2,
+        "steps[0].conditions[0].filter_value": 404,
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "BT06/089#0 (VC/RC: attacks, kind 7 count, +3000 EOB) on event 12 with three or more front row units with Seeker (0x10007)",
+      "text": "{AUTO}{{VC}/{RC}}:When this unit attacks a vanguard, if the number of vanguards or rear-guards in your front row with \"Seeker\" in its card name is three or more, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：このユニットがヴァンガードにアタックした時、あなたの前列のカード名に「探索者」を含む、ヴァンガードかリアガードが３枚以上なら、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT16_060EN",
+    "base_score": 203
+  }
+}

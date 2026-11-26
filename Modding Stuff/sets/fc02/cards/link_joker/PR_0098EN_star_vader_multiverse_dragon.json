@@ -1,0 +1,78 @@
+{
+  "code": "PR/0098EN",
+  "id": 32099,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Star-vader, Multiverse Dragon",
+  "name_jp": "星輝兵 マルチバース・ドラゴン",
+  "reading_jp": "星輝兵 マルチバース・ドラゴン",
+  "flavor": "",
+  "illustrator": "碧風羽",
+  "art": "../../art/printed/PR_0098EN_en.png",
+  "art_jp": "../../art/printed/PR_0098EN_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 25,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "entries": {
+        "steps[0].selects[0]": "BT01/002#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "D-SS04/001#1:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT09/007#0:steps[0].effects[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": "0x10000",
+        "triggers[0].event": 1,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 242,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].action": 1,
+        "steps[0].effects[1].amount": 5000,
+        "steps[0].effects[1].duration": 1
+      },
+      "_note": "promo (EN): BT04/013#0 frame on event 1 (placed on VC), LB4, [CB1] (may pay): one of your opponent's rear-guards locked, this unit +5000 EOT",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:1}] When this unit is placed on {VC}, you may pay the cost. If you do, choose one of your opponent's rear-guards, lock it, and this unit gets {POWER}5000 until end of turn. (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "text_jp": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:1}] When this unit is placed on {VC}, you may pay the cost. If you do, choose one of your opponent's rear-guards, lock it, and this unit gets {POWER}5000 until end of turn. (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0098",
+    "base_score": 139
+  }
+}

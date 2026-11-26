@@ -1,0 +1,59 @@
+{
+  "code": "BT11/097",
+  "id": 13297,
+  "base": "BT08/037",
+  "ability_table": "BT09",
+  "name": "Battle Siren, Euphenia",
+  "name_jp": "戦場の歌姫 エウフェニア",
+  "reading_jp": "戦場の歌姫 エウフェニア",
+  "flavor": "",
+  "illustrator": "古賀あずさ",
+  "art": "../../art/printed/BT11_097_en.png",
+  "art_jp": "../../art/printed/BT11_097_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "MachineGun"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "TD06/012#0",
+      "set": {
+        "triggers[0].filter": 16,
+        "triggers[0].filter_value": 22,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].effects[0].amount": 3000,
+        "triggers[0].filters": 2,
+        "triggers[0].filter2": 8,
+        "triggers[0].filter2_value": 26
+      },
+      "text": "{AUTO}{{RC}}:[{CB:1}] When this unit boosts ({i:38}) an <<Aqua Force>> with {LB:4}, you may pay the cost. If you do, the boosted ({i:38}) unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}]このユニットが{LB:4}を持つ《アクアフォース》を{i:38}（ブースト）した時、コストを払ってよい。払ったら、そのバトル中、{i:38}（ブースト）されたユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT11_097EN",
+    "base_score": 208
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "code": "FC02/015",
+  "id": 32015,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Merkur Blaukluger",
+  "name_jp": "メルクーア・ブラウクリューガー",
+  "reading_jp": "メルクーア・ブラウクリューガー",
+  "flavor": "",
+  "illustrator": "たにめそ",
+  "art": "../../art/printed/FC02_015_en.png",
+  "art_jp": "../../art/printed/FC02_015_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB02/008#0",
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": "0x10000",
+        "circle_count": 1,
+        "circle": 1,
+        "triggers[0].event": 12,
+        "steps[0].costs[0].cost": "0x20001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 260,
+        "steps[0].effects[0].target": "0x30007",
+        "steps[0].effects[0].target_filters": 1,
+        "steps[0].effects[0].target_filter": 2,
+        "steps[0].effects[0].target_filter_value": 260,
+        "steps[0].effects[0].action": 17,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0
+      },
+      "_note": "EB02/008#0 on VC, event 12, LB4, [CB2 of Blau cards (part 260)]: STAND (action 17) your front row rear-guards (0x30007) with Blau",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:2}-card with \"Blau\" in its card name] When this unit attacks a vanguard, you may pay the cost. If you do, {STAND} all of your rear-guards in your front row with \"Blau\" in its card name.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:2}-カード名に「ブラウ」を含むカード]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、あなたの前列のカード名に「ブラウ」を含むリアガードをすべて{STAND}する。",
+      "_hand": true
+    },
+    {
+      "from": "D-LBT01/053#0",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "circle": 1,
+        "triggers[0].event": 369,
+        "triggers[0].scope": 1,
+        "steps[0].conditions_count": 0,
+        "steps[0].effects[0].amount": 2000
+      },
+      "_note": "D-LBT01/053#0 on VC with event 369 (your unit becomes STAND during your battle phase: exe case 0x1402d5f6b checks your turn + phase 5, then 0x1402d7aa0 your card, this unit too; EB08/013 and D-PR/891#1 use it): +2000 EOT",
+      "_close": "exe-checked 2026-11-07 (notes/vgsim/vgsim_exe_verify_20261107.md): event 369 = any of your units (vanguard too) stands in your battle phase",
+      "text": "{AUTO}{{VC}}:During your battle phase, when your unit becomes {STAND}, this unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】：あなたのバトルフェイズ中、あなたのユニットが{STAND}した時、そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "-",
+    "img": "FC02_015EN",
+    "base_score": 209
+  }
+}

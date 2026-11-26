@@ -1,0 +1,61 @@
+{
+  "code": "G-BT05/001",
+  "id": 22001,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Genesis Dragon, Excelics Messiah",
+  "name_jp": "創世竜 エクセリクス・メサイア",
+  "reading_jp": "創世竜 エクセリクス・メサイア",
+  "flavor": "",
+  "illustrator": "百瀬寿",
+  "art": "../../art/printed/G-BT05_001_en.png",
+  "art_jp": "../../art/printed/G-BT05_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 62,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:7299#1",
+      "_note": "Super mod row G-BT05/001#1 (their card 7299), imported as is; remapped steps[0].conditions[0].filter_value = 31532, steps[0].costs[1].filter_value = 31532",
+      "set": {
+        "steps[0].conditions[0].filter_value": 31532,
+        "steps[0].costs[1].filter_value": 31532
+      },
+      "text": "{AUTO}{{VC}}:[{CB:1} & Choose a face down card named \"Genesis Dragon, Amnesty Messiah\" from your G zone, and turn it face up] When this unit attacks a vanguard, if you have a face up card named \"Genesis Dragon, Amnesty Messiah\" in your G zone, you may pay the cost. If you do, choose any number of locked cards, and unlock them. All of your units unlocked with this effect get Power+3000 until end of turn. Retire all of your opponent's units unlocked with this effect. If the number of units unlocked with this effect is three or more, this unit gets {CRIT}1 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}，Ｇゾーンから裏の「創世竜 アムネスティ・メサイア」を１枚選び、表にする]このユニットがヴァンガードにアタックした時、Ｇゾーンに表の「創世竜 アムネスティ・メサイア」があるなら、コストを払ってよい。払ったら、呪縛カードを好きな枚数選び、解呪する。そのターン中、この効果で解呪したあなたのユニットすべての{POWER}3000。この効果で解呪した相手のユニットをすべて退却させる。この効果で解呪したユニットが３枚以上なら、そのバトル中、このユニットの{CRIT}１。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Messiah"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "GBT05_001EN",
+    "base_score": 139
+  }
+}

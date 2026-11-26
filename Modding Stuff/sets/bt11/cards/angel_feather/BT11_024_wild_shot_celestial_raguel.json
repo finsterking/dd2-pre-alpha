@@ -1,0 +1,54 @@
+{
+  "code": "BT11/024",
+  "id": 13224,
+  "base": "BT09/076",
+  "ability_table": "BT09",
+  "name": "Wild Shot Celestial, Raguel",
+  "name_jp": "天罰の守護天使 ラグエル",
+  "reading_jp": "天罰の守護天使 ラグエル",
+  "flavor": "",
+  "illustrator": "てるみぃ",
+  "art": "../../art/printed/BT11_024_en.png",
+  "art_jp": "../../art/printed/BT11_024_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 4,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 9,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "MachineGun"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT05/014#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 214
+      },
+      "text": "{AUTO}{{RC}}:When this unit attacks, if you have a vanguard with \"Celestial\" in its card name, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがアタックした時、あなたのカード名に「守護天使」を含むヴァンガードがいるなら、そのバトル中、このユニットの{POWER}3000。",
+      "_todo": true,
+      "_auto": "same shape as BT05/014#0: \"Blaster\"->\"Celestial\" at steps[0].conditions[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT11_024EN",
+    "base_score": 209
+  }
+}

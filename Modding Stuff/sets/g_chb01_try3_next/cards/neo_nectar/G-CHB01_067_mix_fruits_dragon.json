@@ -1,0 +1,71 @@
+{
+  "code": "G-CHB01/067",
+  "id": 24167,
+  "base": "BT08/062",
+  "ability_table": "BT09",
+  "name": "Mix-fruits Dragon",
+  "name_jp": "ミックスフルーツ・ドラゴン",
+  "reading_jp": "ミックスフルーツ・ドラゴン",
+  "flavor": "",
+  "illustrator": "yuukoo009",
+  "art": "../../art/printed/G-CHB01_067_en.png",
+  "art_jp": "../../art/printed/G-CHB01_067_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 59,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14956#0",
+      "_note": "Super mod row G-CHB01/067#0 (their card 14956), imported as is; remapped triggers[0].event = 64, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 1, triggers[0].filter2 = 0, triggers[0].filter2_value = 0, triggers[0].filter_value = 24167",
+      "set": {
+        "triggers[0].event": 64,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[0].filter_value": 24167
+      },
+      "text": "Bloom-{AUTO}{{RC}}:When your other unit with the same card name as this unit is placed on {RC}, choose one of your vanguards, and it gets {POWER}8000 until end of turn.",
+      "text_jp": "開花-{AUTO}【{RC}】：このユニットと同名の他のあなたのユニットが{RC}に登場した時、あなたのヴァンガードを１枚選び、そのターン中、{POWER}8000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 52
+      },
+      "_close": "exact",
+      "_note": "Bloom marker row: keyword 52 (filter 8 = 52 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Forest Dragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCHB01_067EN",
+    "base_score": 208
+  }
+}

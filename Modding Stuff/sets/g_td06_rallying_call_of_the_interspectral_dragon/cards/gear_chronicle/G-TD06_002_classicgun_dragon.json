@@ -1,0 +1,109 @@
+{
+  "code": "G-TD06/002",
+  "id": 21162,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Classicgun Dragon",
+  "name_jp": "クラシックガン・ドラゴン",
+  "reading_jp": "クラシックガン・ドラゴン",
+  "flavor": "",
+  "illustrator": "コガラツ",
+  "art": "../../art/printed/G-TD06_002_en.png",
+  "art_jp": "../../art/printed/G-TD06_002_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 12,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:8167#0",
+      "_note": "Super row 8167#0: grants row #1 (Time Leap) until end of turn",
+      "set": {},
+      "text": "{AUTO}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):When this unit is placed on {VC} or {RC}, choose up to one of your units, and until end of turn, it gets \"Time Leap-{AUTO}{{VC}/{RC}}:When this unit's attack hits a vanguard, choose up to one of your other rear-guards, and time leap it. (Bind it, call a grade +1 card from your deck, and shuffle your deck. At the end of the turn, put the called unit on the bottom of your deck, and call the bound card)\".",
+      "text_jp": "{AUTO}{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）：このユニットが{VC}か{RC}に登場した時、あなたのユニットを１枚まで選び、そのターン中、『時翔-{AUTO}【{VC}/{RC}】：このユニットのアタックがヴァンガードにヒットした時、他のあなたのリアガードを１枚まで選び、タイムリープさせる。（バインドし、山札からグレード＋１をコールし、シャッフル。ターンの終了時、コールしたユニットを山札の下に置き、バインドしたカードをコール）』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:8167#1",
+      "steps": {
+        "1": "D-PR/676#0:1"
+      },
+      "set": {
+        "steps": 2,
+        "steps[0].effects[0].action": 49,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].amount2": 0,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].action": 914,
+        "steps[1].effects[1].action": 12,
+        "steps[1].effects[1].target": 1,
+        "steps[1].effects[1].duration": 0,
+        "steps[1].effects[2].action": 88,
+        "steps[1].effects[2].target": "0x6b0000",
+        "steps[1].effects[2].amount": 2,
+        "steps[1].effects[2].duration": 1,
+        "keyword": 0
+      },
+      "_note": "Time Leap (tools/mod_pipeline/time_leap.py): Super row 8167#1 with their 904 -> bind (49), step 1 = D-PR/676 #0 step 1 (grade +1 from the deck, call, shuffle) + schedule row #2 (granted to the called unit: #2 is its own end-of-turn row)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:31435#2",
+      "steps": {
+        "1": "D-PR/676#0:1"
+      },
+      "clear": [
+        "steps[1].effects[1]",
+        "steps[1].effects[2]"
+      ],
+      "set": {
+        "steps": 2,
+        "steps[0].effects[0].action": 41,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[1].selects[0].zone": "0x90002",
+        "steps[1].selects[0].filter": 905,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[1].selects[0].grade_compare": 0,
+        "steps[1].effects_count": 1,
+        "kind": 0,
+        "triggers[0].event": 70,
+        "triggers[0].scope": 2,
+        "circle_count": 1,
+        "circle": 2
+      },
+      "_note": "Time Leap end of turn, given to the called unit (time_leap.py grant): event 70 on RC, this unit to the deck bottom, then the time-leaped bound card (filter 905) called",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD06_002EN",
+    "base_score": 139
+  }
+}

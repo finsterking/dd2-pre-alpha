@@ -1,0 +1,68 @@
+{
+  "code": "G-BT10/090",
+  "id": 25190,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Spurt Centaur",
+  "name_jp": "スパート・ケンタウロス",
+  "reading_jp": "スパート・ケンタウロス",
+  "flavor": "",
+  "illustrator": "KAZTO FURUYA",
+  "art": "../../art/printed/G-BT10_090_en.png",
+  "art_jp": "../../art/printed/G-BT10_090_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 65,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15751#0",
+      "_note": "Super mod row G-BT10/090#0 (their card 15751), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "Rush‐{AUTO}{{RC}}{GB:1}:[{SB:1} & Choose one of your other rear-guards in the same column as this unit, and return it to your hand] When this unit {STAND} due to the effect of your card, you may pay the cost. If you do, this unit gets {POWER}5000 until end of turn.",
+      "text_jp": "闘魂-{AUTO}【{RC}】{GB:1}：[{SB:1}，このユニットと同じ縦列にいる他のあなたのリアガードを１枚選び、手札に戻す]あなたのカードの効果で、このユニットが{STAND}した時、コストを払ってよい。払ったら、そのターン中、このユニットの{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 51
+      },
+      "_close": "exact",
+      "_note": "Rush marker row: keyword 51 (filter 8 = 51 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT10_090EN",
+    "base_score": 209
+  }
+}

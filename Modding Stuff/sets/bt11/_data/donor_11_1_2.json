@@ -1,0 +1,46 @@
+{
+ "BT11/005": {
+  "rows": {
+   "3": {
+    "from": "DZ-BT07/090#3",
+    "entries": {
+     "steps[0].costs[0]": "D-BT05/001#1:steps[0].costs[1]"
+    },
+    "clear": [
+     "steps[0].effects[1]"
+    ],
+    "set": {
+     "flags": "0x10000",
+     "steps[0].costs[0].cost": "0x30003"
+    },
+    "text": "",
+    "text_jp": "",
+    "_note": "hidden kind-0 row granted by #0 (action 88 amount 3, until end of turn): Kyanos Orkos DZ-BT07/090#3, the real granted '{AUTO}{{VC}}:At the end of the battle this unit attacked (event 11), if this unit did not {STAND} by a card's ability this turn (condition kind 338, zone 0 = this unit), {STAND} this unit' without its drive-becomes-1 entry; + cost discard three cards from hand (D-BT05/001#1 discard entry, zone 0x40001, 0x30003); flags 0x10000 = 'you may pay the cost' (as BT08/005#2, a vintage granted row with a cost)",
+    "_hidden": true
+   }
+  }
+ },
+ "BT11/007": {
+  "rows": {
+   "3": {
+    "from": "EB01/002#1",
+    "entries": {
+     "steps[1].effects[0]": "BT09/007#0:steps[0].effects[1]",
+     "steps[1].effects[1]": "BT08/067#0:steps[0].effects[0]"
+    },
+    "clear": [
+     "steps[0].conditions[0]"
+    ],
+    "set": {
+     "kind": 0,
+     "triggers[0].event": 12,
+     "steps[1].effects[0].duration": 2
+    },
+    "text": "",
+    "text_jp": "",
+    "_note": "hidden kind-0 row granted by #0 (action 88 amount 3), no printed text: EB01/002#1 (ZANBAKU) 'your opponent may choose a card from hand and discard it (select chooser 257); if not (step 1, condition kind 210)' on event 12 (this unit attacks a vanguard, VC) without its grade condition; then this unit {CRIT}1 until end of that battle (BT09/007#0 crit entry, duration 2) and your opponent cannot call cards from hand to {GC} until end of that battle (BT08/067#0's effect: target 0x26000e action 73 duration 2; action 73 = Dragonic Overlord D-BT02/001's 'cannot call cards from their hand to GC')",
+    "_hidden": true
+   }
+  }
+ }
+}

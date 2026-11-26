@@ -1,0 +1,87 @@
+{
+  "code": "BT12/S04",
+  "id": 14404,
+  "base": "BT09/008",
+  "ability_table": "BT09",
+  "name": "Demon Conquering Dragon, Dungaree \"Unlimited\"",
+  "name_jp": "征天魔竜 ダンガリー “Unlimited”",
+  "reading_jp": "征天魔竜 ダンガリー “Unlimited”",
+  "flavor": "",
+  "illustrator": "タカヤマトシアキ",
+  "art": "../../art/printed/BT12_S04_en.png",
+  "art_jp": "../../art/printed/BT12_S04_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 31,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "BowArrow"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/010#0",
+      "steps": {
+        "1": "D-BT12/061#0:0"
+      },
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].costs[1]": "D-BT12/095#0:steps[0].costs[0]",
+        "steps[0].selects[0]": "BT01/033#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT01/033#1:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": "0x10000",
+        "circle": 1,
+        "steps": 2,
+        "steps[0].costs[0].cost": "0x20001",
+        "steps[0].costs[1].cost": "0x10009",
+        "steps[0].selects[0].zone": "0x3000f",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[1].effects[0].duration": 1,
+        "steps[1].effects[0].replace": 16,
+        "steps[1].effects[0].replace_value": 12,
+        "steps[0].costs[1].grade": 1
+      },
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:2} & Bind one card face up from the top of your deck] When this unit attacks a vanguard, you may pay the cost. If you do, choose up to one of your opponent's rear-guards in the front row, retire it, and during your turn, this unit gets {POWER}2000 for each <<Narukami>> in your bind zone.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:2}，あなたの山札の上から１枚を表でバインドする]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、相手の前列のリアガードを１枚まで選び、退却させ、そのターン中、あなたのバインドゾーンの《なるかみ》１枚につき、このユニットの{POWER}2000。",
+      "_note": "BT04/010#0 (event 12 attacks a vanguard) on VC, LB4 header, you may pay; cost [CB2 & bind the top card of your deck]: bind cost type 9 (0x10009) on the deck-top zone 0x190001 with grade = 1 card (the layout of every real deck-top cost, DZ-BT09/016#1 / BT02/003#0 / D-BT12/095#0 carry the count in grade); step 0: choose up to one opponent's front row rear-guard (0x3000f, chooser 256) and retire it; step 1: D-BT12/061#0's per-X power (action 257 = amount2 2000 for each card in your bind zone, per_x_amount 0x1402f6780 case 257 = query zone 0xA) with the count filter pair replace/replace_value = clan 16 / 12 (per_x_amount passes effect+0x74 to query_filter_pair for every action, as our BT10/003#0), until end of turn. The count is fixed when it resolves (CR 11.11.4), as printed",
+      "_close": "bind cost from the deck top (cost type 9 on zone 0x190001) is code-reasoned from the real deck-top costs, untested in game"
+    },
+    {
+      "from": "BT04/001#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 16407,
+        "steps[0].effects[0].amount": 2000
+      },
+      "text": "{CONT}{{VC}}:If you have a card named \"Sealed Demon Dragon, Dungaree\" in your soul, this unit gets {POWER}2000.",
+      "text_jp": "{CONT}【{VC}】：あなたのソウルに「封魔神竜 ダンガリー」があるなら、このユニットの{POWER}2000。",
+      "_todo": true,
+      "_auto": "same shape as BT04/001#0: \"Blaster Dark\"->\"Sealed Demon Dragon, Dungaree\" at steps[0].conditions[0].filter_value; 1000->2000 at steps[0].effects[0].amount"
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "BT12/004"
+}

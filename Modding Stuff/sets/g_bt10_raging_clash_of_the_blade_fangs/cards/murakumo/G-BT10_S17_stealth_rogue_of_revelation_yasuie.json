@@ -1,0 +1,60 @@
+{
+  "code": "G-BT10/S17",
+  "id": 25247,
+  "base": "BT09/009",
+  "ability_table": "BT09",
+  "name": "Stealth Rogue of Revelation, Yasuie",
+  "name_jp": "看破の忍鬼 ヤスイエ",
+  "reading_jp": "看破の忍鬼 ヤスイエ",
+  "flavor": "",
+  "illustrator": "増田幹生",
+  "art": "../../art/printed/G-BT10_S17_en.png",
+  "art_jp": "../../art/printed/G-BT10_S17_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 42,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:5453#0",
+      "_note": "Super mod row G-BT03/016#0 (their card 5453), imported as is; remapped triggers[0].event = 913, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0",
+      "set": {
+        "triggers[0].event": 913,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "text": "{AUTO}{{VC}}{1/TURN}{GB:2}(This ability is active if you have two or more face up G units in total on your {VC} or G zone):When your rear-guard is put into your deck due to an effect from one of your cards, search your deck for up to one card with the same card name as that card, call it to {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}【{VC}】{1/TURN}{GB:2}（あなたの{VC}かＧゾーンに表のＧユニットが２枚以上で有効）：あなたのカードの効果で、あなたのリアガードが山札に置かれた時、あなたの山札からそのカードと同名のカードを１枚まで探し、{RC}にコールし、その山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "super:5453#1",
+      "_note": "Super mod row G-BT03/016#1 (their card 5453), imported as is",
+      "text": "{AUTO}{{VC}}:[{CB:1}] During your turn, when your G unit {i:30}, you may pay the cost. If you do, choose one of your rear-guards, search your deck for up to two cards with the same card name as that unit, call them to separate {RC}, shuffle your deck, and at the end of that turn, put the units called with this effect to the bottom of your deck in any order.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]あなたのターン中、あなたのＧユニットが{i:30}した時、コストを払ってよい。払ったら、あなたのリアガードを１枚選び、あなたの山札からそのユニットと同名のカードを２枚まで探し、別々の{RC}にコールし、その山札をシャッフルし、そのターンの終了時、この効果でコールされたユニットを山札の下に好きな順番で置く。",
+      "_hand": true
+    },
+    {
+      "from": "super:5453#2",
+      "_note": "Super mod hidden row G-BT03/016#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT03/016"
+}

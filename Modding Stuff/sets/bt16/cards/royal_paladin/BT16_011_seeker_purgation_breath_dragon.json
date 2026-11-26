@@ -1,0 +1,151 @@
+{
+  "code": "BT16/011",
+  "id": 17811,
+  "base": "BT03/018",
+  "ability_table": "BT09",
+  "name": "Seeker, Purgation Breath Dragon",
+  "name_jp": "探索者 パーゲイションブレス・ドラゴン",
+  "reading_jp": "探索者 パーゲイションブレス・ドラゴン",
+  "flavor": "",
+  "illustrator": "スズキゴロウ",
+  "art": "../../art/printed/BT16_011_en.png",
+  "art_jp": "../../art/printed/BT16_011_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 22,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/007#0",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT04/002#1:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].conditions[2]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "BT09/047#0:steps[0].costs[1]",
+        "steps[0].selects[0]": "BT04/075#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT04/002#0:steps[0].effects[0]",
+        "steps[0].effects[2]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "keyword": 0,
+        "active_kind": 0,
+        "active_value": 0,
+        "flags": 0,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].kind": 1007,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].conditions[2].zone": "0x60001",
+        "steps[0].conditions[2].filters": 0,
+        "steps[0].conditions[2].filter": 0,
+        "steps[0].conditions[2].filter_value": 0,
+        "steps[0].conditions[2].count": 4,
+        "steps[0].conditions[2].count_compare": 1,
+        "steps[0].costs[0].zone": "0x60001",
+        "steps[0].costs[0].cost": "0x4000b",
+        "steps[0].selects[0].filter_value": 17829,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 442,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].action": 441
+      },
+      "_note": "Legion (TD14's legion_act: DZ-BT09/008#0's shape on BT09/007#0's ACT VC frame, no LB): opponent's vanguard grade 3+, 1007, four or more drop cards; four drop cards to the deck bottom; up to one Brave Stride Seeker, Cherin (id 17829) from the deck: 442, 441, shuffle",
+      "text": "{ACT}{{VC}}:{i:55} \"Brave Stride Seeker, Cherin\" (If your opponent's vanguard is grade 3 or greater, this unit may return four cards from your drop zone into your deck once, search your deck for the specified card, and Legion)",
+      "text_jp": "{ACT}{{VC}}:[Legion 20000]\"Brave Stride Seeker, Cherin\"(If your opponent's vanguard is grade 3 or greater, this unit may return four cards from your drop zone into your deck once, search your deck for the specified card, and Legion)",
+      "_hand": true
+    },
+    {
+      "from": "BT02/057#0",
+      "steps": {
+        "0": "BT04/002#0:0",
+        "1": "BT01/059#0:0"
+      },
+      "entries": {
+        "steps[1].conditions[0]": "BT06/079#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "flags": 1,
+        "steps": 2,
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 404,
+        "steps[0].conditions[0].kind": 1006,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 404,
+        "steps[0].selects[0].grade": 0,
+        "steps[0].selects[0].grade_compare": 0,
+        "steps[0].selects[0].place": 0,
+        "steps[1].conditions[0].zone": "0x10001"
+      },
+      "_note": "BT02/057#0's ACT frame on VC with BT04/002#0's step ([CB2 of Seeker cards], condition 1006, up to one Seeker called, shuffle) and BT01/059#0's step (more units than your opponent: kind 43 on 0x10001, a damage card face up); once per turn",
+      "text": "{ACT}{{VC}}:[{CB:2}-card with \"Seeker\" in its card name] If this unit is Legion, search your deck for up to one card with \"Seeker\" in its card name, call it to {RC}, and shuffle your deck. Then, if the number of units you have is more than your opponent's, choose a card from your damage zone, and turn it face up. This ability cannot be used for the rest of that turn.",
+      "text_jp": "{ACT}{{VC}}:[{CB:2}-card with \"Seeker\" in its card name] If this unit is [Legion], search your deck for up to one card with \"Seeker\" in its card name, call it to {RC}, and shuffle your deck. Then, if the number of units you have is more than your opponent's, choose a card from your damage zone, and turn it face up. This ability cannot be used for the rest of that turn.",
+      "_hand": true
+    },
+    {
+      "from": "BT04/018#1",
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x1000b",
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 1,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "BT04/018#1 (VC: attacks a vanguard) with kind 7 on zone 0x1000b (your other units in this unit's column) >= 1, +3000 EOB",
+      "_close": "exact (2026-11-11 APPROX audit): the zone 1 query matches the attached Legion mate (query_zone_match case 1) and the column test reads card +0x20 = the VC circle, so the mate is 'another unit in your middle column' as rule 6.4.3.2 says (vgsim interp zone 1 since 2026-11-11)",
+      "text": "{AUTO}{{VC}}:When this unit attacks a vanguard, if you have another unit in your middle column, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}{{VC}}:When this unit attacks a vanguard, if you have another unit in your middle column, this unit gets {POWER}3000 until end of that battle.",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cosmo Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "BT16_011EN",
+    "base_score": 203
+  }
+}

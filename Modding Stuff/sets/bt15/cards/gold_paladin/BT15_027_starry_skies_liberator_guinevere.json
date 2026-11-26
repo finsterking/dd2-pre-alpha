@@ -1,0 +1,113 @@
+{
+  "code": "BT15/027",
+  "id": 17627,
+  "base": "BT09/093",
+  "ability_table": "BT09",
+  "name": "Starry Skies Liberator, Guinevere",
+  "name_jp": "星空の解放者 ギネヴィア",
+  "reading_jp": "星空の解放者 ギネヴィア",
+  "flavor": "I shall protect! Over these starry skies!",
+  "illustrator": "碧風羽",
+  "art": "../../art/printed/BT15_027_en.png",
+  "art_jp": "../../art/printed/BT15_027_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/034#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].conditions[1]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[1].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[2].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[3].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[4].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].effects[0]": "BT04/010#0:steps[0].effects[0]",
+        "steps[1].effects[0]": "BT04/010#0:steps[0].effects[0]",
+        "steps[2].effects[0]": "BT04/010#0:steps[0].effects[0]",
+        "steps[3].effects[0]": "BT04/010#0:steps[0].effects[0]",
+        "steps[4].effects[0]": "BT04/010#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].selects[0]"
+      ],
+      "set": {
+        "flags": "0x10000",
+        "steps": 5,
+        "steps[0].conditions[0].filter_value": 193,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].conditions[1].zone": "0x30001",
+        "steps[0].conditions[1].filters": 1,
+        "steps[0].conditions[1].filter": 16,
+        "steps[0].conditions[1].filter_value": 6,
+        "steps[0].conditions[1].count": 1,
+        "steps[0].conditions[1].count_compare": 1,
+        "steps[0].effects[0].action": 2,
+        "steps[0].effects[0].amount": 5000,
+        "steps[1].conditions[0].zone": "0x30001",
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].filter": 16,
+        "steps[1].conditions[0].filter_value": 6,
+        "steps[1].conditions[0].count": 2,
+        "steps[1].conditions[0].count_compare": 1,
+        "steps[1].effects[0].action": 2,
+        "steps[1].effects[0].amount": 5000,
+        "steps[2].conditions[0].zone": "0x30001",
+        "steps[2].conditions[0].filters": 1,
+        "steps[2].conditions[0].filter": 16,
+        "steps[2].conditions[0].filter_value": 6,
+        "steps[2].conditions[0].count": 3,
+        "steps[2].conditions[0].count_compare": 1,
+        "steps[2].effects[0].action": 2,
+        "steps[2].effects[0].amount": 5000,
+        "steps[3].conditions[0].zone": "0x30001",
+        "steps[3].conditions[0].filters": 1,
+        "steps[3].conditions[0].filter": 16,
+        "steps[3].conditions[0].filter_value": 6,
+        "steps[3].conditions[0].count": 4,
+        "steps[3].conditions[0].count_compare": 1,
+        "steps[3].effects[0].action": 2,
+        "steps[3].effects[0].amount": 5000,
+        "steps[4].conditions[0].zone": "0x30001",
+        "steps[4].conditions[0].filters": 1,
+        "steps[4].conditions[0].filter": 16,
+        "steps[4].conditions[0].filter_value": 6,
+        "steps[4].conditions[0].count": 5,
+        "steps[4].conditions[0].count_compare": 1,
+        "steps[4].effects[0].action": 2,
+        "steps[4].effects[0].amount": 5000
+      },
+      "_note": "BT04/034#0 (placed on GC, event 6) with a Liberator vanguard and [CB1] (may pay); steps 0-4: for k or more Gold Paladin rear-guards +5000 shield (action 2) until end of that battle each, so 5000 per rear-guard. Step 0 takes the first count (retail abilities have five steps at most): five rear-guards give +25000 (four counted until 0.1.17); with none it does not trigger, nothing to gain",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {GC}, if you have a vanguard with \"Liberator\" in its card name, you may pay the cost. If you do, this unit gets {SHIELD}5000 for each of your <<Gold Paladin>> rear-guards until end of that battle.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{GC}に登場した時、あなたのカード名に「解放者」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、そのバトル中、あなたの《ゴールドパラディン》のリアガード１枚につき、このユニットの{SHIELD}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT15_027EN",
+    "base_score": 209
+  }
+}

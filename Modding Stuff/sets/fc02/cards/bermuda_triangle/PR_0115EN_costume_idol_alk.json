@@ -1,0 +1,145 @@
+{
+  "code": "PR/0115EN",
+  "id": 32032,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Costume Idol, Alk",
+  "name_jp": "着ぐるみアイドル アルク",
+  "reading_jp": "着ぐるみアイドル アルク",
+  "flavor": "",
+  "illustrator": "西あすか",
+  "art": "../../art/printed/PR_0115EN_en.png",
+  "art_jp": "../../art/printed/PR_0115EN_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/024#0",
+      "steps": {
+        "1": "BT09/012#1:0"
+      },
+      "entries": {
+        "steps[0].selects[0]": "DZ-BT03/006#2:steps[0].selects[0]",
+        "steps[0].effects[0]": "DZ-BT03/006#2:steps[0].effects[0]",
+        "steps[1].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[1].selects[0]": "BT04/075#1:steps[0].selects[0]",
+        "steps[1].effects[0]": "D-LBT01/016#0:steps[0].effects[0]",
+        "steps[1].effects[1]": "BT09/012#1:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].conditions[0]",
+        "steps[0].costs[0]",
+        "steps[1].costs[0]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": "0x10000",
+        "steps": 2,
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].selects[0].zone": "0x40001",
+        "steps[0].selects[0].filters": 2,
+        "steps[0].selects[0].filter": 16,
+        "steps[0].selects[0].filter_value": 21,
+        "steps[0].selects[0].filter2": 22,
+        "steps[0].selects[0].filter2_value": 3,
+        "steps[0].selects[0].number": "0x1000c",
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 167,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[1].conditions[0].kind": 148,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].filters": 0,
+        "steps[1].conditions[0].filter": 0,
+        "steps[1].conditions[0].filter_value": 0,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 0,
+        "steps[1].selects[0].zone": "0x80001",
+        "steps[1].selects[0].filters": 1,
+        "steps[1].selects[0].filter": 1,
+        "steps[1].selects[0].filter_value": 32032,
+        "steps[1].selects[0].number": "0x10001",
+        "steps[1].selects[0].chooser": 0,
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].action": 10,
+        "steps[1].effects[0].amount": 0,
+        "steps[1].effects[0].duration": 0,
+        "steps[1].effects[1].target": 1,
+        "steps[1].effects[1].action": 5,
+        "steps[1].effects[1].amount": 1,
+        "steps[1].effects[1].duration": 0
+      },
+      "_note": "promo (EN): BT09/024#0's frame (event 123) on VC, LB4, may: a grade 3 Bermuda Triangle from your hand ridden as REST (DZ-BT03/006#2's ride select mode 0xC + action 167); step 1, this ability rode (148): a card named Costume Idol, Alk from your soul to your hand (10), draw one",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):At the end of the battle that this unit attacked a vanguard, you may choose a grade three <<Bermuda Triangle>> from your hand, and ride it as {REST}. If you do, choose one \"Costume Idol, Alk\" from your soul, put it into your hand, and draw one card.",
+      "text_jp": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):At the end of the battle that this unit attacked a vanguard, you may choose a grade three <<Bermuda Triangle>> from your hand, and ride it as {REST}. If you do, choose one \"Costume Idol, Alk\" from your soul, put it into your hand, and draw one card.",
+      "_hand": true
+    },
+    {
+      "from": "BT04/013#0",
+      "entries": {
+        "steps[0].costs[0]": "PR/0005#0:steps[0].costs[0]",
+        "steps[0].selects[0]": "BT04/013#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "D-LBT01/016#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT09/007#0:steps[0].effects[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "triggers[0].event": 1,
+        "steps[0].costs[0].cost": "0x10002",
+        "steps[0].selects[0].zone": "0x30001",
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 16,
+        "steps[0].selects[0].filter_value": 21,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 28,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].action": 1,
+        "steps[0].effects[1].amount": 5000,
+        "steps[0].effects[1].duration": 1
+      },
+      "_note": "promo (EN): BT04/013#0 frame on event 1 (placed on VC), [SB1] (may pay): up to one Bermuda Triangle rear-guard back to your hand (28), this unit +5000 EOT",
+      "text": "{AUTO}:[{SB:1}] When this unit is placed on {VC}, you may pay the cost. If you do so, choose up to one of your <<Bermuda Triangle>> rear-guards, return it to your hand, and this unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}:[{SB:1}] When this unit is placed on {VC}, you may pay the cost. If you do so, choose up to one of your <<Bermuda Triangle>> rear-guards, return it to your hand, and this unit gets {POWER}5000 until end of turn.",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0115",
+    "base_score": 183
+  }
+}

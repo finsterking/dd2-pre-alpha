@@ -1,0 +1,58 @@
+{
+  "code": "EB09/013",
+  "id": 17533,
+  "base": "BT01/049",
+  "ability_table": "BT09",
+  "name": "Dragon Knight, Ashgar",
+  "name_jp": "ドラゴンナイト アシュガル",
+  "reading_jp": "ドラゴンナイト アシュガル",
+  "flavor": "",
+  "illustrator": "樹人",
+  "art": "../../art/printed/EB09_013_en.png",
+  "art_jp": "../../art/printed/EB09_013_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "TD06/012#0",
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "flags": 0,
+        "triggers[0].filter_value": 17521,
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "TD06/012#0 (boosts a named unit -> boosted +N EOB) without cost, \"Transcendence Dragon, Dragonic Nouvelle Vague\", +3000",
+      "text": "{AUTO}{{RC}}:When this unit boosts ({i:38}) a card named \"Transcendence Dragon, Dragonic Nouvelle Vague\", the boosted ({i:38}) unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットが「超越龍 ドラゴニック・ヌーベルバーグ」を{i:38}（ブースト）した時、そのバトル中、{i:38}（ブースト）されたユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "EB09_013EN",
+    "base_score": 203
+  }
+}

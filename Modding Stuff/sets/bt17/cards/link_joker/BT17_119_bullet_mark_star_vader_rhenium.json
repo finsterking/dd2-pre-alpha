@@ -1,0 +1,54 @@
+{
+  "code": "BT17/119",
+  "id": 12819,
+  "base": "BT09/070",
+  "ability_table": "BT09",
+  "name": "Bullet-mark Star-vader, Rhenium",
+  "name_jp": "弾痕の星輝兵 レニウム",
+  "reading_jp": "弾痕の星輝兵 レニウム",
+  "flavor": "",
+  "illustrator": "MEIMU",
+  "art": "../../art/printed/BT17_119_en.png",
+  "art_jp": "../../art/printed/BT17_119_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 28,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-LBT01/053#0",
+      "set": {
+        "triggers[0].event": 908,
+        "steps[0].effects[0].amount": 10000
+      },
+      "_note": "D-LBT01/053#0 (RC: on an event, +N EOT) on event 908 (your vanguard performed Legion), +10000",
+      "text": "{AUTO}{{RC}}:When your vanguard Legion, this unit gets {POWER}10000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：あなたのヴァンガードが双闘した時、そのターン中、このユニットの{POWER}10000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyberoid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT17_119EN",
+    "base_score": 139
+  }
+}

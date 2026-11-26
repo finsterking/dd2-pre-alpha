@@ -1,0 +1,84 @@
+{
+  "code": "BT11/S07",
+  "id": 13407,
+  "base": "BT09/002",
+  "ability_table": "BT09",
+  "name": "Blue Flight Dragon, Trans-core Dragon",
+  "name_jp": "蒼翔竜 トランスコア・ドラゴン",
+  "reading_jp": "蒼翔竜 トランスコア・ドラゴン",
+  "flavor": "",
+  "illustrator": "NAKAGAWA",
+  "art": "../../art/printed/BT11_S07_en.png",
+  "art_jp": "../../art/printed/BT11_S07_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 40,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "BigSlash_Water"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB01/034#2",
+      "entries": {
+        "steps[0].effects[1]": "BT08/039#1:steps[0].effects[1]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "triggers[0].filter_value": 22,
+        "steps[0].effects[0].amount": 10000,
+        "steps[0].effects[1].amount": 3
+      },
+      "_note": "as BT10/008: Break Ride template, grant of hidden row #3",
+      "text": "{AUTO}{LB:4}(This ability is active if you have four or more damage):When an <<Aqua Force>> rides this unit, choose your vanguard, and until end of turn, that unit gets {POWER}10000 and \"{AUTO}{{VC}}:When this unit attacks a vanguard, your opponent may choose a card from his or her hand, and discard it. If he or she does not, until end of that battle, this unit gets {CRIT}1 and your opponent cannot call units to {GC} from hand.\".",
+      "text_jp": "{AUTO}{LB:4}（あなたのダメージが４枚以上で有効）：《アクアフォース》がこのユニットにライドした時、あなたのヴァンガードを１枚選び、そのターン中、{POWER}10000し、『{AUTO}【{VC}】：このユニットがヴァンガードにアタックした時、相手は自分の手札から１枚選び、捨ててよい。捨てないなら、そのバトル中、このユニットの{CRIT}１し、相手はユニットを手札から{GC}にコールできない。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "BT04/018#1",
+      "text": "{AUTO}{{VC}}:When this unit attacks a vanguard, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}2000。",
+      "_todo": true,
+      "_preview": "same text as BT04/018#1"
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    },
+    {
+      "from": "EB01/002#1",
+      "entries": {
+        "steps[1].effects[0]": "BT09/007#0:steps[0].effects[1]",
+        "steps[1].effects[1]": "BT08/067#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "kind": 0,
+        "triggers[0].event": 12,
+        "steps[1].effects[0].duration": 2
+      },
+      "text": "",
+      "text_jp": "",
+      "_note": "hidden kind-0 row granted by #0 (action 88 amount 3), no printed text: EB01/002#1 (ZANBAKU) 'your opponent may choose a card from hand and discard it (select chooser 257); if not (step 1, condition kind 210)' on event 12 (this unit attacks a vanguard, VC) without its grade condition; then this unit {CRIT}1 until end of that battle (BT09/007#0 crit entry, duration 2) and your opponent cannot call cards from hand to {GC} until end of that battle (BT08/067#0's effect: target 0x26000e action 73 duration 2; action 73 = Dragonic Overlord D-BT02/001's 'cannot call cards from their hand to GC')",
+      "_hidden": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "BT11/007"
+}

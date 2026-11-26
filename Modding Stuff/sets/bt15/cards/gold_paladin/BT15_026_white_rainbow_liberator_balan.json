@@ -1,0 +1,63 @@
+{
+  "code": "BT15/026",
+  "id": 17626,
+  "base": "BT09/037",
+  "ability_table": "BT09",
+  "name": "White Rainbow Liberator, Balan",
+  "name_jp": "白虹の解放者 ベイラン",
+  "reading_jp": "白虹の解放者 ベイラン",
+  "flavor": "There is no requirement for knights to be social. Now be quiet and get back to work.",
+  "illustrator": "Morechand",
+  "art": "../../art/printed/BT15_026_en.png",
+  "art_jp": "../../art/printed/BT15_026_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT03/041#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]",
+        "steps[0].selects[0]": "BT02/048#0:steps[1].selects[0]",
+        "steps[0].effects[0]": "BT02/048#0:steps[1].effects[0]"
+      },
+      "set": {
+        "circle": 2,
+        "flags": 0,
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 263,
+        "steps[0].conditions[0].filter_value": 193,
+        "steps[0].selects[0].chooser": 0
+      },
+      "_note": "as BT15/025, turning a damage card face up instead",
+      "text": "{AUTO}{{RC}}:When your \"Blaster Blade Liberator\" is placed on {RC}, if you have a vanguard with \"Liberator\" in its card name, choose a card from your damage zone, and turn it face up.",
+      "text_jp": "{AUTO}【{RC}】：あなたの「ブラスター・ブレード・解放者」が{RC}に登場した時、あなたのカード名に「解放者」を含むヴァンガードがいるなら、あなたのダメージゾーンから１枚選び、表にする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT15_026EN",
+    "base_score": 209
+  }
+}

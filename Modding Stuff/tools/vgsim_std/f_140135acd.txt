@@ -1,0 +1,135 @@
+; sub_140135980  0x140135980-0x1401359a7  (442 bytes, in 3 pieces: 0x1401359a7-0x140135b30, 0x140135b30-0x140135b3a)
+  140135980  push rbx
+  140135982  push rbp
+  140135983  push rsi
+  140135984  sub rsp, 0x20
+  140135988  mov rbx, r8
+  14013598b  mov rbp, rdx
+  14013598e  mov rsi, rcx
+  140135991  test rdx, rdx
+  140135994  je loc_140135b30
+  14013599a  test rbx, rbx
+  14013599d  je loc_140135b30
+  1401359a3  movsxd rax, dword ptr [r8 + 0xc]
+; ---- piece 2 of 3: 0x1401359a7-0x140135b30 (same function, placed apart by the compiler)
+  1401359a7  mov qword ptr [rsp + 0x50], r14
+  1401359ac  mov qword ptr [rsp + 0x40], rdi
+  1401359b1  lea rdi, [r8 + 0x18]
+  1401359b5  test eax, eax
+  1401359b7  jns loc_1401359e5
+  1401359b9  mov rcx, rax
+  1401359bc  shl rcx, 2
+  1401359c0  neg eax
+  1401359c2  mov edx, eax
+  1401359c4  nop dword ptr [rax]
+  1401359c8  nop dword ptr [rax + rax]
+loc_1401359d0:
+  1401359d0  mov rax, qword ptr [rdi]
+  1401359d3  lea rcx, [rcx + 4]
+  1401359d7  xor r8d, r8d
+  1401359da  mov dword ptr [rcx + rax - 4], r8d
+  1401359df  sub rdx, 1
+  1401359e3  jne loc_1401359d0
+loc_1401359e5:
+  1401359e5  mov rcx, rbp
+  1401359e8  mov qword ptr [rsp + 0x58], r15
+  1401359ed  mov dword ptr [rbx + 0xc], 0
+  1401359f4  call 0x140116890                                     ; sub_140116890
+  1401359f9  movzx ecx, ax
+  1401359fc  call 0x140125e60                                     ; sub_140125e60
+  140135a01  movzx edx, ax
+  140135a04  mov rcx, rsi
+  140135a07  movzx r14d, ax
+  140135a0b  call 0x140136110                                     ; sub_140136110
+  140135a10  test al, al
+  140135a12  je loc_140135a43
+  140135a14  movzx ecx, word ptr [rsi + 0x440]
+  140135a1b  lea r15, [rbx + 0x18]
+  140135a1f  mov word ptr [rsp + 0x48], cx
+  140135a24  movsxd rcx, dword ptr [rbx + 0xc]
+  140135a28  mov word ptr [rsp + 0x4a], r14w
+  140135a2e  lea eax, [rcx + 1]
+  140135a31  mov dword ptr [rbx + 0xc], eax
+  140135a34  mov rax, qword ptr [rdi]
+  140135a37  lea rdx, [rax + rcx*4]
+  140135a3b  mov eax, dword ptr [rsp + 0x48]
+  140135a3f  mov dword ptr [rdx], eax
+  140135a41  jmp loc_140135a46
+loc_140135a43:
+  140135a43  mov r15, rdi
+loc_140135a46:
+  140135a46  mov rcx, qword ptr [rsi + 0x9a18]
+  140135a4d  mov r9b, 1
+  140135a50  add rcx, 0x68
+  140135a54  xor r8d, r8d
+  140135a57  mov edx, 0x1b
+  140135a5c  call 0x140112a30                                     ; sub_140112a30
+  140135a61  test al, al
+  140135a63  jne loc_140135a81
+  140135a65  lea rcx, [rbp + 0x68]
+  140135a69  mov r9b, 1
+  140135a6c  xor r8d, r8d
+  140135a6f  mov edx, 0x1b
+  140135a74  call 0x140112a30                                     ; sub_140112a30
+  140135a79  test al, al
+  140135a7b  je loc_140135b17
+loc_140135a81:
+  140135a81  mov rcx, rbp
+  140135a84  call 0x140116890                                     ; sub_140116890
+  140135a89  movzx ecx, ax
+  140135a8c  call 0x140125e20                                     ; sub_140125e20
+  140135a91  movzx edx, ax
+  140135a94  mov rcx, rsi
+  140135a97  movzx r14d, ax
+  140135a9b  call 0x140136110                                     ; sub_140136110
+  140135aa0  test al, al
+  140135aa2  je loc_140135acd
+  140135aa4  movzx ecx, word ptr [rsi + 0x440]
+  140135aab  mov word ptr [rsp + 0x48], cx
+  140135ab0  movsxd rcx, dword ptr [rbx + 0xc]
+  140135ab4  mov word ptr [rsp + 0x4a], r14w
+  140135aba  lea eax, [rcx + 1]
+  140135abd  mov dword ptr [rbx + 0xc], eax
+  140135ac0  mov rax, qword ptr [rdi]
+  140135ac3  lea rdx, [rax + rcx*4]
+  140135ac7  mov eax, dword ptr [rsp + 0x48]
+  140135acb  mov dword ptr [rdx], eax
+loc_140135acd:
+  140135acd  mov rcx, rbp
+  140135ad0  call 0x140116890                                     ; sub_140116890
+  140135ad5  movzx ecx, ax
+  140135ad8  call 0x140125ec0                                     ; sub_140125ec0
+  140135add  movzx edx, ax
+  140135ae0  mov rcx, rsi
+  140135ae3  movzx edi, ax
+  140135ae6  call 0x140136110                                     ; sub_140136110
+  140135aeb  test al, al
+  140135aed  je loc_140135b17
+  140135aef  movzx ecx, word ptr [rsi + 0x440]
+  140135af6  mov word ptr [rsp + 0x48], cx
+  140135afb  movsxd rcx, dword ptr [rbx + 0xc]
+  140135aff  mov word ptr [rsp + 0x4a], di
+  140135b04  lea eax, [rcx + 1]
+  140135b07  mov dword ptr [rbx + 0xc], eax
+  140135b0a  mov rax, qword ptr [r15]
+  140135b0d  lea rdx, [rax + rcx*4]
+  140135b11  mov eax, dword ptr [rsp + 0x48]
+  140135b15  mov dword ptr [rdx], eax
+loc_140135b17:
+  140135b17  mov r15, qword ptr [rsp + 0x58]
+  140135b1c  mov al, 1
+  140135b1e  mov r14, qword ptr [rsp + 0x50]
+  140135b23  mov rdi, qword ptr [rsp + 0x40]
+  140135b28  add rsp, 0x20
+  140135b2c  pop rsi
+  140135b2d  pop rbp
+  140135b2e  pop rbx
+  140135b2f  ret
+; ---- piece 3 of 3: 0x140135b30-0x140135b3a (same function, placed apart by the compiler)
+loc_140135b30:
+  140135b30  xor al, al
+  140135b32  add rsp, 0x20
+  140135b36  pop rsi
+  140135b37  pop rbp
+  140135b38  pop rbx
+  140135b39  ret

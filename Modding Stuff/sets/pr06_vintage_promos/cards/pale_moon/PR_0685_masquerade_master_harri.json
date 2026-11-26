@@ -1,0 +1,85 @@
+{
+  "code": "PR/0685",
+  "id": 27425,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Masquerade Master, Harri",
+  "name_jp": "仮面の奇術王 ハリー",
+  "reading_jp": "仮面の奇術王 ハリー",
+  "flavor": "",
+  "illustrator": "叶之明",
+  "art": "../../art/printed/PR_0685_en.png",
+  "art_jp": "../../art/printed/PR_0685_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 7,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only: Super row 17424#1 flagged",
+      "_close": "INEXACT: text only (numbers our cards never use: action 1318)",
+      "text": "Magia-{AUTO}{{VC}}:[{CB:1} & Choose a face down card with the same card name as this unit from your G Zone, turn it face up, choose two cards in your other circles, and put them into your soul] When this unit attacks, you may pay the cost. If you do, choose up to three cards from your soul, call them to separate {RC}, and at the end of that turn, put them into your soul.",
+      "text_jp": "奇術-{AUTO}【{VC}】：[{CB:1}，あなたの、Ｇゾーンからこのユニットと同名の裏のカードを１枚選び、表にし、他のサークルのカードを２枚選び、ソウルに置く]このユニットがアタックした時、コストを払ってよい。払ったら、あなたのソウルから３枚まで選び、別々の{RC}にコールし、そのターンの終了時、それらをソウルに置く。",
+      "_hand": true
+    },
+    {
+      "from": "super:17424#2",
+      "_note": "Super mod row PR/0685#2 (their card 17424), imported as is; remapped steps[0].effects[0].target_filter = 8, steps[0].effects[0].target_filter_value = 28, steps[0].effects[0].action = 918, steps[0].effects[0].amount = 1, steps[0].effects[0].while_value = 0, steps[0].effects[0].cond_kind = 0",
+      "set": {
+        "steps[0].effects[0].target_filter": 8,
+        "steps[0].effects[0].target_filter_value": 28,
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].while_value": 0,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "{CONT}{{VC}}:All of your rear-guards with the magia ability get {POWER}3000 for each face up card with \"Harri\" in its card name in your G Zone.",
+      "text_jp": "{CONT}【{VC}】：あなたのＧゾーンの表の「ハリー」を含むカード１枚につき、あなたの奇術能力を持つリアガードすべての{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "super:17424#3",
+      "_note": "Super mod hidden row PR/0685#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0685",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "code": "BT15/031",
+  "id": 17631,
+  "base": "BT09/070",
+  "ability_table": "BT09",
+  "name": "Star-vader, Cold Death Dragon",
+  "name_jp": "星輝兵 コールドデス・ドラゴン",
+  "reading_jp": "星輝兵 コールドデス・ドラゴン",
+  "flavor": "Do you understand it now? The end is unavoidable.",
+  "illustrator": "イトウヨウイチ",
+  "art": "../../art/printed/BT15_031_en.png",
+  "art_jp": "../../art/printed/BT15_031_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 25,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[1].selects[0]": "D-SS09/001#0:steps[1].selects[0]",
+        "steps[1].effects[1]": "D-SS09/001#0:steps[1].effects[0]"
+      },
+      "clear": [
+        "steps[0].selects[0]"
+      ],
+      "set": {
+        "flags": "0x10000",
+        "steps": 3,
+        "steps[0].conditions_count": 2,
+        "steps[0].conditions[0].filter_value": 15,
+        "steps[0].conditions[1].kind": 7,
+        "steps[0].conditions[1].zone": "0x10065",
+        "steps[0].conditions[1].count": 1,
+        "steps[0].conditions[1].count_compare": 1,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].effects[0].target": "0x19000e",
+        "steps[0].effects[0].target_number": 1,
+        "steps[0].effects[0].action": 174,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[1].effects_count": 2,
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].action": 902,
+        "steps[2].effects_count": 1,
+        "steps[2].effects[0].target": "0x1f0000",
+        "steps[2].effects[0].action": 242
+      },
+      "_note": "BT04/013#0 AUTO 'placed on RC' frame with Ruin Magician's [CB1] + 'Link Joker vanguard' (BT04/010#0 cond, clan 15) and 'your opponent has a locked card' (kind 7 on zone 0x10065 >= 1); step 0: action 174 remembers the opponent's top card (target 0x19000E, 1, as D-PR/096); step 1: D-SS09/001's select on the remembered list with chooser 1 (the OPPONENT picks), action 902 (was 562; engine 10.6.87 facedown.c: its RC placement fires no placement events = put, not called), action 4 puts it on the RC the opponent picks; step 2: action 242 locks the unit this ability called (0x1F0000). Placeholder until 2026-11-06.",
+      "_close": "Check in game: the opponent picks the RC (an occupied RC loses its unit to the drop as with any placement), the card arrives locked (face down), and none of the opponent's 'placed on RC' abilities trigger for it.",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {RC}, if you have a <<Link Joker>> vanguard, and your opponent has a locked card, you may pay the cost. If you do, your opponent chooses one of his or her {RC}, and put the top card of his or her deck into that {RC} face down as a locked card. (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{RC}に登場した時、あなたの《リンクジョーカー》のヴァンガードがいて、相手の呪縛カードがあるなら、コストを払ってよい。払ったら、相手は自分の{RC}を１つ選び、自分の山札の上から１枚をその{RC}に呪縛カードとして裏で置く。（呪縛されたカードは裏向きになり何もできない。持ち主のターンの終わりに表に戻る）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Dragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT15_031EN",
+    "base_score": 139
+  }
+}

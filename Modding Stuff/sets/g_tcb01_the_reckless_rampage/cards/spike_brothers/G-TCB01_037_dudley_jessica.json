@@ -1,0 +1,69 @@
+{
+  "code": "G-TCB01/037",
+  "id": 22247,
+  "base": "BT01/020",
+  "ability_table": "BT09",
+  "name": "Dudley Jessica",
+  "name_jp": "ダッドリー・ジェシカ",
+  "reading_jp": "ダッドリー・ジェシカ",
+  "flavor": "",
+  "illustrator": "椿春雨",
+  "art": "../../art/printed/G-TCB01_037_en.png",
+  "art_jp": "../../art/printed/G-TCB01_037_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 7,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26101#0",
+      "_note": "Super mod row G-TCB01/037#0 (their card 26101), imported as is",
+      "text": "{CONT}{{VC}}{GB:2}:All of the units in your front row with \"Dudley\" in its card name get {POWER}2000.",
+      "text_jp": "{CONT}【{VC}】{GB:2}：あなたの前列の「ダッドリー」を含むユニットすべての{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:26101#1",
+      "_note": "Super mod row G-TCB01/037#1 (their card 26101), imported as is; remapped triggers[0].filter = 2, triggers[0].filter_value = 163, steps[0].effects[1].amount = 5000, steps[0].effects[2].amount = 0, steps[0].effects[1].target = 0x1f0000, steps[0].effects[1].duration = 1, steps[0].effects[2].duration = 0, steps[0].effects[1].action = 1, steps[0].effects[2].action = 12, steps[0].effects[2].target = 1",
+      "set": {
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 163,
+        "steps[0].effects[1].amount": 5000,
+        "steps[0].effects[2].amount": 0,
+        "steps[0].effects[1].target": "0x1f0000",
+        "steps[0].effects[1].duration": 1,
+        "steps[0].effects[2].duration": 0,
+        "steps[0].effects[1].action": 1,
+        "steps[0].effects[2].action": 12,
+        "steps[0].effects[2].target": 1
+      },
+      "text": "{AUTO}{{VC}}:During your turn, when your G unit with \"Dudley\" in its original card name {i:30}, search your deck for up to one card with \"Dudley\" in its card name, call it to an open {RC}, shuffle your deck, and that unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】：あなたのターン中、あなたの「ダッドリー」を元々含むＧユニットが{i:30}した時、山札から「ダッドリー」を含むカードを１枚まで探し、ユニットのいない{RC}にコールし、その山札をシャッフルし、そのターン中、そのユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "gtcb01_037",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "code": "BT15/034",
+  "id": 17634,
+  "base": "BT08/026",
+  "ability_table": "BT09",
+  "name": "Star-vader, Worldline Dragon",
+  "name_jp": "星輝兵 ワールドライン・ドラゴン",
+  "reading_jp": "星輝兵 ワールドライン・ドラゴン",
+  "flavor": "Яeverse is a release. The ability to destroy infinite worlds.",
+  "illustrator": "叶之明",
+  "art": "../../art/printed/BT15_034_en.png",
+  "art_jp": "../../art/printed/BT15_034_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 25,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB02/015#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "BT04/010#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "BT08/087#0:steps[0].costs[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "circle_count": 2,
+        "circle": "0x70001",
+        "triggers[0].event": 9,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].conditions[0].filter_value": 15,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].zone": "0x20009",
+        "steps[0].conditions[1].filter_value": 15,
+        "steps[0].conditions[1].grade": 2,
+        "steps[0].conditions[1].grade_compare": 2,
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 273,
+        "steps[0].effects[0].target_number": 5,
+        "steps[1].selects[0].filters": 1,
+        "steps[1].selects[0].filter": 16,
+        "steps[1].selects[0].filter_value": 15,
+        "steps[1].selects[0].filter2": 0,
+        "steps[1].selects[0].filter2_value": 0
+      },
+      "_note": "EB02/015#0 (look, a card revealed to the hand, shuffle) on VC and soul (circle 0x70001), event 9 (beginning of your ride phase): Link Joker vanguard of grade 2 or less (zone 0x20009 grade <= 2), [discard a card with Я] (may pay): look at five, up to one Link Joker to the hand",
+      "text": "{AUTO}{{VC}}/Soul:[Choose a card with \"Я\" in its card name from your hand, and discard it] At the beginning of your ride phase, if you have a <<Link Joker>> vanguard, and if your vanguard is not grade 3 or greater, you may pay the cost. If you do, ｌook at five cards from the top of your deck, search for up to one <<Link Joker>> card from among them, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}【{VC}/ソウル】：[あなたの手札からカード名に「Я」を含むカードを１枚選び、捨てる]あなたのライドフェイズ開始時、あなたの《リンクジョーカー》のヴァンガードがいて、あなたのヴァンガードがグレード３以上でないなら、コストを払ってよい。払ったら、あなたの山札の上から５枚見て、《リンクジョーカー》を１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Dragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT15_034EN",
+    "base_score": 138
+  }
+}

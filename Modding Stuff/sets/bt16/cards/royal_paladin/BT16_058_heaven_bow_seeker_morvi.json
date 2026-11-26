@@ -1,0 +1,60 @@
+{
+  "code": "BT16/058",
+  "id": 17858,
+  "base": "BT01/002",
+  "ability_table": "BT09",
+  "name": "Heaven Bow Seeker, Morvi",
+  "name_jp": "天弓の探索者 モルヴィ",
+  "reading_jp": "天弓の探索者 モルヴィ",
+  "flavor": "",
+  "illustrator": "りりんら",
+  "art": "../../art/printed/BT16_058_en.png",
+  "art_jp": "../../art/printed/BT16_058_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/089#0",
+      "set": {
+        "triggers[0].event": 12,
+        "steps[0].conditions[0].zone": "0x10006",
+        "steps[0].conditions[0].count": 4,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 2,
+        "steps[0].conditions[0].filter_value": 404,
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "BT06/089#0 (VC/RC: attacks, kind 7 count, +3000 EOB) on event 12 with four or more other units with Seeker (0x10006, part 404)",
+      "text": "{AUTO}{{VC}/{RC}}:When this unit attacks a vanguard, if the number of your other units with \"Seeker\" in its card name is four or more, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：このユニットがヴァンガードにアタックした時、他のあなたのカード名に「探索者」を含むユニットが４枚以上なら、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT16_058EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dd2mod.local/schema/mod.schema.json",
+  "title": "Dear Days 2 mod manifest v2",
+  "type": "object",
+  "required": ["schema", "id", "version", "target_exe_sha256", "fragments"],
+  "properties": {
+    "schema": { "const": "dd2-mod/v2" },
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_.-]*$" },
+    "name": { "type": "string" },
+    "version": { "type": "string" },
+    "enabled": { "type": "boolean", "default": true },
+    "priority": { "type": "integer", "default": 0 },
+    "target_exe_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "requires": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "conflicts": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "id_reservations": {
+      "type": "object",
+      "properties": {
+        "cards": { "$ref": "#/$defs/range" },
+        "packs": { "$ref": "#/$defs/range" },
+        "series": { "$ref": "#/$defs/range" },
+        "races": { "$ref": "#/$defs/range" },
+        "runtime_ops": { "$ref": "#/$defs/range" }
+      },
+      "additionalProperties": false
+    },
+    "fragments": {
+      "type": "object",
+      "properties": {
+        "cards": { "type": "string" },
+        "abilities": { "type": "string" },
+        "effects": { "type": "string" },
+        "keywords": { "type": "string" },
+        "packs": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "asset_package": { "type": "string", "default": "assets.lpkg" },
+    "native_modules": { "type": "array", "items": { "type": "string" }, "uniqueItems": true }
+  },
+  "$defs": {
+    "range": {
+      "type": "array",
+      "prefixItems": [{ "type": "integer", "minimum": 0 }, { "type": "integer", "minimum": 0 }],
+      "items": false,
+      "minItems": 2,
+      "maxItems": 2
+    }
+  },
+  "additionalProperties": true
+}
+

@@ -1,0 +1,115 @@
+== kind 0  case 0x14011cba9
+  14011cba9  mov al, 1
+  14011cbab  jmp 0x14011cdca
+== kind 1  case 0x14011cbb0
+  14011cbb0  movzx r9d, byte ptr [r8 + 0x8c]
+  14011cbb8  mov rcx, r10
+  14011cbbb  movzx r8d, word ptr [r8 + 4]
+  14011cbc0  mov edx, dword ptr [rbx + 8]
+  14011cbc3  call 0x140125570   ; sub_140125570
+  14011cbc8  jmp 0x14011cdca
+== kind 2  case 0x14011cd13
+  14011cd13  movzx r9d, byte ptr [r8 + 0x8c]
+  14011cd1b  lea rdx, [r8 + 0xc]
+  14011cd1f  mov r8d, dword ptr [r8 + 4]
+  14011cd23  mov rcx, r10
+  14011cd26  mov byte ptr [rsp + 0x20], 0
+  14011cd2b  call 0x140115380   ; card_has_name_thunk
+  14011cd30  jmp 0x14011cdca
+== kind 3  case 0x14011cbcd
+  14011cbcd  cmp byte ptr [r8 + 0x8c], 0
+  14011cbd5  mov rcx, r10
+  14011cbd8  mov edi, dword ptr [r8 + 8]
+  14011cbdc  movsx rsi, word ptr [r8 + 4]
+  14011cbe1  je 0x14011cbea
+  14011cbe3  call 0x1401163a0   ; sub_1401163a0
+  14011cbe8  jmp 0x14011cbef
+  14011cbea  call 0x1401173e0   ; sub_1401173e0
+  14011cbef  mov r9d, eax
+  14011cbf2  cmp esi, 6
+  14011cbf5  ja 0x14011cdc8
+  14011cbfb  mov ecx, dword ptr [rbp + rsi*4 + 0x11ce18]
+  14011cc02  add rcx, rbp
+  14011cc05  jmp rcx
+  14011cc07  mov r8d, 1
+  14011cc0d  mov edx, edi
+  14011cc0f  mov ecx, r9d
+  14011cc12  call 0x1402c8220   ; ecompare
+  14011cc17  jmp 0x14011cdca
+== kind 4  case 0x14011cc85
+  14011cc85  cmp byte ptr [r8 + 0x8c], 0
+  14011cc8d  mov rcx, r10
+  14011cc90  mov edi, dword ptr [r8 + 8]
+  14011cc94  movsx rsi, word ptr [r8 + 4]
+  14011cc99  je 0x14011cca2
+  14011cc9b  call 0x140116480   ; sub_140116480
+  14011cca0  jmp 0x14011cca7
+  14011cca2  call 0x140117500   ; sub_140117500
+  14011cca7  mov r9d, eax
+  14011ccaa  cmp esi, 6
+  14011ccad  ja 0x14011cdc8
+  14011ccb3  mov ecx, dword ptr [rbp + rsi*4 + 0x11ce34]
+  14011ccba  add rcx, rbp
+  14011ccbd  jmp rcx
+  14011ccbf  mov r8d, 2
+  14011ccc5  mov edx, edi
+  14011ccc7  mov ecx, r9d
+  14011ccca  call 0x1402c8220   ; ecompare
+  14011cccf  jmp 0x14011cdca
+== kind 5  case 0x14011cd35
+  14011cd35  mov edx, dword ptr [r8 + 8]
+  14011cd39  mov rcx, r10
+  14011cd3c  call 0x1401272f0   ; sub_1401272f0
+  14011cd41  jmp 0x14011cdca
+== kind 6  case 0x14011cd46
+  14011cd46  mov r8d, dword ptr [r8 + 8]
+  14011cd4a  call 0x14011c5a0   ; sub_14011c5a0
+  14011cd4f  jmp 0x14011cdca
+== kind 7  case 0x14011cd51
+  14011cd51  mov ebx, dword ptr [r8 + 8]
+  14011cd55  mov rcx, r10
+  14011cd58  call 0x140116540   ; Effekseer::EffectImplemented::vf6
+  14011cd5d  mov edx, ebx
+  14011cd5f  mov rcx, rax
+  14011cd62  call 0x1402779a0   ; sub_1402779a0
+  14011cd67  jmp 0x14011cdca
+== kind 8  case 0x14011cd69
+  14011cd69  movzx edx, word ptr [r8 + 8]
+  14011cd6e  mov rcx, r10
+  14011cd71  call 0x1401177e0   ; card_has_keyword
+  14011cd76  jmp 0x14011cdca
+== kind 9  case 0x14011cd78
+  14011cd78  mov edx, dword ptr [r8 + 8]
+  14011cd7c  mov rcx, r10
+  14011cd7f  call 0x140117ee0   ; card_unit_kind_is
+  14011cd84  jmp 0x14011cdca
+== kind 10  case 0x14011cd86
+  14011cd86  mov edx, dword ptr [r8 + 8]
+  14011cd8a  mov rcx, r10
+  14011cd8d  call 0x140119440   ; sub_140119440
+  14011cd92  jmp 0x14011cdca
+== kind 11  case 0x14011cd94
+  14011cd94  mov edx, dword ptr [r8 + 8]
+  14011cd98  mov rcx, r10
+  14011cd9b  call 0x140118df0   ; sub_140118df0
+  14011cda0  jmp 0x14011cdca
+== kind 12  case 0x14011cda2
+  14011cda2  mov edx, dword ptr [r8 + 8]
+  14011cda6  mov rcx, r10
+  14011cda9  call 0x1401193b0   ; sub_1401193b0
+  14011cdae  jmp 0x14011cdca
+== kind 13  case 0x14011cdb0
+  14011cdb0  mov ebx, dword ptr [r8 + 8]
+  14011cdb4  mov rcx, r10
+  14011cdb7  call 0x140116540   ; Effekseer::EffectImplemented::vf6
+  14011cdbc  mov edx, ebx
+  14011cdbe  mov rcx, rax
+  14011cdc1  call 0x140277ab0   ; trigger_type_filter
+  14011cdc6  jmp 0x14011cdca
+  14011cdc8  xor al, al
+  14011cdca  mov rbx, qword ptr [rsp + 0x40]
+  14011cdcf  mov rbp, qword ptr [rsp + 0x48]
+  14011cdd4  mov rsi, qword ptr [rsp + 0x50]
+  14011cdd9  add rsp, 0x30
+  14011cddd  pop rdi
+  14011cdde  ret 

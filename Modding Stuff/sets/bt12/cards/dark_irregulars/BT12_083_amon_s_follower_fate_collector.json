@@ -1,0 +1,69 @@
+{
+  "code": "BT12/083",
+  "id": 14283,
+  "base": "BT07/087",
+  "ability_table": "BT09",
+  "name": "Amon's Follower, Fate Collector",
+  "name_jp": "アモンの眷族 フェイト・コレクター",
+  "reading_jp": "アモンの眷族 フェイト・コレクター",
+  "flavor": "",
+  "illustrator": "田口美穂",
+  "art": "../../art/printed/BT12_083_en.png",
+  "art_jp": "../../art/printed/BT12_083_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "DarkBullet"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT08/091#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT03/006#1:steps[1].conditions[0]",
+        "steps[0].costs[0]": "BT02/048#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "BT09/012#1:steps[0].effects[0]"
+      },
+      "set": {
+        "triggers[0].event": 21,
+        "triggers[0].filter_value": 17,
+        "steps[0].conditions[0].filter_value": 17,
+        "steps[0].effects[0].amount": 1
+      },
+      "_note": "directly as an AUTO instead of a CONT grant: event 21 (end of the battle this unit boosted a DI), DI in soul >= 6, [soul] draw 1",
+      "text": "{CONT}{{RC}}:If the number of <<Dark Irregulars>> in your soul is six or more, this unit gets \"{AUTO}{{RC}}:[Put this unit into your soul] At the end of the battle that this unit boosted ({i:38}) a <<Dark Irregulars>>, you may pay the cost. If you do, draw a card\".",
+      "text_jp": "{CONT}【{RC}】：あなたのソウルの《ダークイレギュラーズ》が６枚以上なら、『{AUTO}【{RC}】：[このユニットをソウルに置く]このユニットが《ダークイレギュラーズ》を{i:38}（ブースト）したバトルの終了時、コストを払ってよい。払ったら、１枚引く。』を得る。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT12_083EN",
+    "base_score": 207
+  }
+}

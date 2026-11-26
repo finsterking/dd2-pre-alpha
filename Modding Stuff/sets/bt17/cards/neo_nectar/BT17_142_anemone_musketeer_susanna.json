@@ -1,0 +1,60 @@
+{
+  "code": "BT17/142",
+  "id": 12842,
+  "base": "BT08/014",
+  "ability_table": "BT09",
+  "name": "Anemone Musketeer, Susanna",
+  "name_jp": "アネモネの銃士 スザンナ",
+  "reading_jp": "アネモネの銃士 スザンナ",
+  "flavor": "",
+  "illustrator": "HMK84",
+  "art": "../../art/printed/BT17_142_en.png",
+  "art_jp": "../../art/printed/BT17_142_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 1,
+    "power": 5000,
+    "shield": 5000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "entries": {
+        "steps[0].selects[0]": "BT09/011#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT02/048#0:steps[1].effects[0]",
+        "steps[0].costs[0]": "PR/0005#0:steps[0].costs[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x20002"
+      },
+      "clear": [],
+      "_note": "BT04/013#0 frame (placed on RC) [SB2] (may pay): up to two damage cards face up (BT09/011#0's select)",
+      "text": "{AUTO}:[{SB:2}] When this unit is placed on {RC}, you may pay the cost. If you do, choose up to two cards from your damage zone, and turn them face up.",
+      "text_jp": "{AUTO}：[{SB:2}]このユニットが{RC}に登場した時、コストを払ってよい。払ったら、あなたのダメージゾーンから２枚まで選び、表にする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT17_142EN",
+    "base_score": 188
+  }
+}

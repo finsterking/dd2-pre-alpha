@@ -1,0 +1,80 @@
+{
+  "code": "G-FC02/012",
+  "id": 22162,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Witch Queen of Holy Water, Clove",
+  "name_jp": "聖水の魔女王 クローブ",
+  "reading_jp": "聖水の魔女王 クローブ",
+  "flavor": "",
+  "illustrator": "三好載克",
+  "art": "../../art/printed/G-FC02_012_en.png",
+  "art_jp": "../../art/printed/G-FC02_012_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:25936#1",
+      "set": {
+        "steps[0].conditions[0].filter_value": 410,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x360006",
+        "steps[0].effects[1].cond_zone": "0x360006",
+        "steps[0].effects[1].cond_kind": "0x10007",
+        "steps[0].effects[1].cond_count": 2,
+        "steps[0].effects[1].cond_filters": 0,
+        "steps[0].effects[1].cond_filter": 0,
+        "steps[0].effects[1].cond_filter_value": 0
+      },
+      "_note": "Super row 25936#1; the crit +1 entry condition (their 733) -> kind 7 on 0x360006 >= 2 heart cards",
+      "_close": "exact",
+      "text": "{AUTO}{{VC}}:[{SB:6}] When this unit attacks a vanguard, if you have a heart card with \"Witch\" in its card name, you may pay the cost. If you do, until end of turn, this unit gets \"{CONT}{{VC}}:During your turn, all of your units with \"Witch\" in its card name get {POWER}5000.\". Then, if you have two or more heart cards, this unit gets {CRIT}1 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】：[{SB:6}]このユニットがヴァンガードにアタックした時、あなたの「魔女」を含むハーツカードがあるなら、コストを払ってよい。払ったら、そのターン中、このユニットは『{CONT}【{VC}】：あなたのターン中、あなたの「魔女」を含むユニットすべての{POWER}5000。』を得る。さらに、あなたのハーツカードが２枚以上なら、そのターン中、このユニットの{CRIT}１。",
+      "_hand": true
+    },
+    {
+      "from": "super:25936#2",
+      "_note": "Super mod hidden row G-FC02/012#2 (granted)",
+      "set": {
+        "steps[0].effects[0].target_filter_value": 410
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "gfc02_012",
+    "base_score": 139
+  }
+}

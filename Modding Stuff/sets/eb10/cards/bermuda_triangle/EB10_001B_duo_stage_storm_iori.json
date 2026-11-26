@@ -1,0 +1,103 @@
+{
+  "code": "EB10/001B",
+  "id": 16801,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Duo Stage Storm, Iori",
+  "name_jp": "Duo ステージストーム イオリ",
+  "reading_jp": "Duo ステージストーム イオリ",
+  "flavor": "",
+  "illustrator": "たにはらなつき",
+  "art": "../../art/printed/EB10_001B_en.png",
+  "art_jp": "../../art/printed/EB10_001B_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/057#0",
+      "entries": {
+        "steps[0].costs[1]": "BT08/087#0:steps[0].costs[0]",
+        "steps[0].selects[0]": "BT02/020#0:steps[0].selects[0]",
+        "steps[0].selects[1]": "BT07/017#1:steps[1].selects[0]",
+        "steps[0].effects[0]": "BT02/020#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "D-LBT01/045#0:steps[0].effects[0]",
+        "steps[0].effects[2]": "D-LBT01/045#0:steps[0].effects[1]"
+      },
+      "set": {
+        "steps": 1,
+        "steps[0].selects[1].number": "0x20001",
+        "steps[0].selects[1].chooser": 256,
+        "steps[0].selects[1].place": 0,
+        "steps[0].effects[1].target": "0x1c0000",
+        "steps[0].effects[1].action": 11,
+        "steps[0].effects[2].target": 1,
+        "steps[0].effects[2].action": 12,
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].costs[0].cost": "0x10002",
+        "steps[0].costs[1].zone": "0x40001",
+        "steps[0].costs[1].filters": 1,
+        "steps[0].costs[1].filter": 1,
+        "steps[0].costs[1].filter_value": 16801,
+        "steps[0].costs[1].cost": "0x10003",
+        "steps[0].selects[0].chooser": 0
+      },
+      "_note": "BT02/057#0 frame: ACT VC, LB4, [SB1 & discard a card named Duo Stage Storm, Iori]; ONE step like D-LBT01/045: select 0 = the rear-guard, select 1 = deck card(s) with its name (zone low 0x1F = last card chosen in select 0, picked before anything moves), effects: list 0 back to hand (28), list 1 (0x1c0000) revealed to the hand, shuffle. Was 2 steps: the game purges chosen-list cards that moved before every select, so after the return the step-1 search matched nothing.",
+      "text": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{SB:1} & Choose a card named \"Duo Stage Storm, Iori\" from your hand, and discard it] Choose one of your <<Bermuda Triangle>> rear-guards, return it to your hand, search your deck for up to two cards with the same name as that unit, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{SB:1}，あなたの手札から「Duo ステージストーム イオリ」を１枚選び、捨てる]あなたの《バミューダ△》のリアガードを１枚選び、手札に戻し、あなたの山札からそのユニットと同名のカードを２枚まで探し、相手に見せ、手札に加え、その山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "BT02/057#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].costs[0].cost": "0x20001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 407,
+        "steps[0].effects[0].amount": 5000
+      },
+      "_note": "BT02/057#0 (ACT [CB] +N EOT) on VC, [CB2 - cards with Duo (part 407), BT15's cost filter]: +5000",
+      "text": "{ACT}{{VC}}:[{CB:2}-card with \"Duo\" in its card name] This unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{ACT}【{VC}】：[{CB:2}-カード名に「Duo」を含むカード]そのターン中、このユニットの{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "EB10_001EN-B",
+    "base_score": 183
+  }
+}

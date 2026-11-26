@@ -1,0 +1,72 @@
+{
+  "code": "MB/041",
+  "id": 27310,
+  "base": "PR/0052",
+  "ability_table": "BT09",
+  "name": "Dragon Knight, Fallel",
+  "name_jp": "ドラゴンナイト ファレル",
+  "reading_jp": "ドラゴンナイト ファレル",
+  "flavor": "",
+  "illustrator": "古賀あずさ",
+  "art": "../../art/printed/MB_041_en.png",
+  "art_jp": "../../art/printed/MB_041_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 1,
+    "power": 5000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15118#0",
+      "_note": "Super mod row MB/041#0 (their card 15118), imported as is",
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "text": "{AUTO}{{VC}/{RC}}:Blaze (At the beginning of each of your attacks, if you have more rear-guards than your opponent, your vanguard becomes blazing until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：竜炎（あなたの各アタックの開始時、リアガードが相手より多いなら、そのターン中、あなたのヴァンガードを竜炎状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:15118#1",
+      "_note": "Super mod row MB/041#1 (their card 15118), imported as is; remapped steps[0].conditions[0].filter = 8, steps[0].conditions[0].filter_value = 53",
+      "set": {
+        "steps[0].conditions[0].filter": 8,
+        "steps[0].conditions[0].filter_value": 53
+      },
+      "text": "{AUTO}{{RC}}{GB:1}:When this unit boosts ({i:38}) a vanguard with the blaze ability, the boosted ({i:38}) unit gets {POWER}5000 until end of that battle. Then, if your vanguard is blazing, the boosted ({i:38}) unit gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：このユニットが竜炎能力を持つヴァンガードをブーストした時、そのバトル中、ブーストされたユニットの{POWER}5000。さらに、あなたのヴァンガードが竜炎状態なら、そのバトル中、ブーストされたユニットの{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "super:15118#2",
+      "_note": "Super mod hidden row MB/041#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "mb_041",
+    "base_score": 200
+  }
+}

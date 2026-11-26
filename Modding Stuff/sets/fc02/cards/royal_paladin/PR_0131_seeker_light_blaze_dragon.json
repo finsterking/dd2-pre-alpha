@@ -1,0 +1,72 @@
+{
+  "code": "PR/0131",
+  "id": 32061,
+  "base": "BT01/002",
+  "ability_table": "BT09",
+  "name": "Seeker, Light Blaze Dragon",
+  "name_jp": "探索者 ライトブレイズ・ドラゴン",
+  "reading_jp": "探索者 ライトブレイズ・ドラゴン",
+  "flavor": "",
+  "illustrator": "touge369",
+  "art": "../../art/printed/PR_0131_en.png",
+  "art_jp": "../../art/printed/PR_0131_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 22,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "TD07/005#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]",
+        "steps[0].selects[0]": "BT04/013#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/092#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].conditions[1]"
+      ],
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].conditions[0].filter_value": 404,
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 1,
+        "steps[0].effects[0].amount": 5000,
+        "steps[0].effects[0].duration": 1
+      },
+      "_note": "Legion Campaign promo (EN): TD07/005#0 (attack hits a vanguard, event 14) on RC, a vanguard with Seeker: one of your other units (zone 0x10006) +5000 EOT",
+      "text": "{AUTO}{{RC}}:When this unit's attack hits a vanguard, if you have a vanguard with \"Seeker\" in its card name, choose one of your other units, and that unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}{{RC}}:When this unit's attack hits a vanguard, if you have a vanguard with \"Seeker\" in its card name, choose one of your other units, and that unit gets {POWER}5000 until end of turn.",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cosmo Dragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0131",
+    "base_score": 203
+  },
+  "_jp_pr": 224
+}

@@ -1,0 +1,67 @@
+{
+  "code": "G-BT07/056",
+  "id": 23056,
+  "base": "BT07/097",
+  "ability_table": "BT09",
+  "name": "Knight of the Faint Sun, Marcia",
+  "name_jp": "薄陽の騎士 マルキア",
+  "reading_jp": "薄陽の騎士 マルキア",
+  "flavor": "",
+  "illustrator": "祀花よう子",
+  "art": "../../art/printed/G-BT07_056_en.png",
+  "art_jp": "../../art/printed/G-BT07_056_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31199#0",
+      "_note": "Super mod row G-BT07/056#0 (their card 31199), imported as is; remapped steps[0].conditions[0].kind = 1000, steps[0].conditions[0].zone = 0, steps[0].conditions[0].subject = 50; CC1 in the retail shape (select 0x70003 + action 6 on 0x1b, step 0)",
+      "set": {
+        "steps[0].conditions[0].kind": 1000,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].subject": 50,
+        "steps[0].selects_count": 1,
+        "steps[0].selects[0].zone": "0x70003",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].amount": 0
+      },
+      "text": "{AUTO}{{RC}}Unite (This ability is active if you have called two or more cards to {RC} or {GC} during this turn):[Put this unit into your soul] At the end of each turn, you may pay the cost. If you do, {CC:1}.",
+      "text_jp": "{AUTO}【{RC}】結束（このターン中、あなたが{RC}か{GC}に２枚以上コールしていれば有効）：[このユニットをソウルに置く]各ターンの終了時、コストを払ってよい。払ったら、{CC:1}。",
+      "_hand": true
+    },
+    {
+      "from": "super:31199#1",
+      "_note": "Super mod row G-BT07/056#1 (their card 31199), imported as is",
+      "text": "{CONT}{{VC}/{RC}}/{GC}:Resist (This unit cannot be chosen by the effects of your opponent's cards)",
+      "text_jp": "{CONT}【{VC}/{RC}/{GC}】：抵抗（相手のカードの効果で選ばれない）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT07_056EN",
+    "base_score": 207
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "code": "BT13/027",
+  "id": 14857,
+  "base": "BT04/076",
+  "ability_table": "BT09",
+  "name": "Energy Charger",
+  "name_jp": "エネルギー・チャージャー",
+  "reading_jp": "エネルギー・チャージャー",
+  "flavor": "",
+  "illustrator": "Hirokorin",
+  "art": "../../art/printed/BT13_027_en.png",
+  "art_jp": "../../art/printed/BT13_027_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 1,
+    "power": 5000,
+    "shield": 5000,
+    "race": 64,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/025#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 13
+      },
+      "text": "{AUTO}:[{SB:2}] When this unit is placed on {RC}, if you have a <<Nova Grappler>> vanguard, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}：[{SB:2}]このユニットが{RC}に登場した時、あなたの《ノヴァグラップラー》のヴァンガードがいるなら、コストを払ってよい。払ったら、１枚引く。",
+      "_todo": true,
+      "_auto": "same shape as BT02/025#0: <<Granblue>>-><<Nova Grappler>> at steps[0].conditions[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Workeroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT13_027EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "code": "G-CHB02/010",
+  "id": 24260,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Excite Battle Sister, Miroir",
+  "name_jp": "エキサイトバトルシスター みろわーる",
+  "reading_jp": "エキサイトバトルシスター みろわーる",
+  "flavor": "",
+  "illustrator": "麻谷知世",
+  "art": "../../art/printed/G-CHB02_010_en.png",
+  "art_jp": "../../art/printed/G-CHB02_010_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 7,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:15381#1",
+      "_note": "Super mod row G-CHB02/010#1 (their card 15381), imported as is",
+      "text": "{ACT}{{VC}}{1/TURN}:[Choose a face down card from your G zone, and turn it face up] Until end of turn, this unit gets \"{AUTO}{{VC}}:[{CB:1}] When the attack of your unit with \"Battle Sister\" in its card name hits, you may pay the cost. If you do, draw a card.\" and \"{CONT}{{VC}}{GB:3} Oracle:All of the units in your front row with \"Battle Sister\" in their card names get {POWER}1000 for each card in your hand.\".",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[あなたのＧゾーンから裏のカードを１枚選び、表にする]そのターン中、このユニットは、『{AUTO}【{VC}】：[{CB:1}]あなたの「バトルシスター」を含むユニットのアタックがヒットした時、コストを払ってよい。払ったら、１枚引く。』と『{CONT}【{VC}】{GB:3}神託：あなたの手札１枚につき、あなたの前列の「バトルシスター」を含むユニットすべての{POWER}1000。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:15381#2",
+      "_note": "Super mod hidden row G-CHB02/010#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:15381#3",
+      "_note": "Super mod hidden row G-CHB02/010#3 (granted)",
+      "set": {
+        "keyword": 31,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].while_value": 0,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GCHB02_010EN",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "code": "G-EB01/001",
+  "id": 31241,
+  "base": "BT08/001",
+  "ability_table": "BT09",
+  "name": "99th-gen Dimensional Robo Commander, Great Daiearth",
+  "name_jp": "第99代次元ロボ司令官 グレートダイアース",
+  "reading_jp": "第99代次元ロボ司令官 グレートダイアース",
+  "flavor": "",
+  "illustrator": "タカヤマトシアキ",
+  "art": "../../art/printed/G-EB01_001_en.png",
+  "art_jp": "../../art/printed/G-EB01_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:5158#1",
+      "set": {
+        "steps[0].costs[1].filter_value": 31241,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x360006",
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[0].zone": "0x360006"
+      },
+      "_note": "Super row 5158#1 (ACT VC 1/turn [CB2 + same-name G face up]: grade 3 and grade 2 Dimensional Robo from the deck to separate RCs, shuffle; then 2+ face-up G -> +1 critical): their heart condition 733 -> kind 5 on zone 0x360006 (cards on your VC other than this unit = the heart) + the part",
+      "text": "{ACT}{{VC}}{1/TURN}:[{CB:2} & Choose a face down card named \"99th-gen Dimensional Robo Commander, Great Daiearth\" from your G zone, and turn it face up] If you have a heart card with \"Dimensional Robo\" in its card name, search your deck for up to one grade 3 and grade 2 card with \"Dimensional Robo\" in its card name, call them to separate {RC}, and shuffle your deck. Then, if the number of face up cards in your G zone with \"Dimensional Robo\" in its card name is two or more, this unit gets {CRIT}1 until end of turn.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{CB:2}，あなたのＧゾーンから裏の「第99代次元ロボ司令官 グレートダイアース」を１枚選び、表にする]あなたのカード名に「次元ロボ」を含むハーツカードがあるなら、あなたの山札からカード名に「次元ロボ」を含む、グレード３とグレード２の、カードをそれぞれ１枚まで探し、別々の{RC}にコールし、その山札をシャッフルする。さらに、あなたのＧゾーンの表のカード名に「次元ロボ」を含むカードが２枚以上なら、そのターン中、このユニットの{CRIT}１。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "geb01_001",
+    "base_score": 208
+  }
+}

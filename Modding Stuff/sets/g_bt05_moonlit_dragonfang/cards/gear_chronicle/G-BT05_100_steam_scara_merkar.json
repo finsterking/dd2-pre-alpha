@@ -1,0 +1,62 @@
+{
+  "code": "G-BT05/100",
+  "id": 22100,
+  "base": "BT09/102",
+  "ability_table": "BT09",
+  "name": "Steam Scara, Merkar",
+  "name_jp": "スチームスカラー メルカル",
+  "reading_jp": "スチームスカラー メルカル",
+  "flavor": "",
+  "illustrator": "Eclosion",
+  "art": "../../art/printed/G-BT05_100_en.png",
+  "art_jp": "../../art/printed/G-BT05_100_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 14,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:8149#0",
+      "_note": "Super mod row G-BT05/100#0 (their card 8149), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:8149#1",
+      "_note": "Super mod row G-BT05/100#1 (their card 8149), imported as is; remapped steps[0].conditions[0].kind = 1074, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "steps[0].conditions[0].kind": 1074,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{GB:1}:When this unit is put into your bind zone from {RC}, choose up to one of your units, and it gets {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}{GB:1}：このユニットが{RC}からバインドゾーンに置かれた時、あなたのユニットを１枚まで選び、そのターン中、{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gearoid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT05_100EN",
+    "base_score": 139
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "code": "EB10/023W",
+  "id": 16923,
+  "base": "EB02/004",
+  "ability_table": "BT09",
+  "name": "Duo Dream Idol, Main",
+  "name_jp": "Duo ドリームアイドル マイン",
+  "reading_jp": "Duo ドリームアイドル マイン",
+  "flavor": "",
+  "illustrator": "あるるる。",
+  "art": "../../art/printed/EB10_023W_en.png",
+  "art_jp": "../../art/printed/EB10_023W_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT05/014#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 100
+      },
+      "text": "{AUTO}{{RC}}:When this unit attacks, if you have a vanguard with \"Pacifica\" in its card name, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがアタックした時、あなたのカード名に「パシフィカ」を含むヴァンガードがいるなら、そのバトル中、このユニットの{POWER}3000。",
+      "_todo": true,
+      "_auto": "same shape as BT05/014#0: \"Blaster\"->\"Pacifica\" at steps[0].conditions[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "EB10/023B"
+}

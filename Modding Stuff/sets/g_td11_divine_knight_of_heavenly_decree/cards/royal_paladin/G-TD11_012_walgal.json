@@ -1,0 +1,61 @@
+{
+  "code": "G-TD11/012",
+  "id": 25012,
+  "base": "BT01/011",
+  "ability_table": "BT09",
+  "name": "Walgal",
+  "name_jp": "うぉーるがる",
+  "reading_jp": "うぉーるがる",
+  "flavor": "",
+  "illustrator": "中村エイト",
+  "art": "../../art/printed/G-TD11_012_en.png",
+  "art_jp": "../../art/printed/G-TD11_012_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 55,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14996#0",
+      "_note": "Super mod row G-TD11/012#0 (their card 14996), imported as is",
+      "text": "{CONT}:Sentinel(You may only have up to four cards with \"{CONT}:Sentinel\" in a deck.)",
+      "text_jp": "{CONT}：守護者（守護者はデッキに４枚までしか入れることができない）",
+      "_hand": true
+    },
+    {
+      "from": "super:14996#1",
+      "set": {
+        "steps[0].selects[0].zone": "0x250000"
+      },
+      "_note": "Super row 14996#1 (placed on GC, discard 1 -> one of your units being attacked cannot be hit until end of that battle), select zone 0x250000 as retail BT01/011#1",
+      "_close": "exact",
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC}, you may pay the cost. If you do, choose one of your units that is being attacked, and that unit cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}：[あなたの手札から１枚選び、捨てる]このユニットが{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされているユニットを１枚選び、そのバトル中、ヒットされない。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD11_012EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "code": "G-FC02/028",
+  "id": 22178,
+  "base": "BT04/024",
+  "ability_table": "BT09",
+  "name": "Witch of Intelligence, Dehtail",
+  "name_jp": "才気の魔女 デヒテール",
+  "reading_jp": "才気の魔女 デヒテール",
+  "flavor": "",
+  "illustrator": "Spinel",
+  "art": "../../art/printed/G-FC02_028_en.png",
+  "art_jp": "../../art/printed/G-FC02_028_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:25952#0",
+      "set": {
+        "steps[0].conditions[0].filter": 2,
+        "steps[0].conditions[0].filter_value": 410,
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].action": 174,
+        "steps[0].effects[1].amount": 0,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[1].selects[0].place": 20
+      },
+      "_note": "Super row 25952#0: remember the chosen opponent's rear-guard (action 174 slot 0), call the grade 0 revealed card to its RC (place 20) instead of their place 44",
+      "_close": "exact (place 20 + action 174)",
+      "text": "{AUTO}:[?] When this unit is placed on {RC}, if you have two or more cards with \"Witch\" in its original card name on your {VC}, you may pay the cost. If you do, choose one of your opponent's {RC} with a rear-guard, your opponent reveals five cards from the top of his or her deck, chooses a grade 0 card from among them, calls it to that {RC}, and shuffles his or her deck. (A ? cost is paid by declaring that you are paying it)",
+      "text_jp": "{AUTO}：[(0)]このユニットが{RC}に登場した時、{VC}の「魔女」を元々含むカードが２枚以上なら、コストを払ってよい。払ったら、相手のリアガードがいる{RC}を１つ選び、相手は自分の山札の上から５枚公開し、その中からグレード０のカードを１枚選び、その{RC}にコールし、その山札をシャッフルする。（(0)は支払いを宣言することでコストを払える）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "gfc02_028",
+    "base_score": 203
+  }
+}

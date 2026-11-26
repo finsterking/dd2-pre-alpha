@@ -1,0 +1,91 @@
+{
+  "code": "G-CB03/014",
+  "id": 22614,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Flying Mermaid, Frederica",
+  "name_jp": "空飛ぶ人魚姫 フレデリカ",
+  "reading_jp": "空飛ぶ人魚姫 フレデリカ",
+  "flavor": "",
+  "illustrator": "Nardack",
+  "art": "../../art/printed/G-CB03_014_en.png",
+  "art_jp": "../../art/printed/G-CB03_014_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:31296#1",
+      "_note": "Super mod row G-CB03/014#1 (their card 31296), imported as is; remapped triggers[0].event = 159, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0, steps = 1",
+      "clear": [
+        "steps[1].effects[0]",
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "triggers[0].event": 159,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps": 1
+      },
+      "text": "{AUTO}{{VC}}:Harmony",
+      "text_jp": "{AUTO}【{VC}】：♪♪",
+      "_hand": true
+    },
+    {
+      "from": "super:31296#2",
+      "_note": "Super mod row G-CB03/014#2 (their card 31296), imported as is",
+      "text": "{AUTO}{{VC}}:[Choose a face down card from your G zone, and turn it face up] When this unit's attack hits a vanguard, you may pay the cost. If you do, choose up to one of your rear-guards in harmony, return it to your hand, choose up to one card from your hand, call it to {RC}, choose one of your rear-guards, and until end of turn, it gets \"{CONT}{{RC}}:If this unit is in harmony, this unit gets {POWER}5000.\".",
+      "text_jp": "{AUTO}【{VC}】：[Ｇゾーンから裏のカードを１枚選び、表にする]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、あなたの♪♪状態のリアガードを１枚まで選び、手札に戻し、手札から１枚まで選び、{RC}にコールし、あなたのリアガードを１枚選び、そのターン中、『{CONT}【{RC}】：このユニットが♪♪状態なら、このユニットの{POWER}5000。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:31296#3",
+      "_note": "Super mod hidden row G-CB03/014#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:31296#4",
+      "_note": "Super mod hidden row G-CB03/014#4 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCB03_014EN",
+    "base_score": 183
+  }
+}

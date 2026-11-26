@@ -1,0 +1,145 @@
+{
+  "code": "BT16/008",
+  "id": 17808,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Juxtapose Deletor, Zaele",
+  "name_jp": "並列する根絶者 ゼヰール",
+  "reading_jp": "並列する根絶者 ゼヰール",
+  "flavor": "",
+  "illustrator": "NINNIN",
+  "art": "../../art/printed/BT16_008_en.png",
+  "art_jp": "../../art/printed/BT16_008_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 6,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/007#0",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT04/002#1:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].conditions[2]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "BT09/047#0:steps[0].costs[1]",
+        "steps[0].selects[0]": "BT04/075#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT04/002#0:steps[0].effects[0]",
+        "steps[0].effects[2]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "keyword": 0,
+        "active_kind": 0,
+        "active_value": 0,
+        "flags": 0,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].kind": 1007,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].conditions[2].zone": "0x60001",
+        "steps[0].conditions[2].filters": 0,
+        "steps[0].conditions[2].filter": 0,
+        "steps[0].conditions[2].filter_value": 0,
+        "steps[0].conditions[2].count": 4,
+        "steps[0].conditions[2].count_compare": 1,
+        "steps[0].costs[0].zone": "0x60001",
+        "steps[0].costs[0].cost": "0x4000b",
+        "steps[0].selects[0].filter_value": 17846,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 442,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].action": 441
+      },
+      "_note": "Legion (TD14's legion_act: DZ-BT09/008#0's shape on BT09/007#0's ACT VC frame, no LB): opponent's vanguard grade 3+, 1007, four or more drop cards; four drop cards to the deck bottom; up to one Juxtapose Deletor, Gaele (id 17846) from the deck: 442, 441, shuffle",
+      "text": "{ACT}{{VC}}:{i:55} \"Juxtapose Deletor, Gaele\" (If your opponent's vanguard is grade 3 or greater, this unit may return four cards from your drop zone into your deck once, search your deck for the specified card, and Legion)",
+      "text_jp": "{ACT}【{VC}】：{i:55} 「並列する根絶者 ゲヰール」",
+      "_hand": true
+    },
+    {
+      "from": "PR/0079#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].costs[1]": "BT08/087#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT09/007#0:steps[0].effects[0]",
+        "steps[0].effects[2]": "BT09/007#0:steps[0].effects[0]",
+        "steps[1].effects[0]": "BT09/007#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "flags": "0x10000",
+        "steps": 2,
+        "circle_count": 1,
+        "circle": 1,
+        "triggers[0].join": 1,
+        "triggers[0].event": 483,
+        "steps[0].costs[0].cost": "0x20001",
+        "steps[0].effects[0].target": "0x2000e",
+        "steps[0].effects[0].action": 203,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 4,
+        "steps[0].effects[1].target": "0x2000e",
+        "steps[0].effects[1].action": 197,
+        "steps[0].effects[1].amount": 0,
+        "steps[0].effects[1].duration": 4,
+        "steps[0].effects[2].target": "0x2000e",
+        "steps[0].effects[2].action": 300,
+        "steps[0].effects[2].amount": 0,
+        "steps[0].effects[2].duration": 4,
+        "steps[1].effects[0].target": "0x2000e",
+        "steps[1].effects[0].action": 905,
+        "steps[1].effects[0].amount": 0,
+        "steps[1].effects[0].duration": 4
+      },
+      "_note": "event 483 (this unit performed Legion) with [CB2 & discard] (may pay): delete = step with the game's own statuses on your opponent's vanguards (0x2000e) until the end of their next turn (duration 4): 203 ChangeBasePower 0, 197 LostContAbility, 300 LostAutoAbility; next step action 905 (engine delete.c, not installed: notes them as deleted for condition 1065 and fires event 909)",
+      "_close": "exact (engine delete.c): 905 / 1065 / 909 since 10.6.95; face down + no ACT use since 10.6.110-111, still viewable since 10.6.131 (vgsim bt16_mirror mirrors the numbers and the ACT lock)",
+      "text": "{AUTO}{{VC}}:[{CB:2} & Choose a card from your hand, and discard it] When this unit Legion, you may pay the cost. If you do, delete all of your opponent's vanguards. (The deleted unit is turned face down, its power becomes 0 and it loses all text. It turns face up at end of the owner's turn)",
+      "text_jp": "{AUTO}【{VC}】：[{CB:2}，あなたの手札から１枚選び、捨てる]このユニットが双闘した時、コストを払ってよい。払ったら、相手のヴァンガードをすべてデリートする。（デリートされたユニットは裏向きになり、パワーが０でテキストを失う。持ち主のターンの終わりに表に戻る）",
+      "_hand": true
+    },
+    {
+      "from": "BT04/018#1",
+      "text": "{AUTO}{{VC}}:When this unit attacks a vanguard, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}2000。",
+      "_todo": true,
+      "_preview": "same text as BT04/018#1"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Alien"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "BT16_008EN",
+    "base_score": 139
+  }
+}

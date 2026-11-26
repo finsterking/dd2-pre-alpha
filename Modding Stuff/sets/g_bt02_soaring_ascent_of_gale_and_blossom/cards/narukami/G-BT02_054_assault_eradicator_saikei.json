@@ -1,0 +1,57 @@
+{
+  "code": "G-BT02/054",
+  "id": 31354,
+  "base": "BT09/097",
+  "ability_table": "BT09",
+  "name": "Assault Eradicator, Saikei",
+  "name_jp": "突撃の抹消者 サイケイ",
+  "reading_jp": "突撃の抹消者 サイケイ",
+  "flavor": "",
+  "illustrator": "田所哲平",
+  "art": "../../art/printed/G-BT02_054_en.png",
+  "art_jp": "../../art/printed/G-BT02_054_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:5096#0",
+      "set": {
+        "triggers[0].filter": 906,
+        "triggers[0].filter_value": 1,
+        "steps[0].conditions[1].filter_value": 194,
+        "triggers[0].event": 27,
+        "triggers[0].filters": 1
+      },
+      "_note": "Super row 5096#0 (RC [SB1], an Eradicator vanguard: one damage face up) on event 27 (during your main phase, an opponent's rear-guard is put into the drop zone) + trigger filter 906 value 1 (it left a FRONT row RC; gc1.c, 10.6.158 test build)",
+      "text": "{AUTO}{{RC}}:[{SB:1}] During your main phase, when your opponent's rear-guard in the front row is put into the drop zone, if you have a vanguard with \"Eradicator\" in its card name, you may pay the cost. If you do, choose a card from your damage zone, and turn it face up.",
+      "text_jp": "{AUTO}【{RC}】：[{SB:1}]あなたのメインフェイズ中、相手の前列のリアガードがドロップゾーンに置かれた時、あなたのカード名に「抹消者」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、あなたのダメージゾーンから１枚選び、表にする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT02_054EN",
+    "base_score": 209
+  }
+}

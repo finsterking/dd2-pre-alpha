@@ -1,0 +1,53 @@
+{
+  "code": "BT17/080",
+  "id": 12780,
+  "base": "BT04/072",
+  "ability_table": "BT09",
+  "name": "Perdition Cleric, Hakkai",
+  "name_jp": "煉獄武僧 ハッカイ",
+  "reading_jp": "煉獄武僧 ハッカイ",
+  "flavor": "",
+  "illustrator": "七片藍",
+  "art": "../../art/printed/BT17_080_en.png",
+  "art_jp": "../../art/printed/BT17_080_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 65,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT05/014#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 414
+      },
+      "text": "{AUTO}{{RC}}:When this unit attacks, if you have a vanguard with \"Perdition\" in its card name, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがアタックした時、あなたのカード名に「煉獄」を含むヴァンガードがいるなら、そのバトル中、このユニットの{POWER}3000。",
+      "_todo": true,
+      "_auto": "same shape as BT05/014#0: \"Blaster\"->\"Perdition\" at steps[0].conditions[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "BT17_080EN",
+    "base_score": 243
+  }
+}

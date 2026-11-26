@@ -1,0 +1,194 @@
+{
+  "code": "BT14/018",
+  "id": 17318,
+  "base": "BT05/009",
+  "ability_table": "BT09",
+  "name": "Maiden of Venus Trap \"Яeverse\"",
+  "name_jp": "メイデン・オブ・ビーナストラップ “Я”",
+  "reading_jp": "メイデン・オブ・ビーナストラップ “Я”",
+  "flavor": "",
+  "illustrator": "島崎麻里",
+  "art": "../../art/printed/BT14_018_en.png",
+  "art_jp": "../../art/printed/BT14_018_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 54,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/007#0",
+      "steps": {
+        "1": "EB03/014#1:1"
+      },
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].costs[1]": "D-SS04/001#1:steps[0].costs[1]",
+        "steps[0].effects[0]": "EB03/014#1:steps[0].effects[0]",
+        "steps[1].effects[1]": "BT09/092#0:steps[0].effects[0]",
+        "steps[1].effects[2]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "steps": 2,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[1].filters": 1,
+        "steps[0].costs[1].filter": 16,
+        "steps[0].costs[1].filter_value": 25,
+        "steps[0].effects[0].target_number": 5,
+        "steps[1].selects[0].filter_value": 25,
+        "steps[1].selects[0].place": 0,
+        "steps[1].selects[0].number": "0x10002",
+        "steps[1].effects[1].amount": 5000,
+        "steps[1].effects[1].target": "0x1f0000"
+      },
+      "_note": "BT09/007#0 (ACT VC LB4) with [CB1 & lock a Neo Nectar rear-guard]: look at five, up to one Neo Nectar to RC (EB03/014#1), shuffle, it gets +5000 EOT",
+      "text": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:1} & Choose one of your <<Neo Nectar>> rear-guards, and lock it] Look at up to five cards from the top of your deck, search for up to one <<Neo Nectar>> from among them, call it to {RC}, shuffle your deck, and that unit gets {POWER}5000 until end of turn. (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:1}，あなたの《ネオネクタール》のリアガードを１枚選び、呪縛する]あなたの山札の上から５枚まで見て、《ネオネクタール》を１枚まで探し、{RC}にコールし、その山札をシャッフルし、そのターン中、そのユニットの{POWER}5000。（呪縛されたカードは、裏向きになり何もできない。持ち主のターンの終わりに表に戻る）",
+      "_hand": true
+    },
+    {
+      "from": "BT02/057#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].effects[0].amount": 2000
+      },
+      "_note": "BT02/057#0 on VC, +2000 (as BT13/010#1)",
+      "text": "{ACT}{{VC}}:[{CB:1}] This unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{ACT}【{VC}】：[{CB:1}]そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    },
+    {
+      "from": "BT09/019#2",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].amount": 15,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 17600
+      },
+      "_note": "hidden: on RC, this unit is also a <<Link Joker>> (BT09/019#2, action 382 on this card) while your vanguard is named as card 17600 (Omega Glendios / Яeverse Cradle grant it to Я rear-guards)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT09/019#2",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].amount": 15,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 17606
+      },
+      "_note": "hidden: on RC, this unit is also a <<Link Joker>> (BT09/019#2, action 382 on this card) while your vanguard is named as card 17606 (Omega Glendios / Яeverse Cradle grant it to Я rear-guards)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT09/019#2",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].amount": 15,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 32018
+      },
+      "_note": "hidden: on RC, this unit is also a <<Link Joker>> (BT09/019#2, action 382 on this card) while your vanguard is Edict Star-vader, Halcion (FC02/018 #1)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "DZ-BT07/116#1",
+      "entries": {
+        "steps[0].effects[1]": "DZ-BT04/071#0:steps[0].effects[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "steps[0].effects_count": 2,
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 32018,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0
+      },
+      "_note": "hidden CONT on RC (FC02/018 #0): while your vanguard is Halcion and you have four or more damage, this unit gets Boost (action 19, DZ-BT07/116#1) and Intercept (action 70, DZ-BT04/071#0)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT02/056#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "triggers[0].join": 2,
+        "triggers[0].event": 6,
+        "triggers[1].join": 2,
+        "triggers[1].event": 26,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 32018
+      },
+      "_note": "hidden AUTO (FC02/018 #0): when this unit is placed on GC (event 6) or intercepts (event 26) while your vanguard is Halcion with four or more damage, it gets 5000 Shield until end of that battle (BT02/056#0)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "BT14_018EN",
+    "base_score": 203
+  }
+}

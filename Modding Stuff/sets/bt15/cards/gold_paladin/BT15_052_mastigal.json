@@ -1,0 +1,61 @@
+{
+  "code": "BT15/052",
+  "id": 17652,
+  "base": "BT07/097",
+  "ability_table": "BT09",
+  "name": "Mastigal",
+  "name_jp": "ますてぃがる",
+  "reading_jp": "ますてぃがる",
+  "flavor": "Able to breath even when gnawing. They truly are warriors by nature.",
+  "illustrator": "古賀あずさ",
+  "art": "../../art/printed/BT15_052_en.png",
+  "art_jp": "../../art/printed/BT15_052_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT08/087#0",
+      "entries": {
+        "steps[0].costs[0]": "BT04/075#1:steps[0].costs[0]",
+        "steps[0].effects[0]": "BT04/010#0:steps[0].effects[0]"
+      },
+      "set": {
+        "triggers[0].event": 3,
+        "steps[0].conditions[0].filter_value": 6,
+        "steps[0].costs[0].filter_value": 6,
+        "steps[0].costs[0].cost": "0x10005",
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "BT08/087#0 (VC/RC, attack hits, <<clan>> vanguard, may pay [discard]) on event 3 (attacks) with the cost 'reveal a grade 3 <<clan>> from your hand' (BT04/075#1's grade-3 hand cost with type 5 = reveal, as D-BT13/008#0), +3000 until end of that battle",
+      "text": "{AUTO}{{VC}/{RC}}:[Choose a grade 3 <<Gold Paladin>>from your hand, and reveal it] When this unit attacks, if you have a <<Gold Paladin>> vanguard, you may pay the cost. If you do, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[あなたの手札からグレード３の《ゴールドパラディン》を１枚選び、公開する]このユニットがアタックした時、あなたの《ゴールドパラディン》のヴァンガードがいるなら、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT15_052EN",
+    "base_score": 207
+  }
+}

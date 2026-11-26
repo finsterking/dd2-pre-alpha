@@ -1,0 +1,188 @@
+{
+  "code": "PR/0140",
+  "id": 32070,
+  "base": "BT09/013",
+  "ability_table": "BT09",
+  "name": "Magic Scientist, Tester Fox",
+  "name_jp": "魔法科学者 テスター・フォックス",
+  "reading_jp": "魔法科学者 テスター・フォックス",
+  "flavor": "",
+  "illustrator": "茶壱",
+  "art": "../../art/printed/PR_0140_en.png",
+  "art_jp": "../../art/printed/PR_0140_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 65,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/007#0",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT04/002#1:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].conditions[2]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "BT09/047#0:steps[0].costs[1]",
+        "steps[0].selects[0]": "BT04/075#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT04/002#0:steps[0].effects[0]",
+        "steps[0].effects[2]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "keyword": 0,
+        "active_kind": 0,
+        "active_value": 0,
+        "flags": 0,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].kind": 1007,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].conditions[2].zone": "0x60001",
+        "steps[0].conditions[2].filters": 0,
+        "steps[0].conditions[2].filter": 0,
+        "steps[0].conditions[2].filter_value": 0,
+        "steps[0].conditions[2].count": 4,
+        "steps[0].conditions[2].count_compare": 1,
+        "steps[0].costs[0].zone": "0x60001",
+        "steps[0].costs[0].cost": "0x4000b",
+        "steps[0].selects[0].filter_value": 32071,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 442,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].action": 441
+      },
+      "_note": "Legion (TD14's legion_act: DZ-BT09/008#0's shape on BT09/007#0's ACT VC frame, no LB): opponent's vanguard grade 3+, 1007, four or more drop cards; four drop cards to the deck bottom; up to one Illusion Scientist, Researcher Fox (id 30071) from the deck: 442, 441, shuffle",
+      "text": "{ACT}{{VC}}:{i:55} \"Illusion Scientist, Researcher Fox\" (If your opponent's vanguard is grade 3 or greater, this unit may return four cards from your drop zone into your deck once, search your deck for the specified card, and Legion)",
+      "text_jp": "{ACT}{{VC}}:[Legion 20000]\"Illusion Scientist, Researcher Fox\"(If your opponent's vanguard is grade 3 or greater, this unit may return four cards from your drop zone into your deck once, search your deck for the specified card, and Legion)",
+      "_hand": true
+    },
+    {
+      "from": "D-LBT01/053#0",
+      "steps": {
+        "1": "BT09/012#1:0"
+      },
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].selects[0]": "BT02/048#0:steps[1].selects[0]",
+        "steps[0].effects[0]": "BT02/048#0:steps[1].effects[0]",
+        "steps[0].conditions[1]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[1].conditions[1]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[1].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[1].effects[0]": "BT09/012#1:steps[0].effects[0]",
+        "steps[1].selects[0]": "BT06/028#0:steps[0].selects[0]",
+        "steps[1].effects[1]": "EB03/028#0:steps[1].effects[1]"
+      },
+      "clear": [
+        "steps[1].costs[0]"
+      ],
+      "set": {
+        "steps": 2,
+        "circle": 1,
+        "triggers[0].event": 298,
+        "steps[0].conditions[0].kind": 1006,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[0].zone": "0x2e0000",
+        "steps[1].conditions[0].filters": 2,
+        "steps[1].conditions[0].filter": "0x20001",
+        "steps[1].conditions[0].filter_value": 32070,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 0,
+        "steps[1].conditions[0].filter2": 1,
+        "steps[1].conditions[0].filter2_value": 32071,
+        "steps[0].conditions_count": 2,
+        "steps[1].conditions_count": 2,
+        "steps[0].conditions[1].kind": 1022,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[1].conditions[1].kind": 1022,
+        "steps[1].conditions[1].zone": 0,
+        "steps[1].conditions[1].filters": 0,
+        "steps[1].conditions[1].filter": 0,
+        "steps[1].conditions[1].filter_value": 0,
+        "steps[1].conditions[1].count": 0,
+        "steps[1].conditions[1].count_compare": 0,
+        "steps[1].effects[0].amount": 1,
+        "steps[1].effects_count": 2,
+        "steps[1].selects[0].filters": 0,
+        "steps[1].selects[0].filter": 0,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[1].selects[0].number": "0x2000C",
+        "steps[1].effects[1].target": "0x1b0000"
+      },
+      "_note": "Legion Campaign promo (EN): FC02/026 #1's frame (event 298: during your turn your rear-guard goes to the drop zone) + 1022 (your end phase): this unit is Legion: a face down damage card face up; step 1: the unit (0x2e0000) is named like this card or its mate: draw one, up to two drop cards (BT06/028#0's select, mode 0xC, up to 2) to the deck bottom (EB03/028#0's action 41)",
+      "_close": "exact: 'during your end phase' = engine condition 1022 (your end phase) on both steps",
+      "text": "{AUTO}{{VC}}:During your end phase, when one of your rear-guards is put into the drop zone, if this unit is Legion, choose a card from your damage zone, and turn it face up. In addition, if the unit put into the drop zone has the same card name as a unit on your {VC}, draw a card, choose up to two cards from your drop zone, and put them on the bottom of your deck in any order.",
+      "text_jp": "{AUTO}{{VC}}:During your end phase, when one of your rear-guards is put into the drop zone, if this unit is [Legion], choose a card from your damage zone, and turn it face up. In addition, if the unit put into the drop zone has the same card name as a unit on your {VC}, draw a card, choose up to two cards from your drop zone, and put them on the bottom of your deck in any order.",
+      "_hand": true
+    },
+    {
+      "from": "BT07/003#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].selects[0].zone": "0x30001",
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].effects[1].amount": 3
+      },
+      "_note": "Legion Campaign promo (EN): retail BT07/003#0 (attacks a vanguard, may: a rear-guard +4000 EOT, schedules row #1) on VC with any of your rear-guards (no clan); its delayed row is hidden row #3 here",
+      "text": "{AUTO}{{VC}}:When this unit attacks a vanguard, choose one of your rear-guards, and you may have that unit get {POWER}4000 until end of turn. If you do, at the end of your turn, retire that unit.",
+      "text_jp": "{AUTO}{{VC}}:When this unit attacks a vanguard, choose one of your rear-guards, and you may have that unit get {POWER}4000 until end of turn. If you do, at the end of your turn, retire that unit.",
+      "_hand": true
+    },
+    {
+      "from": "BT07/003#1",
+      "_note": "hidden row #3 (scheduled by #2): at the end of the turn retire that unit (target 0x86 = the unit chosen by the ability that scheduled this one, retail BT07/003#1)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0140",
+    "base_score": 189
+  },
+  "_jp_pr": 233
+}

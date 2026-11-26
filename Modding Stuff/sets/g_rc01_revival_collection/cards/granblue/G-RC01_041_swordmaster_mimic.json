@@ -1,0 +1,73 @@
+{
+  "code": "G-RC01/041",
+  "id": 24041,
+  "base": "BT02/050",
+  "ability_table": "BT09",
+  "name": "Swordmaster Mimic",
+  "name_jp": "ソードマスター・ミミック",
+  "reading_jp": "ソードマスター・ミミック",
+  "flavor": "",
+  "illustrator": "魔界の住民",
+  "art": "../../art/printed/G-RC01_041_en.png",
+  "art_jp": "../../art/printed/G-RC01_041_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 20,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 20,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15167#0",
+      "_note": "Super mod row PR/0392#0 (their card 15167), imported as is",
+      "_source": "PR/0392 #0 (pr06_vintage_promos)",
+      "text": "{AUTO} Hollow (When this unit is placed on {RC}, you may have it become hollowed. If you do, retire it at the end of turn)",
+      "text_jp": "{AUTO}：亡霊（{RC}に登場時、亡霊状態にしてよい。そうしたら、ターン終了時に退却）",
+      "_hand": true
+    },
+    {
+      "from": "super:15167#1",
+      "_note": "Super mod row PR/0392#1 (their card 15167), imported as is; remapped triggers[0].filter = 908, triggers[0].filter_value = 2048",
+      "set": {
+        "triggers[0].filter": 908,
+        "triggers[0].filter_value": 2048
+      },
+      "_source": "PR/0392 #1 (pr06_vintage_promos)",
+      "text": "{AUTO}{GB:1}(Active if you have one or more face up G units in total on your {VC} or G zone):When this unit is placed on {RC} from your drop zone, this unit gets {POWER}3000 until end of turn, and if this unit is hollowed, choose one of your other units, and it gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}{GB:1}：このユニットがドロップゾーンから{RC}に登場した時、そのターン中、このユニットの{POWER}3000し、このユニットが亡霊状態なら、他のあなたのユニットを１枚選び、そのターン中、{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "super:15167#2",
+      "_note": "Super mod hidden row PR/0392#2 (granted)",
+      "_source": "PR/0392 hidden (pr06_vintage_promos)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Ghost"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GRC01_041EN",
+    "base_score": 999
+  },
+  "_source": "pr06_vintage_promos PR/0392"
+}

@@ -1,0 +1,78 @@
+{
+  "code": "G-CHB01/002",
+  "id": 24102,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Interdimensional Dragon, Crossover Dragon",
+  "name_jp": "時空竜 クロスオーバー・ドラゴン",
+  "reading_jp": "時空竜 クロスオーバー・ドラゴン",
+  "flavor": "",
+  "illustrator": "DaisukeIzuka",
+  "art": "../../art/printed/G-CHB01_002_en.png",
+  "art_jp": "../../art/printed/G-CHB01_002_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 12,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:14889#1",
+      "set": {
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[0].zone": "0x360006",
+        "steps[1].effects[1].target": "0x1f0000",
+        "steps[1].effects[1].action": 88,
+        "steps[1].effects[1].amount": 2,
+        "steps[1].effects[1].duration": 1,
+        "steps[1].effects[2].target": 1,
+        "steps[1].effects[2].action": 12,
+        "steps[1].effects[2].amount": 0,
+        "steps[1].effects[2].duration": 0
+      },
+      "_note": "Super row 14889#1 (heart Chronojet: kind 5 on 0x360006): up to two Chronojet with different names from the deck to RC (mode 0x1f), row #2 to the units just called (0x1f0000, not 0x6b: the ACT is repeatable), shuffle",
+      "_close": "exact",
+      "text": "{ACT}{{VC}}{GB:3}:{CB:2} If you have a heart card with \"Chronojet\" in its card name, search your deck for up to two cards with \"Chronojet\" in their different card names, call them to separate {RC}, shuffle your deck, and until end of turn, they get \"{AUTO}{{RC}}:[Choose another of your rear-guard with \"Chronojet\" in its card name, and put this unit and the chosen unit into your soul] When this unit's attack hits a vanguard, you may pay the cost. If you do, {STAND} all of your vanguards.\".",
+      "text_jp": "{ACT}【{VC}】{GB:3}：[{CB:2}]あなたの「クロノジェット」を含むハーツカードがあるなら、山札からそれぞれ別名の「クロノジェット」を含むカードを２枚まで探し、別々の{RC}にコールし、山札をシャッフルし、そのターン中、『{AUTO}【{RC}】：[このユニットと、他のあなたの「クロノジェット」を含むリアガードを１枚選び、ソウルに置く]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、あなたのヴァンガードすべてを{STAND}する。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:14889#2",
+      "_note": "Super mod hidden row G-CHB01/002#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "GCHB01_002EN",
+    "base_score": 139
+  }
+}

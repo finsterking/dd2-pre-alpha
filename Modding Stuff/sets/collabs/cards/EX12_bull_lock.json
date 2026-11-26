@@ -1,0 +1,88 @@
+{
+  "code": "D-BT11/EX12",
+  "id": 18012,
+  "base": "D-BT11/047",
+  "name": "Bull Lock",
+  "name_jp": "ブルロック",
+  "reading_jp": "ブルロック",
+  "flavor": "Dodges the opponent's attack, then grabs it from the side and tightens while swinging it around.",
+  "flavor_jp": "",
+  "illustrator": "©SEGA",
+  "art": "art/D-BT13_EX12_en.png",
+  "art_jp": "art/D-BT11_EX12_jp.png",
+  "illust_art": "art/D-BT13_EX12_en.png",
+  "illust_crop": "80,56,270,270",
+  "stats": {
+    "nation": "Stoicheia",
+    "grade": 3,
+    "power": 0,
+    "shield": 0,
+    "race": 80,
+    "race2": 0,
+    "rarity": 2,
+    "persona": 0
+  },
+  "copies": 4,
+  "_collab": "mushiking",
+  "_card_kind": "Set Order",
+  "_en_print": "D-BT13/EX12EN",
+  "_note": "Attack set order. Its ability is not triggered by itself: the crest EX20 #3 \"uses\" it ({REST} it as a cost when a <Mushi> attacks). The crest forbids playing set orders, but without the crest this is an ordinary set order: give it the bare play row too (DZ-BT07/081#0). Bullet values: registry.json \"mushi_attack_cards\".",
+  "abilities": [
+    {
+      "from": "D-BT07/073#1",
+      "entries": {
+        "steps[0].conditions[0]": "D-BT07/073#1:steps[1].conditions[0]",
+        "steps[0].effects[0]": "D-BT11/033#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "D-BT11/033#0:steps[0].effects[0]",
+        "steps[1].conditions[0]": "D-BT07/073#1:steps[1].conditions[0]",
+        "steps[1].costs[0]": "DZ-BT01/001#0:steps[0].costs[0]",
+        "steps[1].effects[0]": "D-LBT01/003#1:steps[0].effects[1]",
+        "steps[2].conditions[0]": "D-BT07/073#1:steps[1].conditions[0]",
+        "steps[2].conditions[1]": "D-BT07/073#1:steps[1].conditions[0]",
+        "steps[2].costs[0]": "D-BT03/104#0:steps[0].costs[0]",
+        "steps[2].selects[0]": "DZ-BT02/105#0:steps[0].selects[0]",
+        "steps[2].effects[0]": "DZ-BT02/105#0:steps[0].effects[1]",
+        "steps[2].effects[1]": "DZ-BT02/105#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].selects[0]",
+        "steps[1].selects[0]"
+      ],
+      "set": {
+        "keyword": 0,
+        "triggers[0].event": 650,
+        "steps[0].effects[0].target": "0x200000",
+        "steps[0].effects[0].cond_kind": 1210,
+        "steps[0].effects[0].cond_count": 20,
+        "steps[0].effects[1].target": "0x200000",
+        "steps[0].effects[1].cond_kind": 1211,
+        "steps[0].effects[1].cond_count": 80,
+        "steps[1].conditions[0].kind": 1212,
+        "steps[1].conditions[0].count": 18012,
+        "steps[1].conditions[0].count_compare": 0,
+        "steps[2].conditions[0].kind": 1212,
+        "steps[2].conditions[0].count": 18012,
+        "steps[2].conditions[0].count_compare": 65536,
+        "steps[2].conditions[1].kind": 208,
+        "steps[2].conditions[1].count": 0,
+        "steps[2].conditions[1].count_compare": 0,
+        "steps[2].costs[0].filter_value": 18012,
+        "steps[2].selects[0].number": "0x20001",
+        "steps[2].effects[1].duration": 1,
+        "steps[0].conditions[0].kind": 1213,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "_note": "Operate-shaped AUTO {Order Zone} (Freischutz D-BT07/073#1, circle 8) without the Operate keyword, trigger = engine event 650 \"this Attack is used\", fired only by the crest EX20 #3 (action 591) at the card it {REST}ed. step 0 (no step condition, so the AUTO always resolves): {POWER}5000 until end of turn on the attacking unit (target 0x200000 = the battle's attacker) once per bullet that holds, each effect with its own cond_kind: engine 1210 = the attacker's printed Skill >= cond_count, 1211 = its Finishing Attack is race cond_count; step 1 (condition 1212 = Super Finishing Attack \"Bull Lock\") optional {COST}[{CB:1}] -> your opponent cannot call sentinels from hand to {GC} until end of that battle (action 144 on their player card 0x26000e, duration 2: Loronerol D-LBT01/003#1); step 2 (1212 AND kind 208 \"a Counter Blast was paid in this ability\") optional {COST}[discard a \"Bull Lock\" from hand] -> choose two of your opponent's rear-guards (0x3000e, number 0x20001): cannot {STAND} during the next stand phase (action 146 duration 4, as Cheluel D-LBT01/066) and cannot intercept until end of turn (action 71 duration 1: Parajil DZ-BT02/105, Shiden BT06/007) v10.6.98 (user 2026-11-13: the Attack cards resolved twice): step 0 has the engine condition 1213 \"this card's use is waiting\" (set by action 591, taken by the first effect of this ability), so one use resolves this AUTO once.",
+      "text": "Attack-{AUTO}{Order Zone}:When this Attack is used, perform all of the following according to the attacking unit.\n･Skill20 or greater-That attacking unit gets {POWER}5000 until end of turn.\n･Finishing Attack is Pinching-That attacking unit gets {POWER}5000 until end of turn.\n･Super Finishing Attack is “Bull Lock”-{COST}[{CB:1}], and your opponent cannot call sentinels from hand to {GC} until end of that battle. Then, {COST}[discard a \"Bull Lock\" from hand], choose two of your opponent's rear-guards, they cannot {STAND} during the next stand phase, and cannot intercept until end of turn.",
+      "text_jp": "わざ－{AUTO}【オーダーゾーン】：このわざが使われた時、アタックしているユニットにより以下すべてを行う。\n・テクニック20以上‐そのターン中、そのアタックしているユニットの{POWER}5000。\n・必殺わざがハサミ‐そのターン中、そのアタックしているユニットの{POWER}5000。\n・超必殺わざが“ブルロック”‐{COST}[{CB:1}]することで、そのバトル中、相手は手札から守護者を{GC}にコールできない。さらに{COST}[手札から「ブルロック」を１枚捨てる]ことで、相手のリアガードを２枚選び、それらは次のスタンドフェイズに{STAND}できず、そのターン中、インターセプトできない。"
+    },
+    {
+      "from": "DZ-BT07/081#0",
+      "_note": "the bare set order play row (kind 4, no steps, no text) every real set order has (Moon Gate DZ-BT07/081#0): without the crest this is an ordinary set order that can be played; with the crest EX20 its status 550 forbids playing it"
+    }
+  ],
+  "_status": "exact",
+  "_engine": "event 650, conditions 1210 / 1211 / 1212 / 1213 (DLL v10.6.98 (collab_mk.c)); used through the crest EX20 (action 591)",
+  "_test": "Giraffe (EX02) attacks, rest Bull Lock: +5000 twice, prompt [CB1]: the opponent is not offered sentinels from hand for that battle; then prompt to discard a Bull Lock: choose two rear-guards, they cannot intercept this turn and stay {REST} in the opponent's next stand phase. Declining the CB1 gives no second prompt. Each use resolves ONCE: one set of cost prompts, the power / effect applied once per bullet."
+}

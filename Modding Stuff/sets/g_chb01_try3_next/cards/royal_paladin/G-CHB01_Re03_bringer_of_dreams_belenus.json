@@ -1,0 +1,48 @@
+{
+  "code": "G-CHB01/Re:03",
+  "id": 24223,
+  "base": "BT01/012",
+  "ability_table": "BT09",
+  "name": "Bringer of Dreams, Belenus",
+  "name_jp": "夢の運び手 ベレヌス",
+  "reading_jp": "夢の運び手 ベレヌス",
+  "flavor": "",
+  "illustrator": "lack",
+  "art": "../../art/printed/G-CHB01_Re03_en.png",
+  "art_jp": "../../art/printed/G-CHB01_Re03_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 35,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 1,
+    "type": 2,
+    "trigger": 1
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:4867#0",
+      "set": {
+        "triggers[0].event": 25,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 2,
+        "triggers[0].filter": "0x10002",
+        "triggers[0].filter2": 18,
+        "triggers[0].filter2_value": 3,
+        "triggers[0].filter_value": 416
+      },
+      "_note": "Super row 4867#0 (the printed RC AUTO, Altmile): their event 25 high half 1 (grade 3+; the exe ignores the high half of event 25) -> trigger filters name part 416 AND filter 18 grade >= 3, as retail DZ-BT01/043",
+      "text": "{AUTO}{{RC}}:[Put this unit into your soul] When your vanguard attacks, if you have a grade 3 or greater vanguard with \"Altmile\" in its card name, you may pay the cost. If you do, draw a card, choose one of your vanguards, and it gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]あなたのヴァンガードがアタックした時、「アルトマイル」を含むグレード３以上のあなたのヴァンガードがいるなら、コストを払ってよい。払ったら、１枚引き、あなたのヴァンガードを１枚選び、そのバトル中、{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT02/011"
+}

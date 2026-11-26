@@ -1,0 +1,49 @@
+{
+  "code": "D-PR/1065",
+  "id": 13621,
+  "base": "D-BT01/013",
+  "texture_base": "D-SS05/002",
+  "_base": "base = the card it is regarded as (D-BT01/013: same trigger type, grade 0, power 5000, shield 50000, deck limit 1, its attack animation); stats as printed (no race); texture_base = D-SS05/002 (an over trigger with 2NBF faces) because the base has DD1 LTXF faces",
+  "name": "Sybilt",
+  "name_jp": "シヴィルト",
+  "reading_jp": "シヴィルト",
+  "flavor": "",
+  "flavor_jp": "",
+  "illustrator": "©VANGUARD Divinez Character Design ©2021-2024 CLAMP・ST illust:Kinema citrus",
+  "art": "art/D-PR_1065_jp.png",
+  "art_jp": "art/D-PR_1065_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Dragon Empire",
+    "grade": 0,
+    "power": 5000,
+    "shield": 50000,
+    "rarity": 17,
+    "race": 0,
+    "race2": 0,
+    "skill": 1,
+    "persona": 0,
+    "trigger": 5,
+    "deck_limit": 1,
+    "attack": "FirePillar"
+  },
+  "copies": 4,
+  "_worker": "B_triggers",
+  "_printings": [],
+  "abilities": [
+    {
+      "from": "D-BT01/013#0",
+      "text": "{CONT}:This card is regarded as \"Dragon Deity King of Resurgence, Dragveda\".\n(You may only have one {i:24} in a deck. When revealed as a trigger, remove that card, draw a card, choose one of your units, and it gets {POWER}100 Million until end of turn! If revealed during drive check, activate its additional effect!)\nAdditional Effect - Choose one of your vanguards, and {STAND} it!",
+      "text_jp": "{CONT}：このカードは「再起の竜神王 ドラグヴェーダ」として扱う。\n（{i:24}はデッキに１枚だけ入れられる。トリガーで出たら、そのカードを除外し、１枚引き、あなたのユニットを１枚選び、そのターン中、{POWER}１億！ドライブチェックで出たら、追加効果も発動！）\n追加効果－あなたのヴァンガードを１枚選び、{STAND}させる！",
+      "_note": "Dragon Deity King of Resurgence, Dragveda's own additional-effect row D-BT01/013#0 unchanged (kind 5; select one of your vanguards 0x20001, action 17 {STAND}). It MUST be row #0: the over trigger act (FightActAbilityOverTrigger, state 6 = 0x140329ff0) runs card_ability_at(card, 0) and only if that ability is kind 5 (every real over trigger has it at #0). The 100 million power part is the trigger type itself (trigger 5), no row. Text: the whole printed text (CONT line, reminder, additional effect) is this one paragraph with line breaks, because the paragraph of row #0 is the one the game shows when the additional effect activates (its paragraph byte = 5). EN fixed: the converter kept only the quoted name of the CONT line and \"Over\" for the reminder; now \"{CONT}:This card is regarded as ...\" (Vyrgilla's wording) and the reminder of DZ-SS01/001 (same JP reminder \"{i:24}はデッキに１枚だけ入れられる ... 追加効果も発動！\")."
+    },
+    {
+      "from": "DZ-SS11/026#0",
+      "set": {
+        "steps[0].effects[0].amount": 1012
+      },
+      "_note": "Vyrgilla DZ-SS11/026#0 (circle-less CONT, this card 0x230000, action 246 = \"this card is regarded as\", amount = card id) with amount = 1012 = Dragon Deity King of Resurgence, Dragveda (D-BT01/013). No own paragraph (its text is the first line of #0's paragraph): a visible row without text, like the D-PR/1128#1 \"play from drop\" CONT."
+    }
+  ],
+  "_status": "exact"
+}

@@ -1,0 +1,109 @@
+{
+  "code": "G-BT09/080",
+  "id": 22900,
+  "base": "EB03/003",
+  "ability_table": "BT09",
+  "name": "Airforce Eliza",
+  "name_jp": "エアフォース・イライザ",
+  "reading_jp": "エアフォース・イライザ",
+  "flavor": "",
+  "illustrator": "COGA",
+  "art": "../../art/printed/G-BT09_080_en.png",
+  "art_jp": "../../art/printed/G-BT09_080_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 29,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14817#0",
+      "_note": "Super mod row G-BT09/080#0 (their card 14817), imported as is; remapped steps[0].effects[0].action = 88, steps[0].effects[0].amount = __STATE2__, steps[0].effects_count = 2, steps[0].effects[1].index = 1, steps[0].effects[1].action = 949, steps[0].effects[1].amount = 2, steps[0].effects[1].target = 0x210000",
+      "set": {
+        "steps[0].effects[0].action": 88,
+        "steps[0].effects[0].amount": 2,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].action": 949,
+        "steps[0].effects[1].amount": 2,
+        "steps[0].effects[1].target": "0x210000"
+      },
+      "text": "{AUTO}:Charge (During the turn this unit is placed on {RC} due to an effect, you may have it become charging. If you do, put it on the bottom of your deck at the end of its battle)",
+      "text_jp": "{AUTO}：突撃（効果で{RC}に登場したターン中、突撃状態にしてよい。そうしたら、参加したバトル終了時に山札の下に置く）",
+      "_hand": true
+    },
+    {
+      "from": "super:14817#1",
+      "set": {
+        "steps[2].conditions[0].kind": 7,
+        "steps[2].conditions[0].filters": 1,
+        "steps[2].conditions[0].filter": 8,
+        "steps[2].conditions[0].filter_value": 202,
+        "steps[2].conditions[0].subject_value": 0,
+        "steps[0].conditions[0].zone": "0x2b0000",
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0,
+        "steps[0].conditions[0].subject_value": 0,
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 8,
+        "steps[0].conditions[0].filter_value": 202,
+        "steps[0].conditions[0].count": 1,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps[0].conditions[0].kind": 7,
+        "steps[2].conditions[0].zone": "0x210000",
+        "steps[2].conditions[0].grade": 0,
+        "steps[2].conditions[0].grade_compare": 0,
+        "steps[2].conditions[0].count": 1,
+        "steps[2].conditions[0].count_compare": 1
+      },
+      "_note": "Super row 14817#1: end of the battle this unit boosted a charging unit (marker 202): bind it, call it to an open RC, +2000 if this unit is charging, this unit to the deck bottom",
+      "_close": "exact (charging = importer STATES marker)",
+      "text": "{AUTO}{{RC}}{GB:1}:{CB:1} At the end of the battle that this unit boosted ({i:38}) a charging unit, you may pay the cost. If you do, bind the boosted ({i:38}) unit face up, call it to an open {RC}, and if this unit is charging, that unit gets {POWER}2000 until end of turn. Put this unit on the bottom of your deck.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[{CB:1}]このユニットが突撃状態のリアガードをブーストしたバトルの終了時、コストを払ってよい。払ったら、ブーストされたユニットを表でバインドし、そのカードをユニットのいない{RC}にコールし、このユニットが突撃状態なら、そのターン中、そのユニットの{POWER}2000。このユニットをあなたの山札の下に置く。",
+      "_hand": true
+    },
+    {
+      "from": "D-LBT03/001#1",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "keyword": 202,
+        "triggers[0].join": 3,
+        "triggers[0].event": 299,
+        "triggers[1].join": 2,
+        "triggers[1].event": 21,
+        "triggers[2].join": 2,
+        "triggers[2].event": 417
+      },
+      "_note": "charging (state 2) marker row: keyword 202, end of its battle -> deck bottom (D-LBT03/001#1)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Succubus"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT09_080EN",
+    "base_score": 203
+  }
+}

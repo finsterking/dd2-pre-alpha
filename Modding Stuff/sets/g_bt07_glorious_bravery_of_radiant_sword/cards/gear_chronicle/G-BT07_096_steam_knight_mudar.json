@@ -1,0 +1,115 @@
+{
+  "code": "G-BT07/096",
+  "id": 23096,
+  "base": "BT07/014",
+  "ability_table": "BT09",
+  "name": "Steam Knight, Mudar",
+  "name_jp": "スチームナイト ムダル",
+  "reading_jp": "スチームナイト ムダル",
+  "flavor": "",
+  "illustrator": "オンダカツキ",
+  "art": "../../art/printed/G-BT07_096_en.png",
+  "art_jp": "../../art/printed/G-BT07_096_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 14,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31239#0",
+      "_note": "Super mod row G-BT07/096#0 (their card 31239), imported as is",
+      "text": "{ACT}[Bind zone]:{SB:1} Call this unit to {RC}, and this unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{ACT}【バインドゾーン】：[{SB:1}]このカードを{RC}にコールし、そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:31239#1",
+      "steps": {
+        "2": "D-PR/676#0:1"
+      },
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps": 3,
+        "steps[1].effects[0].action": 49,
+        "steps[1].effects[0].amount": 0,
+        "steps[1].effects[0].amount2": 0,
+        "steps[1].effects_count": 2,
+        "steps[1].effects[1].index": 1,
+        "steps[1].effects[1].action": 914,
+        "steps[2].effects[1].action": 12,
+        "steps[2].effects[1].target": 1,
+        "steps[2].effects[1].duration": 0,
+        "steps[2].effects[2].action": 88,
+        "steps[2].effects[2].target": "0x6b0000",
+        "steps[2].effects[2].amount": 2,
+        "steps[2].effects[2].duration": 1,
+        "steps[1].selects_count": 1,
+        "steps[1].selects[0].zone": "0x30006",
+        "steps[1].selects[0].chooser": 256,
+        "steps[1].effects[0].cond_kind": 0
+      },
+      "_note": "Time Leap (tools/mod_pipeline/time_leap.py): Super row 31239#1 with their 904 -> bind (49), step 2 = D-PR/676 #0 step 1 (grade +1 from the deck, call, shuffle) + schedule row #2 (granted to the called unit: #2 is its own end-of-turn row)",
+      "_close": "exact (time_leap.py, test engine 914 / 905)",
+      "text": "Time Leap-{AUTO}{{RC}}{GB:1}:[Bind this unit face up] When this unit's attack hits a vanguard, you may pay the cost. If you do, {SC:1}. Choose one of your other rear-guards, and you may time leap it. (Bind it, call a grade +1 card from your deck, and shuffle your deck. At the end of the turn, put the called unit on the bottom of your deck, and call the bound card)",
+      "text_jp": "時翔-{AUTO}【{RC}】{GB:1}：[このユニットを表でバインドする]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、{SC:1}。他のあなたのリアガードを１枚選び、タイムリープさせてよい。（バインドし、山札からグレード＋１をコールし、シャッフル。ターン終了時、コールされたユニットを山札の下に置き、バインドしたカードをコール）",
+      "_hand": true
+    },
+    {
+      "from": "super:31435#2",
+      "steps": {
+        "1": "D-PR/676#0:1"
+      },
+      "clear": [
+        "steps[1].effects[1]",
+        "steps[1].effects[2]"
+      ],
+      "set": {
+        "steps": 2,
+        "steps[0].effects[0].action": 41,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[1].selects[0].zone": "0x90002",
+        "steps[1].selects[0].filter": 905,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[1].selects[0].grade_compare": 0,
+        "steps[1].effects_count": 1,
+        "kind": 0,
+        "triggers[0].event": 70,
+        "triggers[0].scope": 2,
+        "circle_count": 1,
+        "circle": 2
+      },
+      "_note": "Time Leap end of turn, given to the called unit (time_leap.py grant): event 70 on RC, this unit to the deck bottom, then the time-leaped bound card (filter 905) called",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gearoid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT07_096EN",
+    "base_score": 137
+  }
+}

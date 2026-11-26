@@ -1,0 +1,86 @@
+{
+  "code": "G-FC01/017",
+  "id": 31487,
+  "base": "BT01/020",
+  "ability_table": "BT09",
+  "name": "Great Warrior, Dudley Geronimo",
+  "name_jp": "大戦士 ダッドリー・ジェロニモ",
+  "reading_jp": "大戦士 ダッドリー・ジェロニモ",
+  "flavor": "",
+  "illustrator": "前河悠一",
+  "art": "../../art/printed/G-FC01_017_en.png",
+  "art_jp": "../../art/printed/G-FC01_017_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 10,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように1枚以上選び、捨てる]裏のこのカードを {VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:5387#1",
+      "_note": "Super mod row G-FC01/017#1 (their card 5387), imported as is; remapped steps[0].costs[1].filter_value = 31487, steps[1].conditions[0].kind = 5, steps[1].conditions[0].zone = 0x360006",
+      "set": {
+        "steps[0].costs[1].filter_value": 31487,
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[0].zone": "0x360006"
+      },
+      "text": "{ACT}{{VC}}{1/TURN}:[{CB:1} & Choose a face down card named \"Great Warrior, Dudley Geronimo\" from your G zone, and turn it face up] If you have a heart card with \"Dudley\" in its card name, until end of turn, this unit gets \"{AUTO}{{VC}}:When your rear-guard attacks, that unit gets {POWER}5000 until end of that battle, at the end of that battle, put that unit on the bottom of your deck.\". Then, if the number of face up cards in your G zone is two or more, until end of turn, this unit gets \"{CONT}{{VC}}:Your rear-guards can attack a vanguard from the back row.\".",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{CB:1}，あなたのＧゾーンから裏の「大戦士 ダッドリー・ジェロニモ」を１枚選び、表にする]あなたのカード名に「ダッドリー」を含むハーツカードがあるなら、そのターン中、このユニットは『{AUTO}【{VC}】：あなたのリアガードがアタックした時、そのバトル中、そのユニットの{POWER}5000し、そのバトルの終了時、そのユニットを山札の下に置く。』を得る。さらに、あなたのＧゾーンの表のカードが２枚以上なら、そのターン中、このユニットは『{CONT}【{VC}】：あなたのリアガードは後列からヴァンガードにアタックできる。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:5387#2",
+      "_note": "Super mod hidden row G-FC01/017#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:5387#3",
+      "_note": "Super mod hidden row G-FC01/017#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:5387#4",
+      "_note": "Super mod hidden row G-FC01/017#4 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Ogre"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "gfc01_017",
+    "base_score": 203
+  }
+}

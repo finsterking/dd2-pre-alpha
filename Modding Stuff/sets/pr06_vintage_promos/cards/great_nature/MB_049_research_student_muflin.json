@@ -1,0 +1,92 @@
+{
+  "code": "MB/049",
+  "id": 27316,
+  "base": "BT09/085",
+  "ability_table": "BT09",
+  "name": "Research Student, Muflin",
+  "name_jp": "研究生 マフリン",
+  "reading_jp": "研究生 マフリン",
+  "flavor": "",
+  "illustrator": "KIYA",
+  "art": "../../art/printed/MB_049_en.png",
+  "art_jp": "../../art/printed/MB_049_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15124#0",
+      "_note": "Super mod row MB/049#0 (their card 15124), imported as is; remapped triggers[0].event = 946, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 26, triggers[0].filter_value = 20000, steps[0].effects[0].action = 88, steps[0].effects[0].amount = __STATE3__, steps[0].effects[0].duration = 1, steps[0].effects[0].target = 0x210000, steps[0].effects_count = 2, steps[0].effects[1].index = 1, steps[0].effects[1].action = 949, steps[0].effects[1].target = 0x210000, steps[0].effects[1].amount = 0",
+      "set": {
+        "triggers[0].event": 946,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 26,
+        "triggers[0].filter_value": 20000,
+        "steps[0].effects[0].action": 88,
+        "steps[0].effects[0].amount": 2,
+        "steps[0].effects[0].duration": 1,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].action": 949,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].amount": 0
+      },
+      "text": "{AUTO}{{RC}}Success 20000(When your rear-guard's {i:11} becomes 20000 or greater, this unit becomes successful until end of turn)",
+      "text_jp": "{AUTO}【{RC}】達成20000（あなたのリアガードのパワーが20000以上になった時、そのターン中、このユニットを達成状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:15124#1",
+      "_note": "Super mod row MB/049#1 (their card 15124), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].filters = 1, steps[0].conditions[0].filter = 8, steps[0].conditions[0].filter_value = 203, steps[0].conditions[0].count = 1, steps[0].conditions[0].count_compare = 1",
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 8,
+        "steps[0].conditions[0].filter_value": 203,
+        "steps[0].conditions[0].count": 1,
+        "steps[0].conditions[0].count_compare": 1
+      },
+      "text": "{CONT}{{RC}}:If this unit is successful, this unit cannot be retired by card effects.",
+      "text_jp": "{CONT}【{RC}】：このユニットが達成状態なら、このユニットはカードの効果で退却しない。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 203
+      },
+      "_note": "successful (Success, G-TCB02) marker row: keyword 203",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "mb_049",
+    "base_score": 209
+  }
+}

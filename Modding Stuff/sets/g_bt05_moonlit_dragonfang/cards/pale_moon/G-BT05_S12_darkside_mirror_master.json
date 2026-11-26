@@ -1,0 +1,49 @@
+{
+  "code": "G-BT05/S12",
+  "id": 22132,
+  "base": "BT03/016",
+  "ability_table": "BT09",
+  "name": "Darkside Mirror Master",
+  "name_jp": "ダークサイド・ミラーマスター",
+  "reading_jp": "ダークサイド・ミラーマスター",
+  "flavor": "",
+  "illustrator": "ひと和",
+  "art": "../../art/printed/G-BT05_S12_en.png",
+  "art_jp": "../../art/printed/G-BT05_S12_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 29,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:7552#0",
+      "_note": "Super mod row G-BT05/020#0 (their card 7552), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:7552#1",
+      "_note": "Super mod row G-BT05/020#1 (their card 7552), imported as is; remapped steps[1].conditions[0].filter_value = 22020",
+      "set": {
+        "steps[1].conditions[0].filter_value": 22020
+      },
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose up to one of your vanguards that is being attacked, and that unit cannot be hit until end of that battle. Then, if there is a card named \"Darkside Mirror Master\" in your drop zone, {CC:1}.",
+      "text_jp": "{AUTO}：[手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされているヴァンガードを１枚まで選び、そのバトル中、そのユニットは、ヒットされない。さらに、ドロップゾーンに「ダークサイド・ミラーマスター」があるなら、{CC:1}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT05/020"
+}

@@ -1,0 +1,80 @@
+{
+  "code": "BT15/S01",
+  "id": 17721,
+  "base": "BT05/004",
+  "ability_table": "BT09",
+  "name": "Revenger, Desperate Dragon",
+  "name_jp": "撃退者 デスパレート・ドラゴン",
+  "reading_jp": "撃退者 デスパレート・ドラゴン",
+  "flavor": "Can you hear it? That is the sound that marks the start of the end.",
+  "illustrator": "スズキゴロウ",
+  "art": "../../art/printed/BT15_S01_en.png",
+  "art_jp": "../../art/printed/BT15_S01_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/001#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].conditions[0]": "BT06/079#0:steps[0].conditions[0]",
+        "steps[0].effects[1]": "EB01/034#2:steps[0].effects[1]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 218,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].duration": 2
+      },
+      "_note": "BT06/001#0 (LB4 attacks a vanguard: +5000 EOB) with [CB1 of a Revenger card] (may pay), more rear-guards than the opponent (kind 43, BT06/079#0), +1 critical EOB",
+      "text": "{AUTO}{{VC}}{LB:4} (This ability is active if you have four or more damage):[{CB:1}-card with \"Revenger\" in its card name] When this unit attacks a vanguard, if the number of rear-guards you have is more than your opponent's, you may pay the cost. If you do, this unit gets {POWER}5000/{CRIT}1 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:1}-カード名に「撃退者」を含むカード]このユニットがヴァンガードにアタックした時、あなたのリアガードが相手のリアガードより多いなら、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}5000/{CRIT}１。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/009#0",
+      "entries": {
+        "steps[0].costs[0]": "BT04/001#1:steps[0].costs[1]",
+        "steps[0].selects[0]": "BT03/002#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT01/033#1:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "flags": "0x10000",
+        "steps[0].costs[0].filter_value": 5,
+        "steps[0].costs[0].cost": "0x10007"
+      },
+      "_note": "BT01/009#0 (VC: beginning of your main phase, event 58) with [retire one of your Shadow Paladin rear-guards] (may pay): your opponent chooses one of their rear-guards (BT03/002#1's select) and it is retired",
+      "text": "{AUTO}{{VC}}:[Choose one of your <<Shadow Paladin>> rear-guards and retire it] At the beginning of your main phase, you may pay the cost. If you do, your opponent chooses one of his or her rear-guards, and retires it.",
+      "text_jp": "{AUTO}【{VC}】：[あなたの《シャドウパラディン》のリアガードを１枚選び、退却させる]あなたのメインフェイズ開始時、コストを払ってよい。払ったら、相手は自分のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "BT15/001"
+}

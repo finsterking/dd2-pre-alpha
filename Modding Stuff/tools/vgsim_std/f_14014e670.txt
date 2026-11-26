@@ -1,0 +1,49 @@
+; sub_14014e670  0x14014e670-0x14014e711  (161 bytes)
+  14014e670  mov qword ptr [rsp + 8], rbx
+  14014e675  mov qword ptr [rsp + 0x10], rbp
+  14014e67a  mov qword ptr [rsp + 0x18], rsi
+  14014e67f  mov qword ptr [rsp + 0x20], rdi
+  14014e684  push r12
+  14014e686  push r14
+  14014e688  push r15
+  14014e68a  sub rsp, 0x20
+  14014e68e  mov r14d, dword ptr [rcx + 0xcd4]
+  14014e695  movzx r12d, dx
+  14014e699  mov r15, rcx
+  14014e69c  xor ebp, ebp
+  14014e69e  nop
+loc_14014e6a0:
+  14014e6a0  cmp ebp, r14d
+  14014e6a3  je loc_14014e6f2
+  14014e6a5  mov rax, qword ptr [r15 + 0xce0]
+  14014e6ac  movsxd r8, ebp
+  14014e6af  mov rdi, qword ptr [rax + r8*8]
+  14014e6b3  cmp word ptr [rdi], r12w
+  14014e6b7  jne loc_14014e6ee
+  14014e6b9  lea rcx, [rdi + 8]
+  14014e6bd  call 0x14011a7b0                                     ; record_refresh
+  14014e6c2  mov esi, dword ptr [rdi + 0xbac]
+  14014e6c8  xor ebx, ebx
+  14014e6ca  nop word ptr [rax + rax]
+loc_14014e6d0:
+  14014e6d0  cmp ebx, esi
+  14014e6d2  je loc_14014e6ee
+  14014e6d4  movsxd rax, ebx
+  14014e6d7  imul rcx, rax, 0xb98
+  14014e6de  add rcx, qword ptr [rdi + 0xbb8]
+  14014e6e5  call 0x14011a7b0                                     ; record_refresh
+  14014e6ea  inc ebx
+  14014e6ec  jmp loc_14014e6d0
+loc_14014e6ee:
+  14014e6ee  inc ebp
+  14014e6f0  jmp loc_14014e6a0
+loc_14014e6f2:
+  14014e6f2  mov rbx, qword ptr [rsp + 0x40]
+  14014e6f7  mov rbp, qword ptr [rsp + 0x48]
+  14014e6fc  mov rsi, qword ptr [rsp + 0x50]
+  14014e701  mov rdi, qword ptr [rsp + 0x58]
+  14014e706  add rsp, 0x20
+  14014e70a  pop r15
+  14014e70c  pop r14
+  14014e70e  pop r12
+  14014e710  ret

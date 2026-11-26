@@ -1,0 +1,90 @@
+{
+  "code": "G-BT06/022",
+  "id": 22342,
+  "base": "BT05/011",
+  "ability_table": "BT09",
+  "name": "Cherry Blossom Blizzard Maiden, Lilga",
+  "name_jp": "桜吹雪の乙女 リルガ",
+  "reading_jp": "桜吹雪の乙女 リルガ",
+  "flavor": "",
+  "illustrator": "lack",
+  "art": "../../art/printed/G-BT06_022_en.png",
+  "art_jp": "../../art/printed/G-BT06_022_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 54,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31364#0",
+      "_note": "Super mod row G-BT06/022#0 (their card 31364), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:31364#1",
+      "_note": "Super mod row G-BT06/022#1 (their card 31364), imported as is",
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose up to one of your vanguards that is being attacked, and that unit cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}：[手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされているヴァンガードを１枚まで選び、そのバトル中、そのユニットは、ヒットされない。",
+      "_hand": true
+    },
+    {
+      "from": "super:31364#2",
+      "_note": "Super mod row G-BT06/022#2 (their card 31364), imported as is; remapped triggers[0].event = 64, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 1, triggers[0].filter2 = 0, triggers[0].filter2_value = 0, triggers[0].filter_value = 22342, steps[0].selects[0].filter_value = 22342, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "triggers[0].event": 64,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[0].filter_value": 22342,
+        "steps[0].selects[0].filter_value": 22342,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "Bloom-{AUTO}{{RC}}{GB:1}:{CB:1} When your other \"Cherry Blossom Blizzard Maiden, Lilga\" is placed on {RC}, you may pay the cost. If you do, choose up to five of your \"Cherry Blossom Blizzard Maiden, Lilga\" on {RC}, and return them to your hand.",
+      "text_jp": "開花-{AUTO}【{RC}】{GB:1}：[{CB:1}]他のあなたの「桜吹雪の乙女 リルガ」が{RC}に登場した時、コストを払ってよい。払ったら、{RC}の「桜吹雪の乙女 リルガ」を５枚まで選び、手札に戻す。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 52
+      },
+      "_close": "exact",
+      "_note": "Bloom marker row: keyword 52 (filter 8 = 52 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT06_022EN",
+    "base_score": 203
+  }
+}

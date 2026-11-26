@@ -1,0 +1,96 @@
+{
+  "code": "BT13/021",
+  "id": 14851,
+  "base": "BT09/005",
+  "ability_table": "BT09",
+  "name": "Operation Celestial, Armen",
+  "name_jp": "執刀の守護天使 アルメン",
+  "reading_jp": "執刀の守護天使 アルメン",
+  "flavor": "",
+  "illustrator": "碧風羽",
+  "art": "../../art/printed/BT13_021_en.png",
+  "art_jp": "../../art/printed/BT13_021_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 4,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 9,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT07/083#0",
+      "steps": {
+        "1": "BT07/083#0:0",
+        "2": "BT07/083#0:0",
+        "3": "BT07/083#0:0"
+      },
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[1].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[2].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[3].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "steps": 4,
+        "steps[0].conditions[0].zone": "0x70002",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 14851,
+        "steps[0].conditions[0].count": 1,
+        "steps[0].effects[0].action": 1,
+        "steps[0].effects[0].amount": 2000,
+        "steps[0].effects[0].amount2": 0,
+        "steps[1].conditions[0].zone": "0x70002",
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].filter": 1,
+        "steps[1].conditions[0].filter_value": 14851,
+        "steps[1].conditions[0].count": 2,
+        "steps[1].effects[0].action": 1,
+        "steps[1].effects[0].amount": 2000,
+        "steps[1].effects[0].amount2": 0,
+        "steps[2].conditions[0].zone": "0x70002",
+        "steps[2].conditions[0].filters": 1,
+        "steps[2].conditions[0].filter": 1,
+        "steps[2].conditions[0].filter_value": 14851,
+        "steps[2].conditions[0].count": 3,
+        "steps[2].effects[0].action": 1,
+        "steps[2].effects[0].amount": 2000,
+        "steps[2].effects[0].amount2": 0,
+        "steps[3].conditions[0].zone": "0x70002",
+        "steps[3].conditions[0].filters": 1,
+        "steps[3].conditions[0].filter": 1,
+        "steps[3].conditions[0].filter_value": 14851,
+        "steps[3].conditions[0].count": 4,
+        "steps[3].effects[0].action": 1,
+        "steps[3].effects[0].amount": 2000,
+        "steps[3].effects[0].amount2": 0
+      },
+      "_note": "BT07/083#0 (CONT, your turn) as four steps: Armen face up in damage >= 1 .. 4 -> +2000. A deck holds four, so the steps cover every case",
+      "text": "{CONT}{{VC}/{RC}}:During your turn, this unit gets {POWER}2000 for each card named \"Operation Celestial, Armen\" face up in your damage zone.",
+      "text_jp": "{CONT}【{VC}/{RC}】：あなたのターン中、あなたのダメージゾーンの表の「執刀の守護天使 アルメン」１枚につき、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT13_021EN",
+    "base_score": 209
+  }
+}

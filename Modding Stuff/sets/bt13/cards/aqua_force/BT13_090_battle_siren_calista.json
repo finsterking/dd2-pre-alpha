@@ -1,0 +1,63 @@
+{
+  "code": "BT13/090",
+  "id": 14920,
+  "base": "BT09/025",
+  "ability_table": "BT09",
+  "name": "Battle Siren, Calista",
+  "name_jp": "戦場の歌姫 カリスタ",
+  "reading_jp": "戦場の歌姫 カリスタ",
+  "flavor": "",
+  "illustrator": "萩谷薫",
+  "art": "../../art/printed/BT13_090_en.png",
+  "art_jp": "../../art/printed/BT13_090_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT08/018#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "BT09/013#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT09/013#0:steps[0].effects[1]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps[0].selects[0].zone": "0x30006",
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 16,
+        "steps[0].selects[0].filter_value": 22,
+        "steps[0].effects[1].amount": 5000
+      },
+      "_note": "BT08/018#0 (hits a vanguard, fourth or more) with [CB1], another Aqua Force RG stands and gets +5000 EOT (BT09/013#0)",
+      "text": "{AUTO}{{VC}/{RC}}:[{CB:1}] When this unit's attack hits a vanguard, if you have an <<Aqua Force>> vanguard, and it is the fourth battle of that turn or more, you may pay the cost. If you do, choose another of your <<Aqua Force>> rear-guards, {STAND} it, and that unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[{CB:1}]このユニットのアタックがヴァンガードにヒットした時、あなたの《アクアフォース》のヴァンガードがいて、そのターンで４回目以降のバトル中なら、コストを払ってよい。払ったら、他のあなたの《アクアフォース》のリアガードを１枚選び、{STAND}し、そのターン中、{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT13_090EN",
+    "base_score": 209
+  }
+}

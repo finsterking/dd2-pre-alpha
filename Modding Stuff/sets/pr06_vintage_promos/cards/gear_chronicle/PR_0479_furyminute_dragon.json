@@ -1,0 +1,109 @@
+{
+  "code": "PR/0479",
+  "id": 27396,
+  "base": "BT07/014",
+  "ability_table": "BT09",
+  "name": "Furyminute Dragon",
+  "name_jp": "フューリーミニッツ・ドラゴン",
+  "reading_jp": "フューリーミニッツ・ドラゴン",
+  "flavor": "",
+  "illustrator": "天神英貴",
+  "art": "../../art/printed/PR_0479_en.png",
+  "art_jp": "../../art/printed/PR_0479_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 12,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15331#0",
+      "steps": {
+        "1": "D-PR/676#0:1"
+      },
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps": 2,
+        "steps[0].effects[0].action": 49,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].amount2": 0,
+        "steps[0].effects_count": 3,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].action": 914,
+        "steps[1].effects[1].action": 12,
+        "steps[1].effects[1].target": 1,
+        "steps[1].effects[1].duration": 0,
+        "steps[1].effects[2].action": 88,
+        "steps[1].effects[2].target": "0x6b0000",
+        "steps[1].effects[2].amount": 1,
+        "steps[1].effects[2].duration": 1,
+        "steps[0].effects[2].index": 2,
+        "steps[0].effects[2].action": 174,
+        "steps[0].effects[2].target": "0x210000",
+        "steps[0].effects[2].amount": 0,
+        "steps[1].selects[0].place": 20
+      },
+      "_note": "Time Leap (tools/mod_pipeline/time_leap.py): Super row 15331#0 with their 904 -> bind (49), step 1 = D-PR/676 #0 step 1 (grade +1 from the deck, call, shuffle) + schedule row #1 (granted to the called unit: #1 is its own end-of-turn row); this unit remembered (174 slot 0), the grade +1 card called to its RC (place 20)",
+      "_close": "ok (inferred: place 20 + action 174 as G-FC02/028; the call onto this unit's RC retires it)",
+      "text": "Time Leap-{AUTO}{{RC}}{GB:1}:When this unit's attack hits a vanguard, choose one of your other rear-guards in the same column as this unit, and you may time leap it. The unit called from your deck with this effect is called to the {RC} this unit is on. (Bind it, call a grade 1 card from your deck, and shuffle your deck. At the end of the turn, put the called unit on the bottom of your deck, and call the bound card)",
+      "text_jp": "時翔-{AUTO}【{RC}】{GB:1}：このユニットのアタックがヴァンガードにヒットした時、このユニットと同じ縦列にいる他のあなたのリアガードを１枚選び、タイムリープさせてよい。この効果で山札からコールされるユニットはこのユニットのいる{RC}にコールされる。（バインドし、山札からグレード＋１をコールし、シャッフル。ターン終了時、コールされたユニットを山札の下に置き、バインドされたカードをコール）",
+      "_hand": true
+    },
+    {
+      "from": "super:31435#2",
+      "steps": {
+        "1": "D-PR/676#0:1"
+      },
+      "clear": [
+        "steps[1].effects[1]",
+        "steps[1].effects[2]"
+      ],
+      "set": {
+        "steps": 2,
+        "steps[0].effects[0].action": 41,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[1].selects[0].zone": "0x90002",
+        "steps[1].selects[0].filter": 905,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[1].selects[0].grade_compare": 0,
+        "steps[1].effects_count": 1,
+        "kind": 0,
+        "triggers[0].event": 70,
+        "triggers[0].scope": 2,
+        "circle_count": 1,
+        "circle": 2
+      },
+      "_note": "Time Leap end of turn, given to the called unit (time_leap.py grant): event 70 on RC, this unit to the deck bottom, then the time-leaped bound card (filter 905) called",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Dragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0479",
+    "base_score": 137
+  }
+}

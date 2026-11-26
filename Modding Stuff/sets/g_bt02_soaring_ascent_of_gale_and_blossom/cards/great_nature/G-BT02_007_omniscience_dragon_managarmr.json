@@ -1,0 +1,68 @@
+{
+  "code": "G-BT02/007",
+  "id": 31307,
+  "base": "BT09/013",
+  "ability_table": "BT09",
+  "name": "Omniscience Dragon, Managarmr",
+  "name_jp": "全智竜 マーナガルム",
+  "reading_jp": "全智竜 マーナガルム",
+  "flavor": "",
+  "illustrator": "萩谷薫",
+  "art": "../../art/printed/G-BT02_007_en.png",
+  "art_jp": "../../art/printed/G-BT02_007_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 66,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:4863#1",
+      "_note": "Super mod row G-BT02/007#1 (their card 4863), imported as is; remapped steps[0].costs[1].filter_value = 31307",
+      "set": {
+        "steps[0].costs[1].filter_value": 31307
+      },
+      "text": "{ACT}{{VC}}{1/TURN}:[{CB:1} & Choose a face down card named \"Omniscience Dragon, Managarmr\" from your G zone, and turn it face up] If the number of face up cards in your G zone is two or more, choose up to two of your rear-guards, until end of turn, they get {POWER}4000, and \"{AUTO}{{RC}}:When this unit attacks a vanguard, if this unit's {i:11} is 20000 or greater, until end of that battle, your opponent cannot call grade 1 or greater cards from hand to {GC}.\".",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{CB:1}，あなたのＧゾーンから裏の「全智竜 マーナガルム」を１枚選び、表にする]あなたのＧゾーンの表のカードが２枚以上なら、あなたのリアガードを２枚まで選び、そのターン中、{POWER}4000し、『{AUTO}【{RC}】：このユニットがヴァンガードにアタックした時、このユニットのパワーが20000以上なら、そのバトル中、相手はグレード１以上のカードを手札から{GC}にコールできない。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:4863#2",
+      "_note": "Super mod hidden row G-BT02/007#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Wild Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GBT02_007EN",
+    "base_score": 189
+  }
+}

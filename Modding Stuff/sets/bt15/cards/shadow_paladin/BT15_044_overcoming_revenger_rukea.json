@@ -1,0 +1,65 @@
+{
+  "code": "BT15/044",
+  "id": 17644,
+  "base": "BT04/024",
+  "ability_table": "BT09",
+  "name": "Overcoming Revenger, Rukea",
+  "name_jp": "超克の撃退者 ルケア",
+  "reading_jp": "超克の撃退者 ルケア",
+  "flavor": "Hey Hey, those at the back listen up!",
+  "illustrator": "touge666",
+  "art": "../../art/printed/BT15_044_en.png",
+  "art_jp": "../../art/printed/BT15_044_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT03/041#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]",
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]"
+      },
+      "set": {
+        "circle": 2,
+        "flags": 0,
+        "triggers[0].filters": 2,
+        "triggers[0].filter": "0x10010",
+        "triggers[0].filter_value": 5,
+        "triggers[0].filter2": 19,
+        "triggers[0].filter2_value": 1,
+        "steps[0].conditions[0].filter_value": 218,
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "BT03/041#0 (event 64: your unit placed on RC, + trigger filters) with a grade 1 or less (filter 19) <<clan>> 5 unit, a vanguard with Revenger (part 218), +3000 until end of turn",
+      "text": "{AUTO}{{RC}}:When a grade 1 or less <<Shadow Paladin>> is placed on {RC}, and if you have a vanguard with \"Revenger\" in its card name, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：あなたのグレード１以下の《シャドウパラディン》が{RC}に登場した時、あなたのカード名に「撃退者」を含むヴァンガードがいるなら、そのターン中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT15_044EN",
+    "base_score": 203
+  }
+}

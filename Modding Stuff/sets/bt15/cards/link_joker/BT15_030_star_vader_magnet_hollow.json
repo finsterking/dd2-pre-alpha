@@ -1,0 +1,64 @@
+{
+  "code": "BT15/030",
+  "id": 17630,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Star-vader, Magnet Hollow",
+  "name_jp": "星輝兵 マグネットホロウ",
+  "reading_jp": "星輝兵 マグネットホロウ",
+  "flavor": "Яeverse is not the end. It is the beginning.",
+  "illustrator": "百瀬寿",
+  "art": "../../art/printed/BT15_030_en.png",
+  "art_jp": "../../art/printed/BT15_030_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 24,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/075#1",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "circle_count": 2,
+        "circle": "0x20001",
+        "triggers[0].event": 14,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].conditions[0].filter_value": 217,
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 273
+      },
+      "_note": "BT04/075#1 (deck search: a card revealed to the hand, shuffle) on VC/RC event 14 (attack hits a vanguard) with [CB1], a Star-vader vanguard (part 217), a card with Я (part 273)",
+      "text": "{AUTO}{{VC}/{RC}}:[{CB:1}] When this unit's attack hits a vanguard, if you have a vanguard with \"Star-vader\" in its card name, you may pay the cost. If you do, search your deck for up to one card with \"Я\" in its card name, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[{CB:1}]このユニットのアタックがヴァンガードにヒットした時、あなたのカード名に「星輝兵」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、あなたの山札からカード名に「Я」を含むカードを１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Golem"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT15_030EN",
+    "base_score": 139
+  }
+}

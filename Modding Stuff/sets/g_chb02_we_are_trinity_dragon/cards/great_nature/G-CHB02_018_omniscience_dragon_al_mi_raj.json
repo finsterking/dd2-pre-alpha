@@ -1,0 +1,86 @@
+{
+  "code": "G-CHB02/018",
+  "id": 24268,
+  "base": "BT09/013",
+  "ability_table": "BT09",
+  "name": "Omniscience Dragon, Al-mi'raj",
+  "name_jp": "全智竜 アルミラージ",
+  "reading_jp": "全智竜 アルミラージ",
+  "flavor": "",
+  "illustrator": "ショースケ",
+  "art": "../../art/printed/G-CHB02_018_en.png",
+  "art_jp": "../../art/printed/G-CHB02_018_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 66,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15389#0",
+      "_note": "Super mod row G-CHB02/018#0 (their card 15389), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "[G Guardian](Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "【Ｇガーディアン】（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンに表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[あなたの手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:15389#1",
+      "_note": "Super mod row G-CHB02/018#1 (their card 15389), imported as is",
+      "clear": [
+        "steps[1].effects[1]"
+      ],
+      "_close": "INEXACT: the granted / scheduled row is left out (its Super row was flagged)",
+      "text": "{AUTO}:[{SB:1}] When this unit is placed on {GC}, you may pay the cost. If you do, choose up to two cards from your hand, call them to separate {RC}, choose up to four of your rear-guards, and until end of turn, they get \"{CONT}{{RC}}/{GC}:Resist\" and \"{CONT}{{RC}}:If this unit is hit, it does not retire.\".",
+      "text_jp": "{AUTO}：[{SB:1}]このユニットが{GC}に登場した時、コストを払ってよい。払ったら、あなたの手札から２枚まで選び、別々の{RC}にコールし、あなたのリアガードを４枚まで選び、そのターン中、『{CONT}【{RC}/{GC}】：抵抗』と『{CONT}【{RC}】：このユニットはヒットされても退却しない。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:15389#2",
+      "_note": "Super mod hidden row G-CHB02/018#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_note": "row 3: if this unit is hit, it does not retire (text row)",
+      "_close": "INEXACT: no row for 'if this unit is hit, it does not retire' (their 435)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Wild Dragon"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "RR",
+    "img": "GCHB02_018EN",
+    "base_score": 169
+  }
+}

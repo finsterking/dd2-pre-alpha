@@ -1,0 +1,60 @@
+{
+  "code": "BT16/096",
+  "id": 17896,
+  "base": "BT09/097",
+  "ability_table": "BT09",
+  "name": "Sturdy Feet Brawler, Tohkon",
+  "name_jp": "健脚の喧嘩屋 トウコン",
+  "reading_jp": "健脚の喧嘩屋 トウコン",
+  "flavor": "",
+  "illustrator": "kana",
+  "art": "../../art/printed/BT16_096_en.png",
+  "art_jp": "../../art/printed/BT16_096_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/089#0",
+      "set": {
+        "triggers[0].event": 12,
+        "steps[0].conditions[0].zone": "0x3000f",
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 2,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "BT06/089#0 (VC/RC: attacks, kind 7 count, +3000 EOB) on event 12 with no rear-guards in your opponent's front row",
+      "text": "{AUTO}{{VC}/{RC}}:When this unit attacks a vanguard, if there are no rear-guards in your opponent's front row, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：このユニットがヴァンガードにアタックした時、相手の前列にリアガードがいないなら、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT16_096EN",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "code": "G-TCB02/048",
+  "id": 23348,
+  "base": "BT09/047",
+  "ability_table": "BT09",
+  "name": "Stealth Fiend, Lake Diver",
+  "name_jp": "忍妖 レイクダイバー",
+  "reading_jp": "忍妖 レイクダイバー",
+  "flavor": "",
+  "illustrator": "いけだ",
+  "art": "../../art/printed/G-TCB02_048_en.png",
+  "art_jp": "../../art/printed/G-TCB02_048_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 17,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31424#0",
+      "_note": "Super mod row G-TCB02/048#0 (their card 31424), imported as is; remapped steps[0].selects[0].filter_value = 23348; delayed row held by this card (65 on 0x210000, retail shape)",
+      "set": {
+        "steps[0].selects[0].filter_value": 23348,
+        "steps[0].effects[2].target": "0x210000"
+      },
+      "text": "{AUTO}{GB:1}:{CB:1} When this unit is placed on {RC}, you may pay the cost. If you do, search your deck for up to two \"Stealth Fiend, Lake Diver\", call them to separate {RC}, shuffle your deck, and at the end of that turn, put the units called with this effect on the bottom of your deck in any order.",
+      "text_jp": "{AUTO}{GB:1}：[{CB:1}]このユニットが{RC}に登場した時、コストを払ってよい。払ったら、山札から「忍妖 レイクダイバー」を２枚まで探し、別々の{RC}にコールし、山札をシャッフルし、そのターンの終了時、この効果でコールされたユニットを山札の下に好きな順番で置く。",
+      "_hand": true
+    },
+    {
+      "from": "super:31424#1",
+      "_note": "Super mod hidden row G-TCB02/048#1 (granted); acts on 0x6b0000 (retail BT02/039 / BT05/012 shape)",
+      "set": {
+        "steps[0].effects[0].target": "0x6b0000"
+      },
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gillman"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "gtcb02_048",
+    "base_score": 209
+  }
+}

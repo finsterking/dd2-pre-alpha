@@ -1,0 +1,76 @@
+{
+  "code": "G-BT06/050",
+  "id": 22370,
+  "base": "BT05/063",
+  "ability_table": "BT09",
+  "name": "Sarugal",
+  "name_jp": "さるーがる",
+  "reading_jp": "さるーがる",
+  "flavor": "",
+  "illustrator": "イトウヨウイチ",
+  "art": "../../art/printed/G-BT06_050_en.png",
+  "art_jp": "../../art/printed/G-BT06_050_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26348#0",
+      "_note": "Super mod row G-BT06/050#0 (their card 26348), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{GB:1} Brave (This ability is active when you have three or less cards in your hand):When this unit is placed on {RC}, until end of turn, this unit gets \"{AUTO}{{RC}}:At the end of your turn, draw a card, return this unit to your deck, and shuffle your deck.\".",
+      "text_jp": "{AUTO}{GB:1}勇敢（手札が３枚以下で有効）：このユニットが{RC}に登場した時、そのターン中、このユニットは『{AUTO}【{RC}】：あなたのターンの終了時、１枚引き、このユニットを山札に戻し、その山札をシャッフルする。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:26348#1",
+      "_note": "Super mod hidden row G-BT06/050#1 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 57
+      },
+      "_close": "exact",
+      "_note": "Brave marker row: keyword 57 (filter 8 = 57 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "GBT06_050EN",
+    "base_score": 243
+  }
+}

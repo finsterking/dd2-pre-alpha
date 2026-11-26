@@ -1,0 +1,102 @@
+{
+  "code": "BT16/045",
+  "id": 17845,
+  "base": "BT06/041",
+  "ability_table": "BT09",
+  "name": "Brawler, Fighting Dracokid",
+  "name_jp": "喧嘩屋 ファイティング・ドラコキッド",
+  "reading_jp": "喧嘩屋 ファイティング・ドラコキッド",
+  "flavor": "",
+  "illustrator": "村上ヒサシ",
+  "art": "../../art/printed/BT16_045_en.png",
+  "art_jp": "../../art/printed/BT16_045_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 31,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT08/039#1",
+      "entries": {
+        "steps[0].effects[0]": "BT08/039#1:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "steps[0].selects[0].zone": "0x20001",
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].effects[0].amount": 2
+      },
+      "_note": "BT08/039#1 (ACT RC [soul]: a unit gets a row until end of turn) choosing your vanguard, hidden row #2",
+      "text": "{ACT}{{RC}}:[Put this unit into your soul] Choose one of your vanguards, and it gets \"{AUTO}{{VC}}:[{CB:1}] During your turn, when your opponent's rear-guard in the front row is put into the drop zone, and your vanguard is Legion, you may pay the cost. If you do, choose one of your opponent's rear-guards in the same column as the {RC} that rear-guard was on, and retire it.\" until end of turn.",
+      "text_jp": "{ACT}【{RC}】：[このユニットをソウルに置く]あなたのヴァンガードを１枚選び、そのターン中、『{AUTO}【{VC}】：[{CB:1}]あなたのターン中、相手の前列のリアガードがドロップゾーンに置かれた時、このユニットが双闘しているなら、コストを払ってよい。払ったら、そのカードがあった{RC}と同じ縦列にいる相手のリアガードを１枚選び、退却させる。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "DZ-BT06/002#1",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].selects[0]": "BT01/002#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT01/033#1:steps[0].effects[0]"
+      },
+      "set": {
+        "kind": 0,
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].conditions[0].kind": 1093,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "triggers[0].event": "0x1110047",
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 902,
+        "steps[0].selects[0].filter_value": 0
+      },
+      "_note": "hidden row #2 (granted by #1): VC, event 71 + marker 0x111 (your turn, your opponent's rear-guard left a front-row RC, engine 10.6.138), [CB1] (may pay), condition 1013: one of your opponent's rear-guards in the same column as that RC (select filter 902) retired",
+      "_close": "exact: marker 0x111 + filter 902 (approxfix.c)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Thunder Dragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT16_045EN",
+    "base_score": 203
+  }
+}

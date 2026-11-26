@@ -1,0 +1,62 @@
+{
+  "code": "BT16/063",
+  "id": 17863,
+  "base": "BT01/043",
+  "ability_table": "BT09",
+  "name": "Rousing Seeker, Aremil",
+  "name_jp": "奮起の探索者 アレミール",
+  "reading_jp": "奮起の探索者 アレミール",
+  "flavor": "",
+  "illustrator": "椿春雨",
+  "art": "../../art/printed/BT16_063_en.png",
+  "art_jp": "../../art/printed/BT16_063_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-BT05/050#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x20002",
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 17445,
+        "steps[0].effects[0].amount2": 1000,
+        "steps[0].effects[0].replace": 2,
+        "steps[0].effects[0].replace_value": 404
+      },
+      "_note": "D-BT05/050#0 ([SB1] placed on RC: +N EOT per other unit, action 107) with [SB2] (may pay), your vanguard named Blaster Blade Seeker, +1000 per other unit with Seeker (the effect's (replace, replace_value) pair, per_x_amount)",
+      "text": "{AUTO}:[{SB:2}] When this unit is placed on {RC}, if you have a card named \"Blaster Blade Seeker\" in your {VC}, you may pay the cost. If you do, this unit gets {POWER}1000 for each of your other units with \"Seeker\" in its card name until end of turn.",
+      "text_jp": "{AUTO}：[{SB:2}]このユニットが{RC}に登場した時、あなたの{VC}に「ブラスター・ブレード・探索者」がいるなら、コストを払ってよい。払ったら、そのターン中、他のあなたのカード名に「探索者」を含むユニット１枚につき、このユニットの{POWER}1000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT16_063EN",
+    "base_score": 203
+  }
+}

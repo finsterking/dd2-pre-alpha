@@ -1,0 +1,65 @@
+{
+  "code": "TD16/008",
+  "id": 17768,
+  "base": "BT07/097",
+  "ability_table": "BT09",
+  "name": "Hantgal Liberator",
+  "name_jp": "はんとがる・解放者",
+  "reading_jp": "はんとがる・解放者",
+  "flavor": "",
+  "illustrator": "たにめそ",
+  "art": "../../art/printed/TD16_008_en.png",
+  "art_jp": "../../art/printed/TD16_008_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/018#1",
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle": 2,
+        "triggers[0].event": 3,
+        "steps[0].conditions[0].kind": 1093,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].amount": 4000
+      },
+      "_note": "BT04/018#1 on RC, event 3 (attacks) with condition 1013 (your vanguard is Legion), +4000 EOB (TD14/007)",
+      "text": "{AUTO}{{RC}}:When this unit attacks, if your vanguard is Legion, this unit gets {POWER}4000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがアタックした時、あなたのヴァンガードが双闘しているなら、そのバトル中、このユニットの{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "TD16_008EN",
+    "base_score": 207
+  }
+}

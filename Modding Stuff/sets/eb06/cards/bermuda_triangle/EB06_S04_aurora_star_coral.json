@@ -1,0 +1,62 @@
+{
+  "code": "EB06/S04",
+  "id": 17504,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Aurora Star, Coral",
+  "name_jp": "オーロラスター コーラル",
+  "reading_jp": "オーロラスター コーラル",
+  "flavor": "",
+  "illustrator": "木村樹祟",
+  "art": "../../art/printed/EB06_S04_en.png",
+  "art_jp": "../../art/printed/EB06_S04_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/001#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].selects[0]": "EB02/005#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT03/055#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "EB02/005#0:steps[0].effects[0]",
+        "steps[0].effects[2]": "BT06/001#0:steps[0].effects[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x20001",
+        "steps[0].selects[0].filter_value": 21
+      },
+      "_note": "BT06/001#0 (LB4 attacks a vanguard, +5000 until end of that battle) with [CB2] (may), Soul-Charge 1 (BT03/055#0) and one of your other Bermuda rear-guards back to the hand first",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:2}] When this unit attacks a vanguard, you may pay the cost. If you do, {SC:1}, choose one of your <<Bermuda Triangle>> rear-guards, return it to your hand, and this unit gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:2}]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、{SC:1}し、あなたの《バミューダ△》のリアガードを１枚選び、手札に戻し、そのバトル中、このユニットの{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "BT04/001#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 17470,
+        "steps[0].effects[0].amount": 1000
+      },
+      "_note": "BT04/001#0 (CONT VC: card named X in your soul -> +N) with card 17470, +1000",
+      "text": "{CONT}{{VC}}:If you have a card named \"Shiny Star, Coral\" in your soul, this unit gets {POWER}1000.",
+      "text_jp": "{CONT}【{VC}】：あなたのソウルに「シャイニースター コーラル」があるなら、このユニットの{POWER}1000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "EB06/004"
+}

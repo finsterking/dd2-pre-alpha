@@ -1,0 +1,65 @@
+{
+  "code": "G-FC02/021",
+  "id": 22171,
+  "base": "BT09/002",
+  "ability_table": "BT09",
+  "name": "Blue Flight Marshal Dragon, Mythril-core Dragon",
+  "name_jp": "蒼翔帥竜 ミスリルコア・ドラゴン",
+  "reading_jp": "蒼翔帥竜 ミスリルコア・ドラゴン",
+  "flavor": "",
+  "illustrator": "NAKAGAWA",
+  "art": "../../art/printed/G-FC02_021_en.png",
+  "art_jp": "../../art/printed/G-FC02_021_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 40,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:25945#1",
+      "_note": "Super mod row G-FC02/021#1 (their card 25945), imported as is; remapped steps[0].conditions[0].filter_value = 465, steps[1].conditions[0].filter_value = 465, steps[0].conditions[0].kind = 5, steps[0].conditions[0].zone = 0x360006, steps[1].conditions[0].kind = 5, steps[1].conditions[0].zone = 0x360006",
+      "set": {
+        "steps[0].conditions[0].filter_value": 465,
+        "steps[1].conditions[0].filter_value": 465,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x360006",
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[0].zone": "0x360006"
+      },
+      "text": "{AUTO}{{VC}}Wave-3rd time or more (This ability is active during the specified battles of each turn):When your unit's attack hits a vanguard, if you have a heart card with \"Trans-core\" in its card name, your opponent may choose a card from his or her hand, and discard it. If he or she does not, draw two cards.",
+      "text_jp": "{AUTO}【{VC}】連波-３回目以降（各ターンの指定されたバトルで有効）：あなたのユニットのアタックがヴァンガードにヒットした時、あなたの「トランスコア」を含むハーツカードがあるなら、相手は自分の手札から１枚選び、捨ててよい。捨てないなら、あなたは２枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Tear Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "gfc02_021",
+    "base_score": 209
+  }
+}

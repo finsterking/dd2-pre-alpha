@@ -1,0 +1,69 @@
+{
+  "code": "G-BT06/074",
+  "id": 22394,
+  "base": "EB04/027",
+  "ability_table": "BT09",
+  "name": "Turboraizer Custom",
+  "name_jp": "ターボライザー・カスタム",
+  "reading_jp": "ターボライザー・カスタム",
+  "flavor": "",
+  "illustrator": "ToMo",
+  "art": "../../art/printed/G-BT06_074_en.png",
+  "art_jp": "../../art/printed/G-BT06_074_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26372#0",
+      "_note": "Super mod row G-BT06/074#0 (their card 26372), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:26372#1",
+      "_note": "Super mod row G-BT06/074#1 (their card 26372), imported as is; remapped steps[0].conditions[0].filter_value = 415, steps[0].selects[0].filter_value = 415",
+      "set": {
+        "steps[0].conditions[0].filter_value": 415,
+        "steps[0].selects[0].filter_value": 415
+      },
+      "text": "{ACT}{{RC}}:[{CB:1} & Retire this unit] If you have a vanguard with \"Raizer\" in its card name, choose up to one of your other rear-guards with \"Raizer\" in its card name, and until end of turn, it gets \"{AUTO}{{RC}}{1/TURN}:When your vanguard attacks, {STAND} this unit, and this unit gets {POWER}5000 until end of turn.\".",
+      "text_jp": "{ACT}【{RC}】：[{CB:1}，このユニットを退却させる]あなたの「ライザー」を含むヴァンガードがいるなら、他のあなたの「ライザー」を含むリアガードを１枚まで選び、そのターン中、『{AUTO}【{RC}】{1/TURN}：あなたのヴァンガードがアタックした時、このユニットを{STAND}し、そのターン中、このユニットの{POWER}5000。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:26372#2",
+      "_note": "Super mod hidden row G-BT06/074#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT06_074EN",
+    "base_score": 206
+  }
+}

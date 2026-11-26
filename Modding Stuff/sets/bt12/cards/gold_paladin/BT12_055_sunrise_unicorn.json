@@ -1,0 +1,54 @@
+{
+  "code": "BT12/055",
+  "id": 14255,
+  "base": "BT09/093",
+  "ability_table": "BT09",
+  "name": "Sunrise Unicorn",
+  "name_jp": "サンライズ・ユニコーン",
+  "reading_jp": "サンライズ・ユニコーン",
+  "flavor": "",
+  "illustrator": "ひがし",
+  "art": "../../art/printed/BT12_055_en.png",
+  "art_jp": "../../art/printed/BT12_055_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Thrust_Light"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/029#0",
+      "set": {
+        "steps[0].selects[0].filter_value": 6
+      },
+      "text": "{ACT}{{RC}}:[{REST} this unit] Choose another of your <<Gold Paladin>>, and that unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】：[このユニットを{REST}する]他のあなたの《ゴールドパラディン》を１枚選び、そのターン中、{POWER}2000。",
+      "_todo": true,
+      "_auto": "same shape as BT04/029#0: <<Dimension Police>>-><<Gold Paladin>> at steps[0].selects[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT12_055EN",
+    "base_score": 209
+  }
+}

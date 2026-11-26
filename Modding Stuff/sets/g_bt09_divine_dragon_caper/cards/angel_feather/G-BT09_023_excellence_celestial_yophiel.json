@@ -1,0 +1,71 @@
+{
+  "code": "G-BT09/023",
+  "id": 22843,
+  "base": "BT09/005",
+  "ability_table": "BT09",
+  "name": "Excellence Celestial, Yophiel",
+  "name_jp": "卓越の守護天使 ヨフィエル",
+  "reading_jp": "卓越の守護天使 ヨフィエル",
+  "flavor": "",
+  "illustrator": "やまだ六角",
+  "art": "../../art/printed/G-BT09_023_en.png",
+  "art_jp": "../../art/printed/G-BT09_023_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 4,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 9,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14762#0",
+      "_note": "Super mod row G-BT09/023#0 (their card 14762), imported as is; remapped triggers[0].filter = 908, triggers[0].filter_value = 4096, steps[0].conditions[0].filter_value = 214",
+      "set": {
+        "triggers[0].filter": 908,
+        "triggers[0].filter_value": 4096,
+        "steps[0].conditions[0].filter_value": 214
+      },
+      "text": "{AUTO}:When this unit is placed on {RC} from your damage zone, if you have a vanguard with \"Celestial\" in its card name, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}：このユニットがダメージゾーンから{RC}に登場した時、あなたの「守護天使」を含むヴァンガードがいるなら、そのターン中、このユニットの{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "super:14762#1",
+      "_note": "Super mod row G-BT09/023#1 (their card 14762), imported as is; remapped steps[0].conditions[0].filter_value = 214, steps[0].conditions[1].kind = 7, steps[1].conditions[0].kind = 45, steps[1].conditions[0].zone = 0, steps[1].conditions[0].subject_value = 0, steps[1].conditions[0].count = 0, steps[1].conditions[0].count_compare = 0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 214,
+        "steps[0].conditions[1].kind": 7,
+        "steps[1].conditions[0].kind": 45,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].subject_value": 0,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 0
+      },
+      "text": "{ACT}(Damage zone):[{CB:1}] If you have a vanguard with \"Celestial\" in its card name, and a card in your damage zone with the same card name as your card in {VC}, you may call this unit to an open {RC} from face up. If you called, put the top card of your deck into your damage zone face up. (Name of heart cards is included)",
+      "text_jp": "{ACT}【ダメージゾーン】：[{CB:1}]あなたの「守護天使」を含むヴァンガードがいて、あなたのダメージゾーンにあなたの{VC}にあるカードと同名のカードがあるなら、表のこのカードをユニットのいない{RC}にコールしてよい。コールしたら、あなたの山札の上から１枚をダメージゾーンに表で置く。（ハーツカードのカード名も含む）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT09_023EN",
+    "base_score": 189
+  }
+}

@@ -1,0 +1,23 @@
+# Vintage: Star-vader, "Omega" Glendios (BT15/000) on VC at 5 damage (Limit Break 5), the CPU has 5 locked
+# rear-guards, start of my turn. At the beginning of my main phase Glendios' AUTO should win the game
+# (engine v10.6.123: with the finishing-attack animation). Pick a VINTAGE CPU (NORMAL or harder slot) + a vintage deck.
+name = Glendios lock win (vintage)
+turn = me
+
+[me]
+vc = BT15/000                        # Star-vader, "Omega" Glendios
+front_left = BT15/031                # Star-vader, Cold Death Dragon
+back_left = BT15/072                 # Engraving Star-vader, Praseodymium
+soul = BT15/034, BT15/033, BT15/030  # ride chain: Worldline Dragon, Ruin Magician, Magnet Hollow
+damage = +5                          # 5 random face-up cards: Limit Break 5 on
+hand = +5
+
+[cpu]
+vc = BT01/001                        # King of Knights, Alfred
+front_left = BT01/002 locked         # Blaster Blade
+front_right = BT01/002 locked        # Blaster Blade
+back_left = BT01/011 locked          # Flash Shield, Iseult
+back_center = BT01/003 locked        # Barcgal
+back_right = BT01/011 locked         # Flash Shield, Iseult
+damage = +3
+hand = +5

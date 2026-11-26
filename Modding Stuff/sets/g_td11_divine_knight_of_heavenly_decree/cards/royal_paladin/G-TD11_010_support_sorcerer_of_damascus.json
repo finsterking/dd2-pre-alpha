@@ -1,0 +1,68 @@
+{
+  "code": "G-TD11/010",
+  "id": 25010,
+  "base": "BT01/043",
+  "ability_table": "BT09",
+  "name": "Support Sorcerer of Damascus",
+  "name_jp": "ダマスカスの支援術士",
+  "reading_jp": "ダマスカスの支援術士",
+  "flavor": "",
+  "illustrator": "丞悪朗",
+  "art": "../../art/printed/G-TD11_010_en.png",
+  "art_jp": "../../art/printed/G-TD11_010_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14994#0",
+      "_note": "Super mod row G-TD11/010#0 (their card 14994), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{{RC}}{GB:1}(Active if you have one or more face up G units in total on your {VC} or G zone)Brave (Active when you have three or less cards in your hand):[Retire this unit] At the end of your turn, you may pay the cost. If you do, draw a card, and {CC:2}.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットがあるなら有効）勇敢（あなたの手札が３枚以下で有効）：[このユニットを退却させる]あなたのターンの終了時、コストを払ってよい。払ったら、１枚引き、{CC:2}。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 57
+      },
+      "_close": "exact",
+      "_note": "Brave marker row: keyword 57 (filter 8 = 57 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD11_010EN",
+    "base_score": 203
+  }
+}

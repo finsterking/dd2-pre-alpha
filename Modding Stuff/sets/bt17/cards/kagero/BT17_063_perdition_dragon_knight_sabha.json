@@ -1,0 +1,69 @@
+{
+  "code": "BT17/063",
+  "id": 12763,
+  "base": "BT01/014",
+  "ability_table": "BT09",
+  "name": "Perdition Dragon Knight, Sabha",
+  "name_jp": "煉獄竜騎士 サバー",
+  "reading_jp": "煉獄竜騎士 サバー",
+  "flavor": "",
+  "illustrator": "松島一夫",
+  "art": "../../art/printed/BT17_063_en.png",
+  "art_jp": "../../art/printed/BT17_063_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/089#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "steps[0].effects[0].amount": 3000,
+        "triggers[0].join": 1,
+        "triggers[0].event": 12,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].conditions[0].kind": 6,
+        "steps[0].conditions[0].zone": "0x30012",
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "clear": [],
+      "_note": "BT06/089#0 (VC/RC: attacks, condition, +3000 EOB) on event 12 with kind 6 on 0x30012",
+      "text": "{AUTO}{{VC}/{RC}}:When this unit attacks a vanguard, if your opponent does not have any rear-guards in the same column as this unit, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：このユニットがヴァンガードにアタックした時、このユニットと同じ縦列に相手のリアガードがいないなら、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT17_063EN",
+    "base_score": 203
+  }
+}

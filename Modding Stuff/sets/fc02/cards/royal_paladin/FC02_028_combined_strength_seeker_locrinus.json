@@ -1,0 +1,65 @@
+{
+  "code": "FC02/028",
+  "id": 32028,
+  "base": "BT01/002",
+  "ability_table": "BT09",
+  "name": "Combined Strength Seeker, Locrinus",
+  "name_jp": "合力の探索者 ロクリヌス",
+  "reading_jp": "合力の探索者 ロクリヌス",
+  "flavor": "",
+  "illustrator": "Hirokorin",
+  "art": "../../art/printed/FC02_028_en.png",
+  "art_jp": "../../art/printed/FC02_028_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/018#1",
+      "set": {
+        "circle": 2,
+        "steps[0].effects[0].amount": 4000,
+        "steps[0].conditions[0].kind": 1066,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "_note": "BT04/018#1 on RC (+4000 until end of that battle)",
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "_close": "needs engine 10.6.95 (condition 1066, BT16's legion.c; not installed)",
+      "text": "{AUTO}{{RC}}:During the turn when your vanguard Legion, when this unit attacks a vanguard, this unit gets {POWER}4000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：あなたのヴァンガードが双闘したターン中、このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "-",
+    "img": "FC02_028EN",
+    "base_score": 203
+  }
+}

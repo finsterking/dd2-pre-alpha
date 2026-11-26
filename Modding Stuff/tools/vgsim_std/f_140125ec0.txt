@@ -1,0 +1,24 @@
+; sub_140125ec0  0x140125ec0-0x140125ef2  (50 bytes, bounds guessed: no .pdata entry)
+  140125ec0  movsx edx, cx
+  140125ec3  sub edx, 1
+  140125ec6  je loc_140125eec
+  140125ec8  sub edx, 1
+  140125ecb  je loc_140125ee6
+  140125ecd  sub edx, 1
+  140125ed0  je loc_140125ee0
+  140125ed2  cmp edx, 2
+  140125ed5  je loc_140125eda
+  140125ed7  xor eax, eax
+  140125ed9  ret
+loc_140125eda:
+  140125eda  mov eax, 2
+  140125edf  ret
+loc_140125ee0:
+  140125ee0  mov eax, 1
+  140125ee5  ret
+loc_140125ee6:
+  140125ee6  mov eax, 6
+  140125eeb  ret
+loc_140125eec:
+  140125eec  mov eax, 4
+  140125ef1  ret

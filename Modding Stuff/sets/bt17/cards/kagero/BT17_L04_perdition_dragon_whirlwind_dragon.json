@@ -1,0 +1,42 @@
+{
+  "code": "BT17/L04",
+  "id": 12874,
+  "base": "BT01/014",
+  "ability_table": "BT09",
+  "name": "Perdition Dragon, Whirlwind Dragon",
+  "name_jp": "煉獄竜 ワールウインド・ドラゴン",
+  "reading_jp": "煉獄竜 ワールウインド・ドラゴン",
+  "flavor": "",
+  "illustrator": "DaisukeIzuka",
+  "art": "../../art/printed/BT17_L04_en.png",
+  "art_jp": "../../art/printed/BT17_L04_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 60,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT05/014#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 414
+      },
+      "text": "{AUTO}{{RC}}:When this unit attacks, if you have a vanguard with \"Perdition\" in its card name, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがアタックした時、あなたのカード名に「煉獄」を含むヴァンガードがいるなら、そのバトル中、このユニットの{POWER}3000。",
+      "_todo": true,
+      "_auto": "same shape as BT05/014#0: \"Blaster\"->\"Perdition\" at steps[0].conditions[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "BT17/030"
+}

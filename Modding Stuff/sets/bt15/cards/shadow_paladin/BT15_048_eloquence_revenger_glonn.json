@@ -1,0 +1,55 @@
+{
+  "code": "BT15/048",
+  "id": 17648,
+  "base": "BT05/036",
+  "ability_table": "BT09",
+  "name": "Eloquence Revenger, Glonn",
+  "name_jp": "雄弁の撃退者 グロン",
+  "reading_jp": "雄弁の撃退者 グロン",
+  "flavor": ".............. how about trying your best?",
+  "illustrator": "てるみぃ",
+  "art": "../../art/printed/BT15_048_en.png",
+  "art_jp": "../../art/printed/BT15_048_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 1,
+    "power": 4000,
+    "shield": 5000,
+    "race": 32,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "TD06/012#0",
+      "set": {
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 403,
+        "steps[0].effects[0].amount": 6000
+      },
+      "_note": "TD06/012#0 ([SB1] boosts a named unit -> boosted +N EOB) boosting a unit with Phantom (part 283), +6000",
+      "text": "{AUTO}{{RC}}:[{SB:1}] When this unit boosts ({i:38}) a unit with \"Phantom\" in its card name, you may pay the cost. If you do, the boosted ({i:38}) unit gets {POWER}6000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：[{SB:1}]このユニットがカード名に「ファントム」を含むユニットを{i:38}（ブースト）した時、コストを払ってよい。払ったら、そのバトル中、{i:38}（ブースト）されたユニットの{POWER}6000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Giant"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT15_048EN",
+    "base_score": 203
+  }
+}

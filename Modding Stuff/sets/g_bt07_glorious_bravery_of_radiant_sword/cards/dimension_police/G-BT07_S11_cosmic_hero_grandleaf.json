@@ -1,0 +1,67 @@
+{
+  "code": "G-BT07/S11",
+  "id": 23211,
+  "base": "BT04/014",
+  "ability_table": "BT09",
+  "name": "Cosmic Hero, Grandleaf",
+  "name_jp": "宇宙勇機 グランリーフ",
+  "reading_jp": "宇宙勇機 グランリーフ",
+  "flavor": "",
+  "illustrator": "葛谷荘人",
+  "art": "../../art/printed/G-BT07_S11_en.png",
+  "art_jp": "../../art/printed/G-BT07_S11_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31165#0",
+      "_note": "Super mod row G-BT07/019#0 (their card 31165), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:31165#1",
+      "_note": "Super mod row G-BT07/019#1 (their card 31165), imported as is",
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose one of your vanguards that is being attacked, and that unit cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}：[手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされているヴァンガードを１枚選び、そのバトル中、そのユニットは、ヒットされない。",
+      "_hand": true
+    },
+    {
+      "from": "super:31165#2",
+      "_note": "Super mod row G-BT07/019#2 (their card 31165), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "Burst-{ACT}{{RC}}{1/TURN}{GB:1}:{SB:1} If your vanguard's {i:11} is 30000 or greater, until end of turn, this unit gets \"{AUTO}{{RC}}:At the end of each turn, return this unit to your hand.\". If your vanguard's {i:11} is 35000 or greater, this unit gets {POWER}4000 until end of turn.",
+      "text_jp": "超爆-{ACT}【{RC}】{1/TURN}{GB:1}：[{SB:1}]あなたのヴァンガードのパワーが30000以上なら、そのターン中、このユニットは『{AUTO}【{RC}】：各ターンの終了時、このユニットを手札に戻す。』を得る。あなたのヴァンガードのパワーが35000以上なら、そのターン中、このユニットの{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "super:31165#3",
+      "_note": "Super mod hidden row G-BT07/019#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT07/019"
+}

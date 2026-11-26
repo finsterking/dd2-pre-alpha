@@ -1,0 +1,72 @@
+{
+  "code": "BT15/036",
+  "id": 17636,
+  "base": "BT09/042",
+  "ability_table": "BT09",
+  "name": "Silver Thorn Assistant, Zelma",
+  "name_jp": "銀の茨のお手伝い ゼルマ",
+  "reading_jp": "銀の茨のお手伝い ゼルマ",
+  "flavor": "The spinning roulette♪ Let's look forward to the outcome♪",
+  "illustrator": "りりんら",
+  "art": "../../art/printed/BT15_036_en.png",
+  "art_jp": "../../art/printed/BT15_036_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 65,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "entries": {
+        "steps[0].costs[0]": "BT03/002#1:steps[0].costs[1]",
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+        "steps[0].selects[0]": "BT07/004#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT04/002#0:steps[0].effects[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps[0].costs[0].zone": "0x30006",
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 252,
+        "steps[0].conditions[0].filter_value": 18,
+        "steps[0].selects[0].filters": 2,
+        "steps[0].selects[0].filter": "0x10002",
+        "steps[0].selects[0].filter_value": 252,
+        "steps[0].selects[0].filter2": 3,
+        "steps[0].selects[0].filter2_value": 17636,
+        "steps[0].selects[0].filter3": 0,
+        "steps[0].selects[0].filter3_value": 0,
+        "steps[0].selects[0].number": "0x10002",
+        "steps[0].selects[0].chooser": 0
+      },
+      "_note": "BT04/013#0 frame (placed on RC, may pay) with [another of your rear-guards with Silver Thorn into soul], Pale Moon vanguard: a Silver Thorn card not named Silver Thorn Assistant, Zelma (filter 3 = different name from id 17636) from the soul called to RC",
+      "text": "{AUTO}:[Choose another of your other rear-guards with \"Silver Thorn\" in its card name, and put it into your soul] When this unit is placed on {RC}, if you have a <<Pale Moon>> vanguard, you may pay the cost. If you do, choose a card with \"Silver Thorn\" in its card name other than a card named \"Silver Thorn Assistant, Zelma\" from your soul, and call it to {RC}.",
+      "text_jp": "{AUTO}：[他のあなたのカード名に「銀の茨」を含むリアガードを１枚選び、ソウルに置く]このユニットが{RC}に登場した時、あなたの《ペイルムーン》のヴァンガードがいるなら、コストを払ってよい。払ったら、あなたのソウルから「銀の茨のお手伝い ゼルマ」以外のカード名に「銀の茨」を含むカードを１枚選び、{RC}にコールする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT15_036EN",
+    "base_score": 209
+  }
+}

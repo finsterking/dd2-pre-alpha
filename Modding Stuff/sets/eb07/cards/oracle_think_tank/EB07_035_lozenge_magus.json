@@ -1,0 +1,78 @@
+{
+  "code": "EB07/035",
+  "id": 14685,
+  "base": "BT01/027",
+  "ability_table": "BT09",
+  "name": "Lozenge Magus",
+  "name_jp": "ロゼンジ・メイガス",
+  "reading_jp": "ロゼンジ・メイガス",
+  "flavor": "",
+  "illustrator": "伊藤彰",
+  "art": "../../art/printed/EB07_035_en.png",
+  "art_jp": "../../art/printed/EB07_035_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 0,
+    "power": 3000,
+    "shield": 10000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 4,
+    "attack": "MagicCircle"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT01/027#0",
+      "_note": "reprint: same text",
+      "text": "(You may only have up to four cards with \"{i:4}HEAL\" in a deck.)",
+      "text_jp": "({i:4}はデッキに４枚までしか入れることができない)",
+      "_hand": true
+    },
+    {
+      "from": "BT01/027#1",
+      "_note": "reprint: same text",
+      "text": "{AUTO}:When another <<Oracle Think Tank>> rides this unit, you may call this card to {RC}.",
+      "text_jp": "{AUTO}：他の《オラクルシンクタンク》がこのユニットにライドした時、このカードを{RC}にコールしてよい。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/027#2",
+      "_note": "reprint: same text; hidden row #3",
+      "text": "{AUTO}{{RC}}:When this unit boosts ({i:38}), the boosted ({i:38}) unit gets {POWER}3000 until end of that battle, and at the beginning of the end phase of that turn, return this unit to your deck, and shuffle your deck.",
+      "text_jp": "{AUTO}【{RC}】：このユニットが{i:38}（ブースト）した時、そのバトル中、{i:38}（ブースト）されたユニットの{POWER}3000し、そのターンの終了時、このユニットを山札に戻し、その山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/027#3",
+      "_note": "hidden row #3: end of turn, back to the deck",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "todo",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Heal",
+    "rar": "C",
+    "img": "EB07_035EN",
+    "base_score": 999
+  },
+  "_reprint": "BT01/027",
+  "names": {
+    "zh-hans": "菱形魔法师",
+    "zh-hant": "菱形魔法師"
+  }
+}

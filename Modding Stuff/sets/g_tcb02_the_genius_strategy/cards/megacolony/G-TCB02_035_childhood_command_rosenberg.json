@@ -1,0 +1,126 @@
+{
+  "code": "G-TCB02/035",
+  "id": 23335,
+  "base": "BT02/078",
+  "ability_table": "BT09",
+  "name": "Childhood Command, Rosenberg",
+  "name_jp": "幼年司令 ローゼンベルク",
+  "reading_jp": "幼年司令 ローゼンベルク",
+  "flavor": "",
+  "illustrator": "まるえ",
+  "art": "../../art/printed/G-TCB02_035_en.png",
+  "art_jp": "../../art/printed/G-TCB02_035_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 23,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 3,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31412#0",
+      "_note": "Super mod row G-TCB02/035#0 (their card 31412), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:31412#1",
+      "_note": "Super mod row G-TCB02/035#1 (their card 31412), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[1].kind = 6, steps[0].conditions[1].zone = 0x100E4, steps[0].conditions[1].count = 0, steps[0].conditions[1].count_compare = 0; their grant of row 3 -> retail action 71 on the chosen RG, duration 4 (DZ-BT02/105#0)",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 6,
+        "steps[0].conditions[1].zone": "0x100E4",
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].effects[0].action": 71,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].action": 18,
+        "steps[0].effects[1].amount": 4,
+        "steps[0].effects[1].amount2": 0,
+        "steps[0].effects[1].duration": 4,
+        "steps[0].effects[1].target_number": 0,
+        "steps[0].effects[1].cond_kind": 0,
+        "steps[0].effects[1].cond_zone": 0
+      },
+      "_close": "INEXACT (P3, GC1_P3 test engine): 'cannot be chosen by the effects and costs of its owner's cards' via a granted CONT: can be chosen, the effect does nothing to it, costs not covered (the game's own Resist works the same way)",
+      "text": "{ACT}{{RC}}{GB:1} Dark Device (Active when your opponent has no {STAND} units in the same column as this unit):[Put this unit into your soul] Choose one of your opponent's rear-guards, and until end of your opponent's next turn, it gets \"{CONT}{{RC}}:This unit cannot intercept ({i:37}), and cannot be chosen by the effects and costs of your cards.\".",
+      "text_jp": "{ACT}【{RC}】{GB:1}暗躍（同じ縦列に相手の{STAND}しているユニットがいないなら有効）：[このユニットをソウルに置く]相手のリアガードを１枚選び、次の相手のターンの終了時まで、『{CONT}【{RC}】：このユニットはインターセプトできず、あなたのカードの効果やコストで選べない。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:31412#2",
+      "_note": "Super mod row G-TCB02/035#2 (their card 31412), imported as is",
+      "text": "{ACT}{{RC}}:[{REST} this unit] Choose one of your opponent's units, and {REST} it.",
+      "text_jp": "{ACT}【{RC}】：[このユニットを{REST}する]相手のユニットを１枚選び、{REST}する。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 67
+      },
+      "_close": "exact",
+      "_note": "Dark Device marker row: keyword 67 (the Dark Device row itself carries GB)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0,
+        "circle_count": 1,
+        "circle": 2,
+        "steps": 1,
+        "steps[0].conditions_count": 0,
+        "steps[0].costs_count": 0,
+        "steps[0].selects_count": 0,
+        "steps[0].effects_count": 1,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 966,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].amount2": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[0].effects[0].target_number": 0,
+        "steps[0].effects[0].cond_kind": 0,
+        "steps[0].effects[0].cond_zone": 0
+      },
+      "_note": "g-engine P3: granted CONT, action 966 (status 620, GC1_P3 test engine)",
+      "_close": "exact (P3 status, GC1_P3)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Insect"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "gtcb02_035",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "code": "BT12/041",
+  "id": 14241,
+  "base": "BT07/014",
+  "ability_table": "BT09",
+  "name": "Silver Thorn Beast Tamer, Maricica",
+  "name_jp": "銀の茨の獣使い マリチカ",
+  "reading_jp": "銀の茨の獣使い マリチカ",
+  "flavor": "",
+  "illustrator": "弘司",
+  "art": "../../art/printed/BT12_041_en.png",
+  "art_jp": "../../art/printed/BT12_041_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Whip"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT03/003#0",
+      "entries": {
+        "steps[0].effects[1]": "BT07/016#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "flags": "0x10000",
+        "circle_count": 2,
+        "circle": "0x20001",
+        "triggers[0].event": 14,
+        "steps[0].conditions[0].filter_value": 18,
+        "steps[0].selects[0].zone": "0x80001",
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 252,
+        "steps[0].selects[0].chooser": 256
+      },
+      "text": "{AUTO}{{VC}/{RC}}:[{CB:1}] When this unit's attack hits a vanguard, if you have a <<Pale Moon>> vanguard, you may pay the cost. If you do, choose up to one card from your soul with \"Silver Thorn\" in its card name, call it to {RC}, and at the end of that turn, put that unit into your soul.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[{CB:1}]このユニットのアタックがヴァンガードにヒットした時、あなたの《ペイルムーン》のヴァンガードがいるなら、コストを払ってよい。払ったら、あなたのソウルからカード名に「銀の茨」を含むカードを１枚まで選び、{RC}にコールし、そのターンの終了時、そのユニットをソウルに置く。",
+      "_note": "BT03/003#0 ([CB1], <<Pale Moon>> vanguard condition, call from soul) on VC/RC, event 14 (this unit's attack hits a vanguard), you may pay; choose up to one card with \"Silver Thorn\" (name part 252) from your soul (number 0x10002 + chooser 256 = up to one) and call it; BT07/016#0's effect 65 on this card (0x230000) schedules hidden row #1 at the end of that turn"
+    },
+    {
+      "from": "DZ-BT04/005#2",
+      "text": "",
+      "text_jp": "",
+      "_note": "hidden kind-0 row #1 scheduled by #0's effect 65: the real DZ-BT04/005#2 (= DZ-BT02/119#2) as is: event 35 (end of that turn), the unit this ability called (0x6b0000) into the soul (action 22)",
+      "_hidden": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT12_041EN",
+    "base_score": 207
+  }
+}

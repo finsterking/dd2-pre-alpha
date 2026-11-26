@@ -1,0 +1,78 @@
+{
+  "code": "BT14/089",
+  "id": 17389,
+  "base": "BT09/022",
+  "ability_table": "BT09",
+  "name": "Stealth Beast, Deathly Dagger",
+  "name_jp": "忍獣 デスリーダガー",
+  "reading_jp": "忍獣 デスリーダガー",
+  "flavor": "",
+  "illustrator": "かぶと山",
+  "art": "../../art/printed/BT14_089_en.png",
+  "art_jp": "../../art/printed/BT14_089_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 65,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "TD06/012#0",
+      "steps": {
+        "0": "DZ-BT01/017#1:0",
+        "1": "DZ-BT01/017#1:1"
+      },
+      "entries": {
+        "steps[1].conditions[0]": "BT03/035#0:steps[0].conditions[0]",
+        "steps[1].effects[0]": "TD06/012#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[1].conditions[1]"
+      ],
+      "set": {
+        "flags": 0,
+        "steps": 2,
+        "triggers[0].filter": 16,
+        "triggers[0].filter_value": 11,
+        "steps[0].selects[0].zone": "0x2b0000",
+        "steps[0].selects[0].number": "0x5",
+        "steps[1].conditions[0].zone": "0x1001f",
+        "steps[1].conditions[0].filters": 0,
+        "steps[1].conditions[0].filter": 0,
+        "steps[1].conditions[0].filter_value": 0,
+        "steps[1].conditions[0].grade": 0,
+        "steps[1].conditions[0].grade_compare": 0,
+        "steps[1].conditions[0].count": 2,
+        "steps[1].conditions[0].count_compare": 1,
+        "steps[1].effects[0].amount": 3000
+      },
+      "_note": "TD06/012#0's trigger (boosts a <<clan>>) on DZ-BT01/017#1's two steps (a select, then a condition on it): step 0 takes the boosted unit (0x2b0000, mode 5), step 1 counts your units with the same name as that chosen card (zone low 0x1f, 0x1400b60ac) >= 2 -> the boosted unit +3000 EOB. Until 0.1.16 zone low 0x5d, which is 'a different name from this card': true on almost every board",
+      "text": "{AUTO}{{RC}}:When this unit boosts ({i:38}) a <<Murakumo>>, if the number of units with the same name as the boosted ({i:38}) unit is two or more, the boosted ({i:38}) unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットが《むらくも》を{i:38}（ブースト）した時、{i:38}（ブースト）されたユニットと同名のあなたのユニットが２枚以上いるなら、そのバトル中、{i:38}（ブースト）されたユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT14_089EN",
+    "base_score": 209
+  }
+}

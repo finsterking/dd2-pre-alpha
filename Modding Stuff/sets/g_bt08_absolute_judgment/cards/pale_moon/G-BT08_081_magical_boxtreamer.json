@@ -1,0 +1,73 @@
+{
+  "code": "G-BT08/081",
+  "id": 22751,
+  "base": "BT07/015",
+  "ability_table": "BT09",
+  "name": "Magical Boxtreamer",
+  "name_jp": "マジカルボックス・トリマー",
+  "reading_jp": "マジカルボックス・トリマー",
+  "flavor": "",
+  "illustrator": "DESIGN: 伊藤彰 ILLUST: モレシャン",
+  "art": "../../art/printed/G-BT08_081_en.png",
+  "art_jp": "../../art/printed/G-BT08_081_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14533#0",
+      "set": {
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0,
+        "steps[0].conditions[0].subject_value": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[0].kind": 1340,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].grade": 0,
+        "steps[0].conditions[1].grade_compare": 0,
+        "steps[0].conditions[1].subject_value": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].count": 3,
+        "steps[0].conditions[1].count_compare": 1,
+        "steps[0].conditions[1].kind": 1088
+      },
+      "_note": "Super row 14533#0: the opponent's end of turn (1340), 3+ cards into your damage zone this turn (1088): CB1, SC1, up to five soul cards called",
+      "_close": "exact (condition 1088, gc1.c gfix round 2)",
+      "text": "{AUTO}{{VC}}:[{CB:1}] At the end of your opponent's turn, if three or more cards were put into your damage zone during this turn, you may pay the cost. If you do, {SC:1}, choose up to five cards from your soul, and call them to separate {RC}.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]相手のターンの終了時、このターン中にあなたのダメージゾーンにカードが３枚以上置かれているなら、コストを払ってよい。払ったら、{SC:1}し、ソウルから５枚まで選び、別々の{RC}にコールする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT08_081EN",
+    "base_score": 207
+  }
+}

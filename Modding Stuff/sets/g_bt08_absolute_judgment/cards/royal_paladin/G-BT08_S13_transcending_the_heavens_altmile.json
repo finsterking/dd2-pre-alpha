@@ -1,0 +1,99 @@
+{
+  "code": "G-BT08/S13",
+  "id": 22793,
+  "base": "BT03/018",
+  "ability_table": "BT09",
+  "name": "Transcending the Heavens, Altmile",
+  "name_jp": "天元超克 アルトマイル",
+  "reading_jp": "天元超克 アルトマイル",
+  "flavor": "",
+  "illustrator": "イシバシヨウスケ",
+  "art": "../../art/printed/G-BT08_S13_en.png",
+  "art_jp": "../../art/printed/G-BT08_S13_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:26150#1",
+      "set": {
+        "steps[0].conditions[0].filter_value": 416,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x360006",
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].action": 88,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].amount": 3,
+        "steps[0].effects[1].duration": 1
+      },
+      "_note": "Super row 26150#1, heart Altmile -> grants hidden rows 2 (AUTO) and 3 (CONT, ours)",
+      "_close": "exact: rows 2 + 3 granted until end of turn",
+      "text": "{ACT}{{VC}}{1/TURN}{GB:2}:[{CB:1} & Choose a face down card from your G zone, and turn it face up] If you have a heart card with \"Altmile\" in its card name, until end of turn, this unit gets \"{AUTO}{{VC}}:When this unit attacks a vanguard, search your deck for up to one grade 2 card, call it to {RC}, shuffle your deck, and that unit gets {POWER}5000 until end of turn.\" and \"{CONT}{{VC}}:During your turn, all of the units in your front row get {POWER}2000 for each face up card named \"Aerial Divine Knight, Altmile\" in your G zone.\".",
+      "text_jp": "{ACT}【{VC}】{1/TURN}{GB:2}：[{CB:1}，Ｇゾーンから裏のカードを１枚選び、表にする]あなたの「アルトマイル」を含むハーツカードがあるなら、そのターン中、このユニットは『{AUTO}【{VC}】：このユニットがヴァンガードにアタックした時、山札からグレード２のカードを１枚まで探し、{RC}にコールし、その山札をシャッフルし、そのターン中、そのユニットの{POWER}5000。』『{CONT}【{VC}】：あなたのターン中、Ｇゾーンの表の「飛天の聖騎士 アルトマイル」１枚につき、あなたの前列のユニットすべての{POWER}2000。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:26150#2",
+      "_note": "Super mod hidden row G-BT06/001#2 (granted)",
+      "set": {
+        "steps[0].effects[1].amount": 5000,
+        "steps[0].effects[2].amount": 0,
+        "steps[0].effects[1].duration": 1,
+        "steps[0].effects[2].duration": 0,
+        "steps[0].effects[1].action": 1,
+        "steps[0].effects[2].action": 12,
+        "steps[0].effects[1].target": "0x1f0000",
+        "steps[0].effects[2].target": 1
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:26163#2",
+      "set": {
+        "steps[0].effects[0].cond_filter_value": 31743,
+        "steps[0].effects[0].amount": 2000,
+        "steps[0].effects[0].target": "0xc0007",
+        "steps[0].effects[1].cond_filter_value": 31743,
+        "steps[0].effects[1].amount": 2000,
+        "steps[0].effects[1].target": "0xc0007",
+        "steps[0].effects[2].cond_filter_value": 31743,
+        "steps[0].effects[2].amount": 2000,
+        "steps[0].effects[2].target": "0xc0007",
+        "steps[1].effects[0].cond_filter_value": 31743,
+        "steps[1].effects[0].amount": 2000,
+        "steps[1].effects[0].target": "0xc0007"
+      },
+      "_note": "row 3 given by #1: Mephisto 016 #2's CONT (during your turn, +N per face-up copy in the G zone, 1..4) on 'Aerial Divine Knight, Altmile', +2000 to your front row units (0xc0007, as 011 #0)",
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT06/001"
+}

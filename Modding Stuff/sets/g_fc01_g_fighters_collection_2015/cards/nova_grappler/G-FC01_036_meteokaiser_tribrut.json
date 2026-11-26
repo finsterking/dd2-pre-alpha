@@ -1,0 +1,66 @@
+{
+  "code": "G-FC01/036",
+  "id": 31506,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Meteokaiser, Tribrut",
+  "name_jp": "メテオカイザー トライブルート",
+  "reading_jp": "メテオカイザー トライブルート",
+  "flavor": "",
+  "illustrator": "ToMo",
+  "art": "../../art/printed/G-FC01_036_en.png",
+  "art_jp": "../../art/printed/G-FC01_036_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを {VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:5406#1",
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "triggers[0].filters": 0,
+        "steps[1].selects[0].filter": 903
+      },
+      "_note": "Super row 5406#1 (VC, your rear-guard stands by your card's effect (event 181) [CB1], may pay: that unit +2000, an opponent's RG with power <= it retired): their filter 9 dropped, their action 975 dropped, their filter 27 -> 903 (gbt01.c: power <= select 0's first card)",
+      "text": "{AUTO}{{VC}}:[{CB:1}] When your rear-guard {STAND} due to an effect from one of your cards, you may pay the cost. If you do, that unit gets {POWER}2000 until end of turn, choose one of your opponent's rear-guards with {i:11} less than or equal to that unit's {i:11} , and retire it.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]あなたのカードの効果で、あなたのリアガードが{STAND}した時、コストを払ってよい。払ったら、そのターン中、そのユニットの{POWER}2000し、そのユニットのパワー以下のパワーを持つ相手のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "gfc01_036",
+    "base_score": 209
+  }
+}

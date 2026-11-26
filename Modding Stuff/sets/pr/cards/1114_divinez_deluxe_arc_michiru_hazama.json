@@ -1,0 +1,55 @@
+{
+  "code": "D-PR/1114",
+  "id": 13634,
+  "base": "D-BT03/036",
+  "texture_base": "DZ-SD02/014",
+  "_base": "base = the card it is also regarded as (D-BT03/036 Stem Deviate Dragon: Dark States critical trigger, power 4000, shield 15000, the same printed ability, its attack animation); stats as printed (no race); texture_base = DZ-SD02/014 (a trigger of the same nation and type with 2NBF faces) because the base has DD1 LTXF faces",
+  "name": "Divinez DELUXE Arc, Michiru Hazama",
+  "name_jp": "Divinez デラックス編 廻間ミチル",
+  "reading_jp": "ディヴァインズ デラックスヘン ハザマミチル",
+  "flavor": "",
+  "flavor_jp": "",
+  "illustrator": "©VANGUARD Divinez　Character Design ©2021-2025 CLAMP・ST illust:Kinema citrus",
+  "art": "art/D-PR_799EN.png",
+  "art_jp": "art/D-PR_1114_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Dark States",
+    "grade": 0,
+    "power": 4000,
+    "shield": 15000,
+    "rarity": 17,
+    "race": 0,
+    "race2": 0,
+    "skill": 1,
+    "persona": 0,
+    "trigger": 1,
+    "attack": "DarkMagic"
+  },
+  "copies": 4,
+  "_worker": "B_triggers",
+  "_printings": [
+    "D-PR/1115"
+  ],
+  "abilities": [
+    {
+      "from": "D-SS05/032#0",
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "steps[0].effects[0].amount": 1935
+      },
+      "text": "{CONT}:This card is also regarded as \"Stem Deviate Dragon\".",
+      "text_jp": "{CONT}：このカードは「ステムディヴィエイト・ドラゴン」としても扱う。",
+      "_note": "Crossing Illumirays D-SS05/032#0 (\"{CONT}: During this fight, this card is also regarded as \"Truehearted Ruby\" and \"Everlasting Sapphire\"\": the only real circle-less \"also regarded as\", this card 0x230000, action 236, amount = card id) with its second name cleared and amount = 1935 = Stem Deviate Dragon (D-BT03/036). Circle-less = everywhere, as printed (the unit versions D-BT10/011#0, DZ-BT03/001#0 are {VC} only). EN = the official text (unchanged)."
+    },
+    {
+      "from": "D-BT03/036#0",
+      "text": "{AUTO}{{RC}}:At the end of the battle this unit boosted, {COST}[put this unit into soul], choose one of your units, and it gets {POWER}2000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがブーストしたバトル終了時、{COST}[このユニットをソウルに置く]ことで、あなたのユニットを１枚選び、そのターン中、{POWER}2000。",
+      "_note": "Stem Deviate Dragon's own row D-BT03/036#0 unchanged (the same printed ability): AUTO {RC}, event 21 end of the battle this unit boosted, cost put this unit into soul (0x10004 on 0x210000), select one of your units, +2000 until end of turn. EN kept as given (\"[put this unit into soul]\"; the game's Stem Deviate Dragon text says \"into your soul\")."
+    }
+  ],
+  "_status": "exact"
+}

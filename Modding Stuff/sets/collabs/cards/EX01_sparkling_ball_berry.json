@@ -1,0 +1,165 @@
+{
+  "code": "DZ-BT05/EX01",
+  "id": 18101,
+  "base": "DZ-BT05/095",
+  "name": "Sparkling Ball, Berry",
+  "name_jp": "キラキラぶとうかい　ベリー",
+  "reading_jp": "キラキラブトウカイ　ベリー",
+  "flavor": "",
+  "flavor_jp": "",
+  "illustrator": "©SEGA",
+  "art": "art/DZ-BT05_EX01_jp.png",
+  "art_jp": "art/DZ-BT05_EX01_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Keter Sanctuary",
+    "grade": 3,
+    "power": 13000,
+    "shield": 0,
+    "race": 83,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "persona": 1,
+    "attack": "StarMeteorite"
+  },
+  "copies": 4,
+  "_collab": "loveberry",
+  "_card_kind": "Normal Unit",
+  "_written": {
+    "hair_makeup": {
+      "code": "DZ-BT05/EX11",
+      "id": 18111,
+      "name": "Princess Hair"
+    },
+    "dress_up": {
+      "code": "DZ-BT05/EX21",
+      "id": 18121,
+      "name": "Sparkly Pearl Dress"
+    },
+    "footwear": {
+      "code": "DZ-BT05/EX30",
+      "id": 18130,
+      "name": "Jewelry Heels"
+    }
+  },
+  "abilities": [
+    {
+      "from": "DZ-BT08/007#0",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT05/031#0:steps[0].conditions[1]"
+      },
+      "set": {
+        "steps[0].conditions[0].zone": "0x490001",
+        "steps[0].conditions[0].filters": 3,
+        "steps[0].conditions[0].filter": "0x20001",
+        "steps[0].conditions[0].filter_value": 18111,
+        "steps[0].conditions[0].filter2": "0x20001",
+        "steps[0].conditions[0].filter2_value": 18121,
+        "steps[0].conditions[0].filter3": 1,
+        "steps[0].conditions[0].filter3_value": 18130,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0,
+        "steps[0].conditions[0].kind": 72,
+        "steps[0].conditions[0].count": 2,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps[0].effects[0].duration": 0
+      },
+      "text": "{CONT}:This card gets all of the following based on how many different Fashion Magic Cards in your order zone match this card.\n･One or more different cards - {AUTO}{{VC}}:At the end of the battle this unit attacked, {COST}[{CB:1}], choose a <Fashionable Witch> with \"Berry\" in its card name and a different card name from this unit from your soul, and ride it as {STAND}. At the end of that turn, choose one \"Sparkling Ball, Berry\" from your soul, and ride it as {REST}.\n･Two or more different cards - {CONT}{{VC}}:This unit gets {POWER}5000. (Active on opponent's turn too)\n･Three or more different cards - {AUTO}{{VC}}:At the beginning of your battle phase, you get \"All of your front row units get {POWER}5000.\" until end of turn.",
+      "text_jp": "{CONT}：あなたのオーダーゾーンにある、このカードに書かれているオシャレまほうカードと同名のカードの種類により、このカードは以下すべてを得る。\n・１種類以上‐{AUTO}【{VC}】：このユニットがアタックしたバトル終了時、{COST}[{CB:1}]することで、あなたのソウルから、このユニットと別名の「ベリー」を含む〈オシャレ魔女〉を１枚選び、{STAND}でライドする。そのターン終了時、あなたのソウルから「キラキラぶとうかい　ベリー」を１枚選び、{REST}でライドする。\n・２種類以上‐{CONT}【{VC}】：このユニットの{POWER}5000。(相手ターンも有効)\n・３種類以上‐{AUTO}【{VC}】：あなたのバトルフェイズ開始時、そのターン中、あなたは『あなたの前列のユニットすべての{POWER}5000。』を得る。",
+      "_note": "Printed as ONE bulleted {CONT} (\"this card gets all of the following\"): row #0 carries the whole text and is itself one of the bullets, row #1 is the text-only list of the written cards, the other bullets are text-less rows after it. Every bullet is an innate row with the printed condition in its own step 0 (a false step-0 condition = the card does not have that ability: an AUTO does not trigger, a CONT step does not apply), the layout the real Nilberis DZ-BT02/011#1 uses and that needs no grant status. #0 itself = the second bullet ({CONT}{VC}: {POWER}+5000 on both turns, duration 0; Crozard DZ-BT08/007#0 frame). Tier condition = the game's \"N or more cards with different card names\" count (kind 72, as \"your order zone has three or more different set orders\" DZ-BT05/031#0) on your order zone (0x490001) with the three written cards as name filters joined with OR (filter 1 | 0x20000, as D-BT02/065#0): Princess Hair 18111, Sparkly Pearl Dress 18121, Jewelry Heels 18130."
+    },
+    {
+      "from": "DZ-BT07/081#1",
+      "_note": "text-only row: the three Fashion Magic Cards written on this card (printed as banners in the picture; JP list head / EN list tail). Ids in \"_written\" and registry.json \"fashion_magic_written\".",
+      "text": "Hair & Makeup Card: Princess Hair\nDress Up Card: Sparkly Pearl Dress\nFootwear Card: Jewelry Heels",
+      "text_jp": "ヘア＆メイクアップカード：おひめさまヘア\nドレスアップカード：きらパールドレス\nフットウェアカード：ジュエリーサンダル"
+    },
+    {
+      "from": "DZ-BT02/016#1",
+      "steps": {
+        "0": "DZ-BT02/016#1:1",
+        "1": "DZ-BT02/016#1:2"
+      },
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT05/031#0:steps[0].conditions[1]",
+        "steps[1].effects[0]": "DZ-BT02/016#1:steps[2].effects[2]"
+      },
+      "clear": [
+        "steps[0].conditions[1]",
+        "steps[1].effects[1]",
+        "steps[1].effects[2]",
+        "steps[2]"
+      ],
+      "set": {
+        "steps[0].conditions[0].zone": "0x490001",
+        "steps[0].conditions[0].filters": 3,
+        "steps[0].conditions[0].filter": "0x20001",
+        "steps[0].conditions[0].filter_value": 18111,
+        "steps[0].conditions[0].filter2": "0x20001",
+        "steps[0].conditions[0].filter2_value": 18121,
+        "steps[0].conditions[0].filter3": 1,
+        "steps[0].conditions[0].filter3_value": 18130,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0,
+        "steps[0].conditions[0].kind": 72,
+        "steps[0].conditions[0].count": 1,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps": 2,
+        "steps[0].selects[0].zone": "0x8005d",
+        "steps[0].selects[0].filters": 2,
+        "steps[0].selects[0].filter": 7,
+        "steps[0].selects[0].filter_value": 83,
+        "steps[0].selects[0].filter2": 2,
+        "steps[0].selects[0].filter2_value": 300,
+        "steps[1].effects[0].amount": 4
+      },
+      "_note": "first bullet, text-less innate {AUTO}{VC}: Rougia DZ-BT02/016#1 (event 11 \"at the end of the battle this unit attacked\"; her steps 1 + 2: COST CB1, choose from your soul and ride it as {STAND} (number 0x1000C, action 132), then the delayed helper on this card: action 65 amount 4 = hidden row #4, duration 1 \"at the end of that turn\", kept behind her \"CB paid\" step condition kind 208) with the select changed to your soul + a different card name from this unit (zone 0x8005D) + <Fashionable Witch> (filter 7 = 83) with \"Berry\" (filter 2 = 300). The helper is placed whether or not a card was ridden (the second sentence is not \"if you rode\"), exactly like Rougia's."
+    },
+    {
+      "from": "D-BT05/007#0",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT05/031#0:steps[0].conditions[1]"
+      },
+      "set": {
+        "steps[0].conditions[0].zone": "0x490001",
+        "steps[0].conditions[0].filters": 3,
+        "steps[0].conditions[0].filter": "0x20001",
+        "steps[0].conditions[0].filter_value": 18111,
+        "steps[0].conditions[0].filter2": "0x20001",
+        "steps[0].conditions[0].filter2_value": 18121,
+        "steps[0].conditions[0].filter3": 1,
+        "steps[0].conditions[0].filter3_value": 18130,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0,
+        "steps[0].conditions[0].kind": 72,
+        "steps[0].conditions[0].count": 3,
+        "steps[0].conditions[0].count_compare": 1,
+        "triggers[0].event": 38,
+        "steps[0].effects[0].amount": 5
+      },
+      "_note": "third bullet, text-less innate {AUTO}{VC}: Tamayura D-BT05/007#0 (you get \"All of your front row units get {POWER}5000.\" until end of turn: action 18 on your player card 0x260001 granting hidden CONT #5) with event 38 \"at the beginning of your battle phase\" (Esarhadon DZ-BT02/078) instead of the ride phase."
+    },
+    {
+      "from": "DZ-BT02/016#2",
+      "set": {
+        "steps[0].selects[0].zone": "0x80001",
+        "steps[0].selects[0].filter_value": 18101
+      },
+      "_note": "hidden delayed helper (kind 0, event 35) of #2 = Rougia's row #2: choose a \"Sparkling Ball, Berry\" (filter 1 = 18101) from your soul only and ride it as {REST} (action 167)."
+    },
+    {
+      "from": "D-BT05/007#3",
+      "_note": "hidden CONT granted to you by #3 = Tamayura's row #3 as is: all of your front row units (0xC0007) get {POWER}5000."
+    }
+  ],
+  "name_parts": {
+    "300": {
+      "en": "Berry",
+      "jp": "ベリー"
+    }
+  },
+  "_status": "exact",
+  "_engine": "none (plain game data)",
+  "_test": "With Princess Hair / Sparkly Pearl Dress / Jewelry Heels in your order zone: 1 different card -> at the end of the battle this unit attacked you may pay CB1, choose a \"Berry\" <Fashionable Witch> with another name from the soul (Fashionable Witch, Berry / Cool Change / Seaside Summer / Fashion Street; never Sparkling Ball, Berry or a \"Love\") and ride it as STAND; at the end of that turn a Sparkling Ball, Berry from the soul is ridden as REST (also when the soul had no other Berry and nothing was ridden, if a second copy is in the soul). Two copies of the same Fashion Magic Card count as one. 2 different -> +5000 on both players' turns. 3 different -> at the start of your battle phase every front row unit shows +5000 until end of turn, also units called later that turn."
+}

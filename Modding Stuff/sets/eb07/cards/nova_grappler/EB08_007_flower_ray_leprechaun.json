@@ -1,0 +1,60 @@
+{
+  "code": "EB08/007",
+  "id": 14757,
+  "base": "BT09/034",
+  "ability_table": "BT09",
+  "name": "Flower Ray Leprechaun",
+  "name_jp": "フラワーレイ・レプラカーン",
+  "reading_jp": "フラワーレイ・レプラカーン",
+  "flavor": "",
+  "illustrator": "伊藤未生",
+  "art": "../../art/printed/EB08_007_en.png",
+  "art_jp": "../../art/printed/EB08_007_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Beam"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-PR/704#0",
+      "set": {
+        "triggers[0].event": 294,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 260,
+        "flags": 0,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].effects[1].amount": 5000
+      },
+      "_note": "D-PR/704#0 event 294 with Blau, CB1, stand and +5000",
+      "text": "{AUTO}{{RC}}:[{CB:1}] When your vanguard with \"Blau\" in its card name's attack hits a vanguard, you may pay the cost. If you do, {STAND} this unit, and this unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}]あなたのカード名に「ブラウ」を含むヴァンガードのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、このユニットを{STAND}し、そのターン中、{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "EB08_007EN",
+    "base_score": 209
+  }
+}

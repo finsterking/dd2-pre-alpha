@@ -1,0 +1,82 @@
+{
+  "code": "PR/0121EN",
+  "id": 32036,
+  "base": "BT09/006",
+  "ability_table": "BT09",
+  "name": "Awakening Liberator, Freed",
+  "name_jp": "覚醒の解放者 フリード",
+  "reading_jp": "覚醒の解放者 フリード",
+  "flavor": "",
+  "illustrator": "石田バル",
+  "art": "../../art/printed/PR_0121EN_en.png",
+  "art_jp": "../../art/printed/PR_0121EN_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB03/014#1",
+      "set": {
+        "steps[0].effects[0].target_number": 2,
+        "steps[1].selects[0].number": "0x20002",
+        "steps[1].selects[0].place": 1,
+        "steps[1].selects[0].chooser": 256,
+        "steps[1].selects[0].filters": 1,
+        "steps[1].selects[0].filter": 16,
+        "steps[1].selects[0].filter_value": 6,
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": "0x10000",
+        "triggers[0].join": 1,
+        "triggers[0].event": 1,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].costs[0].cost": "0x10001"
+      },
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "_note": "promo (EN): EB03/014#1's three steps on event 1 (placed on VC), LB4, [CB1] (may pay): look at two, up to two Gold Paladin cards called to open RCs, the rest to the deck bottom",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]"
+      },
+      "text": "{AUTO}{LB:4}(This ability is active if you have four or more damage):[{CB:1}] When this unit is placed on {VC}, you may pay the cost. If you do, look at up to two cards from the top of your deck, search for up to two <<Gold Paladin>> from among them, call them to separate open {RC}, and put the rest on the bottom of your deck in any order.",
+      "text_jp": "{AUTO}{LB:4}(This ability is active if you have four or more damage):[{CB:1}] When this unit is placed on {VC}, you may pay the cost. If you do, look at up to two cards from the top of your deck, search for up to two <<Gold Paladin>> from among them, call them to separate open {RC}, and put the rest on the bottom of your deck in any order.",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0121",
+    "base_score": 209
+  }
+}

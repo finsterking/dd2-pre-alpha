@@ -1,0 +1,53 @@
+{
+  "code": "G-CMB01/S03",
+  "id": 31953,
+  "base": "BT01/002",
+  "ability_table": "BT09",
+  "name": "Swordsman of Light, Ahmes",
+  "name_jp": "光の剣士 アーメス",
+  "reading_jp": "光の剣士 アーメス",
+  "flavor": "",
+  "illustrator": "DESIGN: コシミズマコト ILLUST: touge369",
+  "art": "../../art/printed/G-CMB01_S03_en.png",
+  "art_jp": "../../art/printed/G-CMB01_S03_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:7208#0",
+      "_note": "Super mod row G-CMB01/004#0 (their card 7208), imported as is",
+      "text": "{AUTO}{{RC}}:When this unit attacks, if you have a vanguard with \"Alfred\" in its card name, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがアタックした時、あなたのカード名に「アルフレッド」を含むヴァンガードがいるなら、そのバトル中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:7208#1",
+      "set": {
+        "steps[1].selects[0].filter_value": 288,
+        "steps[1].effects[2].action": 157,
+        "steps[1].effects[2].target": "0x1f0000",
+        "steps[1].effects[2].amount": 5,
+        "steps[1].effects[2].duration": 1
+      },
+      "_note": "hits a vanguard + Alfred VC: [CB1] search a 'Blaster Blade' card, call it to the RC with this unit, shuffle; the called unit's next [CB] this turn costs 5 less (the game's action 157 on that card)",
+      "text": "{AUTO}{{RC}}:[{CB:1}] When this unit's attack hits a vanguard, if you have a vanguard with \"Alfred\" in its card name, you may pay the cost. If you do, search your deck for up to one card with \"Blaster Blade\" in its card name, call it to the {RC} with this unit, shuffle your deck, choose one of that unit's {AUTO}, and until end of turn, that ability's cost becomes [(0)] until the next time it is paid. (A (0) cost is paid by declaring that you are paying it)",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}]このユニットのアタックがヴァンガードにヒットした時、あなたのカード名に「アルフレッド」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、あなたの山札からカード名に「ブラスター・ブレード」を含むカードを１枚まで探し、このユニットのいる{RC}にコールし、その山札をシャッフルし、そのユニットの{AUTO}を１つ選び、そのターン中、次にその能力のコストを払うまで、そのコストを[(0)]にする。（(0)は支払いを宣言することでコストを払える）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-CMB01/004"
+}

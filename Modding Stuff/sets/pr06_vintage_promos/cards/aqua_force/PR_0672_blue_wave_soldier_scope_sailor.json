@@ -1,0 +1,58 @@
+{
+  "code": "PR/0672",
+  "id": 27422,
+  "base": "BT08/037",
+  "ability_table": "BT09",
+  "name": "Blue Wave Soldier, Scope Sailor",
+  "name_jp": "蒼波兵 スコープ・セイラー",
+  "reading_jp": "蒼波兵 スコープ・セイラー",
+  "flavor": "",
+  "illustrator": "碧風羽",
+  "art": "../../art/printed/PR_0672_en.png",
+  "art_jp": "../../art/printed/PR_0672_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 1,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17411#0",
+      "_note": "Super mod row PR/0672#0 (their card 17411), imported as is; remapped triggers[0].filter_value = 450, triggers[0].filter2 = 0, triggers[0].filter2_value = 0, steps[0].selects[0].filter_value = 450, steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002",
+      "set": {
+        "triggers[0].filter_value": 450,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "steps[0].selects[0].filter_value": 450,
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002"
+      },
+      "text": "{AUTO}{{RC}}{GB:1}:[{SB:1} & Return this unit to your hand] When your vanguard with \"Blue Wave\" in its card name {STAND}, you may pay the cost. If you do, choose one of your units with \"Blue Wave\" in its card name, and it gets {POWER}4000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[{SB:1}，このユニットを手札に戻す]あなたの「蒼波」を含むヴァンガードが{STAND}した時、コストを払ってよい。払ったら、あなたの「蒼波」を含むユニットを１枚選び、そのターン中、{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Aquaroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0672",
+    "base_score": 208
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "code": "EB07/S03",
+  "id": 14703,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Battle Sister, Monaka",
+  "name_jp": "バトルシスター もなか",
+  "reading_jp": "バトルシスター もなか",
+  "flavor": "",
+  "illustrator": "おにねこ",
+  "art": "../../art/printed/EB07_S03_en.png",
+  "art_jp": "../../art/printed/EB07_S03_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 7,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "BigSlash_Light"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/007#1",
+      "steps": {
+        "1": "D-BT02/039#0:0",
+        "2": "D-BT05/009#0:1"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "steps[0].costs[1].filter_value": 14653,
+        "steps[1].effects[0].target_number": 5,
+        "steps[2].selects[0].number": "0x20001",
+        "steps[2].selects[0].chooser": 0
+      },
+      "text": "{ACT}{LB:4}(This ability is active if you have four or more damage):[{CB:1} & Choose a card named \"Battle Sister, Monaka\" from your hand, and discard it] Look at five cards from the top of your deck, search for two cards from among them, put them into your hand, and put the rest on the bottom of your deck in any order.",
+      "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:1}，あなたの手札から「バトルシスター もなか」を１枚選び、捨てる]あなたの山札の上から５枚見て、カードを２枚探し、手札に加え、残りのカードを山札の下に好きな順番で置く。",
+      "_note": "BT09/007#1 (ACT VC, CB1 + discard a card named \"Battle Sister, Monaka\" = filter 1 own id) + LB4 header; look at 5 (D-BT02/039#0 step 0), choose exactly two (select 0x20001 without the \"up to\" chooser 256, as D-BT04/071#0 / BT06/025#1) -> hand, rest to the bottom in any order. VC as the JP text (【起】【(V)】); the EN print omits the circle"
+    },
+    {
+      "from": "EB05/002#0",
+      "entries": {
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]"
+      },
+      "set": {
+        "keyword": 0,
+        "active_kind": 0,
+        "active_value": 0,
+        "steps[0].costs[0].cost": "0x20001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 169,
+        "steps[0].conditions_count": 0,
+        "steps[0].effects[0].amount": 5000
+      },
+      "_note": "EB05/002#0 with CB2 of Battle Sister, this unit +5000",
+      "_close": "exe-checked 2026-11-07 (notes/vgsim_exe_verify_20261107.md): a cost filter limits a Counter Blast too (cost_req_candidates 0x1402dcd80)",
+      "text": "{ACT}{{VC}}:[{CB:2}-card with \"Battle Sister\" in its card name] This unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{ACT}【{VC}】：[{CB:2}-カード名に「バトルシスター」を含むカード]そのターン中、このユニットの{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "EB07/003"
+}

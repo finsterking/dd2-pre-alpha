@@ -1,0 +1,74 @@
+{
+  "code": "G-BT09/045",
+  "id": 22865,
+  "base": "BT09/005",
+  "ability_table": "BT09",
+  "name": "Elastic Bipolar, Rathiel",
+  "name_jp": "伸縮する細尖刀 ラティエル",
+  "reading_jp": "伸縮する細尖刀 ラティエル",
+  "flavor": "",
+  "illustrator": "菊屋シロウ",
+  "art": "../../art/printed/G-BT09_045_en.png",
+  "art_jp": "../../art/printed/G-BT09_045_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 4,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 9,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14784#0",
+      "set": {
+        "triggers[0].event": 944,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].zone": "0x2e0000",
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0,
+        "steps[0].conditions[0].subject_value": 0,
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 914,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[0].kind": 5,
+        "steps[1].selects[0].filters": 0,
+        "steps[1].selects[0].filter": 0,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[1].selects[0].place": 3,
+        "steps[0].effects_count": 0
+      },
+      "_note": "Super row 14784#0 on test event 944 + filter 914 (put into the drop by your Rescue): VC/RC 1/turn GB1, may CB1 + SB1, call that card to an RC in this unit's column (place 3), it +2000 EOT",
+      "_close": "exact (test engine 944 / 914)",
+      "text": "{AUTO}{{VC}/{RC}}{1/TURN}{GB:1}:[{CB:1} & {SB:1}] When your card is put into the drop zone from your damage zone due to the effect of your rescue ability, you may pay the cost. If you do, call the card that was put into the drop zone to another {RC} in the same column as this unit, and that unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}/{RC}】{1/TURN}{GB:1}：[{CB:1}，{SB:1}]あなたの救援能力の効果で、あなたのカードがダメージゾーンからドロップゾーンに置かれた時、コストを払ってよい。払ったら、そのドロップゾーンに置かれたカードをこのユニットと同じ縦列の他の{RC}にコールし、そのターン中、そのユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT09_045EN",
+    "base_score": 209
+  }
+}

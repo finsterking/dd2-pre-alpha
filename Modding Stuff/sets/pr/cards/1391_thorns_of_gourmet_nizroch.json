@@ -1,0 +1,135 @@
+{
+  "code": "D-PR/1391",
+  "id": 13681,
+  "base": "D-BT12/067",
+  "name": "Thorns of Gourmet, Nizroch",
+  "name_jp": "美食の荊棘 ニズログ",
+  "reading_jp": "ビショクノケイキョク ニズログ",
+  "flavor": "",
+  "flavor_jp": "",
+  "illustrator": "羽山晃平",
+  "art": "art/D-PR_987EN.png",
+  "art_jp": "art/D-PR_1391_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Dark States",
+    "grade": 2,
+    "power": 10000,
+    "shield": 5000,
+    "rarity": 17,
+    "race": 42,
+    "race2": 0,
+    "skill": 2,
+    "persona": 0,
+    "attack": "DarkSpike"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-BT10/009#0",
+      "entries": {
+        "steps[1].conditions[0]": "DZ-SS11/023#2:steps[0].conditions[0]",
+        "steps[1].costs[0]": "DZ-BT07/010#1:steps[0].costs[0]",
+        "steps[1].costs[1]": "DZ-SS03/017#0:steps[0].costs[0]",
+        "steps[1].effects[0]": "D-BT10/009#0:steps[0].effects[0]",
+        "steps[2].conditions[0]": "DZ-SS11/023#2:steps[0].conditions[0]",
+        "steps[2].selects[0]": "DZ-BT02/066#0:steps[0].selects[0]",
+        "steps[2].effects[0]": "DZ-BT01/010#1:steps[0].effects[2]",
+        "steps[3].conditions[0]": "DZ-SS11/023#2:steps[0].conditions[0]",
+        "steps[3].conditions[1]": "D-BT05/029#1:steps[0].conditions[0]",
+        "steps[3].costs[0]": "DZ-BT07/010#1:steps[0].costs[0]",
+        "steps[3].costs[1]": "DZ-SS03/017#0:steps[0].costs[0]",
+        "steps[3].effects[0]": "D-BT10/009#0:steps[0].effects[0]",
+        "steps[4].conditions[0]": "DZ-SS11/023#2:steps[0].conditions[0]",
+        "steps[4].conditions[1]": "D-BT05/029#1:steps[0].conditions[0]",
+        "steps[4].costs[0]": "D-PR/1081#0:steps[0].costs[0]",
+        "steps[4].costs[1]": "DZ-SS03/017#0:steps[0].costs[0]",
+        "steps[4].effects[0]": "D-BT10/009#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].costs[0]",
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "steps": 5,
+        "steps[0].conditions[0].filter_value": 88,
+        "steps[1].conditions[0].kind": 6,
+        "steps[1].costs[1].filters": 0,
+        "steps[1].costs[1].filter": 0,
+        "steps[1].costs[1].filter_value": 0,
+        "steps[1].costs[1].grade_compare": 1,
+        "steps[1].effects[0].amount": 2,
+        "steps[2].effects[0].target": "0x210000",
+        "steps[2].effects[0].action": 502,
+        "steps[2].effects[0].amount": 0,
+        "steps[2].effects[0].duration": 0,
+        "steps[3].conditions[0].count_compare": "0x10000",
+        "steps[3].conditions[1].kind": 1124,
+        "steps[3].conditions[1].count": 0,
+        "steps[3].costs[1].filters": 0,
+        "steps[3].costs[1].filter": 0,
+        "steps[3].costs[1].filter_value": 0,
+        "steps[3].costs[1].grade_compare": 1,
+        "steps[3].effects[0].amount": 2,
+        "steps[4].conditions[0].count_compare": "0x10000",
+        "steps[4].conditions[1].kind": 1124,
+        "steps[4].conditions[1].count": 1,
+        "steps[4].costs[1].filters": 0,
+        "steps[4].costs[1].filter": 0,
+        "steps[4].costs[1].filter_value": 0,
+        "steps[4].costs[1].grade_compare": 1,
+        "steps[4].effects[0].amount": 2
+      },
+      "text": "{AUTO}:If your vanguard is grade 3 or greater, this cost can be paid with \"{EB:3} & discard a grade 3 or greater card from hand\". When this unit is placed on {RC}, if you have a vanguard with \"Evil Eye\" in its card name, {COST}[{SB:2} & discard a grade 3 or greater card from hand], and draw two cards.",
+      "text_jp": "{AUTO}：あなたのヴァンガードがグレード３以上なら、このコストは『{EB:3}，手札からグレード３以上を１枚捨てる』でも払える。このユニットが{RC}に登場した時、あなたのヴァンガードが「凶眼」を含むなら、{COST}[{SB:2}，手札からグレード３以上を１枚捨てる]ことで、２枚引く。"
+    },
+    {
+      "from": "D-BT08/073#0",
+      "entries": {
+        "steps[0].conditions[0]": "D-PR/1036#0:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "D-BT09/068#0:steps[0].conditions[0]",
+        "steps[1].conditions[0]": "D-PR/1036#0:steps[0].conditions[0]",
+        "steps[1].conditions[1]": "D-BT09/068#0:steps[0].conditions[0]",
+        "steps[1].effects[0]": "D-BT08/073#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "steps": 2,
+        "steps[0].conditions[0].filter_value": 88,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].count": 1,
+        "steps[0].effects[0].amount": 5000,
+        "steps[1].conditions[0].filter_value": 88,
+        "steps[1].conditions[0].count_compare": "0x10000",
+        "steps[1].conditions[1].count": 4,
+        "steps[1].effects[0].amount": 5000
+      },
+      "text": "{AUTO}{{RC}}:When this unit attacks, if you have a grade 3 or greater vanguard with \"Evil Eye\" in its card name, and your bind zone has one or more trigger units, this unit gets {POWER}5000 until end of that battle. If your bind zone has four or more trigger units, it gets {POWER}10000 instead of 5000.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがアタックした時、あなたのヴァンガードが「凶眼」を含むグレード３以上で、あなたのバインドゾーンにトリガーユニットが１枚以上なら、そのバトル中、このユニットの{POWER}5000。４枚以上なら、5000ではなく10000。"
+    }
+  ],
+  "choices": [
+    {
+      "ability": 0,
+      "step": 2,
+      "options": [
+        {
+          "en": "{COST}[{SB:2} & discard a grade 3 or greater card\nfrom hand], and draw two cards.",
+          "jp": "{COST}[{SB:2}，手札からグレード３以上を１枚捨てる]\nことで、２枚引く。"
+        },
+        {
+          "en": "{COST}[{EB:3} & discard a grade 3 or greater card\nfrom hand], and draw two cards.",
+          "jp": "{COST}[{EB:3}，手札からグレード３以上を１枚捨てる]\nことで、２枚引く。"
+        }
+      ],
+      "label_ids": [
+        1706,
+        1707
+      ]
+    }
+  ],
+  "_printing_of": "D-PR/1390",
+  "_about": "2025 promo printing of D-PR/1390 (generated by cards/d_pr2025/_data/make_printings.py; edit the first printing and rerun)"
+}

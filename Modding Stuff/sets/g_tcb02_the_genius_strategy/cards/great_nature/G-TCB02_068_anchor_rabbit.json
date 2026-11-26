@@ -1,0 +1,107 @@
+{
+  "code": "G-TCB02/068",
+  "id": 23368,
+  "base": "BT09/086",
+  "ability_table": "BT09",
+  "name": "Anchor Rabbit",
+  "name_jp": "アンカー・ラビット",
+  "reading_jp": "アンカー・ラビット",
+  "flavor": "",
+  "illustrator": "齋藤タヶオ",
+  "art": "../../art/printed/G-TCB02_068_en.png",
+  "art_jp": "../../art/printed/G-TCB02_068_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14269#0",
+      "_note": "Super mod row G-TCB02/068#0 (their card 14269), imported as is; remapped triggers[0].event = 946, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 26, triggers[0].filter_value = 20000, steps[0].effects[0].action = 88, steps[0].effects[0].amount = __STATE3__, steps[0].effects[0].duration = 1, steps[0].effects[0].target = 0x210000, steps[0].effects_count = 2, steps[0].effects[1].index = 1, steps[0].effects[1].action = 949, steps[0].effects[1].target = 0x210000, steps[0].effects[1].amount = 0",
+      "set": {
+        "triggers[0].event": 946,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 26,
+        "triggers[0].filter_value": 20000,
+        "steps[0].effects[0].action": 88,
+        "steps[0].effects[0].amount": 4,
+        "steps[0].effects[0].duration": 1,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].action": 949,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].amount": 0
+      },
+      "text": "{AUTO}{{RC}}:Success 20000(When your rear-guard's {i:11} becomes 20000 or greater, this unit becomes successful until end of turn)",
+      "text_jp": "{AUTO}【{RC}】：達成20000（あなたのリアガードのパワーが20000以上になった時、そのターン中、このユニットを達成状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:14269#1",
+      "_note": "Super mod row G-TCB02/068#1 (their card 14269), imported as is; remapped triggers[0].event = 947, triggers[0].grade = 0, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0",
+      "set": {
+        "triggers[0].event": 947,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "text": "{AUTO}{{RC}}{GB:1}:{CB:1} When this unit becomes successful, you may pay the cost. If you do, {STAND} this unit, and at the end of that turn, retire this unit.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[{CB:1}]このユニットが達成状態になった時、コストを払ってよい。払ったら、このユニットを{STAND}し、そのターンの終了時、このユニットを退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "super:14269#2",
+      "_note": "Super mod row G-TCB02/068#2 (their card 14269), imported as is",
+      "text": "{ACT}{{RC}}{GB:1}:{CB:1} This unit gets \"Boost ({i:38})\" until end of turn.",
+      "text_jp": "{ACT}【{RC}】{GB:1}：[{CB:1}]そのターン中、このユニットは『ブースト』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:14269#3",
+      "_note": "Super mod hidden row G-TCB02/068#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 203,
+        "kind": 0
+      },
+      "_note": "successful (Success, G-TCB02) marker row: keyword 203",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "gtcb02_068",
+    "base_score": 209
+  }
+}

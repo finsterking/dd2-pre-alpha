@@ -1,0 +1,106 @@
+{
+  "code": "G-CHB02/009",
+  "id": 24259,
+  "base": "BT09/013",
+  "ability_table": "BT09",
+  "name": "Teacher's Cane of Affection, Bigbelly",
+  "name_jp": "慈愛の教鞭 ビッグベリー",
+  "reading_jp": "慈愛の教鞭 ビッグベリー",
+  "flavor": "",
+  "illustrator": "DaisukeIzuka",
+  "art": "../../art/printed/G-CHB02_009_en.png",
+  "art_jp": "../../art/printed/G-CHB02_009_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 65,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15380#0",
+      "_note": "Super mod row G-CHB02/009#0 (their card 15380), imported as is; remapped triggers[0].event = 946, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 26, triggers[0].filter_value = 25000, steps[0].effects[0].action = 88, steps[0].effects[0].amount = __STATE3__, steps[0].effects[0].duration = 1, steps[0].effects[0].target = 0x210000, steps[0].effects_count = 2, steps[0].effects[1].index = 1, steps[0].effects[1].action = 949, steps[0].effects[1].target = 0x210000, steps[0].effects[1].amount = 0",
+      "set": {
+        "triggers[0].event": 946,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 26,
+        "triggers[0].filter_value": 25000,
+        "steps[0].effects[0].action": 88,
+        "steps[0].effects[0].amount": 3,
+        "steps[0].effects[0].duration": 1,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].action": 949,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].amount": 0
+      },
+      "text": "{AUTO}{{VC}}:Success 25000",
+      "text_jp": "{AUTO}【{VC}】：達成25000",
+      "_hand": true
+    },
+    {
+      "from": "super:15380#1",
+      "_note": "Super mod row G-CHB02/009#1 (their card 15380), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002, steps[1].conditions[0].kind = 7, steps[1].conditions[0].zone = 0x470002",
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002",
+        "steps[1].conditions[0].kind": 7,
+        "steps[1].conditions[0].zone": "0x470002"
+      },
+      "clear": [
+        "steps[1].effects[0]"
+      ],
+      "_close": "INEXACT: the granted / scheduled row is left out (its Super row was flagged)",
+      "text": "{CONT}{{VC}}{GB:2}:All of your successful units get {POWER}4000. If you have no rear-guards, all of the cards in your hand get \"{CONT}(Hand):While you are paying the cost for {i:30}, this card gets grade +1.\".",
+      "text_jp": "{CONT}【{VC}】{GB:2}：あなたの達成状態のユニットすべての{POWER}4000。あなたのリアガードがいないなら、あなたの手札すべてに『{CONT}【手札】：あなたが{i:30}のコストを払う際、このカードのグレード＋１。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:15380#2",
+      "_note": "Super mod row G-CHB02/009#2 (their card 15380), imported as is; remapped steps[0].selects[0].filter = 8, steps[0].selects[0].filter_value = 66",
+      "set": {
+        "steps[0].selects[0].filter": 8,
+        "steps[0].selects[0].filter_value": 66
+      },
+      "text": "{AUTO}{{VC}}:[{CB:1}] When your G unit {i:30} during your turn, you may pay the cost. If you do, choose up to one card with the success ability from your hand, and call it to {RC}. Choose one of your rear-guards, and you may have it get {POWER}4000 until end of turn. If you do, at the end of that turn, draw a card, and retire that unit.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]あなたのターン中、あなたのＧユニットが{i:30}した時、コストを払ってよい。払ったら、あなたの手札から達成能力を持つカードを１枚まで選び、{RC}にコールする。あなたのリアガードを１枚選び、そのターン中、{POWER}4000してよい。{POWER}4000したら、そのターンの終了時、１枚引き、そのユニットを退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_note": "row 3: grade +1 while paying for Stride (text row)",
+      "_close": "INEXACT: no row for 'grade +1 while paying the Stride cost' (gc1.c has +2 / +3 statuses 592 / 593, retail 206 = counts as grade N)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GCHB02_009EN",
+    "base_score": 189
+  }
+}

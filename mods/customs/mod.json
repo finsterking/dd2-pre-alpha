@@ -1,0 +1,51 @@
+﻿{
+    "schema":  "dd2-set-mod/v1",
+    "id":  "customs",
+    "name":  "Custom Cards (TD08, TD09, D-IB01)",
+    "version":  "1.1.1",
+    "enabled":  true,
+    "priority":  30,
+    "overlay_mode":  "additive",
+    "target_exe_sha256":  "e5a4d4bbecd8d403235b90e549beacaa0b1319f716b7398211070985bcf226e1",
+    "content_counts":  {
+                           "cards":  44,
+                           "abilities":  51,
+                           "packs":  0
+                       },
+    "asset_root":  "assets",
+    "requires":  [
+                     "shared"
+                 ],
+    "set_id":  "CUSTOM",
+    "card_id_range":  [
+                          10301,
+                          11010
+                      ],
+    "fragments":  {
+                      "cards":  "data/cards.json",
+                      "abilities":  "data/abilities.json"
+                  },
+    "precompiled_card_rows":  {
+                                  "file":  "compiled/card_rows.bin",
+                                  "row_size":  172,
+                                  "sha256":  "8c5ee6165cb760664c4ab5a4fd2004e33355e96ea35e26d2e103889a9c240896"
+                              },
+    "precompiled_ability_rows":  {
+                                     "file":  "compiled/ability_rows.bin",
+                                     "row_size":  7144,
+                                     "sha256":  "c449698af18bf3070a9eb56e80088e0ffed6cced7e4f913c6a35ab55ab5cba87"
+                                 },
+    "tokens":  [
+                   {
+                       "card_id":  11010,
+                       "row":  3,
+                       "count":  16,
+                       "position":  21,
+                       "kind":  4,
+                       "note":  "D-IB01/T01 Bomb marker (Brandt Gate row)"
+                   }
+               ],
+    "notes":  [
+                  "1.1.1 (2026-11-07): attack animations of 40 cards as donor DZ-LBT02.0.0 (card row +0x58)"
+              ]
+}

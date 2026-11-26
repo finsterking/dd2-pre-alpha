@@ -1,0 +1,68 @@
+{
+  "code": "G-BT04/009",
+  "id": 31749,
+  "base": "EB03/004",
+  "ability_table": "BT09",
+  "name": "Intimidating Mutant, Darkface",
+  "name_jp": "威圧怪人 ダークフェイス",
+  "reading_jp": "威圧怪人 ダークフェイス",
+  "flavor": "",
+  "illustrator": "touge369",
+  "art": "../../art/printed/G-BT04_009_en.png",
+  "art_jp": "../../art/printed/G-BT04_009_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 23,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 3,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:5989#0",
+      "set": {
+        "triggers[0].event": 74
+      },
+      "_note": "Super row 5989#0: VC GB2 [SB2], your opponent's unit placed on RC (event 74): rest that unit",
+      "text": "{AUTO}{{VC}}{GB:2}(This ability is active if you have two or more face up G units in total on your {VC} or G zone):[{SB:2}] When your opponent's unit is placed on {RC}, you may pay the cost. If you do, {REST} that unit.",
+      "text_jp": "{AUTO}【{VC}】{GB:2}（あなたの {VC}かＧゾーンに表のＧユニットが２枚以上で有効）：[{SB:2}]相手のユニットが{RC}に登場した時、コストを払ってよい。払ったら、そのユニットを{REST}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:5989#1",
+      "_note": "Super mod row G-BT04/009#1 (their card 5989), imported as is",
+      "text": "{AUTO}{{VC}}:[{CB:1}] During your turn, when your G unit {i:30}, you may pay the cost. If you do, choose two of your opponent's rear-guards, {REST} them, until end of your opponent's next turn, they get \"{AUTO}{{RC}}At the end of your turn, if this unit is at {REST}, your opponent may draw a card.\", and those units cannot {STAND} during your opponent's next stand phase.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]あなたのターン中、あなたのＧユニットが{i:30}した時、コストを払ってよい。払ったら、相手のリアガードを２枚選び、{REST}し、次の相手のターンの終了時まで、『{AUTO}【{RC}】：あなたのターンの終了時、このユニットが{REST}しているなら、相手は１枚引いてよい。』を与え、そのユニットは、次の相手のスタンドフェイズ中、{STAND}できない。",
+      "_hand": true
+    },
+    {
+      "from": "super:5989#2",
+      "_note": "Super mod hidden row G-BT04/009#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Insect"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GBT04_009EN",
+    "base_score": 203
+  }
+}

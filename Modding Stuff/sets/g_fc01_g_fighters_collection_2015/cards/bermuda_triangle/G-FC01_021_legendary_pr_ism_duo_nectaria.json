@@ -1,0 +1,95 @@
+{
+  "code": "G-FC01/021",
+  "id": 31491,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Legendary PR♥ISM-Duo, Nectaria",
+  "name_jp": "伝説のPR♥ISM-Duo ネクタリア",
+  "reading_jp": "伝説のPR♥ISM-Duo ネクタリア",
+  "flavor": "",
+  "illustrator": "田所哲平",
+  "art": "../../art/printed/G-FC01_021_en.png",
+  "art_jp": "../../art/printed/G-FC01_021_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを {VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:5391#1",
+      "steps": {
+        "0": "super:5391#1:1",
+        "1": "super:5391#1:0",
+        "2": "super:5391#1:2"
+      },
+      "set": {
+        "steps[1].conditions[0].filter_value": 407,
+        "steps[1].conditions[0].kind": 6,
+        "steps[1].conditions[0].zone": "0x360006",
+        "steps[2].conditions[0].kind": 5,
+        "steps[2].conditions[0].zone": "0x360006",
+        "steps": 3,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].zone": "0x360006",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 2,
+        "steps[0].conditions[0].filter_value": 407,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].selects_count": 2,
+        "steps[0].selects[0].zone": "0x30001",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].selects[1].zone": "0x5001f",
+        "steps[0].selects[1].number": "0x10001",
+        "steps[0].selects[1].chooser": 256,
+        "steps[0].effects_count": 3,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 28,
+        "steps[0].effects[1].target": "0x1c0000",
+        "steps[0].effects[1].action": 11,
+        "steps[0].effects[2].target": 1,
+        "steps[0].effects[2].action": 12,
+        "steps[1].conditions_count": 1,
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].filter": 2,
+        "steps[1].conditions[0].count_compare": 0
+      },
+      "_note": "Super row 5391#1 re-shaped: step 0 (Duo heart) = return + same-name search in ONE step (select 0 / select 1, D-LBT01/045), step 1 (no Duo heart, kind 6) = return only, step 2 = PR<3ISM heart: a hand card called +5000",
+      "_close": "INEXACT (order): text = return, PR<3ISM hand call, Duo search; here the search runs with the return (it must share their step: the purge) and the PR<3ISM call comes after, so it may call the searched card (gfix-checker-4 2026-11-22)",
+      "text": "{AUTO}{{VC}}:When this unit's attack hits a vanguard, choose one of your rear-guards, and return it to hand. If you have a heart card with \"PR♥ISM\" in its card name, choose a card from your hand, call it to {RC}, and that unit gets {POWER}5000 until end of turn. If you have a heart card with \"Duo\" in its card name, search your deck for a card with the same card name as the card returned with this effect, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}【{VC}】：このユニットのアタックがヴァンガードにヒットした時、あなたのリアガードを１枚選び、手札に戻す。あなたのカード名に「PR♥ISM」を含むハーツカードがあるなら、あなたの手札から１枚選び、 {RC}にコールし、そのターン中、そのユニットの{POWER}5000。あなたのカード名に「Duo」を含むハーツカードがあるなら、あなたの山札からこの効果で戻したカードと同名のカードを1枚探し、相手に見せ、手札に加え、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "gfc01_021",
+    "base_score": 183
+  }
+}

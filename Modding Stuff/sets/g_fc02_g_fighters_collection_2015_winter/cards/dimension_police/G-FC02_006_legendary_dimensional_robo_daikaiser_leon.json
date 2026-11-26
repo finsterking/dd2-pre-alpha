@@ -1,0 +1,85 @@
+{
+  "code": "G-FC02/006",
+  "id": 22156,
+  "base": "BT08/001",
+  "ability_table": "BT09",
+  "name": "Legendary Dimensional Robo, Daikaiser Leon",
+  "name_jp": "伝説の次元ロボ ダイカイザー・レオン",
+  "reading_jp": "伝説の次元ロボ ダイカイザー・レオン",
+  "flavor": "",
+  "illustrator": "大張正己(STUDIO G-1NEO)",
+  "art": "../../art/printed/G-FC02_006_en.png",
+  "art_jp": "../../art/printed/G-FC02_006_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:25930#1",
+      "_note": "Super row 25930#1 with its grant of hidden row #2",
+      "_close": "exact",
+      "set": {
+        "steps[0].conditions[0].filter_value": 456,
+        "steps[0].costs[1].filter_value": 22156,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x360006"
+      },
+      "text": "{ACT}{{VC}}{1/TURN}{GB:2}:[{CB:1} & Choose a face down card named \"Legendary Dimensional Robo, Daikaiser Leon\" from your G zone, and turn it face up] If you have a heart card with \"Kaiser\" in its card name, until end of turn, this unit gets \"{AUTO}{{VC}}:When your drive check reveals a grade 3 card, choose up to one of your opponent's guardians, retire it, and that unit's effects with \"cannot be hit\" are nullified.\".",
+      "text_jp": "{ACT}【{VC}】{1/TURN}{GB:2}：[{CB:1}，Ｇゾーンから裏の「伝説の次元ロボ ダイカイザー・レオン」を１枚選び、表にする]あなたの「カイザー」を含むハーツカードがあるなら、そのターン中、このユニットは『{AUTO}【{VC}】：あなたのドライブチェックでグレード３のカードが出た時、相手のガーディアンを１枚まで選び、退却させ、そのユニットの『ヒットされない』を含む効果をすべて無効にする。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:25930#2",
+      "set": {
+        "steps[0].effects_count": 2,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 440,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].action": 15,
+        "steps[0].effects[1].amount": 0
+      },
+      "clear": [
+        "steps[0].effects[2]"
+      ],
+      "_note": "Super row 25930#2: their 465 / 464 -> 440 (cannot-be-hit nullified) + retire",
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "gfc02_006",
+    "base_score": 208
+  }
+}

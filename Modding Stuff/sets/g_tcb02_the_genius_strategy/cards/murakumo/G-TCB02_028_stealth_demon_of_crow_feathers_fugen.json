@@ -1,0 +1,100 @@
+{
+  "code": "G-TCB02/028",
+  "id": 23328,
+  "base": "BT05/034",
+  "ability_table": "BT09",
+  "name": "Stealth Demon of Crow Feathers, Fugen",
+  "name_jp": "烏羽の忍鬼 フゲン",
+  "reading_jp": "烏羽の忍鬼 フゲン",
+  "flavor": "",
+  "illustrator": "萩谷薫",
+  "art": "../../art/printed/G-TCB02_028_en.png",
+  "art_jp": "../../art/printed/G-TCB02_028_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 42,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31405#0",
+      "_note": "Super mod row G-TCB02/028#0 (their card 31405), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:31405#1",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 1077,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "triggers[0].event": 121,
+        "triggers[0].scope": 0,
+        "steps[0].conditions[2].kind": 0,
+        "steps[0].conditions[2].zone": 0,
+        "steps[0].conditions[2].filters": 0,
+        "steps[0].conditions[2].filter": 0,
+        "steps[0].conditions[2].filter_value": 0,
+        "steps[0].conditions[2].count": 0,
+        "steps[0].conditions[2].count_compare": 0
+      },
+      "_note": "Super row 31405#1 on event 121 (end of the battle this unit boosted a vanguard), their attacked-vanguard check dropped",
+      "_close": "exact",
+      "text": "Shadowstitch-{AUTO}{{RC}}{GB:1}:At the end of the battle that your unit attacked a vanguard, if this unit is boosting ({i:38}), and if that attack did not hit, choose an open {RC} in your back row, and you may move this unit to that {RC}. If you moved this unit, {STAND} this unit.",
+      "text_jp": "影縫-{AUTO}【{RC}】{GB:1}：あなたのユニットがヴァンガードにアタックしたバトルの終了時、このユニットがブーストしていて、そのアタックがヒットしていなかったら、あなたの後列の、ユニットのいない{RC}を１つ選び、このユニットを移動してよい。移動したら、このユニットを{STAND}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:31405#2",
+      "_note": "Super mod row G-TCB02/028#2 (their card 31405), imported as is; remapped steps[1].conditions[0].filter = 8, steps[1].conditions[0].filter_value = 68",
+      "set": {
+        "steps[1].conditions[0].filter": 8,
+        "steps[1].conditions[0].filter_value": 68
+      },
+      "text": "{ACT}{{RC}}:[{REST} this unit] Choose a normal unit from your drop zone, and put it on the bottom of your deck. If that card has the shadowstitch ability, choose one of your units, and it gets {POWER}3000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】：[このユニットを{REST}する]ドロップゾーンからノーマルユニットを１枚選び、山札の下に置く。そのカードが影縫能力を持つなら、あなたのユニットを１枚選び、そのターン中、{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 68
+      },
+      "_close": "exact",
+      "_note": "Shadowstitch marker row: keyword 68 (the Shadowstitch row itself carries GB)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "gtcb02_028",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "code": "BT11/088",
+  "id": 13288,
+  "base": "BT06/090",
+  "ability_table": "BT09",
+  "name": "Dragon Dancer, Julia",
+  "name_jp": "ドラゴンダンサー ジューリア",
+  "reading_jp": "ドラゴンダンサー ジューリア",
+  "flavor": "",
+  "illustrator": "ふしみ彩香",
+  "art": "../../art/printed/BT11_088_en.png",
+  "art_jp": "../../art/printed/BT11_088_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 2,
+    "power": 7000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Kick"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/071#0",
+      "set": {
+        "steps[1].conditions[0].filter_value": 12,
+        "steps[2].conditions[0].filter_value": 12,
+        "steps[2].conditions[1].filter_value": 12,
+        "steps[3].conditions[0].filter_value": 12,
+        "steps[3].conditions[1].filter_value": 12
+      },
+      "text": "{AUTO}:When this unit is placed on {VC} or {RC}, reveal the top card of your deck. If the revealed card is a grade 1 or 2 <<Narukami>>, call it to {RC}, and if it is not, shuffle your deck.",
+      "text_jp": "{AUTO}：このユニットが{VC}か{RC}に登場した時、あなたの山札の上を公開する。そのカードがグレード１かグレード２の、《なるかみ》なら、そのカードを{RC}にコールし、違うなら、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT11_088EN",
+    "base_score": 203
+  }
+}

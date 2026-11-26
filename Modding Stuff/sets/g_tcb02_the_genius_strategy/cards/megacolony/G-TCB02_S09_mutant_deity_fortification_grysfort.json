@@ -1,0 +1,94 @@
+{
+  "code": "G-TCB02/S09",
+  "id": 23409,
+  "base": "EB03/004",
+  "ability_table": "BT09",
+  "name": "Mutant Deity Fortification, Grysfort",
+  "name_jp": "怪神要塞 グライスフォート",
+  "reading_jp": "怪神要塞 グライスフォート",
+  "flavor": "",
+  "illustrator": "安達洋介",
+  "art": "../../art/printed/G-TCB02_S09_en.png",
+  "art_jp": "../../art/printed/G-TCB02_S09_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 23,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 3,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31392#0",
+      "_note": "Super mod row G-TCB02/014#0 (their card 31392), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "{i:60}(Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "{i:60}（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンの表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:31392#1",
+      "set": {
+        "steps[0].conditions[1].kind": 254,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].effects[1].target_filter": 0,
+        "steps[0].effects[1].target_filter_value": 0,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].target_filters": 0,
+        "steps[0].effects[1].action": 918,
+        "steps[0].effects[1].amount": 514,
+        "steps[0].effects[1].amount2": 5000,
+        "steps[0].effects[1].duration": 2,
+        "steps[0].effects[1].cond_zone": "0x1000e",
+        "steps[0].effects[1].cond_filters": 1,
+        "steps[0].effects[1].cond_filter": 912,
+        "steps[0].effects[1].cond_filter_value": 1,
+        "steps[0].effects[1].cond_kind": 0
+      },
+      "_note": "Super row 31392#1 (GC in a battle your VG is attacked by the opponent's VG (254), CB1: rest the opponent's back row; shield +5000 per two of their {REST} units: 918 per 2 + filter 912 1)",
+      "_close": "ok (inferred: their zone 0x10010 = the opponent's back row units; 918, filter 912, G test engine)",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {GC} during the battle that your vanguard was attacked by your opponent's vanguard, you may pay the cost. If you do, {REST} all of the units in your opponent's back row, and this unit gets {SHIELD}5000 for every two of your opponent's units in {REST} until end of that battle.",
+      "text_jp": "{AUTO}：[{CB:1}]あなたのヴァンガードが相手のヴァンガードにアタックされたバトル中、このユニットが{GC}に登場した時、コストを払ってよい。払ったら、相手の後列のユニットすべてを{REST}し、そのバトル中、相手の{REST}しているユニット２枚につき、このユニットの{SHIELD}5000。",
+      "_hand": true
+    },
+    {
+      "from": "super:31392#2",
+      "_note": "Super mod hidden row G-TCB02/014#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-TCB02/014"
+}

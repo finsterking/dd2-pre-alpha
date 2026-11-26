@@ -1,0 +1,75 @@
+{
+  "code": "G-FC03/035",
+  "id": 22576,
+  "base": "BT09/008",
+  "ability_table": "BT09",
+  "name": "Lightning King Spirit Emperor, Vritra",
+  "name_jp": "雷王霊帝 ヴリトラ",
+  "reading_jp": "雷王霊帝 ヴリトラ",
+  "flavor": "",
+  "illustrator": "えびら",
+  "art": "../../art/printed/G-FC03_035_en.png",
+  "art_jp": "../../art/printed/G-FC03_035_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 52,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31130#0",
+      "_note": "Super mod row G-FC03/035#0 (their card 31130), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "{i:60}(Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "{i:60}（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンの表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:31130#1",
+      "_note": "Super mod row G-FC03/035#1 (their card 31130), imported as is",
+      "text": "{CONT}{{GC}}Thunderstrike 1 (This ability is active when your opponent's bind zone has one or more cards):This unit gets {SHIELD}5000.",
+      "text_jp": "{CONT}【{GC}】雷激１（相手のバインドゾーンが１枚以上で有効）：このユニットの{SHIELD}5000。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "RR",
+    "img": "gfc03_035",
+    "base_score": 189
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "code": "G-RC01/S06",
+  "id": 24076,
+  "base": "BT09/043",
+  "ability_table": "BT09",
+  "name": "Eradicator, Gauntlet Buster Dragon",
+  "name_jp": "抹消者 ガントレッドバスター・ドラゴン",
+  "reading_jp": "イレイザー ガントレッドバスター・ドラゴン",
+  "flavor": "",
+  "illustrator": "NINNIN",
+  "art": "../../art/printed/G-RC01_S06_en.png",
+  "art_jp": "../../art/printed/G-RC01_S06_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 31,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/005#0",
+      "_pattern": "lb4_vc_opp_rg_retired_by_your_ability",
+      "entries": {
+        "steps[0].effects[1]": "BT01/005#0:steps[0].effects[1]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "triggers[0].event": 328,
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4
+      },
+      "_note": "Blazing Flare Dragon BT02/005#0 (+3000 until end of turn) on VC with trigger event 328 = 'your opponent's rear-guard is retired by your card's ability' (DZ-BT02/086#1, Infernal Bombardment's granted VC AUTO; no turn limit, unlike 437 'during your turn' or 215 'during your main phase') + crit +1 until end of turn (BT01/005#0); LB4 header",
+      "_source": "BT10/007 #0 (author:bt10)",
+      "text": "{AUTO}{{VC}}{LB:4}:When your opponent's rear-guard is put into the drop zone due to an effect from one of your cards, this unit gets {POWER}3000/{CRIT}1 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：あなたのカードの効果で、相手のリアガードがドロップゾーンに置かれた時、そのターン中、このユニットの{POWER}3000/{CRIT}１。",
+      "_hand": true
+    },
+    {
+      "from": "BT03/002#1",
+      "_pattern": "act_vc_filtered_cb2_opp_retires",
+      "clear": [
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "steps[0].costs[0].cost": "0x20001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 194
+      },
+      "_note": "Amon BT03/002#1 (select zone 0x30018 chooser 1 = your opponent chooses one of their rear-guards, retire it) with the cost changed to CB2 with filter 2 = 194 (filtered CB: no real card uses one, test in game)",
+      "_source": "BT10/007 #1 (author:bt10)",
+      "text": "{ACT}{{VC}}:[{CB:2}-card with \"Eradicator\" in its card name] Your opponent chooses one of his or her rear-guards, and retires it.",
+      "text_jp": "{ACT}【{VC}】：[{CB:2}-カード名に「抹消者」を含むカード]相手は自分のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/006#2",
+      "_pattern": "lord",
+      "_source": "BT10/007 #2 (author:bt10)",
+      "text": "{CONT}{{VC}/{RC}}:Lord",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_source": "author:bt10 BT10/007",
+  "_printing_of": "G-RC01/006"
+}

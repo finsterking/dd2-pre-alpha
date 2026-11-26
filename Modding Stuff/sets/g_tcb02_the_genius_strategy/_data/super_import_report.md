@@ -1,0 +1,44 @@
+# G-TCB02 from the Super mod's rows
+
+imported: 110, hidden imported: 30, flagged: 19, hidden flagged: 11, not in pool: 4, kind count differs: 3
+
+- G-TCB02/001 #1 Ambush Demon Stealth Dragon, Shibarakku Buster: 31376#1: numbers our cards never use: action 922
+- G-TCB02/002 #1 Lawless Mutant Deity, Obtirandus: 31378#1: numbers our cards never use: action 935
+- G-TCB02/004 hidden row 2 (ours would be 2): numbers our cards never use: action 909
+- G-TCB02/005 #0 Covert Demonic Dragon, Aragoto Spark: 31383#0: numbers our cards never use: action 915
+- G-TCB02/005 #1 Covert Demonic Dragon, Aragoto Spark: 31383#1: event 499 with filter 9 0x780002fc: no mapping (EV499; sub-event 1); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-TCB02/006 #1 Merciless Mutant Deity, Darkface: 31384#1: action 905 amount 1 / 1: no mapping
+- G-TCB02/006 hidden row 2 (ours would be 2): numbers our cards never use: action 934
+- G-TCB02/008 hidden row 2 (ours would be 2): action 905 amount 1 / 1: no mapping
+- G-TCB02/009 hidden row 3 (ours would be 3): numbers our cards never use: action 934
+- G-TCB02/010 #1 Ambush Demon Stealth Rogue, Shishiyuzuki: 31388#1: action 905 amount 1 / -4: no mapping
+- G-TCB02/013 Stealth Rogue of the Fiendish Blade, Masamura: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-TCB02/013: old-text trigger, their first AUTO 31391#0 imported
+- G-TCB02/014 #1 Mutant Deity Fortification, Grysfort: 31392#1: numbers our cards never use: action 909
+- G-TCB02/015: not in the Super pool
+- G-TCB02/017 Scissor-shot Mutant, Bombscissor: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-TCB02/017: old-text trigger, their first AUTO 31394#0 imported
+- G-TCB02/018 #1 Head of the Bastion, Ardillo: 31395#1: cond 813 zone 0x1: not Dark Device, no mapping
+- G-TCB02/019 #1 Hammsuke's Rival, Fountain Pen Hammkichi: 31396#1: numbers our cards never use: action 909
+- G-TCB02/021 Application Researcher, Ponbelly: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-TCB02/021: old-text trigger, their first AUTO 31398#0 imported
+- G-TCB02/025 #1 Stealth Dragon, Yashabayashi: 31402#1: numbers our cards never use: action 924
+- G-TCB02/028 #1 Stealth Demon of Crow Feathers, Fugen: 31405#1: filter 9 0x2000002 in steps[0].conditions[2]: by hand
+- G-TCB02/035 hidden row 3 (ours would be 3): numbers our cards never use: action 934
+- G-TCB02/040: not in the Super pool
+- G-TCB02/046 hidden row 1 (ours would be 1): numbers our cards never use: action 914
+- G-TCB02/047 hidden row 1 (ours would be 1): numbers our cards never use: action 924
+- G-TCB02/049 #0 Stealth Dragon, Mangy Shooter: 31425#0: filter 9 0x2000002 in steps[0].conditions[1]: by hand
+- G-TCB02/052: not in the Super pool
+- G-TCB02/053 #0 Stealth Beast, Drench Serpent: 31428#0: filter 9 0x2000002 in steps[0].conditions[2]: by hand
+- G-TCB02/074: not in the Super pool
+- G-TCB02/S01 hidden row 2 (ours would be 2): numbers our cards never use: action 909
+- G-TCB02/S02 #0 Covert Demonic Dragon, Aragoto Spark: 14277#0: numbers our cards never use: action 915
+- G-TCB02/S02 #1 Covert Demonic Dragon, Aragoto Spark: 14277#1: event 499 with filter 9 0x780002fc: no mapping (EV499; sub-event 1); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-TCB02/S03 #1 Merciless Mutant Deity, Darkface: 14278#1: action 905 amount 1 / 1: no mapping
+- G-TCB02/S03 hidden row 2 (ours would be 2): numbers our cards never use: action 934
+- G-TCB02/S05 hidden row 2 (ours would be 2): action 905 amount 1 / 1: no mapping
+- G-TCB02/S06 hidden row 3 (ours would be 3): numbers our cards never use: action 934
+- G-TCB02/S07 #1 Ambush Demon Stealth Rogue, Shishiyuzuki: 14282#1: action 905 amount 1 / -4: no mapping
+- G-TCB02/S09 #1 Mutant Deity Fortification, Grysfort: 14284#1: numbers our cards never use: action 909
+- G-TCB02/S11 #1 Head of the Bastion, Ardillo: 14286#1: cond 813 zone 0x1: not Dark Device, no mapping

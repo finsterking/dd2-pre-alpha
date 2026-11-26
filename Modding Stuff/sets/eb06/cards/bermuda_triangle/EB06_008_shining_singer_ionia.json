@@ -1,0 +1,63 @@
+{
+  "code": "EB06/008",
+  "id": 17468,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Shining Singer, Ionia",
+  "name_jp": "シャイニングシンガー イオニア",
+  "reading_jp": "シャイニングシンガー イオニア",
+  "flavor": "",
+  "illustrator": "伊倉ナギサ(ビジュアルアーツ)",
+  "art": "../../art/printed/EB06_008_en.png",
+  "art_jp": "../../art/printed/EB06_008_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/001#0",
+      "_note": "BT06/001#0: same text",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):When this unit attacks a vanguard, this unit gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "BT08/040#2",
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "triggers[0].event": 12,
+        "steps[0].conditions[0].filter_value": 21
+      },
+      "_note": "BT08/040#2 (attacks, <<clan>> vanguard -> +2000 EOB) on RC only, event 12 (attacks a vanguard)",
+      "text": "{AUTO}{{RC}}:When this unit attacks a vanguard, if you have a <<Bermuda Triangle>> vanguard, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがヴァンガードにアタックした時、あなたの《バミューダ△》のヴァンガードがいるなら、そのバトル中、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "EB06_008EN",
+    "base_score": 203
+  }
+}

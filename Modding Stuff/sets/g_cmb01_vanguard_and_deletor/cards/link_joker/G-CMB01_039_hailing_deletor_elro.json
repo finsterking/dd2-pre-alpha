@@ -1,0 +1,64 @@
+{
+  "code": "G-CMB01/039",
+  "id": 31939,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Hailing Deletor, Elro",
+  "name_jp": "呼応する根絶者 エルロ",
+  "reading_jp": "呼応する根絶者 エルロ",
+  "flavor": "",
+  "illustrator": "DESIGN: 伊藤彰 ILLUST: Kotakan",
+  "art": "../../art/printed/G-CMB01_039_en.png",
+  "art_jp": "../../art/printed/G-CMB01_039_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 6,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:7240#0",
+      "_note": "Super mod row G-CMB01/039#0 (their card 7240), imported as is",
+      "text": "{AUTO}{{RC}}{1/TURN}:When your opponent's unit is placed on {RC} due to an effect from a card, {CC:1}, your opponent chooses a card from his or her drop zone, and binds it face down (vanish delete).",
+      "text_jp": "{AUTO}【{RC}】{1/TURN}：カードの効果で、相手のユニットが{RC}に登場した時、{CC:1}し、相手は自分のドロップゾーンから１枚選び、裏でバインド（バニッシュデリート）する。",
+      "_hand": true
+    },
+    {
+      "from": "super:7240#1",
+      "_note": "Super mod row G-CMB01/039#1 (their card 7240), imported as is; remapped steps[0].conditions[0].filter = 907, steps[0].conditions[0].filter_value = 40, steps[0].conditions[1].filter_value = 31922, steps[0].conditions[1].filter2 = 907, steps[0].conditions[1].filter2_value = 80",
+      "set": {
+        "steps[0].conditions[0].filter": 907,
+        "steps[0].conditions[0].filter_value": 40,
+        "steps[0].conditions[1].filter_value": 31922,
+        "steps[0].conditions[1].filter2": 907,
+        "steps[0].conditions[1].filter2_value": 80
+      },
+      "text": "{AUTO}{{RC}} in the left column:When this unit attacks a vanguard, if you have a unit named \"Hailing Deletor, Alba\" in your right column {RC}, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【左列の{RC}】：このユニットがヴァンガードにアタックした時、あなたの右列の{RC}に「呼応する根絶者 アルバ」がいるなら、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Alien"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCMB01_039EN",
+    "base_score": 139
+  }
+}

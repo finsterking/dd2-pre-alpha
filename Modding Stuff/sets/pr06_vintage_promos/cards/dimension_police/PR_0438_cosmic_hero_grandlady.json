@@ -1,0 +1,54 @@
+{
+  "code": "PR/0438",
+  "id": 27384,
+  "base": "BT08/047",
+  "ability_table": "BT09",
+  "name": "Cosmic Hero, Grandlady",
+  "name_jp": "宇宙勇機 グランレディ",
+  "reading_jp": "宇宙勇機 グランレディ",
+  "flavor": "",
+  "illustrator": "ひがし",
+  "art": "../../art/printed/PR_0438_en.png",
+  "art_jp": "../../art/printed/PR_0438_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15295#0",
+      "_note": "Super mod row PR/0438#0 (their card 15295), imported as is; remapped steps[1].conditions[0].filter = 8, steps[1].conditions[0].filter_value = 58",
+      "set": {
+        "steps[1].conditions[0].filter": 8,
+        "steps[1].conditions[0].filter_value": 58
+      },
+      "text": "{ACT}{{RC}}:[{REST} this unit] Choose one of your vanguards, and it gets {POWER}4000 until end of turn. If you have a vanguard with the burst ability, choose one of your other rear-guards, and it gets {POWER}4000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】：[このユニットを{REST}する]あなたのヴァンガードを１枚選び、そのターン中、{POWER}4000。あなたの超爆能力を持つヴァンガードがいるなら、他のあなたのリアガードを１枚選び、そのターン中、{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0438",
+    "base_score": 208
+  }
+}

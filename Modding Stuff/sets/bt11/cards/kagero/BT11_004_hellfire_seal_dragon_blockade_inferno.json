@@ -1,0 +1,80 @@
+{
+  "code": "BT11/004",
+  "id": 13204,
+  "base": "BT01/004",
+  "ability_table": "BT09",
+  "name": "Hellfire Seal Dragon, Blockade Inferno",
+  "name_jp": "炎獄封竜 ブロケード・インフェルノ",
+  "reading_jp": "炎獄封竜 ブロケード・インフェルノ",
+  "flavor": "",
+  "illustrator": "竹浪秀行",
+  "art": "../../art/printed/BT11_004_en.png",
+  "art_jp": "../../art/printed/BT11_004_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 60,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "WildFire"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/007#0",
+      "entries": {
+        "steps[0].effects[1]": "PR/0091#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 215,
+        "steps[0].effects[1].target_number": 2
+      },
+      "text": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:2}-card with \"Seal Dragon\" in its card name] Retire all of your opponent's grade 2 rear-guards, and this unit gets {POWER}10000 until end of turn.",
+      "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:2}-カード名に「封竜」を含むカード]相手のグレード２のリアガードをすべて退却させ、そのターン中、このユニットの{POWER}10000。",
+      "_hand": true
+    },
+    {
+      "from": "BT04/001#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 13210,
+        "steps[0].effects[0].amount": 2000
+      },
+      "text": "{CONT}{{VC}}:If you have a card named \"Seal Dragon, Blockade\" in your soul, this unit gets {POWER}2000.",
+      "text_jp": "{CONT}【{VC}】：あなたのソウルに「封竜 ブロケード」があるなら、このユニットの{POWER}2000。",
+      "_todo": true,
+      "_auto": "same shape as BT04/001#0: \"Blaster Dark\"->\"Seal Dragon, Blockade\" at steps[0].conditions[0].filter_value; 1000->2000 at steps[0].effects[0].amount"
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Flame Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "BT11_004EN",
+    "base_score": 203
+  }
+}

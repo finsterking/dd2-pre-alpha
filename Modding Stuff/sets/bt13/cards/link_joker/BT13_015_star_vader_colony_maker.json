@@ -1,0 +1,64 @@
+{
+  "code": "BT13/015",
+  "id": 14845,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Star-vader, Colony Maker",
+  "name_jp": "星輝兵 コロニーメイカー",
+  "reading_jp": "星輝兵 コロニーメイカー",
+  "flavor": "",
+  "illustrator": "ともひと",
+  "art": "../../art/printed/BT13_015_en.png",
+  "art_jp": "../../art/printed/BT13_015_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 27,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT05/003#0",
+      "entries": {
+        "steps[0].conditions[1]": "D-SS04/T01#3:steps[0].conditions[0]"
+      },
+      "set": {
+        "triggers[0].join": 1,
+        "triggers[0].event": 2,
+        "triggers[1].join": 0,
+        "triggers[1].event": 0,
+        "steps[0].conditions[0].filter_value": 15,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].selects[0].filter_value": 217,
+        "steps[0].selects[0].grade": 1
+      },
+      "_note": "BT05/003#0 on event 2, Link Joker vanguard + the opponent has a locked card (kind 5 zone 0x10065, D-SS04/T01#3), [CB1], a G1- Star-vader called, shuffle. Until 0.1.15 kind 162, which the game reads on your own rear-guards",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {RC}, if you have a <<Link Joker>> vanguard and your opponent has a locked card, you may pay the cost. If you do, search your deck for up to one grade 1 or less card with \"Star-vader\" in its card name, call it to {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{RC}に登場した時、あなたの《リンクジョーカー》のヴァンガードがいて、相手の呪縛カードがあるなら、コストを払ってよい。払ったら、あなたの山札からカード名に「星輝兵」を含むグレード１以下のカードを１枚まで探し、{RC}にコールし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Fairy"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "BT13_015EN",
+    "base_score": 139
+  }
+}

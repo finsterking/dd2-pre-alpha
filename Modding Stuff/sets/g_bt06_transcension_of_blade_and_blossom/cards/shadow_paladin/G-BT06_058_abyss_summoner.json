@@ -1,0 +1,59 @@
+{
+  "code": "G-BT06/058",
+  "id": 22378,
+  "base": "BT04/010",
+  "ability_table": "BT09",
+  "name": "Abyss Summoner",
+  "name_jp": "アビス・サモナー",
+  "reading_jp": "アビス・サモナー",
+  "flavor": "",
+  "illustrator": "KAZTO FURUYA",
+  "art": "../../art/printed/G-BT06_058_en.png",
+  "art_jp": "../../art/printed/G-BT06_058_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 42,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26356#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 440,
+        "triggers[0].event": 917,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "_note": "Super row 26356#0 on event 917 (test engine) + Claret Sword Dragon vanguard (part 440)",
+      "_close": "exact (test engine event 917)",
+      "text": "{AUTO}{{RC}}{1/TURN}{GB:1}:When your other rear-guard is put into the drop zone for the cost of your unit's ability, if you have a vanguard with \"Claret Sword Dragon\" in its card name, {CC:1}/{SC:1}, and this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】{1/TURN}{GB:1}：あなたのユニットの能力のコストで、他のあなたのリアガードがドロップゾーンに置かれた時、あなたの「クラレットソード・ドラゴン」を含むヴァンガードがいるなら、{CC:1}/{SC:1}し、そのターン中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT06_058EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "code": "G-FC01/015",
+  "id": 31485,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "War Deity, Asura Kaiser",
+  "name_jp": "闘神 アシュラ・カイザー",
+  "reading_jp": "闘神 アシュラ・カイザー",
+  "flavor": "",
+  "illustrator": "天神英貴",
+  "art": "../../art/printed/G-FC01_015_en.png",
+  "art_jp": "../../art/printed/G-FC01_015_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを {VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:5385#1",
+      "_note": "Super mod row G-FC01/015#1 (their card 5385), imported as is",
+      "text": "{ACT}{{VC}}{1/TURN}:[Choose a grade 3 card from your drop zone, and put it on the top of your deck] Shuffle your deck, until end of turn, this unit gets \"{AUTO}{{VC}}:When this unit's drive check reveals a grade 3 card, if you have a heart card with \"Asura Kaiser\" in its card name, choose up to four of your rear-guards, and {STAND} them.\".",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[あなたのドロップゾーンからグレード３のカードを１枚選び、山札の上に置く]あなたの山札をシャッフルし、そのターン中、このユニットは『{AUTO}【{VC}】：このユニットのドライブチェックでグレード３のカードがでた時、あなたのカード名に「アシュラ・カイザー」を含むハーツカードがあるなら、あなたのリアガードを４枚まで選び、{STAND}する。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:5385#2",
+      "_note": "Super mod hidden row G-FC01/015#2 (granted)",
+      "set": {
+        "steps[0].conditions[0].filter_value": 431,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x360006"
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "gfc01_015",
+    "base_score": 209
+  }
+}

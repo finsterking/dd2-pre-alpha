@@ -1,0 +1,77 @@
+{
+  "code": "FC02/016",
+  "id": 32016,
+  "base": "BT08/001",
+  "ability_table": "BT09",
+  "name": "Super Dimensional Robo, Shadowkaiser",
+  "name_jp": "超次元ロボ シャドウカイザー",
+  "reading_jp": "超次元ロボ シャドウカイザー",
+  "flavor": "",
+  "illustrator": "大張正己(STUDIO G-1NEO)",
+  "art": "../../art/printed/FC02_016_en.png",
+  "art_jp": "../../art/printed/FC02_016_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/001#0",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):When this unit attacks a vanguard, this unit gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}5000。",
+      "_todo": true,
+      "_preview": "same text as BT06/001#0"
+    },
+    {
+      "from": "DZ-LBT01/056#1",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].costs[1]": "BT02/048#0:steps[0].costs[0]"
+      },
+      "clear": [
+        "steps[1].conditions[0]",
+        "steps[1].conditions[1]",
+        "steps[1].effects[0]"
+      ],
+      "set": {
+        "steps": 1,
+        "steps[0].selects[0].filter_value": 32003,
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 2,
+        "steps[0].conditions[0].filter_value": 409,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0,
+        "steps[0].costs[0].cost": "0x10001"
+      },
+      "_note": "DZ-LBT01/056#1 (ACT [cost]: search a card, ride it as STAND = action 132, shuffle): [CB1 & put this unit into your soul], your vanguard named Super Dimensional Robo, Daikaiser (part 409): Ultimate Dimensional Robo, Great Daikaiser ridden as STAND",
+      "text": "{ACT}{{RC}}:[{CB:1} & Put this unit into your soul] If you have a card named \"Super Dimensional Robo, Daikaiser\" in your {VC}, search your deck for up to one card named \"Ultimate Dimensional Robo, Great Daikaiser\", ride it as {STAND}, and shuffle your deck.",
+      "text_jp": "{ACT}【{RC}】：[{CB:1}，このユニットをソウルに置く]あなたの{VC}に「超次元ロボ ダイカイザー」がいるなら、あなたの山札から「究極次元ロボ グレートダイカイザー」を１枚まで探し、{STAND}でライドし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "-",
+    "img": "FC02_016EN",
+    "base_score": 208
+  }
+}

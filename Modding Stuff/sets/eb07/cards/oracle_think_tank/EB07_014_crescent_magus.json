@@ -1,0 +1,101 @@
+{
+  "code": "EB07/014",
+  "id": 14664,
+  "base": "BT09/066",
+  "ability_table": "BT09",
+  "name": "Crescent Magus",
+  "name_jp": "クレセント・メイガス",
+  "reading_jp": "クレセント・メイガス",
+  "flavor": "",
+  "illustrator": "田口美穂",
+  "art": "../../art/printed/EB07_014_en.png",
+  "art_jp": "../../art/printed/EB07_014_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "LightMagic"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "TD04/009#0",
+      "steps": {
+        "1": "BT04/039#0:0",
+        "2": "BT06/004#0:1",
+        "3": "TD04/009#0:0"
+      },
+      "set": {
+        "steps": 4,
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 16,
+        "steps[0].conditions[0].filter_value": 3,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects_count": 0,
+        "steps[1].conditions_count": 1,
+        "steps[1].conditions[0].kind": 1050,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].filters": 0,
+        "steps[1].conditions[0].filter": 0,
+        "steps[1].conditions[0].filter_value": 0,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 0,
+        "steps[2].conditions_count": 1,
+        "steps[2].conditions[0].kind": 1051,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].filters": 0,
+        "steps[2].conditions[0].filter": 0,
+        "steps[2].conditions[0].filter_value": 0,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].conditions[0].count_compare": 0,
+        "steps[1].selects[0].filters": 1,
+        "steps[1].selects[0].filter": 16,
+        "steps[1].selects[0].filter_value": 3,
+        "steps[1].selects[0].number": "0x10001",
+        "steps[1].selects[0].chooser": 0,
+        "steps[1].effects_count": 1,
+        "steps[1].effects[0].action": 520,
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].amount": 0,
+        "steps[3].conditions_count": 1,
+        "steps[3].conditions[0].kind": 1052,
+        "steps[3].conditions[0].zone": 0,
+        "steps[3].conditions[0].filters": 0,
+        "steps[3].conditions[0].filter": 0,
+        "steps[3].conditions[0].filter_value": 0,
+        "steps[3].conditions[0].count": 0,
+        "steps[3].conditions[0].count_compare": 0,
+        "steps[3].effects[0].amount": 3000
+      },
+      "_note": "TD04/009#0 boost; declare (engine declare.c), reveal; right: boosted unit +3000",
+      "text": "{AUTO}{{RC}}:When this unit boosts ({i:38}) an <<Oracle Think Tank>> vanguard, if you have an <<Oracle Think Tank>> vanguard, declare an <<Oracle Think Tank>> card name, and reveal the top card of your deck. If the revealed card is the card you declared, the boosted ({i:38}) unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットが《オラクルシンクタンク》を{i:38}（ブースト）した時、あなたの《オラクルシンクタンク》のヴァンガードがいるなら、《オラクルシンクタンク》のカード名を１つ宣言し、あなたの山札の上を公開する。そのカードが宣言したカードなら、そのバトル中、{i:38}（ブースト）されたユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "EB07_014EN",
+    "base_score": 209
+  }
+}

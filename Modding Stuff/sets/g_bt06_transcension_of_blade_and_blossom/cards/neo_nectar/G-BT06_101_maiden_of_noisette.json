@@ -1,0 +1,70 @@
+{
+  "code": "G-BT06/101",
+  "id": 22421,
+  "base": "BT05/026",
+  "ability_table": "BT09",
+  "name": "Maiden of Noisette",
+  "name_jp": "メイデン・オブ・ノワゼット",
+  "reading_jp": "メイデン・オブ・ノワゼット",
+  "flavor": "",
+  "illustrator": "樹人",
+  "art": "../../art/printed/G-BT06_101_en.png",
+  "art_jp": "../../art/printed/G-BT06_101_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 51,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26399#0",
+      "_note": "Super mod row G-BT06/101#0 (their card 26399), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:26399#1",
+      "_note": "Super mod row G-BT06/101#1 (their card 26399), imported as is; remapped steps[0].conditions[0].filter_value = 468, steps[0].costs[0].filter_value = 468, steps[0].selects[0].filter_value = 468",
+      "set": {
+        "steps[0].conditions[0].filter_value": 468,
+        "steps[0].costs[0].filter_value": 468,
+        "steps[0].selects[0].filter_value": 468
+      },
+      "text": "{ACT}{{RC}}:[{CB:1}-card with \"Maiden of\" in its card name & Put this unit into your soul] If you have a vanguard with \"Maiden of\" in its card name, choose up to two of your other units with \"Maiden of\" in its card name, and until end of turn, they get \"{AUTO}{{VC}/{RC}}:When this unit's attack hits a vanguard, draw a card.\".",
+      "text_jp": "{ACT}【{RC}】：[{CB:1}-「メイデン」を含むカード，このユニットをソウルに置く]あなたの「メイデン」を含むヴァンガードがいるなら、他のあなたの「メイデン」を含むユニットを２枚まで選び、そのターン中、『{AUTO}【{VC}/{RC}】：このユニットのアタックがヴァンガードにヒットした時、１枚引く。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:26399#2",
+      "_note": "Super mod hidden row G-BT06/101#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dryad"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT06_101EN",
+    "base_score": 203
+  }
+}

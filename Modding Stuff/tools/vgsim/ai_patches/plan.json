@@ -1,0 +1,377 @@
+{
+ "note": "Which trained change goes into which AI file (tools/mod_pipeline/ai_training.py; notes/ai_training_20261107.md). Keys are AI numbers. rules = [kind, card code, ability index] (kinds: yes / no = AUTO costs, act_no / act_yes = ACTs); picks = [card code, ability index, self | best]. Every entry won on its own deck on two seed sets (paired fights vs greedy). Own AI per CPU deck (2026-11-08, own_ai.py): keys 6000 + recipe; the 99 entries stay for the fallback file 0099. 6294 (Tristen) is trained but not installed yet.",
+ "vintage": {
+  "all": [
+   "guard_budget4"
+  ],
+  "files": {
+   "110": [
+    "gunsrod_fix"
+   ],
+   "310": [
+    "boost_vanguard"
+   ],
+   "810": [
+    "boost_vanguard"
+   ],
+   "1210": [
+    "boost_vanguard",
+    "guard_enough5"
+   ],
+   "99": [
+    "raging_pick"
+   ],
+   "6170": [
+    "raging_pick",
+    "guard_enough5",
+    "raging_order"
+   ],
+   "1810": [
+    "boost_vanguard",
+    "guard_enough5"
+   ],
+   "6173": [
+    "guard_enough5",
+    "legion_trigger_log",
+    "no_reride3"
+   ],
+   "6290": [
+    "guard_enough5"
+   ],
+   "6293": [
+    "guard_enough5",
+    "ride_grade",
+    "gk_guard_pg",
+    "no_reride3",
+    "stand_rested"
+   ],
+   "6691": [
+    "guard_enough5",
+    "call_front",
+    "no_reride3"
+   ],
+   "6292": [
+    "guard_enough5",
+    "legion_trigger_log"
+   ],
+   "6296": [
+    "guard_enough5",
+    "legion_trigger_log"
+   ],
+   "1510": [
+    "guard_enough5"
+   ],
+   "1010": [
+    "guard_enough5"
+   ],
+   "510": [
+    "guard_enough5"
+   ],
+   "610": [
+    "guard_enough5"
+   ],
+   "1610": [
+    "guard_enough5"
+   ],
+   "1110": [
+    "guard_enough5"
+   ],
+   "210": [
+    "guard_enough5"
+   ],
+   "6720": [
+    "guard_enough5",
+    "no_reride3",
+    "ride_grade",
+    "stand_rested",
+    "gk_guard_pg"
+   ],
+   "6721": [
+    "guard_enough5",
+    "ride_grade",
+    "gk_guard_pg"
+   ],
+   "6722": [
+    "deck_leon_g_rows",
+    "deck_leon_g",
+    "stride",
+    "gguard",
+    "guard_enough5",
+    "gk_ride",
+    "gk_guard_pg",
+    "ride_grade",
+    "wave_order"
+   ],
+   "6291": [
+    "no_reride3"
+   ],
+   "6297": [
+    "deck_goldenknight_rows",
+    "deck_goldenknight",
+    "stride",
+    "gguard",
+    "unite",
+    "guard_enough5",
+    "gk_ride",
+    "gk_guard_pg",
+    "boost_vanguard",
+    "gk_pick2"
+   ]
+  },
+  "rules": {
+   "1110": [
+    [
+     "act_no",
+     "BT02/069",
+     0
+    ]
+   ],
+   "1810": [
+    [
+     "act_no",
+     "BT04/001",
+     1
+    ],
+    [
+     "yes",
+     "BT04/002",
+     0
+    ],
+    [
+     "yes",
+     "BT04/024",
+     1
+    ]
+   ],
+   "810": [
+    [
+     "act_no",
+     "BT04/029",
+     0
+    ]
+   ],
+   "1610": [
+    [
+     "act_no",
+     "BT02/030",
+     0
+    ]
+   ],
+   "410": [
+    [
+     "act_no",
+     "BT05/077",
+     0
+    ]
+   ],
+   "99": [
+    [
+     "act_no",
+     "BT06/094",
+     1
+    ]
+   ],
+   "310": [
+    [
+     "no",
+     "BT02/051",
+     0
+    ],
+    [
+     "act_no",
+     "BT01/078",
+     1
+    ]
+   ],
+   "6291": [
+    [
+     "act_no",
+     "BT06/094",
+     1
+    ],
+    [
+     "no",
+     "BT08/099",
+     0
+    ],
+    [
+     "no",
+     "BT06/020",
+     1
+    ]
+   ],
+   "6691": [
+    [
+     "act_no",
+     "BT06/094",
+     1
+    ],
+    [
+     "no",
+     "BT08/099",
+     0
+    ],
+    [
+     "no",
+     "BT06/019",
+     0
+    ]
+   ],
+   "6292": [
+    [
+     "no",
+     "BT14/068",
+     0
+    ]
+   ],
+   "6296": [
+    [
+     "act_no",
+     "EB12/016",
+     1
+    ]
+   ],
+   "6721": [
+    [
+     "no",
+     "BT08/092",
+     0
+    ],
+    [
+     "act_no",
+     "BT13/096",
+     0
+    ]
+   ]
+  },
+  "picks": {
+   "1610": [
+    [
+     "BT04/080",
+     1,
+     "self"
+    ]
+   ],
+   "910": [
+    [
+     "EB02/015",
+     1,
+     "self"
+    ]
+   ],
+   "6296": [
+    [
+     "EB12/001",
+     0,
+     "best"
+    ],
+    [
+     "EB12/005",
+     0,
+     "best"
+    ],
+    [
+     "EB12/006",
+     0,
+     "best"
+    ],
+    [
+     "EB12/023",
+     0,
+     "best"
+    ]
+   ],
+   "6173": [
+    [
+     "BT03/071",
+     0,
+     "best"
+    ],
+    [
+     "BT03/038",
+     0,
+     "best"
+    ]
+   ],
+   "6720": [
+    [
+     "BT08/093",
+     1,
+     "best"
+    ]
+   ]
+  }
+ },
+ "standard": {
+  "all": [
+   "guard_budget4"
+  ],
+  "rules": {
+   "6294": [
+    [
+     "act_no",
+     "DZ-BT06/032",
+     1
+    ]
+   ],
+   "6295": [
+    [
+     "no",
+     "DZ-BT03/001",
+     2
+    ]
+   ]
+  },
+  "picks": {
+   "6294": [
+    [
+     "DZ-BT12/008",
+     1,
+     "best"
+    ],
+    [
+     "DZ-BT12/008",
+     2,
+     "best"
+    ],
+    [
+     "D-PR/775",
+     1,
+     "best"
+    ],
+    [
+     "D-BT11/047",
+     1,
+     "best"
+    ],
+    [
+     "D-BT11/047",
+     2,
+     "best"
+    ],
+    [
+     "D-BT11/077",
+     0,
+     "best"
+    ]
+   ],
+   "6249": [
+    [
+     "D-SS05/FFR07",
+     3,
+     "best"
+    ]
+   ]
+  },
+  "files": {
+   "6294": [
+    "play_set_order",
+    "unequip_front",
+    "attach_back_f100"
+   ],
+   "6248": [
+    "call_front"
+   ]
+  }
+ }
+}

@@ -1,0 +1,154 @@
+{
+  "code": "PR/0116EN",
+  "id": 32033,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Planet Idol, Pacifica",
+  "name_jp": "プラネットアイドル パシフィカ",
+  "reading_jp": "プラネットアイドル パシフィカ",
+  "flavor": "",
+  "illustrator": "藤真拓哉",
+  "art": "../../art/printed/PR_0116EN_en.png",
+  "art_jp": "../../art/printed/PR_0116EN_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "entries": {
+        "steps[0].effects[0]": "BT09/092#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT08/039#1:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "triggers[0].event": 5,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 16,
+        "triggers[0].filter_value": 21,
+        "steps[0].selects[0].zone": "0x20001",
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 1,
+        "steps[0].effects[0].amount": 10000,
+        "steps[0].effects[0].duration": 1,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].action": 88,
+        "steps[0].effects[1].amount": 3,
+        "steps[0].effects[1].duration": 1
+      },
+      "_note": "promo (EN): FC02/024's frame (event 5 rode upon + Bermuda Triangle filter, LB4): your vanguard +10000 EOT and hidden row #3 granted to it until end of turn (action 88)",
+      "text": "{AUTO}{LB:4}(This ability is active if you have four or more damage):When a <<Bermuda Triangle>> rides this unit, choose your vanguard, and until end of turn, that unit gets {POWER}10000 and \"{AUTO}{{VC}}: When your other <<Bermuda Triangle>> units are returned to your hand from {RC}, search your deck for up to one <<Bermuda Triangle>>, call it to a {RC}, shuffle your deck. This ability cannot be used for the rest of that turn.\".",
+      "text_jp": "{AUTO}{LB:4}(This ability is active if you have four or more damage):When a <<Bermuda Triangle>> rides this unit, choose your vanguard, and until end of turn, that unit gets {POWER}10000 and \"{AUTO}{{VC}}: When your other <<Bermuda Triangle>> units are returned to your hand from {RC}, search your deck for up to one <<Bermuda Triangle>>, call it to a {RC}, shuffle your deck. This ability cannot be used for the rest of that turn.\".",
+      "_hand": true
+    },
+    {
+      "from": "BT02/057#0",
+      "entries": {
+        "steps[0].costs[1]": "BT03/002#1:steps[0].costs[1]",
+        "steps[0].selects[0]": "BT04/013#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "D-LBT01/016#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "D-LBT01/016#0:steps[0].effects[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 7,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[1].cost": "0x10004",
+        "steps[0].costs[1].zone": "0x30001",
+        "steps[0].costs[1].filters": 1,
+        "steps[0].costs[1].filter": 1,
+        "steps[0].costs[1].filter_value": 5803,
+        "steps[0].selects[0].zone": "0x30001",
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 16,
+        "steps[0].selects[0].filter_value": 21,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].effects[0].target": "0x230000",
+        "steps[0].effects[0].action": 10,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].action": 28
+      },
+      "_note": "promo (EN): BT02/057#0's ACT frame in the soul (circle 7), [CB1 & a rear-guard named Top Idol, Pacifica into the soul (0x10004, filter 1)]: this card to your hand (10 on 0x230000), one Bermuda Triangle rear-guard back to your hand (28)",
+      "text": "{ACT}{Soul}: [{CB:1} & Choose one \"Top Idol, Pacifica\" from your {RC}, put it into your soul] Put this card to your hand, choose one of your <<Bermuda Triangle>> rear-guards, return it to your hand.",
+      "text_jp": "{ACT}{Soul}: [Counter-Blast 1 & Choose one \"Top Idol, Pacifica\" from your {RC}, put it into your soul] Put this card to your hand, choose one of your <<Bermuda Triangle>> rear-guards, return it to your hand.",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    },
+    {
+      "from": "BT04/002#0",
+      "clear": [
+        "steps[0].conditions[0]",
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "triggers[0].join": 1,
+        "triggers[0].event": 162,
+        "triggers[1].join": 0,
+        "triggers[1].event": 0,
+        "steps[0].selects[0].number": "0x10002",
+        "steps[0].selects[0].place": 0,
+        "steps[0].selects[0].grade": 0,
+        "steps[0].selects[0].grade_compare": 0,
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 16,
+        "steps[0].selects[0].filter_value": 21,
+        "kind": 0,
+        "flags": 1,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 16,
+        "triggers[0].filter_value": 21,
+        "circle_count": 1,
+        "circle": 1
+      },
+      "_note": "BT04/002#0 (deck search, call, shuffle) on event 162: granted by #0: your other Bermuda Triangle unit returned to hand from RC: up to one Bermuda Triangle from the deck called, shuffle (once per turn)",
+      "entries": {},
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0116",
+    "base_score": 183
+  }
+}

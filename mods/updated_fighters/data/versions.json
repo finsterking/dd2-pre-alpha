@@ -1,0 +1,154 @@
+{
+ "about": "Updated_Fighters versions: each entry is a second version of a CPU fighter (another row on the CPU FIGHT list, switched with F7 / the VERSION button, engine cpuversion.c). deck = the main 50 [code, copies]; ride = G0..G3; ai_base = the retail AI it starts from (that fighter's own); alias = a new card the base AI should treat like one of its own cards when calling / placing / attacking; gates = abilities only used under a condition. Built by Modding Stuff/tools/mod_pipeline/make_updated_fighters.py. links = different CHARACTERS as versions of one CPU list entry (e.g. Kai / Reverse Kai): each member's row on that list gets the decks in `slots` (very_hard / hard / normal / easy); a character that already has a row there has its deck columns replaced in place, otherwise a row is appended. A slot is a recipe the character owns, or {recipe, copy}: another fighter's recipe copied under this character (owner fields 4 / 8 / 15 / 16). The first member is the one shown first. fan_ai = a FAN AI version of a fan fighter: a copy of the fighter's CPU list row whose decks are copies (recipes: original -> copy id) on the author's fan AI, AI number 9000 + the copy's id (never ending in 3); Kai / Reverse Kai are a link already. author_cpus = a CPU of the author's own spec file (data/packs/cpus/*.json): their deck + AI script, a new list row.",
+ "versions": [
+  {
+   "fighter": "Yuki Ichidoji",
+   "chara": 1,
+   "regulation": 1,
+   "label": "UPDATED",
+   "base_recipe": 32,
+   "recipe": 432,
+   "slot": 0,
+   "ai": 5032,
+   "ai_base": 100,
+   "source": "Bushiroad's official recipe for Yuki Ichidoji's Gramgrace deck in Dear Days (https://en.cf-vanguard.com/deckrecipe/detail/dz-bt06-gramgrace), with 2 Soaring Slash Knight, Esmeree (2025 promo, Gramgrace support) for the 2 Yellow Jeweled Beast, Tolpaz, and a 4th Palladium Zeal Dragon for Elementaria Sanctitude (a blitz-order sentinel the CPU may not play).",
+   "plan": "Persona ride Gramgrace Sieg: the back row gets the persona power too. Sieg's ACT (SB1) lets the back row center rear-guard attack with +10000, and both it and Sieg get +1 critical against a grade 3. Ffernbael or Esmeree sits at back row center: Ffernbael gives Sieg +10000 / drive +1 after its attack, Esmeree gives Sieg +5000 and comes back from the drop (EB3).",
+   "key": "DZ-DD2/001",
+   "ride": [
+    "D-SS06/004",
+    "D-BT13/087",
+    "D-BT13/083",
+    "DZ-DD2/001"
+   ],
+   "deck": [
+    [
+     "DZ-DD2/001",
+     3
+    ],
+    [
+     "D-PR/386",
+     4
+    ],
+    [
+     "D-PR/1081",
+     2
+    ],
+    [
+     "D-BT08/033",
+     1
+    ],
+    [
+     "D-SS06/007",
+     4
+    ],
+    [
+     "D-BT05/018",
+     2
+    ],
+    [
+     "DZ-BT01/011",
+     3
+    ],
+    [
+     "DZ-SS01/014",
+     4
+    ],
+    [
+     "D-BT09/012",
+     3
+    ],
+    [
+     "D-PR/707",
+     4
+    ],
+    [
+     "D-BT06/050",
+     4
+    ],
+    [
+     "D-BT01/102",
+     4
+    ],
+    [
+     "D-BT03/047",
+     4
+    ],
+    [
+     "D-BT06/096",
+     4
+    ],
+    [
+     "D-BT04/054",
+     3
+    ],
+    [
+     "D-SS05/002",
+     1
+    ]
+   ],
+   "alias": {
+    "D-PR/1081": "D-PR/386"
+   },
+   "gates": [
+    {
+     "card": "D-BT09/012",
+     "abilities": [
+      0,
+      1
+     ],
+     "counter_min": 2,
+     "why": "Solda Saakab's marker and draw cost CB1 each: keep one counter blast for Biscotti and Esmeree's back row attack"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "name": "Kai",
+   "regulation": 2,
+   "source": "User, 2026-11-06: \"do kai for vintage as an example use his dd2 skin as one and his reverse as another giving the first one the blood deck and the second one link joker\". Both decks are Reverse Kai's vintage CPU decks (add_cpu_kai_reverse.py): the Vermillion \"THE BLOOD\" deck (recipe 291, Lee Hon Keong's WC2013 Malaysia list) moves to Kai as recipe 691, Reverse Kai keeps Link Joker (recipe 290, Kai's Chaos Breaker deck from Lock On Victory). Difficulties as the user set them for Reverse Kai on 2026-11-03: Link Joker normal, BLOOD easy. Both play with AI 99, whose rules know both decks.",
+   "members": [
+    {
+     "chara": 49,
+     "fighter": "Toshiki Kai",
+     "label": "KAI",
+     "needs": [
+      "fighters"
+     ],
+     "slots": {
+      "easy": {
+       "recipe": 691,
+       "copy": 291
+      }
+     }
+    },
+    {
+     "chara": 61,
+     "fighter": "Reverse Kai",
+     "label": "REVERSE KAI",
+     "needs": [
+      "fighters"
+     ],
+     "slots": {
+      "normal": 290
+     }
+    }
+   ]
+  }
+ ],
+ "fan_ai": [],
+ "author_cpus": [
+  {
+   "spec": "references/donor_dzbt12_2_1/data/packs/cpus/fan_ai_test.json",
+   "source": "User 2026-11-12: \"Yes, add it\" (the author's Fenelle test CPU, a second Yuna on their fan AI 9100, as in their package)"
+  },
+  {
+   "spec": "references/donor_dzbt12_2_1/data/packs/cpus/fan_ai_test_minerva.json",
+   "source": "Donor DZ-BT12.1.4 (2026-11-17, user: \"adding anything new and updated\"): the author's Minerva test CPU, a second Misaki (57) on their fan AI 9101 WITH the learned table, as in their package"
+  },
+  {
+   "spec": "references/donor_dzbt12_2_1/data/packs/cpus/fan_ai_reguregnus.json",
+   "source": "Donor DZ-BT12.1.7 (2026-11-20, coordinator for the user: \"adopt DZ-BT12.1.7\"): the author's Deeplands Reguregnus CPU, character 91 Shigi, recipe 282 on their fan AI 9102 WITH the learned table, as in their package. 2026-11-20: our G-TD01..05 trial decks moved to 225-229 so his 282 stays (user: \"authors stuff always is first!\")"
+  }
+ ]
+}

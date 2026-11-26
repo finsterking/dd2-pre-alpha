@@ -1,0 +1,71 @@
+{
+  "code": "BT14/060",
+  "id": 17360,
+  "base": "BT09/037",
+  "ability_table": "BT09",
+  "name": "Sacred Twin Beast, White Lion",
+  "name_jp": "双聖獣 ホワイトライオン",
+  "reading_jp": "双聖獣 ホワイトライオン",
+  "flavor": "",
+  "illustrator": "NAKAGAWA",
+  "art": "../../art/printed/BT14_060_en.png",
+  "art_jp": "../../art/printed/BT14_060_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/046#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]",
+        "steps[0].effects[2]": "BT05/076#0:steps[0].effects[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "triggers[0].join": 1,
+        "triggers[0].event": 2,
+        "triggers[1].join": 0,
+        "triggers[1].event": 0,
+        "steps[0].conditions[0].filter_value": 90,
+        "steps[0].effects[2].amount": 1
+      },
+      "_note": "BT09/046#0 ([CB1] top card to damage, hidden row #1 returns one at the end of the turn) on event 2 only, vanguard with Ezel, SC1",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {RC}, if you have a vanguard with \"Ezel\" in its card name, you may pay the cost. If you do, {SC:1}, put the top card of your deck into your damage zone, and at the end of that turn, choose a card from your damage zone, return it to your deck, and shuffle your deck.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{RC}に登場した時、あなたのカード名に「エイゼル」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、{SC:1}し、あなたの山札の上から１枚をダメージゾーンに置き、そのターンの終了時、あなたのダメージゾーンから１枚選び、山札に戻し、その山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/046#1",
+      "_note": "hidden row #1: a damage card back to the deck, shuffle (BT09/046#0's)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT14_060EN",
+    "base_score": 209
+  }
+}

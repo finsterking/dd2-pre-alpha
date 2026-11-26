@@ -1,0 +1,60 @@
+{
+  "code": "BT16/040",
+  "id": 17840,
+  "base": "BT09/039",
+  "ability_table": "BT09",
+  "name": "Brawler, Skyhowl Dragon",
+  "name_jp": "喧嘩屋 スカイハウル・ドラゴン",
+  "reading_jp": "喧嘩屋 スカイハウル・ドラゴン",
+  "flavor": "",
+  "illustrator": "スズキゴロウ",
+  "art": "../../art/printed/BT16_040_en.png",
+  "art_jp": "../../art/printed/BT16_040_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 31,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT01/002#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]",
+        "steps[0].selects[0]": "DZ-BT03/096#0:steps[0].selects[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "triggers[0].event": 2,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].conditions[0].filter_value": 204
+      },
+      "_note": "BT01/002#0 (placed, [CB], retire an opponent's rear-guard) on event 2 with [CB1] (may pay), a vanguard with Brawler (part 204), one of their front row rear-guards (0x3000f)",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {RC}, if you have a vanguard with \"Brawler\" in its card name, you may pay the cost. If you do, choose a rear-guard in your opponent's front row, and retire it.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{RC}に登場した時、あなたのカード名に「喧嘩屋」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、相手の前列のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Thunder Dragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT16_040EN",
+    "base_score": 209
+  }
+}

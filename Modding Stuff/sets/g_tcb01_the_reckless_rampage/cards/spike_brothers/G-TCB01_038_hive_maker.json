@@ -1,0 +1,119 @@
+{
+  "code": "G-TCB01/038",
+  "id": 22248,
+  "base": "BT01/020",
+  "ability_table": "BT09",
+  "name": "Hive Maker",
+  "name_jp": "ハイブ・メイカー",
+  "reading_jp": "ハイブ・メイカー",
+  "flavor": "",
+  "illustrator": "山﨑奈苗",
+  "art": "../../art/printed/G-TCB01_038_en.png",
+  "art_jp": "../../art/printed/G-TCB01_038_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 42,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26102#0",
+      "_note": "Super mod row G-TCB01/038#0 (their card 26102), imported as is; remapped steps[0].effects[0].action = 88, steps[0].effects[0].amount = __STATE2__",
+      "set": {
+        "steps[0].effects[0].action": 88,
+        "steps[0].effects[0].amount": 3
+      },
+      "text": "{AUTO}:Charge (When this unit is placed on {RC} due to an effect, you may have it become charging for that turn. If you do, put it on the bottom of your deck at the end of its battle)",
+      "text_jp": "{AUTO}：突撃（効果で{RC}に登場したターン中、突撃状態にしてよい。そうしたら、参加したバトル終了時に山札の下に置く）",
+      "_hand": true
+    },
+    {
+      "from": "super:26102#1",
+      "_note": "Super row 26102#1 with its grant of hidden row #3",
+      "_close": "exact",
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 8,
+        "steps[0].conditions[0].filter_value": 202,
+        "steps[0].conditions[0].subject_value": 0
+      },
+      "text": "{CONT}{{RC}}{GB:1}:If this unit is charging, this unit gets \"{AUTO}:[{CB:1}] When this unit is put into your deck from {RC}, you may pay the cost. If you do, choose up to one card from your hand, and call it to an open {RC}.",
+      "text_jp": "{CONT}【{RC}】{GB:1}：このユニットが突撃状態なら、このユニットは『{AUTO}：[{CB:1}]このユニットが{RC}から山札に置かれた時、コストを払ってよい。払ったら、手札から１枚まで選び、ユニットのいない{RC}にコールする。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:26102#2",
+      "_note": "Super mod row G-TCB01/038#2 (their card 26102), imported as is; remapped steps[1].selects[0].filter = 8, steps[1].selects[0].filter_value = 63",
+      "set": {
+        "steps[1].selects[0].filter": 8,
+        "steps[1].selects[0].filter_value": 63
+      },
+      "text": "{AUTO}:[{CB:1} & {SB:1}] When this unit is placed on {VC}, you may pay the cost. If you do, look at five cards from the top of your deck, search for up to one card with the charge ability from among them, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}：[{CB:1}，{SB:1}]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、山札の上から５枚見て、突撃能力を持つカードを１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "D-LBT03/001#1",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "keyword": 202,
+        "triggers[0].join": 3,
+        "triggers[0].event": 299,
+        "triggers[1].join": 2,
+        "triggers[1].event": 21,
+        "triggers[2].join": 2,
+        "triggers[2].event": 417
+      },
+      "_note": "charging (state 2) marker row: keyword 202, end of its battle -> deck bottom (D-LBT03/001#1)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:26102#3",
+      "set": {
+        "triggers[0].event": 445,
+        "triggers[0].scope": 0,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 907,
+        "triggers[0].filter_value": "0x100",
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0
+      },
+      "_note": "Super row 26102#3 (sub-event 22) on event 445 + filter 907 0x100 (now in the deck)",
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "gtcb01_038",
+    "base_score": 203
+  }
+}

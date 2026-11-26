@@ -1,0 +1,90 @@
+{
+  "code": "G-BT09/020",
+  "id": 22840,
+  "base": "BT09/002",
+  "ability_table": "BT09",
+  "name": "Blue Wave Brave General, Artiom",
+  "name_jp": "蒼波勇将 アルティオム",
+  "reading_jp": "蒼波勇将 アルティオム",
+  "flavor": "",
+  "illustrator": "麻谷知世",
+  "art": "../../art/printed/G-BT09_020_en.png",
+  "art_jp": "../../art/printed/G-BT09_020_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 1,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:14759#1",
+      "_note": "Super mod row G-BT09/020#1 (their card 14759), imported as is; remapped triggers[0].filter_value = 450",
+      "set": {
+        "triggers[0].filter_value": 450
+      },
+      "text": "{AUTO}{{VC}}:When your rear-guard with \"Blue Wave\" in its card name attacks, that unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：あなたの「蒼波」を含むリアガードがアタックした時、そのバトル中、そのユニットの{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "super:14759#2",
+      "set": {
+        "steps[0].costs[0].filter_value": 450,
+        "steps[1].selects[0].filter_value": 450,
+        "steps": 3,
+        "steps[1].effects_count": 2,
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].action": 963,
+        "steps[1].effects[0].amount": 0,
+        "steps[1].effects[0].amount2": 0,
+        "steps[1].effects[1].target": 1,
+        "steps[1].effects[1].action": 12,
+        "steps[1].effects[1].amount": 0,
+        "steps[1].effects[1].amount2": 0,
+        "steps[2].conditions_count": 0,
+        "steps[2].costs_count": 0,
+        "steps[2].selects_count": 0,
+        "steps[2].effects_count": 1,
+        "steps[2].effects[0].target": 0,
+        "steps[2].effects[0].action": 964,
+        "steps[2].effects[0].amount": 0,
+        "steps[2].effects[0].amount2": 0
+      },
+      "_note": "Super row 14759#2: look 7, up to one grade 3 Blue Wave placed on your VC as a heart (963), shuffle, then the other hearts to the drop if one was placed (964)",
+      "_close": "exact (963 / 964, gfix-engine-5; shortcut: between steps 1 and 2 the placed card is an attached card)",
+      "text": "{ACT}{{VC}}{1/TURN}:[{SB:1}-card with \"Blue Wave\" in its card name] Look at seven cards from the top of your deck, search for up to one grade 3 card with \"Blue Wave\" in its card name from among them, place it on your {VC} as a heart, and shuffle your deck. If you placed one or more cards, put all of your heart cards other than the cards placed due to this effect into your drop zone.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{SB:1}-「蒼波」を含むカード]あなたの山札の上から７枚見て、「蒼波」を含むグレード３のカードを１枚まで探し、{VC}にハーツ状態で置き、山札をシャッフルする。１枚以上置いたら、この効果で置いたカード以外のあなたのハーツカードすべてをドロップゾーンに置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Aquaroid"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT09_020EN",
+    "base_score": 209
+  }
+}

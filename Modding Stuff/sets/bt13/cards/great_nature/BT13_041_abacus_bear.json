@@ -1,0 +1,68 @@
+{
+  "code": "BT13/041",
+  "id": 14871,
+  "base": "BT09/013",
+  "ability_table": "BT09",
+  "name": "Abacus Bear",
+  "name_jp": "アバカス・ベア",
+  "reading_jp": "アバカス・ベア",
+  "flavor": "",
+  "illustrator": "Eel",
+  "art": "../../art/printed/BT13_041_en.png",
+  "art_jp": "../../art/printed/BT13_041_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 65,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT07/001#1",
+      "set": {
+        "triggers[0].event": "0x5010d",
+        "triggers[0].grade": 3,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 16,
+        "triggers[0].filter_value": 24,
+        "steps[0].selects[0].zone": "0x30001",
+        "steps[0].selects[0].number": "0x20001",
+        "steps[0].effects[1].amount": 1
+      },
+      "_note": "BT07/001#1 (choose RG, you may +4000, retired at the end of the turn) on a grade 3 GN drive check, two rear-guards",
+      "text": "{AUTO}{{VC}}:When this unit's drive check reveals a grade 3 <<Great Nature>>, choose two of your <<Great Nature>> rear-guards, and you may have those units get {POWER}4000 until end of turn. If you do, at the end of that turn, retire those units.",
+      "text_jp": "{AUTO}【{VC}】：このユニットのドライブチェックでグレード３の《グレートネイチャー》がでた時、あなたの《グレートネイチャー》のリアガードを２枚選び、そのターン中、{POWER}4000してよい。{POWER}4000したら、そのターンの終了時、そのユニットを退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "BT07/003#1",
+      "_note": "hidden row #1: at the end of the turn, retire the chosen units",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT13_041EN",
+    "base_score": 209
+  }
+}

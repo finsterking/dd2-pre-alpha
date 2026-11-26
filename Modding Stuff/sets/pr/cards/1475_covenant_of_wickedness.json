@@ -1,0 +1,100 @@
+{
+  "code": "D-PR/1475",
+  "id": 13706,
+  "base": "DZ-BT08/050",
+  "name": "Covenant of Wickedness",
+  "name_jp": "姦悪の契り",
+  "reading_jp": "カンアクノチギリ",
+  "flavor": "",
+  "flavor_jp": "たとえ些細なものであろうと<br/>其の前ではあらゆる負の感情が契約の糧となる―…。",
+  "illustrator": "Quily",
+  "art": "art/D-PR_1475_jp.png",
+  "art_jp": "art/D-PR_1475_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Dark States",
+    "grade": 2,
+    "power": 0,
+    "shield": 0,
+    "rarity": 17,
+    "race": 0,
+    "race2": 0,
+    "skill": 0,
+    "persona": 0
+  },
+  "copies": 4,
+  "_worker": "C_de_ds_bg",
+  "_printings": [],
+  "abilities": [
+    {
+      "from": "D-PR/676#0",
+      "entries": {
+        "steps[0].selects[0]": "DZ-BT02/066#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "DZ-BT01/010#1:steps[0].effects[2]",
+        "steps[1].conditions[0]": "D-BT05/029#1:steps[0].conditions[0]",
+        "steps[1].effects[0]": "D-BT10/009#0:steps[0].effects[0]",
+        "steps[1].effects[1]": "DZ-BT04/114#0:steps[0].effects[1]",
+        "steps[2].conditions[0]": "D-BT05/029#1:steps[0].conditions[0]",
+        "steps[2].conditions[1]": "D-BT10/009#0:steps[0].conditions[0]",
+        "steps[2].selects[0]": "DZ-BT07/010#1:steps[0].selects[0]",
+        "steps[2].effects[0]": "DZ-BT07/010#1:steps[0].effects[0]",
+        "steps[2].effects[1]": "DZ-BT07/010#1:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].conditions[0]",
+        "steps[0].costs[0]",
+        "steps[1].selects[0]",
+        "steps[1].effects[2]"
+      ],
+      "set": {
+        "steps": 3,
+        "steps[0].effects[0].target": "0x230000",
+        "steps[0].effects[0].action": 502,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[1].conditions[0].kind": 1124,
+        "steps[1].conditions[0].count": 0,
+        "steps[2].conditions[0].kind": 1124,
+        "steps[2].conditions[0].count": 1,
+        "steps[2].conditions[0].count_compare": "0x10000",
+        "steps[2].conditions[1].filter_value": 258,
+        "steps[2].selects[0].filter": 2,
+        "steps[2].selects[0].filter_value": 259
+      },
+      "_note": "Normal order (kind 4, D-PR/676#0 row) as Siska DZ-BT02/066's 'perform one of the following': step 0 choice select 0x10004 (labels 1506/1507) + engine action 502 (remember the pick, target this card). Option 0 (engine condition 1124 count 0): draw a card, Soul Charge 1 (target 1 action 7, Lutikca DZ-BT04/114). Option 1 (1124 count 1 AND you have a vanguard with \"Peimonias\", new part 258): search your deck for up to one card with new part 259 = the full JP name 魔の約定 剣士ミゼル (\"Swordsman of the Demon's Covenant, Mizell\") in its card name, call it (Aoi DZ-BT07/010#1: zone 0x50001, mode 2, chooser 256), shuffle. Neither a \"Peimonias\" card nor Mizell is in the game (nor in this 2025 set), so option 1 does nothing until they are added; a name part instead of filter 1 because Mizell has no card id.",
+      "text": "Perform one of the following.\n･Draw a card, and {SC:1}.\n･If you have a vanguard with \"Peimonias\" in its card name, search your deck for up to one \"Swordsman of the Demon's Covenant, Mizell\", call it to {RC}, and shuffle the deck.",
+      "text_jp": "以下を１つ行う。\n・１枚引き、{SC:1}。\n・あなたのヴァンガードが「ペイモニアス」を含むなら、あなたの山札から「魔の約定 剣士ミゼル」を１枚まで探し、{RC}にコールし、山札をシャッフルする。"
+    }
+  ],
+  "name_parts": {
+    "258": {
+      "en": "Peimonias",
+      "jp": "ペイモニアス"
+    },
+    "259": {
+      "en": "Swordsman of the Demon's Covenant, Mizell",
+      "jp": "魔の約定 剣士ミゼル"
+    }
+  },
+  "choices": [
+    {
+      "ability": 0,
+      "step": 0,
+      "label_ids": [
+        1506,
+        1507
+      ],
+      "options": [
+        {
+          "en": "Draw a card, and {SC:1}.",
+          "jp": "１枚引き、{SC:1}。"
+        },
+        {
+          "en": "If you have a \"Peimonias\" vanguard, call up to one\n\"Swordsman of the Demon's Covenant, Mizell\" from your deck.",
+          "jp": "ヴァンガードが「ペイモニアス」を含むなら、山札から\n「魔の約定 剣士ミゼル」を１枚まで{RC}にコールする。"
+        }
+      ]
+    }
+  ],
+  "_status": "exact (engine v10.6.30: action 502 / condition 1124); option 2's \"Peimonias\" vanguard and \"Swordsman of the Demon's Covenant, Mizell\" are not in the game, so it does nothing for now"
+}

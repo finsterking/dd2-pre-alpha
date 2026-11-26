@@ -1,0 +1,53 @@
+{
+  "code": "G-TD01/008",
+  "id": 31008,
+  "base": "BT07/015",
+  "ability_table": "BT09",
+  "name": "Great Carapace, Gear Turtle",
+  "name_jp": "山盛り甲羅のギアタートル",
+  "reading_jp": "山盛り甲羅のギアタートル",
+  "flavor": "",
+  "illustrator": "チェロキー",
+  "art": "../../art/printed/G-TD01_008_en.png",
+  "art_jp": "../../art/printed/G-TD01_008_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 13,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/056#0",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "_note": "BT02/056#0 (intercepts: shield +5000 until end of that battle) without its clan-vanguard condition",
+      "text": "{AUTO}:When this unit intercepts ({i:37}), this unit gets {SHIELD}5000 until end of that battle.",
+      "text_jp": "{AUTO}：このユニットが{i:37}（インターセプト）した時、そのバトル中、このユニットの{SHIELD}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD01_008EN",
+    "base_score": 137
+  }
+}

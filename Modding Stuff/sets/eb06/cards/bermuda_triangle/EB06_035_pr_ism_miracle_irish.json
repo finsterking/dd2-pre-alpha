@@ -1,0 +1,55 @@
+{
+  "code": "EB06/035",
+  "id": 17495,
+  "base": "EB02/030",
+  "ability_table": "BT09",
+  "name": "PR♥ISM-Miracle, Irish",
+  "name_jp": "PR♥ISM-M アイリッシュ",
+  "reading_jp": "PR♥ISM-M アイリッシュ",
+  "flavor": "",
+  "illustrator": "なつめえり",
+  "art": "../../art/printed/EB06_035_en.png",
+  "art_jp": "../../art/printed/EB06_035_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "set": {
+        "triggers[0].event": 288,
+        "steps[0].costs[0].cost": "0x10002",
+        "steps[0].selects[0].filter_value": 21
+      },
+      "_note": "BT04/013#0 (placed on RC: [CB2] another <<clan>> +4000 EOT) on event 288 (this unit returned to your hand from RC, EB02/006#0) with [SB1]",
+      "text": "{AUTO}:[{SB:1}] When this unit is returned to your hand from {RC}, you may pay the cost. If you do, choose another of your <<Bermuda Triangle>>, and that unit gets {POWER}4000 until end of turn.",
+      "text_jp": "{AUTO}：[{SB:1}]このユニットが{RC}から手札に戻された時、コストを払ってよい。払ったら、他のあなたの《バミューダ△》を１枚選び、そのターン中、{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "EB06_035EN",
+    "base_score": 243
+  }
+}

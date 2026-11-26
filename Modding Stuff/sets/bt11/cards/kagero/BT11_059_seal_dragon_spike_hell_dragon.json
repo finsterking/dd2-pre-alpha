@@ -1,0 +1,54 @@
+{
+  "code": "BT11/059",
+  "id": 13259,
+  "base": "BT01/005",
+  "ability_table": "BT09",
+  "name": "Seal Dragon, Spike Hell Dragon",
+  "name_jp": "封竜 スパイクヘル・ドラゴン",
+  "reading_jp": "封竜 スパイクヘル・ドラゴン",
+  "flavor": "",
+  "illustrator": "スズキゴロウ",
+  "art": "../../art/printed/BT11_059_en.png",
+  "art_jp": "../../art/printed/BT11_059_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 60,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "CrossClaw_Flame"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/061#0",
+      "set": {
+        "triggers[0].filter_value": 8
+      },
+      "text": "{AUTO}{{VC}/{RC}}:When this unit is boosted ({i:38}) by a <<Kagero>>, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：このユニットが《かげろう》に{i:38}（ブースト）された時、そのバトル中、このユニットの{POWER}2000。",
+      "_todo": true,
+      "_auto": "same shape as BT06/061#0: 《Granblue》-><<Kagero>> at triggers[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Flame Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT11_059EN",
+    "base_score": 203
+  }
+}

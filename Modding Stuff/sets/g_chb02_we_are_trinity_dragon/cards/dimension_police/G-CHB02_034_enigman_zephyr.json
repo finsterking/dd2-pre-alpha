@@ -1,0 +1,84 @@
+{
+  "code": "G-CHB02/034",
+  "id": 24284,
+  "base": "BT08/026",
+  "ability_table": "BT09",
+  "name": "Enigman Zephyr",
+  "name_jp": "イニグマン・ゼファー",
+  "reading_jp": "イニグマン・ゼファー",
+  "flavor": "",
+  "illustrator": "丸山浩",
+  "art": "../../art/printed/G-CHB02_034_en.png",
+  "art_jp": "../../art/printed/G-CHB02_034_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 6,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15497#0",
+      "_note": "Super mod row G-CHB02/034#0 (their card 15497), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:15497#1",
+      "_note": "Super mod row G-CHB02/034#1 (their card 15497), imported as is",
+      "text": "{AUTO}{{RC}}:[{CB:1}] At the beginning of your attack step, you may pay the cost. If you do, return this unit to your hand.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}]あなたのアタックステップ開始時、コストを払ってよい。払ったら、このユニットを手札に戻す。",
+      "_hand": true
+    },
+    {
+      "from": "super:15497#2",
+      "_note": "Super mod row G-CHB02/034#2 (their card 15497), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[1].conditions[0].kind = 7, steps[1].conditions[0].zone = 0x470002",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[1].conditions[0].kind": 7,
+        "steps[1].conditions[0].zone": "0x470002"
+      },
+      "text": "Burst-{AUTO}{GB:1}:When this unit is placed on {RC}, if your vanguard's {i:11} is 10000 or greater, this unit gets {POWER}4000 until end of turn. If your vanguard's {i:11} is 30000 or greater, choose one of your vanguards, and it gets {POWER}4000 until end of turn.",
+      "text_jp": "超爆-{AUTO}{GB:1}：このユニットが{RC}に登場した時、あなたのヴァンガードのパワーが10000以上なら、そのターン中、このユニットの{POWER}4000。あなたのヴァンガードのパワーが30000以上なら、あなたのヴァンガードを１枚選び、そのターン中、{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 58
+      },
+      "_close": "exact",
+      "_note": "Burst marker row: keyword 58 (filter 8 = 58 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Alien"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCHB02_034EN",
+    "base_score": 208
+  }
+}

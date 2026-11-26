@@ -1,0 +1,68 @@
+{
+  "code": "G-BT07/030",
+  "id": 23030,
+  "base": "BT09/014",
+  "ability_table": "BT09",
+  "name": "Holy Mage, Irena",
+  "name_jp": "神聖魔道士 イレーナ",
+  "reading_jp": "神聖魔道士 イレーナ",
+  "flavor": "",
+  "illustrator": "麻谷知世",
+  "art": "../../art/printed/G-BT07_030_en.png",
+  "art_jp": "../../art/printed/G-BT07_030_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 7,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:12800#0",
+      "_note": "Super mod row G-BT07/030#0 (their card 12800), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:12800#1",
+      "_note": "Super mod row G-BT07/030#1 (their card 12800), imported as is",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {GC} from hand during the battle that your vanguard was attacked, you may pay the cost. If you do, call five cards from the top of your deck to {GC}.",
+      "text_jp": "{AUTO}：[{CB:1}]あなたのヴァンガードがアタックされたバトル中、このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、山札の上から５枚を{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:12800#2",
+      "_note": "Super mod row G-BT07/030#2 (their card 12800), imported as is; remapped triggers[0].filter = 908, triggers[0].filter_value = 256",
+      "set": {
+        "triggers[0].filter": 908,
+        "triggers[0].filter_value": 256
+      },
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from your deck, you may pay the cost. If you do, return this unit to your hand, call the top card of your deck to {GC}, and that unit gets {SHIELD}5000 until end of that battle.",
+      "text_jp": "{AUTO}：[手札から１枚選び、捨てる]このユニットが山札から{GC}に登場した時、コストを払ってよい。払ったら、このユニットを手札に戻し、山札の上から１枚を{GC}にコールし、そのバトル中、そのユニットの{SHIELD}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT07_030EN",
+    "base_score": 209
+  }
+}

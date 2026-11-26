@@ -1,0 +1,91 @@
+{
+  "code": "G-BT06/103",
+  "id": 22423,
+  "base": "BT05/053",
+  "ability_table": "BT09",
+  "name": "Cosmos Pixy, Lizbeth",
+  "name_jp": "コスモスの妖精 リズベット",
+  "reading_jp": "コスモスの妖精 リズベット",
+  "flavor": "",
+  "illustrator": "まるえ",
+  "art": "../../art/printed/G-BT06_103_en.png",
+  "art_jp": "../../art/printed/G-BT06_103_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 35,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26401#0",
+      "_note": "Super mod row G-BT06/103#0 (their card 26401), imported as is; remapped triggers[0].event = 64, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 1, triggers[0].filter2 = 0, triggers[0].filter2_value = 0, triggers[0].filter_value = 22423, steps[0].selects[0].filter_value = 22423, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].effects[0].action = 363",
+      "set": {
+        "triggers[0].event": 64,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[0].filter_value": 22423,
+        "steps[0].selects[0].filter_value": 22423,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].action": 363
+      },
+      "text": "Bloom-{AUTO}{{RC}}{GB:1}:When your other \"Cosmos Pixy, Lizbeth\" is placed on {RC}, choose up to five of your \"Cosmos Pixy, Lizbeth\" on {RC}, and until end of turn, they get \"{ACT}{{RC}}{GB:1}:[(0)] Choose a normal unit from your drop zone. If you chose a card, choose up to four cards with the same card name as that card from your drop zone, and return them to your deck. Return this unit to your deck, shuffle your deck, and draw a card.\".",
+      "text_jp": "開花-{AUTO}【{RC}】{GB:1}：他のあなたの「コスモスの妖精 リズベット」が{RC}に登場した時、{RC}の「コスモスの妖精 リズベット」を５枚まで選び、そのターン中、『{ACT}【{RC}】{GB:1}：[(0)]ドロップゾーンからノーマルユニットを１枚選ぶ。選んだら、ドロップゾーンからそのカードと同名のカードを４枚まで選び、山札に戻す。このユニットを山札に戻し、その山札をシャッフルし、１枚引く。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:26401#1",
+      "_note": "Super mod hidden row G-BT06/103#1 (granted)",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 52
+      },
+      "_close": "exact",
+      "_note": "Bloom marker row: keyword 52 (filter 8 = 52 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Sylph"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "GBT06_103EN",
+    "base_score": 243
+  }
+}

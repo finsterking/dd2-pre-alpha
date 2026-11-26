@@ -1,0 +1,143 @@
+{
+  "code": "PR/0211EN",
+  "id": 32093,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Dream Team, Madre",
+  "name_jp": "溢れ出す夢 マドレ",
+  "reading_jp": "溢れ出す夢 マドレ",
+  "flavor": "",
+  "illustrator": "アカバネ",
+  "art": "../../art/printed/PR_0211EN_en.png",
+  "art_jp": "../../art/printed/PR_0211EN_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/007#0",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT04/002#1:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].conditions[2]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "BT09/047#0:steps[0].costs[1]",
+        "steps[0].selects[0]": "BT04/075#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT04/002#0:steps[0].effects[0]",
+        "steps[0].effects[2]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "keyword": 0,
+        "active_kind": 0,
+        "active_value": 0,
+        "flags": 0,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].kind": 1007,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].conditions[2].zone": "0x60001",
+        "steps[0].conditions[2].filters": 0,
+        "steps[0].conditions[2].filter": 0,
+        "steps[0].conditions[2].filter_value": 0,
+        "steps[0].conditions[2].count": 4,
+        "steps[0].conditions[2].count_compare": 1,
+        "steps[0].costs[0].zone": "0x60001",
+        "steps[0].costs[0].cost": "0x4000b",
+        "steps[0].selects[0].filter_value": 32094,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 442,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].action": 441
+      },
+      "_note": "Legion (TD14's legion_act: DZ-BT09/008#0's shape on BT09/007#0's ACT VC frame, no LB): opponent's vanguard grade 3+, 1007, four or more drop cards; four drop cards to the deck bottom; up to one Dream Team, Dios (id 30094) from the deck: 442, 441, shuffle",
+      "text": "{ACT}{{VC}}:{i:55} \"Dream Team, Dios\" (If your opponent's vanguard is grade 3 or greater, this unit may return four cards from your drop zone into your deck once, search your deck for the specified card, and Legion)",
+      "text_jp": "{ACT}{{VC}}:[Legion 20000]\"Dream Team, Dios\"(If your opponent's vanguard is grade 3 or greater, this unit may return four cards from your drop zone into your deck once, search your deck for the specified card, and Legion)",
+      "_hand": true
+    },
+    {
+      "from": "D-LBT01/053#0",
+      "set": {
+        "triggers[0].event": 162,
+        "steps[0].effects[0].amount": 5000,
+        "steps[0].conditions[0].kind": 1006,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "circle": 1
+      },
+      "_note": "D-LBT01/053#0 (RC: on an event, +N EOT) on event 162 (your other unit is returned to hand from RC), +5000, condition 1006",
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "text": "{AUTO}{{VC}}:When your unit is returned to your hand from {RC}, if this unit is Legion, this unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}{{VC}}:When your unit is returned to your hand from {RC}, if this unit is [Legion], this unit gets {POWER}5000 until end of turn.",
+      "_hand": true
+    },
+    {
+      "from": "BT02/057#0",
+      "entries": {
+        "steps[0].costs[1]": "PR/0005#0:steps[0].costs[0]",
+        "steps[0].selects[0]": "BT04/013#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "D-LBT01/016#0:steps[0].effects[0]"
+      },
+      "set": {
+        "flags": 1,
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[1].cost": "0x10002",
+        "steps[0].selects[0].zone": "0x30001",
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 28
+      },
+      "_note": "promo (EN): BT02/057#0's ACT frame, once per turn, [CB1 & SB1]: one of your rear-guards back to your hand (28)",
+      "text": "{ACT}{{VC}}:[{CB:1} & {SB:1}] Choose one of your rear-guards, and return it to your hand. This ability cannot be used for the rest of that turn.",
+      "text_jp": "{ACT}{{VC}}:[{CB:1} & Soul-Blast 1] Choose one of your rear-guards, and return it to your hand. This ability cannot be used for the rest of that turn.",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0211",
+    "base_score": 183
+  }
+}

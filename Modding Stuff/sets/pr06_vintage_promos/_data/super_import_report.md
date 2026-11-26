@@ -1,0 +1,50 @@
+# PR from the Super mod's rows
+
+imported: 143, flagged: 44, hidden imported: 22, auto: text row: 3, hidden flagged: 2, auto: stride grade +2: 1
+
+- MB/037 #0 Eradicator, Unruly Dragon: 26000#0: filter 9 value 0x2f800000 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- MB/047 #1 Invite Roaring, Inray: 15122#1: cond 808 subject_value 75 count 1 cmp 1: no mapping
+- MB/051 #1 Lady Attacker of Vacuum Collapse: 15126#1: numbers our cards never use: action 935
+- MB/052 #0 Quick-accel Dragon: 15127#0: numbers our cards never use: action 904
+- MB/063 #0 Screamin' and Shoutin' Announcer, The Mike: 17267#0: event 499 with filter 9 0x7800031d: no mapping (EV499; sub-event 0); filter 9 value 0x7800031d is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- MB/064 #1 Mysterious Creator: 17268#1: action 905 amount 131073 / None: no mapping
+- MB/068 #0 Slapstick Worker: 17270#0: action 905 amount 1 / 1: no mapping; action 905 amount 2 / 1: no mapping; action 905 amount 3 / 1: no mapping
+- MB/071 #0 Wall Ravage Dragon: 17273#0: numbers our cards never use: event 472
+- MB/075 #0 Gang Assault Dragon: 17277#0: event 499 with filter 9 0x200007c: no mapping (EV499; sub-event 14)
+- MB/077 #0 Pulsar Tamer, Eriba: 17279#0: action 912 in a CONT: amount 4097 per 0 cond_kind 0x10007: no mapping
+- MB/078 #0 Rewind Dragon: 17280#0: cond 808 subject_value 20 count 2 cmp 1: no mapping
+- MB/080 #1 Freestyle Rider: 17282#1: filter 9 value 0x37000000 is not a card id (a Super-only meaning: G sentinels' 0x2000002); numbers our cards never use: cond 369
+- MB/082 #0 Dark Cloud Snake: 32229#0: event 499 with filter 9 0x78000204: no mapping (EV499; sub-event 0); filter 9 value 0x78000204 is not a card id (a Super-only meaning: G sentinels' 0x2000002); numbers our cards never use: cond 369
+- MB/084 #1 Joyous Jiro: 32231#1: numbers our cards never use: action 1203
+- PR/0270 #0 Magical Gambler: 4464#0: steps[2].effects[0].cond_grade = 6000 is a Super G card id
+- PR/0335 #1 Light Elemental, Sunny: 26049#1: event 499 with filter 9 0x780002fa: no mapping (EV499; sub-event 2); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- PR/0372 #0 Star-vader, Mulepton: 26065#0: numbers our cards never use: action 911
+- PR/0379 hidden row 1 (ours would be 1): event 499 with filter 9 0x780002fa: no mapping (EV499; sub-event 9); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- PR/0396 #0 Raven-haired Ezel: 15169#0: numbers our cards never use: action 914
+- PR/0397 #1 Excite Battle Sister, Gelato: 15170#1: numbers our cards never use: action 938
+- PR/0443 #0 Mini Recital, Nakuru: 17288#0: numbers our cards never use: action 1065
+- PR/0445 #0 Ring Arpeggio, Mikoto: 15301#0: action 905 amount 1 / -5: no mapping
+- PR/0479 #0 Furyminute Dragon: 15331#0: numbers our cards never use: action 904
+- PR/0480 #0 Arc Saver Dragon: 15332#0: action 905 amount 1 / -7: no mapping
+- PR/0480 #1 Arc Saver Dragon: 15332#1: numbers our cards never use: action 935
+- PR/0486 #0 Steam Soldier, Gigil: 15338#0: numbers our cards never use: action 904
+- PR/0575 hidden row 2 (ours would be 2): numbers our cards never use: action 1305
+- PR/0576 #0 Dragwizard, Uscias: 17334#0: numbers our cards never use: action 1302
+- PR/0578 #2 Collision Dragon, Charging Pachycephalo: 17336#2: numbers our cards never use: cond 1331
+- PR/0582 #1 Tapering Beaver: 17340#1: numbers our cards never use: action 1302
+- PR/0651 #0 Battle Sister, Mont Blanc: 17396#0: numbers our cards never use: action 1301
+- PR/0660 #0 Messianic Lord Blaster: 17403#0: numbers our cards never use: action 1304
+- PR/0661 #0 Wandering Starhulk Ruler, Brandt: 17404#0: numbers our cards never use: action 1315
+- PR/0662 #0 Time-seizing Gear Cat: 17405#0: numbers our cards never use: action 1311
+- PR/0662 #1 Time-seizing Gear Cat: 17405#1: numbers our cards never use: action 1312
+- PR/0685 #1 Masquerade Master, Harri: 17424#1: numbers our cards never use: action 1318
+- PR/0686 #1 Pirate King of the Roseate Twilight, Nightrose: 17425#1: cond 808 subject_value 4 count 3 cmp 1: no mapping; numbers our cards never use: action 1317
+- PR/0686 #2 Pirate King of the Roseate Twilight, Nightrose: 17425#2: numbers our cards never use: action 1327
+- PR/0692 #0 Esteemed Champion: 32239#0: event 499 with filter 9 0x78000219: no mapping (EV499; sub-event 0); filter 9 value 0x78000219 is not a card id (a Super-only meaning: G sentinels' 0x2000002); numbers our cards never use: action 1242
+- PR/0694 #0 Pulsar, Poppins Pony: 32241#0: numbers our cards never use: action 1207
+- PR/0703 #0 Imbrian Dragon: 32250#0: numbers our cards never use: cond 369
+- PR/0713 #1 Felicitate Taro: 32260#1: numbers our cards never use: action 1203
+- PR/0739 #0 Hopping Balloon: 32286#1: event 499 with filter 9 0x78000203: no mapping (EV499; sub-event 0); filter 9 value 0x78000203 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- PR/0740 #0 Dewey the Ghostie: 32287#1: event 499 with filter 9 0x78000203: no mapping (EV499; sub-event 0); filter 9 value 0x78000203 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- PR/0750 #1 Bearlock: 32297#1: numbers our cards never use: action 1371
+- PR/0750 #2 Bearlock: 32297#2: numbers our cards never use: action 1373

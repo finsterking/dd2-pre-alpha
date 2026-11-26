@@ -1,0 +1,46 @@
+{
+  "code": "BT16/S09",
+  "id": 17959,
+  "base": "BT09/039",
+  "ability_table": "BT09",
+  "name": "Brawler, Big Bang Slash Dragon",
+  "name_jp": "喧嘩屋 ビッグバンスラッシュ・ドラゴン",
+  "reading_jp": "喧嘩屋 ビッグバンスラッシュ・ドラゴン",
+  "flavor": "",
+  "illustrator": "椿春雨",
+  "art": "../../art/printed/BT16_S09_en.png",
+  "art_jp": "../../art/printed/BT16_S09_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 31,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-LBT01/053#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "steps[0].conditions[0].filter_value": 204,
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "D-LBT01/053#0 (RC: your vanguard's attack hits, +N EOT) with a vanguard with Brawler (part 204), +3000",
+      "text": "{AUTO}{{RC}}:When your vanguard with \"Brawler\" in its card name's attack hits, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：あなたのカード名に「喧嘩屋」を含むヴァンガードのアタックがヒットした時、そのターン中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "BT16/019"
+}

@@ -1,0 +1,48 @@
+{
+  "code": "D-PR/1498",
+  "id": 13708,
+  "base": "DZ-BT08/041",
+  "name": "3rd Lyrical Stars Cup, Mikoto Saito",
+  "name_jp": "第3回リリステカップ 西塔ミコト",
+  "reading_jp": "ダイ3カイリリステカップ サイトウミコト",
+  "flavor": "",
+  "flavor_jp": "",
+  "illustrator": "©VANGUARD Divinez　Character Design ©2021-2025 CLAMP・ST　illust:HOKKAIDO Azmacy inc.",
+  "art": "art/D-PR_1498_jp.png",
+  "art_jp": "art/D-PR_1498_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Lyrical Monasterio",
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "rarity": 17,
+    "race": 0,
+    "race2": 0,
+    "skill": 1,
+    "persona": 0,
+    "sentinel": 1,
+    "attack": "Sound2"
+  },
+  "copies": 4,
+  "_worker": "D_ks_st_lm",
+  "_printings": [
+    "D-PR/1499"
+  ],
+  "abilities": [
+    {
+      "from": "DZ-BT01/054#0",
+      "text": "{CONT}:Sentinel (You may only have up to four cards with \"{CONT}:Sentinel\" in a deck)",
+      "text_jp": "{CONT}：守護者（守護者を持つカードはデッキに合計４枚まで入れられる）",
+      "_note": "Monju DZ-BT01/054#0 unchanged: circle-less CONT with keyword 1 (Sentinel), no steps."
+    },
+    {
+      "from": "DZ-BT01/054#1",
+      "text": "{AUTO}:When this unit is put on {GC}, choose one of your units, and it cannot be hit until end of that battle. If your hand has two or more cards, choose a card from hand, and discard it.",
+      "text_jp": "{AUTO}：このユニットが{GC}に置かれた時、あなたのユニットを１枚選び、そのバトル中、ヒットされない。あなたの手札が２枚以上なら、手札から１枚選び、捨てる。",
+      "_note": "Monju DZ-BT01/054#1 unchanged: event 6 put on GC; step 0 select one of your units (zone 0x250000) -> action 13 cannot be hit until end of that battle; step 1 if hand >= 2 (kind 7 zone 0x40001) choose 1 from hand and discard (action 27)."
+    }
+  ],
+  "_status": "exact",
+  "_sentinel_fix": "2026-11-02 (user: 2025 PR sentinels not counted as Sentinels, more than 4 allowed): master +0x54 sentinel flag set (stats \"sentinel\": 1); the base DZ-BT08/056 etc. is not a sentinel"
+}

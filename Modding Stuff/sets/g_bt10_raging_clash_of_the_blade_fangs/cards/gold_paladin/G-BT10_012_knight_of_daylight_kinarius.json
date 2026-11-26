@@ -1,0 +1,67 @@
+{
+  "code": "G-BT10/012",
+  "id": 25112,
+  "base": "BT09/036",
+  "ability_table": "BT09",
+  "name": "Knight of Daylight, Kinarius",
+  "name_jp": "昼光の騎士 キナリウス",
+  "reading_jp": "昼光の騎士 キナリウス",
+  "flavor": "",
+  "illustrator": "麻谷知世",
+  "art": "../../art/printed/G-BT10_012_en.png",
+  "art_jp": "../../art/printed/G-BT10_012_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15582#0",
+      "_note": "Super mod row G-BT10/012#0 (their card 15582), imported as is; remapped steps[0].conditions[1].filter_value = 441, steps[0].conditions[0].kind = 1000, steps[0].conditions[0].zone = 0, steps[0].conditions[0].subject = 50",
+      "set": {
+        "steps[0].conditions[1].filter_value": 441,
+        "steps[0].conditions[0].kind": 1000,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].subject": 50
+      },
+      "text": "{CONT}{{RC}}Unite (Active if you have called two or more cards to {RC} or {GC} during this turn):If you have a vanguard with \"Gurguit\" in its card name, this unit gets {POWER}4000.",
+      "text_jp": "{CONT}【{RC}】結束（このターン中、あなたが{RC}か{GC}に２枚以上コールしていれば有効）：あなたの「グルグウィント」を含むヴァンガードがいるなら、このユニットの{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "super:15582#1",
+      "_note": "Super mod row G-BT10/012#1 (their card 15582), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002",
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002"
+      },
+      "text": "{AUTO}{GB:1}:[Choose a card from your hand, and discard it] When this unit is placed on {RC}, you may pay the cost. If you do, look at three cards from the top of your deck, call a card from among them to {RC}, and put the rest on the bottom of your deck in any order.",
+      "text_jp": "{AUTO}{GB:1}：[あなたの手札から１枚選び、捨てる]このユニットが{RC}に登場した時、コストを払ってよい。払ったら、あなたの山札の上から３枚見て、１枚を{RC}にコールし、残りのカードを山札の下に好きな順番で置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT10_012EN",
+    "base_score": 209
+  }
+}

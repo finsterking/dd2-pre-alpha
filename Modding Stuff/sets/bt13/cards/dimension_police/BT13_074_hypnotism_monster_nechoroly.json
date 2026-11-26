@@ -1,0 +1,70 @@
+{
+  "code": "BT13/074",
+  "id": 14904,
+  "base": "BT08/027",
+  "ability_table": "BT09",
+  "name": "Hypnotism Monster, Nechoroly",
+  "name_jp": "催眠怪獣 ネコロリー",
+  "reading_jp": "催眠怪獣 ネコロリー",
+  "flavor": "",
+  "illustrator": "丸山浩",
+  "art": "../../art/printed/BT13_074_en.png",
+  "art_jp": "../../art/printed/BT13_074_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 6,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT08/091#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/048#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "BT09/012#1:steps[0].effects[0]"
+      },
+      "set": {
+        "triggers[0].filters": 2,
+        "triggers[0].filter": "0x10010",
+        "triggers[0].filter_value": 14,
+        "triggers[0].filter2": 8,
+        "triggers[0].filter2_value": 26,
+        "steps[0].effects[0].amount": 1
+      },
+      "_note": "BT08/091#0 (event 30) with trigger clan 14 + filter 8 = 26, cost soul, draw 1",
+      "_close": "exe-checked 2026-11-07 (notes/vgsim/vgsim_exe_verify_20261107.md): trigger filter 8 = card_has_keyword on the event card's live card (record_filter_pairs 0x1400b200b)",
+      "text": "{AUTO}{{RC}}:[Put this unit into your soul] When an attack hits a vanguard during the battle this unit boosted ({i:38}) a <<Dimension Police>> with {LB:4}, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]このユニットが{LB:4}を持つ《ディメンジョンポリス》を{i:38}（ブースト）したバトル中、アタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Alien"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT13_074EN",
+    "base_score": 208
+  }
+}

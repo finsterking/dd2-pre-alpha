@@ -1,0 +1,61 @@
+{
+  "code": "EB06/027",
+  "id": 17487,
+  "base": "EB02/014",
+  "ability_table": "BT09",
+  "name": "PR♥ISM-Smile, Coro",
+  "name_jp": "PR♥ISM-S コロ",
+  "reading_jp": "PR♥ISM-S コロ",
+  "flavor": "",
+  "illustrator": "さくらねこ",
+  "art": "../../art/printed/EB06_027_en.png",
+  "art_jp": "../../art/printed/EB06_027_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "_note": "Forerunner (BT09/028#0)",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_hand": true
+    },
+    {
+      "from": "BT08/066#0",
+      "set": {
+        "triggers[0].event": 124,
+        "triggers[0].filter_value": 21
+      },
+      "_note": "BT08/066#0 (you may return this unit to the hand) on event 124 (your other rear-guard is returned to the hand by any effect: FightActReturnHand fires it for every return, 0x1400f43ae; retail D-PR/190#0). Until 0.1.x event 162, which the game fires only when the effect's source is on VC (0x1400f43cb)",
+      "text": "{AUTO}{{RC}}:When another of your <<Bermuda Triangle>> is returned to your hand from {RC}, you may return this unit to your hand.",
+      "text_jp": "{AUTO}【{RC}】：他のあなたの《バミューダ△》が{RC}から手札に戻された時、このユニットを手札に戻してよい。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "EB06_027EN",
+    "base_score": 203
+  }
+}

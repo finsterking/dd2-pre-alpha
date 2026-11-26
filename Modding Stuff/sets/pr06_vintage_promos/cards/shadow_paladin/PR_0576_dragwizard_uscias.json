@@ -1,0 +1,66 @@
+{
+  "code": "PR/0576",
+  "id": 27405,
+  "base": "BT04/024",
+  "ability_table": "BT09",
+  "name": "Dragwizard, Uscias",
+  "name_jp": "竜刻魔道士 ウスキアス",
+  "reading_jp": "竜刻魔道士 ウスキアス",
+  "flavor": "",
+  "illustrator": "篠丸峰山",
+  "art": "../../art/printed/PR_0576_en.png",
+  "art_jp": "../../art/printed/PR_0576_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only: Super row 17334#0 flagged",
+      "_close": "INEXACT: text only (numbers our cards never use: action 1302)",
+      "text": "{ACT}{{RC}}{1/TURN}Ritual 3 (Active if there are three or more grade 1 cards in your drop zone):[{CB:1}] If you have a vanguard with \"Luard\" in its card name, choose a grade 1 card from your drop zone, and increase this unit's {i:11} by the chosen card's {i:11} until end of turn. You may put that card on the bottom of your deck.",
+      "text_jp": "{ACT}【{RC}】{1/TURN}儀式３（あなたのドロップゾーンにグレード１が３枚以上で有効）：[{CB:1}]あなたの「ルアード」を含むヴァンガードがいるなら、ドロップゾーンからグレード１のカードを１枚選び、そのターン中、このユニットのパワーを増やす。増やす数値は、選んだカードのパワーである。そのカードを山札の下に置いてよい。",
+      "_hand": true
+    },
+    {
+      "from": "super:17334#1",
+      "_note": "Super mod row PR/0576#1 (their card 17334), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002",
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002"
+      },
+      "text": "{AUTO}{{RC}}{GB:1}:[Choose one of your other rear-guards, and retire it] When this unit's attack hits, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[他のあなたのリアガードを１枚選び、退却させる]このユニットのアタックがヒットした時、コストを払ってよい。払ったら、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0576",
+    "base_score": 203
+  }
+}

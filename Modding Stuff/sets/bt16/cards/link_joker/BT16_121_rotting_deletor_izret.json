@@ -1,0 +1,59 @@
+{
+  "code": "BT16/121",
+  "id": 17921,
+  "base": "BT09/070",
+  "ability_table": "BT09",
+  "name": "Rotting Deletor, Izret",
+  "name_jp": "朽ち果てる根絶者 ヰズレット",
+  "reading_jp": "朽ち果てる根絶者 ヰズレット",
+  "flavor": "",
+  "illustrator": "たにめそ",
+  "art": "../../art/printed/BT16_121_en.png",
+  "art_jp": "../../art/printed/BT16_121_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 6,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].effects[0].amount": 2000
+      },
+      "_note": "BT04/013#0 (placed on RC: another of your units +N EOT), no cost, +2000",
+      "text": "{AUTO}:When this unit is placed on {RC}, choose another of your units, and that unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時、他のあなたのユニットを１枚選び、そのターン中、{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Alien"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT16_121EN",
+    "base_score": 139
+  }
+}

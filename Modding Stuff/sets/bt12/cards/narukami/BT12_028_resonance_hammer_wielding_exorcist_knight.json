@@ -1,0 +1,54 @@
+{
+  "code": "BT12/028",
+  "id": 14228,
+  "base": "BT09/040",
+  "ability_table": "BT09",
+  "name": "Resonance Hammer Wielding Exorcist Knight",
+  "name_jp": "鳴動魔槌の呪禁騎士",
+  "reading_jp": "鳴動魔槌の呪禁騎士",
+  "flavor": "",
+  "illustrator": "村上ヒサシ",
+  "art": "../../art/printed/BT12_028_en.png",
+  "art_jp": "../../art/printed/BT12_028_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 1,
+    "power": 4000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Hammer"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT05/036#0",
+      "set": {
+        "triggers[0].filter_value": 251
+      },
+      "text": "{AUTO}{{RC}}:[{SB:1}] When this unit boosts ({i:38}) a unit with \"Dungaree\" in its card name, you may pay the cost. If you do, the boosted ({i:38}) unit gets {POWER}6000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：[{SB:1}]このユニットがカード名に「ダンガリー」を含むユニットを{i:38}（ブースト）した時、コストを払ってよい。払ったら、そのバトル中、{i:38}（ブースト）されたユニットの{POWER}6000。",
+      "_todo": true,
+      "_auto": "same shape as BT05/036#0: \"Blaster\"->\"Dungaree\" at triggers[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT12_028EN",
+    "base_score": 189
+  }
+}

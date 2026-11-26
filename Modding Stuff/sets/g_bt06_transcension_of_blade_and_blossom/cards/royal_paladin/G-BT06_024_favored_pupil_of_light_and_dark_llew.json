@@ -1,0 +1,82 @@
+{
+  "code": "G-BT06/024",
+  "id": 22344,
+  "base": "BT01/002",
+  "ability_table": "BT09",
+  "name": "Favored Pupil of Light and Dark, Llew",
+  "name_jp": "光と闇の愛弟子 リュー",
+  "reading_jp": "光と闇の愛弟子 リュー",
+  "flavor": "",
+  "illustrator": "茶壱",
+  "art": "../../art/printed/G-BT06_024_en.png",
+  "art_jp": "../../art/printed/G-BT06_024_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26166#0",
+      "set": {
+        "triggers[0].filter_value": 476,
+        "triggers[0].filter2_value": 0,
+        "triggers[0].join": 2,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 2,
+        "triggers[0].filter2": 0,
+        "triggers[1].join": 2,
+        "triggers[1].event": 54,
+        "triggers[1].filters": 1,
+        "triggers[1].filter": 2,
+        "triggers[1].filter_value": 477
+      },
+      "_note": "Super row 26166#0 with its OR pair split into two event-54 triggers (part Barcgal / part Flogal)",
+      "_close": "exact",
+      "text": "{AUTO}{{RC}}:When this unit is boosted ({i:38}) by a unit named \"Blaster-friend, Barcgal\" or \"Floral Paladin, Flogal\", until end of that battle, this unit gets {POWER}3000 and \"{AUTO}{{RC}}:[{CB:1} & Put this unit into your soul] At the end of the battle that this unit attacked a vanguard, you may pay the cost. If you do, search your deck for up to one grade 2 card with \"Blaster\" in its card name, call it to {RC}, shuffle your deck, and that unit gets {POWER}3000 until end of turn.\".",
+      "text_jp": "{AUTO}【{RC}】：このユニットが、「ブラスターフレンド ばーくがる」か「フローラルパラディン ふろうがる」に、ブーストされた時、そのバトル中、このユニットの{POWER}3000し、『{AUTO}【{RC}】：[{CB:1}，このユニットをソウルに置く]このユニットがヴァンガードにアタックしたバトルの終了時、コストを払ってよい。払ったら、山札から「ブラスター」を含むグレード２のカードを１枚まで探し、{RC}にコールし、その山札をシャッフルし、そのターン中、そのユニットの{POWER}3000。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:26166#1",
+      "_note": "Super mod hidden row G-BT06/024#1 (granted)",
+      "set": {
+        "steps[0].effects[1].amount": 3000,
+        "steps[0].effects[2].amount": 0,
+        "steps[0].effects[1].duration": 1,
+        "steps[0].effects[2].duration": 0,
+        "steps[0].effects[1].action": 1,
+        "steps[0].effects[2].action": 12,
+        "steps[0].effects[1].target": "0x1f0000",
+        "steps[0].effects[2].target": 1
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT06_024EN",
+    "base_score": 203
+  }
+}

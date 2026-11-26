@@ -1,0 +1,76 @@
+{
+  "code": "BT13/070",
+  "id": 14900,
+  "base": "BT08/044",
+  "ability_table": "BT09",
+  "name": "Fusion Monster, Bugreed",
+  "name_jp": "合成怪獣 バグリード",
+  "reading_jp": "合成怪獣 バグリード",
+  "flavor": "",
+  "illustrator": "丸山浩",
+  "art": "../../art/printed/BT13_070_en.png",
+  "art_jp": "../../art/printed/BT13_070_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 6,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/010#0",
+      "entries": {
+        "steps[0].conditions[1]": "BT08/046#0:steps[0].conditions[0]",
+        "steps[0].effects[0]": "BT04/012#1:steps[0].effects[0]"
+      },
+      "set": {
+        "circle_count": 2,
+        "circle": "0x20001",
+        "steps[0].conditions[0].filter_value": 14,
+        "steps[0].effects[0].amount": 1
+      },
+      "_note": "BT04/010#0 (attacks a vanguard) on VC/RC, clan 14 vanguard, battle opponent's power <= 8000 (BT08/046#0), grants hidden row #1 until end of battle",
+      "text": "{AUTO}{{VC}/{RC}}:When this unit attacks a vanguard, if you have a <<Dimension Police>> vanguard, and the battle opponent's {i:11} is 8000 or less, until end of that battle, this unit gets \"{AUTO}{{VC}/{RC}}:When this unit's attack hits, draw a card.\".",
+      "text_jp": "{AUTO}【{VC}/{RC}】：このユニットがヴァンガードにアタックした時、あなたの《ディメンジョンポリス》のヴァンガードがいて、バトル相手のパワーが8000以下なら、そのバトル中、このユニットは『{AUTO}【{VC}/{RC}】：このユニットのアタックがヒットした時、１枚引く。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "BT08/087#0",
+      "clear": [
+        "steps[0].conditions[0]",
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "kind": 0,
+        "flags": 0
+      },
+      "_note": "hidden row #1: this unit's attack hits, draw",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Alien"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT13_070EN",
+    "base_score": 208
+  }
+}

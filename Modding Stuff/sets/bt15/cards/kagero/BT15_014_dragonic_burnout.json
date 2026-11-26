@@ -1,0 +1,75 @@
+{
+  "code": "BT15/014",
+  "id": 17614,
+  "base": "BT01/014",
+  "ability_table": "BT09",
+  "name": "Dragonic Burnout",
+  "name_jp": "ドラゴニック・バーンアウト",
+  "reading_jp": "ドラゴニック・バーンアウト",
+  "flavor": "The Overlord shall even surpass the end.",
+  "illustrator": "イトウヨウイチ",
+  "art": "../../art/printed/BT15_014_en.png",
+  "art_jp": "../../art/printed/BT15_014_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 60,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "steps": {
+        "1": "BT01/002#0:0"
+      },
+      "entries": {
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+        "steps[0].selects[0]": "BT06/028#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "EB03/028#0:steps[1].effects[1]",
+        "steps[1].conditions[0]": "DZ-LBT01/023#0:steps[1].conditions[0]",
+        "steps[1].costs[0]": "PR/0005#0:steps[0].costs[0]"
+      },
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "steps": 2,
+        "steps[0].conditions[0].filter_value": 8,
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 2,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[1].costs[0].cost": "0x10002",
+        "flags": "0x10000"
+      },
+      "_note": "BT04/013#0 frame (placed on RC, Kagero vanguard): up to one card with Overlord (part 2) from the drop zone to the deck bottom (action 41); step 1 'if you put a card this way' (kind 28 + flags 0x10000, as DZ-LBT01/023#0): [SB1], BT01/002#0's retire of an opponent's rear-guard",
+      "_close": "2026-11-06 (user: 'puts the overlord back but does not then ask to pay a cost of Soul Blast 1'): step 1 used kind 45, which is the game's 'if you CALLED a card' (DZ-BT03/037 #1 checks its call two steps earlier), so it never held after a deck-bottom move; now kind 28 as DZ-LBT01/023 'you may put it on the bottom of the deck. If you put a card, [EB3]'.",
+      "text": "{AUTO}:[{SB:1}] When this unit is placed on {RC}, if you have a <<Kagero>> vanguard, you may choose a card with \"Overlord\" in its card name from your drop zone, and put it on the bottom of your deck. If you put a card on the bottom of your deck this way, you may pay the cost. If you do, choose one of your opponent's rear-guards, and retire it.",
+      "text_jp": "{AUTO}：[{SB:1}]このユニットが{RC}に登場した時、あなたの《かげろう》のヴァンガードがいるなら、あなたのドロップゾーンからカード名に「オーバーロード」を含むカードを１枚選び、山札の下に置いてよい。置いたら、コストを払ってよい。払ったら、相手のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Flame Dragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "BT15_014EN",
+    "base_score": 203
+  }
+}

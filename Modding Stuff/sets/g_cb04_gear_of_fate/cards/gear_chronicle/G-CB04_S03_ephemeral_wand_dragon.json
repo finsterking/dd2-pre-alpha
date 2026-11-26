@@ -1,0 +1,56 @@
+{
+  "code": "G-CB04/S03",
+  "id": 23533,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Ephemeral Wand Dragon",
+  "name_jp": "イフェメラルワンド・ドラゴン",
+  "reading_jp": "イフェメラルワンド・ドラゴン",
+  "flavor": "",
+  "illustrator": "増田幹生",
+  "art": "../../art/printed/G-CB04_S03_en.png",
+  "art_jp": "../../art/printed/G-CB04_S03_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 12,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14614#0",
+      "_note": "Super mod row G-CB04/004#0 (their card 14614), imported as is; remapped steps[0].costs[1].filter_value = 469, keyword = 16, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "steps[0].costs[1].filter_value": 469,
+        "keyword": 16,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{{VC}}{GB:2}:[{SB:1} & Choose a face down card with \"Chronoscommand\" in its card name from your G zone, and turn it face up] When this unit attacks or is attacked by a vanguard, you may pay the cost. If you do, this unit gets {POWER}10000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】{GB:2}：[{SB:1}，Ｇゾーンから裏の「クロノスコマンド」を含むカードを１枚選び、表にする]このユニットがヴァンガードに、アタックするかアタックされた時、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}10000。",
+      "_hand": true
+    },
+    {
+      "from": "super:14614#1",
+      "_note": "Super mod row G-CB04/004#1 (their card 14614), imported as is; remapped triggers[0].filter_value = 469",
+      "set": {
+        "triggers[0].filter_value": 469
+      },
+      "text": "{AUTO}{{VC}}:[Choose a face down card from your G zone, and turn it face up] During your turn, when your G unit with \"Chronoscommand\" in its card name {i:30}, you may pay the cost. If you do, choose one of your vanguards, and it gets {POWER}10000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】：[Ｇゾーンから裏のカードを１枚選び、表にする]あなたのターン中、あなたの「クロノスコマンド」を含むＧユニットが{i:30}した時、コストを払ってよい。払ったら、あなたのヴァンガードを１枚選び、そのターン中、{POWER}10000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-CB04/004"
+}

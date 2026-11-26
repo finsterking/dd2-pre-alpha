@@ -1,0 +1,73 @@
+{
+  "code": "G-CHB01/S06",
+  "id": 24206,
+  "base": "BT08/011",
+  "ability_table": "BT09",
+  "name": "Tenacious Maiden, Noel",
+  "name_jp": "頑強の乙女 ノエル",
+  "reading_jp": "頑強の乙女 ノエル",
+  "flavor": "",
+  "illustrator": "やまだ六角",
+  "art": "../../art/printed/G-CHB01_S06_en.png",
+  "art_jp": "../../art/printed/G-CHB01_S06_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14898#0",
+      "set": {
+        "steps[1].conditions[0].filter_value": 426,
+        "steps[1].effects[0].action": 21,
+        "steps[1].effects[0].amount": 0
+      },
+      "_note": "Super row 14898#0: GB2 [discard 1], Ranunculus VG (part 426): this unit can attack from the back row until end of turn = retail action 21 (D-BT04/013#1) duration 1",
+      "_close": "exact (as G-CB04/025: their 924 = retail 21)",
+      "text": "{ACT}{{RC}}{GB:2}:[Choose a card from your hand, and discard it] If you have a vanguard with \"Ranunculus\" in its card name, until end of turn, this unit gets \"{CONT}{{RC}}:This unit can attack a vanguard from the back row.\".",
+      "text_jp": "{ACT}【{RC}】{GB:2}：[あなたの手札から１枚選び、捨てる]あなたの「ラナンキュラス」を含むヴァンガードがいるなら、そのターン中、このユニットは『{CONT}【{RC}】：このユニットは後列からヴァンガードにアタックできる。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:14898#1",
+      "_note": "Super mod row G-CHB01/009#1 (their card 14898), imported as is; remapped triggers[0].event = 64, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 1, triggers[0].filter2 = 0, triggers[0].filter2_value = 0, triggers[0].filter_value = 24109",
+      "set": {
+        "triggers[0].event": 64,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[0].filter_value": 24109
+      },
+      "text": "Bloom-{AUTO}{{RC}}:When your other unit with the same card name as this unit is placed on {RC}, all of your units in the same column as this unit get {POWER}4000 until end of turn.",
+      "text_jp": "開花-{AUTO}【{RC}】：このユニットと同名の他のあなたのユニットが{RC}に登場した時、そのターン中、このユニットと同じ縦列にいるあなたのユニットすべての{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 52
+      },
+      "_close": "exact",
+      "_note": "Bloom marker row: keyword 52 (filter 8 = 52 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-CHB01/009"
+}

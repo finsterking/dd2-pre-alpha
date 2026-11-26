@@ -1,0 +1,77 @@
+{
+  "code": "G-TD02/006",
+  "id": 31026,
+  "base": "BT01/002",
+  "ability_table": "BT09",
+  "name": "Knight of Twin Sword",
+  "name_jp": "ナイト・オブ・ツインソード",
+  "reading_jp": "ナイト・オブ・ツインソード",
+  "flavor": "",
+  "illustrator": "藤真拓哉",
+  "art": "../../art/printed/G-TD02_006_en.png",
+  "art_jp": "../../art/printed/G-TD02_006_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/002#0",
+      "clear": [],
+      "set": {
+        "triggers[0].join": 1,
+        "triggers[0].event": 12,
+        "triggers[1].join": 0,
+        "triggers[1].event": 0,
+        "steps[0].selects[0].number": "0x10002",
+        "steps[0].selects[0].place": 0,
+        "steps[0].selects[0].grade": 2,
+        "steps[0].selects[0].grade_compare": 5,
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 3,
+        "steps[0].selects[0].filter_value": 31026,
+        "circle_count": 1,
+        "circle": 2,
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "keyword": 15
+      },
+      "_note": "BT04/002#0 (deck search, call, shuffle) on event 12: RC: attacks a vanguard, if boosted [CB1]: up to one grade 2 card not named Knight of Twin Sword (filter 3 = different name from id 31026); Generation Break 1 = keyword 15",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].conditions[0]": "DZ-BT08/070#1:steps[0].conditions[0]"
+      },
+      "text": "{AUTO}{{RC}}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):[{CB:1}] When this unit attacks a vanguard, if this unit is boosted ({i:38}), you may pay the cost. If you do, search your deck for up to one grade 2 card not named \"Knight of Twin Sword\", call it to {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）：[{CB:1}]このユニットがヴァンガードにアタックした時、このユニットが{i:38}（ブースト）されているなら、コストを払ってよい。払ったら、あなたの山札から「ナイト・オブ・ツインソード」以外のグレード２のカードを１枚まで探し、{RC}にコールし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD02_006EN",
+    "base_score": 203
+  }
+}

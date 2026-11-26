@@ -1,0 +1,54 @@
+{
+  "code": "BT12/080",
+  "id": 14280,
+  "base": "BT07/019",
+  "ability_table": "BT09",
+  "name": "Amon's Follower, Phu Geenlin",
+  "name_jp": "アモンの眷族 フウ・ジンリン",
+  "reading_jp": "アモンの眷族 フウ・ジンリン",
+  "flavor": "",
+  "illustrator": "村枝賢一",
+  "art": "../../art/printed/BT12_080_en.png",
+  "art_jp": "../../art/printed/BT12_080_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Dependency"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT05/014#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 250
+      },
+      "text": "{AUTO}{{RC}}:When this unit attacks, if you have a vanguard with \"Amon\" in its card name, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがアタックした時、あなたのカード名に「アモン」を含むヴァンガードがいるなら、そのバトル中、このユニットの{POWER}3000。",
+      "_todo": true,
+      "_auto": "same shape as BT05/014#0: \"Blaster\"->\"Amon\" at steps[0].conditions[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT12_080EN",
+    "base_score": 207
+  }
+}

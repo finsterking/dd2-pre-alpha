@@ -1,0 +1,58 @@
+{
+  "code": "TD12/006",
+  "id": 14606,
+  "base": "BT08/009",
+  "ability_table": "BT09",
+  "name": "Dimensional Robo, Kaizard",
+  "name_jp": "次元ロボ カイザード",
+  "reading_jp": "次元ロボ カイザード",
+  "flavor": "",
+  "illustrator": "大張正己(STUDIO G-1NEO)",
+  "art": "../../art/printed/TD12_006_en.png",
+  "art_jp": "../../art/printed/TD12_006_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Gun"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB01/034#2",
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "triggers[0].filter_value": 14,
+        "steps[0].effects_count": 1
+      },
+      "_note": "EB01/034#2 with clan 14, no critical",
+      "text": "{AUTO}:When a <<Dimension Police>> rides this unit, choose your vanguard, and that unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}：《ディメンジョンポリス》がこのユニットにライドした時、あなたのヴァンガードを１枚選び、そのターン中、{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "TD12_006EN",
+    "base_score": 208
+  }
+}

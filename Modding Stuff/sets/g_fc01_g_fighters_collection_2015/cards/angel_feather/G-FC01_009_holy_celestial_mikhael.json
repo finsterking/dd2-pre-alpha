@@ -1,0 +1,72 @@
+{
+  "code": "G-FC01/009",
+  "id": 31479,
+  "base": "BT09/005",
+  "ability_table": "BT09",
+  "name": "Holy Celestial, Mikhael",
+  "name_jp": "聖霊守護天使 ミカエル",
+  "reading_jp": "聖霊守護天使 ミカエル",
+  "flavor": "",
+  "illustrator": "ともひと",
+  "art": "../../art/printed/G-FC01_009_en.png",
+  "art_jp": "../../art/printed/G-FC01_009_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 4,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 9,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを {VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:5379#1",
+      "set": {
+        "steps[0].conditions[0].filter_value": 214,
+        "steps[1].conditions[0].filter_value": 214,
+        "steps[2].conditions[0].filter_value": 214,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x360006",
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[0].zone": "0x360006",
+        "steps[2].conditions[0].kind": 5,
+        "steps[2].conditions[0].zone": "0x360006",
+        "steps[2].conditions[2].kind": 1076,
+        "steps[2].conditions[2].zone": 0,
+        "steps[2].conditions[2].count": 0,
+        "steps[2].conditions[2].count_compare": 0
+      },
+      "_note": "Super row 5379#1 (ACT VC 1/turn [CB1], Celestial heart: deck top to damage, a face-up damage card to RC; then, if a face up damage card has the heart's name (gc1.c 1076, test build), that unit +5000): heart conditions 733 -> 0x360006 (auto); their condition 885 -> 1076",
+      "text": "{ACT}{{VC}}{1/TURN}:[{CB:1}] If you have a heart card with \"Celestial\" in its card name, put the top card of your deck into your damage zone, choose a face up card from your damage zone, and call it to {RC}. Then, if your damage zone has a face up card with the same card name as your heart card, the unit called with this effect gets {POWER}5000 until end of turn.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{CB:1}]あなたのカード名に「守護天使」を含むハーツカードがあるなら、あなたの山札の上から１枚をダメージゾーンに置き、あなたのダメージゾーンから表のカードを１枚選び、 {RC}にコールする。さらに、あなたのダメージゾーンにあなたのハーツカードと同名の表のカードがあるなら、そのターン中、この効果でコールされたユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "gfc01_009",
+    "base_score": 189
+  }
+}

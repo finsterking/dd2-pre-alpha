@@ -1,0 +1,65 @@
+{
+  "code": "G-TCB01/S09",
+  "id": 22309,
+  "base": "BT08/016",
+  "ability_table": "BT09",
+  "name": "Ancient Dragon, Spinocommando",
+  "name_jp": "古代竜 スピノコマンドー",
+  "reading_jp": "古代竜 スピノコマンドー",
+  "flavor": "",
+  "illustrator": "moi",
+  "art": "../../art/printed/G-TCB01_S09_en.png",
+  "art_jp": "../../art/printed/G-TCB01_S09_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 10,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 41,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26080#0",
+      "_note": "Super mod row G-TCB01/014#0 (their card 26080), imported as is; remapped steps[1].selects[0].filter_value = 22224",
+      "set": {
+        "steps[1].selects[0].filter_value": 22224
+      },
+      "text": "{AUTO}{{VC}}{LB:4}:[Choose one of your rear-guards, and retire it] At the end of your turn, you may pay the cost. If you do, choose up to one grade 3 card from your soul, and ride it as {STAND}. If you rode a card, choose up to one card named \"Ancient Dragon, Spinocommando\" from your soul, put it into your hand, and draw a card.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}：[あなたのリアガードを１枚選び、退却させる]あなたのターンの終了時、コストを払ってよい。払ったら、ソウルからグレード３のカードを１枚まで選び、{STAND}でライドする。ライドしたら、ソウルから「古代竜 スピノコマンドー」を１枚まで選び、手札に加え、１枚引く。",
+      "_hand": true
+    },
+    {
+      "from": "super:26080#1",
+      "_note": "Super row 26080#1 with its grant of hidden row #2",
+      "_close": "exact",
+      "set": {},
+      "text": "{AUTO}:When this unit is placed on {VC}, until end of turn, this unit gets \"{AUTO}{{VC}}:[{CB:1}-card with \"Ancient Dragon\" in its card name] When your rear-guard with \"Ancient Dragon\" in its card name is put into the drop zone during your turn, you may pay the cost. If you do, call that card to an open {RC}.\".",
+      "text_jp": "{AUTO}：このユニットが{VC}に登場した時、そのターン中、このユニットは『{AUTO}【{VC}】：[{CB:1}-「古代竜」を含むカード]あなたのターン中、あなたの「古代竜」を含むリアガードがドロップゾーンに置かれた時、コストを払ってよい。払ったら、そのカードをユニットのいない{RC}にコールする。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:26080#2",
+      "set": {
+        "steps[0].conditions[0].kind": 1011,
+        "triggers[0].filter_value": 219,
+        "steps[0].costs[0].filter_value": 219
+      },
+      "_note": "Super row 26080#2 with their 382 -> 1011 (it is your turn)",
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-TCB01/014"
+}

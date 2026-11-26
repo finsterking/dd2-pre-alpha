@@ -1,0 +1,384 @@
+{
+ "deck": "720",
+ "games": 30,
+ "wins": 20,
+ "rounds": [
+  {
+   "round": 1,
+   "games": 10,
+   "wins": 3,
+   "tested": [
+    "patch guard_enough5",
+    "pick BT08/093 1 best",
+    "patch no_reride3",
+    "no BT08/019 1"
+   ],
+   "kept": [
+    "patch guard_enough5",
+    "patch no_reride3"
+   ],
+   "at": "2026-11-18 16:48"
+  },
+  {
+   "round": 2,
+   "games": 10,
+   "wins": 8,
+   "tested": [
+    "pick BT08/093 1 best",
+    "patch call_front",
+    "act_no TD07/009 0"
+   ],
+   "kept": [
+    "pick BT08/093 1 best"
+   ],
+   "at": "2026-11-18 16:52"
+  },
+  {
+   "round": 3,
+   "games": 10,
+   "wins": 9,
+   "tested": [
+    "patch boost_vanguard"
+   ],
+   "kept": [],
+   "at": "2026-11-18 16:52"
+  }
+ ],
+ "mistakes": {
+  "coach guard: chose guard, better no (more) guard": {
+   "times": 10,
+   "games": 7,
+   "gap": 308.79,
+   "cand": null,
+   "last": 28
+  },
+  "took nothing from an 'up to' pick: BT08/093 #1 Officer Cadet, Erikk": {
+   "times": 10,
+   "games": 10,
+   "gap": 0.0,
+   "cand": [
+    "pick",
+    "BT08/093",
+    1,
+    "best"
+   ],
+   "last": 20
+  },
+  "coach ride: chose ride, better no ride": {
+   "times": 5,
+   "games": 3,
+   "gap": 22.17,
+   "cand": [
+    "patch",
+    "no_reride3"
+   ],
+   "last": 6
+  },
+  "coach guard: chose guard, better guard": {
+   "times": 2,
+   "games": 1,
+   "gap": 167.61,
+   "cand": null,
+   "last": 4
+  },
+  "coach attack: chose RG attacks VG boosted, better VG attacks VG boosted": {
+   "times": 3,
+   "games": 3,
+   "gap": 76.41,
+   "cand": null,
+   "last": 27
+  },
+  "coach main: chose end main phase, better call to back": {
+   "times": 2,
+   "games": 2,
+   "gap": 47.05,
+   "cand": [
+    "patch",
+    "boost_vanguard"
+   ],
+   "last": 26
+  },
+  "coach ab_use: chose yes, better no (BT08/019 #1 Emerald Shield, Paschal)": {
+   "times": 2,
+   "games": 2,
+   "gap": 172.47,
+   "cand": [
+    "no",
+    "BT08/019",
+    1
+   ],
+   "last": 10
+  },
+  "coach main: chose act, better call to back (BT08/093 #1 Officer Cadet, Erikk)": {
+   "times": 1,
+   "games": 1,
+   "gap": 1.4,
+   "cand": [
+    "act_no",
+    "BT08/093",
+    1
+   ],
+   "last": 10
+  },
+  "coach main: chose end main phase, better call to front": {
+   "times": 5,
+   "games": 4,
+   "gap": 94.31,
+   "cand": [
+    "patch",
+    "call_front"
+   ],
+   "last": 18
+  },
+  "coach trigger: chose power to a standing unit, better power to a rested unit": {
+   "times": 4,
+   "games": 4,
+   "gap": 210.97,
+   "cand": null,
+   "last": 19
+  },
+  "coach main: chose act, better call to front (TD07/009 #0 Tear Knight, Cyprus)": {
+   "times": 3,
+   "games": 3,
+   "gap": 69.81,
+   "cand": [
+    "act_no",
+    "TD07/009",
+    0
+   ],
+   "last": 27
+  },
+  "coach main: chose act, better act (TD07/009 #0 Tear Knight, Cyprus)": {
+   "times": 1,
+   "games": 1,
+   "gap": 8.09,
+   "cand": [
+    "act_no",
+    "TD07/009",
+    0
+   ],
+   "last": 14
+  },
+  "coach ab_select: chose pick, better pick (TD07/010 #0 Accelerated Command)": {
+   "times": 1,
+   "games": 1,
+   "gap": 23.35,
+   "cand": null,
+   "last": 24
+  },
+  "coach attack: chose RG attacks VG boosted, better RG attacks VG boosted": {
+   "times": 1,
+   "games": 1,
+   "gap": 15.67,
+   "cand": null,
+   "last": 24
+  },
+  "coach trigger: chose power to a standing unit, better power to the attacker": {
+   "times": 1,
+   "games": 1,
+   "gap": 15.12,
+   "cand": null,
+   "last": 26
+  },
+  "coach ab_cost: chose cost, better cost (BT08/019 #1 Emerald Shield, Paschal)": {
+   "times": 1,
+   "games": 1,
+   "gap": 87.74,
+   "cand": null,
+   "last": 28
+  },
+  "coach main: chose swap, better call to front": {
+   "times": 1,
+   "games": 1,
+   "gap": 15.26,
+   "cand": null,
+   "last": 29
+  }
+ },
+ "tested": {
+  "patch guard_enough5": {
+   "seen": 4,
+   "n": 200,
+   "base": 117,
+   "with": 132,
+   "up": 18,
+   "down": 3,
+   "z": 3.27,
+   "at_game": 10,
+   "tries": 1,
+   "seeds": [
+    31,
+    37
+   ],
+   "confirm": [
+    116,
+    133,
+    200
+   ],
+   "z2": 4.12,
+   "cpu": [
+    0,
+    0,
+    0
+   ],
+   "z3": 0.0,
+   "kept": true
+  },
+  "pick BT08/093 1 best": {
+   "seen": 10,
+   "n": 200,
+   "base": 146,
+   "with": 156,
+   "up": 14,
+   "down": 4,
+   "z": 2.36,
+   "at_game": 20,
+   "tries": 2,
+   "seeds": [
+    131,
+    137
+   ],
+   "confirm": [
+    155,
+    166,
+    200
+   ],
+   "z2": 2.52,
+   "cpu": [
+    0,
+    0,
+    0
+   ],
+   "z3": 0.0,
+   "kept": true
+  },
+  "patch no_reride3": {
+   "seen": 3,
+   "n": 200,
+   "base": 132,
+   "with": 152,
+   "up": 28,
+   "down": 8,
+   "z": 3.33,
+   "at_game": 10,
+   "tries": 1,
+   "seeds": [
+    31,
+    37
+   ],
+   "confirm": [
+    133,
+    155,
+    200
+   ],
+   "z2": 4.16,
+   "cpu": [
+    0,
+    0,
+    0
+   ],
+   "z3": 0.0,
+   "kept": true
+  },
+  "no BT08/019 1": {
+   "seen": 2,
+   "n": 200,
+   "base": 152,
+   "with": 147,
+   "up": 3,
+   "down": 8,
+   "z": -1.51,
+   "at_game": 10,
+   "tries": 1,
+   "seeds": [
+    31,
+    37
+   ],
+   "kept": false
+  },
+  "patch call_front": {
+   "seen": 4,
+   "n": 200,
+   "base": 164,
+   "with": 164,
+   "up": 0,
+   "down": 0,
+   "z": 0.0,
+   "at_game": 20,
+   "tries": 1,
+   "seeds": [
+    31,
+    37
+   ],
+   "kept": false
+  },
+  "act_no TD07/009 0": {
+   "seen": 2,
+   "n": 200,
+   "base": 164,
+   "with": 161,
+   "up": 0,
+   "down": 3,
+   "z": -1.73,
+   "at_game": 20,
+   "tries": 1,
+   "seeds": [
+    31,
+    37
+   ],
+   "kept": false
+  },
+  "patch boost_vanguard": {
+   "seen": 2,
+   "n": 200,
+   "base": 164,
+   "with": 163,
+   "up": 7,
+   "down": 8,
+   "z": -0.26,
+   "at_game": 30,
+   "tries": 1,
+   "seeds": [
+    31,
+    37
+   ],
+   "kept": false
+  }
+ },
+ "kept": {
+  "rules": [],
+  "picks": [
+   [
+    "BT08/093",
+    1,
+    "best"
+   ]
+  ],
+  "patches": [
+   "guard_enough5",
+   "no_reride3"
+  ]
+ },
+ "learned": [
+  [
+   "patch",
+   "guard_enough5"
+  ],
+  [
+   "patch",
+   "no_reride3"
+  ],
+  [
+   "pick",
+   "BT08/093",
+   1,
+   "best"
+  ]
+ ],
+ "file_sig": "override:aba0b1f2742e",
+ "name": "720 Blue Storm Dragon, Maelstrom (vintage)",
+ "ai": 6720,
+ "reg": "vintage",
+ "p2": "greedy",
+ "vs": "720"
+}

@@ -1,0 +1,75 @@
+{
+  "code": "G-FC03/012",
+  "id": 22553,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Beast-Slayer Military Deity, Tyr",
+  "name_jp": "滅獣軍神 テュール",
+  "reading_jp": "滅獣軍神 テュール",
+  "flavor": "",
+  "illustrator": "タダ",
+  "art": "../../art/printed/G-FC03_012_en.png",
+  "art_jp": "../../art/printed/G-FC03_012_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 52,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:31110#1",
+      "_note": "Super row 31110#1 (SB3, look at the deck top, top or bottom, grant row 2 until end of turn, action 88)",
+      "_close": "exact",
+      "set": {},
+      "text": "{ACT}{{VC}}{1/TURN}:[{SB:3}] Look at the top card of your deck, put it on the top or bottom of your deck, and until end of turn, this unit gets \"{AUTO}{{VC}}:When your drive check reveals a grade 1 or greater card, you may {SC:3}.\".",
+      "text_jp": "{ACT}【{VC}】【ターン１回】：[{SB:3}]山札の上から１枚見て、山札の上か下に置き、そのターン中、このユニットは『{AUTO}【{VC}】：あなたのドライブチェックでグレード１以上のカードがでた時、{SC:3}してよい。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:31110#2",
+      "set": {
+        "triggers[0].event": "0x1010d",
+        "triggers[0].grade": 1,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "_note": "granted row 2 (VC): this unit's drive check reveals grade >= 1 (event 0x1010d = 269 with compare 1 grade 1, retail BT07/013#0 shape) -> you may SC3",
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "gfc03_012",
+    "base_score": 139
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "code": "D-BT12/EX31",
+  "id": 18071,
+  "base": "D-SS10/T01",
+  "name": "The Quintuplets' Memories",
+  "name_jp": "五等分の思い出",
+  "reading_jp": "ゴトウブンノオモイデ",
+  "flavor": "",
+  "flavor_jp": "",
+  "illustrator": "©春場ねぎ・講談社／映画「五等分の花嫁」製作委員会",
+  "art": "art/DZ-BT02_EX31_en_portrait.png",
+  "art_jp": "art/D-BT12_EX31_jp_portrait.png",
+  "illust_art": "art/D-BT12_EX31_jp.png",
+  "_art_note": "printed landscape: face = the print turned 90 degrees clockwise (fetch_images.py), illustration = a crop of the landscape print",
+  "illust_crop": "28,28,240,267",
+  "stats": {
+    "nation": 0,
+    "race": 0,
+    "race2": 0
+  },
+  "copies": 0,
+  "token": {
+    "row": 0,
+    "count": 1,
+    "position": 21,
+    "kind": 0
+  },
+  "_note": "CREST (card type 23 from the base Dragheart, Luard D-SS10/T01): not owned and not in a deck; one copy sits in the fight token table and \"you get a ... crest\" moves it to the crest zone (effect target 0x280001 + target_filter 1 = this id, action 200, as D-SS03/003). See registry.json \"crest\".",
+  "_collab": "quintuplets",
+  "_card_kind": "Others",
+  "_en_print": "DZ-BT02/EX31EN",
+  "abilities": [
+    {
+      "from": "DZ-BT07/081#1",
+      "_note": "text-only row. \"You cannot ride cards other than <Quintuplet>\" = owner MK's ride lock table row {18071, 82} (collab_mk.c). \"Your order zone is also regarded as memory\" has no row of its own (CR 17.14.1.1: no meaning in the rules, referenced by other effects): every memory effect of the set works on the order zone and asks for this crest",
+      "text": "{CONT}:You cannot ride cards other than <Quintuplet>, and your order zone is also regarded as memory.",
+      "text_jp": "{CONT}：あなたは〈五つ子〉以外のカードにライドできず、あなたのオーダーゾーンは思い出としても扱う。"
+    },
+    {
+      "from": "DZ-BT07/081#1",
+      "_note": "text-only row; done by the engine (collab_qq.c): while a player has this crest, every card that is not race 82 and would be put into that player's order zone (FightActPutOrderZone: effects, and the rule placement of a played set order) is put into the drop by the game's own FightActPutDrop instead",
+      "text": "{CONT}:When a card other than <Quintuplet> would be put into your memory, put it into drop instead.",
+      "text_jp": "{CONT}：あなたの思い出に〈五つ子〉以外のカードを置く際、かわりにドロップに置く。"
+    },
+    {
+      "from": "D-PR/1067#0",
+      "entries": {
+        "steps[0].costs[0]": "DZ-BT03/032#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "DZ-BT03/032#0:steps[0].effects[0]",
+        "steps[1].selects[0]": "D-LBT04/060#0:steps[1].selects[0]",
+        "steps[1].effects[0]": "DZ-BT04/044#0:steps[0].effects[0]",
+        "steps[2].conditions[0]": "D-BT10/013#3:steps[1].conditions[0]",
+        "steps[2].conditions[1]": "D-BT10/013#3:steps[1].conditions[0]",
+        "steps[2].selects[0]": "D-BT06/041#0:steps[1].selects[0]",
+        "steps[2].selects[1]": "D-BT10/013#3:steps[1].selects[0]",
+        "steps[2].effects[0]": "DZ-BT08/016#1:steps[1].effects[0]",
+        "steps[2].effects[1]": "D-BT10/013#3:steps[2].effects[0]",
+        "steps[3].effects[0]": "D-BT10/013#3:steps[2].effects[0]",
+        "steps[4].selects[0]": "BT03/036#0:steps[2].selects[0]",
+        "steps[4].effects[0]": "BT03/036#0:steps[2].effects[0]"
+      },
+      "set": {
+        "kind": 3,
+        "circle_count": 0,
+        "circle": 0,
+        "circle2": 0,
+        "keyword": 0,
+        "flags": 1,
+        "steps": 5,
+        "steps[0].conditions_count": 0,
+        "steps[0].costs_count": 1,
+        "steps[0].selects_count": 0,
+        "steps[0].effects_count": 1,
+        "steps[0].effects[0].target_number": 206,
+        "steps[1].conditions_count": 0,
+        "steps[1].costs_count": 0,
+        "steps[1].selects_count": 1,
+        "steps[1].selects[0].filters": 1,
+        "steps[1].selects[0].filter": 7,
+        "steps[1].selects[0].filter_value": 82,
+        "steps[1].selects[0].number": 65537,
+        "steps[1].selects[0].chooser": 256,
+        "steps[1].effects_count": 1,
+        "steps[2].conditions_count": 2,
+        "steps[2].conditions[0].count_compare": 65536,
+        "steps[2].conditions[1].filter": 105,
+        "steps[2].conditions[1].filter_value": 0,
+        "steps[2].costs_count": 0,
+        "steps[2].selects_count": 2,
+        "steps[2].selects[1].cond_kind": 18,
+        "steps[2].selects[1].cond_count": 0,
+        "steps[2].effects_count": 2,
+        "steps[2].effects[0].target": 1835008,
+        "steps[2].effects[0].cond_kind": 18,
+        "steps[2].effects[0].cond_count": 0,
+        "steps[2].effects[1].action": 84,
+        "steps[2].effects[1].cond_kind": 18,
+        "steps[2].effects[1].cond_count": 1,
+        "steps[3].conditions_count": 0,
+        "steps[3].costs_count": 0,
+        "steps[3].selects_count": 0,
+        "steps[3].effects_count": 1,
+        "steps[3].effects[0].action": 84,
+        "steps[4].conditions_count": 0,
+        "steps[4].costs_count": 0,
+        "steps[4].selects_count": 1,
+        "steps[4].effects_count": 1
+      },
+      "_note": "ACT in the crest zone (the game lists the ACTs of every card of the fighter, crest cards only in the crest zone, as its Energy Generator). step 0 [SB1], look at engine number 206 = your vanguard's grade; step 1 choose up to one <Quintuplet>, remember it (174); step 2 if it is a unit card (filter 10) AND has the name of a card in your order zone (engine filter 105): choice \"call it\" (select 0x3f0000 in call mode) / \"memory\" (84); step 3 (no condition) the remembered card into memory: zone 0x3f0000 only holds a remembered card that has NOT moved since (target_collect case 63 reads the store in mode 2 = record version == live version), so it is empty after a call or after step 2 put the card into memory, and it catches every other case: not a same-named unit, or \"call\" chosen and nothing called; step 4 the rest on the bottom in any order (select mode 5, Drangal BT03/036). Models: Zorga D-BT10/013#3 (\"do A or B with the chosen card\", zone 0x3f0000) and Shena D-BT06/041#0 (choice + call select / other move behind cond_kind 18 in one step)",
+      "text": "{ACT}{1/TURN}:{COST}[{SB:1}], look at the same number of cards from the top of your deck as your vanguard's grade, choose up to one <Quintuplet> from among them, put it into memory, and put the rest on the bottom of the deck in any order. If you chose a unit card with the same card name as a card in your memory, you may call it to {RC} instead of putting it into memory.",
+      "text_jp": "{ACT}{1/TURN}：{COST}[{SB:1}]することで、あなたの山札を上から、あなたのヴァンガードのグレードと同じ枚数見て、〈五つ子〉を１枚まで選び、思い出に置き、残りを山札の下に望む順で置く。あなたの思い出にそれと同名があるユニットカードを選んだら、思い出に置くかわりに{RC}にコールしてよい。"
+    }
+  ],
+  "choices": [
+    {
+      "ability": 2,
+      "step": 2,
+      "label_ids": [
+        3050,
+        3051
+      ],
+      "options": [
+        {
+          "en": "Call it to {RC}.",
+          "jp": "{RC}にコールする。"
+        },
+        {
+          "en": "Put it into memory.",
+          "jp": "思い出に置く。"
+        }
+      ]
+    }
+  ],
+  "_status": "exact",
+  "_engine": "engine v10.6.96 (collab_qq.c): ride lock: MK table row {18071, 82}; non-<Quintuplet> -> drop (FightActPutOrderZone detour); dynamic number 206 (above modtool's 130-199 note); filter type 105",
+  "_test": [
+    "the ACT is offered from the crest (crest zone list) once a turn; with a grade 3 vanguard it looks at three cards",
+    "choose a unit whose name is already in memory: Call / Memory prompt; an order card or a new name: straight to memory",
+    "choose Call and (if the game lets you) back out of the circle choice: the card must be in memory, not on the deck bottom",
+    "a non-<Quintuplet> set order played while you have the crest goes to the drop after it resolves (its \"when put into the order zone\" abilities do not trigger)",
+    "memory cards show in the order zone list for both players; they stay there for the rest of the fight"
+  ]
+}

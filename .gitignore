@@ -1,0 +1,55 @@
+# Version control covers mod source, tools, and research only.
+# Retail game data, generated caches, and staged candidates stay out of history:
+# they are large, regenerable, and in the retail case must never be redistributed.
+
+# ---------------------------------------------------------------- retail game
+/VGDD2.exe
+/app/
+/overlay/
+*.dll
+*.dll.backup
+cream_api.ini
+
+# Retail extraction and derived dumps. Regenerable from the game files.
+Modding Stuff/analysis/extracted/
+Modding Stuff/analysis/*.csv
+Modding Stuff/analysis/data_lpkg.index.bin
+Modding Stuff/analysis/lpkg_test/
+Modding Stuff/analysis/generated/
+Modding Stuff/analysis/vendor/
+
+# ------------------------------------------------------- generated / staged
+modloader/cache/
+modloader/native/build/
+Modding Stuff/output/staged_caches/
+Modding Stuff/output/staged_mods/
+Modding Stuff/output/staged_builds/
+Modding Stuff/output/backups/
+Modding Stuff/output/archive/
+Modding Stuff/output/test-temp/
+Modding Stuff/output/cleanup_pending_*/
+Modding Stuff/output/smoke_pack_mods/
+
+# Effect bundles are content-addressed build output. build/current.json is the
+# single committed pointer and is re-added explicitly below.
+mods/*/effects_v2/build/bundles/
+
+# ------------------------------------------------------------- mod artwork
+# Large binary asset archives; rebuilt by the asset tooling.
+mods/*/assets.lpkg
+mods/*/assets.lpkg.*
+mods/*/assets/
+
+# ------------------------------------------------------------------ scratch
+__pycache__/
+*.pyc
+*.pyo
+*.obj
+*.log
+
+# ----------------------------------------------------------------- re-adds
+!mods/*/effects_v2/build/current.json
+
+# Claude Code personal settings (vgsim Studio inbox hook, this PC's paths)
+.claude/settings.local.json
+Modding Stuff/bench_*/

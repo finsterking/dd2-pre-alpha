@@ -1,0 +1,87 @@
+{
+  "code": "G-BT10/066",
+  "id": 25166,
+  "base": "BT08/078",
+  "ability_table": "BT09",
+  "name": "Fullfire Elk",
+  "name_jp": "フルファイアエルク",
+  "reading_jp": "フルファイアエルク",
+  "flavor": "",
+  "illustrator": "コガラツ",
+  "art": "../../art/printed/G-BT10_066_en.png",
+  "art_jp": "../../art/printed/G-BT10_066_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 10,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15728#0",
+      "clear": [
+        "steps[1].selects[0]"
+      ],
+      "set": {
+        "steps[0].selects[0].filter": 8,
+        "steps[0].selects[0].filter_value": 62,
+        "steps[1].effects[0].action": 88,
+        "steps[1].effects[0].amount": 1,
+        "steps[1].effects_count": 2,
+        "steps[1].effects[1].index": 1,
+        "steps[1].effects[1].action": 919,
+        "steps[1].effects[1].target": "0x1b0000",
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].kind": 1074,
+        "steps[1].conditions[0].filter": 8,
+        "steps[1].conditions[0].filter_value": 201,
+        "steps[1].selects_count": 0,
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].target_filters": 0,
+        "steps[1].effects[0].target_filter": 0,
+        "steps[1].effects[0].target_filter_value": 0,
+        "steps[1].effects[0].cond_kind": 0
+      },
+      "_note": "Super row 15728#0: retired from RC (144 + 1074), choose your unit with engorge (filter 8 = 62), not engorged -> marker row 1 (88, until end of turn) + 919 on it",
+      "_close": "INEXACT: 'you may' is not asked (always engorges); exe 919 on a CHOSEN unit is unverified (gc1.c reads the effect's targets; only 0x210000 is proven, G-TCB01)",
+      "text": "{AUTO}:When this unit is retired from {RC}, choose one of your units with the engorge ability, and if that unit is not engorged, you may have it become engorged until end of turn.",
+      "text_jp": "{AUTO}：このユニットが{RC}から退却した時、あなたの暴喰能力を持つユニットを１枚選び、そのユニットが暴喰状態でないなら、そのターン中、暴喰状態にしてよい。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 201,
+        "kind": 0
+      },
+      "_note": "engorged (state 1) marker row: keyword 201",
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT10_066EN",
+    "base_score": 208
+  }
+}

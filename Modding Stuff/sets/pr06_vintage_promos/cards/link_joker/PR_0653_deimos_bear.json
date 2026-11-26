@@ -1,0 +1,54 @@
+{
+  "code": "PR/0653",
+  "id": 27418,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Deimos Bear",
+  "name_jp": "ダイモス・ベアー",
+  "reading_jp": "ダイモス・ベアー",
+  "flavor": "",
+  "illustrator": "ひがし",
+  "art": "../../art/printed/PR_0653_en.png",
+  "art_jp": "../../art/printed/PR_0653_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 26,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17398#0",
+      "_note": "Super mod row PR/0653#0 (their card 17398), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002",
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002"
+      },
+      "text": "{AUTO}{{RC}}{GB:1}:[{REST} this unit & Lock it] When your other unit attacks, you may pay the cost. If you do, the unit that attacked gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[このユニットを{REST}し、呪縛する]あなたの他のユニットがアタックした時、コストを払ってよい。払ったら、そのバトル中、アタックしたユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0653",
+    "base_score": 139
+  }
+}

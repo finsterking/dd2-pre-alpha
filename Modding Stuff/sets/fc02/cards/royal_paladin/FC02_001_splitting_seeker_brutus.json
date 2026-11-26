@@ -1,0 +1,162 @@
+{
+  "code": "FC02/001",
+  "id": 32001,
+  "base": "BT03/018",
+  "ability_table": "BT09",
+  "name": "Splitting Seeker, Brutus",
+  "name_jp": "両断の探索者 ブルータス",
+  "reading_jp": "両断の探索者 ブルータス",
+  "flavor": "",
+  "illustrator": "Hirokorin",
+  "art": "../../art/printed/FC02_001_en.png",
+  "art_jp": "../../art/printed/FC02_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/007#0",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT04/002#1:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].conditions[2]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "BT09/047#0:steps[0].costs[1]",
+        "steps[0].selects[0]": "BT04/075#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT04/002#0:steps[0].effects[0]",
+        "steps[0].effects[2]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "keyword": 0,
+        "active_kind": 0,
+        "active_value": 0,
+        "flags": 0,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].kind": 1007,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].conditions[2].zone": "0x60001",
+        "steps[0].conditions[2].filters": 0,
+        "steps[0].conditions[2].filter": 0,
+        "steps[0].conditions[2].filter_value": 0,
+        "steps[0].conditions[2].count": 4,
+        "steps[0].conditions[2].count_compare": 1,
+        "steps[0].costs[0].zone": "0x60001",
+        "steps[0].costs[0].cost": "0x4000b",
+        "steps[0].selects[0].filter_value": 32028,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 442,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].action": 441
+      },
+      "_note": "Legion (TD14's legion_act: DZ-BT09/008#0's shape on BT09/007#0's ACT VC frame, no LB): opponent's vanguard grade 3+, 1007, four or more drop cards; four drop cards to the deck bottom; up to one Combined Strength Seeker, Locrinus (id 30028) from the deck: 442, 441, shuffle",
+      "text": "{ACT}{{VC}}:{i:55} \"Combined Strength Seeker, Locrinus\" (If your opponent's vanguard is grade 3 or greater, this unit may return four cards from your drop zone into your deck once, search your deck for the specified card, and Legion)",
+      "text_jp": "{ACT}【{VC}】：{i:55} 「合力の探索者 ロクリヌス」（相手ヴァンガードがグレード３以上なら、このユニットは１度だけドロップゾーンから４枚山札に戻し、山札から指定カードを探し、双闘できる）",
+      "_hand": true
+    },
+    {
+      "from": "BT04/018#1",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].selects[0]": "BT04/013#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/092#0:steps[0].effects[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 404,
+        "steps[0].conditions[0].kind": 1006,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].selects[0].zone": "0x10007",
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 404,
+        "steps[0].selects[0].number": "0x40001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].amount": 3000,
+        "steps[0].effects[0].duration": 1
+      },
+      "_note": "BT04/018#1 (VC: attacks a vanguard) with [CB1 of Seeker cards] (may pay), condition 1006: up to four front row units with Seeker (zone 0x10007) +3000 EOT",
+      "text": "{AUTO}{{VC}}:[{CB:1}-card with \"Seeker\" in its card name] When this unit attacks a vanguard, if this unit is Legion, you may pay the cost. If you do, choose up to four units in your front row with \"Seeker\" in its card name, and those units get {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}-カード名に「探索者」を含むカード]このユニットがヴァンガードにアタックした時、このユニットが双闘しているなら、コストを払ってよい。払ったら、あなたの前列のカード名に「探索者」を含むユニットを４枚まで選び、そのターン中、{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "BT04/002#0",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].join": 1,
+        "triggers[0].event": 1,
+        "triggers[1].join": 0,
+        "triggers[1].event": 0,
+        "steps[0].selects[0].number": "0x10002",
+        "steps[0].selects[0].place": 0,
+        "steps[0].selects[0].grade": 0,
+        "steps[0].selects[0].grade_compare": 0,
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 1,
+        "steps[0].selects[0].filter_value": 32028,
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 404
+      },
+      "_note": "BT04/002#0 (deck search, call, shuffle) on event 1: [CB1 of Seeker cards] (may pay), up to one Combined Strength Seeker, Locrinus called",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]"
+      },
+      "text": "{AUTO}:[{CB:1}-card with \"Seeker\" in its card name] When this unit is placed on {VC}, you may pay the cost. If you do, search your deck for up to one card named \"Combined Strength Seeker, Locrinus\", call it to {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}：[{CB:1}-カード名に「探索者」を含むカード]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、あなたの山札から「合力の探索者 ロクリヌス」を１枚まで探し、{RC}にコールし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "-",
+    "img": "FC02_001EN",
+    "base_score": 203
+  }
+}

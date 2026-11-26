@@ -1,0 +1,72 @@
+{
+  "code": "DZ-BT05/EX35",
+  "id": 18135,
+  "base": "DZ-BT03/078",
+  "name": "Magical Time Plus",
+  "name_jp": "マジカルタイムプラス",
+  "reading_jp": "マジカルタイムプラス",
+  "flavor": "",
+  "flavor_jp": "",
+  "illustrator": "©SEGA",
+  "art": "art/DZ-BT05_EX35a_jp.png",
+  "art_jp": "art/DZ-BT05_EX35a_jp.png",
+  "illust_crop": "88,70,282,289",
+  "stats": {
+    "nation": "Keter Sanctuary",
+    "grade": 0,
+    "power": 0,
+    "shield": 0,
+    "race": 84,
+    "race2": 0,
+    "rarity": 2,
+    "persona": 0
+  },
+  "copies": 4,
+  "_collab": "loveberry",
+  "_card_kind": "Set Order",
+  "_dump_record": "DZ-BT05/EX35a",
+  "abilities": [
+    {
+      "from": "DZ-BT03/078#0",
+      "set": {
+        "steps[0].conditions[0].filter": 7,
+        "steps[0].conditions[0].filter_value": 83
+      },
+      "text": "(After a set order is played, put it into the order zone)\nPlay this if you have a <Fashionable Witch> vanguard!",
+      "text_jp": "（セットオーダーはプレイ後、オーダーゾーンに置く）\nあなたのヴァンガードが〈オシャレ魔女〉ならプレイできる！",
+      "_note": "set order play row of the base Monitored Tryst DZ-BT03/078#0 (kind 4, step 0 condition \"you have a vanguard ...\") with the vanguard filter = <Fashionable Witch> (filter 7 = 83)."
+    },
+    {
+      "from": "D-PR/1140#1",
+      "steps": {
+        "2": "DZ-BT07/048#0:1"
+      },
+      "entries": {
+        "steps[0].costs[0]": "D-BT02/046#0:steps[0].costs[0]",
+        "steps[0].costs[1]": "D-PR/1140#1:steps[0].costs[0]",
+        "steps[0].selects[0]": "DZ-BT07/048#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "DZ-BT07/048#0:steps[0].effects[0]",
+        "steps[1].selects[0]": "DZ-BT07/048#0:steps[0].selects[0]"
+      },
+      "clear": [
+        "steps[1].conditions[0]"
+      ],
+      "set": {
+        "steps": 3,
+        "steps[0].selects[0].filter": 7,
+        "steps[0].selects[0].filter_value": 83,
+        "steps[1].selects[0].filters": 2,
+        "steps[1].selects[0].filter": 7,
+        "steps[1].selects[0].filter_value": 84,
+        "steps[1].selects[0].filter2": 185,
+        "steps[1].selects[0].filter2_value": 1
+      },
+      "text": "{ACT}{Order Zone}:{COST}[{CB:1} & bind this card], search your deck or drop for up to one <Fashionable Witch>, reveal it and put it into hand. Then, search your deck or drop for up to one Fashion Magic Card written on the revealed card, and put it into the order zone. If you searched the deck, shuffle the deck.",
+      "text_jp": "{ACT}【オーダーゾーン】：{COST}[{CB:1}，このカードをバインドする]ことで、あなたの、山札かドロップから〈オシャレ魔女〉を１枚まで探して公開し、手札に加える。さらに、公開したカードに書かれているオシャレまほうカードをあなたの山札かドロップから１枚まで探し、オーダーゾーンに置く。山札から探したなら、山札をシャッフルする。",
+      "_note": "{ACT}{Order Zone} of Polpollute D-PR/1140#1 (circle 8; COST [bind this card] = zone 0x230000 cost 0x10009) with CB1 in front. Step 0 (Synell DZ-BT07/048#0): search your deck or drop (zone 0x380001) for up to one <Fashionable Witch> (filter 7 = 83), reveal it and put it into hand (action 11). Step 1: search your deck or drop for up to one Fashion Magic Card (filter 7 = 84) \"written on the revealed card\" = engine filter 185 value 1 (the same card name as one of the three cards written on a card this resolution revealed, read from the reveal record, so the unit being in the hand now does not matter; nothing revealed or a unit with nothing written = no candidate) and put it into the order zone (action 84, Polpollute's step 1 effect). Step 2 = Synell's \"if you searched the deck (kind 76), shuffle\" (one shuffle at the end, as the JP text says)."
+    }
+  ],
+  "_status": "exact",
+  "_engine": "engine v10.6.96 (collab_lb.c): #1 step 1 select filter 185 (a Fashion Magic Card written on the card this resolution revealed)",
+  "_test": "Play it with a <Fashionable Witch> vanguard (not playable without one). ACT from the order zone: CB1 + this card goes to the bind zone; take e.g. Sparkling Ball, Love from the deck or drop into hand (revealed), then only Pretty Long Rolls / Cutie Pink Dress / Pink Ribbon Heels are offered from the deck and drop and the chosen one goes to the order zone; the deck is shuffled once if it was searched. Taking Fashionable Witch, Berry / Love (grade 0, nothing written) or taking no unit offers no card. A CPU must not hang on the second search when there is no candidate."
+}

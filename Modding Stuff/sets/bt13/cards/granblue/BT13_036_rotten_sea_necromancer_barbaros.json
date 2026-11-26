@@ -1,0 +1,67 @@
+{
+  "code": "BT13/036",
+  "id": 14866,
+  "base": "BT01/037",
+  "ability_table": "BT09",
+  "name": "Rotten Sea Necromancer, Barbaros",
+  "name_jp": "腐海の死霊術士 バルバロス",
+  "reading_jp": "腐海の死霊術士 バルバロス",
+  "flavor": "",
+  "illustrator": "瞑丸イヌチヨ",
+  "art": "../../art/printed/BT13_036_en.png",
+  "art_jp": "../../art/printed/BT13_036_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 20,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 17,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT07/013#0",
+      "set": {
+        "triggers[0].filter_value": 20,
+        "steps[0].costs[0].filter_value": 20,
+        "steps[0].costs[0].cost": "0x10007",
+        "steps[0].selects[0].zone": "0x60001",
+        "steps[0].selects[0].filter_value": 20
+      },
+      "_note": "BT07/013#0 (drive check grade 3, a G3+ RG pays, call to an open RC) with [retire] (type 7) and the drop zone",
+      "text": "{AUTO}{{VC}}:[Choose one of your grade 3 or greater <<Granblue>> rear-guards, and retire it] When this unit's drive check reveals a grade 3 <<Granblue>>, you may pay the cost. If you do, choose a <<Granblue>> from your drop zone, and call it to an open {RC}.",
+      "text_jp": "{AUTO}【{VC}】：[あなたのグレード３以上の《グランブルー》のリアガードを１枚選び、退却させる]このユニットのドライブチェックでグレード３の《グランブルー》がでた時、コストを払ってよい。払ったら、あなたのドロップゾーンから《グランブルー》を１枚選び、ユニットのいない{RC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "EB02/001#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 20
+      },
+      "text": "{CONT}{{VC}}:During your turn, if the number of <<Granblue>> rear-guards you have is four or more, this unit gets {POWER}3000.",
+      "text_jp": "{CONT}【{VC}】：あなたのターン中、あなたの《グランブルー》のリアガードが４枚以上なら、このユニットの{POWER}3000。",
+      "_todo": true,
+      "_auto": "same shape as EB02/001#0: <<Bermuda Triangle>>-><<Granblue>> at steps[0].conditions[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gillman"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT13_036EN",
+    "base_score": 203
+  }
+}

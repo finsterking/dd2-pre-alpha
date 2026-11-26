@@ -1,0 +1,67 @@
+{
+  "code": "BT12/021",
+  "id": 14221,
+  "base": "BT04/010",
+  "ability_table": "BT09",
+  "name": "Barrier Troop Revenger, Dorint",
+  "name_jp": "督戦の撃退者 ドリン",
+  "reading_jp": "督戦の撃退者 ドリン",
+  "flavor": "",
+  "illustrator": "Morechand",
+  "art": "../../art/printed/BT12_021_en.png",
+  "art_jp": "../../art/printed/BT12_021_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Thrust_Dark"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT02/052#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]",
+        "steps[0].selects[0]": "BT01/028#0:steps[1].selects[0]",
+        "steps[0].effects[0]": "BT01/028#0:steps[1].effects[0]"
+      },
+      "set": {
+        "circle": 2,
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 264,
+        "steps[0].conditions[0].filter_value": 218,
+        "triggers[0].join": 2,
+        "triggers[1].join": 2,
+        "triggers[1].event": 591,
+        "triggers[1].filters": 1,
+        "triggers[1].filter": 2,
+        "triggers[1].filter_value": 264
+      },
+      "text": "{AUTO}{{RC}}:When your \"Blaster Dark Revenger\" is placed on {VC} or {RC} in the same column as this unit, if you have a vanguard with \"Revenger\" in its card name, choose a card from your damage zone, and turn it face up.",
+      "text_jp": "{AUTO}【{RC}】：あなたの「ブラスター・ダーク・撃退者」がこのユニットと同じ縦列の、{VC}か{RC}に登場した時、あなたのカード名に「撃退者」を含むヴァンガードがいるなら、あなたのダメージゾーンから１枚選び、表にする。",
+      "_note": "DZ-BT02/052#0 (event 295: your unit placed on another RC in this unit's column; trigger filter on the placed card) with trigger filter 2 = 264 (name part \"Blaster Dark Revenger\": TD10/006 + BT12/S12), circle RC; condition = vanguard with \"Revenger\" (kind 5 0x20001 filter 2 = 218); choose a face-down damage card (0x70003) and turn it face up (action 128, BT01/028#0 step 1); second trigger OR-joined (join 2, as PR/0049): engine v10.6.44 event 591 = \"your other unit is placed on VC in this unit's column\" (event 119 + the game's column test: only from the back-centre RC) with the same filter 2 = 264"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT12_021EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,49 @@
+# same-shape encodings
+
+- BT11/009#1 LEFT (same shape as BT06/012#1 but a difference has no unique field)
+- BT11/024#0 <- BT05/014#0 "Blaster"->"Celestial" at steps[0].conditions[0].filter_value
+- BT11/046#0 <- BT05/014#0 "Blaster"->"Celestial" at steps[0].conditions[0].filter_value
+- BT11/018#1 <- BT04/001#0 "Blaster Dark"->"Rising Ripple, Pavroth" at steps[0].conditions[0].filter_value
+- BT11/019#0 <- BT06/010#0 《Angel Feather》-><<Aqua Force>> at steps[0].conditions[0].filter_value
+- BT11/041#0 <- BT04/001#0 "Blaster Dark"->"Silent Ripple, Sotirio" at steps[0].conditions[0].filter_value
+- BT11/042#0 LEFT (same shape as BT06/026#0 but a difference has no unique field)
+- BT11/095#0 <- BT04/001#0 "Blaster Dark"->"Starting Ripple, Alecs" at steps[0].conditions[0].filter_value
+- BT11/027#0 <- BT05/021#0 <<Neo Nectar>>-><<Genesis>> at steps[0].conditions[0].filter_value
+- BT11/056#0 <- BT09/046#0 <<Murakumo>>-><<Genesis>> at steps[0].conditions[0].filter_value
+- BT11/058#1 <- BT06/072#1 《Granblue》-><<Genesis>> at steps[1].selects[0].filter2_value
+- BT11/004#1 <- BT04/001#0 "Blaster Dark"->"Seal Dragon, Blockade" at steps[0].conditions[0].filter_value; 1000->2000 at steps[0].effects[0].amount
+- BT11/005#1 <- BT08/096#0 3000->2000 at steps[0].effects[0].amount
+- BT11/011#1 LEFT (same shape as BT01/011#1 but a difference has no unique field)
+- BT11/030#1 <- BT04/010#0 <<Shadow Paladin>>-><<Kagero>> at steps[0].conditions[0].filter_value
+- BT11/032#0 <- BT05/014#0 "Blaster"->"Seal Dragon" at steps[0].conditions[0].filter_value
+- BT11/033#0 <- BT05/036#0 "Blaster"->"Blockade" at triggers[0].filter_value
+- BT11/059#0 <- BT06/061#0 《Granblue》-><<Kagero>> at triggers[0].filter_value
+- BT11/061#0 <- BT09/046#0 <<Murakumo>>-><<Kagero>> at steps[0].conditions[0].filter_value
+- BT11/064#0 <- BT05/014#0 "Blaster"->"Seal Dragon" at steps[0].conditions[0].filter_value
+- BT11/066#0 <- BT09/046#0 <<Murakumo>>-><<Kagero>> at steps[0].conditions[0].filter_value
+- BT11/074#0 <- BT02/059#0 <<Royal Paladin>>-><<Kagero>> at steps[0].selects[0].filter_value
+- TD11/003#1 <- BT04/010#0 <<Shadow Paladin>>-><<Link Joker>> at steps[0].conditions[0].filter_value
+- TD11/006#0 <- BT05/014#0 "Blaster"->"Star-vader" at steps[0].conditions[0].filter_value
+- TD11/008#0 <- BT02/041#0 <<Spike Brothers>>-><<Link Joker>> at steps[0].conditions[0].filter_value
+- TD11/011#0 <- BT05/014#0 "Blaster"->"Star-vader" at steps[0].conditions[0].filter_value
+- TD11/012#0 <- BT06/084#0 《Gold Paladin》-><<Link Joker>> at triggers[0].filter_value
+- BT11/088#0 LEFT (same shape as BT02/042#0 but a difference has no unique field)
+- TD10/005#0 <- BT05/014#0 "Blaster"->"Revenger" at steps[0].conditions[0].filter_value
+- TD10/011#0 <- BT05/014#0 "Blaster"->"Revenger" at steps[0].conditions[0].filter_value
+- BT11/012#1 <- BT08/096#0 3000->2000 at steps[0].effects[0].amount
+- BT11/014#1 <- BT02/009#1 <<Spike Brothers>>-><<Tachikaze>> at triggers[0].filter_value
+- BT11/015#1 LEFT (same shape as BT01/011#1 but a difference has no unique field)
+- BT11/034#1 <- BT04/010#0 <<Shadow Paladin>>-><<Tachikaze>> at steps[0].conditions[0].filter_value
+- BT11/036#0 <- BT05/014#0 "Blaster"->"Ancient Dragon" at steps[0].conditions[0].filter_value
+- BT11/077#0 <- BT05/054#0 <<Murakumo>>-><<Tachikaze>> at steps[0].conditions[0].filter_value
+- BT11/079#0 <- BT05/014#0 "Blaster"->"Ancient Dragon" at steps[0].conditions[0].filter_value
+- BT11/082#1 <- BT08/074#0 "Transport Dragon, Brachioporter"->"Ancient Dragon, Tyrannolegend" at steps[0].selects[0].filter_value
+- BT11/084#0 <- BT02/048#0 <<Spike Brothers>>-><<Tachikaze>> at steps[1].conditions[0].filter_value
+
+## new mod name parts (add to mod.json name_parts)
+- 214: Celestial
+- 215: Seal Dragon
+- 216: Blockade
+- 217: Star-vader
+- 218: Revenger
+- 219: Ancient Dragon

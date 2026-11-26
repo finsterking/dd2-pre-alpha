@@ -1,0 +1,258 @@
+
+######## angel_feather
+
+BT13/001 id 14831 Cleanup Celestial, Ramiel "Яeverse"
+  #0 {ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[Choose two of your rear-guards with "Celestial" in its card name, and lock them] Choose up to three units in your front row with "Celestial" in its card name, those units get {POWER}5000 until end of turn, and if you have a face up card named "Cleanup Celestial, Ramiel "Яeverse" in your damage zone, choose one card from you
+     kind=3 circle_count=1 circle=1 keyword=26 active_kind=1 active_value=4 steps=3 s0.costs_count=1 s0.cost0.zone=0x30001 s0.cost0.filters=1 s0.cost0.filter=2 s0.cost0.filter_value=214 s0.cost0.cost=0x20022 s0.selects_count=1 s0.sel0.zone=0x10007 s0.sel0.filters=1 s0.sel0.filter=2 s0.sel0.filter_value=214 s0.sel0.number=0x30001 s0.sel0.chooser=256 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=1 s0.e0.amount=5000 s0.e0.duration=1 s1.conditions_count=1 s1.c0.zone=0x70002 s1.c0.filters=1 s1.c0.filter=1 s1.c0.filter_value=14831 s1.c0.kind=7 s1.c0.count=1 s1.c0.count_compare=1 s1.selects_count=1 s1.sel0.zone=0x7000e s1.sel0.number=0x10001 s1.effects_count=1 s1.e0.target=0x1b0000 s1.e0.action=20 s2.conditions_count=1 s2.c0.zone=0x70002 s2.c0.filters=1 s2.c0.filter=1 s2.c0.filter_value=14831 s2.c0.kind=7 s2.c0.count=1 s2.c0.count_compare=1 s2.selects_count=1 s2.sel0.zone=0x30018 s2.sel0.number=0x10001 s2.sel0.chooser=1 s2.effects_count=1 s2.e0.target=0x1b0000 s2.e0.action=137
+  #1 {CONT}{{VC}}:If you have a card named "Prophecy Celestial, Ramiel" in your soul, this unit gets {POWER}2000.
+     kind=1 circle_count=1 circle=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x80001 s0.c0.filters=1 s0.c0.filter=2 s0.c0.filter_value=270 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=2000
+  #2 {CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)
+     kind=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x10095 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=52
+
+BT13/009 id 14839 Emergency Celestial, Danielle
+  #0 {AUTO}{Damage Zone}:[{CB:1}-another card with "Celestial" in its card name] When another card is put into your damage zone, if you have an <<Angel Feather>> vanguard, you may pay the cost. If you do, call this card to {RC}, and put the top card of your deck into your damage zone.
+     kind=2 circle_count=1 circle=19 flags=0x10000 t0.join=1 t0.event=391 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=4 s0.c0.kind=5 s0.costs_count=1 s0.cost0.zone=6 s0.cost0.filters=1 s0.cost0.filter=2 s0.cost0.filter_value=214 s0.cost0.cost=0x10001 s0.selects_count=1 s0.sel0.zone=0x230000 s0.sel0.number=0x10002 s0.effects_count=2 s0.e0.target=0x1b0000 s0.e0.action=4 s0.e1.target=0x190001 s0.e1.target_number=1 s0.e1.action=319
+
+BT13/021 id 14851 Operation Celestial, Armen
+  #0 {CONT}{{VC}/{RC}}:During your turn, this unit gets {POWER}2000 for each card named "Operation Celestial, Armen" face up in your damage zone.
+     kind=1 circle_count=2 circle=0x20001 steps=4 s0.conditions_count=1 s0.c0.zone=0x70002 s0.c0.filters=1 s0.c0.filter=1 s0.c0.filter_value=14851 s0.c0.kind=7 s0.c0.count=1 s0.c0.count_compare=1 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=2000 s0.e0.duration=0x80000 s1.conditions_count=1 s1.c0.zone=0x70002 s1.c0.filters=1 s1.c0.filter=1 s1.c0.filter_value=14851 s1.c0.kind=7 s1.c0.count=2 s1.c0.count_compare=1 s1.effects_count=1 s1.e0.target=0x210000 s1.e0.action=1 s1.e0.amount=2000 s1.e0.duration=0x80000 s2.conditions_count=1 s2.c0.zone=0x70002 s2.c0.filters=1 s2.c0.filter=1 s2.c0.filter_value=14851 s2.c0.kind=7 s2.c0.count=3 s2.c0.count_compare=1 s2.effects_count=1 s2.e0.target=0x210000 s2.e0.action=1 s2.e0.amount=2000 s2.e0.duration=0x80000 s3.conditions_count=1 s3.c0.zone=0x70002 s3.c0.filters=1 s3.c0.filter=1 s3.c0.filter_value=14851 s3.c0.kind=7 s3.c0.count=4 s3.c0.count_compare=1 s3.effects_count=1 s3.e0.target=0x210000 s3.e0.action=1 s3.e0.amount=2000 s3.e0.duration=0x80000
+
+BT13/022 id 14852 Nursing Celestial, Narelle
+  #0 {AUTO}:[Choose one card with "Celestial" in its card name from your hand, and put it into your damage zone] When this unit is placed on {RC}, if you have an <<Angel Feather>> vanguard, you may pay the cost. If you do, choose one card from your damage zone, and put it into your hand.
+     kind=2 flags=0x10000 t0.join=1 t0.event=2 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=4 s0.c0.kind=5 s0.costs_count=1 s0.cost0.zone=0x40001 s0.cost0.filters=1 s0.cost0.filter=2 s0.cost0.filter_value=214 s0.cost0.cost=0x1000f s0.selects_count=1 s0.sel0.zone=0x70001 s0.sel0.number=0x10001 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=10
+
+BT13/043 id 14873 Dressing Barrage, Sathariel
+  #0 {AUTO}{{VC}/{RC}}:[Choose a card from your hand, and discard it] When this unit's attack hits, if you have an <<Angel Feather>> vanguard, you may pay the cost. If you do, draw a card.
+     kind=2 circle_count=2 circle=0x20001 flags=0x10000 t0.join=1 t0.event=24 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=4 s0.c0.kind=5 s0.costs_count=1 s0.cost0.zone=0x40001 s0.cost0.cost=0x10003 s0.effects_count=1 s0.e0.target=1 s0.e0.action=5 s0.e0.amount=1
+
+BT13/044 id 14874 Surgical Celestial, Batariel
+  #0 {CONT}{{VC}/{RC}}:During your turn, this unit gets {POWER}2000 for each card named "Operation Celestial, Armen" face up in your damage zone.
+     kind=1 circle_count=2 circle=0x20001 steps=4 s0.conditions_count=1 s0.c0.zone=0x70002 s0.c0.filters=1 s0.c0.filter=1 s0.c0.filter_value=14851 s0.c0.kind=7 s0.c0.count=1 s0.c0.count_compare=1 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=2000 s0.e0.duration=0x80000 s1.conditions_count=1 s1.c0.zone=0x70002 s1.c0.filters=1 s1.c0.filter=1 s1.c0.filter_value=14851 s1.c0.kind=7 s1.c0.count=2 s1.c0.count_compare=1 s1.effects_count=1 s1.e0.target=0x210000 s1.e0.action=1 s1.e0.amount=2000 s1.e0.duration=0x80000 s2.conditions_count=1 s2.c0.zone=0x70002 s2.c0.filters=1 s2.c0.filter=1 s2.c0.filter_value=14851 s2.c0.kind=7 s2.c0.count=3 s2.c0.count_compare=1 s2.effects_count=1 s2.e0.target=0x210000 s2.e0.action=1 s2.e0.amount=2000 s2.e0.duration=0x80000 s3.conditions_count=1 s3.c0.zone=0x70002 s3.c0.filters=1 s3.c0.filter=1 s3.c0.filter_value=14851 s3.c0.kind=7 s3.c0.count=4 s3.c0.count_compare=1 s3.effects_count=1 s3.e0.target=0x210000 s3.e0.action=1 s3.e0.amount=2000 s3.e0.duration=0x80000
+
+BT13/045 id 14875 Twinkle Knife Angel
+  #0 {ACT}{{VC}/{RC}}:[{CB:2}] This unit gets {POWER}4000 until end of turn.
+     kind=3 circle_count=2 circle=0x20001 steps=1 s0.costs_count=1 s0.cost0.cost=0x20001 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=4000 s0.e0.duration=1
+
+BT13/046 id 14876 Anesthesia Celestial, Rumael
+  #0 {CONT}{{VC}/{RC}}:During your turn, this unit gets {POWER}2000 for each card named "Operation Celestial, Armen" face up in your damage zone.
+     kind=1 circle_count=2 circle=0x20001 steps=4 s0.conditions_count=1 s0.c0.zone=0x70002 s0.c0.filters=1 s0.c0.filter=1 s0.c0.filter_value=14851 s0.c0.kind=7 s0.c0.count=1 s0.c0.count_compare=1 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=2000 s0.e0.duration=0x80000 s1.conditions_count=1 s1.c0.zone=0x70002 s1.c0.filters=1 s1.c0.filter=1 s1.c0.filter_value=14851 s1.c0.kind=7 s1.c0.count=2 s1.c0.count_compare=1 s1.effects_count=1 s1.e0.target=0x210000 s1.e0.action=1 s1.e0.amount=2000 s1.e0.duration=0x80000 s2.conditions_count=1 s2.c0.zone=0x70002 s2.c0.filters=1 s2.c0.filter=1 s2.c0.filter_value=14851 s2.c0.kind=7 s2.c0.count=3 s2.c0.count_compare=1 s2.effects_count=1 s2.e0.target=0x210000 s2.e0.action=1 s2.e0.amount=2000 s2.e0.duration=0x80000 s3.conditions_count=1 s3.c0.zone=0x70002 s3.c0.filters=1 s3.c0.filter=1 s3.c0.filter_value=14851 s3.c0.kind=7 s3.c0.count=4 s3.c0.count_compare=1 s3.effects_count=1 s3.e0.target=0x210000 s3.e0.action=1 s3.e0.amount=2000 s3.e0.duration=0x80000
+
+BT13/047 id 14877 Tender Pigeon
+  #0 {AUTO}:When this unit is placed on {RC}, choose one of your other <<Angel Feather>>, and that unit gets {POWER}2000 until end of turn.
+     kind=2 t0.join=1 t0.event=2 steps=1 s0.selects_count=1 s0.sel0.zone=0x10006 s0.sel0.filters=1 s0.sel0.filter=16 s0.sel0.filter_value=4 s0.sel0.number=0x10001 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=1 s0.e0.amount=2000 s0.e0.duration=1
+
+BT13/048 id 14878 Puncture Celestial, Gadriel
+  #0 {AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})
+     kind=2 flags=0x10000 t0.join=1 t0.event=330 steps=1 s0.selects_count=1 s0.sel0.zone=0x230000 s0.sel0.number=0x10002 s0.sel0.chooser=256 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=4
+  #1 {AUTO}{{RC}}:[{CB:1} & Put this unit into your soul] At the beginning of your ride phase, if you have an <<Angel Feather>> vanguard, you may pay the cost. If you do, put the top card of your deck into your damage zone, and at the end of that turn, choose a card from your damage zone, return it to your deck, and shuffle your deck.
+     kind=2 circle_count=1 circle=2 flags=0x10000 t0.join=1 t0.scope=1 t0.event=9 t1.scope=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=4 s0.c0.kind=5 s0.costs_count=2 s0.cost0.cost=0x10001 s0.cost1.zone=0x210000 s0.cost1.cost=0x10004 s0.effects_count=2 s0.e0.target=0x190001 s0.e0.target_number=1 s0.e0.action=137 s0.e1.target=0x230000 s0.e1.action=65 s0.e1.amount=2
+  #2 (hidden) hidden row #2: at the end of that turn, a damage card back to the deck, shuffle
+     t0.join=1 t0.scope=2 t0.event=35 steps=1 s0.selects_count=1 s0.sel0.zone=0x70001 s0.sel0.number=0x10001 s0.effects_count=2 s0.e0.target=0x1b0000 s0.e0.action=105 s0.e1.target=1 s0.e1.action=12
+
+######## aqua_force
+
+BT13/008 id 14838 Blue Wave Dragon, Tetra-drive Dragon
+  #0 {AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):At the end of the battle that this unit attacked a vanguard, if it is the second battle of that turn, until end of turn, this unit gets "{AUTO}{{VC}}:[{CB:2} & Choose two <<Aqua Force>> from your hand, and discard them] At the end of the battle that your rear-guard attacks a vanguard, if it is the fourth battle of that turn
+     kind=2 circle_count=1 circle=1 keyword=26 active_kind=1 active_value=4 t0.join=1 t0.event=123 steps=1 s0.conditions_count=1 s0.c0.kind=53 s0.c0.count=2 s0.c0.count_compare=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=88 s0.e0.amount=3 s0.e0.duration=1
+  #1 {ACT}{{VC}}:[{CB:1}] This unit gets {POWER}2000 until end of turn.
+     kind=3 circle_count=1 circle=1 steps=1 s0.costs_count=1 s0.cost0.cost=0x10001 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=2000 s0.e0.duration=1
+  #2 {CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)
+     kind=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x10095 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=52
+  #3 (hidden) hidden row #3: event 176 on VC, exactly the fourth battle, the opponent's vanguard is attacked: schedule row #4 at the end of the battle (action 25, event 16)
+     circle_count=1 circle=1 t0.join=1 t0.scope=3 t0.event=176 steps=1 s0.conditions_count=2 s0.c0.kind=53 s0.c0.count=4 s0.c0.count_compare=5 s0.c1.zone=0x20093 s0.c1.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=25 s0.e0.amount=4 s0.e0.duration=2
+  #4 (hidden) hidden row #4: [CB2 & discard two Aqua Force] stand this unit
+     flags=0x10000 t0.join=1 t0.scope=4 t0.event=16 steps=1 s0.costs_count=2 s0.cost0.cost=0x20001 s0.cost1.zone=0x40001 s0.cost1.filters=1 s0.cost1.filter=16 s0.cost1.filter_value=22 s0.cost1.cost=0x20003 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=17
+
+BT13/018 id 14848 Cobalt Wave Dragon
+  #0 {AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):When your rear-guard attacks a vanguard, if it is the third battle of that turn or more, this unit gets {POWER}2000/{CRIT}1 until end of turn.
+     kind=2 circle_count=1 circle=1 keyword=26 active_kind=1 active_value=4 t0.join=1 t0.event=176 steps=1 s0.conditions_count=2 s0.c0.kind=53 s0.c0.count=3 s0.c0.count_compare=1 s0.c1.zone=0x20093 s0.c1.kind=5 s0.effects_count=2 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=2000 s0.e0.duration=1 s0.e1.target=0x210000 s0.e1.action=3 s0.e1.amount=1 s0.e1.duration=1
+  #1 {AUTO}{{VC}}:When this unit attacks a vanguard, if it is the fourth battle of that turn or more, this unit gets {POWER}5000 until end of that battle.
+     kind=2 circle_count=1 circle=1 t0.join=1 t0.scope=1 t0.event=12 steps=1 s0.conditions_count=1 s0.c0.kind=53 s0.c0.count=4 s0.c0.count_compare=1 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=5000 s0.e0.duration=2
+
+BT13/038 id 14868 Tidal Assault
+  #0 {AUTO}{{RC}}:At the end of the battle that this unit attacked a vanguard, if you have an <<Aqua Force>> vanguard, {STAND} this unit, and this unit gets {i:11}5000 until end of turn. This ability cannot be used for the rest of that turn.
+     kind=2 circle_count=1 circle=2 flags=1 t0.join=1 t0.event=11 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=22 s0.c0.kind=5 s0.effects_count=2 s0.e0.target=0x210000 s0.e0.action=17 s0.e1.target=0x210000 s0.e1.action=1 s0.e1.amount=-5000 s0.e1.duration=1
+
+BT13/039 id 14869 Wheel Assault
+  #0 {AUTO}{{RC}}:[{CB:1}] At the end of the battle that this unit boosted ({i:38}), if you have an <<Aqua Force>> vanguard, you may pay the cost. If you do, choose two of your <<Aqua Force>> rear-guards, and exchange their positions. (The state of the card does not change.)
+     kind=2 circle_count=1 circle=2 t0.join=1 t0.event=21 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=22 s0.c0.kind=5 s0.costs_count=1 s0.cost0.cost=0x10001 s0.selects_count=1 s0.sel0.zone=0x30001 s0.sel0.filters=1 s0.sel0.filter=16 s0.sel0.filter_value=22 s0.sel0.number=0x20001 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=138
+
+BT13/040 id 14870 Bubble Edge Dracokid
+  #0 {AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})
+     kind=2 flags=0x10000 t0.join=1 t0.event=330 steps=1 s0.selects_count=1 s0.sel0.zone=0x230000 s0.sel0.number=0x10002 s0.sel0.chooser=256 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=4
+  #1 {ACT}{{RC}}:[Put this unit into your soul] If you have an <<Aqua Force>> vanguard, choose one of your <<Aqua Force>>, and until end of turn, that unit gets "{AUTO}{{VC}/{RC}}:When this unit attacks a vanguard, if it is the fourth battle of that turn or more, draw a card.".
+     kind=3 circle_count=1 circle=2 steps=2 s0.costs_count=1 s0.cost0.zone=0x210000 s0.cost0.cost=0x10004 s1.conditions_count=1 s1.c0.zone=0x20001 s1.c0.filters=1 s1.c0.filter=16 s1.c0.filter_value=22 s1.c0.kind=5 s1.selects_count=1 s1.sel0.zone=0xc0001 s1.sel0.filters=1 s1.sel0.filter=16 s1.sel0.filter_value=22 s1.sel0.number=0x10001 s1.effects_count=1 s1.e0.target=0x1b0000 s1.e0.action=88 s1.e0.amount=2 s1.e0.duration=1
+  #2 (hidden) hidden row #2: attacks a vanguard, fourth battle or more, draw
+     circle_count=2 circle=0x20001 t0.join=1 t0.scope=2 t0.event=12 steps=1 s0.conditions_count=1 s0.c0.kind=53 s0.c0.count=4 s0.c0.count_compare=1 s0.effects_count=1 s0.e0.target=1 s0.e0.action=5 s0.e0.amount=1
+
+BT13/088 id 14918 Keen Eye Sky Trooper
+  #0 {AUTO}{{VC}}:When this unit's drive check reveals a grade 3 <<Aqua Force>>, choose one of your rear-guards, and {STAND} it.
+     kind=2 circle_count=1 circle=1 t0.join=1 t0.event=0x5010d t0.grade=3 t0.filters=1 t0.filter=16 t0.filter_value=22 steps=1 s0.selects_count=1 s0.sel0.zone=0x30001 s0.sel0.number=0x10001 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=17
+
+BT13/089 id 14919 Marine General of the Furious Tides, Myrtus
+  #0 {AUTO}{{VC}/{RC}}:When this unit attacks a vanguard, if you have an <<Aqua Force>> vanguard, this unit gets {POWER}2000 until end of that battle.
+     kind=2 circle_count=2 circle=0x20001 t0.join=1 t0.event=12 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=22 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=2000 s0.e0.duration=2
+
+BT13/090 id 14920 Battle Siren, Calista
+  #0 {AUTO}{{VC}/{RC}}:[{CB:1}] When this unit's attack hits a vanguard, if you have an <<Aqua Force>> vanguard, and it is the fourth battle of that turn or more, you may pay the cost. If you do, choose another of your <<Aqua Force>> rear-guards, {STAND} it, and that unit gets {POWER}5000 until end of turn.
+     kind=2 circle_count=2 circle=0x20001 flags=0x10000 t0.join=1 t0.event=14 steps=1 s0.conditions_count=2 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=22 s0.c0.kind=5 s0.c1.kind=53 s0.c1.count=4 s0.c1.count_compare=1 s0.costs_count=1 s0.cost0.cost=0x10001 s0.selects_count=1 s0.sel0.zone=0x30006 s0.sel0.filters=1 s0.sel0.filter=16 s0.sel0.filter_value=22 s0.sel0.number=0x10001 s0.effects_count=2 s0.e0.target=0x1b0000 s0.e0.action=17 s0.e1.target=0x1b0000 s0.e1.action=1 s0.e1.amount=5000 s0.e1.duration=1
+
+BT13/091 id 14921 Abyssal Sniper
+  #0 {AUTO}{{VC}/{RC}}:When this unit attacks, if the number of rear-guards you have is more than your opponent's, this unit gets {POWER}3000 until end of that battle.
+     kind=2 circle_count=2 circle=0x20001 t0.join=1 t0.event=3 steps=1 s0.conditions_count=1 s0.c0.zone=0x30001 s0.c0.kind=43 s0.c0.count_compare=3 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=2
+
+BT13/092 id 14922 Deuterium Gun Dragon
+  #0 {AUTO}{{VC}/{RC}}:When this unit attacks, if you have an <<Aqua Force>> vanguard, and it is the second battle of that turn, this unit gets {POWER}3000 until end of that battle.
+     kind=2 circle_count=2 circle=0x20001 t0.join=1 t0.event=3 steps=1 s0.conditions_count=2 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=22 s0.c0.kind=5 s0.c1.kind=53 s0.c1.count=2 s0.c1.count_compare=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=2
+
+BT13/093 id 14923 Tidal Rescue Sea Turtle Soldier
+  #0 {AUTO}:When this unit is placed on {VC} or {RC}, reveal the top card of your deck. If that card is a grade 1 or grade 2 <<Aqua Force>>, call that card to {RC}, and if it is not, shuffle your deck.
+     kind=2 t0.join=2 t0.event=1 t1.join=2 t1.event=2 steps=4 s0.effects_count=1 s0.e0.target=0x190001 s0.e0.target_number=1 s0.e0.action=8 s1.conditions_count=1 s1.c0.zone=0x1e0000 s1.c0.filters=1 s1.c0.filter=16 s1.c0.filter_value=22 s1.c0.kind=6 s1.effects_count=1 s1.e0.target=1 s1.e0.action=12 s2.conditions_count=2 s2.c0.zone=0x1e0000 s2.c0.filters=1 s2.c0.filter=16 s2.c0.filter_value=22 s2.c0.kind=41 s2.c0.count=1 s2.c0.count_compare=0x10005 s2.c1.zone=0x1e0000 s2.c1.filters=1 s2.c1.filter=16 s2.c1.filter_value=22 s2.c1.kind=41 s2.c1.count=2 s2.c1.count_compare=5 s2.effects_count=1 s2.e0.target=1 s2.e0.action=12 s3.conditions_count=2 s3.c0.zone=0x1e0000 s3.c0.filters=1 s3.c0.filter=16 s3.c0.filter_value=22 s3.c0.kind=39 s3.c0.count=1 s3.c0.count_compare=0x20005 s3.c1.zone=0x1e0000 s3.c1.filters=1 s3.c1.filter=16 s3.c1.filter_value=22 s3.c1.kind=39 s3.c1.count=2 s3.c1.count_compare=5 s3.selects_count=1 s3.sel0.zone=0x1e0000 s3.sel0.number=0x10002 s3.effects_count=1 s3.e0.target=0x1b0000 s3.e0.action=4
+
+BT13/094 id 14924 Shallows Sweeper
+  #0 {AUTO}{{RC}}:[Choose a card from your hand, and discard it] When this unit boosts ({i:38}) an <<Aqua Force>>, if you have an <<Aqua Force>> vanguard, and it is the fourth battle of that turn or more, you may pay the cost. If you do, draw a card.
+     kind=2 circle_count=1 circle=2 flags=0x10000 t0.join=1 t0.event=7 t0.filters=1 t0.filter=16 t0.filter_value=22 steps=1 s0.conditions_count=2 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=22 s0.c0.kind=5 s0.c1.kind=53 s0.c1.count=4 s0.c1.count_compare=1 s0.costs_count=1 s0.cost0.zone=0x40001 s0.cost0.cost=0x10003 s0.effects_count=1 s0.e0.target=1 s0.e0.action=5 s0.e0.amount=1
+
+BT13/095 id 14925 Heavy Rush Dragon
+  #0 {AUTO}{{VC}/{RC}}:When this unit attacks, if you have an <<Aqua Force>> vanguard, and it is the second battle of that turn, this unit gets {POWER}3000 until end of that battle.
+     kind=2 circle_count=2 circle=0x20001 t0.join=1 t0.event=3 steps=1 s0.conditions_count=2 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=22 s0.c0.kind=5 s0.c1.kind=53 s0.c1.count=2 s0.c1.count_compare=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=2
+
+BT13/096 id 14926 Swimming Patrol Seal Soldier
+  #0 {ACT}{{RC}}:[{REST} this unit] Choose another of your <<Aqua Force>>, and that unit gets {POWER}2000 until end of turn.
+     kind=3 circle_count=1 circle=2 steps=1 s0.costs_count=1 s0.cost0.zone=0x210000 s0.cost0.cost=0x10006 s0.selects_count=1 s0.sel0.zone=0x10006 s0.sel0.filters=1 s0.sel0.filter=16 s0.sel0.filter_value=22 s0.sel0.number=0x10001 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=1 s0.e0.amount=2000 s0.e0.duration=1
+
+BT13/097 id 14927 Apprentice Gunner, Solon
+  #0 {AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})
+     kind=2 flags=0x10000 t0.join=1 t0.event=330 steps=1 s0.selects_count=1 s0.sel0.zone=0x230000 s0.sel0.number=0x10002 s0.sel0.chooser=256 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=4
+  #1 {ACT}{{RC}}:[Put this unit into your soul & Choose a card from your hand, and discard it] If you have an <<Aqua Force>> vanguard, draw a card.
+     kind=3 circle_count=1 circle=2 steps=2 s0.costs_count=2 s0.cost0.zone=0x210000 s0.cost0.cost=0x10004 s0.cost1.zone=0x40001 s0.cost1.cost=0x10003 s1.conditions_count=1 s1.c0.zone=0x20001 s1.c0.filters=1 s1.c0.filter=16 s1.c0.filter_value=22 s1.c0.kind=5 s1.effects_count=1 s1.e0.target=1 s1.e0.action=5 s1.e0.amount=1
+
+BT13/098 id 14928 Battle Siren, Mallika
+  #0 {ACT}{{RC}}:[Put this unit into your soul] Choose up to one of your <<Aqua Force>>, and that unit gets {POWER}3000 until end of turn.
+     kind=3 circle_count=1 circle=2 steps=1 s0.costs_count=1 s0.cost0.zone=0x210000 s0.cost0.cost=0x10004 s0.selects_count=1 s0.sel0.zone=0x10000 s0.sel0.filters=1 s0.sel0.filter=16 s0.sel0.filter_value=22 s0.sel0.number=0x10001 s0.sel0.chooser=256 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=1
+
+######## dimension_police
+
+BT13/005 id 14835 Dark Dimensional Robo, "Яeverse" Daiyusha
+  #0 {ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:1} & Choose two of your rear-guards with "Dimensional Robo" in its card name, and lock them] Choose one of your opponent's vanguard, and that unit gets {i:11}10000 until end of turn. This ability cannot be used for the rest of that turn. (The locked card is turned face down, and cannot do anything. It turns face up at 
+     kind=3 circle_count=1 circle=1 keyword=26 active_kind=1 active_value=4 flags=1 steps=1 s0.costs_count=2 s0.cost0.cost=0x10001 s0.cost1.zone=0x30001 s0.cost1.filters=1 s0.cost1.filter=2 s0.cost1.filter_value=127 s0.cost1.cost=0x20022 s0.selects_count=1 s0.sel0.zone=0x2000e s0.sel0.number=0x10001 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=1 s0.e0.amount=-10000 s0.e0.duration=1
+  #1 {CONT}{{VC}}:If you have a card named "Super Dimensional Robo, Daiyusha" in your soul, this unit gets {POWER}2000.
+     kind=1 circle_count=1 circle=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x80001 s0.c0.filters=1 s0.c0.filter=1 s0.c0.filter_value=15419 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=2000
+  #2 {CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)
+     kind=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x10095 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=52
+
+BT13/006 id 14836 Original Saver, Zero
+  #0 {AUTO}{LB:4}(This ability is active if you have four or more damage):When a <<Dimension Police>> rides this unit, choose your vanguard, and until end of turn, that unit gets {POWER}10000 and choose one of your opponent's vanguard, and until end of turn, that unit gets {i:11}5000.
+     kind=2 keyword=26 active_kind=1 active_value=4 t0.join=1 t0.event=5 t0.filters=1 t0.filter=16 t0.filter_value=14 steps=2 s0.selects_count=1 s0.sel0.zone=0x20001 s0.sel0.number=0x10001 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=1 s0.e0.amount=10000 s0.e0.duration=1 s1.selects_count=1 s1.sel0.zone=0x2000e s1.sel0.number=0x10001 s1.effects_count=1 s1.e0.target=0x1b0000 s1.e0.action=1 s1.e0.amount=-5000 s1.e0.duration=1
+  #1 {AUTO}{{VC}}:When this unit is boosted ({i:38}) by a <<Dimension Police>>, this unit gets {POWER}2000 until end of that battle.
+     kind=2 circle_count=1 circle=1 t0.join=1 t0.scope=1 t0.event=54 t0.filters=1 t0.filter=16 t0.filter_value=14 steps=1 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=2000 s0.e0.duration=2
+  #2 {CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)
+     kind=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x10095 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=52
+
+BT13/014 id 14844 Dimensional Robo, Daishield
+  #0 {CONT}:Sentinel (You may only have up to four cards with "{CONT}:Sentinel" in a deck.)
+     kind=1 keyword=1
+  #1 {AUTO}:[Choose a <<Dimension Police>> from your hand, and discard it] When this unit is placed on {GC}, you may pay the cost. If you do, choose one of your <<Dimension Police>> that is being attacked, and that unit cannot be hit until end of that battle.
+     kind=2 t0.join=1 t0.scope=1 t0.event=6 steps=1 s0.costs_count=1 s0.cost0.zone=0x40001 s0.cost0.filters=1 s0.cost0.filter=16 s0.cost0.filter_value=14 s0.cost0.cost=0x10003 s0.selects_count=1 s0.sel0.zone=0x250000 s0.sel0.filters=1 s0.sel0.filter=16 s0.sel0.filter_value=14 s0.sel0.number=0x10001 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=13 s0.e0.duration=2
+
+BT13/028 id 14858 Space Leviathan, Dogrumadra
+  #0 {AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):When this unit attacks a vanguard, this unit gets {POWER}5000 until end of that battle.
+     kind=2 circle_count=1 circle=1 keyword=26 active_kind=1 active_value=4 t0.join=1 t0.event=12 steps=1 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=5000 s0.e0.duration=2
+  #1 {AUTO}{{RC}}:When this unit attacks a vanguard, if you have a <<Dimension Police>> vanguard, this unit gets {POWER}2000 until end of that battle.
+     kind=2 circle_count=1 circle=2 t0.join=1 t0.scope=1 t0.event=12 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=14 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=2000 s0.e0.duration=2
+
+BT13/029 id 14859 Dimensional Robo, Daiheart
+  #0 {AUTO}{{VC}}:At the beginning of your attack step, if this unit's {i:11} is 13000 or greater, until end of that battle, this unit gets "{AUTO}{{VC}}:[Choose two grade 3 cards with "Dimensional Robo" in its card name from your hand, and put them into your soul] When this unit's attack hits a vanguard, you may pay the cost. If you do, search your deck for up to one grade 3 card with "Dimensional Rob
+     kind=2 circle_count=1 circle=1 t0.join=1 t0.event=266 steps=1 s0.conditions_count=1 s0.c0.zone=0x210000 s0.c0.kind=10 s0.c0.count=13000 s0.c0.count_compare=1 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=88 s0.e0.amount=1 s0.e0.duration=2
+  #1 (hidden) hidden row #1: hits a vanguard, [two G3 Dimensional Robo from hand into soul] (EB03/001#0), search one, ride as {REST} (action 167, number mode 0xC as DZ-BT03/006#2), shuffle
+     circle_count=1 circle=1 flags=0x10000 t0.join=1 t0.scope=1 t0.event=14 steps=1 s0.costs_count=1 s0.cost0.zone=0x40001 s0.cost0.filters=2 s0.cost0.filter=0x10002 s0.cost0.filter_value=127 s0.cost0.filter2=22 s0.cost0.filter2_value=3 s0.cost0.cost=0x20004 s0.selects_count=1 s0.sel0.zone=0x50001 s0.sel0.filters=2 s0.sel0.filter=0x10002 s0.sel0.filter_value=127 s0.sel0.filter2=22 s0.sel0.filter2_value=3 s0.sel0.number=0x1000c s0.sel0.chooser=256 s0.effects_count=2 s0.e0.target=0x1b0000 s0.e0.action=167 s0.e1.target=1 s0.e1.action=12
+
+BT13/030 id 14860 Dimensional Robo, Daidriller
+  #0 {AUTO}:[{CB:1}] When this unit is placed on {RC}, you may pay the cost. If you do, choose another of your units with "Dimensional Robo" in its card name, and that unit gets {POWER}4000 until end of turn.
+     kind=2 flags=0x10000 t0.join=1 t0.event=2 steps=1 s0.costs_count=1 s0.cost0.cost=0x10001 s0.selects_count=1 s0.sel0.zone=0xc0006 s0.sel0.filters=1 s0.sel0.filter=2 s0.sel0.filter_value=127 s0.sel0.number=0x10001 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=1 s0.e0.amount=4000 s0.e0.duration=1
+
+BT13/031 id 14861 Dimensional Robo, Gocannon
+  #0 {ACT}{{RC}}:[Put this unit into your soul & Choose one of your other rear-guards with "Dimensional Robo" in its card name, and put it into your soul] Choose your vanguard with "Daiyusha" in its card name, and that unit gets {CRIT}1 until end of turn.
+     kind=3 circle_count=1 circle=2 steps=1 s0.costs_count=2 s0.cost0.zone=0x210000 s0.cost0.cost=0x10004 s0.cost1.zone=0x30006 s0.cost1.filters=1 s0.cost1.filter=2 s0.cost1.filter_value=127 s0.cost1.cost=0x10004 s0.selects_count=1 s0.sel0.zone=0x20001 s0.sel0.filters=1 s0.sel0.filter=2 s0.sel0.filter_value=132 s0.sel0.number=0x10001 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=3 s0.e0.amount=1 s0.e0.duration=1
+
+BT13/032 id 14862 Dimensional Robo, Daimagnum
+  #0 {AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})
+     kind=2 flags=0x10000 t0.join=1 t0.event=330 steps=1 s0.selects_count=1 s0.sel0.zone=0x230000 s0.sel0.number=0x10002 s0.sel0.chooser=256 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=4
+  #1 {ACT}{{RC}}:[Put this unit into your soul] Choose your <<Dimension Police>> vanguard, and that unit gets {POWER}4000 until end of turn.
+     kind=3 circle_count=1 circle=2 steps=1 s0.costs_count=1 s0.cost0.zone=0x210000 s0.cost0.cost=0x10004 s0.selects_count=1 s0.sel0.zone=0x20001 s0.sel0.filters=1 s0.sel0.filter=16 s0.sel0.filter_value=14 s0.sel0.number=0x10001 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=1 s0.e0.amount=4000 s0.e0.duration=1
+
+BT13/070 id 14900 Fusion Monster, Bugreed
+  #0 {AUTO}{{VC}/{RC}}:When this unit attacks a vanguard, if you have a <<Dimension Police>> vanguard, and the battle opponent's {i:11} is 8000 or less, until end of that battle, this unit gets "{AUTO}{{VC}/{RC}}:When this unit's attack hits, draw a card.".
+     kind=2 circle_count=2 circle=0x20001 t0.join=1 t0.event=12 steps=1 s0.conditions_count=2 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=14 s0.c0.kind=5 s0.c1.zone=0x10093 s0.c1.kind=10 s0.c1.count=8000 s0.c1.count_compare=2 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=88 s0.e0.amount=1 s0.e0.duration=2
+  #1 (hidden) hidden row #1: this unit's attack hits, draw
+     circle_count=2 circle=0x20001 t0.join=1 t0.scope=1 t0.event=24 steps=1 s0.effects_count=1 s0.e0.target=1 s0.e0.action=5 s0.e0.amount=1
+
+BT13/071 id 14901 Shock Monster, Vipple
+  #0 {AUTO}{{VC}/{RC}}:When this unit attacks, if you have a <<Dimension Police>> vanguard or rear-guard with {LB:4}, this unit gets {POWER}3000 until end of that battle.
+     kind=2 circle_count=2 circle=0x20001 t0.join=1 t0.event=3 steps=1 s0.conditions_count=1 s0.c0.zone=0x10001 s0.c0.filters=2 s0.c0.filter=0x10010 s0.c0.filter_value=14 s0.c0.filter2=8 s0.c0.filter2_value=26 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=2
+
+BT13/072 id 14902 Heat Ray Monster, Gigabolt
+  #0 {AUTO}{{RC}}:When this unit attacks, if the battle opponent's {i:11} is 8000 or less, this unit gets {POWER}3000 until end of that battle.
+     kind=2 circle_count=1 circle=2 t0.join=1 t0.event=3 steps=1 s0.conditions_count=1 s0.c0.zone=0x10093 s0.c0.kind=10 s0.c0.count=8000 s0.c0.count_compare=2 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=2
+
+BT13/073 id 14903 Beam Monster, Raidrum
+  #0 {AUTO}{{RC}}:[{CB:1}] When this unit boosts ({i:38}) a <<Dimension Police>> with {LB:4}, you may pay the cost. If you do, the boosted ({i:38}) unit gets {POWER}3000 until end of that battle.
+     kind=2 circle_count=1 circle=2 flags=0x10000 t0.join=1 t0.event=7 t0.filters=2 t0.filter=0x10010 t0.filter_value=14 t0.filter2=8 t0.filter2_value=26 steps=1 s0.costs_count=1 s0.cost0.cost=0x10001 s0.effects_count=1 s0.e0.target=0x2b0000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=2
+
+BT13/074 id 14904 Hypnotism Monster, Nechoroly
+  #0 {AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})
+     kind=2 flags=0x10000 t0.join=1 t0.event=330 steps=1 s0.selects_count=1 s0.sel0.zone=0x230000 s0.sel0.number=0x10002 s0.sel0.chooser=256 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=4
+  #1 {AUTO}{{RC}}:[Put this unit into your soul] When an attack hits a vanguard during the battle this unit boosted ({i:38}) a <<Dimension Police>> with {LB:4}, you may pay the cost. If you do, draw a card.
+     kind=2 circle_count=1 circle=2 flags=0x10000 t0.join=1 t0.scope=1 t0.event=30 t0.filters=2 t0.filter=0x10010 t0.filter_value=14 t0.filter2=8 t0.filter2_value=26 steps=1 s0.costs_count=1 s0.cost0.zone=0x210000 s0.cost0.cost=0x10004 s0.effects_count=1 s0.e0.target=1 s0.e0.action=5 s0.e0.amount=1
+
+BT13/075 id 14905 Demon-eye Monster, Gorgon
+
+BT13/076 id 14906 Dimensional Robo, Daicrane
+
+BT13/077 id 14907 Dimensional Robo, Goflight
+
+BT13/078 id 14908 Dimensional Robo, Gorescue
+  #0 (You may only have up to four cards with "{i:4}HEAL" in a deck.)
+     
+
+######## granblue
+
+BT13/016 id 14846 Lord of the Seven Seas, Nightmist
+  #0 {AUTO}{LB:4}(This ability is active if you have four or more damage):When a <<Granblue>> rides this unit, choose your vanguard, and until end of turn, that unit gets {POWER}10000 and choose up to two <<Granblue>> from your drop zone, call them to {RC}, those units called with this effect gets {POWER}5000 until end of turn, and at the end of that turn, retire those units.
+     kind=2 keyword=26 active_kind=1 active_value=4 t0.join=1 t0.event=5 t0.filters=1 t0.filter=16 t0.filter_value=20 steps=2 s0.selects_count=1 s0.sel0.zone=0x20001 s0.sel0.number=0x10001 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=1 s0.e0.amount=10000 s0.e0.duration=1 s1.selects_count=1 s1.sel0.zone=0x60001 s1.sel0.filters=1 s1.sel0.filter=16 s1.sel0.filter_value=20 s1.sel0.number=0x20002 s1.sel0.chooser=256 s1.effects_count=3 s1.e0.target=0x1b0000 s1.e0.action=4 s1.e1.target=0x6b0000 s1.e1.action=1 s1.e1.amount=5000 s1.e1.duration=1 s1.e2.target=0x230000 s1.e2.action=65 s1.e2.amount=3
+  #1 {CONT}{{VC}}:During your turn, if the number of <<Granblue>> rear-guards you have is four or more, this unit gets {POWER}2000.
+     kind=1 circle_count=1 circle=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x30001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=20 s0.c0.kind=7 s0.c0.count=4 s0.c0.count_compare=1 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=2000 s0.e0.duration=0x80000
+  #2 {CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)
+     kind=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x10095 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=52
+  #3 (hidden) hidden row #3: at the end of that turn, the units this ability called are retired
+     t0.join=1 t0.scope=3 t0.event=35 steps=1 s0.effects_count=1 s0.e0.target=0x6b0000 s0.e0.action=15
+
+BT13/017 id 14847 Ice Prison Hades Emperor, Cocytus "Яeverse"
+  #0 {ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[Put the top three cards of your deck into your drop zone & Choose one of your <<Granblue>> rear-guards, and lock it] Choose one <<Granblue>> from your drop zone, call it to {RC}, and that unit gets {POWER}3000 until end of turn. (The locked card is turned face down, and cannot do anything. It turns face up at end of the own
+     kind=3 circle_count=1 circle=1 keyword=26 active_kind=1 active_value=4 steps=2 s0.costs_count=2 s0.cost0.zone=0x190001 s0.cost0.grade=3 s0.cost0.cost=0x3000c s0.cost1.zone=0x30001 s0.cost1.filters=1 s0.cost1.filter=16 s0.cost1.filter_value=20 s0.cost1.cost=0x10022 s1.selects_count=1 s1.sel0.zone=0x60001 s1.sel0.filters=1 s1.sel0.filter=16 s1.sel0.filter_value=20 s1.sel0.number=0x10002 s1.effects_count=2 s1.e0.target=0x1b0000 s1.e0.action=4 s1.e1.target=0x6b0000 s1.e1.action=1 s1.e1.amount=3000 s1.e1.duration=1
+  #1 {CONT}{{VC}}:If you have a card named "Ice Prison Necromancer, Cocytus" in your soul, this unit gets {POWER}2000.
+     kind=1 circle_count=1 circle=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x80001 s0.c0.filters=1 s0.c0.filter=1 s0.c0.filter_value=16002 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=2000
+  #2 {CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)
+     kind=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x10095 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=52
+
+BT13/036 id 14866 Rotten Sea Necromancer, Barbaros
+  #0 {AUTO}{{VC}}:[Choose one of your grade 3 or greater <<Granblue>> rear-guards, and retire it] When this unit's drive check reveals a grade 3 <<Granblue>>, you may pay the cost. If you do, choose a <<Granblue>> from your drop zone, and call it to an open {RC}.
+     kind=2 circle_count=1 circle=1 t0.join=1 t0.event=0x1010d t0.grade=3 t0.filters=1 t0.filter=16 t0.filter_value=20 steps=1 s0.costs_count=1 s0.cost0.zone=0x30009 s0.cost0.filters=1 s0.cost0.filter=16 s0.cost0.filter_value=20 s0.cost0.grade=3 s0.cost0.grade_compare=1 s0.cost0.cost=0x10007 s0.selects_count=1 s0.sel0.zone=0x60001 s0.sel0.filters=1 s0.sel0.filter=16 s0.sel0.filter_value=20 s0.sel0.place=1 s0.sel0.number=0x10002 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=4
+  #1 {CONT}{{VC}}:During your turn, if the number of <<Granblue>> rear-guards you have is four or more, this unit gets {POWER}3000.
+     kind=1 circle_count=1 circle=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x30001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=20 s0.c0.kind=7 s0.c0.count=4 s0.c0.count_compare=1 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=0x80000
+
+BT13/037 id 14867 Sea Strolling Banshee
+  #0 {AUTO}:[{SB:1}] When this unit is placed on {RC} from your drop zone, if you have a <<Granblue>> vanguard, you may pay the cost. If you do, draw a card.
+     kind=2 t0.join=1 t0.event=81 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=20 s0.c0.kind=5 s0.costs_count=1 s0.cost0.cost=0x10002 s0.effects_count=1 s0.e0.target=1 s0.e0.action=5 s0.e0.amount=1
+
+BT13/085 id 14915 Dragon Corrode, Corrupt Dragon
+  #0 {AUTO}:When this unit is placed on {RC} from your drop zone, if you have a <<Granblue>> vanguard, this unit gets {POWER}3000 until end of turn.
+     kind=2 t0.join=1 t0.event=81 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=20 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=1
+
+BT13/086 id 14916 Peter the Ghostie
+  #0 {AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})
+     kind=2 flags=0x10000 t0.join=1 t0.event=330 steps=1 s0.selects_count=1 s0.sel0.zone=0x230000 s0.sel0.number=0x10002 s0.sel0.chooser=256 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=4
+  #1 {ACT}{{RC}}:[{CB:1} & Put two cards from the top of your deck into your drop zone & Put this unit into your soul] If you have a <<Granblue>> vanguard, draw a card.
+     kind=3 circle_count=1 circle=2 steps=2 s0.costs_count=3 s0.cost0.cost=0x10001 s0.cost1.zone=0x190001 s0.cost1.grade=2 s0.cost1.cost=0x2000c s0.cost2.zone=0x210000 s0.cost2.cost=0x10004 s1.conditions_count=1 s1.c0.zone=0x20001 s1.c0.filters=1 s1.c0.filter=16 s1.c0.filter_value=20 s1.c0.kind=5 s1.effects_count=1 s1.e0.target=1 s1.e0.action=5 s1.e0.amount=1
+
+BT13/087 id 14917 Gunshot of Sorrow, Nightflare

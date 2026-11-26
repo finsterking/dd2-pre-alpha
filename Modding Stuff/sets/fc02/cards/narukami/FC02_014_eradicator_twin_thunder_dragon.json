@@ -1,0 +1,112 @@
+{
+  "code": "FC02/014",
+  "id": 32014,
+  "base": "BT09/008",
+  "ability_table": "BT09",
+  "name": "Eradicator, Twin Thunder Dragon",
+  "name_jp": "抹消者 ツインサンダー・ドラゴン",
+  "reading_jp": "抹消者 ツインサンダー・ドラゴン",
+  "flavor": "",
+  "illustrator": "石田バル",
+  "art": "../../art/printed/FC02_014_en.png",
+  "art_jp": "../../art/printed/FC02_014_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 31,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/057#0",
+      "steps": {
+        "1": "BT01/059#0:0",
+        "2": "BT01/059#0:0"
+      },
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].costs[1]": "BT08/087#0:steps[0].costs[0]",
+        "steps[1].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[1].effects[0]": "BT09/007#0:steps[0].effects[1]",
+        "steps[2].effects[0]": "BT01/033#1:steps[0].effects[0]",
+        "steps[2].effects[1]": "BT01/033#1:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].effects[0]",
+        "steps[1].selects[0]",
+        "steps[2].selects[0]",
+        "steps[2].conditions[0]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "steps": 3,
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].costs[0].cost": "0x20001",
+        "steps[0].costs[1].cost": "0x30003",
+        "steps[0].costs[1].filters": 1,
+        "steps[0].costs[1].filter": 2,
+        "steps[0].costs[1].filter_value": 194,
+        "steps[0].effects_count": 0,
+        "steps[1].conditions[0].kind": 7,
+        "steps[1].conditions[0].zone": "0x30015",
+        "steps[1].conditions[0].filters": 0,
+        "steps[1].conditions[0].filter": 0,
+        "steps[1].conditions[0].filter_value": 0,
+        "steps[1].conditions[0].count": 3,
+        "steps[1].conditions[0].count_compare": 1,
+        "steps[1].effects[0].target": "0x210000",
+        "steps[1].effects[0].amount": 2,
+        "steps[2].effects_count": 2,
+        "steps[2].effects[0].target": "0x30001",
+        "steps[2].effects[0].action": 15,
+        "steps[2].effects[0].amount": 0,
+        "steps[2].effects[0].duration": 0,
+        "steps[2].effects[1].target": "0x3000e",
+        "steps[2].effects[1].action": 15,
+        "steps[2].effects[1].amount": 0,
+        "steps[2].effects[1].duration": 0
+      },
+      "_note": "BT02/057#0's ACT frame on VC, LB4, [CB2 & discard three Eradicator cards]; step 1: three or more rear-guards on the field (kind 7 on 0x30015 = both players' RCs, zone low 0x15 player word 2) = three or more will be retired: +2 critical EOT; step 2: retire all of your (0x30001) and your opponent's (0x3000e) rear-guards",
+      "_close": "counted before the retire: a rear-guard that cannot be retired (resist / 'cannot be retired') still counts toward three",
+      "text": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:2} & Choose three cards with \"Eradicator\" in its card name from your hand, and discard them] Retire all rear-guards of all fighters, if the number of cards retired by this effect is three or more, this unit gets {CRIT}2 until end of turn.",
+      "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:2}，あなたの手札からカード名に「抹消者」を含むカードを３枚選び、捨てる]すべてのファイターのすべてのリアガードを退却させ、この効果で３枚以上退却させたなら、そのターン中、このユニットの{CRIT}２。",
+      "_hand": true
+    },
+    {
+      "from": "BT02/005#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 1
+      },
+      "_note": "BT02/005#0 (during your main phase, an opponent's rear-guard put into the drop zone: +3000 EOT) on VC",
+      "text": "{AUTO}{{VC}}:During your main phase, when your opponent's rear-guard is put into the drop zone, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】：あなたのメインフェイズ中、相手のリアガードがドロップゾーンに置かれた時、そのターン中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Thunder Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "-",
+    "img": "FC02_014EN",
+    "base_score": 209
+  }
+}

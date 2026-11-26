@@ -1,0 +1,78 @@
+{
+  "code": "PR/0217EN",
+  "id": 32094,
+  "base": "EB02/005",
+  "ability_table": "BT09",
+  "name": "Dream Team, Dios",
+  "name_jp": "溢れ出す夢 ディオス",
+  "reading_jp": "溢れ出す夢 ディオス",
+  "flavor": "",
+  "illustrator": "アカバネ",
+  "art": "../../art/printed/PR_0217EN_en.png",
+  "art_jp": "../../art/printed/PR_0217EN_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "steps": {
+        "1": "BT02/048#0:1"
+      },
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].effects[0]": "BT03/055#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].costs[0]",
+        "steps[0].selects[0]",
+        "steps[1].conditions[0]",
+        "steps[1].costs[0]"
+      ],
+      "set": {
+        "steps": 2,
+        "triggers[0].event": 288,
+        "steps[0].conditions[0].kind": 1093,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].target": 1,
+        "steps[0].effects[0].action": 7,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].duration": 0
+      },
+      "_note": "promo (EN): event 288 (this unit returned to hand from RC), your vanguard is Legion: Soul Charge 1, then a face down damage card face up (BT02/048#0 step 1)",
+      "text": "{AUTO}:When this unit is returned to your hand from {RC}, if your vanguard is Legion, {SC:1}, choose a card from your damage zone, and turn it face up.",
+      "text_jp": "{AUTO}:When this unit is returned to your hand from {RC}, if your vanguard is [Legion], {SC:1}, choose a card from your damage zone, and turn it face up.",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0217",
+    "base_score": 203
+  }
+}

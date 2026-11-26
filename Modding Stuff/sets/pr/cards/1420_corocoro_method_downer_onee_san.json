@@ -1,0 +1,77 @@
+{
+  "code": "D-PR/1420",
+  "id": 13693,
+  "base": "DZ-LBT01/013",
+  "name": "CoroCoro Method, Downer Onee-san",
+  "name_jp": "コロコロ的メソッド ダウナーお姉さん",
+  "reading_jp": "コロコロテキメソッド ダウナーオネエサン",
+  "flavor": "",
+  "flavor_jp": "綺麗だね･･･少年。そりゃあ勿論。キラカードが、だよ？",
+  "illustrator": "©山鷹　景／小学館",
+  "art": "art/D-PR_1420_jp.png",
+  "art_jp": "art/D-PR_1420_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Lyrical Monasterio",
+    "grade": 2,
+    "power": 10000,
+    "shield": 5000,
+    "rarity": 17,
+    "race": 57,
+    "race2": 0,
+    "skill": 2,
+    "persona": 0,
+    "attack": "StarMeteorite"
+  },
+  "copies": 4,
+  "_worker": "D_ks_st_lm",
+  "_printings": [],
+  "abilities": [
+    {
+      "from": "DZ-SS11/026#0",
+      "text": "{CONT}:This card is regarded as \"A Little Demonic Method, Valefr\".",
+      "text_jp": "{CONT}：このカードは「小悪魔的メソッド ヴァレフル」として扱う。",
+      "set": {
+        "steps[0].effects[0].amount": 7012
+      },
+      "_note": "Vyrgilla DZ-SS11/026#0 (\"This card is regarded as X\": circle-less CONT, this card 0x230000, action 246, amount = card id) with amount 7012 = A Little Demonic Method, Valefr (DZ-LBT01/013). EN text fixed: the converter had only the card name; wording = Vyrgilla's."
+    },
+    {
+      "from": "DZ-LBT01/013#0",
+      "text": "{AUTO}:When this unit is placed on {RC}, you may {SC:1}. Then, {COST}[{CB:1}], and draw a card.",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時、{SC:1}してよい。さらに{COST}[{CB:1}]することで、１枚引く。",
+      "_note": "Valefr's own row DZ-LBT01/013#0 (event 2; step 0 'you may {SC:1}' = effect target 1 action 7 with cond_kind 18 count 0; step 1 COST [CB1], draw 1) with the prompt select changed from 0x10020 (Yes/No panel whose text the exe takes from real card ids: empty for a new card) to the choice 0x10004 + labels 1562/1563, as the Sein DZ-BT11/EX08 fix. Step 1 does not depend on the choice.",
+      "set": {
+        "steps[0].selects[0].number": "0x10004"
+      }
+    },
+    {
+      "from": "DZ-LBT01/013#1",
+      "text": "{AUTO}{{RC}}:When this unit attacks a grade 3 or greater unit, if you have a card in your soul with the same card name as your vanguard, this unit gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがグレード３以上にアタックした時、あなたのソウルに、あなたのヴァンガードと同名のカードがあるなら、そのバトル中、このユニットの{POWER}5000。",
+      "_note": "Valefr's own row unchanged: event 165|0x10000 + trigger grade 3 (attacks a grade 3 or greater unit); condition kind 5 zone 0x8002e (a card in soul with the same name as your vanguard); +5000 until end of that battle."
+    }
+  ],
+  "_status": "exact",
+  "_note": "Base = Valefr DZ-LBT01/013 (the card it is regarded as: attack animation/layout); stats keep the official race (Human).",
+  "choices": [
+    {
+      "ability": 1,
+      "step": 0,
+      "label_ids": [
+        1562,
+        1563
+      ],
+      "options": [
+        {
+          "en": "{SC:1}.",
+          "jp": "{SC:1}する。"
+        },
+        {
+          "en": "Don't {SC:1}.",
+          "jp": "{SC:1}しない。"
+        }
+      ]
+    }
+  ]
+}

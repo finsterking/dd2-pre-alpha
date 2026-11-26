@@ -1,0 +1,56 @@
+{
+  "code": "TD10/012",
+  "id": 13512,
+  "base": "BT04/045",
+  "ability_table": "BT09",
+  "name": "Branbau Revenger",
+  "name_jp": "ブランバウ・撃退者",
+  "reading_jp": "ブランバウ・撃退者",
+  "flavor": "",
+  "illustrator": "かぶと山",
+  "art": "../../art/printed/TD10_012_en.png",
+  "art_jp": "../../art/printed/TD10_012_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Claw_Dark"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/084#0",
+      "set": {
+        "triggers[0].filter_value": 5,
+        "steps[0].conditions[0].count_compare": 4
+      },
+      "_note": "BT06/084#0 (boosts a <<Gold Paladin>> vanguard, kind 43 compare 3 = more -> boosted 0x2b0001 +4000) with clan 5 and compare 4",
+      "_close": "exe-checked 2026-11-07: kind 43 compare 4 = less, as TD10/007",
+      "text": "{AUTO}{{RC}}:When this unit boosts ({i:38}) a <<Shadow Paladin>> vanguard, if the number of rear-guards you have is less than your opponent's, the boosted ({i:38}) unit gets {POWER}4000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットが《シャドウパラディン》のヴァンガードを{i:38}（ブースト）した時、あなたのリアガードが相手のリアガードより少ないなら、そのバトル中、{i:38}（ブースト）されたユニットの{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "TD10_012EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "code": "PR/0137",
+  "id": 32067,
+  "base": "BT07/014",
+  "ability_table": "BT09",
+  "name": "Barking Sky Tiger",
+  "name_jp": "バーキング・スカイタイガー",
+  "reading_jp": "バーキング・スカイタイガー",
+  "flavor": "",
+  "illustrator": "碧風羽",
+  "art": "../../art/printed/PR_0137_en.png",
+  "art_jp": "../../art/printed/PR_0137_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 16,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-LBT01/053#0",
+      "set": {
+        "triggers[0].event": 906,
+        "steps[0].effects[0].amount": 3000,
+        "steps[0].conditions[0].kind": 1093,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "circle": 2
+      },
+      "_note": "D-LBT01/053#0 (RC: on an event, +N EOT) on event 906 (another of your units placed on RC from the soul), +3000, condition 1013",
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "text": "{AUTO}{{RC}}:When one of your other units is placed on {RC} from your soul, if your vanguard is Legion, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}{{RC}}:When one of your other units is placed on {RC} from your soul, if your vanguard is [Legion], this unit gets {POWER}3000 until end of turn.",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Chimera"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0137",
+    "base_score": 207
+  },
+  "_jp_pr": 230
+}

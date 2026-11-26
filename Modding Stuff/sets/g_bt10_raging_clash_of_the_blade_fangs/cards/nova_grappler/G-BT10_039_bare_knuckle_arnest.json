@@ -1,0 +1,61 @@
+{
+  "code": "G-BT10/039",
+  "id": 25139,
+  "base": "BT09/070",
+  "ability_table": "BT09",
+  "name": "Bare Knuckle, Arnest",
+  "name_jp": "ベアナックル・アーネスト",
+  "reading_jp": "ベアナックル・アーネスト",
+  "flavor": "",
+  "illustrator": "沖路",
+  "art": "../../art/printed/G-BT10_039_en.png",
+  "art_jp": "../../art/printed/G-BT10_039_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15701#0",
+      "_note": "Super mod row G-BT10/039#0 (their card 15701), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002",
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002"
+      },
+      "text": "{ACT}{{RC}}{GB:1}:[Retire this unit] Choose one of your rear-guards, and {STAND} it.",
+      "text_jp": "{ACT}【{RC}】{GB:1}：[このユニットを退却させる]あなたのリアガードを１枚選び、{STAND}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:15701#1",
+      "_note": "Super mod row G-BT10/039#1 (their card 15701), imported as is",
+      "text": "{AUTO}:[{SB:1} & {REST} this unit & Choose one of your other rear-guards, and {REST} it] When this unit is placed on {RC}, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}：[{SB:1}，このユニットを{REST}する，他のあなたのリアガードを１枚選び、{REST}する]このユニットが{RC}に登場した時、コストを払ってよい。払ったら、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT10_039EN",
+    "base_score": 209
+  }
+}

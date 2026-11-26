@@ -1,0 +1,72 @@
+{
+  "code": "G-TD12/013",
+  "id": 25033,
+  "base": "BT05/026",
+  "ability_table": "BT09",
+  "name": "Augury Maiden, Ida",
+  "name_jp": "萌しの乙女 イーダ",
+  "reading_jp": "萌しの乙女 イーダ",
+  "flavor": "",
+  "illustrator": "叶之明",
+  "art": "../../art/printed/G-TD12_013_en.png",
+  "art_jp": "../../art/printed/G-TD12_013_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15107#0",
+      "_note": "Super mod row G-TD12/013#0 (their card 15107), imported as is",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_hand": true
+    },
+    {
+      "from": "super:15107#1",
+      "_note": "Super mod row G-TD12/013#1 (their card 15107), imported as is; remapped steps[0].effects[1].cond_filter = 8, steps[0].effects[1].cond_filter_value = 52",
+      "set": {
+        "steps[0].effects[1].cond_filter": 8,
+        "steps[0].effects[1].cond_filter_value": 52
+      },
+      "text": "{ACT}{{RC}}{GB:1}(Active if you have one or more face up G units in total on your {VC} or G zone):[{CB:1} & Put this unit into your soul] Choose a card from your drop zone, put it on the bottom of your deck, and if that card has the bloom ability, draw a card.",
+      "text_jp": "{ACT}【{RC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットがあるなら有効）：[{CB:1}，このユニットをソウルに置く]あなたのドロップゾーンから１枚選び、山札の下に置き、そのカードが開花能力を持つなら、１枚引く。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_note": "text only: no engine piece makes two units regarded as having each other's names",
+      "_close": "INEXACT: text only (needs a g-engine piece: two chosen units each also carry the other's card name until end of turn; Super used their action 908)",
+      "text": "{ACT}{{RC}}:[{REST} this unit] Choose two of your units, and until end of turn, those units will be regarded as having each other's card names.",
+      "text_jp": "{ACT}【{RC}】：[このユニットを{REST}する]あなたのユニットを２枚選び、そのターン中、それらのユニットはそれぞれの同名カードとしても扱う。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD12_013EN",
+    "base_score": 203
+  }
+}

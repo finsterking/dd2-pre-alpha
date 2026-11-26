@@ -1,0 +1,75 @@
+{
+  "code": "PR/0751",
+  "id": 27443,
+  "base": "BT01/035",
+  "ability_table": "BT09",
+  "name": "Demon Stealth Beast of Reckless Hunger, Mousu",
+  "name_jp": "暴餓の魔忍獣 モウス",
+  "reading_jp": "暴餓の魔忍獣 モウス",
+  "flavor": "",
+  "illustrator": "デザイン／天沼聖美 イラスト／平和ライチ",
+  "art": "../../art/printed/PR_0751_en.png",
+  "art_jp": "../../art/printed/PR_0751_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 65,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:32298#0",
+      "_note": "Super mod row PR/0751#0 (their card 32298), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "{i:60}-Opponent Turn's Guard Step-[Discard a card with {i:4}from hand], and call this card to your {GC} from face down.",
+      "text_jp": "{i:60}-相手ターンのガードステップ-[手札から{i:4}を１枚捨てる]ことで、裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:32298#1",
+      "_note": "Super mod row PR/0751#1 (their card 32298), imported as is",
+      "text": "{AUTO}:When this unit is placed on {GC}, if your hand has two or less cards, this unit gets {SHIELD}15000 until end of that battle.",
+      "text_jp": "{AUTO}【{GC}】：登場時、あなたの手札が２枚以下なら、そのバトル中、このユニットの{SHIELD}15000。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0751",
+    "base_score": 163
+  }
+}

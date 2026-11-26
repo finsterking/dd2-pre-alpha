@@ -1,0 +1,61 @@
+{
+  "code": "BT11/076",
+  "id": 13276,
+  "base": "BT08/030",
+  "ability_table": "BT09",
+  "name": "Ancient Dragon, Dinocrowd",
+  "name_jp": "古代竜 ディノクラウド",
+  "reading_jp": "古代竜 ディノクラウド",
+  "flavor": "",
+  "illustrator": "前河悠一",
+  "art": "../../art/printed/BT11_076_en.png",
+  "art_jp": "../../art/printed/BT11_076_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 10,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 41,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Beam_Red"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0082#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "triggers[0].event": 12,
+        "steps[0].conditions[0].filter_value": 10,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 219,
+        "steps[0].effects[0].amount": 5000
+      },
+      "_note": "PR/0082#0 (retire another <<Tachikaze>> RG, attacks -> +4000) on event 12 (attacks a vanguard), cost filter = name part 219 \"Ancient Dragon\", + BT04/010#0's clan-vanguard condition (10), +5000",
+      "text": "{AUTO}{{VC}/{RC}}:[Choose another of your rear-guards with \"Ancient Dragon\" in its card name, and retire it] When this unit attacks a vanguard, if you have a <<Tachikaze>> vanguard, you may pay the cost. If you do, this unit gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[他のあなたのカード名に「古代竜」を含むリアガードを１枚選び、退却させる]このユニットがヴァンガードにアタックした時、あなたの《たちかぜ》のヴァンガードがいるなら、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dinodragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT11_076EN",
+    "base_score": 208
+  }
+}

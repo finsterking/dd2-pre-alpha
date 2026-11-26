@@ -1,0 +1,42 @@
+{
+  "schema": "dd2-set-mod/v1",
+  "id": "vintage_g_td04",
+  "name": "Vintage G-TD04",
+  "version": "0.1.1",
+  "enabled": true,
+  "priority": 21,
+  "overlay_mode": "additive",
+  "target_exe_sha256": "e5a4d4bbecd8d403235b90e549beacaa0b1319f716b7398211070985bcf226e1",
+  "content_counts": {
+    "cards": 19,
+    "abilities": 22,
+    "packs": 0
+  },
+  "asset_root": "assets",
+  "requires": [
+    "shared"
+  ],
+  "set_id": "G-TD04",
+  "card_id_range": [
+    31061,
+    31079
+  ],
+  "fragments": {
+    "cards": "data/cards.json",
+    "abilities": "data/abilities.json"
+  },
+  "precompiled_card_rows": {
+    "file": "compiled/card_rows.bin",
+    "row_size": 172,
+    "sha256": "1c1d3f15416618df84e942152c0e54a9df43c5aee621c66096e6f9a8d9dd0650"
+  },
+  "precompiled_ability_rows": {
+    "file": "compiled/ability_rows.bin",
+    "row_size": 7144,
+    "sha256": "024b99f1c8db4ff7cd3d43a4a937597be9f07ab6a699553962e9b1d1d5cb96e6"
+  },
+  "name_parts": {},
+  "notes": [
+    "0.1.1: G-TD04 (ids 31060+N, specials 31090+nn), all rows regulation vintage; checklist in Modding Stuff/sets/g_td04_blue_cavalry_of_the_divine_marine_spirits/_data/coverage.md. Installed (build --to-mods)."
+  ]
+}

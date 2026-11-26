@@ -1,0 +1,61 @@
+{
+  "code": "BT15/059",
+  "id": 17659,
+  "base": "BT01/023",
+  "ability_table": "BT09",
+  "name": "Wyvern Strike, Jiet",
+  "name_jp": "ワイバーンストライク ジエート",
+  "reading_jp": "ワイバーンストライク ジエート",
+  "flavor": "Despairing those who gaze upon it. That is a dragon.",
+  "illustrator": "NAKAGAWA",
+  "art": "../../art/printed/BT15_059_en.png",
+  "art_jp": "../../art/printed/BT15_059_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 5,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT08/087#0",
+      "entries": {
+        "steps[0].costs[0]": "BT04/075#1:steps[0].costs[0]",
+        "steps[0].effects[0]": "BT04/010#0:steps[0].effects[0]"
+      },
+      "set": {
+        "triggers[0].event": 3,
+        "steps[0].conditions[0].filter_value": 8,
+        "steps[0].costs[0].filter_value": 8,
+        "steps[0].costs[0].cost": "0x10005",
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "BT08/087#0 (VC/RC, attack hits, <<clan>> vanguard, may pay [discard]) on event 3 (attacks) with the cost 'reveal a grade 3 <<clan>> from your hand' (BT04/075#1's grade-3 hand cost with type 5 = reveal, as D-BT13/008#0), +3000 until end of that battle",
+      "text": "{AUTO}{{VC}/{RC}}:[Choose a grade 3 <<Kagero>> unit from your hand, and reveal it] When this unit attacks, if you have a <<Kagero>> vanguard, you may pay the cost. If you do, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[あなたの手札からグレード３の《かげろう》を１枚選び、公開する]このユニットがアタックした時、あなたの《かげろう》のヴァンガードがいるなら、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Winged Dragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT15_059EN",
+    "base_score": 203
+  }
+}

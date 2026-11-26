@@ -1,0 +1,215 @@
+{
+  "code": "DZ-BT05/EX36",
+  "id": 18136,
+  "base": "D-SS10/T01",
+  "name": "Love and Berry: Fashionable Witches Machine",
+  "name_jp": "オシャレ魔女 ラブ and ベリー 筐体",
+  "reading_jp": "オシャレマジョ ラブ アンド ベリー キョウタイ",
+  "flavor": "",
+  "flavor_jp": "",
+  "illustrator": "©SEGA",
+  "art": "art/DZ-BT05_EX36_jp_portrait.png",
+  "art_jp": "art/DZ-BT05_EX36_jp_portrait.png",
+  "illust_art": "art/DZ-BT05_EX36_jp.png",
+  "_art_note": "printed landscape: face = the print turned 90 degrees clockwise (fetch_images.py), illustration = a crop of the landscape print",
+  "illust_crop": "296,10,506,247",
+  "stats": {
+    "nation": "Keter Sanctuary",
+    "race": 0,
+    "race2": 0
+  },
+  "copies": 0,
+  "token": {
+    "row": 4,
+    "count": 1,
+    "position": 21,
+    "kind": 0
+  },
+  "_note": "CREST (card type 23 from the base Dragheart, Luard D-SS10/T01): not owned and not in a deck; one copy sits in the fight token table and \"you get a ... crest\" moves it to the crest zone (effect target 0x280001 + target_filter 1 = this id, action 200, as D-SS03/003). See registry.json \"crest\".",
+  "_collab": "loveberry",
+  "_card_kind": "Others",
+  "abilities": [
+    {
+      "from": "DZ-BT07/081#1",
+      "text": "{CONT}:You cannot ride cards other than <Fashionable Witch>.",
+      "text_jp": "{CONT}：あなたは、〈オシャレ魔女〉以外のカードにライドできない。",
+      "_note": "text-only row. The ride lock is the shared engine table of owner MK (collab_mk.c): row {crest 18136, race 83} = while you have this crest you can only ride <Fashionable Witch> cards."
+    },
+    {
+      "from": "D-BT02/046#0",
+      "entries": {
+        "steps[0].selects[0]": "D-PR/1140#1:steps[1].selects[0]",
+        "steps[0].effects[0]": "D-PR/1140#1:steps[1].effects[0]"
+      },
+      "clear": [
+        "steps[0].costs[0]",
+        "steps[0].costs[1]",
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "triggers[0].event": 680,
+        "triggers[1].event": 214,
+        "steps[0].selects[0].zone": "0x60001",
+        "steps[0].selects[0].filter": 7,
+        "steps[0].selects[0].filter_value": 84
+      },
+      "text": "{AUTO}:When this crest is put during your ride phase or when your vanguard is placed during your ride phase, choose up to one Fashion Magic Card from your drop, and put it into the order zone.",
+      "text_jp": "{AUTO}：あなたのライドフェイズに、このクレストが置かれた時か、あなたのヴァンガードが登場した時、あなたのドロップからオシャレまほうカードを１枚まで選び、オーダーゾーンに置く。",
+      "_note": "{AUTO} with no circle (a crest's abilities work from the crest zone) and two triggers joined by OR (Blaster Dark D-BT02/046#0's two-trigger header): engine event 680 \"this crest is put during your ride phase\" (fired when FightActGetCrest has put this card into the crest zone; matches in its owner's ride phase) OR the game's event 214 \"your vanguard is placed during your ride phase\" (Goildoat D-BT09/014#0, without a filter). Choose up to one Fashion Magic Card (filter 7 = 84) from your drop (Polpollute D-PR/1140#1's \"up to one\" select) and put it into the order zone (action 84). On the turn the crest is got, the grade 1's own placement came before the crest existed, so it triggers once (680)."
+    },
+    {
+      "from": "DZ-BT07/081#2",
+      "steps": {
+        "1": "DZ-BT07/081#2:0",
+        "2": "DZ-BT03/089#0:1",
+        "3": "DZ-BT03/028#0:0",
+        "4": "D-PR/1140#1:1"
+      },
+      "entries": {
+        "steps[0].selects[0]": "D-BT05/007#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "D-SS03/003#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "D-SS03/003#0:steps[0].effects[0]",
+        "steps[1].conditions[0]": "DZ-BT05/031#0:steps[0].conditions[1]",
+        "steps[2].conditions[0]": "DZ-BT05/031#0:steps[0].conditions[1]",
+        "steps[2].effects[0]": "D-PR/1140#1:steps[1].effects[0]",
+        "steps[2].effects[1]": "DZ-BT07/048#0:steps[1].effects[0]",
+        "steps[3].conditions[0]": "DZ-BT05/031#0:steps[0].conditions[1]",
+        "steps[3].effects[1]": "DZ-BT03/028#0:steps[0].effects[0]",
+        "steps[3].effects[2]": "DZ-BT03/028#0:steps[1].effects[0]",
+        "steps[4].conditions[0]": "DZ-BT05/031#0:steps[0].conditions[1]",
+        "steps[4].selects[0]": "D-PR/1140#1:steps[0].selects[0]"
+      },
+      "clear": [
+        "steps[0].costs[1]",
+        "steps[1].costs[0]",
+        "steps[1].costs[1]",
+        "steps[3].costs[0]"
+      ],
+      "set": {
+        "steps": 5,
+        "circle_count": 0,
+        "circle": 0,
+        "flags": 1,
+        "steps[0].effects[0].action": 620,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[1].action": 502,
+        "steps[0].effects[1].amount": 0,
+        "steps[2].selects[0].filters": 1,
+        "steps[2].selects[0].filter": 7,
+        "steps[2].selects[0].filter_value": 84,
+        "steps[2].selects[0].number": "0x40017",
+        "steps[2].selects[0].chooser": 256,
+        "steps[3].effects[0].action": 620,
+        "steps[3].effects[0].amount": 1,
+        "steps[3].effects[1].action": 20,
+        "steps[4].selects[0].filters": 2,
+        "steps[4].selects[0].filter": 7,
+        "steps[4].selects[0].filter_value": 84,
+        "steps[4].selects[0].filter2": 187,
+        "steps[4].selects[0].filter2_value": 1,
+        "steps[4].selects[0].number": "0x10001",
+        "steps[4].selects[0].chooser": 256,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].filters": 0,
+        "steps[1].conditions[0].filter": 0,
+        "steps[1].conditions[0].filter_value": 0,
+        "steps[1].conditions[0].filter2": 0,
+        "steps[1].conditions[0].filter2_value": 0,
+        "steps[1].conditions[0].filter3": 0,
+        "steps[1].conditions[0].filter3_value": 0,
+        "steps[1].conditions[0].grade": 0,
+        "steps[1].conditions[0].grade_compare": 0,
+        "steps[1].conditions[0].kind": 1124,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 0,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].filters": 0,
+        "steps[2].conditions[0].filter": 0,
+        "steps[2].conditions[0].filter_value": 0,
+        "steps[2].conditions[0].filter2": 0,
+        "steps[2].conditions[0].filter2_value": 0,
+        "steps[2].conditions[0].filter3": 0,
+        "steps[2].conditions[0].filter3_value": 0,
+        "steps[2].conditions[0].grade": 0,
+        "steps[2].conditions[0].grade_compare": 0,
+        "steps[2].conditions[0].kind": 1124,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].conditions[0].count_compare": 0,
+        "steps[3].conditions[0].zone": 0,
+        "steps[3].conditions[0].filters": 0,
+        "steps[3].conditions[0].filter": 0,
+        "steps[3].conditions[0].filter_value": 0,
+        "steps[3].conditions[0].filter2": 0,
+        "steps[3].conditions[0].filter2_value": 0,
+        "steps[3].conditions[0].filter3": 0,
+        "steps[3].conditions[0].filter3_value": 0,
+        "steps[3].conditions[0].grade": 0,
+        "steps[3].conditions[0].grade_compare": 0,
+        "steps[3].conditions[0].kind": 1124,
+        "steps[3].conditions[0].count": 1,
+        "steps[3].conditions[0].count_compare": 0,
+        "steps[4].conditions[0].zone": 0,
+        "steps[4].conditions[0].filters": 0,
+        "steps[4].conditions[0].filter": 0,
+        "steps[4].conditions[0].filter_value": 0,
+        "steps[4].conditions[0].filter2": 0,
+        "steps[4].conditions[0].filter2_value": 0,
+        "steps[4].conditions[0].filter3": 0,
+        "steps[4].conditions[0].filter3_value": 0,
+        "steps[4].conditions[0].grade": 0,
+        "steps[4].conditions[0].grade_compare": 0,
+        "steps[4].conditions[0].kind": 1124,
+        "steps[4].conditions[0].count": 1,
+        "steps[4].conditions[0].count_compare": 0
+      },
+      "text": "{ACT}{1/TURN}:{COST}[{EB:3}], and perform one of the following.\n･Look at the top seven cards of your deck, choose any number of Fashion Magic Cards with different grades from among them, put them into the order zone, and shuffle the deck.\n･Choose a card from your damage zone, put it into drop, and put the top card of your deck into damage zone face down. If the card put into drop by this effect is a Fashion Magic Card, you may put that card into the order zone.",
+      "text_jp": "{ACT}{1/TURN}：{COST}[{EB:3}]することで、以下を１つ行う。\n・あなたの山札を上から７枚見て、それぞれ異なるグレードのオシャレまほうカードを望む枚数選び、オーダーゾーンに置き、山札をシャッフルする。\n・あなたのダメージゾーンから１枚選び、ドロップに置き、あなたの山札を上から１枚ダメージゾーンに裏で置く。この効果でドロップに置いたカードがオシャレまほうカードなら、そのカードをオーダーゾーンに置いてよい。",
+      "_note": "{ACT} 1/Turn with no circle (the ACT header of Moon Gate DZ-BT07/081#2 with circle 0 and flags 1), from the crest zone. Step 0: COST [EB3] (0x30024), the choice (select 0x10004, labels 3082 / 3083), then engine action 620 amount 0 (forget the \"card put into drop\" note) and engine action 502 (remember the picked option for this resolution: the later selects overwrite the list kind 18 reads); steps 1-4 are gated by engine condition 1124 (option k picked). Option 0: step 1 look at the top seven (action 9), step 2 choose any number of Fashion Magic Cards (filter 7 = 84) with different grades from among them (Synfol DZ-BT03/089#0's \"with different grades\" select mode 0x17, up to four = every grade 0-3 a Fashion Magic Card has), put them into the order zone (action 84) and shuffle (action 12). Option 1: step 3 choose a card from your damage zone (Takka DZ-BT03/028#0's select 0x70001), note it (engine action 620 amount 1), put it into drop (action 20 = FightActPutDrop, the act the game's heal itself moves the card with; not a \"heal\") and put the top card of your deck into the damage zone face down (Takka's action 319); step 4 \"If the card put into drop by this effect is a Fashion Magic Card, you may put that card into the order zone\" = choose up to one card from your drop that is a Fashion Magic Card (filter 7 = 84) AND the noted card itself (engine filter 187 = 1), action 84."
+    },
+    {
+      "from": "DZ-BT02/078#0",
+      "entries": {
+        "steps[0].selects[0]": "DZ-BT04/046#0:steps[0].selects[0]"
+      },
+      "set": {
+        "circle_count": 0,
+        "circle": 0,
+        "steps[0].costs[0].cost": "0x20002",
+        "steps[0].selects[0].zone": "0x60001",
+        "steps[0].selects[0].grade": 0,
+        "steps[0].selects[0].grade_compare": 0,
+        "steps[0].selects[0].filters": 2,
+        "steps[0].selects[0].filter": 7,
+        "steps[0].selects[0].filter_value": 83,
+        "steps[0].selects[0].filter2": 186,
+        "steps[0].selects[0].filter2_value": 2
+      },
+      "text": "{AUTO}:At the beginning of your battle phase, {COST}[{SB:2}], choose up to two <Fashionable Witch> with different card names from each other from your drop, and perform \"If your order zone has two or more different Fashion Magic Cards written on that card, call that card to {RC}.\" for each of them.",
+      "text_jp": "{AUTO}：あなたのバトルフェイズ開始時、{COST}[{SB:2}]することで、あなたのドロップから、それぞれ別名の〈オシャレ魔女〉を２枚まで選び、それぞれ『あなたのオーダーゾーンに、そのカードに書かれているオシャレまほうカードが２種類以上あるなら、そのカードを{RC}にコールする。』を行う。",
+      "_note": "{AUTO} with no circle, event 38 \"at the beginning of your battle phase\" (Esarhadon DZ-BT02/078#0), COST [SB2]: choose up to two cards with different card names from your drop and call them to (RC) (the call select of To Equilibrize the Scales of the World DZ-BT04/046#0: number 0x2001F + \"up to\") that are <Fashionable Witch> (filter 7 = 83) AND pass engine filter 186 value 2 = \"your order zone has two or more different Fashion Magic Cards written on that card\", judged for each card by itself. The printed text lets you also choose a witch that fails the test (nothing happens to it); such a card is simply not offered here: the same cards are called for every possible choice. Grade 0 witches (nothing written) never qualify."
+    }
+  ],
+  "choices": [
+    {
+      "ability": 2,
+      "step": 0,
+      "label_ids": [
+        3082,
+        3083
+      ],
+      "options": [
+        {
+          "en": "Look at the top seven cards, and put Fashion Magic\nCards with different grades into the order zone.",
+          "jp": "山札を上から７枚見て、異なるグレードの\nオシャレまほうカードをオーダーゾーンに置く。"
+        },
+        {
+          "en": "Put a damage zone card into drop, and the top\ncard of your deck into the damage zone face down.",
+          "jp": "ダメージゾーンから１枚ドロップに置き、\n山札の上から１枚をダメージゾーンに裏で置く。"
+        }
+      ]
+    }
+  ],
+  "_status": "exact",
+  "_engine": "engine v10.6.96 (collab_lb.c): #0 ride lock = MK table row {18136, 83} (collab_mk.c); #1 trigger event 680 (this crest is put during your ride phase); #2 actions 620 (note / forget the card put into drop) + 502, condition 1124 (engine v10.6.30), select filter 187 (the noted card); #3 select filter 186 (two or more different written Fashion Magic Cards in your order zone) Note (owner MK, collab_mk.c): MK's event 651 \"you get this crest\" is fired from the same FightActGetCrest store record in any phase; 680 is kept here because its dispatcher itself tests \"during your ride phase\" (651 would need an extra step condition 1002 subject 3 / 1). Both can coexist; MK's ride lock table already holds the row {18136, 83}.",
+  "_test": "UNTESTED UI: the ACT is on a card in the crest zone (no real crest has an ACT): in your main phase open the crest zone list, pick the crest and check \"Activate\" is offered (the game lists the ACTs of every card of the fighter and the zone-list command menu is generic). #1: got in the ride phase by riding the grade 1 from the ride deck -> a Fashion Magic Card discarded for that ride can go to the order zone; every later ride-phase ride (also a ride by an ability in the ride phase) offers a drop Fashion Magic Card once; EX01's battle-phase rides do not. #2 (EB3, once per turn): option 1 shows the top seven, lets you take Fashion Magic Cards of different grades (never two of one grade; grade 0 = Magical Time Plus) into the order zone, then shuffles; option 2 moves a chosen damage card to the drop, the top card of the deck to the damage zone face down, and only if the moved card is a Fashion Magic Card offers that very card for the order zone (declinable). #3 (SB2 at the start of the battle phase): only witches with two or more different written cards in the order zone are offered; two cards with different names can be called at once. A CPU must not hang on any of the prompts."
+}

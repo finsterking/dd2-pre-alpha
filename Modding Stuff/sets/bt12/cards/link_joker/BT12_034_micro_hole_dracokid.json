@@ -1,0 +1,67 @@
+{
+  "code": "BT12/034",
+  "id": 14234,
+  "base": "BT09/074",
+  "ability_table": "BT09",
+  "name": "Micro-hole Dracokid",
+  "name_jp": "マイクロホール・ドラコキッド",
+  "reading_jp": "マイクロホール・ドラコキッド",
+  "flavor": "",
+  "illustrator": "村山竜大",
+  "art": "../../art/printed/BT12_034_en.png",
+  "art_jp": "../../art/printed/BT12_034_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 25,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Beam_Red"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB03/015#0",
+      "set": {
+        "triggers[0].filter_value": 14267,
+        "steps[1].selects[0].filter_value": 14206,
+        "steps[1].selects[0].filter2_value": 14231
+      },
+      "_note": "EB03/015#0 (ridden by X -> look at 7, search Y or Z) with Gravity Ball / Schwarzschild / Gravity Collapse",
+      "text": "{AUTO}:When a card named \"Gravity Ball Dragon\" rides this unit, look at up to seven cards from the top of your deck, search for up to one card named \"Schwarzschild Dragon\" or \"Gravity Collapse Dragon\" from among them, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}：「グラヴィティボール・ドラゴン」がこのユニットにライドした時、あなたの山札の上から７枚まで見て、「シュヴァルツシルト・ドラゴン」か「グラヴィティコラプス・ドラゴン」を１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/023#1",
+      "set": {
+        "triggers[0].filter_value": 14267,
+        "triggers[0].filter2_value": 15
+      },
+      "_note": "BT09/023#1 (ridden by a <<clan>> not named X -> may call this card)",
+      "text": "{AUTO}:When a <<Link Joker>> not named \"Gravity Ball Dragon\" rides this unit, you may call this card to {RC}.",
+      "text_jp": "{AUTO}：「グラヴィティボール・ドラゴン」以外の《リンクジョーカー》がこのユニットにライドした時、このカードを{RC}にコールしてよい。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Dragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT12_034EN",
+    "base_score": 139
+  }
+}

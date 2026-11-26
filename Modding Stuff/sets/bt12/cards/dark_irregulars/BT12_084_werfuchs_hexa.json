@@ -1,0 +1,71 @@
+{
+  "code": "BT12/084",
+  "id": 14284,
+  "base": "BT07/088",
+  "ability_table": "BT09",
+  "name": "Werfuchs Hexa",
+  "name_jp": "ヴェアフクス・ヘクサー",
+  "reading_jp": "ヴェアフクス・ヘクサー",
+  "flavor": "",
+  "illustrator": "古賀あずさ",
+  "art": "../../art/printed/BT12_084_en.png",
+  "art_jp": "../../art/printed/BT12_084_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 65,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "MagicCircle"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT08/091#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/048#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "BT09/012#1:steps[0].effects[0]"
+      },
+      "set": {
+        "triggers[0].filters": 2,
+        "triggers[0].filter": "0x10010",
+        "triggers[0].filter_value": 17,
+        "triggers[0].filter2": 8,
+        "triggers[0].filter2_value": 26,
+        "steps[0].effects[0].amount": 1
+      },
+      "_note": "BT08/091#0 (event 30) with trigger clan 17 + filter 8 = 26, cost soul, draw 1",
+      "_close": "exe-checked 2026-11-07 (notes/vgsim/vgsim_exe_verify_20261107.md): trigger filter 8 = card_has_keyword on the event card's live card (0x1400b200b)",
+      "text": "{AUTO}{{RC}}:[Put this unit into your soul] When an attack hits a vanguard during the battle that this unit boosted ({i:38}) a <<Dark Irregulars>> with {LB:4}, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]このユニットが{LB:4}を持つ《ダークイレギュラーズ》を{i:38}（ブースト）したバトル中、アタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT12_084EN",
+    "base_score": 207
+  }
+}

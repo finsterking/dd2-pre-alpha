@@ -1,0 +1,70 @@
+{
+  "code": "G-CHB01/022",
+  "id": 24122,
+  "base": "BT03/018",
+  "ability_table": "BT09",
+  "name": "Emit Hammer Dragon",
+  "name_jp": "エミットハンマー・ドラゴン",
+  "reading_jp": "エミットハンマー・ドラゴン",
+  "flavor": "",
+  "illustrator": "近藤途轍",
+  "art": "../../art/printed/G-CHB01_022_en.png",
+  "art_jp": "../../art/printed/G-CHB01_022_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 22,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14911#0",
+      "steps": {
+        "1": "super:14911#0:2"
+      },
+      "set": {
+        "steps[1].conditions[0].kind": 1025,
+        "steps[1].conditions[0].count": 1,
+        "steps[1].conditions[0].count_compare": 1,
+        "steps[2].conditions[0].kind": 1074,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].conditions[0].count_compare": 0,
+        "steps": 2,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].subject": 50,
+        "steps[1].conditions[0].subject_value": 0,
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].filter": 2,
+        "steps[1].conditions[0].filter_value": 143,
+        "steps[1].selects[0].place": 3
+      },
+      "_note": "Super row 14911#0: [SB1]; if a call this turn came from a card with Alfred (cond 1025 type 50, source part 143): deck grade >= 1 to an RC in this unit's column (place 3), shuffle",
+      "_close": "INEXACT: the calling card only needs Alfred in its name (the text: your vanguard with Alfred)",
+      "text": "{ACT}{{RC}}{1/TURN}:[{SB:1}] If a unit was called this turn due to an effect of your vanguard with \"Alfred\" in its card name, search your deck for up to one grade 1 or greater card, call it to another {RC} in the same column as this unit, and shuffle your deck.",
+      "text_jp": "{ACT}【{RC}】{1/TURN}：[{SB:1}]あなたの「アルフレッド」を含むヴァンガードの効果で、このターンにユニットをコールしたなら、山札からグレード１以上のカードを１枚まで探し、このユニットと同じ縦列の他の{RC}にコールし、山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cosmo Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCHB01_022EN",
+    "base_score": 203
+  }
+}

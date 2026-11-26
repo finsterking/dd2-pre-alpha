@@ -1,0 +1,37 @@
+; sub_14014cab0  0x14014cab0-0x14014cb23  (115 bytes)
+  14014cab0  mov qword ptr [rsp + 0x10], rbx
+  14014cab5  mov qword ptr [rsp + 0x18], rbp
+  14014caba  mov qword ptr [rsp + 0x20], rdi
+  14014cabf  push r14
+  14014cac1  sub rsp, 0x20
+  14014cac5  mov edi, dword ptr [rcx + 0x17cc]
+  14014cacb  mov r14, rdx
+  14014cace  mov rbp, rcx
+  14014cad1  mov qword ptr [rsp + 0x30], rsi
+  14014cad6  xor ebx, ebx
+loc_14014cad8:
+  14014cad8  cmp ebx, edi
+  14014cada  je loc_14014cb03
+  14014cadc  mov rax, qword ptr [rbp + 0x17d8]
+  14014cae3  mov rdx, r14
+  14014cae6  movsxd r8, ebx
+  14014cae9  mov rsi, qword ptr [rax + r8*8]
+  14014caed  mov rcx, rsi
+  14014caf0  call 0x140150910                                     ; history_record_match
+  14014caf5  test al, al
+  14014caf7  jne loc_14014cafd
+  14014caf9  inc ebx
+  14014cafb  jmp loc_14014cad8
+loc_14014cafd:
+  14014cafd  movsx eax, word ptr [rsi + 2]
+  14014cb01  jmp loc_14014cb08
+loc_14014cb03:
+  14014cb03  mov eax, 0xffffffff
+loc_14014cb08:
+  14014cb08  mov rsi, qword ptr [rsp + 0x30]
+  14014cb0d  mov rbx, qword ptr [rsp + 0x38]
+  14014cb12  mov rbp, qword ptr [rsp + 0x40]
+  14014cb17  mov rdi, qword ptr [rsp + 0x48]
+  14014cb1c  add rsp, 0x20
+  14014cb20  pop r14
+  14014cb22  ret

@@ -1,0 +1,109 @@
+{
+  "code": "G-FC03/024",
+  "id": 22565,
+  "base": "BT09/013",
+  "ability_table": "BT09",
+  "name": "Omniscience Dragon, Hrimthurs",
+  "name_jp": "全智竜 フリムスルス",
+  "reading_jp": "全智竜 フリムスルス",
+  "flavor": "",
+  "illustrator": "ねじ太",
+  "art": "../../art/printed/G-FC03_024_en.png",
+  "art_jp": "../../art/printed/G-FC03_024_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 66,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:31121#1",
+      "set": {
+        "steps[1].effects[0].cond_kind": 18,
+        "steps[1].effects[0].cond_zone": 0,
+        "steps[1].effects[0].cond_grade": 0,
+        "steps[1].effects[0].cond_count": 0,
+        "steps[1].effects[0].replace_value": 0,
+        "steps[1].effects[0].amount2": 0,
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].action": 1,
+        "steps[1].effects[0].amount": 4000,
+        "steps[1].effects[0].duration": 1,
+        "steps[1].effects[1].cond_kind": 18,
+        "steps[1].effects[1].cond_zone": 0,
+        "steps[1].effects[1].cond_grade": 0,
+        "steps[1].effects[1].cond_count": 0,
+        "steps[1].effects[1].replace_value": 0,
+        "steps[1].effects[1].amount2": 0,
+        "steps[1].effects[1].target": "0x210000",
+        "steps[1].effects[1].action": 65,
+        "steps[1].effects[1].amount": 2,
+        "steps[1].effects[1].duration": 0,
+        "steps[1].effects[0].target_filters": 0,
+        "steps[1].effects[0].target_filter": 0,
+        "steps[1].effects[0].target_filter_value": 0,
+        "steps[1].effects[1].target_filters": 0,
+        "steps[1].effects[1].target_filter": 0,
+        "steps[1].effects[1].target_filter_value": 0,
+        "steps[2].conditions[0].zone": "0x1b0000",
+        "steps[2].conditions[0].grade": 0,
+        "steps[2].conditions[0].grade_compare": 0,
+        "steps[2].conditions[0].subject_value": 0,
+        "steps[2].conditions[0].filters": 1,
+        "steps[2].conditions[0].filter": 26,
+        "steps[2].conditions[0].filter_value": 20000,
+        "steps[2].conditions[0].kind": 5,
+        "steps[2].conditions[0].filter2": 0,
+        "steps[2].conditions[0].filter2_value": 0
+      },
+      "_note": "Super row 31121#1 (end of the battle it attacked a vanguard, may SB1: one of your RGs +4000 EOT; you may: +4000 more + schedule row 2 (retire at end of turn) on it; that unit's power >= 20000 (kind 5 on select 0, filter 26) -> draw). Their 0x29000000 'chosen card' -> 0x1b0000",
+      "_close": "exact",
+      "text": "{AUTO}{{VC}}:[{SB:1}] At the end of the battle that this unit attacked a vanguard, you may pay the cost. If you do, choose one of your rear-guards, and it gets {POWER}4000 until end of turn. Then, you may have that unit get {POWER}4000. If you do, at the end of that turn, retire that unit. If the {i:11} of the unit chosen with this effect is 20000 or greater, draw a card.",
+      "text_jp": "{AUTO}【{VC}】：[{SB:1}]このユニットがヴァンガードにアタックしたバトルの終了時、コストを払ってよい。払ったら、あなたのリアガードを１枚選び、そのターン中、{POWER}4000。さらに、そのターン中、そのユニットの{POWER}4000してよい。そうしたら、そのターンの終了時、そのユニットを退却させる。この効果で選んだユニットのパワーが20000以上なら、１枚引く。",
+      "_hand": true
+    },
+    {
+      "from": "super:31121#2",
+      "set": {
+        "triggers[0].scope": 1,
+        "steps[0].effects[0].target": "0x860000"
+      },
+      "_note": "granted row 2 (scheduled, end of turn): retire 0x860000 = the unit the scheduling ability chose (retail BT02/039#1)",
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Wild Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "gfc03_024",
+    "base_score": 189
+  }
+}

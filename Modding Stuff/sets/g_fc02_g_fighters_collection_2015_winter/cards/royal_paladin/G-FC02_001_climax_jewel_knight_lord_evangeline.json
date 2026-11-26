@@ -1,0 +1,65 @@
+{
+  "code": "G-FC02/001",
+  "id": 22151,
+  "base": "BT03/018",
+  "ability_table": "BT09",
+  "name": "Climax Jewel Knight Lord, Evangeline",
+  "name_jp": "全盛の宝石騎士爵 エヴァンジェリン",
+  "reading_jp": "全盛の宝石騎士爵 エヴァンジェリン",
+  "flavor": "",
+  "illustrator": "百瀬寿",
+  "art": "../../art/printed/G-FC02_001_en.png",
+  "art_jp": "../../art/printed/G-FC02_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 7,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "アップデート：テキスト",
+      "_hand": true
+    },
+    {
+      "from": "super:25925#2",
+      "_note": "Super mod row G-FC02/001#2 (their card 25925), imported as is; remapped steps[1].conditions[0].filter_value = 192, steps[1].conditions[1].filter_value = 192, steps[1].effects[0].target_filter_value = 192, steps[1].effects[0].replace_value = 22151, steps[1].conditions[0].kind = 5, steps[1].conditions[0].zone = 0x360006",
+      "set": {
+        "steps[1].conditions[0].filter_value": 192,
+        "steps[1].conditions[1].filter_value": 192,
+        "steps[1].effects[0].target_filter_value": 192,
+        "steps[1].effects[0].replace_value": 22151,
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[0].zone": "0x360006"
+      },
+      "text": "{ACT}{{VC}}{1/TURN}:[Choose a face down card from your G zone, and turn it face up] If you have a heart card with \"Jewel Knight\" in its card name, and if you have three or more rear-guards with \"Jewel Knight\" in its card name, all of your units with \"Jewel Knight\" in its card name get {POWER}3000 for each face up card named \"Climax Jewel Knight Lord, Evangeline\" in your G zone until end of turn.",
+      "text_jp": "{i:30}-ストライドステップ-【コスト】[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]ことで、裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "gfc02_001",
+    "base_score": 203
+  }
+}

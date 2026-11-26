@@ -1,0 +1,64 @@
+{
+  "code": "BT15/009",
+  "id": 17609,
+  "base": "BT09/020",
+  "ability_table": "BT09",
+  "name": "Revenger, Bloodmaster",
+  "name_jp": "撃退者 ブラッドマスター",
+  "reading_jp": "撃退者 ブラッドマスター",
+  "flavor": "It's not as good as the enemy's blood, but fine wine is not bad either.",
+  "illustrator": "toi8",
+  "art": "../../art/printed/BT15_009_en.png",
+  "art_jp": "../../art/printed/BT15_009_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 2,
+    "power": 5000,
+    "shield": 5000,
+    "race": 42,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+        "steps[0].effects[0]": "BT06/001#1:steps[0].effects[1]",
+        "steps[0].effects[1]": "BT09/012#1:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].selects[0]"
+      ],
+      "set": {
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].conditions[0].filter_value": 5,
+        "steps[0].effects[1].amount": 2
+      },
+      "_note": "BT04/013#0 frame (placed on RC [CB], may pay) with [CB1], Shadow Paladin vanguard: the top card face down into the damage zone (action 319, BT06/001#1) and draw two",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {RC}, if you have a <<Shadow Paladin>> vanguard, you may pay the cost. If you do, put the top card of your deck face down into your damage zone, and draw two cards.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{RC}に登場した時、あなたの《シャドウパラディン》のヴァンガードがいるなら、コストを払ってよい。払ったら、あなたの山札の上から１枚をダメージゾーンに裏で置き、２枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "BT15_009EN",
+    "base_score": 189
+  }
+}

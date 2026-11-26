@@ -1,0 +1,59 @@
+{
+  "code": "BT16/081",
+  "id": 17881,
+  "base": "BT09/093",
+  "ability_table": "BT09",
+  "name": "Chikgal Liberator",
+  "name_jp": "ちーくがる・解放者",
+  "reading_jp": "ちーくがる・解放者",
+  "flavor": "",
+  "illustrator": "りりんら",
+  "art": "../../art/printed/BT16_081_en.png",
+  "art_jp": "../../art/printed/BT16_081_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB02/008#0",
+      "entries": {
+        "steps[0].costs[0]": "PR/0005#0:steps[0].costs[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "triggers[0].event": 12,
+        "steps[0].costs[0].cost": "0x10002",
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "EB02/008#0 (VC/RC [cost] attacks, +N EOB) on event 12 (attacks a vanguard) with [SB1], +3000",
+      "text": "{AUTO}{{VC}/{RC}}:[{SB:1}] When this unit attacks a vanguard, you may pay the cost. If you do, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[{SB:1}]このユニットがアタックした時、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT16_081EN",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "code": "G-TCB02/013",
+  "id": 23313,
+  "base": "BT09/057",
+  "ability_table": "BT09",
+  "name": "Stealth Rogue of the Fiendish Blade, Masamura",
+  "name_jp": "妖刀の忍鬼 マサムラ",
+  "reading_jp": "妖刀の忍鬼 マサムラ",
+  "flavor": "",
+  "illustrator": "篠丸峰山",
+  "art": "../../art/printed/G-TCB02_013_en.png",
+  "art_jp": "../../art/printed/G-TCB02_013_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 42,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 2,
+    "trigger": 1
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31391#0",
+      "set": {
+        "triggers[0].filter_value": 0,
+        "triggers[0].event": 150,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 2,
+        "steps[0].conditions[0].filter_value": 442,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "_note": "Super row 31391#0 (soul this: draw, a vanguard +5000 EOB) on event 150 + vanguard with part 442",
+      "_close": "exact: printed text (scan), any vanguard attacks",
+      "text": "{AUTO}{{RC}}:[Put this unit into your soul] When your vanguard attacks, if you have a vanguard with \"Yasuie\" in its card name, you may pay the cost. If you do, draw a card, choose one of your vanguards, and it gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]あなたのヴァンガードがアタックした時、「ヤスイエ」を含むあなたのヴァンガードがいるなら、コストを払ってよい。払ったら、１枚引き、あなたのヴァンガードを１枚選び、そのバトル中、{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Critical",
+    "rar": "RR",
+    "img": "gtcb02_013",
+    "base_score": 249
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "code": "BT12/023",
+  "id": 14223,
+  "base": "BT04/025",
+  "ability_table": "BT09",
+  "name": "Frontline Revenger, Claudas",
+  "name_jp": "魁の撃退者 クローダス",
+  "reading_jp": "魁の撃退者 クローダス",
+  "flavor": "",
+  "illustrator": "Morechand",
+  "art": "../../art/printed/BT12_023_en.png",
+  "art_jp": "../../art/printed/BT12_023_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Thrust_Dark"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT02/030#0",
+      "entries": {
+        "steps[1].selects[0]": "BT08/074#0:steps[0].selects[0]",
+        "steps[1].effects[0]": "BT08/074#0:steps[0].effects[0]"
+      },
+      "set": {
+        "steps[1].conditions[0].zone": "0x20009",
+        "steps[1].conditions[0].filter_value": 5,
+        "steps[1].conditions[0].grade": 3,
+        "steps[1].conditions[0].grade_compare": 1,
+        "steps[1].selects[0].filter": 2,
+        "steps[1].selects[0].filter_value": 264
+      },
+      "text": "{ACT}{{RC}}:[{CB:1} & Put this unit into your soul] If you have a grade 3 or greater <<Shadow Paladin>> vanguard, search your deck for up to one card named \"Blaster Dark Revenger\", call it to {RC}, and shuffle your deck.",
+      "text_jp": "{ACT}【{RC}】：[{CB:1}，このユニットをソウルに置く]あなたのグレード３以上の《シャドウパラディン》のヴァンガードがいるなら、あなたの山札から「ブラスター・ダーク・撃退者」を１枚まで探し、{RC}にコールし、その山札をシャッフルする。",
+      "_note": "BT02/030#0 (Pongal: ACT RC [CB1 & put this unit into soul], step 1 'if you have a <<clan>> vanguard' + deck search) with the vanguard condition grade 3 or greater (zone 0x20009 grade 3 compare 1) and clan 5; search = BT08/074#0 'search for up to one card named X, call it to {RC}' (mode 2 + chooser 256, action 4) with filter 2 = 264 (name part \"Blaster Dark Revenger\": matches both printings TD10/006 and BT12/S12); shuffle kept"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT12_023EN",
+    "base_score": 203
+  }
+}

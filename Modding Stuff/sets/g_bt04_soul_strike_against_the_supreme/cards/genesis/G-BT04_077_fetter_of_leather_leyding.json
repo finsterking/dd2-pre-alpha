@@ -1,0 +1,72 @@
+{
+  "code": "G-BT04/077",
+  "id": 31817,
+  "base": "BT09/038",
+  "ability_table": "BT09",
+  "name": "Fetter of Leather, Leyding",
+  "name_jp": "革の戒め レージング",
+  "reading_jp": "革の戒め レージング",
+  "flavor": "",
+  "illustrator": "かわすみ",
+  "art": "../../art/printed/G-BT04_077_en.png",
+  "art_jp": "../../art/printed/G-BT04_077_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 52,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:6057#0",
+      "_note": "Super mod row G-BT04/077#0 (their card 6057), imported as is",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_hand": true
+    },
+    {
+      "from": "super:6057#1",
+      "_note": "Super mod row G-BT04/077#1 (their card 6057), imported as is",
+      "text": "{ACT}{{RC}}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):[Put this unit into your soul] Choose one of your vanguards, until end of turn, it gets \"{AUTO}{{VC}}{1/TURN}:When your card not named \"Fetter of Leather, Leyding\" is put into the drop zone from your soul, call that card to {RC}.\".",
+      "text_jp": "{ACT}【{RC}】{GB:1}（あなたの {VC}かＧゾーンに表のＧユニットが１枚以上で有効）：[このユニットをソウルに置く]あなたのヴァンガードを１枚選び、そのターン中、『{AUTO}【{VC}】{1/TURN}：「革の戒め レージング」以外のあなたのカードがソウルからドロップゾーンに置かれた時、そのカードを{RC}にコールする。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:6057#2",
+      "_note": "Super mod hidden row G-BT04/077#2 (granted)",
+      "set": {
+        "triggers[0].event": 907,
+        "triggers[0].filters": 1,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[0].filter_value": 31817
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT04_077EN",
+    "base_score": 139
+  }
+}

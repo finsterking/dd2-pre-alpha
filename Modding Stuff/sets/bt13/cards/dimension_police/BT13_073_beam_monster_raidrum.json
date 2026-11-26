@@ -1,0 +1,60 @@
+{
+  "code": "BT13/073",
+  "id": 14903,
+  "base": "BT08/025",
+  "ability_table": "BT09",
+  "name": "Beam Monster, Raidrum",
+  "name_jp": "光線怪獣 レイドラム",
+  "reading_jp": "光線怪獣 レイドラム",
+  "flavor": "",
+  "illustrator": "丸山浩",
+  "art": "../../art/printed/BT13_073_en.png",
+  "art_jp": "../../art/printed/BT13_073_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 6,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "TD06/012#0",
+      "set": {
+        "triggers[0].filters": 2,
+        "triggers[0].filter": "0x10010",
+        "triggers[0].filter_value": 14,
+        "triggers[0].filter2": 8,
+        "triggers[0].filter2_value": 26,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "TD06/012#0 (boosts X -> boosted +N) with trigger clan 14 + filter 8 = 26, [CB1], +3000",
+      "_close": "exe-checked 2026-11-07 (notes/vgsim/vgsim_exe_verify_20261107.md): trigger filter 8 = card_has_keyword on the event card's live card (record_filter_pairs 0x1400b200b)",
+      "text": "{AUTO}{{RC}}:[{CB:1}] When this unit boosts ({i:38}) a <<Dimension Police>> with {LB:4}, you may pay the cost. If you do, the boosted ({i:38}) unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}]このユニットが{LB:4}を持つ《ディメンジョンポリス》を{i:38}（ブースト）した時、コストを払ってよい。払ったら、そのバトル中、{i:38}（ブースト）されたユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Alien"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT13_073EN",
+    "base_score": 208
+  }
+}

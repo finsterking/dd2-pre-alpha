@@ -1,0 +1,66 @@
+{
+  "code": "PR/0159JP",
+  "id": 27134,
+  "base": "BT08/026",
+  "ability_table": "BT09",
+  "name": "Dimensional Robo, Daimagnum",
+  "name_jp": "次元ロボ ダイマグナム",
+  "reading_jp": "次元ロボ ダイマグナム",
+  "flavor": "",
+  "art": "../../art/printed/PR_0159JP_en.png",
+  "art_jp": "../../art/printed/PR_0159JP_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "_todo": true,
+      "_note": "as BT13/032 #0 (same card): ",
+      "_close": "exact (the same rows as BT13/032)",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_hand": true
+    },
+    {
+      "from": "BT09/092#0",
+      "set": {
+        "steps[0].selects[0].zone": "0x20001",
+        "steps[0].selects[0].filter_value": 14,
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].effects[0].amount": 4000
+      },
+      "_note": "as BT13/032 #1 (same card): BT09/092#0 ([soul] +N) on your vanguard, clan 14, no 'up to'",
+      "_close": "exact (the same rows as BT13/032)",
+      "text": "{ACT}{{RC}}:[Put this unit into your soul] Choose your 《Dimension Police》 vanguard, and that unit gets {POWER}4000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】：[このユニットをソウルに置く]あなたの《ディメンジョンポリス》のヴァンガードを１枚選び、そのターン中、{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0159",
+    "base_score": 208
+  },
+  "_code_note": "printed number PR/0159; the JP suffix only avoids the clash with FC02's plain EN PR/0159 (coordinator 2026-11-24)"
+}

@@ -1,0 +1,53 @@
+{
+  "code": "BT12/075",
+  "id": 14275,
+  "base": "BT07/017",
+  "ability_table": "BT09",
+  "name": "Number of Terror",
+  "name_jp": "ナンバー・オブ・テラー",
+  "reading_jp": "ナンバー・オブ・テラー",
+  "flavor": "",
+  "illustrator": "伊咲ウタ",
+  "art": "../../art/printed/BT12_075_en.png",
+  "art_jp": "../../art/printed/BT12_075_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "DarkFlame"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0056#0",
+      "set": {
+        "triggers[0].filter_value": 17
+      },
+      "text": "{AUTO}{{VC}/{RC}}:When your other grade 3 <<Dark Irregulars>> is placed on {RC}, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：他のあなたのグレード３の《ダークイレギュラーズ》が{RC}に登場した時、そのターン中、このユニットの{POWER}3000。",
+      "_note": "same shape as PR/0056#0 Dreadcharge Dragon (same text with <<Narukami>>; also PR/0063, PR/0108): VC/RC, event 120 (another of your units placed on RC), trigger filters clan (0x10010) = 17 + grade = 3 (filter 22), +3000 until end of turn. Recheck 2026-11-03: was BT03/041#0's event 64 (VC-only real users) + grade >= 3 (filter 18)"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT12_075EN",
+    "base_score": 207
+  }
+}

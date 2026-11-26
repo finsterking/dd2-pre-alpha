@@ -1,0 +1,74 @@
+{
+  "code": "BT17/062",
+  "id": 12762,
+  "base": "BT01/014",
+  "ability_table": "BT09",
+  "name": "Embodiment of Perdition, Sahr",
+  "name_jp": "煉獄の化身 サー",
+  "reading_jp": "煉獄の化身 サー",
+  "flavor": "",
+  "illustrator": "伊藤未生",
+  "art": "../../art/printed/BT17_062_en.png",
+  "art_jp": "../../art/printed/BT17_062_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 42,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/007#0",
+      "entries": {
+        "steps[0].selects[0]": "BT04/013#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/092#0:steps[0].effects[0]",
+        "steps[0].costs[0]": "PR/0005#0:steps[0].costs[0]",
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].amount": 4000,
+        "steps[0].effects[0].duration": 1,
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x10002",
+        "steps[0].conditions[0].kind": 6,
+        "steps[0].conditions[0].zone": "0x30012",
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "clear": [],
+      "_note": "BT06/007#0 (placed on VC or RC) with [SB1] (may pay), kind 6 on 0x30012 (your opponent has no rear-guard in this unit's column): another of your units +4000 EOT",
+      "text": "{AUTO}:[{SB:1}] When this unit is placed on {VC} or {RC}, if your opponent does not have any rear-guards in the same column as this unit, you may pay the cost. If you do, choose another of your units, and that unit gets {POWER}4000 until end of turn.",
+      "text_jp": "{AUTO}：[{SB:1}]このユニットが{VC}か{RC}に登場した時、このユニットと同じ縦列に相手のリアガードがいないなら、コストを払ってよい。払ったら、他のあなたのユニットを１枚選び、そのターン中、{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT17_062EN",
+    "base_score": 203
+  }
+}

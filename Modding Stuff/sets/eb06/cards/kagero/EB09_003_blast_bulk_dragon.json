@@ -1,0 +1,97 @@
+{
+  "code": "EB09/003",
+  "id": 17523,
+  "base": "BT01/004",
+  "ability_table": "BT09",
+  "name": "Blast Bulk Dragon",
+  "name_jp": "ブラストバルク・ドラゴン",
+  "reading_jp": "ブラストバルク・ドラゴン",
+  "flavor": "",
+  "illustrator": "イトウヨウイチ",
+  "art": "../../art/printed/EB09_003_en.png",
+  "art_jp": "../../art/printed/EB09_003_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 60,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0093#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].costs[1]": "PR/0093#0:steps[0].costs[0]",
+        "steps[0].effects[1]": "EB01/034#2:steps[0].effects[1]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "triggers[0].event": 12,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[1].filter_value": 8,
+        "steps[0].effects[0].amount": 5000,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].duration": 2
+      },
+      "_note": "PR/0093#0 (VC attacks, [discard a <<clan>>] -> +N EOB) with LB4, event 12, [CB1 & discard a Kagero], +5000 and +1 critical until end of that battle",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:1} & Choose a <<Kagero>> from your hand, and discard it] When this unit attacks a vanguard, you may pay the cost. If you do, this unit gets {POWER}5000/{CRIT}1 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:1}，あなたの手札から《かげろう》を１枚選び、捨てる]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}5000/{CRIT}１。",
+      "_hand": true
+    },
+    {
+      "from": "BT07/083#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].conditions[0].kind": 1060,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 2,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps[0].effects[0].action": 1,
+        "steps[0].effects[0].amount": 5000,
+        "steps[0].effects[0].amount2": 0
+      },
+      "_note": "BT07/083#0 (CONT, during your turn) on VC with engine condition 1060 (10.6.64 eb09.c: this unit's critical >= 2) -> +5000",
+      "text": "{CONT}{{VC}}:During your turn, if this unit's {i:12} is two or more, this unit gets {POWER}5000.",
+      "text_jp": "{CONT}【{VC}】：あなたのターン中、このユニットのクリティカルが２以上なら、このユニットの{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "_note": "Lord (BT09/002#2)",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Flame Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "EB09_003EN",
+    "base_score": 203
+  }
+}

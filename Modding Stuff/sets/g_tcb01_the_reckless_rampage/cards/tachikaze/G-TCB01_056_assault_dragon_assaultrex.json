@@ -1,0 +1,64 @@
+{
+  "code": "G-TCB01/056",
+  "id": 22266,
+  "base": "BT08/030",
+  "ability_table": "BT09",
+  "name": "Assault Dragon, Assaultrex",
+  "name_jp": "突撃竜 アサルトレックス",
+  "reading_jp": "突撃竜 アサルトレックス",
+  "flavor": "",
+  "illustrator": "funbolt",
+  "art": "../../art/printed/G-TCB01_056_en.png",
+  "art_jp": "../../art/printed/G-TCB01_056_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 10,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 41,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:12449#0",
+      "_note": "Super mod row G-TCB01/056#0 (their card 12449), imported as is; remapped steps[0].conditions[0].filter_value = 458",
+      "set": {
+        "steps[0].conditions[0].filter_value": 458
+      },
+      "text": "{CONT}{{RC}}:During your turn, if you have a face up card in your bind zone with \"Rex\" in its card name, this unit gets {POWER}2000, and \"{AUTO}:When this unit is put into your drop zone from {RC} during your battle phase, if you have a vanguard with \"Rex\" in its card name, draw a card.\".",
+      "text_jp": "{CONT}【{RC}】：あなたのターン中、バインドゾーンに「レックス」を含む表のカードがあるなら、このユニットの{POWER}2000し、『{AUTO}：あなたのバトルフェイズ中、このユニットが{RC}からドロップゾーンに置かれた時、あなたの「レックス」を含むヴァンガードがいるなら、１枚引く。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:12449#1",
+      "_note": "Super mod hidden row G-TCB01/056#1 (granted)",
+      "set": {
+        "steps[0].conditions[0].filter_value": 458
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dinodragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "gtcb01_056",
+    "base_score": 208
+  }
+}

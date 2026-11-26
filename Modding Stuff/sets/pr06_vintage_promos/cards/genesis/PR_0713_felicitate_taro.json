@@ -1,0 +1,62 @@
+{
+  "code": "PR/0713",
+  "id": 27432,
+  "base": "BT09/029",
+  "ability_table": "BT09",
+  "name": "Felicitate Taro",
+  "name_jp": "フェリシテイト・タロー",
+  "reading_jp": "フェリシテイト・タロー",
+  "flavor": "",
+  "illustrator": "TODEE",
+  "art": "../../art/printed/PR_0713_en.png",
+  "art_jp": "../../art/printed/PR_0713_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:32260#0",
+      "_note": "Super mod row PR/0713#0 (their card 32260), imported as is",
+      "text": "{AUTO}:Revelation-{RC} (When this unit is placed on the specified circle, look at the top card of your deck, and you may put that card into your soul. If you do, {REST} one of your {STAND} rear-guards.)",
+      "text_jp": "{AUTO}：天啓-{RC}（指定サークルに登場時、山札の上を見て、そのカードをソウルに置いてよい。置いたら、あなたの{STAND}のリアガードを１枚{REST}する）",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only: Super row 32260#1 flagged",
+      "_close": "INEXACT: text only (numbers our cards never use: action 1203)",
+      "text": "{ACT}{{RC}}:[{CB:1} & Put this card on the bottom of your deck] Look at the top card of your deck, and put it on the top of your deck or into your soul. Choose one of your units, and it gets {POWER}5000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】：[{CB:1}，このユニットを山札の下に置く]あなたの山札の上から１枚見て、山札の上かソウルに置く。あなたのユニットを１枚選び、そのターン中、{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0713",
+    "base_score": 139
+  }
+}

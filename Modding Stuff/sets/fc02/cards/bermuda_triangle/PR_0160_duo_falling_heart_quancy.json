@@ -1,0 +1,66 @@
+{
+  "code": "PR/0160",
+  "id": 32076,
+  "base": "EB02/005",
+  "ability_table": "BT09",
+  "name": "Duo Falling Heart, Quancy",
+  "name_jp": "Duo 恋の雫 クアンシー",
+  "reading_jp": "Duo 恋の雫 クアンシー",
+  "flavor": "",
+  "illustrator": "touge369",
+  "art": "../../art/printed/PR_0160_en.png",
+  "art_jp": "../../art/printed/PR_0160_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].costs[1]": "PR/0005#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "BT09/012#1:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].selects[0]"
+      ],
+      "set": {
+        "flags": "0x10000",
+        "triggers[0].event": 288,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[1].cost": "0x10002",
+        "steps[0].effects[0].amount": 1
+      },
+      "_note": "Legion Campaign promo (EN): BT04/013#0's frame on event 288 (this unit returned to hand from RC) with [CB1 & SB1] (may pay): draw a card",
+      "text": "{AUTO}:[{CB:1} & {SB:1}] When this unit is returned to your hand from {RC}, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}:[{CB:1} & Soul-Blast 1] When this unit is returned to your hand from {RC}, you may pay the cost. If you do, draw a card.",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0160",
+    "base_score": 203
+  },
+  "_jp_pr": null
+}

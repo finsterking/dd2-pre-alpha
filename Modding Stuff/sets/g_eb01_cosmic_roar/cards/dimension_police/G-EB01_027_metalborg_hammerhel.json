@@ -1,0 +1,55 @@
+{
+  "code": "G-EB01/027",
+  "id": 31267,
+  "base": "BT08/025",
+  "ability_table": "BT09",
+  "name": "Metalborg, Hammerhel",
+  "name_jp": "鋼闘機 ハンマーヘル",
+  "reading_jp": "鋼闘機 ハンマーヘル",
+  "flavor": "",
+  "illustrator": "石田バル",
+  "art": "../../art/printed/G-EB01_027_en.png",
+  "art_jp": "../../art/printed/G-EB01_027_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:5184#0",
+      "set": {
+        "flags": "0x10000",
+        "steps[0].effects[1].cond_kind": "0x10007",
+        "steps[0].effects[2].cond_kind": "0x10007"
+      },
+      "_note": "Super row 5184#0 (placed on GC [CB1 & SB1], may pay: shield +5000 per card on your VC, as tiers 1 / 2 / 3): their effect condition 884 -> kind 7 count >= N on 0x20001; 'you may pay' flag added (theirs had none)",
+      "text": "{AUTO}:[{CB:1} & {SB:1}] When this unit is placed on {GC}, you may pay the cost. If you do, this unit gets {SHIELD}5000 for each card on your {VC} until end of that battle.",
+      "text_jp": "{AUTO}[{CB:1}，{SB:1}]このユニットが{GC}に登場した時、コストを払ってよい。払ったら、そのバトル中、あなたの{VC}にあるカード１枚につき、このユニットの{SHIELD}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "geb01_027",
+    "base_score": 208
+  }
+}

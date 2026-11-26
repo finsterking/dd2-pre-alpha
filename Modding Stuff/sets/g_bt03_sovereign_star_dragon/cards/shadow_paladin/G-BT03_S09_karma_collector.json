@@ -1,0 +1,49 @@
+{
+  "code": "G-BT03/S09",
+  "id": 31659,
+  "base": "BT04/011",
+  "ability_table": "BT09",
+  "name": "Karma Collector",
+  "name_jp": "カルマ・コレクター",
+  "reading_jp": "カルマ・コレクター",
+  "flavor": "",
+  "illustrator": "伊藤未生",
+  "art": "../../art/printed/G-BT03_S09_en.png",
+  "art_jp": "../../art/printed/G-BT03_S09_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 42,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:5448#0",
+      "_note": "Super mod row G-BT03/011#0 (their card 5448), imported as is",
+      "text": "{CONT}:Sentinel(You may only have up to four cards with \"{CONT}:Sentinel\" in a deck.)",
+      "text_jp": "{CONT}：守護者（守護者はデッキに４枚までしか入れることができない）",
+      "_hand": true
+    },
+    {
+      "from": "super:5448#1",
+      "_note": "Super mod row G-BT03/011#1 (their card 5448), imported as is; remapped steps[1].conditions[0].filter_value = 31541",
+      "set": {
+        "steps[1].conditions[0].filter_value": 31541
+      },
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose one of your vanguards that is being attacked, and that unit cannot be hit until end of that battle. Then, if there is a card named \"Karma Collector\" in your drop zone, choose a card from your damage zone, and turn it face up.",
+      "text_jp": "{AUTO}：[あなたの手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされているヴァンガードを１枚選び、そのバトル中、そのユニットは、ヒットされない。さらに、あなたのドロップゾーンに「カルマ・コレクター」があるなら、あなたのダメージゾーンから１枚選び、表にする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT03/011"
+}

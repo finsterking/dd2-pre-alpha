@@ -1,0 +1,82 @@
+{
+  "code": "G-BT07/017",
+  "id": 23017,
+  "base": "BT01/015",
+  "ability_table": "BT09",
+  "name": "Escort Dragon Attendant, Reas",
+  "name_jp": "随竜侍女 レアス",
+  "reading_jp": "随竜侍女 レアス",
+  "flavor": "",
+  "illustrator": "百瀬寿",
+  "art": "../../art/printed/G-BT07_017_en.png",
+  "art_jp": "../../art/printed/G-BT07_017_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31163#0",
+      "_note": "Super mod row G-BT07/017#0 (their card 31163), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:31163#1",
+      "_note": "Super mod row G-BT07/017#1 (their card 31163), imported as is",
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose one of your vanguards that is being attacked, and that unit cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}：[手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされているヴァンガードを１枚選び、そのバトル中、そのユニットは、ヒットされない。",
+      "_hand": true
+    },
+    {
+      "from": "super:31163#2",
+      "_note": "Super mod row G-BT07/017#2 (their card 31163), imported as is",
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "text": "{AUTO}{{VC}/{RC}}:Blaze (At the beginning of each of your attacks, if you have more rear-guards than your opponent, your vanguard becomes blazing until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：竜炎（あなたの各アタックの開始時、リアガードが相手より多いなら、そのターン中、あなたのヴァンガードを竜炎状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:31163#3",
+      "_note": "Super mod row G-BT07/017#3 (their card 31163), imported as is",
+      "text": "{AUTO}{{RC}}{GB:1}:{SB:1} At the end of the battle that this unit boosted ({i:38}), if your vanguard is blazing, you may pay the cost. If you do, return this unit to your hand.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[{SB:1}]このユニットがブーストしたバトルの終了時、あなたのヴァンガードが竜炎状態なら、コストを払ってよい。払ったら、このユニットを手札に戻す。",
+      "_hand": true
+    },
+    {
+      "from": "super:31163#4",
+      "_note": "Super mod hidden row G-BT07/017#4 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT07_017EN",
+    "base_score": 203
+  }
+}

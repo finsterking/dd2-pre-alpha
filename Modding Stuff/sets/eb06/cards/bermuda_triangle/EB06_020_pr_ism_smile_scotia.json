@@ -1,0 +1,58 @@
+{
+  "code": "EB06/020",
+  "id": 17480,
+  "base": "EB02/006",
+  "ability_table": "BT09",
+  "name": "PR♥ISM-Smile, Scotia",
+  "name_jp": "PR♥ISM-S スコーティア",
+  "reading_jp": "PR♥ISM-S スコーティア",
+  "flavor": "",
+  "illustrator": "さくらねこ",
+  "art": "../../art/printed/EB06_020_en.png",
+  "art_jp": "../../art/printed/EB06_020_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0005#0",
+      "set": {
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 16,
+        "steps[0].costs[0].filter_value": 21,
+        "steps[0].conditions[0].filter_value": 21,
+        "steps[0].effects[0].amount": 4000
+      },
+      "_note": "PR/0005#0 ([SB1] attacks, <<clan>> vanguard -> +3000 EOB) with [CB1 of a Bermuda Triangle] (cost filter 16, as BT11/062) and +4000",
+      "text": "{AUTO}{{VC}/{RC}}:[{CB:1}-<<Bermuda Triangle>>] When this unit attacks, if you have a <<Bermuda Triangle>> vanguard, you may pay the cost. If you do, this unit gets {POWER}4000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[{CB:1}-《バミューダ△》]このユニットがアタックした時、あなたの《バミューダ△》のヴァンガードがいるなら、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "EB06_020EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "code": "G-BT09/044",
+  "id": 22864,
+  "base": "BT08/019",
+  "ability_table": "BT09",
+  "name": "Kelpie Rider, Vallas",
+  "name_jp": "ケルピーライダー ヴァラス",
+  "reading_jp": "ケルピーライダー ヴァラス",
+  "flavor": "",
+  "illustrator": "オンダカツキ",
+  "art": "../../art/printed/G-BT09_044_en.png",
+  "art_jp": "../../art/printed/G-BT09_044_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 1,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14783#0",
+      "_note": "Super mod row G-BT09/044#0 (their card 14783), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:14783#1",
+      "_note": "Super mod row G-BT09/044#1 (their card 14783), imported as is; remapped steps[2].conditions[0].filter = 8, steps[2].conditions[0].filter_value = 50, steps[3].conditions[0].filter = 8, steps[3].conditions[0].filter_value = 50",
+      "set": {
+        "steps[2].conditions[0].filter": 8,
+        "steps[2].conditions[0].filter_value": 50,
+        "steps[3].conditions[0].filter": 8,
+        "steps[3].conditions[0].filter_value": 50
+      },
+      "text": "{AUTO}:[{CB:1} & {SB:1}] When this unit is placed on {GC} from hand, you may pay the cost. If you do, call five cards from the top of your deck to {GC}. If two or more units with the wave ability are called due to this effect, this unit gets {SHIELD}5000 until end of that battle. If three or more units with the wave ability are called due to this effect, {CC:1}。",
+      "text_jp": "{AUTO}：[{CB:1}，{SB:1}]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたの山札の上から５枚を{GC}にコールする。この効果で連波能力を持つユニットを２枚以上コールしたら、そのバトル中、このユニットの{SHIELD}5000。この効果で連波能力を持つユニットを３枚以上コールしたら、{CC:1}。",
+      "_hand": true
+    },
+    {
+      "from": "super:14783#2",
+      "_note": "Super mod row G-BT09/044#2 (their card 14783), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{{RC}}{GB:1} Wave‐1st time only (Active during the specified battles of each turn):When this unit attacks or boosts ({i:38}), this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}連波-１回目のみ（各ターンの指定されたバトルで有効）：このユニットが、アタックかブーストした時、そのバトル中、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Aquaroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT09_044EN",
+    "base_score": 208
+  }
+}

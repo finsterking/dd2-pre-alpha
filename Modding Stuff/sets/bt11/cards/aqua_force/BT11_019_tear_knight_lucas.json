@@ -1,0 +1,54 @@
+{
+  "code": "BT11/019",
+  "id": 13219,
+  "base": "BT09/025",
+  "ability_table": "BT09",
+  "name": "Tear Knight, Lucas",
+  "name_jp": "ティアーナイト ルーカス",
+  "reading_jp": "ティアーナイト ルーカス",
+  "flavor": "",
+  "illustrator": "百瀬寿",
+  "art": "../../art/printed/BT11_019_en.png",
+  "art_jp": "../../art/printed/BT11_019_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 1,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Thrust_Water"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/010#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 22
+      },
+      "text": "{AUTO}{{VC}/{RC}}:[{CB:2}] When this unit's attack hits, if you have an <<Aqua Force>> vanguard, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[{CB:2}]このユニットのアタックがヒットした時、あなたの《アクアフォース》のヴァンガードがいるなら、コストを払ってよい。払ったら、１枚引く。",
+      "_todo": true,
+      "_auto": "same shape as BT06/010#0: 《Angel Feather》-><<Aqua Force>> at steps[0].conditions[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Aquaroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "BT11_019EN",
+    "base_score": 209
+  }
+}

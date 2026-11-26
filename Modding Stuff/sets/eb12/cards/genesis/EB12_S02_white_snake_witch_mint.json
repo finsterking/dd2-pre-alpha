@@ -1,0 +1,158 @@
+{
+  "code": "EB12/S02",
+  "id": 9762,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "White Snake Witch, Mint",
+  "name_jp": "白蛇の魔女 ミント",
+  "reading_jp": "白蛇の魔女 ミント",
+  "flavor": "",
+  "illustrator": "おにねこ",
+  "art": "../../art/printed/EB12_S02_en.png",
+  "art_jp": "../../art/printed/EB12_S02_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/007#0",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT04/002#1:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].conditions[2]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "BT09/047#0:steps[0].costs[1]",
+        "steps[0].selects[0]": "BT04/075#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT04/002#0:steps[0].effects[0]",
+        "steps[0].effects[2]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "keyword": 0,
+        "active_kind": 0,
+        "active_value": 0,
+        "flags": 0,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].kind": 1007,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].conditions[2].zone": "0x60001",
+        "steps[0].conditions[2].filters": 0,
+        "steps[0].conditions[2].filter": 0,
+        "steps[0].conditions[2].filter_value": 0,
+        "steps[0].conditions[2].count": 4,
+        "steps[0].conditions[2].count_compare": 1,
+        "steps[0].costs[0].zone": "0x60001",
+        "steps[0].costs[0].cost": "0x4000b",
+        "steps[0].selects[0].filter_value": 9713,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 442,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].action": 441
+      },
+      "_note": "Legion (TD14's legion_act: DZ-BT09/008#0's shape on BT09/007#0's ACT VC frame, no LB): opponent's vanguard grade 3+, 1007, four or more drop cards; four drop cards to the deck bottom; up to one Black Snake Witch, Chicory (id 9713) from the deck: 442, 441, shuffle",
+      "text": "{ACT}{{VC}}:{i:55} \"Black Snake Witch, Chicory\" (If your opponent's vanguard is grade 3 or greater, this unit may return four cards from your drop zone into your deck once, search your deck for the specified card, and Legion)",
+      "text_jp": "{ACT}【{VC}】：{i:55} 「黒蛇の魔女 チコリ」（相手ヴァンガードがグレード３以上なら、このユニットは１度だけドロップゾーンから４枚山札に戻し、山札から指定カードを探し、双闘できる）",
+      "_hand": true
+    },
+    {
+      "from": "BT08/005#0",
+      "entries": {
+        "steps[0].costs[0]": "PR/0005#0:steps[0].costs[0]",
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "keyword": 0,
+        "active_kind": 0,
+        "active_value": 0,
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x60002",
+        "steps[0].conditions[0].kind": 1006,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].amount": 10000,
+        "steps[0].effects[0].duration": 1,
+        "steps[0].effects[1].amount": 3,
+        "steps[0].effects[1].duration": 1
+      },
+      "_note": "BT08/005#0 (Maelstrom: attacks a vanguard, condition, +5000 and grants its own row, action 88) without LB, [SB6] (may pay), condition 1006: +10000 EOT and hidden row #3 until end of turn (CONT VC: your front row rear-guards with Witch +5000)",
+      "text": "{AUTO}{{VC}}:[{SB:6}] When this unit attacks a vanguard, if this unit is Legion, you may pay the cost. If you do, until end of turn, this unit gets {POWER}10000 and \"{CONT}{{VC}}:All of your rear-guards with \"Witch\" in its card name in your front row get {POWER}5000.\".",
+      "text_jp": "{AUTO}【{VC}】：[{SB:6}]このユニットがヴァンガードにアタックした時、このユニットが双闘しているなら、コストを払ってよい。払ったら、そのターン中、このユニットの{POWER}10000し、『{CONT}【{VC}】：あなたの前列のカード名に「魔女」を含むリアガードすべての{POWER}5000。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "BT02/057#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].effects[0]": "BT03/055#0:steps[0].effects[0]"
+      },
+      "set": {
+        "flags": 1,
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x1000b",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 2,
+        "steps[0].conditions[0].filter_value": 410,
+        "steps[0].conditions[0].count": 1,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps[0].effects[0].target": 1,
+        "steps[0].effects[0].action": 7,
+        "steps[0].effects[0].amount": 3
+      },
+      "_note": "BT02/057#0's ACT VC frame [CB1], another unit with Witch (part 410) in this unit's column (kind 7 on 0x1000b): SC3; once per turn",
+      "text": "{ACT}{{VC}}:[{CB:1}] If you have another unit with \"Witch\" in its card name in your middle column, {SC:3}. This ability cannot be used for the rest of that turn.",
+      "text_jp": "{ACT}【{VC}】：[{CB:1}]中央列に他のあなたのカード名に「魔女」を含むユニットがいるなら、{SC:3}。そのターン中、この能力は使えなくなる。",
+      "_hand": true
+    },
+    {
+      "from": "DZ-BT02/007#0",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "kind": 0,
+        "steps[0].effects[0].target": "0xe0007",
+        "steps[0].effects[0].target_filters": 1,
+        "steps[0].effects[0].target_filter": 2,
+        "steps[0].effects[0].target_filter_value": 410,
+        "steps[0].effects[0].amount": 5000
+      },
+      "_note": "hidden row #3 (granted by #1 until end of turn): DZ-BT02/007#0's CONT VC 'your front row units +5000 during your turn' without its condition, on your front row rear-guards (0xe0007) with Witch (part 410) 2026-11-18: kind 0 (hidden): the copied row kept kind 1, so it was also a live CONT of this card with no cost (vgsim glint L5; BT11/007 shape)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "EB12/002"
+}

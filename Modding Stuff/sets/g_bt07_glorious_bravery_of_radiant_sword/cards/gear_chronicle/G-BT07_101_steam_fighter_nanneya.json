@@ -1,0 +1,58 @@
+{
+  "code": "G-BT07/101",
+  "id": 23101,
+  "base": "BT09/101",
+  "ability_table": "BT09",
+  "name": "Steam Fighter, Nanneya",
+  "name_jp": "スチームファイター ナンネア",
+  "reading_jp": "スチームファイター ナンネア",
+  "flavor": "",
+  "illustrator": "沖路",
+  "art": "../../art/printed/G-BT07_101_en.png",
+  "art_jp": "../../art/printed/G-BT07_101_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 14,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31244#0",
+      "set": {
+        "triggers[0].event": 952,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "_note": "Super row 31244#0 on event 952 (any fighter's card put into the bind zone): RC, +4000 EOT",
+      "_close": "exact (test engine event 952)",
+      "text": "{AUTO}{{RC}}:When any fighter's card is put into the bind zone, this unit gets {POWER}4000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：いずれかのカードがバインドゾーンに置かれた時、そのターン中、このユニットの{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gearoid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT07_101EN",
+    "base_score": 139
+  }
+}

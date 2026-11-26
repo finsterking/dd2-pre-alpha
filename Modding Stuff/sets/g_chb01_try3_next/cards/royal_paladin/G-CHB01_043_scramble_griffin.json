@@ -1,0 +1,68 @@
+{
+  "code": "G-CHB01/043",
+  "id": 24143,
+  "base": "BT01/002",
+  "ability_table": "BT09",
+  "name": "Scramble Griffin",
+  "name_jp": "スクランブル・グリフォン",
+  "reading_jp": "スクランブル・グリフォン",
+  "flavor": "",
+  "illustrator": "TODEE",
+  "art": "../../art/printed/G-CHB01_043_en.png",
+  "art_jp": "../../art/printed/G-CHB01_043_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14932#0",
+      "_note": "Super mod row G-CHB01/043#0 (their card 14932), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{{RC}}{GB:1} Brave (Active when you have three or less cards in your hand):[Put this unit into your soul] When your vanguard is attacked, you may pay the cost. If you do, choose one of your vanguards, and it gets {POWER}10000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}勇敢（あなたの手札が３枚以下で有効）：[このユニットをソウルに置く]あなたのヴァンガードがアタックされた時、コストを払ってよい。払ったら、あなたのヴァンガードを１枚選び、そのバトル中、{POWER}10000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 57
+      },
+      "_close": "exact",
+      "_note": "Brave marker row: keyword 57 (filter 8 = 57 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCHB01_043EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "code": "BT11/021",
+  "id": 13221,
+  "base": "BT09/005",
+  "ability_table": "BT09",
+  "name": "Mobile Hospital, Assault Hospice",
+  "name_jp": "機動病棟 アサルトホスピス",
+  "reading_jp": "機動病棟 アサルトホスピス",
+  "flavor": "",
+  "illustrator": "汐山このむ",
+  "art": "../../art/printed/BT11_021_en.png",
+  "art_jp": "../../art/printed/BT11_021_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 4,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 21,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "BigBeam_Green"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/001#0",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):When this unit attacks a vanguard, this unit gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}5000。",
+      "_todo": true,
+      "_preview": "same text as BT06/001#0"
+    },
+    {
+      "from": "BT04/010#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 4,
+        "steps[0].effects[0].amount": 2000
+      },
+      "_note": "BT04/010#0 with clan 4",
+      "text": "{AUTO}{{RC}}:When this unit attacks a vanguard, if you have an <<Angel Feather>> vanguard, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがヴァンガードにアタックした時、あなたの《エンジェルフェザー》のヴァンガードがいるなら、そのバトル中、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Golem"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT11_021EN",
+    "base_score": 209
+  }
+}

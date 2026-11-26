@@ -1,0 +1,66 @@
+{
+  "code": "G-BT08/034",
+  "id": 22704,
+  "base": "BT07/018",
+  "ability_table": "BT09",
+  "name": "Demonted Executioner",
+  "name_jp": "デモンテッド・エクセキューショナー",
+  "reading_jp": "デモンテッド・エクセキューショナー",
+  "flavor": "",
+  "illustrator": "山﨑奈苗",
+  "art": "../../art/printed/G-BT08_034_en.png",
+  "art_jp": "../../art/printed/G-BT08_034_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 42,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14487#0",
+      "_note": "Super mod row G-BT08/034#0 (their card 14487), imported as is; remapped steps[0].conditions[0].kind = 1000, steps[0].conditions[0].zone = 0, steps[0].conditions[0].subject = 70",
+      "set": {
+        "steps[0].conditions[0].kind": 1000,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].subject": 70
+      },
+      "text": "{ACT}{{RC}}{1/TURN}Darkness (This ability is active if cards have been put into your soul during this turn):[{CB:1}] If the number of cards in your soul is six or more, this unit gets {POWER}2000 until end of turn, and if the number of cards in your soul is ten or more, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】{1/TURN}深闇（このターン中、あなたのソウルにカードが置かれているなら有効）：[{CB:1}]あなたのソウルが６枚以上なら、そのターン中、このユニットの{POWER}2000し、あなたのソウルが10枚以上なら、そのターン中、このユニットの{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "super:14487#1",
+      "_note": "Super mod row G-BT08/034#1 (their card 14487), imported as is; remapped steps[1].selects[0].filter = 8, steps[1].selects[0].filter_value = 55",
+      "set": {
+        "steps[1].selects[0].filter": 8,
+        "steps[1].selects[0].filter_value": 55
+      },
+      "text": "{AUTO}:When this unit is placed on {RC}, look at seven cards from the top of your deck, search for up to one card with the darkness ability from among them, put it into your soul, and shuffle your deck.",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時、山札の上から７枚見て、深闇能力を持つカードを１枚まで探し、ソウルに置き、山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT08_034EN",
+    "base_score": 207
+  }
+}

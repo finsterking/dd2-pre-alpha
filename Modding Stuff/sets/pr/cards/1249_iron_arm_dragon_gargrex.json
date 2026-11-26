@@ -1,0 +1,62 @@
+{
+  "code": "D-PR/1249",
+  "id": 13643,
+  "base": "DZ-BT03/060",
+  "name": "Iron Arm Dragon, Gargrex",
+  "name_jp": "鉄腕竜 ガルグレックス",
+  "reading_jp": "テツワンリュウ ガルグレックス",
+  "flavor": "Consumed by endless conflict, he fought until his name was known by every soul on the battlefield.",
+  "flavor_jp": "闘争に明け暮れ、戦場で彼の名を知らぬ者はいなくなった。",
+  "illustrator": "カエルDX",
+  "art": "art/DZ-SS15_Re03EN.png",
+  "art_jp": "art/D-PR_1249_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Dragon Empire",
+    "grade": 2,
+    "power": 10000,
+    "shield": 5000,
+    "rarity": 17,
+    "race": 41,
+    "race2": 0,
+    "skill": 2,
+    "persona": 0,
+    "attack": "Claw_Flame"
+  },
+  "copies": 4,
+  "_worker": "C_de_ds_bg",
+  "_printings": [],
+  "abilities": [
+    {
+      "from": "DZ-BT03/089#0",
+      "entries": {
+        "steps[2].effects[1]": "D-BT12/018#0:steps[2].effects[1]"
+      },
+      "set": {
+        "triggers[0].filter_value": 13642,
+        "steps[0].costs[0].cost": "0x30024",
+        "steps[1].selects[0].filters": 1,
+        "steps[1].selects[0].filter": 7,
+        "steps[1].selects[0].filter_value": 41,
+        "steps[1].selects[0].number": "0x2001b",
+        "steps[2].selects[0].filters": 0,
+        "steps[2].selects[0].filter": 0,
+        "steps[2].selects[0].filter_value": 0
+      },
+      "_note": "Synfol DZ-BT03/089#0 frame: event 5 'rode upon by' + trigger filter 1 = 13642 (Iron Emperor Dragon, Gargrex), COST [EB3] (0x30024), look at the top seven; step 1 choose up to two <Dinodragon> (race 41) with different card names (number 0x2001b, the 'different card names' mode of D-BT11/046) and reveal them; step 2 choose a revealed card (mandatory, Synfol's grade-3 filter removed) into hand, the rest of the revealed cards discarded (action 27 on 0x1e0000, Dvistiya D-BT12/018), shuffle.",
+      "text": "{AUTO}:When this unit is rode upon by \"Iron Emperor Dragon, Gargrex\", {COST}[{EB:3}], look at the top seven cards of your deck, choose up to two <Dinodragon> with different card names from among them, reveal them, choose a card from among the revealed cards, put it into hand, discard the rest of the revealed cards, and shuffle the deck.",
+      "text_jp": "{AUTO}：このユニットが「鉄皇竜 ガルグレックス」にライドされた時、{COST}[{EB:3}]することで、あなたの山札を上から７枚見て、それぞれ別名の〈ディノドラゴン〉を２枚まで選び、公開し、その公開された中から１枚選び、手札に加え、公開された残りを捨て、山札をシャッフルする。"
+    },
+    {
+      "from": "D-PR/1081#0",
+      "set": {
+        "steps[0].conditions[0].filter": 7,
+        "steps[0].conditions[0].filter_value": 41
+      },
+      "_note": "Esmeree D-PR/1081#0 (ACT Drop: grade 3+ vanguard condition, COST [EB3], call this card to RC) with the vanguard's name filter replaced by race filter 7 = 41 <Dinodragon>.",
+      "text": "{ACT}{Drop}:If you have a grade 3 or greater <Dinodragon> vanguard, {COST}[{EB:3}], and call this card to {RC}.",
+      "text_jp": "{ACT}【ドロップ】：あなたのヴァンガードがグレード３以上の〈ディノドラゴン〉なら、{COST}[{EB:3}]することで、このカードを{RC}にコールする。"
+    }
+  ],
+  "_status": "exact"
+}

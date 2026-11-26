@@ -1,0 +1,87 @@
+{
+  "code": "BT16/053",
+  "id": 17853,
+  "base": "EB03/003",
+  "ability_table": "BT09",
+  "name": "Machine Gun Gloria",
+  "name_jp": "マシンガン・グロリア",
+  "reading_jp": "マシンガン・グロリア",
+  "flavor": "",
+  "illustrator": "パトリシア",
+  "art": "../../art/printed/BT16_053_en.png",
+  "art_jp": "../../art/printed/BT16_053_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 29,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/098#0",
+      "entries": {
+        "steps[0].effects[0]": "DZ-BT06/098#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].conditions[0]",
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "flags": 0,
+        "triggers[0].event": 43,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 18,
+        "triggers[0].filter_value": 1,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].duration": 2
+      },
+      "_note": "event 43 (this unit boosts a rear-guard): hidden row #1 at the end of that battle (action 25, DZ-BT06/098#0's form): [CB1] draw + the boosted unit to the deck bottom",
+      "_close": "exact: grade 1 or greater = trigger filter 18 on the boosted unit (0.1.2 used event 21 and sent the boosted VANGUARD to the deck in vgsim)",
+      "text": "{AUTO}{{RC}}:[{CB:1}] At the end of the battle that this unit boosted ({i:38}) a grade 1 or greater rear-guard, you may pay the cost. If you do, draw a card, and put the boosted ({i:38}) unit on the bottom of your deck.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}]このユニットがグレード１以上のリアガードを{i:38}（ブースト）したバトルの終了時、コストを払ってよい。払ったら、１枚引き、{i:38}（ブースト）されたユニットを山札の下に置く。",
+      "_hand": true
+    },
+    {
+      "from": "DZ-BT06/098#1",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "BT09/012#1:steps[0].effects[0]",
+        "steps[0].effects[1]": "EB03/028#0:steps[1].effects[1]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[1].target": "0x2b0000"
+      },
+      "_note": "hidden row #1 (scheduled by #0 at the end of that battle): [CB1] (may pay): draw, the boosted unit (0x2B) to the bottom of your deck (action 41)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Succubus"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT16_053EN",
+    "base_score": 203
+  }
+}

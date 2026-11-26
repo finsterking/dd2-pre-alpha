@@ -1,0 +1,62 @@
+{
+  "code": "G-FC02/033",
+  "id": 22183,
+  "base": "BT08/016",
+  "ability_table": "BT09",
+  "name": "Destruction Dragon, Squallrex",
+  "name_jp": "破壊竜 スコールレックス",
+  "reading_jp": "破壊竜 スコールレックス",
+  "flavor": "",
+  "illustrator": "葛谷荘人",
+  "art": "../../art/printed/G-FC02_033_en.png",
+  "art_jp": "../../art/printed/G-FC02_033_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 10,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 41,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:25957#0",
+      "_note": "Super mod row G-FC02/033#0 (their card 25957), imported as is",
+      "text": "{ACT}{Hand}:[Bind this card face up] Choose up to one of your units, and it gets {POWER}3000 until end of turn.",
+      "text_jp": "{ACT}【手札】：[このカードを表でバインドする]あなたのユニットを１枚まで選び、そのターン中、{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "super:25957#1",
+      "_note": "Super mod row G-FC02/033#1 (their card 25957), imported as is; remapped triggers[0].filter_value = 458, steps[0].conditions[0].filter = 907, steps[0].conditions[0].filter_value = 2",
+      "set": {
+        "triggers[0].filter_value": 458,
+        "steps[0].conditions[0].filter": 907,
+        "steps[0].conditions[0].filter_value": 2
+      },
+      "text": "{AUTO}Bind zone:[{CB:1} & Choose one of your rear-guards, and retire it] At the end of the battle that your unit with \"Rex\" in its card name attacked a vanguard, you may pay the cost. If you do, call this card to {RC}.",
+      "text_jp": "{AUTO}【バインドゾーン】：[{CB:1}，あなたのリアガードを１枚選び、退却させる]あなたの「レックス」を含むユニットがヴァンガードにアタックしたバトルの終了時、コストを払ってよい。払ったら、このカードを{RC}にコールする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dinodragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "gfc02_033",
+    "base_score": 188
+  }
+}

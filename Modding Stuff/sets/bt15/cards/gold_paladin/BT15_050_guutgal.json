@@ -1,0 +1,64 @@
+{
+  "code": "BT15/050",
+  "id": 17650,
+  "base": "BT09/007",
+  "ability_table": "BT09",
+  "name": "Guutgal",
+  "name_jp": "ぐーとがる",
+  "reading_jp": "ぐーとがる",
+  "flavor": "Attention all sacred dogs.",
+  "illustrator": "三好載克",
+  "art": "../../art/printed/BT15_050_en.png",
+  "art_jp": "../../art/printed/BT15_050_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT08/087#0",
+      "entries": {
+        "steps[0].costs[0]": "BT09/047#0:steps[0].costs[1]",
+        "steps[0].effects[0]": "BT04/010#0:steps[0].effects[0]"
+      },
+      "set": {
+        "triggers[0].event": 3,
+        "steps[0].conditions[0].filter_value": 6,
+        "steps[0].costs[0].zone": "0x30006",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 16,
+        "steps[0].costs[0].filter_value": 6,
+        "steps[0].effects[0].amount": 5000
+      },
+      "_note": "BT08/087#0 (VC/RC, may pay, GP vanguard) on event 3 (attacks) with the cost 'another of your Gold Paladin rear-guards to the deck bottom' (type 0xB on zone 0x30006), +5000 until end of that battle",
+      "_close": "exe-checked 2026-11-07 (notes/vgsim/vgsim_exe_verify_20261107.md): the cost selector's zone (0x30006) gives the candidates for every type (0x1402dcd80)",
+      "text": "{AUTO}{{VC}/{RC}}:[Choose another of your other <<Gold Paladin>> rear-guards, and put it on the bottom of deck] When this unit attacks, if you have a <<Gold Paladin>> vanguard, you may pay the cost. If you do, this unit gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[他のあなたの《ゴールドパラディン》のリアガードを１枚選び、山札の下に置く]このユニットがアタックした時、あなたの《ゴールドパラディン》のヴァンガードがいるなら、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT15_050EN",
+    "base_score": 209
+  }
+}

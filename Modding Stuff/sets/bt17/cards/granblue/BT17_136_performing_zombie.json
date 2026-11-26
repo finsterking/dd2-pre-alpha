@@ -1,0 +1,66 @@
+{
+  "code": "BT17/136",
+  "id": 12836,
+  "base": "BT02/053",
+  "ability_table": "BT09",
+  "name": "Performing Zombie",
+  "name_jp": "演奏するゾンビ",
+  "reading_jp": "演奏するゾンビ",
+  "flavor": "",
+  "illustrator": "七片藍",
+  "art": "../../art/printed/BT17_136_en.png",
+  "art_jp": "../../art/printed/BT17_136_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 20,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 38,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "entries": {},
+      "set": {
+        "steps": 2,
+        "steps[1].selects[0].filters": 0,
+        "steps[1].selects[0].filter": 0,
+        "steps[1].selects[0].filter_value": 0,
+        "flags": 0
+      },
+      "clear": [
+        "steps[0].costs[0]",
+        "steps[0].costs[1]"
+      ],
+      "_note": "BT04/013#0 frame (placed on RC) with BT06/071#1's steps: look at the top ten, up to one card into the drop zone, shuffle (no clan filter)",
+      "steps": {
+        "0": "BT06/071#1:0",
+        "1": "BT06/071#1:1"
+      },
+      "text": "{AUTO}:When this unit is placed on {RC}, look at ten cards from the top of your deck, search for up to one card from among them, put it into your drop zone, and shuffle your deck.",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時、あなたの山札の上から10枚見て、１枚まで探し、ドロップゾーンに置き、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Zombie"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "BT17_136EN",
+    "base_score": 223
+  }
+}

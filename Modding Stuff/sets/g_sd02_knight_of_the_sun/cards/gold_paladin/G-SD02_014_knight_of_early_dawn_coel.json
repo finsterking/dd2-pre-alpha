@@ -1,0 +1,86 @@
+{
+  "code": "G-SD02/014",
+  "id": 22520,
+  "base": "BT09/038",
+  "ability_table": "BT09",
+  "name": "Knight of Early Dawn, Coel",
+  "name_jp": "早天の騎士 コエル",
+  "reading_jp": "早天の騎士 コエル",
+  "flavor": "",
+  "illustrator": "はぎ毛",
+  "art": "../../art/printed/G-SD02_014_en.png",
+  "art_jp": "../../art/printed/G-SD02_014_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31367#0",
+      "_note": "Super mod row G-FTD01/014#0 (their card 31367), imported as is",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_hand": true
+    },
+    {
+      "from": "super:31367#1",
+      "_note": "Super mod row G-FTD01/014#1 (their card 31367), imported as is; remapped steps[1].effects[1].action = 1, steps[1].effects[2].action = 12, steps[1].effects[1].amount = 2000, steps[1].effects[2].amount = 0, steps[1].effects[1].target = 0x1f0000, steps[1].effects[1].duration = 1, steps[1].effects[2].duration = 0, steps[1].effects[2].target = 1, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[1].kind = 1000, steps[0].conditions[1].zone = 0, steps[0].conditions[1].subject = 50",
+      "set": {
+        "steps[1].effects[1].action": 1,
+        "steps[1].effects[2].action": 12,
+        "steps[1].effects[1].amount": 2000,
+        "steps[1].effects[2].amount": 0,
+        "steps[1].effects[1].target": "0x1f0000",
+        "steps[1].effects[1].duration": 1,
+        "steps[1].effects[2].duration": 0,
+        "steps[1].effects[2].target": 1,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 1000,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].subject": 50
+      },
+      "text": "{ACT}{{RC}}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone) Unite (This ability is active if you have called two or more cards to {RC} or {GC} during this turn):[Put this unit into your soul] Look at three cards from the top of your deck, search for up to one card from among them, call it to {RC}, shuffle your deck, and that unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）結束（このターン中、あなたが{RC}か{GC}に２枚以上コールしていれば有効）：[このユニットをソウルに置く]山札の上から３枚見て、１枚まで探し、{RC}にコールし、山札をシャッフルし、そのターン中、そのユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 59
+      },
+      "_close": "exact",
+      "_note": "Unite marker row: keyword 59 (filter 8 = 59 reads it; the Unite row itself carries GB1 = keyword 15)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "SD",
+    "img": "gsd02_014",
+    "base_score": 209
+  }
+}

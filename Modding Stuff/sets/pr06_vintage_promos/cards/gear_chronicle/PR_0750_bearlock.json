@@ -1,0 +1,92 @@
+{
+  "code": "PR/0750",
+  "id": 27435,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Bearlock",
+  "name_jp": "熊時計",
+  "reading_jp": "熊時計",
+  "flavor": "",
+  "illustrator": "デザイン／畠山倫一 イラスト／Quily",
+  "art": "../../art/printed/PR_0750_en.png",
+  "art_jp": "../../art/printed/PR_0750_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 13,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:32297#0",
+      "_note": "Super mod row PR/0750#0 (their card 32297), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "{i:60}-Opponent Turn's Guard Step-[Choose a card with \"{i:4} Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "{i:60}-相手ターンのガードステップ-[手札から{i:4}を１枚捨てる]ことで、裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only: Super row 32297#1 flagged",
+      "_close": "INEXACT: text only (numbers our cards never use: action 1371)",
+      "text": "{CONT}G zone{GB:1}:You may call this card from face down with \"Bind one or more rear-guards with the sum of their grades being 3 or more\".",
+      "text_jp": "{CONT}【Ｇゾーン】{GB:1}：裏のこのカードは『グレードが合計３以上になるようにリアガードを１枚以上バインドする』でもコールできる。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only: Super row 32297#2 flagged",
+      "_close": "INEXACT: text only (numbers our cards never use: action 1373)",
+      "text": "{AUTO}{{GC}}:When placed, this unit gets {SHIELD}5000 for each card bound for the cost of calling it.",
+      "text_jp": "{AUTO}【{GC}】：登場時、コールするコストでバインドされたカード１枚につき、このユニットの{SHIELD}5000。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Beast"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0750",
+    "base_score": 119
+  }
+}

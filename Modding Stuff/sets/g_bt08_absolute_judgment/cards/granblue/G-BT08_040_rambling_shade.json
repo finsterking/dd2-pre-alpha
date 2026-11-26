@@ -1,0 +1,80 @@
+{
+  "code": "G-BT08/040",
+  "id": 22710,
+  "base": "BT02/003",
+  "ability_table": "BT09",
+  "name": "Rambling Shade",
+  "name_jp": "ランブリング・シェイド",
+  "reading_jp": "ランブリング・シェイド",
+  "flavor": "",
+  "illustrator": "COGA",
+  "art": "../../art/printed/G-BT08_040_en.png",
+  "art_jp": "../../art/printed/G-BT08_040_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 20,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 20,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14493#0",
+      "_note": "Super mod row G-BT08/040#0 (their card 14493), imported as is",
+      "text": "{AUTO}:Hollow (When this unit is placed on {RC}, you may have it become hollowed. If you do, retire it at the end of turn)",
+      "text_jp": "{AUTO}：亡霊（{RC}に登場時、亡霊状態にしてよい。そうしたら、ターン終了時に退却）",
+      "_hand": true
+    },
+    {
+      "from": "super:14493#1",
+      "_note": "Super mod row G-BT08/040#1 (their card 14493), imported as is",
+      "text": "{AUTO}{{RC}}:[Put two cards from the top of your deck into your drop zone] When this unit attacks a vanguard, you may pay the cost. If you do, this unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：[山札の上から２枚をドロップゾーンに置く]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:14493#2",
+      "_note": "Super mod row G-BT08/040#2 (their card 14493), imported as is; remapped steps[0].conditions[1].filter = 8, steps[0].conditions[1].filter_value = 30, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "steps[0].conditions[1].filter": 8,
+        "steps[0].conditions[1].filter_value": 30,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{GB:1}:When this unit intercepts ({i:37}), if the number of cards with the hollow ability in your drop zone is four or more, this unit gets {SHIELD}5000 until end of that battle.",
+      "text_jp": "{AUTO}{GB:1}：このユニットがインターセプトした時、あなたのドロップゾーンの亡霊能力を持つカードが４枚以上なら、そのバトル中、このユニットの{SHIELD}5000。",
+      "_hand": true
+    },
+    {
+      "from": "super:14493#3",
+      "_note": "Super mod hidden row G-BT08/040#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Ghost"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT08_040EN",
+    "base_score": 203
+  }
+}

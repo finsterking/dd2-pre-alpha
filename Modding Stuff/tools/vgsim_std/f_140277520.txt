@@ -1,0 +1,27 @@
+; sub_140277520  0x140277520-0x14027756f  (79 bytes)
+  140277520  mov qword ptr [rsp + 8], rbx
+  140277525  push rdi
+  140277526  sub rsp, 0x20
+  14027752a  mov ebx, dword ptr [rcx]
+  14027752c  mov rdi, qword ptr [rip + 0x985ced]                  ; 0x140bfd220 g_card_data
+  140277533  btr ebx, 0x1f
+  140277537  mov edx, ebx
+  140277539  mov rcx, rdi
+  14027753c  call 0x140049140                                     ; card_data_has_id
+  140277541  test al, al
+  140277543  jne loc_140277552
+  140277545  xor eax, eax
+  140277547  mov rbx, qword ptr [rsp + 0x30]
+  14027754c  add rsp, 0x20
+  140277550  pop rdi
+  140277551  ret
+loc_140277552:
+  140277552  mov edx, ebx
+  140277554  mov rcx, rdi
+  140277557  call 0x140049fd0                                     ; card_data_info
+  14027755c  mov rbx, qword ptr [rsp + 0x30]
+  140277561  mov rcx, qword ptr [rax + 0x10]
+  140277565  movzx eax, word ptr [rcx + 0x42]
+  140277569  add rsp, 0x20
+  14027756d  pop rdi
+  14027756e  ret

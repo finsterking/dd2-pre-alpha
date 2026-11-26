@@ -1,0 +1,62 @@
+{
+  "code": "BT12/052",
+  "id": 14252,
+  "base": "BT09/036",
+  "ability_table": "BT09",
+  "name": "Overcast Liberator, Geraint",
+  "name_jp": "曇天の解放者 ゲライント",
+  "reading_jp": "曇天の解放者 ゲライント",
+  "flavor": "",
+  "illustrator": "ぽん吉",
+  "art": "../../art/printed/BT12_052_en.png",
+  "art_jp": "../../art/printed/BT12_052_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Thrust_Light"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT03/041#0",
+      "entries": {
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]",
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "flags": 0,
+        "circle": 2,
+        "triggers[0].filter_value": 6,
+        "steps[0].conditions[0].filter_value": 193,
+        "steps[0].effects[0].amount": 3000,
+        "triggers[0].event": 256
+      },
+      "text": "{AUTO}{{RC}}:When your other <<Gold Paladin>> is placed on {RC} from your deck, if you have a vanguard with \"Liberator\" in its card name, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：他のあなたの《ゴールドパラディン》が山札から{RC}に登場した時、あなたのカード名に「解放者」を含むヴァンガードがいるなら、そのターン中、このユニットの{POWER}3000。",
+      "_note": "BT03/041#0 header shape on RC with trigger event 256 (your other unit placed on {RC} from your deck, real D-BT12/082#0) + trigger filter 16 = 6 (event 256 shares the trigger dispatcher case 0x1402d5404 with event 64, whose clan filter is real on BT03/041#0); condition = vanguard with \"Liberator\" (BT05/014#0, filter 2 = 193); +3000 until end of turn (BT09/007#0 effect)"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT12_052EN",
+    "base_score": 209
+  }
+}

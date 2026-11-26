@@ -1,0 +1,70 @@
+{
+  "code": "G-BT07/086",
+  "id": 23086,
+  "base": "BT07/005",
+  "ability_table": "BT09",
+  "name": "Frosty Steeple",
+  "name_jp": "フロスティ・スティープル",
+  "reading_jp": "フロスティ・スティープル",
+  "flavor": "",
+  "illustrator": "瞑丸イヌチヨ",
+  "art": "../../art/printed/G-BT07_086_en.png",
+  "art_jp": "../../art/printed/G-BT07_086_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31229#0",
+      "_note": "Super mod row G-BT07/086#0 (their card 31229), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[1].kind = 1000, steps[0].conditions[1].zone = 0, steps[0].conditions[1].subject = 70",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 1000,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].subject": 70
+      },
+      "text": "{AUTO}{{VC}}{GB:1} Darkness (This ability is active if cards have been put into your soul during this turn):When this unit attacks a vanguard, if the number of cards in your soul is ten or more, this unit gets {POWER}10000 until end of that battle, and if the number of cards in your soul is fifteen or more, until end of that battle, your opponent cannot call grade 1 or greater cards from hand to {GC}.",
+      "text_jp": "{AUTO}【{VC}】{GB:1}深闇（このターン中、あなたのソウルにカードが置かれているなら有効）：このユニットがヴァンガードにアタックした時、あなたのソウルが10枚以上なら、そのバトル中、このユニットの{POWER}10000し、あなたのソウルが15枚以上なら、そのバトル中、相手はグレード１以上のカードを自分の手札から{GC}にコールできない。",
+      "_hand": true
+    },
+    {
+      "from": "super:31229#1",
+      "_note": "Super mod row G-BT07/086#1 (their card 31229), imported as is; remapped steps[1].selects[0].filter = 8, steps[1].selects[0].filter_value = 55",
+      "set": {
+        "steps[1].selects[0].filter": 8,
+        "steps[1].selects[0].filter_value": 55
+      },
+      "text": "{AUTO}:[{CB:1} & {SB:1}] When this unit is placed on {VC}, you may pay the cost. If you do, look at five cards from the top of your deck, search for up to one card with the darkness ability from among them, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}：[{CB:1}，{SB:1}]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、山札の上から５枚見て、深闇能力を持つカードを１枚まで探し、相手に見せ、手札に加え、山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT07_086EN",
+    "base_score": 207
+  }
+}

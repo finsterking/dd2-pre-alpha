@@ -1,0 +1,104 @@
+{
+  "code": "G-CB04/S01",
+  "id": 23531,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Chronotiger Rebellion",
+  "name_jp": "クロノタイガー・リベリオン",
+  "reading_jp": "クロノタイガー・リベリオン",
+  "flavor": "",
+  "illustrator": "ヨシモト",
+  "art": "../../art/printed/G-CB04_S01_en.png",
+  "art_jp": "../../art/printed/G-CB04_S01_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 13,
+    "race2": 34,
+    "rarity": 9,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:14612#1",
+      "_note": "Super mod row G-CB04/002#1 (their card 14612), imported as is; remapped steps[0].effects[0].action = 918, steps[0].effects[0].amount = 513, steps[0].effects[0].while_value = 0, steps[0].effects[0].cond_kind = 0",
+      "set": {
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].amount": 513,
+        "steps[0].effects[0].while_value": 0,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "{CONT}{{VC}}:This unit gets {POWER}5000 for every two cards in your bind zone.",
+      "text_jp": "{CONT}【{VC}】：バインドゾーンのカード２枚につき、このユニットの{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "super:14612#2",
+      "steps": {
+        "0": "super:14612#3:0",
+        "1": "super:14612#3:1",
+        "2": "super:14612#4:0"
+      },
+      "set": {
+        "steps[0].conditions[1].filter_value": 487,
+        "keyword": 16,
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].count": 1,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps[0].conditions[1].kind": 5,
+        "steps[0].conditions[1].zone": "0x360006",
+        "steps": 3,
+        "steps[0].conditions_count": 2,
+        "steps[0].conditions[0].zone": "0x40001",
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[1].filters": 1,
+        "steps[0].conditions[1].filter": 2,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].costs[1].filter_value": 23452
+      },
+      "_note": "Super row 14612#2 (VC attacks, GB2, heart Chronofang) with their 922 split: costs SB1 + Chronotiger face up + bind a rear-guard (step 0), bind a hand card (step 1), crit +1 / drive +1 until end of that battle (step 2)",
+      "_close": "exact (4-part cost over two steps, the step-1 hand bind checked by a step-0 condition; g-engine P2)",
+      "text": "{AUTO}{{VC}}{GB:2}:[{SB:1} & Choose a face down card named \"Chronotiger Rebellion\" from your G zone, and turn it face up & Choose a card from your hand and rear-guards, and bind them face up] When this unit attacks, if you have a heart card with \"Chronofang\" in its card name, you may pay the cost. If you do, this unit gets {CRIT}1/drive +1 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】{GB:2}：[{SB:1}，Ｇゾーンから裏の「クロノタイガー・リベリオン」を１枚選び、表にする，あなたのリアガードと手札から１枚ずつ選び、表でバインドする]このユニットがアタックした時、あなたの「クロノファング」を含むハーツカードがあるなら、コストを払ってよい。払ったら、そのバトル中、このユニットの{CRIT}１/ドライブ＋１。",
+      "_hand": true
+    },
+    {
+      "from": "super:14612#3",
+      "_note": "Super mod hidden row G-CB04/002#3 (granted)",
+      "set": {
+        "steps[0].costs[1].filter_value": 23452
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:14612#4",
+      "_note": "Super mod hidden row G-CB04/002#4 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-CB04/002"
+}

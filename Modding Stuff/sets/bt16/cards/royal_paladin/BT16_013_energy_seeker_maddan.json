@@ -1,0 +1,64 @@
+{
+  "code": "BT16/013",
+  "id": 17813,
+  "base": "BT01/002",
+  "ability_table": "BT09",
+  "name": "Energy Seeker, Maddan",
+  "name_jp": "英気の探索者 マッダン",
+  "reading_jp": "英気の探索者 マッダン",
+  "flavor": "",
+  "illustrator": "喜久屋めがね",
+  "art": "../../art/printed/BT16_013_en.png",
+  "art_jp": "../../art/printed/BT16_013_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-BT02/114#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "triggers[0].event": 12,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 17445,
+        "steps[0].effects[0].action": 107,
+        "steps[0].effects[0].amount2": 1000,
+        "steps[0].effects[0].replace": 2,
+        "steps[0].effects[0].replace_value": 404
+      },
+      "_note": "D-BT02/114#0 (RC [cost] attacks: +N EOB, action 107 = per other unit, D-BT05/050#0) on event 12 with [CB1], your vanguard named Blaster Blade Seeker, +1000 per other unit with Seeker (the effect's (replace, replace_value) pair, per_x_amount)",
+      "text": "{AUTO}{{RC}}:[{CB:1}] When this unit attacks a vanguard, if you have a card named \"Blaster Blade Seeker\" in your {VC}, you may pay the cost. If you do, this unit gets {POWER}1000 for each of your other units with \"Seeker\" in its card name until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}]このユニットがヴァンガードにアタックした時、あなたの{VC}に「ブラスター・ブレード・探索者」がいるなら、コストを払ってよい。払ったら、そのバトル中、他のあなたのカード名に「探索者」を含むユニット１枚につき、このユニットの{POWER}1000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "BT16_013EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "code": "BT13/035",
+  "id": 14865,
+  "base": "BT08/026",
+  "ability_table": "BT09",
+  "name": "Earnest Star-vader, Selenium",
+  "name_jp": "真剣の星輝兵 セレン",
+  "reading_jp": "真剣の星輝兵 セレン",
+  "flavor": "",
+  "illustrator": "田所哲平",
+  "art": "../../art/printed/BT13_035_en.png",
+  "art_jp": "../../art/printed/BT13_035_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 28,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT02/015#0",
+      "entries": {
+        "steps[0].effects[0]": "BT05/030#0:steps[0].effects[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "triggers[0].event": 590,
+        "steps[0].conditions[0].filter_value": 15,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "_note": "BT02/015#0 (AUTO RC, <<clan>> vanguard; the original author's BT12/063 frame) on engine event 590 (bt12_e1.c: your opponent's rear-guard is locked due to an effect from one of your cards), Link Joker vanguard, you may (0x10000) return this unit to hand (BT05/030#0's effect). Until 0.1.12 an ACT approximation (1/turn while a card is locked)",
+      "text": "{AUTO}{{RC}}:When your opponent's rear-guard is locked due to an effect from one of your cards, if you have a <<Link Joker>> vanguard, you may return this unit to your hand.",
+      "text_jp": "{AUTO}【{RC}】：あなたのカードの効果で、相手のリアガードが呪縛された時、あなたの《リンクジョーカー》のヴァンガードがいるなら、このユニットを手札に戻してよい。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyberoid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT13_035EN",
+    "base_score": 138
+  }
+}

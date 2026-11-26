@@ -1,0 +1,85 @@
+{
+  "code": "G-TCB02/027",
+  "id": 23327,
+  "base": "BT09/047",
+  "ability_table": "BT09",
+  "name": "Stealth Dragon, Onibayashi",
+  "name_jp": "忍竜 オニバヤシ",
+  "reading_jp": "忍竜 オニバヤシ",
+  "flavor": "",
+  "illustrator": "葛谷荘人",
+  "art": "../../art/printed/G-TCB02_027_en.png",
+  "art_jp": "../../art/printed/G-TCB02_027_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 2,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31404#0",
+      "_note": "Super mod row G-TCB02/027#0 (their card 31404), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[1].kind = 1077, steps[0].conditions[1].zone = 0, steps[0].conditions[1].count = 0, steps[0].conditions[1].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 1077,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0
+      },
+      "text": "Shadowstitch-{AUTO}{{RC}}{GB:1}:At the end of the battle that your unit attacked a vanguard, if that attack did not hit, until end of turn, this unit gets \"{AUTO}{{RC}}:[Put this unit into your soul] When your unit's attack hits a vanguard, if you have a vanguard with the shadowstitch ability or a vanguard with \"Yasuie\" in its card name, you may pay the cost. If you do, draw a card, and {CC:1}.\".",
+      "text_jp": "影縫-{AUTO}【{RC}】{GB:1}：あなたのユニットがヴァンガードにアタックしたバトルの終了時、そのアタックがヒットしていなかったら、そのターン中、このユニットは『{AUTO}【{RC}】：[このユニットをソウルに置く]あなたのユニットのアタックがヴァンガードにヒットした時、あなたの、影縫能力を持つヴァンガードか「ヤスイエ」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、１枚引き、{CC:1}。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:31404#1",
+      "_note": "Super mod hidden row G-TCB02/027#1 (granted)",
+      "set": {
+        "steps[0].conditions[0].filter": 131080,
+        "steps[0].conditions[0].filter_value": 68,
+        "steps[0].conditions[0].filter2_value": 442
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 68
+      },
+      "_close": "exact",
+      "_note": "Shadowstitch marker row: keyword 68 (the Shadowstitch row itself carries GB)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "gtcb02_027",
+    "base_score": 209
+  }
+}

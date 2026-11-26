@@ -1,0 +1,70 @@
+{
+  "code": "G-BT05/058",
+  "id": 22058,
+  "base": "BT09/039",
+  "ability_table": "BT09",
+  "name": "Foot Brawler, Teiroc",
+  "name_jp": "豪脚の喧嘩屋 テイロク",
+  "reading_jp": "豪脚の喧嘩屋 テイロク",
+  "flavor": "",
+  "illustrator": "木下勇樹",
+  "art": "../../art/printed/G-BT05_058_en.png",
+  "art_jp": "../../art/printed/G-BT05_058_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 42,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:7590#0",
+      "_note": "Super mod row G-BT05/058#0 (their card 7590), imported as is; remapped steps[0].conditions[1].filter_value = 291, steps[0].costs[0].filter_value = 291, steps[0].conditions[0].kind = 1013",
+      "set": {
+        "steps[0].conditions[1].filter_value": 291,
+        "steps[0].costs[0].filter_value": 291,
+        "steps[0].conditions[0].kind": 1013
+      },
+      "text": "{ACT}{{RC}}{1/TURN}:[{CB:1}-card with \"Brawler\" in its card name] If your vanguard with \"Brawler\" in its card name is Legion, until end of turn, this unit gets \"{AUTO}{{RC}}:When your vanguard's attack hits, this unit gets {POWER}5000 until end of turn.\".",
+      "text_jp": "{ACT}【{RC}】{1/TURN}：[{CB:1}-「喧嘩屋」を含むカード]あなたの「喧嘩屋」を含むヴァンガードが双闘しているなら、そのターン中、このユニットは『{AUTO}【{RC}】：あなたのヴァンガードのアタックがヒットした時、そのターン中、このユニットの{POWER}5000。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:7590#1",
+      "_note": "Super mod row G-BT05/058#1 (their card 7590), imported as is",
+      "text": "{CONT}{{VC}/{RC}}/{GC}:Resist (This unit cannot be chosen by the effects of your opponent's cards)",
+      "text_jp": "{CONT}【{VC}/{RC}/{GC}】：抵抗（相手のカードの効果で選ばれない）",
+      "_hand": true
+    },
+    {
+      "from": "super:7590#2",
+      "_note": "Super mod hidden row G-BT05/058#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT05_058EN",
+    "base_score": 209
+  }
+}

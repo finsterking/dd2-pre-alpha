@@ -1,0 +1,105 @@
+{
+  "code": "G-CB03/039W",
+  "id": 22668,
+  "base": "EB02/014",
+  "ability_table": "BT09",
+  "name": "Duo Cotton Sleeper, Ichika",
+  "name_jp": "Duo 寄り添う微睡 イチカ",
+  "reading_jp": "Duo 寄り添う微睡 イチカ",
+  "flavor": "",
+  "illustrator": "さくらねこ",
+  "art": "../../art/printed/G-CB03_039W_en.png",
+  "art_jp": "../../art/printed/G-CB03_039W_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "_note": "Forerunner (BT09/028#0, event 330)",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "BT02/048#0",
+      "steps": {
+        "1": "super:31314#0:1",
+        "2": "super:31314#0:2"
+      },
+      "set": {
+        "steps": 3,
+        "steps[0].conditions_count": 0,
+        "steps[0].selects_count": 1,
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 407,
+        "steps[0].selects[0].place": 0,
+        "steps[0].selects[0].grade": 0,
+        "steps[0].selects[0].grade_compare": 0,
+        "steps[0].selects[0].zone": "0x30006",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects_count": 1,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 28,
+        "steps[0].effects[0].cond_kind": 5,
+        "steps[0].effects[0].cond_zone": "0x20001",
+        "steps[0].effects[0].cond_filters": 1,
+        "steps[0].effects[0].cond_filter": 2,
+        "steps[0].effects[0].cond_filter_value": 407,
+        "steps[1].selects[0].filters": 0,
+        "steps[1].selects[0].filter": 0,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[1].selects[0].place": 0,
+        "steps[1].selects[0].grade": 0,
+        "steps[1].selects[0].grade_compare": 0,
+        "steps[1].selects[0].zone": "0x40001",
+        "steps[1].selects[0].number": "0x30001",
+        "steps[1].selects[0].chooser": 256,
+        "steps[2].selects_count": 1,
+        "steps[2].selects[0].filters": 0,
+        "steps[2].selects[0].filter": 0,
+        "steps[2].selects[0].filter_value": 0,
+        "steps[2].selects[0].place": 0,
+        "steps[2].selects[0].grade": 0,
+        "steps[2].selects[0].grade_compare": 0,
+        "steps[2].selects[0].zone": "0x10001",
+        "steps[2].selects[0].number": "0x30001",
+        "steps[2].selects[0].chooser": 256,
+        "steps[2].effects[0].target": "0x1b0000",
+        "steps[2].effects[0].amount": 4000
+      },
+      "_note": "BT02/048#0 (ACT RC, this unit to soul) + steps from Super 31314#0 (G-CB03/031B): up to one other Duo RG to hand (gated on a Duo vanguard by the effect's own condition, not a step condition: a false step-0 condition cancels the ability); reveal up to three hand cards; 3 revealed AND 1 name among them (condition 72) -> up to three units +4000 EOT",
+      "_close": "exact",
+      "text": "{ACT}{{RC}}:[Put this unit into your soul] If you have a vanguard with \"Duo\" in its card name, choose up to one of your other rear-guards with \"Duo\" in its card name, and return it to your hand. Choose up to three cards from your hand, and reveal them. If you revealed three cards, and if all the revealed cards have the same card name, choose up to three of your units, and they get {POWER}4000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】：[このユニットをソウルに置く]あなたの「Duo」を含むヴァンガードがいるなら、他のあなたの「Duo」を含むリアガードを１枚まで選び、手札に戻す。手札から３枚まで選び、公開する。３枚公開し、公開されたカードがすべて同名なら、あなたのユニットを３枚まで選び、そのターン中、{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCB03_039EN",
+    "base_score": 203
+  }
+}

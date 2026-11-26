@@ -1,0 +1,62 @@
+{
+  "code": "G-BT06/077",
+  "id": 22397,
+  "base": "BT04/078",
+  "ability_table": "BT09",
+  "name": "Beast Deity, Great Eater",
+  "name_jp": "獣神 グレートイーター",
+  "reading_jp": "獣神 グレートイーター",
+  "flavor": "",
+  "illustrator": "Kotakan",
+  "art": "../../art/printed/G-BT06_077_en.png",
+  "art_jp": "../../art/printed/G-BT06_077_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26375#0",
+      "set": {
+        "triggers[0].join": 1,
+        "triggers[0].event": "0x103003c",
+        "triggers[0].scope": 0,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 162,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].kind": 152
+      },
+      "_note": "Super row 26375#0 on event 60 + 0x103 + part Beast Deity",
+      "_close": "exact: battle-phase gate = condition 152",
+      "text": "{AUTO}{{RC}}:[Put this unit on the top of your deck] When your other rear-guard with \"Beast Deity\" in its card name {STAND} during your battle phase, you may pay the cost. If you do, shuffle your deck, and draw a card.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットを山札の上に置く]あなたのバトルフェイズ中、他のあなたの「獣神」を含むリアガードが{STAND}した時、コストを払ってよい。払ったら、山札をシャッフルし、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "GBT06_077EN",
+    "base_score": 243
+  }
+}

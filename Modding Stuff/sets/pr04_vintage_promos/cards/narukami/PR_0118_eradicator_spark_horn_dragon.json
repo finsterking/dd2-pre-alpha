@@ -1,0 +1,59 @@
+{
+  "code": "PR/0118",
+  "id": 27111,
+  "base": "BT09/015",
+  "ability_table": "BT09",
+  "name": "Eradicator, Spark Horn Dragon",
+  "name_jp": "抹消者 スパークホーン・ドラゴン",
+  "reading_jp": "抹消者 スパークホーン・ドラゴン",
+  "flavor": "",
+  "art": "../../art/printed/PR_0118_en.png",
+  "art_jp": "../../art/printed/PR_0118_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 31,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/001#0",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):When this unit attacks a vanguard, this unit gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}5000。",
+      "_todo": true,
+      "_preview": "same text as BT06/001#0"
+    },
+    {
+      "from": "super:2652#1",
+      "_note": "Super mod row PR/0118#1 (their card 2652), imported as is; remapped steps[0].costs[0].filter_value = 194",
+      "set": {
+        "steps[0].costs[0].filter_value": 194
+      },
+      "text": "{AUTO}{{VC}}:[{CB:1}-card with \"Eradicator\" in its card name] When this unit's attack hits a vanguard, you may pay the cost. If you do, your opponent chooses one of his or her rear-guards, and retires it.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}-カード名に「抹消者」を含むカード]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、相手は自分のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Thunder Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0118",
+    "base_score": 209
+  }
+}

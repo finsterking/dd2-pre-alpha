@@ -1,0 +1,65 @@
+{
+  "code": "G-BT08/028",
+  "id": 22698,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Ice Crest Goddess, Svava",
+  "name_jp": "氷紋の女神 スヴァーヴァ",
+  "reading_jp": "氷紋の女神 スヴァーヴァ",
+  "flavor": "",
+  "illustrator": "COGA",
+  "art": "../../art/printed/G-BT08_028_en.png",
+  "art_jp": "../../art/printed/G-BT08_028_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 52,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14481#0",
+      "_note": "Super mod row G-BT08/028#0 (their card 14481), imported as is",
+      "text": "{AUTO}:Revelation-{VC}/{RC}(When this unit is placed on the specified circle, look at the top card of your deck, and you may put that card into your soul. If you do, {REST} one of your rear-guards)",
+      "text_jp": "{AUTO}：天啓-{VC}/{RC}（指定サークルに登場時、山札の上を見て、そのカードをソウルに置いてよい。置いたら、あなたのリアガードを１枚{REST}する）",
+      "_hand": true
+    },
+    {
+      "from": "super:14481#1",
+      "_note": "Super mod row G-BT08/028#1 (their card 14481), imported as is; remapped steps[0].effects[1].cond_filter = 907, steps[0].effects[1].cond_filter_value = 2, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "steps[0].effects[1].cond_filter": 907,
+        "steps[0].effects[1].cond_filter_value": 2,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{ACT}{{VC}/{RC}}{1/TURN}{GB:1}:[{SB:3}-normal units] This unit gets {POWER}5000 until end of turn. If this unit is on {VC}, draw a card.",
+      "text_jp": "{ACT}【{VC}/{RC}】{1/TURN}{GB:1}：[{SB:3}-ノーマルユニット]そのターン中、このユニットの{POWER}5000。このユニットが{VC}にいるなら、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT08_028EN",
+    "base_score": 139
+  }
+}

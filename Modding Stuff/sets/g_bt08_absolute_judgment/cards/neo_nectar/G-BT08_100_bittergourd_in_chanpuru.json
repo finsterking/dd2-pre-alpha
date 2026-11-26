@@ -1,0 +1,75 @@
+{
+  "code": "G-BT08/100",
+  "id": 22770,
+  "base": "BT08/065",
+  "ability_table": "BT09",
+  "name": "Bittergourd in Chanpuru",
+  "name_jp": "ゴーヤ・イン・チャンプルー",
+  "reading_jp": "ゴーヤ・イン・チャンプルー",
+  "flavor": "",
+  "illustrator": "筒井海砂",
+  "art": "../../art/printed/G-BT08_100_en.png",
+  "art_jp": "../../art/printed/G-BT08_100_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 51,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14552#0",
+      "_note": "Super mod row G-BT08/100#0 (their card 14552), imported as is; remapped triggers[0].event = 64, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 1, triggers[0].filter2 = 0, triggers[0].filter2_value = 0, triggers[0].filter_value = 22770, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "triggers[0].event": 64,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[0].filter_value": 22770,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "Bloom-{AUTO}{{RC}}{GB:1}:[Retire this unit] When your other unit with the same card name as this unit is placed on {RC}, you may pay the cost. If you do, choose up to four of your rear-guards, and they get {POWER}4000 until end of turn.",
+      "text_jp": "開花-{AUTO}【{RC}】{GB:1}：[このユニットを退却させる]このユニットと同名の他のあなたのユニットが{RC}に登場した時、コストを払ってよい。払ったら、あなたのリアガードを４枚まで選び、そのターン中、{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 52
+      },
+      "_close": "exact",
+      "_note": "Bloom marker row: keyword 52 (filter 8 = 52 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dryad"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT08_100EN",
+    "base_score": 208
+  }
+}

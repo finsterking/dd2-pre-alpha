@@ -1,0 +1,62 @@
+{
+  "code": "BT11/063",
+  "id": 13263,
+  "base": "BT01/023",
+  "ability_table": "BT09",
+  "name": "Demonic Dragon Berserker, Kumbhanda",
+  "name_jp": "魔竜戦鬼 クバンダ",
+  "reading_jp": "魔竜戦鬼 クバンダ",
+  "flavor": "",
+  "illustrator": "木下勇樹",
+  "art": "../../art/printed/BT11_063_en.png",
+  "art_jp": "../../art/printed/BT11_063_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 50,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Slash_Flame"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT08/040#2",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/025#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "steps[0].conditions[0].filters": 2,
+        "steps[0].conditions[0].filter": 16,
+        "steps[0].conditions[0].filter_value": 8,
+        "steps[0].conditions[0].filter2": 8,
+        "steps[0].conditions[0].filter2_value": 26,
+        "steps[0].conditions[0].count": 1,
+        "steps[0].effects[0].amount": 3000
+      },
+      "text": "{AUTO}{{VC}/{RC}}:When this unit attacks, if you have a <<Kagero>> vanguard or rear-guard with {LB:4}, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：このユニットがアタックした時、あなたの{LB:4}を持つ《かげろう》の、ヴァンガードかリアガードがいるなら、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dragonman"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT11_063EN",
+    "base_score": 203
+  }
+}

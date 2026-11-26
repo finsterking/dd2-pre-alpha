@@ -1,0 +1,71 @@
+{
+  "code": "BT13/086",
+  "id": 14916,
+  "base": "BT01/078",
+  "ability_table": "BT09",
+  "name": "Peter the Ghostie",
+  "name_jp": "お化けのぴーたー",
+  "reading_jp": "お化けのぴーたー",
+  "flavor": "",
+  "illustrator": "uni",
+  "art": "../../art/printed/BT13_086_en.png",
+  "art_jp": "../../art/printed/BT13_086_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 20,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 20,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT02/068#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].costs[1]": "BT02/003#0:steps[0].costs[0]",
+        "steps[0].costs[2]": "BT02/048#0:steps[0].costs[0]",
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]"
+      },
+      "clear": [
+        "steps[1].selects[0]",
+        "steps[1].conditions[0]"
+      ],
+      "set": {
+        "steps[0].conditions[0].filter_value": 20,
+        "steps[1].effects[0].cond_kind": 0
+      },
+      "_note": "BT02/068#0 with [CB1 & top two into drop & soul] (BT02/003#0's mill), no 'up to' on the draw; vanguard check in step 0, so the ACT is not offered without that vanguard (user 2026-11-03, as BT14's Flame Star)",
+      "text": "{ACT}{{RC}}:[{CB:1} & Put two cards from the top of your deck into your drop zone & Put this unit into your soul] If you have a <<Granblue>> vanguard, draw a card.",
+      "text_jp": "{ACT}【{RC}】：[{CB:1}，あなたの山札の上から２枚をドロップゾーンに置く，このユニットをソウルに置く]あなたの《グランブルー》のヴァンガードがいるなら、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Ghost"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT13_086EN",
+    "base_score": 203
+  }
+}

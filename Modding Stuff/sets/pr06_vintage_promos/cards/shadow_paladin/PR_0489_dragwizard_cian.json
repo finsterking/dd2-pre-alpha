@@ -1,0 +1,54 @@
+{
+  "code": "PR/0489",
+  "id": 27401,
+  "base": "BT04/010",
+  "ability_table": "BT09",
+  "name": "Dragwizard, Cian",
+  "name_jp": "竜刻魔道士 キアン",
+  "reading_jp": "竜刻魔道士 キアン",
+  "flavor": "",
+  "illustrator": "齋藤タヶオ",
+  "art": "../../art/printed/PR_0489_en.png",
+  "art_jp": "../../art/printed/PR_0489_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15341#0",
+      "_note": "Super mod row PR/0489#0 (their card 15341), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002",
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002"
+      },
+      "text": "{AUTO}{{RC}}{GB:1}(Active if you have one or more face up G units in total on your {VC} or G Zone)Ritual 3 (Active if there are three or more grade 1 cards in your drop zone):When this unit boosts ({i:38}) a unit with the ritual ability, the boosted ({i:38}) unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）儀式３（あなたのドロップゾーンにグレード１が３枚以上で有効）：このユニットが儀式能力を持つユニットをブーストした時、そのバトル中、ブーストされたユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0489",
+    "base_score": 203
+  }
+}

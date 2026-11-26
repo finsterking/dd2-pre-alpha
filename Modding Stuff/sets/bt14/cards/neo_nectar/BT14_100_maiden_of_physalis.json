@@ -1,0 +1,81 @@
+{
+  "code": "BT14/100",
+  "id": 17400,
+  "base": "BT05/026",
+  "ability_table": "BT09",
+  "name": "Maiden of Physalis",
+  "name_jp": "メイデン・オブ・ファイサリス",
+  "reading_jp": "メイデン・オブ・ファイサリス",
+  "flavor": "",
+  "illustrator": "齋藤タヶオ",
+  "art": "../../art/printed/BT14_100_en.png",
+  "art_jp": "../../art/printed/BT14_100_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT08/091#0",
+      "steps": {
+        "1": "EB03/014#1:1"
+      },
+      "entries": {
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "BT02/048#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "EB03/014#1:steps[0].effects[0]",
+        "steps[1].effects[0]": "BT09/037#0:steps[2].effects[0]",
+        "steps[1].effects[1]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "set": {
+        "steps": 2,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].conditions[0].filter_value": 25,
+        "steps[0].effects[0].target_number": 5,
+        "steps[1].selects[0].zone": "0x1a0009",
+        "steps[1].selects[0].filter_value": 25,
+        "steps[1].selects[0].grade": 1,
+        "steps[1].selects[0].grade_compare": 5,
+        "steps[1].selects[0].place": 0,
+        "steps[1].selects[0].number": "0x10002"
+      },
+      "_note": "BT08/091#0 (event 30), Neo Nectar vanguard, [soul]: look at five, up to one grade 1 Neo Nectar called at REST, shuffle",
+      "text": "{AUTO}{{RC}}:[Put this unit into your soul] When an attack hits a vanguard during the battle that this unit boosted ({i:38}), if you have a <<Neo Nectar>> vanguard, you may pay the cost. If you do, look at up to five cards from the top of your deck, search for up to one grade 1 <<Neo Nectar>> from among them, call it to {RC} at {REST}, and shuffle your deck.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]このユニットが{i:38}（ブースト）したバトル中、アタックがヴァンガードにヒットした時、あなたの《ネオネクタール》のヴァンガードがいるなら、コストを払ってよい。払ったら、あなたの山札の上から５枚まで見て、グレード１の《ネオネクタール》を１枚まで探し、{RC}に{REST}でコールし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT14_100EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "code": "BT16/S07",
+  "id": 17957,
+  "base": "BT09/008",
+  "ability_table": "BT09",
+  "name": "Brawler, Big Bang Knuckle Dragon",
+  "name_jp": "喧嘩屋 ビッグバンナックル・ドラゴン",
+  "reading_jp": "喧嘩屋 ビッグバンナックル・ドラゴン",
+  "flavor": "",
+  "illustrator": "椿春雨",
+  "art": "../../art/printed/BT16_S07_en.png",
+  "art_jp": "../../art/printed/BT16_S07_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 31,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/007#0",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT04/002#1:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].conditions[2]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "BT09/047#0:steps[0].costs[1]",
+        "steps[0].selects[0]": "BT04/075#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT04/002#0:steps[0].effects[0]",
+        "steps[0].effects[2]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "keyword": 0,
+        "active_kind": 0,
+        "active_value": 0,
+        "flags": 0,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].kind": 1007,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].conditions[2].zone": "0x60001",
+        "steps[0].conditions[2].filters": 0,
+        "steps[0].conditions[2].filter": 0,
+        "steps[0].conditions[2].filter_value": 0,
+        "steps[0].conditions[2].count": 4,
+        "steps[0].conditions[2].count_compare": 1,
+        "steps[0].costs[0].zone": "0x60001",
+        "steps[0].costs[0].cost": "0x4000b",
+        "steps[0].selects[0].filter_value": 17819,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 442,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].action": 441
+      },
+      "_note": "Legion (TD14's legion_act: DZ-BT09/008#0's shape on BT09/007#0's ACT VC frame, no LB): opponent's vanguard grade 3+, 1007, four or more drop cards; four drop cards to the deck bottom; up to one Brawler, Big Bang Slash Dragon (id 17819) from the deck: 442, 441, shuffle",
+      "text": "{ACT}{{VC}}:{i:55} \"Brawler, Big Bang Slash Dragon\" (If your opponent's vanguard is grade 3 or greater, this unit may return four cards from your drop zone into your deck once, search your deck for the specified card, and Legion)",
+      "text_jp": "{ACT}【{VC}】：{i:55} 「喧嘩屋 ビッグバンスラッシュ・ドラゴン」（相手ヴァンガードがグレード３以上なら、このユニットは１度だけドロップゾーンから４枚山札に戻し、山札から指定カードを探し、双闘できる）",
+      "_hand": true
+    },
+    {
+      "from": "BT09/008#0",
+      "clear": [
+        "steps[0].effects[2]"
+      ],
+      "set": {
+        "keyword": 0,
+        "active_kind": 0,
+        "active_value": 0,
+        "steps[0].effects[0].amount": 5000,
+        "steps[0].effects[1].action": 18,
+        "steps[0].effects[1].amount": 3,
+        "steps[0].effects[1].duration": 1,
+        "steps[0].costs[0].cost": "0x20001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 204,
+        "steps[0].conditions[0].kind": 1006,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "_note": "BT09/008#0 (ACT VC: +5000 / battles all front row units, action 18 amount 3) without LB, [CB2 of Brawler cards (part 204)], condition 1006, no critical",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "text": "{ACT}{{VC}}:[{CB:2}-card with \"Brawler\" in its card name] If this unit is Legion, until end of turn, this unit gets {POWER}5000 and \"{CONT}{{VC}}:This unit battles all of your opponent's units in the front row in one attack.\".",
+      "text_jp": "{ACT}【{VC}】：[{CB:2}-カード名に「喧嘩屋」を含むカード]このユニットが双闘しているなら、そのターン中、このユニットの{POWER}5000し、『{CONT}【{VC}】：このユニットは１回のアタックで相手の前列のユニットすべてとバトルする。』を得る。",
+      "_hand": true
+    },
+    {
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "flags": "0x10000",
+        "triggers[0].event": 12,
+        "steps[0].costs[0].cost": "0x10002",
+        "steps[0].effects[0].amount": 3000
+      },
+      "from": "EB02/008#0",
+      "entries": {
+        "steps[0].costs[0]": "PR/0005#0:steps[0].costs[0]"
+      },
+      "_note": "EB02/008#0 (VC/RC [cost] attacks, +N EOB) on event 12 (attacks a vanguard) with [SB1], +3000",
+      "text": "{AUTO}{{VC}}:[{SB:1}] When this unit attacks a vanguard, you may pay the cost. If you do, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：[{SB:1}]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/008#3",
+      "_note": "hidden CONT row #3 (granted by #1, action 18 amount 3 = this card's row 3, as BT09/008#0 grants its own #3): this unit battles all of your opponent's front row units",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "BT16/005"
+}

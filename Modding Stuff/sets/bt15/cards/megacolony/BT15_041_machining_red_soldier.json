@@ -1,0 +1,53 @@
+{
+  "code": "BT15/041",
+  "id": 17641,
+  "base": "BT02/076",
+  "ability_table": "BT09",
+  "name": "Machining Red Soldier",
+  "name_jp": "マシニング・レッドソルジャー",
+  "reading_jp": "マシニング・レッドソルジャー",
+  "flavor": "The army of ants consumes even gigantic dragons.",
+  "illustrator": "石田バル",
+  "art": "../../art/printed/BT15_041_en.png",
+  "art_jp": "../../art/printed/BT15_041_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 23,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 3,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT05/014#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 116
+      },
+      "text": "{AUTO}{{RC}}:When this unit attacks, if you have a vanguard with \"Machining\" in its card name, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがアタックした時、あなたのカード名に「マシニング」を含むヴァンガードがいるなら、そのバトル中、このユニットの{POWER}3000。",
+      "_todo": true,
+      "_auto": "same shape as BT05/014#0: \"Blaster\"->\"Machining\" at steps[0].conditions[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Insect"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT15_041EN",
+    "base_score": 203
+  }
+}

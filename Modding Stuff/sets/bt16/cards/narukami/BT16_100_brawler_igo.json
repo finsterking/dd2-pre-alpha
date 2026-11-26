@@ -1,0 +1,65 @@
+{
+  "code": "BT16/100",
+  "id": 17900,
+  "base": "BT09/040",
+  "ability_table": "BT09",
+  "name": "Brawler, Igo",
+  "name_jp": "喧嘩屋 イゴ",
+  "reading_jp": "喧嘩屋 イゴ",
+  "flavor": "",
+  "illustrator": "安達洋介",
+  "art": "../../art/printed/BT16_100_en.png",
+  "art_jp": "../../art/printed/BT16_100_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 50,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0007#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x1000a",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 17805,
+        "steps[0].conditions[0].count": 1,
+        "steps[0].conditions[0].count_compare": 1
+      },
+      "_note": "PR/0007#0 (this unit boosts, the boosted unit +4000 EOB) + a card named Brawler, Big Bang Knuckle Dragon in this unit's column (the BT16/031 shape: kind 7 zone 0x1000a). Q776 (2026-11-12): the Legion mate counts, which the old 'boosts X' trigger filter missed (it only looked at the boosted card)",
+      "text": "{AUTO}{{RC}}:When this unit boosts ({i:38}), if you have a card named \"Brawler, Big Bang Knuckle Dragon\" in the same column as this unit, the boosted ({i:38}) unit gets {POWER}4000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットが{i:38}（ブースト）した時、このユニットと同じ縦列にあなたの「喧嘩屋 ビッグバンナックル・ドラゴン」がいるなら、そのバトル中、{i:38}（ブースト）されたユニットの{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dragonman"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT16_100EN",
+    "base_score": 209
+  }
+}

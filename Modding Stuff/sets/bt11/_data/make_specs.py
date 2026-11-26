@@ -1,0 +1,145 @@
+"""BT11 / TD10 / TD11 (vintage) -> donor-style card specs (skeletons) in sets/bt11/cards/<clan>/<SET>_NNN_slug.json.
+
+Source: dingdongdb.json (tools/fetch_dingdongdb.py). Texts: tools/vintage_text.py (EN 172/172, JP 169/172 identical
+on BT09). Stats in the game's numbers (vintage nation 11-15, clan, race via common.mbb section 9, skill, rarity,
+trigger: derived from BT09 records vs the game's own rows). Base = a vintage game card (regulation 2) of the same
+card type, clan, grade and trigger, newest set first. "abilities" carry the texts + "_todo"; encoding them is the
+per-card work (apply_abilities). Reprints of game cards get the game card as base and its rows ("_reprint").
+SP printings are made later from these (make_printings). Existing specs are kept unless --force.
+
+Ids (free, checked 2026-10-29): BT11/NNN = 13200+N, TD10/NNN = 13500+N, TD11/NNN = 13600+N.
+
+python -E make_specs.py [--force]
+"""
+import json
+import re
+import struct
+import sys
+import tempfile
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+CARDS = HERE.parent / "cards"
+TOOLS = HERE.parents[2] / "tools"
+sys.path[:0] = [str(TOOLS), str(TOOLS / "donor_modtool")]
+import modtool  # noqa: E402
+import tbb  # noqa: E402
+import vintage_text as vt  # noqa: E402
+
+ID_BASE = {"BT11": 13200, "TD10": 13500, "TD11": 13600}
+NATIONS = {"United Sanctuary": 11, "Dragon Empire": 1, "Star Gate": 12, "Dark Zone": 13, "Magallanica": 14, "Zoo": 15}
+TYPES = {"Normal Unit": 1, "Trigger Unit": 2}
+RARITY = {"C": 1, "R": 2, "RR": 4, "RRR": 5, "SP": 9, "TD": 7}          # TD = rarity byte of every game trial deck card
+SKILL = {"Boost": 1, "Intercept": 2, "Twin Drive": 3}
+TRIGGERS = {"Critical": 1, "Draw": 2, "Heal": 4, "Stand": 6}
+
+
+def slug(name: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_")[:48]
+
+
+def game_cards(arc) -> list[dict]:
+    """every vintage card the game has, with the stats base picking compares"""
+    out = []
+    en = tbb.Tbb(arc.read(arc.by_h1(modtool.TEXT_TABLES["en"]))).sections[0]
+    for r in modtool.master_rows(arc):
+        r = bytes(r)
+        u32 = lambda o: struct.unpack_from("<I", r, o)[0]          # noqa: E731
+        if struct.unpack_from("<H", r, 0x18)[0] != 2:
+            continue
+        cid = u32(0)
+        out.append({"code": modtool.card_code_of(r), "id": cid, "name": en.get(cid) or "", "nation": u32(0x1C),
+                    "clan": u32(0x2C), "type": r[0x3C], "grade": r[0x3D], "skill": r[0x3E], "trigger": r[0x42],
+                    "power": u32(0x48), "shield": u32(0x4C)})
+    return out
+
+
+def stats_of(x: dict, races: dict) -> dict:
+    race = x.get("race") or []
+    out = {
+        "nation": NATIONS[x["nation"]],
+        "clan": modtool.CLANS[x["clan"].lower()],
+        "grade": int(x.get("g") or 0),
+        "power": int(x.get("pow") or 0),
+        "shield": int(x.get("sh") or 0),
+        "race": races.get(race[0], 0) if race else 0,
+        "race2": races.get(race[1], 0) if len(race) > 1 else 0,
+        "rarity": RARITY[x["rar"]],
+        "skill": next((SKILL[s] for s in (x.get("skills") or []) if s in SKILL), 0),
+        "type": TYPES[x["type"]],
+        "trigger": TRIGGERS.get(x.get("trig") or "", 0),
+    }
+    return out
+
+
+def pick_base(stats: dict, game: list) -> tuple[str, int]:
+    def score(g):
+        s = 100 if g["clan"] == stats["clan"] else (30 if g["nation"] == stats["nation"] else 0)
+        s += 50 if g["grade"] == stats["grade"] else 0
+        s += 40 if stats["trigger"] and g["trigger"] == stats["trigger"] else 0
+        s += 20 if g["power"] == stats["power"] else 0
+        s += 20 if g["shield"] == stats["shield"] else 0
+        s += 10 if g["skill"] == stats["skill"] else 0
+        s += {"BT09": 6, "BT08": 5, "BT07": 4, "EB05": 4, "EB04": 3}.get(g["code"].split("/")[0], 0)
+        s += 3 if re.fullmatch(r"[A-Z]+\d+/\d+", g["code"]) else 0          # a normal printing, not SP
+        return s
+    cands = [g for g in game if g["type"] == stats["type"]]
+    best = max(cands, key=score)
+    return best["code"], score(best)
+
+
+def main():
+    force = "--force" in sys.argv
+    modtool.set_home(tempfile.mkdtemp(prefix="bt11_specs_"), str(HERE.parents[3]))
+    arc = modtool.Archive(modtool.APP_DIR)
+    game = game_cards(arc)
+    by_name = {}
+    for g in game:
+        by_name.setdefault(g["name"].lower(), []).append(g)
+    races = {k: v for k, v in json.loads((HERE / "races_en.json").read_text(encoding="utf-8")).items()}
+    data = json.loads((HERE / "dingdongdb.json").read_text(encoding="utf-8"))
+    written = kept = 0
+    for code_en, recs in sorted(data.items()):
+        x = next((r for r in recs if r.get("id") == code_en), None)
+        m = re.fullmatch(r"(BT11|TD10|TD11)/(\d+)EN", code_en)
+        if not x or not m:            # SP printings (S01-S12) come from make_printings
+            continue
+        code = code_en[:-2]
+        stats = stats_of(x, races)
+        has_jp = any(r.get("id") == code and r.get("lang") == "jp" for r in recs)   # BT11/055: EN only in DDB
+        en_p, jp_p = vt.en(x.get("txt")), vt.jp(x.get("txtJa"))
+        if not jp_p:                  # DingDongDB has no JP text for a few cards (BT11/055): the EN text shows there
+            jp_p = en_p
+        reprint = next((g for g in by_name.get(x["n"].lower(), []) if g["clan"] == stats["clan"]), None)
+        if reprint:
+            base, score = reprint["code"], 999
+        else:
+            base, score = pick_base(stats, game)
+        abilities = [{"text": e, "text_jp": j, "_todo": True} for e, j in zip(en_p, jp_p)]
+        spec = {
+            "code": code, "id": ID_BASE[m.group(1)] + int(m.group(2)), "base": base, "ability_table": "BT09",
+            "name": x["n"], "name_jp": x.get("nj") or x["n"], "reading_jp": x.get("nj") or x["n"],
+            "flavor": "", "illustrator": x.get("ill") or "",
+            "art": f"../../art/printed/{code.replace('/', '_')}_en.png",
+            "art_jp": f"../../art/printed/{code.replace('/', '_')}_{'jp' if has_jp else 'en'}.png",
+            "illust_crop": "55,8,295,270",
+            "stats": stats, "copies": 4, "abilities": abilities,
+            "_status": "todo",
+            "_ddb": {"race": x.get("race"), "skills": x.get("skills"), "trig": x.get("trig"), "rar": x.get("rar"),
+                     "img": x.get("img"), "base_score": score},
+        }
+        if reprint:
+            spec["_reprint"] = reprint["code"]
+        folder = CARDS / slug(x["clan"])
+        path = folder / f"{code.replace('/', '_')}_{slug(x['n'])}.json"
+        if path.exists() and not force:
+            kept += 1
+            continue
+        folder.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(spec, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        written += 1
+    print(f"{written} specs written, {kept} kept")
+
+
+if __name__ == "__main__":
+    main()

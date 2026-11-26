@@ -1,0 +1,59 @@
+﻿{
+    "schema":  "dd2-set-mod/v1",
+    "id":  "vintage_bt11",
+    "name":  "Vintage BT11 Seal Dragons Unleashed (preview)",
+    "version":  "0.1.19",
+    "enabled":  true,
+    "priority":  12,
+    "overlay_mode":  "additive",
+    "target_exe_sha256":  "e5a4d4bbecd8d403235b90e549beacaa0b1319f716b7398211070985bcf226e1",
+    "content_counts":  {
+                           "cards":  114,
+                           "abilities":  180,
+                           "packs":  0
+                       },
+    "asset_root":  "assets",
+    "requires":  [
+                     "shared"
+                 ],
+    "set_id":  "BT11",
+    "card_id_range":  [
+                          13201,
+                          13412
+                      ],
+    "fragments":  {
+                      "cards":  "data/cards.json",
+                      "abilities":  "data/abilities.json"
+                  },
+    "precompiled_card_rows":  {
+                                  "file":  "compiled/card_rows.bin",
+                                  "row_size":  172,
+                                  "sha256":  "47a001fa505370fe9cd95f663ae8961e0c513bf7b3f66460b49da9c76587d705"
+                              },
+    "precompiled_ability_rows":  {
+                                     "file":  "compiled/ability_rows.bin",
+                                     "row_size":  7144,
+                                     "sha256":  "043244390a256e696882ef51359bb7910398884c8300a07285b6de7a0fc7938f"
+                                 },
+    "name_parts":  {
+                       "214":  {
+                                   "en":  "Celestial",
+                                   "jp":  "守護天使"
+                               },
+                       "215":  {
+                                   "en":  "Seal Dragon",
+                                   "jp":  "封竜"
+                               },
+                       "216":  {
+                                   "en":  "Blockade",
+                                   "jp":  "ブロケード"
+                               },
+                       "219":  {
+                                   "en":  "Ancient Dragon",
+                                   "jp":  "古代竜"
+                               }
+                   },
+    "notes":  [
+                  "0.1.19: PREVIEW for in-game testing; abilities not on a game row are text-only placeholders (Modding Stuff/notes/bt11_plan_20261029.md). Name parts 214+ are this project\u0027s; renumber when handing the set to the original author."
+              ]
+}

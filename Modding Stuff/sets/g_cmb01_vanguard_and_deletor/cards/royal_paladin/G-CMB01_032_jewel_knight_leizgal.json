@@ -1,0 +1,60 @@
+{
+  "code": "G-CMB01/032",
+  "id": 31932,
+  "base": "BT03/036",
+  "ability_table": "BT09",
+  "name": "Jewel Knight, Leizgal",
+  "name_jp": "宝石騎士 れいずがる",
+  "reading_jp": "宝石騎士 れいずがる",
+  "flavor": "",
+  "illustrator": "猫えモン",
+  "art": "../../art/printed/G-CMB01_032_en.png",
+  "art_jp": "../../art/printed/G-CMB01_032_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:7234#0",
+      "_note": "Super mod row G-CMB01/032#0 (their card 7234), imported as is",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_hand": true
+    },
+    {
+      "from": "super:7234#1",
+      "_note": "Super mod row G-CMB01/032#1 (their card 7234), imported as is; remapped steps[0].conditions[0].filter_value = 192",
+      "set": {
+        "steps[0].conditions[0].filter_value": 192
+      },
+      "text": "{AUTO}{{RC}}{1/TURN}:When your other unit is placed on {RC} due to an effect from one of your cards, if you have three or more other rear-guards with \"Jewel Knight\" in its card name, the unit that was placed gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】{1/TURN}：あなたのカードの効果で、他のあなたのユニットが{RC}に登場した時、他のあなたのカード名に「宝石騎士」を含むリアガードが３枚以上なら、そのターン中、その登場したユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCMB01_032EN",
+    "base_score": 203
+  }
+}

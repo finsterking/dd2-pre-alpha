@@ -1,0 +1,112 @@
+{
+  "code": "PR/0101EN",
+  "id": 32100,
+  "base": "BT01/004",
+  "ability_table": "BT09",
+  "name": "Chain Blast Dragon",
+  "name_jp": "チェーンブラスト・ドラゴン",
+  "reading_jp": "チェーンブラスト・ドラゴン",
+  "flavor": "",
+  "illustrator": "イトウヨウイチ",
+  "art": "../../art/printed/PR_0101EN_en.png",
+  "art_jp": "../../art/printed/PR_0101EN_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 60,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/057#0",
+      "entries": {
+        "steps[0].costs[1]": "BT04/075#1:steps[0].costs[0]",
+        "steps[0].selects[0]": "BT01/002#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT01/033#1:steps[0].effects[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[1].cost": "0x20003",
+        "steps[0].costs[1].zone": "0x40001",
+        "steps[0].costs[1].filters": 2,
+        "steps[0].costs[1].filter": 16,
+        "steps[0].costs[1].filter_value": 8,
+        "steps[0].costs[1].filter2": 18,
+        "steps[0].costs[1].filter2_value": 3,
+        "steps[0].costs[1].grade": 0,
+        "steps[0].costs[1].grade_compare": 0,
+        "steps[0].selects[0].number": "0x30001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 15
+      },
+      "_note": "promo (EN): BT02/057#0's ACT frame (LB4): [CB1 & discard two grade 3 or greater Kagero]: up to three of your opponent's rear-guards retired",
+      "text": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:1} & Choose two grade 3 or greater <<Kagero>> from your hand, and discard them] Choose up to three of your opponent's rear-guards, and retire them.",
+      "text_jp": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:1} & Choose two grade 3 or greater <<Kagero>> from your hand, and discard them] Choose up to three of your opponent's rear-guards, and retire them.",
+      "_hand": true
+    },
+    {
+      "from": "EB02/015#0",
+      "set": {
+        "steps[0].effects[0].target_number": 5,
+        "steps[1].selects[0].filters": 2,
+        "steps[1].selects[0].filter": 16,
+        "steps[1].selects[0].filter_value": 8,
+        "steps[1].selects[0].filter2": 18,
+        "steps[1].selects[0].filter2_value": 3,
+        "flags": "0x10000",
+        "circle_count": 1,
+        "circle": 1,
+        "triggers[0].event": 24,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].costs[0].cost": "0x10007",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 16,
+        "steps[0].costs[0].filter_value": 8
+      },
+      "_note": "EB02/015#0 (look at N, up to one card revealed into the hand, shuffle): the top 5, up to one grade 3 or greater Kagero card",
+      "entries": {
+        "steps[0].costs[0]": "BT04/001#1:steps[0].costs[1]"
+      },
+      "text": "{AUTO}{{VC}}:[Choose one of your <<Kagero>> rear-guards, and retire it] When this unit's attack hits a vanguard, you may pay the cost. If you do, look at up to five cards from the top of your deck, search for up to one grade 3 or greater <<Kagero>> from among them, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}{{VC}}:[Choose one of your <<Kagero>> rear-guards, and retire it] When this unit's attack hits a vanguard, you may pay the cost. If you do, look at up to five cards from the top of your deck, search for up to one grade 3 or greater <<Kagero>> from among them, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Flame Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0101",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "code": "PR/0749",
+  "id": 27436,
+  "base": "BT09/013",
+  "ability_table": "BT09",
+  "name": "Cymbal Monkey",
+  "name_jp": "シンバル・モンキー",
+  "reading_jp": "シンバル・モンキー",
+  "flavor": "",
+  "illustrator": "デザイン／鈴木一也 イラスト／西あすか",
+  "art": "../../art/printed/PR_0749_en.png",
+  "art_jp": "../../art/printed/PR_0749_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:32296#0",
+      "_note": "Super mod row PR/0749#0 (their card 32296), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "{i:60}(Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G Zone is three or less)-Opponent Turn's Guard Step-[Discard a card with \"{i:4}\" from your hand], and call this card to your {GC} from face down.",
+      "text_jp": "{i:60}-相手ターンのガードステップ-[手札から{i:4}を１枚捨てる]ことで、裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:32296#1",
+      "_note": "Super mod row PR/0749#1 (their card 32296), imported as is",
+      "text": "{AUTO}{{GC}}:When placed, all other units get {i:11}5000 until end of turn.",
+      "text_jp": "{AUTO}【{GC}】：登場時、そのターン中、他のユニットすべての{i:11}5000。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0749",
+    "base_score": 169
+  }
+}

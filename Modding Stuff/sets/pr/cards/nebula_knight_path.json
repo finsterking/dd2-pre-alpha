@@ -1,0 +1,92 @@
+{
+  "code": "D-PR/9003",
+  "id": 13199,
+  "base": "DZ-BT02/104",
+  "name": "The Nebula Knight's Path to Reach for the Stars",
+  "name_jp": "星霧騎士が星へ至る道",
+  "reading_jp": "ネビュラナイトガホシヘイタルミチ",
+  "flavor": "I will lead us all, past the glimmering nebula, to what lies beyond",
+  "flavor_jp": "揺らめく星霧の彼方へ、皆を導いてみせる",
+  "illustrator": "Quily",
+  "art": "art/nebula_knight_path_face.png",
+  "illust_crop": "48,6,285,274",
+  "stats": {
+    "nation": "Keter Sanctuary",
+    "grade": 3,
+    "rarity": 17
+  },
+  "copies": 4,
+  "name_parts": {
+    "184": {
+      "en": "Nebula Knight",
+      "jp": "星霧騎士"
+    }
+  },
+  "choices": [
+    {
+      "ability": 0,
+      "step": 0,
+      "label_ids": [
+        151,
+        152
+      ],
+      "options": [
+        {
+          "en": "From the top seven cards, call up to one unit card\nwith grade less than or equal to your vanguard to {RC}.",
+          "jp": "山札の上から７枚見て、ヴァンガードのグレード\n以下のユニットカードを１枚まで{RC}にコールする"
+        },
+        {
+          "en": "If you have a \"Nebula Knight\" vanguard, {COST}[{CB:1}],\nlook at the top three cards, and put one into hand.",
+          "jp": "ヴァンガードが「星霧騎士」を含むなら、\n{COST}[{CB:1}]することで、３枚見て１枚を手札に加える"
+        }
+      ]
+    }
+  ],
+  "abilities": [
+    {
+      "_layout": "Step 0 = choice (labels in 'choices') + look 7 for option 1 + bind. Step 1 (call) runs when there are looked cards, which only option 1 has by then. Steps 2-4 are option 2. v1/v2 showed no choice because the card had no row in fight_ability_select.",
+      "from": "DZ-BT08/062#0",
+      "steps": {
+        "0": "D-BT10/024#0:1",
+        "1": "DZ-BT02/077#0:1",
+        "2": "DZ-BT02/006#0:0",
+        "3": "DZ-BT02/006#0:1",
+        "4": "D-BT01/047#0:1"
+      },
+      "entries": {
+        "steps[0].effects[1]": "D-PR/1128#0:steps[0].effects[0]",
+        "steps[1].conditions[0]": "D-BT10/024#0:steps[2].conditions[0]",
+        "steps[2].conditions[0]": "DZ-BT08/062#0:steps[2].conditions[0]",
+        "steps[2].conditions[1]": "DZ-BT02/077#0:steps[0].conditions[0]",
+        "steps[3].conditions[0]": "D-BT10/024#0:steps[2].conditions[0]",
+        "steps[3].conditions[1]": "D-BT10/024#0:steps[2].conditions[0]",
+        "steps[4].conditions[0]": "D-BT10/024#0:steps[2].conditions[0]",
+        "steps[4].conditions[1]": "D-BT10/024#0:steps[2].conditions[0]",
+        "steps[4].selects[1]": "D-BT11/092#0:steps[0].selects[0]",
+        "steps[4].effects[1]": "DZ-BT02/006#0:steps[2].effects[1]",
+        "steps[4].effects[2]": "D-BT08/001#1:steps[0].effects[1]"
+      },
+      "set": {
+        "steps[0].effects[0].target_number": 7,
+        "steps[2].conditions[0].count_compare": "0x10000",
+        "steps[2].conditions[1].filter_value": 184,
+        "steps[4].selects[1].cond_zone": "0x20011",
+        "steps[4].selects[1].cond_grade": 3,
+        "steps[4].selects[1].cond_grade_compare": 1,
+        "steps[4].selects[1].cond_kind": 5,
+        "steps[4].effects[2].target": "0x1c0000",
+        "steps[4].effects[2].amount": 5000,
+        "steps[3].conditions[1].count": 3,
+        "steps[3].conditions[1].count_compare": 2,
+        "steps[4].conditions[1].count": 3,
+        "steps[4].conditions[1].count_compare": 2
+      },
+      "text": "This card can be played from drop!\nBind this card, and perform one of the following.\n･Look at the top seven cards of your deck, choose up to one unit card with grade less than or equal to your vanguard from among them, call it to {RC}, and shuffle the deck.\n･If you have a vanguard with \"Nebula Knight\" in its card name, {COST}[{CB:1}], look at the top three cards of your deck, choose a card from among them, put it into hand, choose a card from among them, put it on the top of the deck, and discard the remaining. If your opponent's vanguard is grade 3 or greater, choose two of your rear-guards, and they get {POWER}5000 until end of turn.",
+      "text_jp": "このカードはドロップからでもプレイできる！\nこのカードをバインドし、以下を１つ行う。\n・あなたの山札を上から７枚見て、あなたのヴァンガードのグレード以下のユニットカードを１枚まで選び、{RC}にコールし、山札をシャッフルする。\n・あなたのヴァンガードが「星霧騎士」を含むなら、{COST}[{CB:1}]することで、あなたの山札を上から３枚見て、１枚選び、手札に加え、１枚選び、山札の上に置き、残りを捨てる。相手のヴァンガードがグレード３以上なら、あなたのリアガードを２枚選び、そのターン中、{POWER}5000。",
+      "_note": "Option 1 continuation (v13): steps 3/4 are gated by \"you looked at 1 to 3 cards\" (two kind-7 conditions on zone 0x1a0000: 1 or more, 3 or less) instead of condition kind 18 (\"option 1 was chosen\"). Kind 18 reads the first entry of a global selection list (game+0x6b0+0x1980) that the look in step 2 overwrites, so steps 3/4 never ran (real DZ-BT08/062 also drops kind 18 after its look). Option 0 looks at 7 and calls one, so its leftover looked cards (6, or 0 if the shuffle clears them) never pass \"1 to 3\"."
+    },
+    {
+      "from": "D-PR/1128#1"
+    }
+  ]
+}

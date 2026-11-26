@@ -1,0 +1,60 @@
+{
+  "code": "G-CMB01/019",
+  "id": 31919,
+  "base": "BT03/036",
+  "ability_table": "BT09",
+  "name": "Guidepost Sage, Elron",
+  "name_jp": "道標の賢者 エルロン",
+  "reading_jp": "道標の賢者 エルロン",
+  "flavor": "",
+  "illustrator": "ヤマモトヒロユキ",
+  "art": "../../art/printed/G-CMB01_019_en.png",
+  "art_jp": "../../art/printed/G-CMB01_019_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 32,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:7221#0",
+      "_note": "Super mod row G-CMB01/019#0 (their card 7221), imported as is",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_hand": true
+    },
+    {
+      "from": "super:7221#1",
+      "_note": "Super mod row G-CMB01/019#1 (their card 7221), imported as is; remapped steps[0].selects[0].filter_value = 31919",
+      "set": {
+        "steps[0].selects[0].filter_value": 31919
+      },
+      "text": "{ACT}{{RC}}:[{CB:1} & Put this unit into your soul] If you have a vanguard with \"Alfred\" in its card name, search your deck for up to one grade 2 or less card not named \"Guidepost Sage, Elron\", call it to an open {RC}, and shuffle your deck.",
+      "text_jp": "{ACT}【{RC}】：[{CB:1}，このユニットをソウルに置く]あなたのカード名に「アルフレッド」を含むヴァンガードがいるなら、あなたの山札から「道標の賢者 エルロン」以外のグレード２以下のカードを１枚まで探し、ユニットのいない{RC}にコールし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Giant"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCMB01_019EN",
+    "base_score": 203
+  }
+}

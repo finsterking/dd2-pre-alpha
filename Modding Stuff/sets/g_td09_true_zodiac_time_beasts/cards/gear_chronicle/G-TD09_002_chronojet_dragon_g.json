@@ -1,0 +1,127 @@
+{
+  "code": "G-TD09/002",
+  "id": 23562,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Chronojet Dragon G",
+  "name_jp": "クロノジェット・ドラゴン・G",
+  "reading_jp": "クロノジェット・ドラゴン・G",
+  "flavor": "",
+  "illustrator": "DESIGN: 伊藤彰 ILLUST: たにめそ",
+  "art": "../../art/printed/G-TD09_002_en.png",
+  "art_jp": "../../art/printed/G-TD09_002_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 12,
+    "race2": 34,
+    "rarity": 7,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14592#0",
+      "_note": "Super mod row G-TD09/002#0 (their card 14592), imported as is; remapped steps[0].conditions[0].kind = 1011, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].effects[0].action = 918, steps[0].effects[0].amount = 513, steps[0].effects[0].while_value = 0, steps[0].effects[0].cond_kind = 0, steps[0].effects[1].action = 918, steps[0].effects[1].amount = 513, steps[0].effects[1].while_value = 0, steps[0].effects[1].cond_kind = 0",
+      "set": {
+        "steps[0].conditions[0].kind": 1011,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].amount": 513,
+        "steps[0].effects[0].while_value": 0,
+        "steps[0].effects[0].cond_kind": 0,
+        "steps[0].effects[1].action": 918,
+        "steps[0].effects[1].amount": 513,
+        "steps[0].effects[1].while_value": 0,
+        "steps[0].effects[1].cond_kind": 0
+      },
+      "text": "{CONT}{{VC}}:During your turn, for every two face up cards in your G zone, this unit gets {POWER}5000, and all of your <<Zodiac Time Beast>> rear-guards get {POWER}1000.",
+      "text_jp": "{CONT}【{VC}】：あなたのターン中、Ｇゾーンの表のカード２枚につき、このユニットの{POWER}5000し、あなたの〈十二支刻獣〉のリアガードすべての{POWER}1000。",
+      "_hand": true
+    },
+    {
+      "from": "super:14592#1",
+      "steps": {
+        "2": "D-PR/676#0:1"
+      },
+      "set": {
+        "steps": 3,
+        "steps[1].effects[0].action": 49,
+        "steps[1].effects[0].amount": 0,
+        "steps[1].effects[0].amount2": 0,
+        "steps[1].effects_count": 2,
+        "steps[1].effects[1].index": 1,
+        "steps[1].effects[1].action": 914,
+        "steps[2].effects[1].action": 12,
+        "steps[2].effects[1].target": 1,
+        "steps[2].effects[1].duration": 0,
+        "steps[2].effects[2].action": 65,
+        "steps[2].effects[2].target": "0x230000",
+        "steps[2].effects[2].amount": 2,
+        "triggers[0].join": 2,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 7,
+        "triggers[0].filter_value": 12,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[1].join": 2,
+        "triggers[1].event": 186,
+        "triggers[1].scope": 1,
+        "triggers[1].filters": 1,
+        "triggers[1].filter": 7,
+        "triggers[1].filter_value": 34
+      },
+      "_note": "Time Leap (tools/mod_pipeline/time_leap.py): Super row 14592#1 with their 904 -> bind (49), step 2 = D-PR/676 #0 step 1 (grade +1 from the deck, call, shuffle) + schedule row #2",
+      "_close": "exact (time_leap.py, test engine 914 / 905)",
+      "text": "Time Leap-{AUTO}{{VC}}:During your turn, when your <<Gear Dragon>> or <<Zodiac Time Beast>> G unit {i:30}, choose up to one card from your hand, call it to {RC}, choose up to one of your rear-guards, and time leap it. (Bind it, call a grade +1 card from your deck, and shuffle your deck. At the end of the turn, put the called unit on the bottom of your deck, and call the bound card)",
+      "text_jp": "時翔-{AUTO}【{VC}】：あなたのターン中、あなたの、〈ギアドラゴン〉か〈十二支刻獣〉のＧユニットが{i:30}した時、手札から１枚まで選び、{RC}にコールし、あなたのリアガードを１枚まで選び、タイムリープさせる。（バインドし、山札からグレード＋１をコールし、シャッフル。ターン終了時、コールされたユニットを山札の下に置き、バインドされたカードをコール）",
+      "_hand": true
+    },
+    {
+      "from": "super:31435#2",
+      "steps": {
+        "1": "D-PR/676#0:1"
+      },
+      "clear": [
+        "steps[1].effects[1]",
+        "steps[1].effects[2]"
+      ],
+      "set": {
+        "steps": 2,
+        "steps[0].effects[0].action": 41,
+        "steps[0].effects[0].target": "0x6b0000",
+        "steps[1].selects[0].zone": "0x90002",
+        "steps[1].selects[0].filter": 905,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[1].selects[0].grade_compare": 0,
+        "steps[1].effects_count": 1
+      },
+      "_note": "Time Leap end of turn (time_leap.py): the called unit to the deck bottom, the bound card called",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Dragon",
+      "Zodiac Time Beast"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD09_002EN",
+    "base_score": 139
+  }
+}

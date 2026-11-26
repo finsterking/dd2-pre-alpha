@@ -1,0 +1,71 @@
+== reloc sites (rva, expected dword)
+1c7d5c 0x4390 ok       1401c7d5a: lea esi, [rdi + 0x4390]
+1c7d7e 0x4390 ok       1401c7d7b: mov dword ptr [rdi + rdx*8 + 0x4390], eax
+1c7d86 0x439c ok       1401c7d83: mov dword ptr [rdi + rdx*8 + 0x439c], 0
+1c7d92 0x43a8 ok       1401c7d8f: mov dword ptr [rdi + rdx*8 + 0x43a8], esp
+1c82ff 0x439c ok       1401c82fe: mov esi, 0x439c
+1c8375 0x439c ok       1401c8374: mov ds, word ptr [rbx + rax*2 - 0x72b80000]
+1c9640 0x439c ok       1401c963d: mov edx, dword ptr [rdi + rdx*8 + 0x439c]
+1c9891 0x439c ok       1401c988e: mov eax, dword ptr [rdi + rax*8 + 0x439c]
+1c98cc 0x439c ok       1401c98c9: cmp dword ptr [rdi + rbp*8 + 0x439c], esi
+1c98ed 0x43a8 ok       1401c98ea: mov edx, dword ptr [rdi + rbp*8 + 0x43a8]
+1c9920 0x43a8 ok       1401c991d: mov eax, dword ptr [rdi + rbp*8 + 0x43a8]
+1c998a 0x43a8 ok       1401c9987: mov edx, dword ptr [rdi + rbp*8 + 0x43a8]
+1c99ae 0x43a8 ok       1401c99ab: mov ebx, dword ptr [rdi + rbp*8 + 0x43a8]
+1c99e2 0x43a8 ok       1401c99df: mov edx, dword ptr [rdi + rbp*8 + 0x43a8]
+1c9a06 0x43a8 ok       1401c9a03: mov ebx, dword ptr [rdi + rbp*8 + 0x43a8]
+1c9a3a 0x43a8 ok       1401c9a37: mov edx, dword ptr [rdi + rbp*8 + 0x43a8]
+1c9a5e 0x43a8 ok       1401c9a5b: mov edx, dword ptr [rdi + rbp*8 + 0x43a8]
+1c9a82 0x43a8 ok       1401c9a7f: mov edx, dword ptr [rdi + rbp*8 + 0x43a8]
+1c9aa6 0x43a8 ok       1401c9aa3: mov edx, dword ptr [rdi + rbp*8 + 0x43a8]
+1c9af7 0x43a8 ok       1401c9af4: mov edx, dword ptr [rdi + rbp*8 + 0x43a8]
+1c9b7f 0x439c ok       1401c9b7c: cmp dword ptr [rdi + rax*8 + 0x439c], esi
+1c9ba1 0x43a8 ok       1401c9b9e: mov eax, dword ptr [rdi + rax*8 + 0x43a8]
+1c9f86 0x439c ok       1401c9f83: cmp dword ptr [rsi + rax*8 + 0x439c], 0
+1ca19b 0x43a8 ok       1401ca198: mov eax, dword ptr [rsi + rax*8 + 0x43a8]
+1ca410 0x43a8 ok       1401ca40d: mov eax, dword ptr [rsi + rax*8 + 0x43a8]
+1ca623 0x43a8 ok       1401ca620: mov eax, dword ptr [rsi + rax*8 + 0x43a8]
+1ca9a8 0x43a8 ok       1401ca9a5: mov eax, dword ptr [rsi + rax*8 + 0x43a8]
+1caac8 0x43a8 ok       1401caac5: mov eax, dword ptr [rsi + rax*8 + 0x43a8]
+1cabe8 0x43a8 ok       1401cabe5: mov eax, dword ptr [rsi + rax*8 + 0x43a8]
+1cae0a 0x43a8 ok       1401cae07: mov edx, dword ptr [rsi + rax*8 + 0x43a8]
+1caf7a 0x43a8 ok       1401caf77: mov eax, dword ptr [rsi + rax*8 + 0x43a8]
+1cb2bd 0x439c ok       1401cb2ba: cmp edi, dword ptr [rsi + rax*8 + 0x439c]
+1cb5bf 0x439c ok       1401cb5bc: cmp dword ptr [rbx + rsi*8 + 0x439c], 0
+1cb604 0x43a8 ok       1401cb601: mov eax, dword ptr [rbx + rsi*8 + 0x43a8]
+1cb649 0x43a8 ok       1401cb646: mov eax, dword ptr [rbx + rsi*8 + 0x43a8]
+1cb6b2 0x43a8 ok       1401cb6af: mov eax, dword ptr [rbx + rsi*8 + 0x43a8]
+1cb6f7 0x43a8 ok       1401cb6f4: mov eax, dword ptr [rbx + rsi*8 + 0x43a8]
+1cb73c 0x43a8 ok       1401cb739: mov eax, dword ptr [rbx + rsi*8 + 0x43a8]
+1cb781 0x43a8 ok       1401cb77e: mov eax, dword ptr [rbx + rsi*8 + 0x43a8]
+1cb7d9 0x43a8 ok       1401cb7d6: mov eax, dword ptr [rbx + rsi*8 + 0x43a8]
+1cbb26 0x439c ok       1401cbb25: call ptr [rbx + rax*2 - 0x71f10000]
+1cbc04 0x43a8 ok       1401cbc03: jmp ptr [rax + 0x41000043]
+1cbcf1 0x43a8 ok       1401cbcf0: jmp ptr [rax + 0x45000043]
+1cbe72 0x43a8 ok       1401cbe71: jmp ptr [rax + 0x45000043]
+1cbf38 0x43a8 ok       1401cbf37: jmp ptr [rax + 0x45000043]
+1cbffe 0x43a8 ok       1401cbffd: jmp ptr [rax + 0x45000043]
+1cc0e5 0x43a8 ok       1401cc0e4: jmp ptr [rax - 0x74ffffbd]
+1cc179 0x43a8 ok       1401cc178: jmp ptr [rax + 0x45000043]
+1cc1db 0x43a8 ok       1401cc1da: jmp ptr [rax + 0x44000043]
+1cc225 0x43a8 ok       1401cc224: jmp ptr [rax - 0x74ffffbd]
+36df5b 0x4390 ok       14036df5a: mov ss, word ptr [rax + 0x48000043]
+36eeb5 0x4390 ok       14036eeb3: lea ecx, [rdi + 0x4390]
+== switches
+build 0x1c7ea7 0x1c7ea9 0x1c7ebd 0x1c80e0 cmp esi, 7
+count 0x1c8463 0x1c8465 0x1c8476 0x1c84e4 cmp edx, 7
+owned 0x1c8f74 0x1c8f76 0x1c8f83 0x1c9158 cmp edx, 7
+select 0x1c9967 0x1c9969 0x1c997d 0x1c9cf4 cmp ecx, 7
+grid 0x1ca2ef 0x1ca2f1 0x1ca305 0x1cb358 cmp eax, 7
+preview 0x1cb5d2 0x1cb5d4 0x1cb5e7 0x1cb868 cmp eax, 7
+detail 0x1cbb3f 0x1cbb41 0x1cbb4e 0x1cc424 cmp eax, 7
+frame 0x1cd3f7 0x1cd3f9 0x1cd40c 0x1cd524 cmp eax, 7
+== pitch
+['0x1ccb00', '0x1ccb79', '0x1ccbe8', '0x1ccd16', '0x1cce27', '0x1ccf38', '0x1cd0bf']
+0x1ccb00 movsx eax, word ptr [r12 + 0xc]
+0x1ccb79 movsx eax, word ptr [r12 + 0xc]
+0x1ccbe8 movsx eax, word ptr [r12 + 0xc]
+0x1ccd16 movsx eax, word ptr [r12 + 0xc]
+0x1cce27 movsx eax, word ptr [r12 + 0xc]
+0x1ccf38 movsx eax, word ptr [r12 + 0xc]
+0x1cd0bf movsx eax, word ptr [r12 + 0xc]

@@ -1,0 +1,136 @@
+{
+  "code": "D-PR/1451",
+  "id": 13700,
+  "base": "DZ-BT08/019",
+  "name": "Pure Spear Dragon, Zelguogen",
+  "name_jp": "清槍竜 ゼルグオーゲン",
+  "reading_jp": "セイソウリュウ ゼルグオーゲン",
+  "flavor": "",
+  "flavor_jp": "戦場に数多の武勇を刻み、英傑は猛く凱歌を揚げる。",
+  "illustrator": "ロブジャ",
+  "art": "art/D-PR_1451_jp.png",
+  "art_jp": "art/D-PR_1451_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Dragon Empire",
+    "grade": 3,
+    "power": 13000,
+    "shield": 0,
+    "rarity": 17,
+    "race": 40,
+    "race2": 0,
+    "skill": 3,
+    "persona": 1,
+    "attack": "Thrust_Water"
+  },
+  "copies": 4,
+  "_worker": "C_de_ds_bg",
+  "_printings": [
+    "D-PR/1452"
+  ],
+  "abilities": [
+    {
+      "from": "DZ-BT08/013#0",
+      "entries": {
+        "steps[0].effects[1]": "D-PR/676#1:steps[0].effects[0]"
+      },
+      "set": {
+        "steps[0].selects[0].zone": "0x60009",
+        "steps[0].selects[0].filter": 10,
+        "steps[0].selects[0].filter_value": 1,
+        "steps[0].selects[0].grade": 2,
+        "steps[0].selects[0].grade_compare": 2,
+        "steps[0].effects[1].cond_zone": "0x1f0000",
+        "steps[0].effects[1].cond_filters": 2,
+        "steps[0].effects[1].cond_filter": "0x20002",
+        "steps[0].effects[1].cond_filter_value": 183,
+        "steps[0].effects[1].cond_filter2": 2,
+        "steps[0].effects[1].cond_filter2_value": 257,
+        "steps[0].effects[1].cond_kind": 5,
+        "steps[0].effects[1].target": "0x1f0000"
+      },
+      "_note": "Magnolia Patriarch DZ-BT08/013#0 (event 1 placed on VC; choose up to one card from your drop, call it) with the select = grade 2 or less (zone 0x60009 grade 2 compare 2) unit card (filter 10 = 1: only units can be called). Effect 2: D-PR/676#1's 'until end of turn, reduce the next {i:8} cost you pay for that card's abilities by 1' (action 157 amount 1, duration 1) on the called card (0x1b0000) only if it has \"Nymph\" (183) OR \"Hermit\" (new part 257 仙人) in its card name (cond_zone 0x1b0000 kind 5 = the chosen card after the call, as DZ-BT01/018#1 / DZ-BT10/013). Action 157 covers all of that unit's abilities, the text only [AUTO] ones: every Nymph/Hermit unit in the game (Kasin, Kada, Rekai, Ryodo, Jami, Rakuhinn, Joai) has [CB] costs only on AUTO abilities, so the result is the same. 2026-11-12 tester fix (Rekai's [CB] was not reduced): the reduction and its condition now use 0x1f0000 = the card just called (real D-SS09/001#0 cond_zone 0x1f0000 kind 5, DZ-BT01/004#1 / D-PR/676#0 effects on 0x1f0000 after a call); 0x1b0000 still held the card's drop record, so action 157 landed on the old drop card, not the unit on RC.",
+      "text": "{AUTO}:When this unit is placed on {VC}, choose up to one grade 2 or less card from your drop, and call it to {RC}. If you called a unit with \"Nymph\" or \"Hermit\" in its card name, until end of turn, reduce the next {i:8} cost you pay for that unit's {AUTO} ability by (1).",
+      "text_jp": "{AUTO}：このユニットが{VC}に登場した時、あなたのドロップからグレード２以下を１枚まで選び、{RC}にコールする。「仙女」か「仙人」を含む、ユニットをコールしたなら、そのターン中、次にそのユニットの【自】能力のコストで払う{i:8}は(1)減る。"
+    },
+    {
+      "from": "D-LBT01/018#0",
+      "entries": {
+        "steps[0].selects[0]": "D-SS11/007#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "D-BT11/049#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "D-SS11/007#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "circle": 1,
+        "triggers[0].filter_value": 8542,
+        "steps[0].selects[0].number": "0x10002",
+        "steps[0].selects[0].filters": 3,
+        "steps[0].selects[0].filter": "0x20002",
+        "steps[0].selects[0].filter_value": 183,
+        "steps[0].selects[0].filter2": 2,
+        "steps[0].selects[0].filter2_value": 257,
+        "steps[0].selects[0].filter3": 10,
+        "steps[0].selects[0].filter3_value": 1
+      },
+      "_note": "Elivira D-LBT01/018#0 frame ('when you play \"X\"': event 72 + trigger filter 1 = 8542 Wondrous Melodies), circle VC. Zedhlans D-SS11/007#0 'search your deck or drop' (select zone 0x380001, chooser 256) as a call (number 0x10002) of a card with \"Nymph\" (183) OR \"Hermit\" (257) (or-flag 0x20002) AND unit card (10 = 1); call (action 4), then shuffle only if you searched the deck (cond_kind 76, Zedhlans).",
+      "text": "{AUTO}{{VC}}:When you play \"Wondrous Melodies\", search your deck or drop for up to one unit card with \"Nymph\" or \"Hermit\" in its card name, call it to {RC}, and if you searched the deck, shuffle the deck.",
+      "text_jp": "{AUTO}【{VC}】：あなたが「妙なる調べは悠々と」をプレイした時、あなたの、山札かドロップから「仙女」か「仙人」を含む、ユニットカードを１枚まで探し、{RC}にコールし、山札から探したなら、山札をシャッフルする。"
+    },
+    {
+      "from": "DZ-BT03/011#1",
+      "entries": {
+        "steps[0].costs[0]": "DZ-BT04/114#0:steps[0].costs[0]",
+        "steps[0].costs[1]": "DZ-BT04/114#0:steps[0].costs[1]",
+        "steps[0].costs[2]": "DZ-BT04/114#0:steps[0].costs[2]",
+        "steps[0].effects[1]": "D-BT05/029#1:steps[0].effects[0]",
+        "steps[0].effects[2]": "D-SS11/007#1:steps[0].effects[0]",
+        "steps[1].conditions[0]": "DZ-BT03/011#0:steps[1].conditions[0]"
+      },
+      "clear": [
+        "steps[1].conditions[1]",
+        "steps[1].costs[0]"
+      ],
+      "set": {
+        "steps[0].costs[2].cost": "0x2000b",
+        "steps[0].costs[2].zone": "0x60001",
+        "steps[0].costs[2].filters": 1,
+        "steps[0].costs[2].filter": 1,
+        "steps[0].costs[2].filter_value": 8542,
+        "steps[0].effects[2].amount": -2
+      },
+      "_note": "Daiyusha DZ-BT03/011#1 frame (AUTO VC 1/Turn, event 11 'at the end of the battle this unit attacked'). Step 0: alternative cost marker layout (Lutikca DZ-BT04/114: 0x10012, option 0 [CB1] cond_kind 18 count 0, option 1 cond_kind 18 count 1) with option 1 = 'put two \"Wondrous Melodies\" (filter 1 = 8542) from drop on the bottom of the deck' (cost type 0xb as D-BT07/008, amount 2, zone 0x60001); choice labels 1500/1501. {STAND} this unit, POWER+5000 and drive -2 (action 23 amount -2) until end of turn. Step 1: if your opponent's vanguard is grade 3 or greater (zone 0x20011), drive +1 until end of turn (Daiyusha's own step 1 effect).",
+      "text": "{AUTO}{{VC}}{1/TURN}:At the end of the battle this unit attacked, {COST}[{CB:1} or put two \"Wondrous Melodies\" from drop on the bottom of the deck], {STAND} this unit, it gets {POWER}5000/drive 2 until end of turn, and if your opponent's vanguard is grade 3 or greater, it also gets drive 1.",
+      "text_jp": "{AUTO}【{VC}】{1/TURN}：このユニットがアタックしたバトル終了時、{COST}[{CB:1}かドロップから「妙なる調べは悠々と」を２枚山札の下に置く]ことで、このユニットを{STAND}させ、そのターン中、{POWER}5000/ドライブ２し、相手のヴァンガードがグレード３以上なら、さらにドライブ１。"
+    }
+  ],
+  "name_parts": {
+    "257": {
+      "en": "Hermit",
+      "jp": "仙人"
+    }
+  },
+  "choices": [
+    {
+      "ability": 2,
+      "step": 0,
+      "label_ids": [
+        1500,
+        1501
+      ],
+      "options": [
+        {
+          "en": "{CB:1}",
+          "jp": "{CB:1}"
+        },
+        {
+          "en": "Put two \"Wondrous Melodies\" from drop\non the bottom of the deck.",
+          "jp": "ドロップから「妙なる調べは悠々と」を\n２枚山札の下に置く。"
+        }
+      ]
+    }
+  ],
+  "_status": "exact"
+}

@@ -1,0 +1,67 @@
+{
+  "code": "BT17/067",
+  "id": 12767,
+  "base": "BT01/049",
+  "ability_table": "BT09",
+  "name": "Perdition Battler, Maleikoh",
+  "name_jp": "煉獄闘士 マレイコウ",
+  "reading_jp": "煉獄闘士 マレイコウ",
+  "flavor": "",
+  "illustrator": "石田バル",
+  "art": "../../art/printed/BT17_067_en.png",
+  "art_jp": "../../art/printed/BT17_067_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 50,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-LBT01/053#0",
+      "entries": {
+        "steps[0].selects[0]": "BT02/048#0:steps[1].selects[0]",
+        "steps[0].effects[0]": "BT02/048#0:steps[1].effects[0]",
+        "steps[0].costs[0]": "PR/0005#0:steps[0].costs[0]",
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "triggers[0].join": 1,
+        "triggers[0].event": "0x110001b",
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x10002",
+        "steps[0].conditions[0].filter_value": 414
+      },
+      "clear": [],
+      "_note": "D-LBT01/053#0's RC frame on event 27 + marker 0x110 (your opponent's rear-guard in this unit's column put into the drop zone, main phase) [SB1] (may pay), a Perdition vanguard: a damage card face up",
+      "text": "{AUTO}{{RC}}:[{SB:1}] During your main phase, when your opponent's rear-guard in the same column as this unit is put into the drop zone, if you have a vanguard with \"Perdition\" in its card name, you may pay the cost. If you do, choose a card from your damage zone, and turn it face up.",
+      "text_jp": "{AUTO}【{RC}】：[{SB:1}]あなたのメインフェイズ中、このユニットと同じ縦列にいる相手のリアガードがドロップゾーンに置かれた時、あなたのカード名に「煉獄」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、あなたのダメージゾーンから１枚選び、表にする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dragonman"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT17_067EN",
+    "base_score": 203
+  }
+}

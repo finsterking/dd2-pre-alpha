@@ -1,0 +1,52 @@
+; sub_14014f070  0x14014f070-0x14014f164  (244 bytes)
+  14014f070  mov qword ptr [rsp + 8], rbx
+  14014f075  mov qword ptr [rsp + 0x10], rsi
+  14014f07a  mov qword ptr [rsp + 0x18], rdi
+  14014f07f  push r14
+  14014f081  sub rsp, 0x20
+  14014f085  mov r14, rcx
+  14014f088  lea rax, [rip + 0x607771]                            ; 0x140756800 vtable fight::FightInfo
+  14014f08f  mov qword ptr [rcx], rax
+  14014f092  call 0x14014fa40                                     ; sub_14014fa40
+  14014f097  mov rcx, r14
+  14014f09a  call 0x14014f910                                     ; sub_14014f910
+  14014f09f  lea rcx, [r14 + 0x60]
+  14014f0a3  call 0x14014d900                                     ; sub_14014d900
+  14014f0a8  lea rcx, [r14 + 0xd80]
+  14014f0af  call 0x14014c350                                     ; sub_14014c350
+  14014f0b4  mov dword ptr [r14 + 0xd78], 1
+  14014f0bf  lea rcx, [r14 + 0x25c0]
+  14014f0c6  call 0x14014e7d0                                     ; sub_14014e7d0
+  14014f0cb  mov rcx, r14
+  14014f0ce  call 0x14014f980                                     ; sub_14014f980
+  14014f0d3  mov byte ptr [r14 + 8], 0
+  14014f0d8  lea rcx, [r14 + 0x2668]
+  14014f0df  call 0x14014ecd0                                     ; sub_14014ecd0
+  14014f0e4  lea rcx, [r14 + 0x2640]
+  14014f0eb  call 0x140035590                                     ; sub_140035590
+  14014f0f0  nop
+  14014f0f1  lea rcx, [r14 + 0x25f0]
+  14014f0f8  lea r9, [rip - 0x36f]                                ; 0x14014ed90 sub_14014ed90
+  14014f0ff  mov edx, 0x28
+  14014f104  mov r8d, 2
+  14014f10a  call 0x1405fc76c                                     ; sub_1405fc76c
+  14014f10f  nop
+  14014f110  lea rcx, [r14 + 0x25c0]
+  14014f117  call 0x140035590                                     ; sub_140035590
+  14014f11c  lea rcx, [r14 + 0xd80]
+  14014f123  call 0x14014eda0                                     ; sub_14014eda0
+  14014f128  lea rcx, [r14 + 0x60]
+  14014f12c  call 0x14014ef50                                     ; sub_14014ef50
+  14014f131  nop
+  14014f132  lea rcx, [r14 + 0x10]
+  14014f136  lea r9, [rip - 0x3ad]                                ; 0x14014ed90 sub_14014ed90
+  14014f13d  mov edx, 0x28
+  14014f142  mov r8d, 2
+  14014f148  call 0x1405fc76c                                     ; sub_1405fc76c
+  14014f14d  nop
+  14014f14e  mov rbx, qword ptr [rsp + 0x30]
+  14014f153  mov rsi, qword ptr [rsp + 0x38]
+  14014f158  mov rdi, qword ptr [rsp + 0x40]
+  14014f15d  add rsp, 0x20
+  14014f161  pop r14
+  14014f163  ret

@@ -1,0 +1,75 @@
+{
+  "code": "BT13/053",
+  "id": 14883,
+  "base": "BT01/069",
+  "ability_table": "BT09",
+  "name": "Tempest Stealth Rogue, Fuuki",
+  "name_jp": "嵐の忍鬼 フウキ",
+  "reading_jp": "嵐の忍鬼 フウキ",
+  "flavor": "",
+  "illustrator": "田口美穂",
+  "art": "../../art/printed/BT13_053_en.png",
+  "art_jp": "../../art/printed/BT13_053_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 42,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/048#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].costs[1]": "BT02/048#0:steps[0].costs[0]",
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[1].selects[0]": "BT05/019#0:steps[0].selects[0]",
+        "steps[1].effects[0]": "BT05/019#0:steps[0].effects[0]",
+        "steps[1].effects[1]": "BT09/022#0:steps[2].effects[0]"
+      },
+      "clear": [
+        "steps[1].conditions[0]"
+      ],
+      "set": {
+        "steps[0].conditions[0].filter_value": 9,
+        "steps[0].conditions[1].zone": "0x4000e",
+        "steps[1].effects[1].amount": 1
+      },
+      "_note": "BT02/048#0 (ACT RC) with [CB1 & soul]; Nubatama vanguard, opponent's hand >= 3 in step 0 ('if ..., you may pay the cost': a false step-0 condition stops the ACT before paying): a random card of their hand bound face down (BT05/019#0), hidden row #1 returns it at the end of the turn",
+      "text": "{ACT}{{RC}}:[{CB:1} & Put this unit into your soul] If you have a <<Nubatama>> vanguard, and the number of cards in your opponent's hand is three or more, you may pay the cost. If you do, choose a card at random from your opponent's hand, bind it face down, and at the end of that turn, your opponent puts that card bound by this effect into his or her hand.",
+      "text_jp": "{ACT}【{RC}】：[{CB:1}，このユニットをソウルに置く]あなたの《ぬばたま》のヴァンガードがいて、相手の手札が３枚以上なら、コストを払ってよい。払ったら、相手の手札からランダムに１枚選び、裏でバインドし、そのターンの終了時、相手はこの効果でバインドしたカードを手札に加える。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT08/001#2",
+      "_note": "hidden row #1: the bound card back to the opponent's hand",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT13_053EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "code": "PR/0104EN",
+  "id": 32083,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Goddess of Law, Justitia",
+  "name_jp": "掟の女神 ユースティティア",
+  "reading_jp": "掟の女神 ユースティティア",
+  "flavor": "",
+  "illustrator": "三好載克",
+  "art": "../../art/printed/PR_0104EN_en.png",
+  "art_jp": "../../art/printed/PR_0104EN_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 9,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/057#0",
+      "entries": {
+        "steps[0].selects[0]": "BT04/013#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/092#0:steps[0].effects[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": 1,
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].selects[0].zone": "0x30001",
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 16,
+        "steps[0].selects[0].filter_value": 7,
+        "steps[0].selects[0].number": "0x30001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].amount": 5000,
+        "steps[0].effects[0].duration": 1,
+        "steps[0].costs[0].cost": "0x60002"
+      },
+      "_note": "promo (EN): BT02/057#0's ACT frame (LB4, once per turn): up to three of your clan's rear-guards +5000 EOT",
+      "text": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{SB:6}] Choose up to three of your <<Genesis>> rear-guards, and those units get {POWER}5000 until end of turn. This ability cannot be used for the rest of that turn.",
+      "text_jp": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{SB:6}] Choose up to three of your <<Genesis>> rear-guards, and those units get {POWER}5000 until end of turn. This ability cannot be used for the rest of that turn.",
+      "_hand": true
+    },
+    {
+      "from": "BT02/057#0",
+      "entries": {
+        "steps[0].selects[0]": "DZ-BT06/FFR18#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "DZ-BT06/FFR18#1:steps[0].effects[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].selects[0].zone": "0x10064",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 247,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0
+      },
+      "_note": "promo (EN): BT02/057#0's ACT frame (VC, [CB1]) with DZ-BT06/FFR18#1's select on your locked cards (zone 0x10064) and its unlock act (247)",
+      "text": "{ACT}{{VC}}:[{CB:1}] Choose one of your locked cards, and unlock it.",
+      "text_jp": "{ACT}{{VC}}:[{CB:1}] Choose one of your locked cards, and unlock it.",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0104a",
+    "base_score": 139
+  }
+}

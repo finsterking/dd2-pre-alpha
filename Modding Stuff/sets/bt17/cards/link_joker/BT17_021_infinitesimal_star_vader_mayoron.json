@@ -1,0 +1,74 @@
+{
+  "code": "BT17/021",
+  "id": 12721,
+  "base": "BT09/034",
+  "ability_table": "BT09",
+  "name": "Infinitesimal Star-vader, Mayoron",
+  "name_jp": "極微の星輝兵 マヨロン",
+  "reading_jp": "極微の星輝兵 マヨロン",
+  "flavor": "",
+  "illustrator": "山﨑奈苗",
+  "art": "../../art/printed/BT17_021_en.png",
+  "art_jp": "../../art/printed/BT17_021_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 28,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/057#0",
+      "entries": {
+        "steps[0].selects[0]": "D-SS04/001#1:steps[1].selects[0]",
+        "steps[0].effects[0]": "BT09/092#0:steps[0].effects[0]",
+        "steps[0].costs[0]": "BT02/080#0:steps[0].costs[0]",
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 1,
+        "steps[0].selects[0].filter_value": 12709,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].amount": 10000,
+        "steps[0].effects[0].duration": 1,
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].conditions[0].kind": 1093,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "clear": [],
+      "_note": "BT02/057#0's ACT on RC [REST this unit (BT02/080#0)], 1013: your vanguard named Star-vader, Blaster Joker +10000 EOT",
+      "text": "{ACT}{{RC}}:[{REST} this unit] If your vanguard is Legion, choose a card named \"Star-vader, Blaster Joker\" on your {VC}, and it gets {POWER}10000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】：[このユニットを{REST}する]あなたのヴァンガードが双闘しているなら、あなたの{VC}にいる「星輝兵 ブラスター・ジョーカー」を１枚選び、そのターン中、{POWER}10000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyberoid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "BT17_021EN",
+    "base_score": 139
+  }
+}

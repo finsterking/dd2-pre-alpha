@@ -1,0 +1,69 @@
+{
+  "code": "PR/0103EN",
+  "id": 32082,
+  "base": "BT07/097",
+  "ability_table": "BT09",
+  "name": "Mist Rain Knight, Bernardo",
+  "name_jp": "霧雨の騎士 ベルナルド",
+  "reading_jp": "霧雨の騎士 ベルナルド",
+  "flavor": "",
+  "illustrator": "touge666",
+  "art": "../../art/printed/PR_0103EN_en.png",
+  "art_jp": "../../art/printed/PR_0103EN_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 42,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+        "steps[0].selects[0]": "DZ-BT06/FFR18#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "DZ-BT06/FFR18#1:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "triggers[0].event": 2,
+        "steps[0].conditions[0].filter_value": 6,
+        "steps[0].selects[0].zone": "0x10064",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 247,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0
+      },
+      "_note": "promo (EN): BT04/013#0's frame on event 2 (placed on RC), a vanguard of the clan (BT04/010#0's condition), the unlock select / act of DZ-BT06/FFR18#1",
+      "text": "{AUTO}:When this unit is placed on {RC}, if you have a <<Gold Paladin>> vanguard, choose one of your locked cards, and unlock it.",
+      "text_jp": "{AUTO}:When this unit is placed on {RC}, if you have a <<Gold Paladin>> vanguard, choose one of your locked cards, and unlock it.",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0103a",
+    "base_score": 207
+  }
+}

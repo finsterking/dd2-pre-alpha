@@ -1,0 +1,66 @@
+{
+  "code": "BT14/023",
+  "id": 17323,
+  "base": "BT01/003",
+  "ability_table": "BT09",
+  "name": "Sanctuary of Light, Planet Lancer",
+  "name_jp": "光の聖域 プラネットランサー",
+  "reading_jp": "光の聖域 プラネットランサー",
+  "flavor": "",
+  "illustrator": "パトリシア",
+  "art": "../../art/printed/BT14_023_en.png",
+  "art_jp": "../../art/printed/BT14_023_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/026#0",
+      "set": {
+        "triggers[0].filter_value": 17346,
+        "steps[1].selects[0].filter_value": 17309,
+        "steps[1].selects[0].filter2_value": 17321
+      },
+      "_note": "BT06/026#0 (a named card rides this: look at seven, one of two named cards to the hand) with Little Storm, Planetal Dragon or Determinator",
+      "text": "{AUTO}:When a card named \"Sanctuary of Light, Little Storm\" rides this unit, look at up to seven cards from the top of your deck, search for up to one card named \"Sanctuary of Light, Planetal Dragon\" or \"Sanctuary of Light, Determinator\" from among them, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}：「光の聖域 リトルストーム」がこのユニットにライドした時、あなたの山札の上から７枚まで見て、「光の聖域 プラネタル・ドラゴン」か「光の聖域 デタミネイター」を１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/023#1",
+      "set": {
+        "triggers[0].filter_value": 17346,
+        "triggers[0].filter2_value": 2
+      },
+      "_note": "BT09/023#1 (a <<clan>> not named X rides this: may call this card) with Royal Paladin, Little Storm",
+      "text": "{AUTO}:When a <<Royal Paladin>> not named \"Sanctuary of Light, Little Storm\" rides this unit, you may call this card to {RC}.",
+      "text_jp": "{AUTO}：「光の聖域 リトルストーム」以外の《ロイヤルパラディン》がこのユニットにライドした時、このカードを{RC}にコールしてよい。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT14_023EN",
+    "base_score": 203
+  }
+}

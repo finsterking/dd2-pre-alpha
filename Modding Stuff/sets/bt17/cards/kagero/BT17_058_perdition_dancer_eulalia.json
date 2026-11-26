@@ -1,0 +1,58 @@
+{
+  "code": "BT17/058",
+  "id": 12758,
+  "base": "BT01/005",
+  "ability_table": "BT09",
+  "name": "Perdition Dancer, Eulalia",
+  "name_jp": "煉獄の踊り子 エウラリア",
+  "reading_jp": "煉獄の踊り子 エウラリア",
+  "flavor": "",
+  "illustrator": "あおじ",
+  "art": "../../art/printed/BT17_058_en.png",
+  "art_jp": "../../art/printed/BT17_058_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB02/008#0",
+      "entries": {
+        "steps[0].costs[1]": "PR/0005#0:steps[0].costs[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps[0].costs[1].cost": "0x10002",
+        "steps[0].effects[0].amount": 5000
+      },
+      "_note": "EB02/008#0 ([CB1] attacks, +3000 EOB) with SB1 added, +5000",
+      "text": "{AUTO}{{VC}/{RC}}:[{CB:1} & {SB:1}] When this unit attacks, you may pay the cost. If you do so, this unit gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[{CB:1}，{SB:1}]このユニットがアタックした時、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT17_058EN",
+    "base_score": 203
+  }
+}

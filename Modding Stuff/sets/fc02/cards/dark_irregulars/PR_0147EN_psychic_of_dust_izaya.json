@@ -1,0 +1,65 @@
+{
+  "code": "PR/0147EN",
+  "id": 32088,
+  "base": "BT07/018",
+  "ability_table": "BT09",
+  "name": "Psychic of Dust, Izaya",
+  "name_jp": "砂塵の異能者 イザヤ",
+  "reading_jp": "砂塵の異能者 イザヤ",
+  "flavor": "",
+  "illustrator": "伊藤未生",
+  "art": "../../art/printed/PR_0147EN_en.png",
+  "art_jp": "../../art/printed/PR_0147EN_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-LBT01/053#0",
+      "set": {
+        "triggers[0].event": 281,
+        "steps[0].effects[0].amount": 3000,
+        "steps[0].conditions[0].kind": 1093,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "circle": 2
+      },
+      "_note": "D-LBT01/053#0 (RC: on an event, +N EOT) on event 281 (a card is put into your soul during your main phase), +3000, condition 1013",
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "text": "{AUTO}{{RC}}:During your main phase, when a card is put into your soul, if your vanguard is Legion, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}{{RC}}:During your main phase, when a card is put into your soul, if your vanguard is [Legion], this unit gets {POWER}3000 until end of turn.",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0147",
+    "base_score": 207
+  }
+}

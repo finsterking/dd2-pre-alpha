@@ -1,0 +1,79 @@
+{
+  "code": "G-FC03/046",
+  "id": 22587,
+  "base": "EB03/004",
+  "ability_table": "BT09",
+  "name": "Dream Mutant Deity, Scarabgas",
+  "name_jp": "夢想怪神 スカラベガス",
+  "reading_jp": "夢想怪神 スカラベガス",
+  "flavor": "",
+  "illustrator": "前河悠一",
+  "art": "../../art/printed/G-FC03_046_en.png",
+  "art_jp": "../../art/printed/G-FC03_046_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 23,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 3,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31140#0",
+      "_note": "Super mod row G-FC03/046#0 (their card 31140), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "{i:60}(Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "{i:60}（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンの表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:31140#1",
+      "_note": "Super mod row G-FC03/046#1 (their card 31140), imported as is; remapped steps[0].conditions[0].filter = 912, steps[0].conditions[0].filter_value = 1",
+      "set": {
+        "steps[0].conditions[0].filter": 912,
+        "steps[0].conditions[0].filter_value": 1
+      },
+      "text": "{AUTO}:When this unit is placed on {GC}, if the number of your opponent's units in {REST} is two or more, this unit gets {SHIELD}5000 until end of that battle.",
+      "text_jp": "{AUTO}：このユニットが{GC}に登場した時、相手の{REST}しているユニットが２枚以上なら、そのバトル中、このユニットの{SHIELD}5000。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Insect"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "RR",
+    "img": "gfc03_046",
+    "base_score": 183
+  }
+}

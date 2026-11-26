@@ -1,0 +1,108 @@
+{
+  "code": "G-TCB01/070",
+  "id": 22280,
+  "base": "EB03/003",
+  "ability_table": "BT09",
+  "name": "Moodmaker Nyanrook",
+  "name_jp": "ムードメイカー にゃんるーく",
+  "reading_jp": "ムードメイカー にゃんるーく",
+  "flavor": "",
+  "illustrator": "叶之明",
+  "art": "../../art/printed/G-TCB01_070_en.png",
+  "art_jp": "../../art/printed/G-TCB01_070_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26128#0",
+      "_note": "Super mod row G-TCB01/070#0 (their card 26128), imported as is; remapped steps[0].effects[0].action = 88, steps[0].effects[0].amount = __STATE2__",
+      "set": {
+        "steps[0].effects[0].action": 88,
+        "steps[0].effects[0].amount": 2
+      },
+      "text": "{AUTO}:Charge (When this unit is placed on {RC} due to an effect, you may have it become charging for that turn. If you do, put it on the bottom of your deck at the end of its battle)",
+      "text_jp": "{AUTO}：突撃（効果で{RC}に登場したターン中、突撃状態にしてよい。そうしたら、参加したバトル終了時に山札の下に置く）",
+      "_hand": true
+    },
+    {
+      "from": "super:26128#1",
+      "_note": "Super row 26128#1 with its grant of hidden row #2",
+      "_close": "exact",
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 8,
+        "steps[0].conditions[0].filter_value": 202,
+        "steps[0].conditions[0].subject_value": 0
+      },
+      "text": "{CONT}{{RC}}{GB:1}:If this unit is charging, this unit gets {POWER}4000, and \"{AUTO}:When this unit is put into your deck from {RC}, choose up to one of your other rear-guards, and it gets {POWER}4000 until end of turn.\".",
+      "text_jp": "{CONT}【{RC}】{GB:1}：このユニットが突撃状態なら、このユニットの{POWER}4000し、『{AUTO}：このユニットが{RC}から山札に置かれた時、他のあなたのリアガードを１枚まで選び、そのターン中、{POWER}4000。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "D-LBT03/001#1",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "keyword": 202,
+        "triggers[0].join": 3,
+        "triggers[0].event": 299,
+        "triggers[1].join": 2,
+        "triggers[1].event": 21,
+        "triggers[2].join": 2,
+        "triggers[2].event": 417
+      },
+      "_note": "charging (state 2) marker row: keyword 202, end of its battle -> deck bottom (D-LBT03/001#1)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:26128#2",
+      "set": {
+        "triggers[0].event": 445,
+        "triggers[0].scope": 0,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 907,
+        "triggers[0].filter_value": "0x100",
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0
+      },
+      "_note": "Super row 26128#2 (sub-event 22) on event 445 + filter 907 0x100 (now in the deck)",
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "gtcb01_070",
+    "base_score": 203
+  }
+}

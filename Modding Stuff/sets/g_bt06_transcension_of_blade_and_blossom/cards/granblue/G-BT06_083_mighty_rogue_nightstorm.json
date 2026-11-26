@@ -1,0 +1,82 @@
+{
+  "code": "G-BT06/083",
+  "id": 22403,
+  "base": "BT06/013",
+  "ability_table": "BT09",
+  "name": "Mighty Rogue, Nightstorm",
+  "name_jp": "一鬼当千 ナイトストーム",
+  "reading_jp": "一鬼当千 ナイトストーム",
+  "flavor": "",
+  "illustrator": "えびら",
+  "art": "../../art/printed/G-BT06_083_en.png",
+  "art_jp": "../../art/printed/G-BT06_083_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 20,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 4,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26381#0",
+      "_note": "Super mod row G-BT06/083#0 (their card 26381), imported as is",
+      "text": "{AUTO}:Hollow (When this unit is placed on {RC}, you may have it become hollowed. If you do, retire it at the end of turn)",
+      "text_jp": "{AUTO}：亡霊（{RC}に登場時、亡霊状態にしてよい。そうしたら、ターン終了時に退却）",
+      "_hand": true
+    },
+    {
+      "from": "super:26381#1",
+      "set": {
+        "steps[1].selects[0].filter_value": 22403,
+        "steps[0].effects_count": 0,
+        "steps[1].selects[0].place": 37
+      },
+      "_note": "Super row 26381#1 without their 905 marker: hollowed (cond 321), CB1, drop card not named Nightstorm (filter 3 own id) -> call to place 37 (gc1.c E19, test engine: an RC this unit is not on)",
+      "_close": "exact (E19: place 37)",
+      "text": "{AUTO}{{RC}}{GB:1}:{CB:1} At the end of the battle that this unit attacked a vanguard, if this unit is hollowed, you may pay the cost. If you do, choose up to one card not named \"Mighty Rogue, Nightstorm\" from your drop zone, and call it to a {RC} this unit is not on.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[{CB:1}]このユニットがヴァンガードにアタックしたバトルの終了時、このユニットが亡霊状態なら、コストを払ってよい。払ったら、ドロップゾーンから「一鬼当千 ナイトストーム」以外のカードを１枚まで選び、このユニットのいない{RC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:26381#2",
+      "_note": "Super mod row G-BT06/083#2 (their card 26381), imported as is; remapped steps[1].selects[0].filter = 8, steps[1].selects[0].filter_value = 30",
+      "set": {
+        "steps[1].selects[0].filter": 8,
+        "steps[1].selects[0].filter_value": 30
+      },
+      "text": "{AUTO}:[{CB:1} & {SB:1}] When this unit is placed on {VC}, you may pay the cost. If you do, look at five cards from the top of your deck, search for up to one card with the hollow ability from among them, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}：[{CB:1}，{SB:1}]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、山札の上から５枚見て、亡霊能力を持つカードを１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "super:26381#3",
+      "_note": "Super mod hidden row G-BT06/083#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Vampire"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT06_083EN",
+    "base_score": 203
+  }
+}

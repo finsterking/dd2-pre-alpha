@@ -1,0 +1,68 @@
+{
+  "code": "BT17/028",
+  "id": 12728,
+  "base": "BT01/014",
+  "ability_table": "BT09",
+  "name": "Perdition Dragon Knight, Ilham",
+  "name_jp": "煉獄竜騎士 イルハーム",
+  "reading_jp": "煉獄竜騎士 イルハーム",
+  "flavor": "",
+  "illustrator": "touge369",
+  "art": "../../art/printed/BT17_028_en.png",
+  "art_jp": "../../art/printed/BT17_028_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT01/033#1",
+      "entries": {
+        "steps[0].selects[0]": "BT01/002#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT01/033#1:steps[0].effects[0]"
+      },
+      "set": {
+        "triggers[0].scope": 0,
+        "steps[0].selects[0].zone": "0x30012",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 0,
+        "triggers[0].join": 1,
+        "triggers[0].event": 908,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "circle_count": 1,
+        "circle": 2
+      },
+      "clear": [],
+      "_note": "BT01/033#1's frame on RC, event 908 (as BT16/041): one of your opponent's rear-guards in this unit's column retired",
+      "text": "{AUTO}{{RC}}:When your vanguard Legion, choose one of your opponent's rear-guards in the same column as this unit, and retire it.",
+      "text_jp": "{AUTO}{{RC}}:When your vanguard [Legion], choose one of your opponent's rear-guards in the same column as this unit, and retire it.",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT17_028EN",
+    "base_score": 203
+  }
+}

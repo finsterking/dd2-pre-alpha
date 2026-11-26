@@ -1,0 +1,80 @@
+{
+  "code": "G-CB01/029",
+  "id": 31709,
+  "base": "EB02/006",
+  "ability_table": "BT09",
+  "name": "Victory Appeal, Filie",
+  "name_jp": "宣戦布告 フィリエ",
+  "reading_jp": "宣戦布告 フィリエ",
+  "flavor": "",
+  "illustrator": "田所哲平",
+  "art": "../../art/printed/G-CB01_029_en.png",
+  "art_jp": "../../art/printed/G-CB01_029_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:5750#0",
+      "_note": "Super mod row G-CB01/029#0 (their card 5750), imported as is; remapped steps = 1; granted row 3 -> ours 2; granted row 3 -> ours 2",
+      "clear": [
+        "steps[1].effects[0]",
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "steps": 1,
+        "steps[0].effects[0].amount": 2,
+        "steps[0].effects[1].amount": 2
+      },
+      "text": "{AUTO}{{VC}/{RC}}:Harmony (When your other unit is placed in the same column as this unit, both units become in harmony until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：♪♪（他のあなたのユニットが同じ縦列に登場した時、そのターン中、双方を♪♪状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:5750#1",
+      "_note": "Super mod row G-CB01/029#1 (their card 5750), imported as is; remapped triggers[0].event = 159, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0",
+      "set": {
+        "triggers[0].event": 159,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "text": "{AUTO}{{RC}}{1/TURN}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):[{CB:1}] When this unit becomes in harmony, you may pay the cost. If you do, draw a card. (Even if you do not pay the cost, this ability cannot be used for the rest of that turn.)",
+      "text_jp": "{AUTO}【{RC}】{1/TURN}{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）：[{CB:1}]このユニットが♪♪状態になった時、コストを払ってよい。払ったら、１枚引く。（コストを払わなくても、この能力は使えなくなる）",
+      "_hand": true
+    },
+    {
+      "from": "super:5750#3",
+      "_note": "Super mod hidden row G-CB01/029#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCB01_029EN",
+    "base_score": 203
+  }
+}

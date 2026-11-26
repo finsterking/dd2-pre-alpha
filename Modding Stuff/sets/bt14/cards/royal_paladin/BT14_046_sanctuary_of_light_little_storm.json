@@ -1,0 +1,79 @@
+{
+  "code": "BT14/046",
+  "id": 17346,
+  "base": "BT01/043",
+  "ability_table": "BT09",
+  "name": "Sanctuary of Light, Little Storm",
+  "name_jp": "光の聖域 リトルストーム",
+  "reading_jp": "光の聖域 リトルストーム",
+  "flavor": "",
+  "illustrator": "パトリシア",
+  "art": "../../art/printed/BT14_046_en.png",
+  "art_jp": "../../art/printed/BT14_046_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/001#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 17323
+      },
+      "text": "{CONT}{{VC}}:If you have a card named \"Sanctuary of Light, Planet Lancer\" in your soul, this unit gets {POWER}1000.",
+      "text_jp": "{CONT}【{VC}】：あなたのソウルに「光の聖域 プラネットランサー」があるなら、このユニットの{POWER}1000。",
+      "_todo": true,
+      "_auto": "same shape as BT04/001#0: \"Blaster Dark\"->\"Sanctuary of Light, Planet Lancer\" at steps[0].conditions[0].filter_value"
+    },
+    {
+      "from": "BT06/026#0",
+      "entries": {
+        "steps[0].conditions[0]": "EB03/029#0:steps[0].conditions[0]",
+        "steps[1].effects[0]": "BT01/014#0:steps[0].effects[0]",
+        "steps[0].conditions[1]": "BT04/010#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "triggers[0].filters": 2,
+        "triggers[0].filter": "0x10003",
+        "triggers[0].filter_value": 17321,
+        "steps[0].conditions[1].filter_value": 2,
+        "triggers[0].filter2": 22,
+        "triggers[0].filter2_value": 2,
+        "steps[0].conditions[0].filter_value": 17323,
+        "steps[1].selects[0].filters": 1,
+        "steps[1].selects[0].filter": 1,
+        "steps[1].selects[0].filter_value": 17321,
+        "steps[1].selects[0].filter2": 0,
+        "steps[1].selects[0].filter2_value": 0
+      },
+      "_note": "BT06/026#0 (rode upon: look at seven, a named card) with 'not named Determinator AND grade 2', Planet Lancer in the soul: Determinator ridden (action 132, BT01/014#0), shuffle. The rider's clan: step-0 condition Royal Paladin vanguard (the rider IS the vanguard when this resolves; two trigger filters at most)",
+      "text": "{AUTO}:When a grade 2 <<Royal Paladin>> not named \"Sanctuary of Light, Determinator\" rides this unit, if you have a card named \"Sanctuary of Light, Planet Lancer\" in your soul, look at up to seven cards from the top of your deck, search for up to one card named \"Sanctuary of Light, Determinator\" from among them, ride it, and shuffle your deck.",
+      "text_jp": "{AUTO}：「光の聖域 デタミネイター」以外のグレード２の《ロイヤルパラディン》がこのユニットにライドした時、あなたのソウルに「光の聖域 プラネットランサー」があるなら、あなたの山札の上から７枚まで見て、「光の聖域 デタミネイター」を１枚まで探し、ライドし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT14_046EN",
+    "base_score": 203
+  }
+}

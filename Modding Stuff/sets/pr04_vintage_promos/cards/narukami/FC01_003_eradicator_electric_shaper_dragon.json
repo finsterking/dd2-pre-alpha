@@ -1,0 +1,81 @@
+{
+  "code": "FC01/003",
+  "id": 27105,
+  "base": "BT09/008",
+  "ability_table": "BT09",
+  "name": "Eradicator, Electric Shaper Dragon",
+  "name_jp": "抹消者 エレクトリックシェイパー・ドラゴン",
+  "reading_jp": "抹消者 エレクトリックシェイパー・ドラゴン",
+  "flavor": "",
+  "art": "../../art/printed/FC01_003_en.png",
+  "art_jp": "../../art/printed/FC01_003_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 31,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:1466#0",
+      "_note": "Super mod row FC01/003#0 (their card 1466), imported as is",
+      "text": "{AUTO}{LB:4}(This ability is active if you have four or more damage):When a 《Narukami》 rides this unit, choose your vanguard, and until end of turn, that unit gets {POWER}10000 and \"{AUTO}{{VC}}:When your opponent's rear-guard is put into the drop zone due to an effect from one of your cards, choose one of your opponent's rear-guards in the back row of the same column as the {RC} that card was on, and retire it.\".",
+      "text_jp": "{AUTO}{LB:4}（あなたのダメージが４枚以上で有効）：《なるかみ》がこのユニットにライドした時、あなたのヴァンガードを１枚選び、そのターン中、{POWER}10000し、『{AUTO}【{VC}】：あなたのカードの効果で、相手のリアガードがドロップゾーンに置かれた時、そのカードがあった{RC}と同じ縦列の後列にいる相手のリアガードを１枚選び、退却させる。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:1466#1",
+      "_note": "Super mod row FC01/003#1 (their card 1466), imported as is",
+      "text": "{AUTO}{{VC}}:When this unit attacks, if your opponent has three or more cards in their damage zone, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットがアタックした時、相手のダメージゾーンが３枚以上なら、そのバトル中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    },
+    {
+      "from": "super:1466#3",
+      "_note": "Super mod hidden row FC01/003#3 (granted)",
+      "set": {
+        "steps[0].conditions[0].filter": 907,
+        "steps[0].conditions[0].filter_value": 8,
+        "steps[0].selects[0].filter": 907,
+        "steps[0].selects[0].filter_value": 32,
+        "steps[1].conditions[0].filter": 907,
+        "steps[1].conditions[0].filter_value": 16,
+        "steps[1].selects[0].filter": 907,
+        "steps[1].selects[0].filter_value": 64
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Thunder Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "fc01_003",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "code": "BT16/071",
+  "id": 17871,
+  "base": "BT09/007",
+  "ability_table": "BT09",
+  "name": "Spear-line Liberator, Marius",
+  "name_jp": "槍衾の解放者 マリウス",
+  "reading_jp": "槍衾の解放者 マリウス",
+  "flavor": "",
+  "illustrator": "岡崎つぐお",
+  "art": "../../art/printed/BT16_071_en.png",
+  "art_jp": "../../art/printed/BT16_071_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/057#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].effects[0].amount": 10000,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].conditions[0].kind": 1064,
+        "steps[0].conditions[0].zone": "0x30001",
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 5,
+        "steps[0].conditions[0].count_compare": 1
+      },
+      "_note": "BT02/057#0 (ACT [CB1] +1000 EOT) on VC only: [CB1], five or more different names among your rear-guards (condition 1064, diffnames.c), +10000",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "text": "{ACT}{{VC}}:[{CB:1}] If the number of your rear-guards with different card names is five or more, this unit gets {POWER}10000 until end of turn.",
+      "text_jp": "{ACT}【{VC}】：[{CB:1}]あなたのカード名の異なるリアガードが５枚以上なら、そのターン中、このユニットの{POWER}10000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT16_071EN",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "code": "G-CHB01/049",
+  "id": 24149,
+  "base": "BT01/003",
+  "ability_table": "BT09",
+  "name": "Maru Baru",
+  "name_jp": "まるばる",
+  "reading_jp": "まるばる",
+  "flavor": "",
+  "illustrator": "谷裕司",
+  "art": "../../art/printed/G-CHB01_049_en.png",
+  "art_jp": "../../art/printed/G-CHB01_049_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14938#0",
+      "_note": "Super mod row G-CHB01/049#0 (their card 14938), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:14938#1",
+      "_note": "Super mod row G-CHB01/049#1 (their card 14938), imported as is; remapped steps[0].effects[0].cond_filter = 8, steps[0].effects[0].cond_filter_value = 57, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].effects[0].action = 918, steps[0].effects[0].amount = 1, steps[0].effects[0].while_value = 0, steps[0].effects[0].cond_kind = 0",
+      "set": {
+        "steps[0].effects[0].cond_filter": 8,
+        "steps[0].effects[0].cond_filter_value": 57,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].while_value": 0,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "{CONT}{{RC}}{GB:1} Brave (Active when you have three or less cards in your hand):For each of your other rear-guards with the brave ability, this unit gets {POWER}3000.",
+      "text_jp": "{CONT}【{RC}】{GB:1}勇敢（あなたの手札が３枚以下で有効）：他のあなたの勇敢能力を持つリアガード１枚につき、このユニットの{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 57
+      },
+      "_close": "exact",
+      "_note": "Brave marker row: keyword 57 (filter 8 = 57 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCHB01_049EN",
+    "base_score": 203
+  }
+}

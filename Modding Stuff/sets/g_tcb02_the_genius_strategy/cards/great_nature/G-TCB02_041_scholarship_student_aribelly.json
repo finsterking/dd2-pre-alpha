@@ -1,0 +1,74 @@
+{
+  "code": "G-TCB02/041",
+  "id": 23341,
+  "base": "BT09/088",
+  "ability_table": "BT09",
+  "name": "Scholarship Student, Aribelly",
+  "name_jp": "特待生 アリベリー",
+  "reading_jp": "特待生 アリベリー",
+  "flavor": "",
+  "illustrator": "樹人",
+  "art": "../../art/printed/G-TCB02_041_en.png",
+  "art_jp": "../../art/printed/G-TCB02_041_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31417#0",
+      "_note": "Super mod row G-TCB02/041#0 (their card 31417), imported as is; remapped steps[0].conditions[0].filter_value = 425",
+      "set": {
+        "steps[0].conditions[0].filter_value": 425
+      },
+      "text": "{CONT}{{RC}}:If you have a vanguard with \"Bigbelly\" in its card name, this unit cannot be retired by card effects.",
+      "text_jp": "{CONT}【{RC}】：あなたの「ビッグベリー」を含むヴァンガードがいるなら、このユニットはカードの効果で退却しない。",
+      "_hand": true
+    },
+    {
+      "from": "super:31417#1",
+      "_note": "Super mod row G-TCB02/041#1 (their card 31417), imported as is; remapped steps[0].conditions[0].filter = 66443, steps[0].conditions[0].filter_value = 124, steps[0].conditions[0].filter2 = 8, steps[0].conditions[0].filter2_value = 66",
+      "set": {
+        "steps[0].conditions[0].filter": 66443,
+        "steps[0].conditions[0].filter_value": 124,
+        "steps[0].conditions[0].filter2": 8,
+        "steps[0].conditions[0].filter2_value": 66
+      },
+      "text": "{AUTO}{{RC}}{GB:1}:{SB:1} When this unit boosts ({i:38}) a rear-guard with the success ability, you may pay the cost. If you do, the boosted ({i:38}) unit gets {POWER}4000 until end of that battle, and at the end of that turn, retire that unit.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[{SB:1}]このユニットが達成能力を持つリアガードをブーストした時、コストを払ってよい。払ったら、そのバトル中、ブーストされたユニットの{POWER}4000し、そのターンの終了時、そのユニットを退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "super:31417#2",
+      "_note": "Super mod hidden row G-TCB02/041#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "gtcb02_041",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "code": "G-RC01/021",
+  "id": 24021,
+  "base": "BT09/043",
+  "ability_table": "BT09",
+  "name": "Beast Deity, Ethics Buster",
+  "name_jp": "獣神 エシックス・バスター",
+  "reading_jp": "ジュウシン エシックス・バスター",
+  "flavor": "",
+  "illustrator": "汐山このむ",
+  "art": "../../art/printed/G-RC01_021_en.png",
+  "art_jp": "../../art/printed/G-RC01_021_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB01/034#2",
+      "_pattern": "lb4_ride_vg_pump_grant",
+      "entries": {
+        "steps[0].effects[1]": "BT08/039#1:steps[0].effects[1]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "triggers[0].filter_value": 13,
+        "steps[0].effects[0].amount": 10000,
+        "steps[0].effects[1].amount": 3
+      },
+      "_note": "template 001#0 (EB01/034#2: event 5 rode upon + trigger clan filter 16 = 13 (Nova Grappler), LB4 header keyword 26 / active 1/4): choose your vanguard (0x20001), +10000 EOT; the crit entry is replaced by the BT08/039#1 grant entry (action 88, duration 1 = until end of turn) amount 3 = hidden row #3",
+      "_source": "BT10/008 #0 (author:bt10)",
+      "text": "{AUTO}{LB:4}:When a <<Nova Grappler>> rides this unit, choose your vanguard, and until end of turn, that unit gets {POWER}10000 and \"{AUTO}{{VC}}:When this unit attacks a vanguard, {STAND} all of your <<Nova Grappler>> rear-guards in the front row.\".",
+      "text_jp": "{AUTO}{LB:4}（あなたのダメージが４枚以上で有効）：《ノヴァグラップラー》がこのユニットにライドした時、あなたのヴァンガードを１枚選び、そのターン中、{POWER}10000し、『{AUTO}【{VC}】：このユニットがヴァンガードにアタックした時、あなたの前列の《ノヴァグラップラー》のリアガードをすべて{STAND}する。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "BT02/070#1",
+      "_pattern": "vc_boosted_by_clan_2000",
+      "set": {
+        "triggers[0].filter_value": 13,
+        "steps[0].effects[0].duration": 2
+      },
+      "_note": "BT02/070#1 (VC only, event 54 this unit is boosted, trigger filter 16 = clan of the booster) with clan 13 (Nova Grappler); duration 1 -> 2 (until end of that battle, as BT08/043#0)",
+      "_source": "BT10/008 #1 (author:bt10)",
+      "text": "{AUTO}{{VC}}:When this unit is boosted ({i:38}) by a <<Nova Grappler>>, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットが《ノヴァグラップラー》に{i:38}（ブースト）された時、そのバトル中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/006#2",
+      "_pattern": "lord",
+      "_source": "BT10/008 #2 (author:bt10)",
+      "text": "{CONT}{{VC}/{RC}}:Lord",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_hand": true
+    },
+    {
+      "from": "BT09/012#0",
+      "_pattern": "hidden_granted_vc_attack_vg_stand_front_clan",
+      "entries": {
+        "steps[0].effects[0]": "D-SD02/001#1:steps[0].effects[0]"
+      },
+      "set": {
+        "kind": 0,
+        "keyword": 0,
+        "active_kind": 0,
+        "active_value": 0,
+        "steps[0].effects[0].target_filters": 1,
+        "steps[0].effects[0].target_filter": 16,
+        "steps[0].effects[0].target_filter_value": 13
+      },
+      "_note": "hidden kind-0 row granted by #0 (action 88 amount 3): BT09/012#0 trigger (VC, event 12 attacks a VG) without LB; effect = D-SD02/001#1 'STAND all of your front row rear-guards' (target 0x30007, action 17) + target filter 16 = 13 (Nova Grappler), as EB01/004#2 filters a 0x30007 target by clan",
+      "_source": "BT10/008 hidden (author:bt10)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GRC01_021EN",
+    "base_score": 999
+  },
+  "_source": "author:bt10 BT10/008"
+}

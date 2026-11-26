@@ -1,0 +1,71 @@
+{
+  "code": "BT14/029",
+  "id": 17329,
+  "base": "BT09/038",
+  "ability_table": "BT09",
+  "name": "Battle Maiden, Amenohoakari",
+  "name_jp": "戦巫女 アメノホアカリ",
+  "reading_jp": "戦巫女 アメノホアカリ",
+  "flavor": "",
+  "illustrator": "おにねこ",
+  "art": "../../art/printed/BT14_029_en.png",
+  "art_jp": "../../art/printed/BT14_029_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 52,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT05/076#0",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "triggers[0].event": 7,
+        "triggers[0].filters": 2,
+        "triggers[0].filter": "0x10010",
+        "triggers[0].filter_value": 7,
+        "triggers[0].filter2": 22,
+        "triggers[0].filter2_value": 3,
+        "steps[0].effects[0].amount": 1
+      },
+      "_note": "BT05/076#0 (may Soul Charge) on RC, event 7 boosts a Genesis AND grade 3 (filter 22), SC1",
+      "text": "{AUTO}{{RC}}:When this unit boosts ({i:38}) a grade 3 <<Genesis>>, you may {SC:1}.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがグレード３の《ジェネシス》を{i:38}（ブースト）した時、{SC:1}してよい。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT14_029EN",
+    "base_score": 139
+  }
+}

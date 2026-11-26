@@ -1,0 +1,57 @@
+{
+  "code": "BT15/098",
+  "id": 17698,
+  "base": "BT04/062",
+  "ability_table": "BT09",
+  "name": "Machining Caucasus",
+  "name_jp": "マシニング・コーカサス",
+  "reading_jp": "マシニング・コーカサス",
+  "flavor": "Feeling numb?",
+  "illustrator": "Hirokorin",
+  "art": "../../art/printed/BT15_098_en.png",
+  "art_jp": "../../art/printed/BT15_098_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 23,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 3,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0048#0",
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 116
+      },
+      "_note": "PR/0048#0 (RC [CB1] attack hits a vanguard in the battle this boosted a Megacolony: cannot stand) with no cost, boosting a unit with Machining (part 116)",
+      "text": "{AUTO}{{RC}}:When an attack hits a vanguard during the battle this unit boosted ({i:38}) a unit with \"Machining\" in its card name, choose one of your opponent's rear-guards, and that unit cannot {STAND} during your opponent's next stand phase.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがカード名に「マシニング」を含むユニットを{i:38}（ブースト）したバトル中、アタックがヴァンガードにヒットした時、相手のリアガードを１枚選び、そのユニットは、次の相手のスタンドフェイズ中、{STAND}できない。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Insect"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT15_098EN",
+    "base_score": 203
+  }
+}

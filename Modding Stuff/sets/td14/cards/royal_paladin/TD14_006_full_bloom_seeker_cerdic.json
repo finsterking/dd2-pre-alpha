@@ -1,0 +1,53 @@
+{
+  "code": "TD14/006",
+  "id": 17446,
+  "base": "BT01/002",
+  "ability_table": "BT09",
+  "name": "Full Bloom Seeker, Cerdic",
+  "name_jp": "爛漫の探索者 セルディック",
+  "reading_jp": "爛漫の探索者 セルディック",
+  "flavor": "",
+  "illustrator": "てるみぃ",
+  "art": "../../art/printed/TD14_006_en.png",
+  "art_jp": "../../art/printed/TD14_006_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT05/014#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 404
+      },
+      "text": "{AUTO}{{RC}}:When this unit attacks, if you have a vanguard with \"Seeker\" in its card name, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがアタックした時、あなたのカード名に「探索者」を含むヴァンガードがいるなら、そのバトル中、このユニットの{POWER}3000。",
+      "_todo": true,
+      "_auto": "same shape as BT05/014#0: \"Blaster\"->\"Seeker\" at steps[0].conditions[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "TD14_006EN",
+    "base_score": 203
+  }
+}

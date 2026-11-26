@@ -1,0 +1,72 @@
+{
+  "code": "G-CHB02/021",
+  "id": 24271,
+  "base": "BT07/012",
+  "ability_table": "BT09",
+  "name": "Finecoat Maltese",
+  "name_jp": "ファインコート・マルチーズ",
+  "reading_jp": "ファインコート・マルチーズ",
+  "flavor": "",
+  "illustrator": "筒井海砂",
+  "art": "../../art/printed/G-CHB02_021_en.png",
+  "art_jp": "../../art/printed/G-CHB02_021_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 55,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15392#0",
+      "_note": "Super mod row G-CHB02/021#0 (their card 15392), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:15392#1",
+      "_note": "Super mod row G-CHB02/021#1 (their card 15392), imported as is",
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose one of your units that is being attacked, and it cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}：[あなたの手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされているユニットを１枚選び、そのバトル中、ヒットされない。",
+      "_hand": true
+    },
+    {
+      "from": "super:15392#2",
+      "set": {
+        "steps[0].selects[0].filter_value": 24271,
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002",
+        "steps[0].costs[0].filter": 8,
+        "steps[0].costs[0].filter_value": 203
+      },
+      "_note": "Super row 15392#2 (drop zone, GB1, end of your turn): [retire two successful rear-guards (filter 8 = 203)] search a Finecoat Maltese, reveal, hand, shuffle",
+      "_close": "exact",
+      "text": "{AUTO}(Drop zone){GB:1}:[Choose two of your successful rear-guards, and retire them] At the end of your turn, you may pay the cost. If you do, search your deck for up to one \"Finecoat Maltese\", reveal it, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}【ドロップゾーン】{GB:1}：[あなたの達成状態のリアガードを２枚選び、退却させる]あなたのターンの終了時、コストを払ってよい。払ったら、あなたの山札から「ファインコート・マルチーズ」を１枚まで探し、公開し、手札に加え、山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GCHB02_021EN",
+    "base_score": 207
+  }
+}

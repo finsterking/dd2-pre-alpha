@@ -1,0 +1,95 @@
+{
+  "code": "G-BT07/032",
+  "id": 23032,
+  "base": "BT01/004",
+  "ability_table": "BT09",
+  "name": "Dragon Fang Chain-shots, Sutherland",
+  "name_jp": "竜牙連弾 サザーランド",
+  "reading_jp": "竜牙連弾 サザーランド",
+  "flavor": "",
+  "illustrator": "百瀬寿",
+  "art": "../../art/printed/G-BT07_032_en.png",
+  "art_jp": "../../art/printed/G-BT07_032_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31177#0",
+      "_note": "Super mod row G-BT07/032#0 (their card 31177), imported as is",
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "text": "{AUTO}{{VC}/{RC}}:Blaze (At the beginning of each of your attacks, if you have more rear-guards than your opponent, your vanguard becomes blazing until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：竜炎（あなたの各アタックの開始時、リアガードが相手より多いなら、そのターン中、あなたのヴァンガードを竜炎状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:31177#1",
+      "set": {
+        "triggers[0].join": 2,
+        "triggers[0].event": 114,
+        "triggers[0].scope": 0,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "triggers[1].event": 591,
+        "triggers[1].scope": 0,
+        "triggers[1].grade": 0,
+        "triggers[1].filters": 0,
+        "triggers[1].filter": 0,
+        "triggers[1].filter_value": 0,
+        "triggers[1].join": 2
+      },
+      "_note": "Super row 31177#1 on events 114 / 591 (your other unit placed in this unit's column)",
+      "_close": "exact: 114 (RC) + 591 (VC)",
+      "text": "{AUTO}{{VC}/{RC}}:[{CB:1}] When your other unit is placed in the same column as this unit, you may pay the cost. If you do, choose one of your opponent's rear-guards in the same column as this unit, and retire it.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[{CB:1}]他のあなたのユニットがこのユニットと同じ縦列に登場した時、コストを払ってよい。払ったら、このユニットと同じ縦列にいる相手のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "super:31177#2",
+      "_note": "Super mod row G-BT07/032#2 (their card 31177), imported as is; remapped steps[0].conditions[1].filter_value = 23017",
+      "set": {
+        "steps[0].conditions[1].filter_value": 23017
+      },
+      "text": "{CONT}{{VC}/{RC}}:If your vanguard is blazing, and if you have a unit named \"Escort Dragon Attendant, Reas\" in the same column as this unit, this unit gets {POWER}4000.",
+      "text_jp": "{CONT}【{VC}/{RC}】：あなたのヴァンガードが竜炎状態で、このユニットと同じ縦列にあなたの「随竜侍女 レアス」がいるなら、このユニットの{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "super:31177#3",
+      "_note": "Super mod hidden row G-BT07/032#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT07_032EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "code": "EB12/028",
+  "id": 9728,
+  "base": "BT09/069",
+  "ability_table": "BT09",
+  "name": "Witch of Mice, Koroha",
+  "name_jp": "二十日鼠の魔女 コロハ",
+  "reading_jp": "二十日鼠の魔女 コロハ",
+  "flavor": "",
+  "illustrator": "樹人",
+  "art": "../../art/printed/EB12_028_en.png",
+  "art_jp": "../../art/printed/EB12_028_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT09/092#0",
+      "set": {
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0
+      },
+      "_note": "BT09/092#0 (ACT RC [put this unit into your soul]: up to one of your <<clan>> +3000 EOT) without the clan",
+      "text": "{ACT}{{RC}}:[Put this unit into your soul] Choose one of your units, and that unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】：[このユニットをソウルに置く]あなたのユニットを１枚選び、そのターン中、{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "EB12_028EN",
+    "base_score": 139
+  }
+}

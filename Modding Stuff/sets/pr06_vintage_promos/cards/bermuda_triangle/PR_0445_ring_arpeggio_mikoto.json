@@ -1,0 +1,70 @@
+{
+  "code": "PR/0445",
+  "id": 27390,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Ring Arpeggio, Mikoto",
+  "name_jp": "響き渡る琴の音 ミコト",
+  "reading_jp": "響き渡る琴の音 ミコト",
+  "flavor": "",
+  "illustrator": "にいち",
+  "art": "../../art/printed/PR_0445_en.png",
+  "art_jp": "../../art/printed/PR_0445_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15301#0",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "steps[0].effects_count": 0,
+        "steps[1].selects[0].place": 3,
+        "steps[1].selects[0].grade": 0,
+        "steps[1].selects[0].grade_compare": 0,
+        "steps[1].selects[0].filters": 1,
+        "steps[1].selects[0].filter": 19,
+        "steps[1].selects[0].filter_value": 1
+      },
+      "_note": "Super 15301#0 (GB1, placed on RC: up to one grade <= 1 from hand) without their 905 step, place 3",
+      "_close": "exact (place 3 as G-BT05/037)",
+      "text": "{AUTO}{GB:1}:When this unit is placed on {RC}, choose up to one grade 1 or less card from your hand, and call it to a {RC} in the same column as this unit.",
+      "text_jp": "{AUTO}{GB:1}：このユニットが{RC}に登場した時、手札からグレード１以下のカードを１枚まで選び、同じ縦列の{RC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:15301#1",
+      "_note": "Super mod row PR/0445#1 (their card 15301), imported as is",
+      "text": "{AUTO}:[{CB:1}] When this unit is returned to your hand from {RC}, you may pay the cost. If you do, choose a unit in your back row, and return it to your hand.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{RC}から手札に戻された時、コストを払ってよい。払ったら、あなたの後列のユニットを１枚選び、手札に戻す。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0445",
+    "base_score": 183
+  }
+}

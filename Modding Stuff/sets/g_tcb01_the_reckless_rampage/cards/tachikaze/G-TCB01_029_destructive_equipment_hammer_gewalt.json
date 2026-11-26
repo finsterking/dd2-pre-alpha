@@ -1,0 +1,103 @@
+{
+  "code": "G-TCB01/029",
+  "id": 22239,
+  "base": "BT08/016",
+  "ability_table": "BT09",
+  "name": "Destructive Equipment, Hammer Gewalt",
+  "name_jp": "暴力装置 ハンマーゲバルト",
+  "reading_jp": "暴力装置 ハンマーゲバルト",
+  "flavor": "",
+  "illustrator": "full_atsushi",
+  "art": "../../art/printed/G-TCB01_029_en.png",
+  "art_jp": "../../art/printed/G-TCB01_029_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 10,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 41,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:26094#1",
+      "_note": "Super mod row G-TCB01/029#1 (their card 26094), imported as is; remapped steps[2].conditions[0].kind = 59, steps[2].conditions[0].zone = 0, steps[2].conditions[0].subject_value = 0, steps[2].conditions[0].count = 0, steps[2].conditions[0].count_compare = 0, steps[2].effects[0].action = 88, steps[2].effects[0].amount = __STATE1__, steps[2].effects_count = 2, steps[2].effects[1].index = 1, steps[2].effects[1].action = 919, steps[2].effects[1].target = 0x210000",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "steps[2].conditions[0].kind": 59,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].subject_value": 0,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].conditions[0].count_compare": 0,
+        "steps[2].effects[0].action": 88,
+        "steps[2].effects[0].amount": 3,
+        "steps[2].effects_count": 2,
+        "steps[2].effects[1].index": 1,
+        "steps[2].effects[1].action": 919,
+        "steps[2].effects[1].target": "0x210000"
+      },
+      "text": "{AUTO}{{VC}/{RC}}:Engorge (When this unit attacks, you may retire one or more of your other rear-guards. If you do, it is engorged until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：暴喰（アタック時、他のあなたのリアガードを１枚以上退却させてよい。退却させたら、そのターン中、暴喰状態になる）",
+      "_hand": true
+    },
+    {
+      "from": "super:26094#2",
+      "_note": "Super mod row G-TCB01/029#2 (their card 26094), imported as is; remapped triggers[0].grade = 0, triggers[0].event = 915, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0, steps[1].conditions[0].kind = 1078, steps[1].conditions[0].zone = 0, steps[1].conditions[0].grade = 0, steps[1].conditions[0].subject_value = 0",
+      "set": {
+        "triggers[0].grade": 0,
+        "triggers[0].event": 915,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[1].conditions[0].kind": 1078,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].grade": 0,
+        "steps[1].conditions[0].subject_value": 0
+      },
+      "text": "{AUTO}{{VC}}:When this unit becomes engorged, this unit gets {POWER}3000 until end of turn, and if the number of units retired during this turn due to the effect of this unit's engorge ability is two or more, choose a rear-guard in your opponent's front row, and retire it.",
+      "text_jp": "{AUTO}【{VC}】：このユニットが暴喰状態になった時、そのターン中、このユニットの{POWER}3000し、このユニットの暴喰能力の効果で、このターンに退却させたユニットが２枚以上なら、相手の前列のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 201,
+        "kind": 0
+      },
+      "_note": "engorged (state 1) marker row: keyword 201",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dinodragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "gtcb01_029",
+    "base_score": 188
+  }
+}

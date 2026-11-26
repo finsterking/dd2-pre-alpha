@@ -1,0 +1,67 @@
+{
+  "code": "G-BT05/054",
+  "id": 22054,
+  "base": "BT09/068",
+  "ability_table": "BT09",
+  "name": "Magical Calico",
+  "name_jp": "マジカル・キャリコ",
+  "reading_jp": "マジカル・キャリコ",
+  "flavor": "",
+  "illustrator": "山﨑奈苗",
+  "art": "../../art/printed/G-BT05_054_en.png",
+  "art_jp": "../../art/printed/G-BT05_054_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:7586#0",
+      "_note": "Super mod row G-BT05/054#0 (their card 7586), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:7586#1",
+      "_note": "Super mod row G-BT05/054#1 (their card 7586), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[2].effects[0].target_filters": 1,
+        "steps[2].effects[0].target_filter": 913,
+        "steps[2].effects[0].target_filter_value": 0
+      },
+      "_close": "INEXACT: exe applying filter 913 on the revealed list 0x1E is unverified (vgsim_shapes UNSEEN); vgsim: 2 drop / 1 hand (probe c2_bt05_a_probe.py)",
+      "text": "{ACT}{{RC}}{GB:1} Oracle (This ability is active when you have five or more cards in your hand):[Put this unit into your soul & Choose a card from your hand, and discard it] Search for up to three cards from your deck, and reveal them. Your opponent chooses two cards from among them. Put the chosen cards into your drop zone, put the rest into your hand, and shuffle your deck.",
+      "text_jp": "{ACT}【{RC}】{GB:1}神託（手札が５枚以上で有効）：[このユニットをソウルに置く，手札から１枚選び、捨てる]山札から３枚まで探し、公開する。相手はその中から２枚選ぶ。あなたはその選ばれたカードをドロップゾーンに置き、残りを手札に加え、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT05_054EN",
+    "base_score": 209
+  }
+}

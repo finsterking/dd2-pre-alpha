@@ -1,0 +1,66 @@
+{
+  "code": "BT12/064",
+  "id": 14264,
+  "base": "BT09/070",
+  "ability_table": "BT09",
+  "name": "Gamma Burst Fenrir",
+  "name_jp": "ガンマバースト・フェンリル",
+  "reading_jp": "ガンマバースト・フェンリル",
+  "flavor": "",
+  "illustrator": "汐山このむ",
+  "art": "../../art/printed/BT12_064_en.png",
+  "art_jp": "../../art/printed/BT12_064_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 26,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "BigBeam_Red"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0006#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/025#0:steps[0].conditions[0]"
+      },
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "flags": 0,
+        "steps[0].conditions[0].filters": 2,
+        "steps[0].conditions[0].filter": 16,
+        "steps[0].conditions[0].filter_value": 15,
+        "steps[0].conditions[0].filter2": 8,
+        "steps[0].conditions[0].filter2_value": 26,
+        "steps[0].conditions[0].count": 1,
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "same shape as our BT10/045 Knight of Details, Claudin (same text with <<Royal Paladin>>): PR/0006#0 (VC/RC, event 3 attacks) without its cost, condition kind 7 count 1 on your VC+RC (zone 0x290001, BT05/025#0) with clan 15 AND filter 8 = 26 (keyword 26 = LB4: the proven \"with {LB:4}\" pattern), +3000 until end of that battle. Rechecked 2026-11-03: was zone 0x10001 kind 5",
+      "text": "{AUTO}{{VC}/{RC}}:When this unit attacks, if you have a <<Link Joker>> vanguard or rear-guard with {LB:4}, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：このユニットがアタックした時、あなたの{LB:4}を持つ《リンクジョーカー》の、ヴァンガードかリアガードがいるなら、そのバトル中、このユニットの{POWER}3000。"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT12_064EN",
+    "base_score": 139
+  }
+}

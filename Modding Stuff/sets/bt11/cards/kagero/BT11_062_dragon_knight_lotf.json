@@ -1,0 +1,60 @@
+{
+  "code": "BT11/062",
+  "id": 13262,
+  "base": "BT01/023",
+  "ability_table": "BT09",
+  "name": "Dragon Knight, Lotf",
+  "name_jp": "ドラゴンナイト ルトフ",
+  "reading_jp": "ドラゴンナイト ルトフ",
+  "flavor": "",
+  "illustrator": "ぽん吉",
+  "art": "../../art/printed/BT11_062_en.png",
+  "art_jp": "../../art/printed/BT11_062_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "FlameRadiation"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0005#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 8,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].effects[0].amount": 4000,
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 16,
+        "steps[0].costs[0].filter_value": 8
+      },
+      "_note": "PR/0005#0 with clan 8, cost 0x10001 filtered (16, 8), +4000",
+      "_close": "exe-checked 2026-11-07 (notes/vgsim_exe_verify_20261107.md): cost candidates come from the cost selector for every type, so a cost filter limits a Counter Blast too (cost_req_candidates 0x1402dcd80)",
+      "text": "{AUTO}{{VC}/{RC}}:[{CB:1}-<<Kagero>>] When this unit attacks, if you have a <<Kagero>> vanguard, you may pay the cost. If you do, this unit gets {POWER}4000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[{CB:1}-《かげろう》]このユニットがアタックした時、あなたの《かげろう》のヴァンガードがいるなら、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT11_062EN",
+    "base_score": 203
+  }
+}

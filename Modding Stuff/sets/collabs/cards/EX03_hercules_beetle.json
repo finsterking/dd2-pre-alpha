@@ -1,0 +1,56 @@
+{
+  "code": "D-BT11/EX03",
+  "id": 18003,
+  "base": "D-BT11/053",
+  "name": "Hercules Beetle",
+  "name_jp": "ヘルクレスオオカブト",
+  "reading_jp": "ヘルクレスオオカブト",
+  "flavor": "The world's largest and strongest beetle which can grip and lift opponents using its two horns. It loves the sap of a certain palm tree in a jungle.",
+  "flavor_jp": "",
+  "illustrator": "©SEGA",
+  "art": "art/D-BT13_EX03_en.png",
+  "art_jp": "art/D-BT11_EX03_jp.png",
+  "illust_art": "art/D-BT13_EX03_en.png",
+  "illust_crop": "84,125,266,330",
+  "stats": {
+    "nation": "Stoicheia",
+    "grade": 3,
+    "power": 13000,
+    "shield": 0,
+    "race": 78,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "persona": 1,
+    "attack": "Tackle"
+  },
+  "copies": 4,
+  "_collab": "mushiking",
+  "_card_kind": "Normal Unit",
+  "_en_print": "D-BT13/EX03EN",
+  "_mushi": {
+    "skill": 30,
+    "finishing": "Throwing",
+    "finishing_race": 81,
+    "super_finishing": "Rolling Driver",
+    "super_finishing_jp": "ローリングドライバー",
+    "power": 200,
+    "stamina": 200,
+    "hitting": 50,
+    "pinching": 50,
+    "throwing": 100,
+    "_about": "printed Mushi stats read by the Attack set orders (EX11-EX19) through the crest EX20; the full table is registry.json \"mushi_stats\""
+  },
+  "abilities": [
+    {
+      "from": "DZ-BT07/081#1",
+      "_note": "text-only row (kind 1, no steps; Moon Gate DZ-BT07/081#1): the printed stat block as one text paragraph. EN = the official EN list text (4 lines), JP = the official JP text (12 lines).",
+      "text": "Power200\nSkill30\nFinishing Attack:Throwing\nSuper Finishing Attack:\"Rolling Driver\"",
+      "text_jp": "必殺わざ：ナゲ\n超必殺わざ：ローリングドライバー\n【体長】１７５ミリメートル\n【生まれたところ】ブラジル\n【せいかく】バランスタイプ\n【学名】Dynastes Hercules\nたいりょく：200\nダゲキわざ：50\nハサミわざ：50\nナゲわざ：100\nテクニック：30\nつよさ：200"
+    }
+  ],
+  "_status": "exact",
+  "_note": "<Mushi> unit: no ability; the printed stats (text-only row) are read by the Attack set orders EX11-EX19 through the engine table of collab_mk.c (conditions 1210-1212 on the attacking unit, by card id, else card name)",
+  "_engine": "none on this card (its stats are a row of the table in engine/collab_mk.c, DLL v10.6.96 (collab_mk.c))",
+  "_test": "see the Attack cards EX11-EX19 and the crest EX20"
+}

@@ -1,0 +1,123 @@
+{
+  "code": "G-FC03/008",
+  "id": 22549,
+  "base": "BT05/009",
+  "ability_table": "BT09",
+  "name": "Flower Princess of Perpetual Summer, Verano",
+  "name_jp": "常夏の花乙姫 ベラーノ",
+  "reading_jp": "常夏の花乙姫 ベラーノ",
+  "flavor": "",
+  "illustrator": "lack",
+  "art": "../../art/printed/G-FC03_008_en.png",
+  "art_jp": "../../art/printed/G-FC03_008_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 54,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:31106#1",
+      "steps": {
+        "0": "super:31106#2:0",
+        "1": "super:31106#2:1",
+        "2": "super:31106#3:0",
+        "3": "super:31106#3:1"
+      },
+      "set": {
+        "steps": 4,
+        "steps[2].effects_count": 1,
+        "steps[3].selects_count": 2,
+        "steps[3].selects[0].number": 62324737,
+        "steps[3].selects[1].zone": "0x500f7",
+        "steps[3].selects[1].number": 62324738,
+        "steps[3].selects[1].chooser": 256,
+        "steps[3].effects_count": 3,
+        "steps[3].effects[0].cond_kind": 0,
+        "steps[3].effects[0].cond_zone": 0,
+        "steps[3].effects[0].cond_grade": 0,
+        "steps[3].effects[0].cond_count": 0,
+        "steps[3].effects[0].replace_value": 0,
+        "steps[3].effects[0].amount2": 0,
+        "steps[3].effects[0].target": "0x1c0000",
+        "steps[3].effects[0].action": 4,
+        "steps[3].effects[0].amount": 0,
+        "steps[3].effects[0].duration": 0,
+        "steps[3].effects[1].cond_kind": 0,
+        "steps[3].effects[1].cond_zone": 0,
+        "steps[3].effects[1].cond_grade": 0,
+        "steps[3].effects[1].cond_count": 0,
+        "steps[3].effects[1].replace_value": 0,
+        "steps[3].effects[1].amount2": 0,
+        "steps[3].effects[1].target": "0x1f0000",
+        "steps[3].effects[1].action": 19,
+        "steps[3].effects[1].amount": 0,
+        "steps[3].effects[1].duration": 1,
+        "steps[3].effects[2].cond_kind": 0,
+        "steps[3].effects[2].cond_zone": 0,
+        "steps[3].effects[2].cond_grade": 0,
+        "steps[3].effects[2].cond_count": 0,
+        "steps[3].effects[2].replace_value": 0,
+        "steps[3].effects[2].amount2": 0,
+        "steps[3].effects[2].target": 1,
+        "steps[3].effects[2].action": 12,
+        "steps[3].effects[2].amount": 0,
+        "steps[3].effects[2].duration": 0,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].zone": "0x60001",
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0,
+        "steps[0].conditions[0].subject_value": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].count": 1,
+        "steps[0].conditions[0].count_compare": 1
+      },
+      "_note": "Super row 31106#1 with their 922 split: costs (steps 0-1), up to two hand cards called (step 2); ONE step like D-LBT01/045 (gfix-engine-5 2026-11-22, chosen lists purge moved cards before every select): select 0 = 951 RGs (face-up Verano), select 1 = the same names from the deck (0xF7), list 1 called, Boost until end of turn (0x1F, right after the call), shuffle (step 3)",
+      "_close": "INEXACT: no one-per-name cap on the 0xF7 call (a 'call with different names' select has no retail mode without a grade-sum limit); the 4-part cost is exact (step-1 drop cost checked by a step-0 condition, g-engine P2)",
+      "text": "{AUTO}:[{SB:1} & Choose a face down card from your G zone, and turn it face up & Choose a card from your hand and drop zone, and return them to your deck] When this unit is placed on {VC}, you may pay the cost. If you do, choose up to two cards from your hand, and call them to separate {RC}. Choose the same number of your rear-guards as the number of face up cards named \"Flower Princess of Perpetual Summer, Verano\" in your G zone, search your deck for up to one card with the same card name as each of those units, call them to separate {RC}, shuffle your deck, and the units called from your deck with this effect get \"Boost\" ({i:38}) until end of turn.",
+      "text_jp": "{AUTO}：[{SB:1}，Ｇゾーンから裏のカードを１枚選び、表にする，手札とドロップゾーンから１枚ずつ選び、山札に戻す]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、手札から２枚まで選び、別々の{RC}にコールする。あなたのリアガードをＧゾーンの表の「常夏の花乙姫 ベラーノ」と同じ枚数選び、山札からそのユニットと同名のカードをそれぞれ１枚まで探し、別々の{RC}にコールし、山札をシャッフルし、そのターン中、この効果で山札からコールされたユニットに『ブースト』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:31106#2",
+      "_note": "Super mod hidden row G-FC03/008#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "gfc03_008",
+    "base_score": 203
+  }
+}

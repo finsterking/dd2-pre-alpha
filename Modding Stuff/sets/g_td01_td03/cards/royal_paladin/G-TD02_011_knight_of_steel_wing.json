@@ -1,0 +1,57 @@
+{
+  "code": "G-TD02/011",
+  "id": 31031,
+  "base": "BT01/044",
+  "ability_table": "BT09",
+  "name": "Knight of Steel Wing",
+  "name_jp": "ナイト・オブ・スチールウイング",
+  "reading_jp": "ナイト・オブ・スチールウイング",
+  "flavor": "",
+  "illustrator": "齋藤タヶオ",
+  "art": "../../art/printed/G-TD02_011_en.png",
+  "art_jp": "../../art/printed/G-TD02_011_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB01/034#1",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "circle_count": 2,
+        "circle": "0x20001"
+      },
+      "_note": "EB01/034#1 (event 100 this unit is attacked, +5000 until end of that battle) on VC and RC, no boost condition",
+      "text": "{AUTO}{{VC}/{RC}}:When this unit is attacked, this unit gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：このユニットがアタックされた時、そのバトル中、このユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD02_011EN",
+    "base_score": 203
+  }
+}

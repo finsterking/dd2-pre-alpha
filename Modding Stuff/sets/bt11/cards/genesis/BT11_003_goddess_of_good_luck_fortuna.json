@@ -1,0 +1,85 @@
+{
+  "code": "BT11/003",
+  "id": 13203,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Goddess of Good Luck, Fortuna",
+  "name_jp": "幸運の女神 フォルトナ",
+  "reading_jp": "幸運の女神 フォルトナ",
+  "flavor": "",
+  "illustrator": "ひと和",
+  "art": "../../art/printed/BT11_003_en.png",
+  "art_jp": "../../art/printed/BT11_003_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 52,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "BigMagic"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0003#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "D-LBT01/016#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "D-LBT01/008#0:steps[1].effects[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": "0x10000",
+        "triggers[0].event": "0x1010d",
+        "triggers[0].grade": 1,
+        "triggers[0].filter_value": 7,
+        "steps[0].costs[0].cost": "0x30002",
+        "steps[0].effects[0].action": 20
+      },
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{SB:3}] When this unit's drive check reveals a grade 1 or greater <<Genesis>>, you may pay the cost. If you do, put the card revealed with that drive check into your drop zone, and perform an additional drive check.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{SB:3}]このユニットのドライブチェックでグレード１以上の《ジェネシス》がでた時、コストを払ってよい。払ったら、そのドライブチェックででたカードをドロップゾーンに置き、そのドライブチェックのあと追加のドライブチェックを１回行う。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/064#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].costs[0].cost": "0x30002",
+        "steps[0].effects[0].amount": 5000
+      },
+      "text": "{ACT}{{VC}}:[{SB:3}] This unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{ACT}【{VC}】：[{SB:3}]そのターン中、このユニットの{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "BT11_003EN",
+    "base_score": 139
+  }
+}

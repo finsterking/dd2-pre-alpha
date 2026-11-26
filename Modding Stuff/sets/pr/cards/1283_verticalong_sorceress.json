@@ -1,0 +1,128 @@
+{
+  "code": "D-PR/1283",
+  "id": 13653,
+  "base": "DZ-BT06/095",
+  "name": "Verticalong Sorceress",
+  "name_jp": "縦長顕札の女魔術師",
+  "reading_jp": "バーティカルロング・ソーサレス",
+  "flavor": "",
+  "flavor_jp": "占いは、長くも短い生を前向きにするためにあるのです。",
+  "illustrator": "pupps",
+  "art": "art/D-PR_920EN.png",
+  "art_jp": "art/D-PR_1283_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Keter Sanctuary",
+    "grade": 1,
+    "power": 8000,
+    "shield": 5000,
+    "rarity": 17,
+    "race": 57,
+    "race2": 0,
+    "skill": 1,
+    "persona": 0,
+    "attack": "MagicCircle"
+  },
+  "copies": 4,
+  "_worker": "D_ks_st_lm",
+  "_printings": [
+    "D-PR/1284"
+  ],
+  "abilities": [
+    {
+      "from": "D-BT12/030#0",
+      "text": "{AUTO}:When this unit is placed on {RC}, {COST}[{CB:1}], and perform one of the following according to the grade of your vanguard with \"Sorceress\" in its card name.\n･Grade 2 or less - Draw a card.\n･Grade 3 or greater - Look at the top two cards of your deck, choose a card from among them, put it into hand, and put the rest on the top of the deck or into soul.",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時、{COST}[{CB:1}]することで、「女魔術師」を含むあなたのヴァンガードのグレードにより以下を１つ行う。\n・グレード２以下‐１枚引く。\n・グレード３以上‐あなたの山札を上から２枚見て、１枚選び、手札に加え、残りを山札の上かソウルに置く。",
+      "steps": {
+        "1": "D-BT12/030#0:0",
+        "2": "D-BT12/030#0:0",
+        "3": "D-BT12/030#0:1",
+        "4": "DZ-BT08/034#1:1"
+      },
+      "entries": {
+        "steps[1].effects[0]": "DZ-BT02/011#1:steps[0].effects[0]",
+        "steps[3].conditions[0]": "D-PR/9003#0:steps[1].conditions[0]",
+        "steps[4].conditions[0]": "D-PR/9003#0:steps[1].conditions[0]"
+      },
+      "clear": [
+        "steps[0].conditions[0]",
+        "steps[0].effects[0]",
+        "steps[1].costs[0]",
+        "steps[2].costs[0]"
+      ],
+      "set": {
+        "triggers[0].event": 2,
+        "steps[1].conditions[0].grade": 2,
+        "steps[1].conditions[0].grade_compare": 2
+      },
+      "_note": "Delta Append Sorceress D-BT12/030#0 with event 2 (placed on {RC}): step 0 = COST [CB1] alone; step 1 = vanguard with part 34 Sorceress grade <= 2 (zone 0x20009, grade 2 compare 2) -> draw 1; step 2 = Sorceress vanguard grade 3+ -> look at the top two; step 3 (looked cards exist) choose one -> hand; step 4 (looked cards exist) = Pentaculation DZ-BT08/034#1:1 choice \"top of the deck / soul\" for the rest (labels 1550/1551). EN: bullets/dash as the game's own (U+FF65, \"-\")."
+    },
+    {
+      "from": "DZ-BT05/108#0",
+      "text": "{AUTO}{{RC}}{1/TURN}:If you persona rode this turn, this cost is reduced by {SB:1}. When your other rear-guard in the same column as this unit {STAND}, if you have a grade 3 or greater vanguard with \"Sorceress\" in its card name, {COST}[{SB:1}], and {STAND} this unit.",
+      "text_jp": "{AUTO}【{RC}】{1/TURN}：このターンにあなたがペルソナライドしているなら、このコストは{SB:1}減る。このユニットと同じ縦列のあなたの他のリアガードが{STAND}した時、あなたのヴァンガードが「女魔術師」を含むグレード３以上なら、{COST}[{SB:1}]することで、このユニットを{STAND}させる。",
+      "steps": {
+        "1": "DZ-BT05/108#0:0",
+        "2": "DZ-BT05/108#0:0"
+      },
+      "entries": {
+        "steps[1].conditions[0]": "DZ-SS11/026#2:steps[2].conditions[0]",
+        "steps[1].selects[0]": "DZ-BT08/062#0:steps[0].selects[0]",
+        "steps[2].conditions[0]": "DZ-SS11/026#2:steps[1].conditions[0]"
+      },
+      "clear": [
+        "steps[0].costs[0]",
+        "steps[0].effects[0]",
+        "steps[1].costs[0]"
+      ],
+      "set": {
+        "circle": 2,
+        "flags": 1,
+        "steps[0].conditions[0].filter_value": 34,
+        "steps[1].effects[0].cond_kind": 18,
+        "steps[2].costs[0].cost": "0x10002"
+      },
+      "_note": "Coastal Assault DZ-BT05/108#0 (event 293 your other rear-guard in the same column as this unit {STAND}; grade 3+ vanguard with part X; this unit 0x210000 action 17) on any {RC} (circle 2), 1/TURN, X = 34 Sorceress, as three steps: step 0 the shared condition alone; step 1 if you persona rode this turn (kind 218): the cost is reduced to nothing = a choice \"{STAND} this unit / don't\" (select 0x10004, effect cond 18 count 0, labels 1552/1553; CR 11.9.5.2: a [COST] reduced to nothing may still be declined); step 2 if you did not persona ride (kind 14): COST [SB1], {STAND} this unit. Converter fix: \"[AUTO]{RC}[1/turn]\" written with the game's icons."
+    }
+  ],
+  "_base": "base = Oblongpert Sorceress DZ-BT06/095 (Keter G1 Sorceress: same race/attack animation)",
+  "choices": [
+    {
+      "ability": 0,
+      "step": 4,
+      "label_ids": [
+        1550,
+        1551
+      ],
+      "options": [
+        {
+          "en": "Put it on the top of the deck.",
+          "jp": "山札の上に置く。"
+        },
+        {
+          "en": "Put it into soul.",
+          "jp": "ソウルに置く。"
+        }
+      ]
+    },
+    {
+      "ability": 1,
+      "step": 1,
+      "label_ids": [
+        1552,
+        1553
+      ],
+      "options": [
+        {
+          "en": "{STAND} this unit.",
+          "jp": "このユニットを{STAND}させる。"
+        },
+        {
+          "en": "Don't {STAND} it.",
+          "jp": "{STAND}させない。"
+        }
+      ]
+    }
+  ],
+  "_status": "exact"
+}

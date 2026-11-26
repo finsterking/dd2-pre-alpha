@@ -1,0 +1,86 @@
+{
+  "code": "G-BT07/073",
+  "id": 23073,
+  "base": "BT08/001",
+  "ability_table": "BT09",
+  "name": "Cosmic Hero, Grandgardy",
+  "name_jp": "宇宙勇機 グランガーディー",
+  "reading_jp": "宇宙勇機 グランガーディー",
+  "flavor": "",
+  "illustrator": "Hirokorin",
+  "art": "../../art/printed/G-BT07_073_en.png",
+  "art_jp": "../../art/printed/G-BT07_073_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31216#0",
+      "_note": "Super mod row G-BT07/073#0 (their card 31216), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[1].conditions[0].kind = 7, steps[1].conditions[0].zone = 0x470002",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[1].conditions[0].kind": 7,
+        "steps[1].conditions[0].zone": "0x470002"
+      },
+      "text": "Burst-{CONT}{{VC}}{GB:1}:If this unit's {i:11} is 20000 or greater, this unit gets \"{AUTO}{{VC}}:When your drive check reveals a grade 3 card, {CC:1}/{SC:1}.\". If this unit's {i:11} is 30000 or greater, all of the rear-guards in your front row get {POWER}4000.",
+      "text_jp": "超爆-{CONT}【{VC}】{GB:1}：このユニットのパワーが20000以上なら、このユニットは『{AUTO}【{VC}】：あなたのドライブチェックでグレード３のカードがでた時、{CC:1}/{SC:1}。』を得る。このユニットのパワーが30000以上なら、あなたの前列のリアガードすべての{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "super:31216#1",
+      "_note": "Super mod row G-BT07/073#1 (their card 31216), imported as is",
+      "text": "{ACT}{{VC}}:[{CB:4} & {SB:6}] This unit gets {POWER}10000/drive +2 until end of turn.",
+      "text_jp": "{ACT}【{VC}】：[{CB:4}，{SB:6}]そのターン中、このユニットの{POWER}10000/ドライブ＋２。",
+      "_hand": true
+    },
+    {
+      "from": "super:31216#2",
+      "_note": "Super mod hidden row G-BT07/073#2 (granted); CC1 moved to its own step 1 (retail DZ-BT04/041 #1 step 1)",
+      "steps": {
+        "1": "DZ-BT04/041#1:1"
+      },
+      "set": {
+        "steps": 2,
+        "steps[0].effects_count": 1,
+        "steps[1].conditions_count": 0,
+        "steps[0].effects[0].action": 7,
+        "steps[0].effects[0].target": 1,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].duration": 0,
+        "steps[1].conditions[0].kind": 0
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT07_073EN",
+    "base_score": 208
+  }
+}

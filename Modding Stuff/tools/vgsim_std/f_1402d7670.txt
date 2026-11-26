@@ -1,0 +1,106 @@
+; sub_1402d7670  0x1402d7670-0x1402d7918  (680 bytes)
+  1402d7670  mov qword ptr [rsp + 8], rbx
+  1402d7675  mov qword ptr [rsp + 0x10], rbp
+  1402d767a  mov qword ptr [rsp + 0x18], rsi
+  1402d767f  push rdi
+  1402d7680  push r14
+  1402d7682  push r15
+  1402d7684  sub rsp, 0x20
+  1402d7688  mov esi, dword ptr [rdx + 0xc]
+  1402d768b  mov ebp, r9d
+  1402d768e  mov r14d, r8d
+  1402d7691  mov r15, rdx
+  1402d7694  test esi, esi
+  1402d7696  je loc_1402d777c
+  1402d769c  movsx eax, cx
+  1402d769f  cmp eax, 0x151
+  1402d76a4  jg loc_1402d770d
+  1402d76a6  je loc_1402d7734
+  1402d76ac  sub eax, 0x41
+  1402d76af  cmp eax, 0xee
+  1402d76b4  ja loc_1402d777c
+  1402d76ba  lea rdx, [rip - 0x2d76c1]                            ; 0x140000000 __ImageBase (switch tables are relative to it)
+  1402d76c1  cdqe
+  1402d76c3  movzx eax, byte ptr [rdx + rax + 0x2d77a8]
+  1402d76cb  mov ecx, dword ptr [rdx + rax*4 + 0x2d7798]
+  1402d76d2  add rcx, rdx
+  1402d76d5  jmp rcx
+loc_1402d76d7:
+    ; case 178  (switch at 0x1402d76d5)
+  1402d76d7  xor ebx, ebx
+  1402d76d9  nop dword ptr [rax]
+loc_1402d76e0:
+  1402d76e0  cmp ebx, esi
+  1402d76e2  je loc_1402d7769
+  1402d76e8  movsxd rax, ebx
+  1402d76eb  mov r8d, ebp
+  1402d76ee  imul rcx, rax, 0xb98
+  1402d76f5  mov rax, qword ptr [r15 + 0x18]
+  1402d76f9  mov edx, r14d
+  1402d76fc  mov ecx, dword ptr [rcx + rax + 0x28]
+  1402d7700  call 0x1402c8220                                     ; ecompare
+  1402d7705  test al, al
+  1402d7707  jne loc_1402d777c
+  1402d7709  inc ebx
+  1402d770b  jmp loc_1402d76e0
+loc_1402d770d:
+  1402d770d  sub eax, 0x15b
+  1402d7712  cmp eax, 0x73
+  1402d7715  ja loc_1402d777c
+  1402d7717  lea rdx, [rip - 0x2d771e]                            ; 0x140000000 __ImageBase (switch tables are relative to it)
+  1402d771e  cdqe
+  1402d7720  movzx eax, byte ptr [rdx + rax + 0x2d78a4]
+  1402d7728  mov ecx, dword ptr [rdx + rax*4 + 0x2d7898]
+  1402d772f  add rcx, rdx
+  1402d7732  jmp rcx
+loc_1402d7734:
+    ; case 65, 117, 134, 145, 150, 152, 157-158, 161, 164-165, 168, 172-173, 184, 200, 209, 228, 230, 234, 236, 239, 244-245, 255, 257, 269, 275, 282, 285, 292, 299, 301, 303  (switch at 0x1402d76d5)
+    ; case 347, 373, 375, 378, 381, 399, 405, 409, 419, 421, 424, 431, 440  (switch at 0x1402d7732)
+  1402d7734  xor ebx, ebx
+loc_1402d7736:
+  1402d7736  cmp ebx, esi
+  1402d7738  je loc_1402d7769
+  1402d773a  movsxd rax, ebx
+  1402d773d  imul rcx, rax, 0xb98
+  1402d7744  mov rax, qword ptr [r15 + 0x18]
+  1402d7748  mov edi, dword ptr [rcx + rax + 0x2c]
+  1402d774c  movzx ecx, bp
+  1402d774f  call 0x1401263d0                                     ; sub_1401263d0
+  1402d7754  mov r8d, eax
+  1402d7757  mov edx, r14d
+  1402d775a  mov ecx, edi
+  1402d775c  call 0x1402c8220                                     ; ecompare
+  1402d7761  test al, al
+  1402d7763  jne loc_1402d777c
+  1402d7765  inc ebx
+  1402d7767  jmp loc_1402d7736
+loc_1402d7769:
+  1402d7769  xor al, al
+  1402d776b  jmp loc_1402d777e
+loc_1402d776d:
+    ; case 148, 204, 206, 263  (switch at 0x1402d76d5)
+    ; case 414, 427, 462  (switch at 0x1402d7732)
+  1402d776d  mov r8d, ebp
+  1402d7770  mov edx, r14d
+  1402d7773  mov ecx, esi
+  1402d7775  call 0x1402c8220                                     ; ecompare
+  1402d777a  jmp loc_1402d777e
+loc_1402d777c:
+    ; default  (switch at 0x1402d76d5)
+    ; default  (switch at 0x1402d7732)
+  1402d777c  mov al, 1
+loc_1402d777e:
+  1402d777e  mov rbx, qword ptr [rsp + 0x40]
+  1402d7783  mov rbp, qword ptr [rsp + 0x48]
+  1402d7788  mov rsi, qword ptr [rsp + 0x50]
+  1402d778d  add rsp, 0x20
+  1402d7791  pop r15
+  1402d7793  pop r14
+  1402d7795  pop rdi
+  1402d7796  ret
+  1402d7797  nop
+; jump table: 16 bytes at 0x1402d7798
+; jump index table: 239 bytes at 0x1402d77a8
+  1402d7897  nop
+; jump table: 12 bytes at 0x1402d7898
+; jump index table: 116 bytes at 0x1402d78a4

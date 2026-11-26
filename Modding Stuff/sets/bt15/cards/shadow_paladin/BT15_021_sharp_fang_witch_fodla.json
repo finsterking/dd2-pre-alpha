@@ -1,0 +1,60 @@
+{
+  "code": "BT15/021",
+  "id": 17621,
+  "base": "BT04/022",
+  "ability_table": "BT09",
+  "name": "Sharp Fang Witch, Fodla",
+  "name_jp": "鋭牙の魔女 フォドラ",
+  "reading_jp": "鋭牙の魔女 フォドラ",
+  "flavor": "That's a good boy. I'll prepare a delicious meal just for you.",
+  "illustrator": "藤ちょこ",
+  "art": "../../art/printed/BT15_021_en.png",
+  "art_jp": "../../art/printed/BT15_021_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 3,
+    "power": 9000,
+    "shield": 0,
+    "race": 7,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/002#0",
+      "set": {
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].conditions[0].filter_value": 5,
+        "steps[0].selects[0].filter_value": 5,
+        "steps[0].selects[0].grade": 0,
+        "steps[0].selects[0].grade_compare": 5,
+        "steps[0].selects[0].place": 0,
+        "steps[0].selects[0].number": "0x20002"
+      },
+      "_note": "BT04/002#0 ([CB2] placed on VC or RC, <<clan>> vanguard: deck search, call, shuffle) with [CB1], up to two grade 0 Shadow Paladins (grade compare 5 = equal), called to separate RCs: number 0x20002 and no place, as real BT05/022#0 'call them to separate (RC)' (an occupied RC may be chosen)",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {VC} or {RC}, if you have a <<Shadow Paladin>> vanguard, you may pay the cost. If you do, search your deck for up to two grade 0 <<Shadow Paladin>>, call them to separate {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{VC}か{RC}に登場した時、あなたの《シャドウパラディン》のヴァンガードがいるなら、コストを払ってよい。払ったら、あなたの山札からグレード０の《シャドウパラディン》を２枚まで探し、別々の{RC}にコールし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT15_021EN",
+    "base_score": 203
+  }
+}

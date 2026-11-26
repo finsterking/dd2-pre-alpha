@@ -1,0 +1,63 @@
+{
+  "code": "G-FC01/007",
+  "id": 31477,
+  "base": "BT09/002",
+  "ability_table": "BT09",
+  "name": "Blue Storm Marshal Dragon, Admiral Maelstrom",
+  "name_jp": "蒼嵐帥竜 アドミラル・メイルストローム",
+  "reading_jp": "蒼嵐帥竜 アドミラル・メイルストローム",
+  "flavor": "",
+  "illustrator": "村山竜大",
+  "art": "../../art/printed/G-FC01_007_en.png",
+  "art_jp": "../../art/printed/G-FC01_007_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 40,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを {VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:5377#1",
+      "_note": "Super mod row G-FC01/007#1 (their card 5377), imported as is; remapped steps[0].conditions[1].kind = 5, steps[0].conditions[1].zone = 0x360006, steps[1].conditions[1].kind = 5, steps[1].conditions[1].zone = 0x360006",
+      "set": {
+        "steps[0].conditions[1].kind": 5,
+        "steps[0].conditions[1].zone": "0x360006",
+        "steps[1].conditions[1].kind": 5,
+        "steps[1].conditions[1].zone": "0x360006"
+      },
+      "text": "{AUTO}{{VC}}{1/TURN}:[{CB:1} & Choose a face down card from your G zone, and turn it face up] When this unit's attack hits a vanguard, if it is the fourth battle of that turn or more, and if you have a heart card with \"Maelstrom\" in its card name, you may pay the cost. If you do, draw a card, choose three of your opponent's rear-guards, your opponent chooses a rear-guard from among them for each face up card named \"Blue Storm Marshal Dragon, Admiral Maelstrom\" in your G zone, and retires them.",
+      "text_jp": "{AUTO}【{VC}】{1/TURN}：[{CB:1}，あなたのＧゾーンから裏のカードを１枚選び、表にする]このユニットのアタックがヴァンガードにヒットした時、そのターンで４回目以降のバトル中で、あなたのカード名に「メイルストローム」を含むハーツカードがあるなら、コストを払ってよい。払ったら、１枚引き、相手のリアガードを３枚選び、その中から、あなたのＧゾーンの表の「蒼嵐帥竜 アドミラル・メイルストローム」１枚につき、相手は１枚選び、退却させる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Tear Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "gfc01_007",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "code": "EB10/012B",
+  "id": 16812,
+  "base": "EB02/005",
+  "ability_table": "BT09",
+  "name": "Duo Magical Mic, Shalwien",
+  "name_jp": "Duo 魔法の音杖 シャルウィーン",
+  "reading_jp": "Duo 魔法の音杖 シャルウィーン",
+  "flavor": "",
+  "illustrator": "とりしも",
+  "art": "../../art/printed/EB10_012B_en.png",
+  "art_jp": "../../art/printed/EB10_012B_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/018#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 21
+      },
+      "text": "{AUTO}{{VC}/{RC}}:[{CB:2}] When this unit's attack hits, if you have a <<Bermuda Triangle>> vanguard, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[{CB:2}]このユニットのアタックがヒットした時、あなたの《バミューダ△》のヴァンガードがいるなら、コストを払ってよい。払ったら、１枚引く。",
+      "_todo": true,
+      "_auto": "same shape as BT02/018#0: <<Nova Grappler>>-><<Bermuda Triangle>> at steps[0].conditions[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "EB10_012EN-B",
+    "base_score": 203
+  }
+}

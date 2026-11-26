@@ -1,0 +1,70 @@
+{
+  "code": "G-TCB01/001",
+  "id": 22211,
+  "base": "BT01/035",
+  "ability_table": "BT09",
+  "name": "Rikudo Stealth Dragon, Tsukumorakan",
+  "name_jp": "六道忍竜 ツクモラカン",
+  "reading_jp": "六道忍竜 ツクモラカン",
+  "flavor": "",
+  "illustrator": "碧風羽",
+  "art": "../../art/printed/G-TCB01_001_en.png",
+  "art_jp": "../../art/printed/G-TCB01_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:26067#1",
+      "set": {
+        "steps[1].effects[0].target_filter": 913,
+        "steps[1].effects[0].target_filter_value": 0
+      },
+      "_note": "Super row 26067#1: opponent keeps four hand cards, binds the rest face down (243 on 0x4000e + filter 913 not chosen); row 2 (end of turn: 0x4B000E to hand) scheduled by 65 on this card",
+      "_close": "exact (filter 913, G test engine; FC03/014 shape)",
+      "text": "{AUTO}{GB:2}:[{CB:2} & Choose a face down card from your G zone, and turn it face up] When this unit is placed on {VC}, you may pay the cost. If you do, your opponent chooses four cards from his or her hand, binds the rest face down, and at the end of that turn, your opponent puts the cards bound with this effect into his or her hand.",
+      "text_jp": "{AUTO}{GB:2}：[{CB:2}，Ｇゾーンから裏のカードを１枚選び、表にする]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、相手は自分の手札から４枚選び、残りを裏ですべてバインドし、そのターンの終了時、相手はこの効果でバインドされたカードを自分の手札に加える。",
+      "_hand": true
+    },
+    {
+      "from": "super:26067#2",
+      "_note": "Super mod hidden row G-TCB01/001#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "gtcb01_001",
+    "base_score": 183
+  }
+}

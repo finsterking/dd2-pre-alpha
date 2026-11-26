@@ -1,0 +1,69 @@
+{
+  "code": "G-CHB01/S12",
+  "id": 24212,
+  "base": "BT05/009",
+  "ability_table": "BT09",
+  "name": "Passiflora Flower Princess, Marleena",
+  "name_jp": "時計草の花乙姫 マルレーナ",
+  "reading_jp": "時計草の花乙姫 マルレーナ",
+  "flavor": "",
+  "illustrator": "椿春雨",
+  "art": "../../art/printed/G-CHB01_S12_en.png",
+  "art_jp": "../../art/printed/G-CHB01_S12_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14908#0",
+      "_note": "Super mod row G-CHB01/019#0 (their card 14908), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "[G Guardian](Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "【Ｇガーディアン】（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンに表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[あなたの手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:14908#1",
+      "_note": "Super mod row G-CHB01/019#1 (their card 14908), imported as is; remapped steps[1].conditions[0].filter_value = 426",
+      "set": {
+        "steps[1].conditions[0].filter_value": 426
+      },
+      "text": "{AUTO}:When this unit is placed on {GC}, choose one of your units. If you have two or more units with \"Ranunculus\" in their card names, or four or more units with the same card name as the chosen unit, this unit gets {SHIELD}15000 until end of that battle.",
+      "text_jp": "{AUTO}：このユニットが{GC}に登場した時、あなたのユニットを１枚選ぶ。あなたの、「ラナンキュラス」を含むユニットが２枚以上かこの効果で選んだユニットと同名のあなたのユニットが４枚以上なら、そのバトル中、このユニットの{SHIELD}15000。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-CHB01/019"
+}

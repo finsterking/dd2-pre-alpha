@@ -1,0 +1,75 @@
+{
+  "code": "BT16/077",
+  "id": 17877,
+  "base": "BT09/037",
+  "ability_table": "BT09",
+  "name": "Invitation Liberator, Rud",
+  "name_jp": "請待の解放者 ルッド",
+  "reading_jp": "請待の解放者 ルッド",
+  "flavor": "",
+  "illustrator": "伊藤未生",
+  "art": "../../art/printed/BT16_077_en.png",
+  "art_jp": "../../art/printed/BT16_077_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB03/014#1",
+      "set": {
+        "steps[0].effects[0].target_number": 3,
+        "steps[1].selects[0].number": "0x10002",
+        "steps[1].selects[0].place": 1,
+        "steps[1].selects[0].chooser": 256,
+        "steps[1].selects[0].filters": 0,
+        "steps[1].selects[0].filter": 0,
+        "steps[1].selects[0].filter_value": 0,
+        "triggers[0].join": 1,
+        "triggers[0].event": 30,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "circle_count": 1,
+        "circle": 2,
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x10001"
+      },
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "_note": "EB03/014#1's three steps: look at the top 3, up to 2 card called to open RCs, the rest to the deck bottom",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].costs[1]": "BT02/048#0:steps[0].costs[0]"
+      },
+      "text": "{AUTO}{{RC}}:[{CB:1} & Put this unit into your soul] When an attack hits a vanguard during the battle this unit boosted ({i:38}), you may pay the cost. If you do, look at three cards from the top of your deck, search for up to one card from among them, call it to an open {RC}, and put the rest on the bottom of your deck in any order.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}，このユニットをソウルに置く]このユニットが{i:38}（ブースト）したバトル中、アタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、あなたの山札の上から３枚見て、１枚まで探し、ユニットのいない{RC}にコールし、残りのカードを山札の下に好きな順番で置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT16_077EN",
+    "base_score": 209
+  }
+}

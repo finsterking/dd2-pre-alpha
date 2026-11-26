@@ -1,0 +1,67 @@
+﻿{
+    "schema":  "dd2-set-mod/v1",
+    "id":  "pr",
+    "name":  "Promo Cards (D-PR)",
+    "version":  "1.2.9",
+    "enabled":  true,
+    "priority":  40,
+    "overlay_mode":  "additive",
+    "target_exe_sha256":  "e5a4d4bbecd8d403235b90e549beacaa0b1319f716b7398211070985bcf226e1",
+    "content_counts":  {
+                           "cards":  273,
+                           "abilities":  475,
+                           "packs":  0
+                       },
+    "asset_root":  "assets",
+    "requires":  [
+                     "shared"
+                 ],
+    "set_id":  "D-PR",
+    "card_id_range":  [
+                          13198,
+                          18702
+                      ],
+    "fragments":  {
+                      "cards":  "data/cards.json",
+                      "abilities":  "data/abilities.json"
+                  },
+    "precompiled_card_rows":  {
+                                  "file":  "compiled/card_rows.bin",
+                                  "row_size":  172,
+                                  "sha256":  "5e3df61b25b918c76562f63dec020ebbb561c4b7430280877158c599998afe50"
+                              },
+    "precompiled_ability_rows":  {
+                                     "file":  "compiled/ability_rows.bin",
+                                     "row_size":  7144,
+                                     "sha256":  "3c43ae8828ecf316d128160ff97a0b092c0d55cc7ec128f4c3ef15b9d065420f"
+                                 },
+    "name_parts":  {
+                       "255":  {
+                                   "en":  "Gargrex",
+                                   "jp":  "ガルグレックス"
+                               },
+                       "256":  {
+                                   "en":  "Gravidia",
+                                   "jp":  "グラビディア"
+                               },
+                       "257":  {
+                                   "en":  "Hermit",
+                                   "jp":  "仙人"
+                               },
+                       "258":  {
+                                   "en":  "Peimonias",
+                                   "jp":  "ペイモニアス"
+                               },
+                       "259":  {
+                                   "en":  "Swordsman of the Demon\u0027s Covenant, Mizell",
+                                   "jp":  "魔の約定 剣士ミゼル"
+                               },
+                       "265":  {
+                                   "en":  "Halmveld",
+                                   "jp":  "ハルムヴェルド"
+                               }
+                   },
+    "notes":  [
+                  "1.2.9: ability rows of D-PR/1451, D-PR/1452 replaced (donor DZ-LBT02.2.1 fix (2026-11-12))"
+              ]
+}

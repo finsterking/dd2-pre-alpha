@@ -1,0 +1,80 @@
+{
+  "code": "G-FC02/017",
+  "id": 22167,
+  "base": "BT01/020",
+  "ability_table": "BT09",
+  "name": "Divine Hand, Good End Dragger",
+  "name_jp": "神の手 グッドエンド・ドラッガー",
+  "reading_jp": "神の手 グッドエンド・ドラッガー",
+  "flavor": "",
+  "illustrator": "HMK84",
+  "art": "../../art/printed/G-FC02_017_en.png",
+  "art_jp": "../../art/printed/G-FC02_017_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 42,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:25941#1",
+      "set": {
+        "steps[0].conditions[0].filter_value": 461,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x360006",
+        "steps[1].effects_count": 1,
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].action": 174,
+        "steps[1].effects[0].amount": 0,
+        "steps[2].selects[0].zone": "0x3f0000",
+        "steps[2].selects[0].filters": 0,
+        "steps[2].selects[0].filter": 0,
+        "steps[2].selects[0].filter_value": 0,
+        "steps[2].selects[0].place": 1,
+        "steps[2].selects[0].number": "0x10002",
+        "steps[2].selects[0].chooser": 0,
+        "steps[3].selects[0].zone": "0x3f0000",
+        "steps[3].selects[0].filters": 1,
+        "steps[3].selects[0].filter": 913,
+        "steps[3].selects[0].filter_value": 0,
+        "steps[3].selects[0].number": "0x1000c",
+        "steps[3].selects[0].chooser": 0
+      },
+      "_note": "Super row 25941#1: up to two grade 3 deck cards remembered (174), one of them called (0x3F, mode 2), the other ridden as REST (0x3F + filter 913 value 0, 167), shuffle",
+      "_close": "ok (inferred: ride 167 from the remembered deck card; filter 913 list 0 = the call step's select, gfix-checker-2)",
+      "text": "{AUTO}{{VC}}:[{CB:1} & Choose a card from your hand, and put it into your soul] At the end of the battle that this unit attacked a vanguard, if you have a heart card with \"Bad End\" in its card name, you may pay the cost. If you do, put this unit into your G zone face up, search your deck for up to two grade 3 cards, choose one from among them, call it to an open {RC}, ride the rest as {REST}, and shuffle your deck.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}，手札から１枚選び、ソウルに置く]このユニットがヴァンガードにアタックしたバトルの終了時、あなたの「バッドエンド」を含むハーツカードがあるなら、コストを払ってよい。払ったら、このユニットをＧゾーンに表で置き、山札からグレード３のカードを２枚まで探し、その中から、１枚選び、ユニットのいない{RC}にコールし、残りを{REST}でライドし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "gfc02_017",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "code": "G-CHB02/025",
+  "id": 24275,
+  "base": "BT09/030",
+  "ability_table": "BT09",
+  "name": "Deity Spirit Loyalist, Kumano-kusubi",
+  "name_jp": "神魂烈士 クマノクスビ",
+  "reading_jp": "神魂烈士 クマノクスビ",
+  "flavor": "",
+  "illustrator": "瞑丸イヌチヨ",
+  "art": "../../art/printed/G-CHB02_025_en.png",
+  "art_jp": "../../art/printed/G-CHB02_025_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15396#0",
+      "_note": "Super mod row G-CHB02/025#0 (their card 15396), imported as is; remapped steps[1].selects[0].filter = 8, steps[1].selects[0].filter_value = 61",
+      "set": {
+        "steps[1].selects[0].filter": 8,
+        "steps[1].selects[0].filter_value": 61
+      },
+      "text": "{AUTO}{{RC}}Oracle (Active when you have five or more cards in your hand):[{CB:1}] When an attack hits a vanguard during the battle that this unit boosted ({i:38}), you may pay the cost. If you do, look at five cards from the top of your deck, search for up to one card with the oracle ability from among them, reveal it, put it into your hand, and put the rest on the bottom of your deck in any order. If you put a card into your hand, put this unit into your soul.",
+      "text_jp": "{AUTO}【{RC}】神託（あなたの手札が５枚以上で有効）：[{CB:1}]このユニットがブーストしたバトル中、アタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、あなたの山札の上から５枚見て、神託能力を持つカードを１枚まで探し、公開し、手札に加え、残りのカードを山札の下に好きな順番で置く。手札に加えたら、このユニットをソウルに置く。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 61
+      },
+      "_close": "exact",
+      "_note": "Oracle marker row: keyword 61 (filter 8 = 61 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCHB02_025EN",
+    "base_score": 209
+  }
+}

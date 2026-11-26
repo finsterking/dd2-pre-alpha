@@ -1,0 +1,60 @@
+{
+  "code": "BT15/053",
+  "id": 17653,
+  "base": "BT09/037",
+  "ability_table": "BT09",
+  "name": "Sharp Point Liberator, Gold Lancer",
+  "name_jp": "鋭鋒の解放者 ゴールドランサー",
+  "reading_jp": "鋭鋒の解放者 ゴールドランサー",
+  "flavor": "My spear shall call forth flashes. The sacred light which cuts through limits.",
+  "illustrator": "田口美穂",
+  "art": "../../art/printed/BT15_053_en.png",
+  "art_jp": "../../art/printed/BT15_053_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/075#1",
+      "entries": {
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps[0].conditions[0].filter_value": 6,
+        "steps[0].costs[0].filter_value": 6,
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 278
+      },
+      "_note": "BT04/075#1 (same shape: [discard a grade 3 <<clan>>] placed on RC, search the deck for a named card, reveal, hand, shuffle) with <<clan>> 6, a vanguard condition (may pay) and Solitary Liberator, Gancelot (part 278, BT14's card)",
+      "text": "{AUTO}:[Choose a grade 3 <<Gold Paladin>> from your hand, and discard it] When this unit is placed on {RC}, if you have a <<Gold Paladin>> vanguard, you may pay the cost. If you do, search your deck for up to one card named \"Solitary Liberator, Gancelot\", reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}：[あなたの手札からグレード３の《ゴールドパラディン》を１枚選び、捨てる]このユニットが{RC}に登場した時、あなたの《ゴールドパラディン》のヴァンガードがいるなら、コストを払ってよい。払ったら、あなたの山札から「孤高の解放者 ガンスロッド」を１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT15_053EN",
+    "base_score": 209
+  }
+}

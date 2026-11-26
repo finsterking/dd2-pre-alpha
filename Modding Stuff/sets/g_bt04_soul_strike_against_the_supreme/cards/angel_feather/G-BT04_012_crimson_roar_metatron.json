@@ -1,0 +1,69 @@
+{
+  "code": "G-BT04/012",
+  "id": 31752,
+  "base": "BT09/005",
+  "ability_table": "BT09",
+  "name": "Crimson Roar, Metatron",
+  "name_jp": "真紅の伝承 メタトロン",
+  "reading_jp": "真紅の伝承 メタトロン",
+  "flavor": "",
+  "illustrator": "NINNIN",
+  "art": "../../art/printed/G-BT04_012_en.png",
+  "art_jp": "../../art/printed/G-BT04_012_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 4,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 9,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:5992#0",
+      "_note": "Super mod row G-BT04/012#0 (their card 5992), imported as is; remapped steps[0].effects[1].target = 0x1f0000, steps[0].effects[2].target = 0x1f0000",
+      "set": {
+        "steps[0].effects[1].target": "0x1f0000",
+        "steps[0].effects[2].target": "0x1f0000"
+      },
+      "text": "{ACT}{{VC}}{1/TURN}{LB:4}(This ability is active if you have four or more damage):[Choose one of your rear-guards, and put it into your damage zone face up] Choose a card from your damage zone, call it to {RC}, and if you have a card named \"Crimson Impact, Metatron\" in your soul, until end of turn, that unit gets {POWER}3000, and \"{AUTO}{{RC}}:[{CB:1} & Put this unit into your damage zone face up] When this unit's attack hits a vanguard, you may pay the cost. If you do, choose a face up card from your damage zone, and put it into your hand.\".",
+      "text_jp": "{ACT}【{VC}】{1/TURN}{LB:4}：[あなたのリアガードを１枚選び、ダメージゾーンに表で置く]あなたのダメージゾーンから１枚選び、{RC}にコールし、あなたのソウルに「真紅の奇跡 メタトロン」があるなら、そのターン中、そのユニットの{POWER}3000し、『{AUTO}【{RC}】：[{CB:1}，このユニットをダメージゾーンに表で置く]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、あなたのダメージゾーンから表のカードを１枚選び、手札に加える。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:5992#1",
+      "_note": "Super mod row G-BT04/012#1 (their card 5992), imported as is",
+      "text": "{ACT}{{VC}}{1/TURN}:[Choose one of your rear-guards, and put it into your soul] Choose a card from your soul, put it into your damage zone face up, choose a face up card from your damage zone, and call it to {RC}.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[あなたのリアガードを１枚選び、ソウルに置く]あなたのソウルから１枚選び、ダメージゾーンに表で置き、あなたのダメージゾーンから表のカードを１枚選び、{RC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:5992#2",
+      "_note": "Super mod hidden row G-BT04/012#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT04_012EN",
+    "base_score": 189
+  }
+}

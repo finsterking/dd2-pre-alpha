@@ -1,0 +1,64 @@
+{
+  "code": "BT13/026",
+  "id": 14856,
+  "base": "BT09/034",
+  "ability_table": "BT09",
+  "name": "Beast Deity, Max Beat",
+  "name_jp": "獣神 マックスビート",
+  "reading_jp": "獣神 マックスビート",
+  "flavor": "",
+  "illustrator": "石田バル",
+  "art": "../../art/printed/BT13_026_en.png",
+  "art_jp": "../../art/printed/BT13_026_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT05/006#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps[0].conditions[0].filter_value": 13,
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 162,
+        "steps[0].selects[0].zone": "0x30006",
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 16,
+        "steps[0].selects[0].filter_value": 13
+      },
+      "_note": "BT05/006#0 (stands in your battle phase, a RG stands) with [CB1-Beast Deity], another Nova Grappler RG, any column",
+      "text": "{AUTO}{{RC}}:[{CB:1}-card with \"Beast Deity\" in its card name] During your battle phase, when this unit {STAND}, if you have a <<Nova Grappler>> vanguard, you may pay the cost. If you do, choose one of your other <<Nova Grappler>> rear-guards, and {STAND} it.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}-カード名に「獣神」を含むカード]あなたのバトルフェイズ中、このユニットが{STAND}した時、あなたの《ノヴァグラップラー》のヴァンガードがいるなら、コストを払ってよい。払ったら、他のあなたの《ノヴァグラップラー》のリアガードを１枚選び、{STAND}する。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT13_026EN",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "code": "G-TD03/001",
+  "id": 31041,
+  "base": "BT05/009",
+  "ability_table": "BT09",
+  "name": "Flower Princess of Spring, Arborea",
+  "name_jp": "春色の花乙姫 アルボレア",
+  "reading_jp": "春色の花乙姫 アルボレア",
+  "flavor": "",
+  "illustrator": "ひと和",
+  "art": "../../art/printed/G-TD03_001_en.png",
+  "art_jp": "../../art/printed/G-TD03_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 54,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "text": "(This card cannot be in your main deck)",
+      "text_jp": "（Ｇユニットはメインデッキに入れることができない）",
+      "_todo": true,
+      "_auto": "same shape as DZ-BT06/005#0"
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_note": "the Stride rule's text; its row (kind 8, cost 0x3001b, DZ-BT06/005#0) is on paragraph #0, as on retail DZ-BT06/005",
+      "_close": "exact: Stride works from the #0 row (engine gunits.c, user-confirmed 2026-10-30 on G-TD01/001)",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down. (When this card strides, it gains the power and card name of one heart. At the end of the turn, return it face up)",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように1枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。（超越した時、ハーツ１枚のパワーとカード名を得る。このユニットは、ターンの終わりに表で戻る）",
+      "_hand": true
+    },
+    {
+      "from": "BT08/028#1",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "kind": 2,
+        "steps[0].selects[0].zone": "0x30001",
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[1].effects[1].target": "0x1f0000",
+        "steps[1].effects[1].amount": 2000,
+        "steps[1].effects[1].duration": 1,
+        "steps[1].effects[2].target": 1,
+        "triggers[0].join": 1,
+        "triggers[0].event": 14,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "circle_count": 1,
+        "circle": 1
+      },
+      "_note": "BT08/028#1 (choose a rear-guard, same-name deck search, call, shuffle) on event 14: VC: attack hits a vanguard, the called unit +2000 until end of turn",
+      "entries": {
+        "steps[1].effects[1]": "BT09/092#0:steps[0].effects[0]",
+        "steps[1].effects[2]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "text": "{AUTO}{{VC}}:When this unit's attack hits a vanguard, choose one of your rear-guards, search your deck for up to one card with the same card name as that unit, call it to {RC}, shuffle your deck, and the unit called with this effect gets {POWER}2000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】：このユニットのアタックがヴァンガードにヒットした時、あなたのリアガードを１枚選び、あなたの山札からそのユニットと同じカード名のカードを１枚まで探し、{RC}にコールし、その山札をシャッフルし、この効果でコールされたユニットはそのターン中、{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD03_001EN",
+    "base_score": 203
+  }
+}

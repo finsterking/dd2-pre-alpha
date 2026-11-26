@@ -1,0 +1,63 @@
+{
+  "code": "BT15/096",
+  "id": 17696,
+  "base": "BT04/061",
+  "ability_table": "BT09",
+  "name": "Machining Papilio",
+  "name_jp": "マシニング・パピリオ",
+  "reading_jp": "マシニング・パピリオ",
+  "flavor": "Doesn't it smell nice? Now fall asleep for eternity.",
+  "illustrator": "増田幹生",
+  "art": "../../art/printed/BT15_096_en.png",
+  "art_jp": "../../art/printed/BT15_096_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 23,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 3,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/076#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]"
+      },
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "triggers[0].join": 1,
+        "triggers[0].event": 2,
+        "triggers[1].join": 0,
+        "triggers[1].event": 0,
+        "steps[0].conditions[0].filter_value": 23
+      },
+      "_note": "BT02/076#0 ([CB2] placed on VC or RC: an opponent's rear-guard cannot stand) on event 2 only, no cost, Megacolony vanguard",
+      "text": "{AUTO}:When this unit is placed on {RC}, if you have a <<Megacolony>> vanguard, choose one of your opponent's rear-guards, and that unit cannot {STAND} during your opponent's next stand phase.",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時、あなたの《メガコロニー》のヴァンガードがいるなら、相手のリアガードを１枚選び、そのユニットは、次の相手のスタンドフェイズ中、{STAND}できない。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Insect"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT15_096EN",
+    "base_score": 203
+  }
+}

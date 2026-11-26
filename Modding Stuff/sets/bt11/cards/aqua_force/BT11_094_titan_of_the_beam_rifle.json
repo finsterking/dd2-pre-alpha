@@ -1,0 +1,66 @@
+{
+  "code": "BT11/094",
+  "id": 13294,
+  "base": "BT09/026",
+  "ability_table": "BT09",
+  "name": "Titan of the Beam Rifle",
+  "name_jp": "光学小銃の巨人兵",
+  "reading_jp": "光学小銃の巨人兵",
+  "flavor": "",
+  "illustrator": "Hirokorin",
+  "art": "../../art/printed/BT11_094_en.png",
+  "art_jp": "../../art/printed/BT11_094_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 21,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Beam_Green"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0006#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/025#0:steps[0].conditions[0]"
+      },
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "flags": 0,
+        "steps[0].conditions[0].filters": 2,
+        "steps[0].conditions[0].filter": 16,
+        "steps[0].conditions[0].filter_value": 22,
+        "steps[0].conditions[0].filter2": 8,
+        "steps[0].conditions[0].filter2_value": 26,
+        "steps[0].conditions[0].count": 1,
+        "steps[0].effects[0].amount": 3000
+      },
+      "text": "{AUTO}{{VC}/{RC}}:When this unit attacks, if you have an <<Aqua Force>> vanguard or rear-guard with {LB:4}, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：このユニットがアタックした時、あなたの{LB:4}を持つ《アクアフォース》の、ヴァンガードかリアガードがいるなら、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Golem"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT11_094EN",
+    "base_score": 209
+  }
+}

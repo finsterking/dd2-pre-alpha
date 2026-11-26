@@ -1,0 +1,85 @@
+{
+  "code": "BT17/056",
+  "id": 12756,
+  "base": "BT08/014",
+  "ability_table": "BT09",
+  "name": "Camellia Musketeer, Tamara",
+  "name_jp": "椿の銃士 タマラ",
+  "reading_jp": "椿の銃士 タマラ",
+  "flavor": "",
+  "illustrator": "toi8",
+  "art": "../../art/printed/BT17_056_en.png",
+  "art_jp": "../../art/printed/BT17_056_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "entries": {
+        "steps[0].selects[0]": "BT01/008#1:steps[0].selects[0]",
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[3].effects[0]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "set": {
+        "steps[0].selects[0].zone": "0x30001",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 0,
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 167,
+        "steps": 4,
+        "steps[1].effects[0].target_number": 4,
+        "steps[2].selects[0].zone": "0x1a001f",
+        "steps[2].selects[0].number": "0x10002",
+        "steps[2].selects[0].place": 0,
+        "steps[2].selects[0].chooser": 256,
+        "steps[2].selects[0].filters": 0,
+        "steps[2].selects[0].filter": 0,
+        "steps[2].selects[0].filter_value": 0,
+        "steps[3].effects[0].target": 1
+      },
+      "clear": [
+        "steps[0].effects[0]",
+        "steps[1].conditions[0]",
+        "steps[1].costs[0]"
+      ],
+      "_note": "BT04/013#0 frame (placed on RC) [CB1 of Musketeer cards] (may pay): one of your rear-guards chosen; then look at four, up to one card with the same name as that unit (zone low 0x1f) to RC, shuffle",
+      "_close": "exe-checked 2026-11-09 (notes/vgsim/guess_audit_20261109.md): zone low 0x1f (0x1400b60fe) takes the LIVE card of the last record chosen in select 0 and adds a same-name criterion to the query, whatever the zone high; the choice is in an earlier step, as the exe needs",
+      "steps": {
+        "1": "EB03/014#1:0",
+        "2": "EB03/014#1:1"
+      },
+      "text": "{AUTO}:[{CB:1}-card with \"Musketeer in its card name] When this unit is placed on {RC}, you may pay the cost. If you do, choose one of your rear-guards, look at four cards from the top of your deck, search for up to one card with the same card name as that unit, call it to {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}：[{CB:1}-カード名に「銃士」を含むカード]このユニットが{RC}に登場した時、コストを払ってよい。払ったら、あなたのリアガードを１枚選び、あなたの山札の上から４枚見て、そのユニットと同名のカードを１枚まで探し、{RC}にコールし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT17_056EN",
+    "base_score": 208
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "code": "EB11/011",
+  "id": 9511,
+  "base": "BT04/024",
+  "ability_table": "BT09",
+  "name": "Witch of Reality, Femme",
+  "name_jp": "現の魔女 ファム",
+  "reading_jp": "現の魔女 ファム",
+  "flavor": "",
+  "illustrator": "りりんら",
+  "art": "../../art/printed/EB11_011_en.png",
+  "art_jp": "../../art/printed/EB11_011_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT05/014#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 410
+      },
+      "text": "{AUTO}{{RC}}:When this unit attacks, if you have a vanguard with \"Witch\" in its card name, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがアタックした時、あなたのカード名に「魔女」を含むヴァンガードがいるなら、そのバトル中、このユニットの{POWER}3000。",
+      "_todo": true,
+      "_auto": "same shape as BT05/014#0: \"Blaster\"->\"Witch\" at steps[0].conditions[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "EB11_011EN",
+    "base_score": 203
+  }
+}

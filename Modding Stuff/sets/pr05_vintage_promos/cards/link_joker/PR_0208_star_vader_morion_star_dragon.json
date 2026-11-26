@@ -1,0 +1,61 @@
+{
+  "code": "PR/0208",
+  "id": 27212,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Star-vader, Morion Star Dragon",
+  "name_jp": "星輝兵 モリオンスター・ドラゴン",
+  "reading_jp": "星輝兵 モリオンスター・ドラゴン",
+  "flavor": "",
+  "illustrator": "Azusa",
+  "art": "../../art/printed/PR_0208_en.png",
+  "art_jp": "../../art/printed/PR_0208_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 25,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:4250#0",
+      "_note": "Super mod row PR/0208#0 (their card 4250), imported as is; remapped steps[0].selects[0].filter_value = 12661",
+      "set": {
+        "steps[0].selects[0].filter_value": 12661,
+        "flags": "0x10000"
+      },
+      "text": "{AUTO}:[{CB:1} & {SB:1}] When this unit is placed on {VC}, you may pay the cost. If you do, search your deck for up to one card named \"Star-vader, Garnet Star Dragon\", reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}：[{CB:1}，{SB:1}]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、あなたの山札から「星輝兵 ガーネットスター・ドラゴン」を１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "super:4250#1",
+      "_note": "Super mod row PR/0208#1 (their card 4250), imported as is",
+      "text": "{AUTO}{{VC}}:When this unit attacks a vanguard, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0208",
+    "base_score": 139
+  }
+}

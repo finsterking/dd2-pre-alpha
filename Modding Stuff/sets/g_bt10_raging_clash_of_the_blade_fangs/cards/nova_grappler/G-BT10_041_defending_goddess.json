@@ -1,0 +1,61 @@
+{
+  "code": "G-BT10/041",
+  "id": 25141,
+  "base": "BT02/019",
+  "ability_table": "BT09",
+  "name": "Defending Goddess",
+  "name_jp": "ディフェンディング・ゴッデス",
+  "reading_jp": "ディフェンディング・ゴッデス",
+  "flavor": "",
+  "illustrator": "沖路",
+  "art": "../../art/printed/G-BT10_041_en.png",
+  "art_jp": "../../art/printed/G-BT10_041_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 6,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15703#0",
+      "_note": "Super mod row G-BT10/041#0 (their card 15703), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:15703#1",
+      "_note": "Super mod row G-BT10/041#1 (their card 15703), imported as is; remapped steps[2].selects[0].filter = 8, steps[2].selects[0].filter_value = 51",
+      "set": {
+        "steps[2].selects[0].filter": 8,
+        "steps[2].selects[0].filter_value": 51
+      },
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {GC} from hand during the battle that your vanguard was attacked, you may pay the cost. If you do, call five cards from the top of your deck to {GC}, choose one of your guardians with the rush ability, and it gets {SHIELD}10000 until end of that battle.",
+      "text_jp": "{AUTO}：[{CB:1}]あなたのヴァンガードがアタックされているバトル中、このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたの山札の上から５枚を{GC}にコールし、あなたの闘魂能力を持つガーディアンを１枚選び、そのバトル中、{SHIELD}10000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Alien"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT10_041EN",
+    "base_score": 203
+  }
+}

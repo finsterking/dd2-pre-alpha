@@ -1,0 +1,62 @@
+{
+  "code": "G-CHB01/010",
+  "id": 24110,
+  "base": "BT03/018",
+  "ability_table": "BT09",
+  "name": "Holy Dragon, Legit Sword Dragon",
+  "name_jp": "神聖竜 レジットソード・ドラゴン",
+  "reading_jp": "神聖竜 レジットソード・ドラゴン",
+  "flavor": "",
+  "illustrator": "ショースケ",
+  "art": "../../art/printed/G-CHB01_010_en.png",
+  "art_jp": "../../art/printed/G-CHB01_010_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 22,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:14899#1",
+      "_note": "Super mod row G-CHB01/010#1 (their card 14899), imported as is; remapped steps[1].selects[0].filter_value = 503, steps[1].conditions[0].kind = 5, steps[1].conditions[0].zone = 0x360006",
+      "set": {
+        "steps[1].selects[0].filter_value": 503,
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[0].zone": "0x360006"
+      },
+      "text": "{ACT}{{VC}}{1/TURN}:[{CB:1}] If you have a heart card with \"Alfred\" or \"Blaster\" in its card name, search your deck for up to one grade 2 or less card with \"Swordsman of Light\" or \"Blaster\" in its card name, call it to {RC}, shuffle your deck, and that unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{CB:1}]あなたの、「アルフレッド」か「ブラスター」を含むハーツカードがあるなら、山札から、「光の剣士」か「ブラスター」を含むグレード２以下のカードを１枚まで探し、{RC}にコールし、山札をシャッフルし、そのターン中、そのユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cosmo Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GCHB01_010EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "code": "BT11/099",
+  "id": 13299,
+  "base": "BT09/060",
+  "ability_table": "BT09",
+  "name": "Battle Siren, Cagli",
+  "name_jp": "戦場の歌姫 カーリ",
+  "reading_jp": "戦場の歌姫 カーリ",
+  "flavor": "",
+  "illustrator": "Hirokorin",
+  "art": "../../art/printed/BT11_099_en.png",
+  "art_jp": "../../art/printed/BT11_099_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "WaterGun"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT08/091#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/048#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "BT09/012#1:steps[0].effects[0]"
+      },
+      "set": {
+        "triggers[0].filter_value": 22,
+        "steps[0].effects[0].amount": 1,
+        "triggers[0].filters": 2,
+        "triggers[0].filter2": 8,
+        "triggers[0].filter2_value": 26
+      },
+      "text": "{AUTO}{{RC}}:[Put this unit into your soul] When an attack hits a vanguard during the battle that this unit boosted ({i:38}) an <<Aqua Force>> with {LB:4}, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]このユニットが{LB:4}を持つ《アクアフォース》を{i:38}（ブースト）したバトル中、アタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT11_099EN",
+    "base_score": 209
+  }
+}

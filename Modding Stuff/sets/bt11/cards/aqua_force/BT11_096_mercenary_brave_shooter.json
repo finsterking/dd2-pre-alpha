@@ -1,0 +1,62 @@
+{
+  "code": "BT11/096",
+  "id": 13296,
+  "base": "BT09/027",
+  "ability_table": "BT09",
+  "name": "Mercenary Brave Shooter",
+  "name_jp": "遊撃のブレイブ・シューター",
+  "reading_jp": "遊撃のブレイブ・シューター",
+  "flavor": "",
+  "illustrator": "Morechand",
+  "art": "../../art/printed/BT11_096_en.png",
+  "art_jp": "../../art/printed/BT11_096_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 1,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "BeamSlash"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/010#0",
+      "entries": {
+        "steps[0].conditions[1]": "EB03/007#1:steps[0].conditions[0]"
+      },
+      "set": {
+        "triggers[0].event": 3,
+        "steps[0].conditions[0].filter_value": 22,
+        "steps[0].conditions[1].zone": "0x30004",
+        "steps[0].conditions[1].count": 2,
+        "steps[0].conditions[1].count_compare": 2,
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "BT04/010#0 (RC, clan vanguard) on event 3 (attacks) + EB03/007#1's count: your {REST} rear-guards (0x30004) two or less, +3000",
+      "text": "{AUTO}{{RC}}:When this unit attacks, if you have an <<Aqua Force>> vanguard, and the number of {REST} rear-guards you have is two or less, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがアタックした時、あなたの《アクアフォース》のヴァンガードがいて、あなたの{REST}しているリアガードが２枚以下なら、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Aquaroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT11_096EN",
+    "base_score": 209
+  }
+}

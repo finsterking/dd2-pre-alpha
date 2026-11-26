@@ -1,0 +1,53 @@
+{
+  "code": "BT13/096",
+  "id": 14926,
+  "base": "BT08/037",
+  "ability_table": "BT09",
+  "name": "Swimming Patrol Seal Soldier",
+  "name_jp": "巡回遊泳のアザラシ兵",
+  "reading_jp": "巡回遊泳のアザラシ兵",
+  "flavor": "",
+  "illustrator": "樹人",
+  "art": "../../art/printed/BT13_096_en.png",
+  "art_jp": "../../art/printed/BT13_096_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/029#0",
+      "set": {
+        "steps[0].selects[0].filter_value": 22
+      },
+      "text": "{ACT}{{RC}}:[{REST} this unit] Choose another of your <<Aqua Force>>, and that unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】：[このユニットを{REST}する]他のあなたの《アクアフォース》を１枚選び、そのターン中、{POWER}2000。",
+      "_todo": true,
+      "_auto": "same shape as BT04/029#0: <<Dimension Police>>-><<Aqua Force>> at steps[0].selects[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT13_096EN",
+    "base_score": 208
+  }
+}

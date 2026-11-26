@@ -1,0 +1,67 @@
+{
+  "code": "BT11/042",
+  "id": 13242,
+  "base": "BT09/060",
+  "ability_table": "BT09",
+  "name": "Starting Ripple, Alecs",
+  "name_jp": "始まりの波紋 アレックス",
+  "reading_jp": "始まりの波紋 アレックス",
+  "flavor": "",
+  "illustrator": "りりんら",
+  "art": "../../art/printed/BT11_042_en.png",
+  "art_jp": "../../art/printed/BT11_042_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 1,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Slash_Water"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB03/015#0",
+      "set": {
+        "triggers[0].filter_value": 13295,
+        "steps[1].selects[0].filter_value": 13218,
+        "steps[1].selects[0].filter2_value": 13241
+      },
+      "_note": "EB03/015#0 (Vortimer: ridden by X -> look at 7, search Y or Z) with Sotirio / Genovious / Pavroth",
+      "text": "{AUTO}:When a card named \"Silent Ripple, Sotirio\" rides this unit, look at up to seven cards from the top of your deck, search for up to one card named \"Thundering Ripple, Genovious\" or \"Rising Ripple, Pavroth\" from among them, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}：「静かなる波紋 ソティリオ」がこのユニットにライドした時、あなたの山札の上から７枚まで見て、「轟く波紋 ジノビオス」か「高まる波紋 パヴロス」を１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/023#1",
+      "set": {
+        "triggers[0].filter_value": 13295,
+        "triggers[0].filter2_value": 22
+      },
+      "_note": "BT09/023#1 (ridden by a <<clan>> not named X -> may call this card) with Sotirio and clan 22",
+      "text": "{AUTO}:When an <<Aqua Force>> not named \"Silent Ripple, Sotirio\" rides this unit, you may call this card to {RC}.",
+      "text_jp": "{AUTO}：「静かなる波紋 ソティリオ」以外の《アクアフォース》がこのユニットにライドした時、このカードを{RC}にコールしてよい。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Aquaroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT11_042EN",
+    "base_score": 209
+  }
+}

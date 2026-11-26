@@ -1,0 +1,62 @@
+# G-BT08 from the Super mod's rows
+
+imported: 165, hidden imported: 48, flagged: 39, kind count differs: 7, auto: stride grade +2: 6, hidden flagged: 3, not in pool: 3
+
+- G-BT08/001 #1 Mythical Hellsky Beast, Fenrir: 14288#1: numbers our cards never use: action 930
+- G-BT08/001 #2 Mythical Hellsky Beast, Fenrir: 14288#2: numbers our cards never use: action 909
+- G-BT08/004 #1 Golden Dragon, Glorious Reigning Dragon: 14293#1: action 905 amount 1 / None: no mapping
+- G-BT08/006 #1 Genesis Dragon, Flageolet Messiah: 14295#1: action 905 amount 1 / 1: no mapping; numbers our cards never use: action 909
+- G-BT08/007 #1 Glanzend Vampir: 14296#1: filter 9 value 0x29000001 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT08/008 #1 Carnivorous Megatrick, Prana: 14297#1: action 905 amount 1 / None: no mapping
+- G-BT08/009 #1 Tempest-calling Pirate King, Goauche: 14298#1: action 905 amount 2097153 / 20: no mapping
+- G-BT08/010 #1 Flower Princess of Balmy Breeze, Ilmatar: 14299#1: numbers our cards never use: action 909
+- G-BT08/014 hidden row 3 (ours would be 3): event 499 with filter 9 0x780002fc: no mapping (EV499; sub-event 6); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT08/015 Stake Fetter, Thviti: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-BT08/015: old-text trigger, their first AUTO 14468#0 imported
+- G-BT08/020 Rampage Shade: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-BT08/020: old-text trigger, their first AUTO 14473#0 imported
+- G-BT08/021 #1 Flower Princess of Autumn Scenery, Verna: 14474#1: filter 9 value 0x29800000 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT08/025 #1 Stilling Jewel Knight, Estelle: 14478#1: numbers our cards never use: action 938
+- G-BT08/030 #2 Secret Elsie: 14483#2: cond 808 subject_value 20 count 1 cmp 1: no mapping; numbers our cards never use: action 938
+- G-BT08/031 #0 Star-vader, Infinite Distarv: 14484#0: filter 9 value 0x29000000 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT08/032 #0 Punishment Deletor, Gieron: 14485#0: filter 9 value 0x28000002 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT08/032 #1 Punishment Deletor, Gieron: 14485#1: filter 9 0x2000002 in steps[0].conditions[0]: by hand
+- G-BT08/036 #0 Barking Dragon Tamer: 14489#0: action 912 amount 0x401 cond_kind 0x10007: no mapping; action 905 amount 2097153 / 15: no mapping
+- G-BT08/041 #0 Summer's Height Flower Maiden, Marjukka: 14494#0: event 499 with filter 9 0x27000034: no mapping (EV499; sub-event 10)
+- G-BT08/042 #0 Warden of Arboros, Airi: 14495#0: numbers our cards never use: action 902
+- G-BT08/043 #1 Sunwheel Maiden, Rauni: 14496#1: steps[0].effects[0].amount = 14494 is a Super G card id
+- G-BT08/051: not in the Super pool
+- G-BT08/056 #1 Battle Maiden, Azusa: 14508#1: event 499 with filter 9 0x780002fc: no mapping (EV499; sub-event 6); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT08/057 #1 Battle Maiden, Kotonoha: 14509#1: event 499 with filter 9 0x780002fc: no mapping (EV499; sub-event 6); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT08/061 #1 Fetter Creator, Van: 14513#1: event 499 with filter 9 0x780002fc: no mapping (EV499; sub-event 9); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT08/061 #2 Fetter Creator, Van: 14513#2: numbers our cards never use: event 269
+- G-BT08/066 #0 Drill Monk of the Fierce Foot: 14518#0: filter 9 value 0x16000001 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT08/068 #0 Star-vader, Gemingar Dragon: 14520#0: filter 9 value 0x16000002 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT08/081 #0 Magical Boxtreamer: 14533#0: numbers our cards never use: cond 370
+- G-BT08/089 #0 Carl the Ghostie: 14541#0: event 499 with filter 9 0x780002fc: no mapping (EV499; sub-event 11); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT08/090 #1 Bale the Ghostie: 14542#1: numbers our cards never use: cond 402
+- G-BT08/091 #0 Witch Doctor of the Seven Seas, Raistutor: 14543#0: filter 9 value 0x29020014 is not a card id (a Super-only meaning: G sentinels' 0x2000002); numbers our cards never use: action 909
+- G-BT08/091 hidden row 1 (ours would be 1): zone low 0x48: no card of ours uses it (their own meaning); filter 9 value 0x29800000 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT08/095 #0 Arboros Compost Dragon: 14547#0: numbers our cards never use: action 909
+- G-BT08/096 #1 Battle Maiden of the South Wind, Plume: 14548#1: numbers our cards never use: action 902
+- G-BT08/098 #0 Screen of Arboros, Aila: 14550#0: filter 9 value 0x29000000 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT08/099 hidden row 1 (ours would be 1): numbers our cards never use: action 909
+- G-BT08/104 Rain Elemental, Pichan: 1 paragraph(s) of kind 1, Super has 0: whole card by hand
+- G-BT08/S02 #1 Golden Dragon, Glorious Reigning Dragon: 14559#1: action 905 amount 1 / None: no mapping
+- G-BT08/S04 #1 Genesis Dragon, Flageolet Messiah: 14561#1: action 905 amount 1 / 1: no mapping; numbers our cards never use: action 909
+- G-BT08/S05 #1 Glanzend Vampir: 14562#1: filter 9 value 0x29000001 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT08/S06 #1 Carnivorous Megatrick, Prana: 14563#1: action 905 amount 1 / None: no mapping
+- G-BT08/S07 #1 Tempest-calling Pirate King, Goauche: 14564#1: action 905 amount 2097153 / 20: no mapping
+- G-BT08/S08 #1 Flower Princess of Balmy Breeze, Ilmatar: 14565#1: numbers our cards never use: action 909
+- G-BT08/S12 #1 Flower Princess of Autumn Scenery, Verna: 14569#1: filter 9 value 0x29800000 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT08/S20 Stake Fetter, Thviti: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-BT08/S20: old-text trigger, their first AUTO 14577#0 imported
+- G-BT08/S22: not in the Super pool
+- G-BT08/S24 Blink Messiah: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-BT08/S24: old-text trigger, their first AUTO 14580#0 imported
+- G-BT08/S26: not in the Super pool
+- G-BT08/S28 Darkside Sword Master: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-BT08/S28: old-text trigger, their first AUTO 14583#0 imported
+- G-BT08/S32 Rampage Shade: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-BT08/S32: old-text trigger, their first AUTO 14586#0 imported
+- G-BT08/S33 #1 Ranunculus in Glorious Bloom, Ahsha: 14587#1: action 905 amount 2 / -4: no mapping; action 905 amount 3 / -6: no mapping

@@ -1,0 +1,64 @@
+{
+  "code": "BT16/085",
+  "id": 17885,
+  "base": "BT09/096",
+  "ability_table": "BT09",
+  "name": "Ketchgal Liberator",
+  "name_jp": "きゃっちがる・解放者",
+  "reading_jp": "きゃっちがる・解放者",
+  "flavor": "",
+  "illustrator": "木志田コテツ",
+  "art": "../../art/printed/BT16_085_en.png",
+  "art_jp": "../../art/printed/BT16_085_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB03/028#0",
+      "entries": {
+        "steps[0].costs[0]": "BT09/047#0:steps[0].costs[1]",
+        "steps[1].effects[1]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "steps[0].effects[0].target_number": 3,
+        "steps[1].selects[0].filters": 1,
+        "steps[1].selects[0].filter": 3,
+        "steps[1].selects[0].filter_value": 17885,
+        "steps[1].effects[1].target": 1
+      },
+      "_note": "EB03/028#0 (placed on RC from your deck, event 210, look at the top N, call one, may pay) with [put this unit on the bottom of your deck], look at three, up to one card NOT named Ketchgal Liberator (filter 3) called, shuffle",
+      "text": "{AUTO}:[Put this unit on the bottom of your deck] When this unit is placed on {RC} from your deck, you may pay the cost. If you do, look at three cards from the top of your deck, search for up to one card other than a card named \"Ketchgal Liberator\" from among them, call it to an open {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}：[このユニットを山札の下に置く]このユニットが山札から{RC}に登場した時、コストを払ってよい。払ったら、あなたの山札の上から３枚見て、「きゃっちがる・解放者」以外のカードを１枚まで探し、ユニットのいない{RC}にコールし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "BT16_085EN",
+    "base_score": 249
+  }
+}

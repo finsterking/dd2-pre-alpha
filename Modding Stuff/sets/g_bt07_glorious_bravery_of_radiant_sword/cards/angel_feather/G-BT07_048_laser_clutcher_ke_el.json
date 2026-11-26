@@ -1,0 +1,70 @@
+{
+  "code": "G-BT07/048",
+  "id": 23048,
+  "base": "BT09/076",
+  "ability_table": "BT09",
+  "name": "Laser Clutcher, Ke'el",
+  "name_jp": "瞬く戒杖 ケエル",
+  "reading_jp": "瞬く戒杖 ケエル",
+  "flavor": "",
+  "illustrator": "まろ",
+  "art": "../../art/printed/G-BT07_048_en.png",
+  "art_jp": "../../art/printed/G-BT07_048_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 4,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 9,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31191#0",
+      "set": {
+        "steps[1].conditions[1].kind": 5,
+        "steps[1].conditions[1].count": 0,
+        "steps[1].conditions[1].count_compare": 0,
+        "circle_count": 1,
+        "circle": 9,
+        "triggers[0].event": 945,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[1].conditions[1].zone": "0x210000",
+        "steps[1].conditions[1].filters": 1,
+        "steps[1].conditions[1].filter": 914,
+        "steps[1].conditions[1].filter_value": 0
+      },
+      "_note": "Super row 31191#0 on event 945 (this card damage -> drop, drop zone circle 9): GB1, you may call this card; if called (45) and it was put there by a Rescue row (914) -> +3000 EOT",
+      "_close": "exact (test engine event 945 + filter 914)",
+      "text": "{AUTO}{GB:1}:When this card is put into the drop zone from your damage zone, you may call this card to {RC}. If you do, and if it was put into the drop zone due to the effect of a rescue ability this turn, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}{GB:1}：このカードがダメージゾーンからドロップゾーンに置かれた時、このカードを{RC}にコールしてよい。コールし、それがこのターンに救援能力の効果でドロップゾーンに置かれていたなら、そのターン中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT07_048EN",
+    "base_score": 209
+  }
+}

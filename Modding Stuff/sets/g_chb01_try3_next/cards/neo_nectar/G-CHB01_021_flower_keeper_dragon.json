@@ -1,0 +1,61 @@
+{
+  "code": "G-CHB01/021",
+  "id": 24121,
+  "base": "BT05/011",
+  "ability_table": "BT09",
+  "name": "Flower Keeper Dragon",
+  "name_jp": "フラワーキーパー・ドラゴン",
+  "reading_jp": "フラワーキーパー・ドラゴン",
+  "flavor": "",
+  "illustrator": "touge369",
+  "art": "../../art/printed/G-CHB01_021_en.png",
+  "art_jp": "../../art/printed/G-CHB01_021_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 59,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14910#0",
+      "_note": "Super mod row G-CHB01/021#0 (their card 14910), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:14910#1",
+      "_note": "Super mod row G-CHB01/021#1 (their card 14910), imported as is; remapped steps[1].conditions[0].filter_value = 426, steps[2].conditions[0].filter_value = 426",
+      "set": {
+        "steps[1].conditions[0].filter_value": 426,
+        "steps[2].conditions[0].filter_value": 426
+      },
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose one of your units that is being attacked, and it cannot be hit until end of that battle. If the unit chosen with this effect is a unit with \"Ranunculus\" in its card name, look at five cards from the top of your deck, search for up to one card with the same card name as your vanguard or rear-guard from among them, reveal it, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}：[あなたの手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされているユニットを１枚選び、そのバトル中、ヒットされない。この効果で選んだユニットが「ラナンキュラス」を含むユニットなら、山札の上から５枚見て、あなたの、ヴァンガードかリアガードと同名のカードを１枚まで探し、公開し、手札に加え、山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Forest Dragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GCHB01_021EN",
+    "base_score": 203
+  }
+}

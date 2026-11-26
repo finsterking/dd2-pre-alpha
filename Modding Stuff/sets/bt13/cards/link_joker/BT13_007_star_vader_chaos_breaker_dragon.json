@@ -1,0 +1,110 @@
+{
+  "code": "BT13/007",
+  "id": 14837,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Star-vader, Chaos Breaker Dragon",
+  "name_jp": "星輝兵 カオスブレイカー・ドラゴン",
+  "reading_jp": "星輝兵 カオスブレイカー・ドラゴン",
+  "flavor": "",
+  "illustrator": "DaisukeIzuka",
+  "art": "../../art/printed/BT13_007_en.png",
+  "art_jp": "../../art/printed/BT13_007_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 25,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/010#0",
+      "steps": {
+        "1": "BT04/010#0:0"
+      },
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "D-SS09/001#0:steps[0].effects[0]",
+        "steps[1].selects[0]": "DZ-BT03/035#1:steps[1].selects[0]",
+        "steps[1].effects[0]": "BT01/033#1:steps[0].effects[0]",
+        "steps[2].effects[0]": "BT09/012#1:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].conditions[0]",
+        "steps[1].conditions[0]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": "0x10000",
+        "circle": 1,
+        "steps": 3,
+        "triggers[0].event": "0x10100f2",
+        "steps[0].effects[0].target": "0x2e0000",
+        "steps[0].costs[0].cost": "0x10002",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 217,
+        "steps[1].selects[0].chooser": 0,
+        "steps[2].effects[0].amount": 1
+      },
+      "_note": "event 242 (a locked card is unlocked) on VC, LB4, marker 0x101 (the card is the opponent's), [SB1-Star-vader]; step 0 (no condition) remembers every unit unlocked for this card that can still be reached (action 174 on 0x2e0000, engine 10.6.94), step 1: you choose one of them (zone 0x3F), it is retired; step 2: draw on its own step, so an empty choice cannot take it away. As donor DZ-LBT02.3.0 (2026-11-13): condition 1062 removed, 'do as much as you can' (Palladium relocking the unit first no longer stops Chaos Breaker). Until 0.1.15 the engine retired the oldest unlocked unit without asking (user 2026-11-07: ask the player)",
+      "_close": "the choice is the player's per activation; by the rules each activation is tied to one unlocked unit, and the player orders the activations, which comes to the same choice",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{SB:1}-card with \"Star-vader\" in its card name] During your opponent's end phase, when an opponent's locked card is unlocked, you may pay the cost. If you do, retire that unit, and draw a card.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{SB:1}-カード名に「星輝兵」を含むカード]相手のエンドフェイズ中、相手の呪縛カードが解呪された時、コストを払ってよい。払ったら、そのユニットを退却させ、１枚引く。",
+      "_hand": true
+    },
+    {
+      "from": "BT08/002#0",
+      "entries": {
+        "steps[0].costs[1]": "BT08/087#0:steps[0].costs[0]",
+        "steps[0].selects[0]": "D-SS04/001#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "D-SS04/001#1:steps[0].effects[0]"
+      },
+      "clear": [],
+      "set": {
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[1].filters": 1,
+        "steps[0].costs[1].filter": 2,
+        "steps[0].costs[1].filter_value": 217,
+        "keyword": 0,
+        "active_kind": 0,
+        "active_value": 0
+      },
+      "_note": "BT08/002#0 (ACT VC 1/turn) without LB (cleared by set below) with [CB1 & discard a Star-vader], lock an opponent's RG",
+      "text": "{ACT}{{VC}}:[{CB:1} & Choose a card with \"Star-vader\" in its card name from your hand, and discard it] Choose one of your opponent's rear-guards, and lock it. This ability cannot be used for the rest of that turn. (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "text_jp": "{ACT}【{VC}】：[{CB:1}，あなたの手札からカード名に「星輝兵」を含むカードを１枚選び、捨てる]相手のリアガードを１枚選び、呪縛する。そのターン中、この能力は使えなくなる。（呪縛されたカードは、裏向きになり何もできない。持ち主のターンの終わりに表に戻る）",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "BT13_007EN",
+    "base_score": 139
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "code": "G-CB02/023",
+  "id": 21123,
+  "base": "BT09/028",
+  "ability_table": "BT09",
+  "name": "Blue Wave Dragon, Dagger Master Dracokid",
+  "name_jp": "蒼波竜 ダガーマスター・ドラコキッド",
+  "reading_jp": "蒼波竜 ダガーマスター・ドラコキッド",
+  "flavor": "",
+  "illustrator": "古賀あずさ",
+  "art": "../../art/printed/G-CB02_023_en.png",
+  "art_jp": "../../art/printed/G-CB02_023_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 40,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:7275#0",
+      "_note": "Super mod row G-CB02/023#0 (their card 7275), imported as is",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_hand": true
+    },
+    {
+      "from": "super:7275#1",
+      "_note": "Super mod row G-CB02/023#1 (their card 7275), imported as is; remapped steps[0].selects[0].filter_value = 450",
+      "set": {
+        "steps[0].selects[0].filter_value": 450
+      },
+      "text": "{ACT}{{RC}}{GB:1}:[{CB:1} & Put this unit into your soul] Choose up to one of your vanguards with \"Blue Wave\" in its card name, and until end of turn, it gets \"{AUTO}{{VC}}Wave-2nd time or more (This ability is active during the specified battles of each turn):When this unit attacks a vanguard, draw a card.\" and \"{AUTO}{{VC}}Wave-5th time or more:When this unit attacks a vanguard, this unit gets {CRIT}1 until end of that battle.\".",
+      "text_jp": "{ACT}【{RC}】{GB:1}：[{CB:1}，このユニットをソウルに置く]あなたのカード名に「蒼波」を含むヴァンガードを１枚まで選び、そのターン中、『{AUTO}【{VC}】連波-２回目以降（各ターンの指定されたバトルで有効）：このユニットがヴァンガードにアタックした時、１枚引く。』『{AUTO}【{VC}】連波-５回目以降：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{CRIT}１。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:7275#2",
+      "_note": "Super mod hidden row G-CB02/023#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:7275#3",
+      "_note": "Super mod hidden row G-CB02/023#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Tear Dragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCB02_023EN",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "code": "EB09/S02",
+  "id": 17562,
+  "base": "BT01/004",
+  "ability_table": "BT09",
+  "name": "Cruel Dragon",
+  "name_jp": "クルーエル・ドラゴン",
+  "reading_jp": "クルーエル・ドラゴン",
+  "flavor": "",
+  "illustrator": "DESIGN: 伊藤彰 ILLUST: 三好載克",
+  "art": "../../art/printed/EB09_S02_en.png",
+  "art_jp": "../../art/printed/EB09_S02_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 60,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "TD06/001#1",
+      "entries": {
+        "steps[0].costs[1]": "PR/0005#0:steps[0].costs[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "circle_count": 1,
+        "circle": 1,
+        "triggers[0].event": 12,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[1].cost": "0x10002"
+      },
+      "_note": "TD06/001#1 (opponent's grade 2 or less rear-guard retired, may pay) on VC with LB4, event 12 (attacks a vanguard), [CB1 & SB1]",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:1} & {SB:1}] When this unit attacks a vanguard, you may pay the cost. If you do, choose one of your opponent's grade 2 or less rear-guards, and retire it.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:1}，{SB:1}]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、相手のグレード２以下のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT13/008#0",
+      "entries": {
+        "steps[0].costs[1]": "BT04/044#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "TD02/003#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "TD02/003#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].conditions[0]",
+        "steps[0].selects[0]"
+      ],
+      "set": {
+        "steps[0].costs[1].zone": "0x20009",
+        "steps[0].costs[1].filters": 1,
+        "steps[0].costs[1].filter": 16,
+        "steps[0].costs[1].filter_value": 8,
+        "steps[0].costs[1].grade": 2,
+        "steps[0].costs[1].grade_compare": 1,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].action": 909,
+        "steps[0].effects[1].target": "0x230000",
+        "steps[0].effects[1].amount": 0,
+        "steps[0].effects[1].duration": 0
+      },
+      "_note": "D-BT13/008#0 (ACT from the hand, [reveal this card] = cost 0x10005 zone 0x230000) with [REST your grade 2 or greater Kagero vanguard] (cost 0x10006 on zone 0x20009); the effect only reveals this card (TD02/003#0's action 8). Action 909 (engine 10.6.137) marks turn slot 0 on this card. The ride is row #3, an always-on hand AUTO that needs that mark (condition 1069: used this turn by THIS card). Tried before: action 65 schedule (rode without a retire), action 88 grant to the card in the hand (never fired)",
+      "text": "{ACT}{Hand}:[Reveal this card, choose your grade 2 or greater <<Kagero>> vanguard, and {REST} it] During the main phase of that turn, if your opponent's rear-guard is put into the drop zone, ride this card as {STAND}, choose your vanguard, and that unit gets {i:11}3000 until end of turn.",
+      "text_jp": "{ACT}【手札】：[このカードを公開する，あなたのグレード２以上の《かげろう》のヴァンガードを１枚選び、{REST}する]そのターンのメインフェイズ中、相手のリアガードがドロップゾーンに置かれているなら、このカードを{STAND}でライドし、あなたのヴァンガードを１枚選び、そのターン中、{i:11}3000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "_note": "Lord (BT09/002#2)",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_hand": true
+    },
+    {
+      "from": "TD02/003#0",
+      "steps": {
+        "1": "EB01/034#2:0"
+      },
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "entries": {
+        "steps[0].effects[0]": "TD02/003#0:steps[0].effects[1]",
+        "steps[1].effects[1]": "BT01/008#1:steps[0].effects[0]",
+        "steps[0].conditions[1]": "BT04/010#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "kind": 2,
+        "flags": 0,
+        "steps": 2,
+        "steps[1].effects[0].amount": -3000,
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 16,
+        "steps[0].conditions[0].filter_value": 8,
+        "steps[0].conditions[0].grade": 2,
+        "steps[0].conditions[0].grade_compare": 1,
+        "steps[0].conditions[1].kind": 1069,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0
+      },
+      "_note": "hidden row #3, ALWAYS ON (kind 2, no text): TD02/003#0's hand AUTO (circle 6, event 27 = during your main phase an opponent's rear-guard is put into the drop zone), if your vanguard is a grade 2+ Kagero and THIS card used #1 this turn (engine 10.6.137 condition 1069 on turn slot 0, marked by #1's action 909): ride this card (action 132), then choose your vanguard: -3000 until end of turn and STAND",
+      "_close": "exact: 'during the main phase of that turn' = event 27 (your main phase) + the turn slot noted on this card (a second copy in the hand does not ride)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "EB09/002"
+}

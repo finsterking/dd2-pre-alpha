@@ -1,0 +1,95 @@
+{
+  "code": "BT15/018",
+  "id": 17618,
+  "base": "EB03/004",
+  "ability_table": "BT09",
+  "name": "Machining Spark Hercules",
+  "name_jp": "マシニング・スパークヘラクレス",
+  "reading_jp": "マシニング・スパークヘラクレス",
+  "flavor": "Be paralysed by this spark! Machining Gigabolt!",
+  "illustrator": "ToMo",
+  "art": "../../art/printed/BT15_018_en.png",
+  "art_jp": "../../art/printed/BT15_018_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 23,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 3,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB03/004#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT01/039#0:steps[0].conditions[0]",
+        "steps[0].effects[1]": "BT04/010#0:steps[0].effects[0]",
+        "steps[0].effects[2]": "EB01/034#2:steps[0].effects[1]"
+      },
+      "set": {
+        "steps[0].costs[0].cost": "0x20001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 116,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].effects[1].amount": 10000,
+        "steps[0].effects[2].target": "0x210000",
+        "steps[0].effects[2].duration": 2
+      },
+      "_note": "EB03/004#0 (LB4 attacks a vanguard, [CB3], may pay: opponent's rear-guards cannot stand) with [CB2 of Machining cards], all of the opponent's units REST (kind 281, BT01/039#0), one rear-guard, +10000 / +1 critical EOB",
+      "text": "{AUTO}{{VC}}{LB:4} (This ability is active if you have four or more damage):[{CB:2}-card with \"Machining\" in its card name] When this unit attacks a vanguard, if all of your opponent's vanguard and rear-guards are {REST}, you may pay the cost. If you do, until end of that battle, this unit gets {POWER}10000/{CRIT}1, choose one of your opponent's rear-guards, and that unit cannot {STAND} during your opponent's next stand phase.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:2}-カード名に「マシニング」を含むカード]このユニットがヴァンガードにアタックした時、相手の、ヴァンガードとリアガードがすべて{REST}しているなら、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}10000/{CRIT}１し、相手のリアガードを１枚選び、そのユニットは、次の相手のスタンドフェイズ中、{STAND}できない。",
+      "_hand": true
+    },
+    {
+      "from": "BT02/057#0",
+      "entries": {
+        "steps[0].costs[0]": "PR/0005#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "BT04/034#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT09/007#0:steps[0].effects[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].costs[0].cost": "0x10002",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 116,
+        "steps[0].effects[0].target": "0xe000e",
+        "steps[0].effects[1].amount": 2000
+      },
+      "_note": "BT02/057#0 (ACT [cost] +N EOT) on VC with [SB1 of a Machining card]: REST all of the opponent's rear-guards (action 94 on 0xe000e, BT04/031#1's target) and +2000 until end of turn",
+      "text": "{ACT}{{VC}}:[{SB:1}-card with \"Machining\" in its card name] {REST} all of your opponent's rear-guards, and this unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{ACT}【{VC}】：[{SB:1}-カード名に「マシニング」を含むカード]相手のリアガードをすべて{REST}し、そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "_note": "Lord (BT09/002#2)",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack )",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Insect"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "BT15_018EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "code": "G-TCB01/047",
+  "id": 22257,
+  "base": "BT01/069",
+  "ability_table": "BT09",
+  "name": "Stealth Dragon, Chigiregumo",
+  "name_jp": "忍竜 チギレグモ",
+  "reading_jp": "忍竜 チギレグモ",
+  "flavor": "",
+  "illustrator": "いけだ",
+  "art": "../../art/printed/G-TCB01_047_en.png",
+  "art_jp": "../../art/printed/G-TCB01_047_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 2,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26110#0",
+      "_note": "Super mod row G-TCB01/047#0 (their card 26110), imported as is; remapped triggers[0].grade = 0, triggers[0].event = 914, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0",
+      "set": {
+        "triggers[0].grade": 0,
+        "triggers[0].event": 914,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "text": "{AUTO}{{RC}}:Afterimage (When your opponent puts a bound card into his or her hand, if your hand has six or less cards, you may return this unit to your hand)",
+      "text_jp": "{AUTO}【{RC}】：残影（バインドされているカードが相手の手札に加えられた時、あなたの手札が６枚以下なら、このユニットを手札に戻してよい）",
+      "_hand": true
+    },
+    {
+      "from": "super:26110#1",
+      "_note": "Super mod row G-TCB01/047#1 (their card 26110), imported as is; remapped steps[0].conditions[0].filter_value = 470, steps[1].selects[0].filter = 8, steps[1].selects[0].filter_value = 65",
+      "set": {
+        "steps[0].conditions[0].filter_value": 470,
+        "steps[1].selects[0].filter": 8,
+        "steps[1].selects[0].filter_value": 65
+      },
+      "text": "{AUTO}{GB:1}:{SB:1} When this unit is placed on {RC}, if you have a vanguard with \"Shiranui\" in its card name, you may pay the cost. If you do, look at three cards from the top of your deck, search for up to one card with the afterimage ability from among them, call it to {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}{GB:1}：[{SB:1}]このユニットが{RC}に登場した時、あなたの「シラヌイ」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、山札の上から３枚見て、残影能力を持つカードを１枚まで探し、{RC}にコールし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "gtcb01_047",
+    "base_score": 203
+  }
+}

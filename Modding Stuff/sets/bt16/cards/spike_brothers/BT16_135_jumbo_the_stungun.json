@@ -1,0 +1,63 @@
+{
+  "code": "BT16/135",
+  "id": 17935,
+  "base": "BT02/041",
+  "ability_table": "BT09",
+  "name": "Jumbo the Stungun",
+  "name_jp": "ジャンボ・ザ・スタンガン",
+  "reading_jp": "ジャンボ・ザ・スタンガン",
+  "flavor": "",
+  "illustrator": "イシバシヨウスケ",
+  "art": "../../art/printed/BT16_135_en.png",
+  "art_jp": "../../art/printed/BT16_135_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 65,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB03/009#0",
+      "entries": {
+        "steps[0].effects[0]": "BT03/055#0:steps[0].effects[0]",
+        "steps[0].selects[0]": "BT02/048#0:steps[1].selects[0]",
+        "steps[0].effects[1]": "BT02/048#0:steps[1].effects[0]"
+      },
+      "clear": [
+        "steps[0].conditions[0]",
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "flags": 0,
+        "steps[0].effects[0].amount": 1
+      },
+      "_note": "EB03/009#0 (event 110: placed on RC during your battle phase) without cost / condition: SC1, a damage card face up",
+      "text": "{AUTO}:During your battle phase, when this unit is placed on {RC}, {SC:1}, choose a card from your damage zone, and turn it face up.",
+      "text_jp": "{AUTO}：あなたのバトルフェイズ中、このユニットが{RC}に登場した時、{SC:1}し、あなたのダメージゾーンから１枚選び、表にする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT16_135EN",
+    "base_score": 203
+  }
+}

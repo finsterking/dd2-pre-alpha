@@ -1,0 +1,73 @@
+{
+  "code": "G-BT06/002",
+  "id": 22322,
+  "base": "BT05/009",
+  "ability_table": "BT09",
+  "name": "Ranunculus in Glorious Bloom, Ahsha",
+  "name_jp": "咲き誇るラナンキュラス アーシャ",
+  "reading_jp": "咲き誇るラナンキュラス アーシャ",
+  "flavor": "",
+  "illustrator": "lack",
+  "art": "../../art/printed/G-BT06_002_en.png",
+  "art_jp": "../../art/printed/G-BT06_002_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 54,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:26151#1",
+      "set": {
+        "steps[1].conditions[0].filter_value": 426,
+        "steps[2].conditions[0].filter_value": 426,
+        "steps[3].conditions[0].filter_value": 426,
+        "steps[3].effects[0].replace_value": 31750,
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[0].zone": "0x360006",
+        "steps[2].conditions[0].kind": 5,
+        "steps[2].conditions[0].zone": "0x360006",
+        "steps[3].conditions[0].kind": 5,
+        "steps[3].conditions[0].zone": "0x360006",
+        "steps[1].effects_count": 0,
+        "steps[2].effects_count": 2,
+        "steps[3].selects[0].zone": "0x1001f"
+      },
+      "_note": "Super row 26151#1 without their two 905 markers; step 3 'up to four with the same name as that unit' = zone 0x1001f (same name as the card chosen in select 0)",
+      "_close": "exact",
+      "text": "{ACT}{{VC}}{1/TURN}{GB:2}:[{CB:1} & {SB:1} & Choose a face down card from your G zone, and turn it face up] If you have a heart card with \"Ranunculus\" in its card name, choose one of your units, search your deck for up to one card with the same card name as that unit, call it to {RC}, shuffle your deck, choose up to four of your units with the same card name as that unit, and they get {POWER}5000 for each face up card named \"Dream-spinning Ranunculus, Ahsha\" in your G zone until end of turn. If you have a unit with the same card name as this unit on your {RC}, this unit gets {CRIT}1 until end of turn.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}{GB:2}：[{CB:1}，{SB:1}，Ｇゾーンから裏のカードを１枚選び、表にする]あなたの「ラナンキュラス」を含むハーツカードがあるなら、あなたのユニットを１枚選び、山札からそのユニットと同名のカードを１枚まで探し、{RC}にコールし、その山札をシャッフルし、そのユニットと同名のユニットを４枚まで選び、そのターン中、Ｇゾーンの表の「夢紡ぐラナンキュラス アーシャ」１枚につき、{POWER}5000。{RC}にこのユニットと同名のユニットがいるなら、そのターン中、このユニットの{CRIT}１。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "GBT06_002EN",
+    "base_score": 203
+  }
+}

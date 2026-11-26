@@ -1,0 +1,53 @@
+{
+  "code": "EB12/033",
+  "id": 9733,
+  "base": "BT01/012",
+  "ability_table": "BT09",
+  "name": "Battle Maiden, Kukurihime",
+  "name_jp": "戦巫女 ククリヒメ",
+  "reading_jp": "戦巫女 ククリヒメ",
+  "flavor": "",
+  "illustrator": "樹人",
+  "art": "../../art/printed/EB12_033_en.png",
+  "art_jp": "../../art/printed/EB12_033_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 52,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 1
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/059#0",
+      "set": {
+        "steps[0].selects[0].filter_value": 7
+      },
+      "text": "{ACT}{{RC}}:[Put this unit into your soul] Choose up to one of your <<Genesis>>, and that unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】：[このユニットをソウルに置く]あなたの《ジェネシス》を１枚まで選び、そのターン中、{POWER}3000。",
+      "_todo": true,
+      "_auto": "same shape as BT02/059#0: <<Royal Paladin>>-><<Genesis>> at steps[0].selects[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Critical",
+    "rar": "C",
+    "img": "EB12_033EN",
+    "base_score": 173
+  }
+}

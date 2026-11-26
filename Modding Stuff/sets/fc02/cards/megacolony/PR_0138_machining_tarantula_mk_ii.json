@@ -1,0 +1,161 @@
+{
+  "code": "PR/0138",
+  "id": 32068,
+  "base": "EB03/004",
+  "ability_table": "BT09",
+  "name": "Machining Tarantula mk II",
+  "name_jp": "マシニング・タランチュラ mk Ⅱ",
+  "reading_jp": "マシニング・タランチュラ mk Ⅱ",
+  "flavor": "",
+  "illustrator": "汐山このむ",
+  "art": "../../art/printed/PR_0138_en.png",
+  "art_jp": "../../art/printed/PR_0138_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 23,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 3,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/007#0",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT04/002#1:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].conditions[2]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "BT09/047#0:steps[0].costs[1]",
+        "steps[0].selects[0]": "BT04/075#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT04/002#0:steps[0].effects[0]",
+        "steps[0].effects[2]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "keyword": 0,
+        "active_kind": 0,
+        "active_value": 0,
+        "flags": 0,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].kind": 1007,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].conditions[2].zone": "0x60001",
+        "steps[0].conditions[2].filters": 0,
+        "steps[0].conditions[2].filter": 0,
+        "steps[0].conditions[2].filter_value": 0,
+        "steps[0].conditions[2].count": 4,
+        "steps[0].conditions[2].count_compare": 1,
+        "steps[0].costs[0].zone": "0x60001",
+        "steps[0].costs[0].cost": "0x4000b",
+        "steps[0].selects[0].filter_value": 32069,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 442,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].action": 441
+      },
+      "_note": "Legion (TD14's legion_act: DZ-BT09/008#0's shape on BT09/007#0's ACT VC frame, no LB): opponent's vanguard grade 3+, 1007, four or more drop cards; four drop cards to the deck bottom; up to one Machining Hornet mk II (id 30069) from the deck: 442, 441, shuffle",
+      "text": "{ACT}{{VC}}:{i:55} \"Machining Hornet mk II\" (If your opponent's vanguard is grade 3 or greater, this unit may return four cards from your drop zone into your deck once, search your deck for the specified card, and Legion)",
+      "text_jp": "{ACT}{{VC}}:[Legion 20000]\"Machining Hornet mk II\"(If your opponent's vanguard is grade 3 or greater, this unit may return four cards from your drop zone into your deck once, search your deck for the specified card, and Legion)",
+      "_hand": true
+    },
+    {
+      "from": "BT01/008#1",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].effects[0]": "BT04/016#1:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].selects[0]"
+      ],
+      "set": {
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].conditions[0].kind": 1006,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "triggers[0].join": 2,
+        "triggers[0].event": "0x5010d",
+        "triggers[0].grade": 3,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter_value": 32068,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[1].join": 2,
+        "triggers[1].event": "0x5010d",
+        "triggers[1].grade": 3,
+        "triggers[1].filters": 1,
+        "triggers[1].filter": 1,
+        "triggers[1].filter_value": 32069,
+        "triggers[1].filter2": 0,
+        "triggers[1].filter2_value": 0,
+        "steps[0].effects[0].target": "0x2000e",
+        "steps[0].effects[0].action": 146,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 4
+      },
+      "_note": "Legion Campaign promo (EN): BT01/008#1 (VC: drive check reveals + trigger filters) with [CB1] (may pay), this unit is Legion: the revealed card is named like this card or its mate (a unit on VC in Legion); all your opponent's vanguards (0x2000e) cannot stand (146, duration 4)",
+      "text": "{AUTO}{{VC}}:[{CB:1}] When this unit's drive check reveals a card with the same card name as a unit on your {VC}, if this unit is Legion, you may pay the cost. If you do, choose all of your opponent's vanguards, and those units cannot {STAND} during your opponent's next stand phase.",
+      "text_jp": "{AUTO}{{VC}}:[{CB:1}] When this unit's drive check reveals a card with the same card name as a unit on your {VC}, if this unit is [Legion], you may pay the cost. If you do, choose all of your opponent's vanguards, and those units cannot {STAND} during your opponent's next stand phase.",
+      "_hand": true
+    },
+    {
+      "from": "BT02/057#0",
+      "entries": {
+        "steps[0].costs[0]": "PR/0005#0:steps[0].costs[0]",
+        "steps[0].selects[0]": "BT01/002#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT04/016#1:steps[0].effects[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].costs[0].cost": "0x20002",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 116
+      },
+      "_note": "Legion Campaign promo (EN): BT02/057#0's ACT frame on VC with [SB2 of Machining cards (part 116)]: one of your opponent's rear-guards cannot stand (146)",
+      "text": "{ACT}{{VC}}:[{SB:2}-cards with \"Machining\" in its card name] Choose one of your opponent's rear-guards, and that unit cannot {STAND} during your opponent's next stand phase.",
+      "text_jp": "{ACT}{{VC}}:[{SB:2}-cards with \"Machining\" in its card name] Choose one of your opponent's rear-guards, and that unit cannot {STAND} during your opponent's next stand phase.",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Insect"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0138",
+    "base_score": 203
+  },
+  "_jp_pr": 231
+}

@@ -1,0 +1,91 @@
+{
+  "code": "BT15/080",
+  "id": 17680,
+  "base": "BT09/101",
+  "ability_table": "BT09",
+  "name": "Brassie Bunny",
+  "name_jp": "ブラッシー・バニー",
+  "reading_jp": "ブラッシー・バニー",
+  "flavor": "I'll help you. J-Just a little bit.",
+  "illustrator": "はま",
+  "art": "../../art/printed/BT15_080_en.png",
+  "art_jp": "../../art/printed/BT15_080_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT07/039#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+        "steps[0].effects[1]": "BT09/022#0:steps[2].effects[0]"
+      },
+      "set": {
+        "triggers[0].event": 395,
+        "triggers[0].grade": 0,
+        "triggers[0].filter_value": 18,
+        "steps[0].conditions[0].filter_value": 18,
+        "steps[0].effects[1].amount": 5,
+        "steps[0].effects[1].target": "0x1f0000",
+        "steps[0].effects[1].action": 909,
+        "steps[0].effects[1].duration": 0
+      },
+      "_note": "BT07/039#0 (soul AUTO: when another of your <<clan>> is placed, you may call this card: up-to-one select on 0x230000 -> action 4) on event 395 (your unit placed on RC from the soul) with clan 18 and a Pale Moon vanguard. 'If you called, at the end of that turn, put this unit into your soul' = action 909 on 0x1f0000 (the card this resolution called; empty when you did not call) marks turn slot 5 on this card (engine approxfix.c), and always-on hidden row #1 puts it into the soul at the end of the turn. Recheck 2026-11-15: was action 65 on 0x230000 after the call (a delayed status made with the card version from before the call: it never fired, the unit stayed on RC)",
+      "_close": "one difference left: if this card is called by this ability, goes back to the soul and is called again by another effect in the same turn, it is still put into the soul at the end of that turn",
+      "text": "{AUTO}{Soul}:When another of your <<Pale Moon>> is placed on {RC} from soul, if you have a <<Pale Moon>> vanguard, you may call this card to {RC}. If you called, at the end of that turn, put this unit into your soul.",
+      "text_jp": "{AUTO}【ソウル】：他のあなたの《ペイルムーン》がソウルから{RC}に登場した時、あなたの《ペイルムーン》のヴァンガードがいるなら、このカードを{RC}にコールしてよい。コールしたら、そのターンの終了時、このユニットをソウルに置く。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/022#1",
+      "entries": {
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "kind": 2,
+        "flags": 0,
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].conditions[0].kind": 1069,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 5,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 22
+      },
+      "_note": "hidden row (no printed text), ALWAYS ON (kind 2, header circle 2 RC, event 35 = end of the turn): put this unit into the soul (action 22 on 0x210000) if THIS card was called by #0 this turn (condition 1069 on turn slot 5, marked by #0's action 909; the BT13/048 Gadriel pattern). Was a kind-0 row scheduled by action 65",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT15_080EN",
+    "base_score": 209
+  }
+}

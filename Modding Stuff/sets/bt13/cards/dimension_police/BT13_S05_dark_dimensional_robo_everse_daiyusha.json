@@ -1,0 +1,165 @@
+{
+  "code": "BT13/S05",
+  "id": 14955,
+  "base": "BT08/001",
+  "ability_table": "BT09",
+  "name": "Dark Dimensional Robo, \"Яeverse\" Daiyusha",
+  "name_jp": "暗黒次元ロボ “Я” ダイユーシャ",
+  "reading_jp": "暗黒次元ロボ “Я” ダイユーシャ",
+  "flavor": "",
+  "illustrator": "ILLUST: 明貴美加 彩色・背景: 鷲尾奈津子(スタジオ・ガジェットスミス)",
+  "art": "../../art/printed/BT13_S05_en.png",
+  "art_jp": "../../art/printed/BT13_S05_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT08/002#0",
+      "entries": {
+        "steps[0].costs[1]": "D-SS04/001#1:steps[0].costs[1]"
+      },
+      "set": {
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[1].filters": 1,
+        "steps[0].costs[1].filter": 2,
+        "steps[0].costs[1].filter_value": 127,
+        "steps[0].costs[1].cost": "0x20022",
+        "steps[0].effects[0].action": 1,
+        "steps[0].effects[0].amount": -10000,
+        "steps[0].effects[0].amount2": 0
+      },
+      "_note": "BT08/002#0 (ACT VC LB4 1/turn, opponent's vanguard loses power) with [CB1 & lock two Dimensional Robo RGs], -10000 EOT",
+      "text": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:1} & Choose two of your rear-guards with \"Dimensional Robo\" in its card name, and lock them] Choose one of your opponent's vanguard, and that unit gets {i:11}10000 until end of turn. This ability cannot be used for the rest of that turn. (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:1}，あなたのカード名に「次元ロボ」を含むリアガードを２枚選び、呪縛する]相手のヴァンガードを１枚選び、そのターン中、{i:11}10000。そのターン中、この能力は使えなくなる。（呪縛されたカードは、裏向きになり何もできない。持ち主のターンの終わりに表に戻る）",
+      "_hand": true
+    },
+    {
+      "from": "BT08/001#2",
+      "text": "{CONT}{{VC}}:If you have a card named \"Super Dimensional Robo, Daiyusha\" in your soul, this unit gets {POWER}2000.",
+      "text_jp": "{CONT}【{VC}】：あなたのソウルに「超次元ロボ ダイユーシャ」があるなら、このユニットの{POWER}2000。",
+      "_todo": true,
+      "_preview": "same text as BT08/001#2"
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    },
+    {
+      "from": "BT09/019#2",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].amount": 15,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 17600
+      },
+      "_note": "hidden: on RC, this unit is also a <<Link Joker>> (BT09/019#2, action 382 on this card) while your vanguard is named as card 17600 (Omega Glendios / Яeverse Cradle grant it to Я rear-guards)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT09/019#2",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].amount": 15,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 17606
+      },
+      "_note": "hidden: on RC, this unit is also a <<Link Joker>> (BT09/019#2, action 382 on this card) while your vanguard is named as card 17606 (Omega Glendios / Яeverse Cradle grant it to Я rear-guards)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT09/019#2",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].amount": 15,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 32018
+      },
+      "_note": "hidden: on RC, this unit is also a <<Link Joker>> (BT09/019#2, action 382 on this card) while your vanguard is Edict Star-vader, Halcion (FC02/018 #1)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "DZ-BT07/116#1",
+      "entries": {
+        "steps[0].effects[1]": "DZ-BT04/071#0:steps[0].effects[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "steps[0].effects_count": 2,
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 32018,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0
+      },
+      "_note": "hidden CONT on RC (FC02/018 #0): while your vanguard is Halcion and you have four or more damage, this unit gets Boost (action 19, DZ-BT07/116#1) and Intercept (action 70, DZ-BT04/071#0)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT02/056#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "triggers[0].join": 2,
+        "triggers[0].event": 6,
+        "triggers[1].join": 2,
+        "triggers[1].event": 26,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 32018
+      },
+      "_note": "hidden AUTO (FC02/018 #0): when this unit is placed on GC (event 6) or intercepts (event 26) while your vanguard is Halcion with four or more damage, it gets 5000 Shield until end of that battle (BT02/056#0)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "BT13/005"
+}

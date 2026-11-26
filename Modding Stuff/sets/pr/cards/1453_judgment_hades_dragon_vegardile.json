@@ -1,0 +1,89 @@
+{
+  "code": "D-PR/1453",
+  "id": 13702,
+  "base": "DZ-BT08/010",
+  "name": "Judgment Hades Dragon, Vegardile",
+  "name_jp": "裁冥竜 ヴェガルダイル",
+  "reading_jp": "サイメイリュウ ヴェガルダイル",
+  "flavor": "",
+  "flavor_jp": "影に生き、影に沈む。それが、深き闇を鎧う竜の覚悟。",
+  "illustrator": "ダイエクスト",
+  "art": "art/D-PR_1453_jp.png",
+  "art_jp": "art/D-PR_1453_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Keter Sanctuary",
+    "grade": 3,
+    "power": 13000,
+    "shield": 0,
+    "rarity": 17,
+    "race": 2,
+    "race2": 0,
+    "skill": 3,
+    "persona": 1,
+    "attack": "BigSlash_Dark"
+  },
+  "copies": 4,
+  "_worker": "D_ks_st_lm",
+  "_printings": [
+    "D-PR/1454"
+  ],
+  "abilities": [
+    {
+      "from": "DZ-BT06/039#0",
+      "text": "{CONT}:If you have a vanguard with only 《Shadow Paladin》 for its clan, this card is only from 《Shadow Paladin》.",
+      "text_jp": "{CONT}：あなたのヴァンガードが《シャドウパラディン》のみに属するなら、このカードは《シャドウパラディン》のみに属する。",
+      "set": {
+        "steps[0].conditions[0].count": 5,
+        "steps[0].effects[0].amount": 5
+      },
+      "_note": "Tear Knight, Eilikrinis DZ-BT06/039#0 (condition kind 85 zone 0x20001 count = clan: the vanguard has only that clan; this card 0x230000 action 318 amount = clan) with clan 5 Shadow Paladin. EN: the game writes clans as 《Shadow Paladin》 (the converter had «»)."
+    },
+    {
+      "from": "DZ-BT07/034#0",
+      "text": "{AUTO}:When this unit is placed on {RC}, if you have a vanguard with \"Blaster\" in its card name, {COST}[put a card from hand into soul], draw a card, and this unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時、あなたのヴァンガードが「ブラスター」を含むなら、{COST}[手札から１枚ソウルに置く]ことで、１枚引き、そのターン中、このユニットの{POWER}5000。",
+      "set": {
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].filter_value": 1
+      },
+      "_note": "Arcetri Chimaera DZ-BT07/034#0 (event 2; COST [put a card from hand into soul: 0x10004 zone 0x40001]; draw 1, this unit +5000 until end of turn) with condition \"a vanguard with Blaster\" (zone 0x20001, part 1; Arcetri's grade 3+ zone dropped)."
+    },
+    {
+      "from": "D-PR/406#0",
+      "text": "{CONT}{{RC}}:When this unit would be retired for the cost of the ability of your vanguard with \"Blaster\" in its card name, it may be regarded as retiring two units.",
+      "text_jp": "{CONT}【{RC}】：「ブラスター」を含むあなたのヴァンガードの能力のコストでこのユニットを退却させる際、２枚分として退却させてよい。",
+      "_note": "Knight of Severity, Cliodhna D-PR/406#0 unchanged (the identical printed ability: CONT {RC}, this unit action 211 amount 2, replace pair 2 = 1 = part Blaster)."
+    },
+    {
+      "from": "D-PR/406#1",
+      "text": "{AUTO}:When this unit is retired from {RC} by the ability of your vanguard with \"Blaster\" in its card name, {COST}[{EB:3}], choose a \"Blaster Dark\" on your {RC}, and it gets \"{AUTO}{{RC}}{1/TURN}:When this unit attacks, this unit performs drive checks until end of that battle. At the end of that battle, retire this unit.\" until end of turn.",
+      "text_jp": "{AUTO}：このユニットが「ブラスター」を含むあなたのヴァンガードの能力で{RC}から退却した時、{COST}[{EB:3}]することで、あなたの{RC}の「ブラスター・ダーク」を１枚選び、そのターン中、『{AUTO}【{RC}】{1/TURN}：このユニットがアタックした時、そのバトル中、このユニットはドライブチェックを行う。そのバトル終了時、このユニットを退却させる。』を与える。",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "entries": {
+        "steps[0].costs[0]": "DZ-BT02/011#1:steps[0].costs[0]"
+      },
+      "set": {
+        "steps[0].effects[0].amount": 4
+      },
+      "_note": "Cliodhna D-PR/406#1 (event 202 retired by the ability of your vanguard with part 1 Blaster; choose a \"Blaster Dark\" (filter 1 = 1345) on your RC; grant 88 -> row #4 until end of turn) without its \"opponent grade 3+\" condition and with COST [EB3] (0x30024). Converter fix: the quoted ability's \"[AUTO]{RC}[1/turn]\" written with the game's icons."
+    },
+    {
+      "from": "D-PR/406#2",
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "steps[0].effects[1].amount": 5
+      },
+      "_note": "hidden #4 (granted to the Blaster Dark by #3): Cliodhna's granted AUTO D-PR/406#2 ({RC} 1/TURN when this unit attacks: performs drive checks (action 93) until end of that battle, at the end of that battle -> helper #5 (action 25)) without its discard cost."
+    },
+    {
+      "from": "D-PR/406#3",
+      "_note": "hidden #5: end-of-battle helper D-PR/406#3 (event 16: retire this unit)."
+    }
+  ],
+  "_status": "exact"
+}

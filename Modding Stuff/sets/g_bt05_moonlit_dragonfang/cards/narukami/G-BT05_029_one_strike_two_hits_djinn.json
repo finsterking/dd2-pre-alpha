@@ -1,0 +1,73 @@
+{
+  "code": "G-BT05/029",
+  "id": 22029,
+  "base": "BT09/015",
+  "ability_table": "BT09",
+  "name": "One Strike Two Hits Djinn",
+  "name_jp": "一挙両得のジン",
+  "reading_jp": "一挙両得のジン",
+  "flavor": "",
+  "illustrator": "ウスダヒロ",
+  "art": "../../art/printed/G-BT05_029_en.png",
+  "art_jp": "../../art/printed/G-BT05_029_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 42,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:7561#0",
+      "entries": {
+        "steps[0].selects[0]": "D-SS09/001#0:steps[0].selects[0]"
+      },
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].selects_count": 1,
+        "steps[0].selects[0].zone": "0x3000e",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects_count": 3,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].action": 909,
+        "steps[0].effects[1].amount": 3,
+        "steps[0].effects[1].duration": 0,
+        "steps[0].effects[2].target": "0x1b0000",
+        "steps[0].effects[2].action": 501,
+        "steps[0].effects[2].amount": 0,
+        "steps[0].effects[2].duration": 1
+      },
+      "_note": "Super row 7561#0 (+2000), their granted 924 row -> BT16/006's slot 909 + status 513 (action 501): up to one opponent's rear-guard chosen at the ACT is also battled by this unit's attacks this turn",
+      "_close": "INEXACT: the rear-guard is chosen when the ACT resolves, not at the attack; an attack on a rear-guard also battles it (two rear-guards)",
+      "text": "{ACT}{{VC}/{RC}}{1/TURN}{GB:1} Thunderstrike 2 (This ability is active when your opponent's bind zone has two or more cards):[{SB:1}] Until end of turn, this unit gets {POWER}2000, and \"{CONT}{{VC}/{RC}}:When this unit would choose a unit to attack, choose up to one each of your opponent's vanguards and rear-guards, and this unit battles all of the chosen units in one attack.\".",
+      "text_jp": "{ACT}【{VC}/{RC}】{1/TURN}{GB:1}雷激２（相手のバインドゾーンが２枚以上で有効）：[{SB:1}]そのターン中、このユニットの{POWER}2000し、『{CONT}【{VC}/{RC}】：このユニットのアタックするユニットを選ぶ際、相手の、ヴァンガードとリアガードを、それぞれ１枚まで選び、このユニットは１回のアタックで選んだユニットすべてとバトルする。』を得る。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT05_029EN",
+    "base_score": 209
+  }
+}

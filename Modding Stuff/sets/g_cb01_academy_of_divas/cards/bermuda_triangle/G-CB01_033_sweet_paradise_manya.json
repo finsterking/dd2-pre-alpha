@@ -1,0 +1,74 @@
+{
+  "code": "G-CB01/033",
+  "id": 31713,
+  "base": "BT02/075",
+  "ability_table": "BT09",
+  "name": "Sweet Paradise, Manya",
+  "name_jp": "スイート・パラダイス マーニャ",
+  "reading_jp": "スイート・パラダイス マーニャ",
+  "flavor": "",
+  "illustrator": "みよしの",
+  "art": "../../art/printed/G-CB01_033_en.png",
+  "art_jp": "../../art/printed/G-CB01_033_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:5755#0",
+      "_note": "Super mod row G-CB01/033#0 (their card 5755), imported as is; remapped steps = 1; granted row 3 -> ours 2; granted row 3 -> ours 2",
+      "clear": [
+        "steps[1].effects[0]",
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "steps": 1,
+        "steps[0].effects[0].amount": 2,
+        "steps[0].effects[1].amount": 2
+      },
+      "text": "{AUTO}{{VC}/{RC}}:Harmony (When your other unit is placed in the same column as this unit, both units become in harmony until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：♪♪（他のあなたのユニットが同じ縦列に登場した時、そのターン中、双方を♪♪状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:5755#1",
+      "_note": "Super mod row G-CB01/033#1 (their card 5755), imported as is",
+      "text": "{AUTO}{{RC}}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):When this unit boosts ({i:38}), if this unit is in harmony, the boosted ({i:38}) unit gets {POWER}4000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）：このユニットが{i:38}（ブースト）した時、このユニットが♪♪状態なら、そのバトル中、{i:38}（ブースト）されたユニットの{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "super:5755#3",
+      "_note": "Super mod hidden row G-CB01/033#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCB01_033EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "code": "D-BT12/EX06",
+  "id": 18046,
+  "base": "D-BT12/074",
+  "name": "Ideal Image, Miku Nakano",
+  "name_jp": "理想の姿 中野三玖",
+  "reading_jp": "リソウノスガタ ナカノミク",
+  "flavor": "I want to learn about cooking.",
+  "flavor_jp": "",
+  "illustrator": "©春場ねぎ・講談社／映画「五等分の花嫁」製作委員会",
+  "art": "art/DZ-BT02_EX06_en.png",
+  "art_jp": "art/D-BT12_EX06_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Brandt Gate",
+    "grade": 2,
+    "power": 10000,
+    "shield": 5000,
+    "race": 82,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 2,
+    "persona": 0,
+    "attack": "HeartMeteorite"
+  },
+  "copies": 4,
+  "_collab": "quintuplets",
+  "_card_kind": "Normal Unit",
+  "_en_print": "DZ-BT02/EX06EN",
+  "abilities": [
+    {
+      "from": "DZ-BT01/094#0",
+      "entries": {
+        "steps[0].conditions[0]": "D-BT06/073#0:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "DZ-BT04/044#0:steps[1].conditions[0]",
+        "steps[0].costs[0]": "D-BT01/004#1:steps[0].costs[0]",
+        "steps[0].costs[1]": "DZ-BT04/090#0:steps[0].costs[0]",
+        "steps[0].selects[0]": "DZ-BT07/092#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "DZ-BT07/068#0:steps[0].effects[0]",
+        "steps[1].conditions[0]": "D-BT08/073#0:steps[0].conditions[0]",
+        "steps[1].selects[0]": "D-BT08/082#0:steps[0].selects[0]",
+        "steps[1].effects[0]": "D-BT08/082#0:steps[0].effects[0]"
+      },
+      "set": {
+        "kind": 2,
+        "circle_count": 0,
+        "circle": 0,
+        "circle2": 0,
+        "keyword": 0,
+        "flags": 0,
+        "steps": 2,
+        "triggers[0].event": 223,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[0].join": 1,
+        "steps[0].conditions_count": 2,
+        "steps[0].conditions[0].filter_value": 18045,
+        "steps[0].conditions[0].count_compare": 65536,
+        "steps[0].conditions[1].kind": 1225,
+        "steps[0].costs_count": 2,
+        "steps[0].costs[1].filters": 1,
+        "steps[0].costs[1].filter": 7,
+        "steps[0].costs[1].filter_value": 82,
+        "steps[0].selects_count": 1,
+        "steps[0].effects_count": 1,
+        "steps[1].conditions_count": 1,
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].filter": 7,
+        "steps[1].conditions[0].filter_value": 82,
+        "steps[1].conditions[0].count": 5,
+        "steps[1].conditions[0].count_compare": 1,
+        "steps[1].costs_count": 0,
+        "steps[1].selects_count": 1,
+        "steps[1].effects_count": 1,
+        "steps[1].effects[0].action": 5,
+        "steps[1].effects[0].amount": 1
+      },
+      "_note": "event 223 \"placed on (RC) by your card's ability\" (Sacrosanct Dragon D-BT10/030) + engine condition 1225 \"this unit was placed on a front row (RC)\" (the placement record's position; the game only has front-row events for \"from hand\" 133 / \"in your battle phase\" 442); select = Sachel DZ-BT07/092 (your other rear-guard in the same column as this unit)",
+      "text": "{AUTO}:When this unit is placed on a front row {RC} by your card's ability, if your vanguard is \"The Quintessential Quintuplets, Miku Nakano\", {COST}[{CB:1} & put a <Quintuplet> from drop on the bottom of the deck], choose one of your other rear-guards in the same column as this unit, and {STAND} it. If your memory has five or more <Quintuplet> with different card names, you may draw a card.",
+      "text_jp": "{AUTO}：このユニットがあなたのカードの能力で前列の{RC}に登場した時、あなたのヴァンガードが「五等分の花嫁 中野三玖」なら、{COST}[{CB:1}，ドロップから〈五つ子〉を１枚山札の下に置く]ことで、このユニットと同じ縦列の、あなたの他のリアガードを１枚選び、{STAND}させる。あなたの思い出に〈五つ子〉が５種類以上なら、１枚引いてよい。"
+    }
+  ],
+  "choices": [
+    {
+      "ability": 0,
+      "step": 1,
+      "label_ids": [
+        3044,
+        3045
+      ],
+      "options": [
+        {
+          "en": "Draw a card.",
+          "jp": "１枚引く。"
+        },
+        {
+          "en": "Don't draw.",
+          "jp": "引かない。"
+        }
+      ]
+    }
+  ],
+  "_status": "exact",
+  "_engine": "engine v10.6.96 (collab_qq.c): condition 1225",
+  "_test": [
+    "called to a front row RC by Miku's attack ability: prompt; to a back row RC or by a normal call: none"
+  ]
+}

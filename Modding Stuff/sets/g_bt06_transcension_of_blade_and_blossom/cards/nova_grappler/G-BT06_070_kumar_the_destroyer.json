@@ -1,0 +1,76 @@
+{
+  "code": "G-BT06/070",
+  "id": 22390,
+  "base": "BT09/034",
+  "ability_table": "BT09",
+  "name": "Kumar the Destroyer",
+  "name_jp": "クマー・ザ・デストロイヤー",
+  "reading_jp": "クマー・ザ・デストロイヤー",
+  "flavor": "",
+  "illustrator": "松島一夫",
+  "art": "../../art/printed/G-BT06_070_en.png",
+  "art_jp": "../../art/printed/G-BT06_070_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 65,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26368#0",
+      "_note": "Super mod row G-BT06/070#0 (their card 26368), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "Rush-{AUTO}{{RC}}{GB:1}:When this unit {STAND} due to an effect from one of your cards, until end of turn, this unit gets \"{AUTO}{{RC}}:When this unit attacks, this unit gets {POWER}5000 until end of that battle.\".",
+      "text_jp": "闘魂-{AUTO}【{RC}】{GB:1}：あなたのカードの効果で、このユニットが{STAND}した時、そのターン中、このユニットは『{AUTO}【{RC}】：このユニットがアタックした時、そのバトル中、このユニットの{POWER}5000。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:26368#1",
+      "_note": "Super mod hidden row G-BT06/070#1 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 51
+      },
+      "_close": "exact",
+      "_note": "Rush marker row: keyword 51 (filter 8 = 51 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT06_070EN",
+    "base_score": 209
+  }
+}

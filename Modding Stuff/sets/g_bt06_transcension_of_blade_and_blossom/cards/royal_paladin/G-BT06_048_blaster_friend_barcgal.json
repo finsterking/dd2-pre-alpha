@@ -1,0 +1,67 @@
+{
+  "code": "G-BT06/048",
+  "id": 22368,
+  "base": "BT01/043",
+  "ability_table": "BT09",
+  "name": "Blaster-friend, Barcgal",
+  "name_jp": "ブラスターフレンド ばーくがる",
+  "reading_jp": "ブラスターフレンド ばーくがる",
+  "flavor": "",
+  "illustrator": "石田バル",
+  "art": "../../art/printed/G-BT06_048_en.png",
+  "art_jp": "../../art/printed/G-BT06_048_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26346#0",
+      "set": {
+        "triggers[0].join": 2,
+        "triggers[0].event": 114,
+        "triggers[0].scope": 0,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter_value": 15001,
+        "triggers[1].event": 591,
+        "triggers[1].scope": 0,
+        "triggers[1].grade": 0,
+        "triggers[1].filters": 1,
+        "triggers[1].filter": 1,
+        "triggers[1].filter_value": 15001,
+        "triggers[1].join": 2
+      },
+      "_note": "Super row 26346#0 on events 114 / 591 + filter 1 Blaster Blade",
+      "_close": "exact: 114 (RC) + 591 (VC), both in this unit's column",
+      "text": "{AUTO}{{RC}}:When your card named \"Blaster Blade\" is placed on {VC} or {RC} in the same column as this unit, if you have a vanguard with \"Blaster\" in its card name, {CC:1}.",
+      "text_jp": "{AUTO}【{RC}】：あなたの「ブラスター・ブレード」がこのユニットと同じ縦列の、{VC}か{RC}に登場した時、あなたの「ブラスター」を含むヴァンガードがいるなら、{CC:1}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT06_048EN",
+    "base_score": 203
+  }
+}

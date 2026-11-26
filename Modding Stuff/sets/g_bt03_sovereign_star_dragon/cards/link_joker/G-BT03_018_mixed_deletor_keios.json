@@ -1,0 +1,72 @@
+{
+  "code": "G-BT03/018",
+  "id": 31548,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Mixed Deletor, Keios",
+  "name_jp": "混じり合う根絶者 ケヰヲス",
+  "reading_jp": "混じり合う根絶者 ケヰヲス",
+  "flavor": "",
+  "illustrator": "ToMo",
+  "art": "../../art/printed/G-BT03_018_en.png",
+  "art_jp": "../../art/printed/G-BT03_018_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 6,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:5455#0",
+      "_note": "Super row 5455#0 (placed on VC [CB2 of Deletor cards & discard two], may pay: delete the opponent's vanguards, lock up to two of their rear-guards)",
+      "set": {
+        "steps[0].costs[0].filter_value": 406,
+        "steps[0].effects[0].action": 905,
+        "steps[0].effects[0].duration": 4,
+        "steps[0].effects[0].target": "0x2000e",
+        "steps[0].effects[0].amount": 0
+      },
+      "clear": [
+        "steps[0].effects[1]",
+        "steps[0].effects[2]"
+      ],
+      "text": "{AUTO}:[{CB:2}-cards with \"Deletor\" in its card name & choose two cards from your hand, and discard them] When this unit is placed on {VC}, you may pay the cost. If you do, delete all of your opponent's vanguards, choose up to two of your opponent's rear-guards, and lock them.",
+      "text_jp": "{AUTO}：[{CB:2}-カード名に「根絶者」を含むカード，あなたの手札から２枚選び、捨てる]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、相手のヴァンガードをすべてデリートし、相手のリアガードを２枚まで選び、呪縛する。（デリートされたユニットは裏向きにし、パワーが０でテキストを失う。持ち主のターンの終わりに表に戻る）（呪縛されたカードは、裏向きになり何もできない。持ち主のターンの終わりに表に戻る）",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_note": "reminder text (deleted / locked)",
+      "_close": "reminder (deleted / locked rules text): not an ability, no row needed",
+      "text": "(The deleted unit is turned face down, its power becomes 0 and it loses all text. It turns face up at end of the owner's turn) (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "text_jp": "{AUTO}【{VC}】：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Alien"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT03_018EN",
+    "base_score": 139
+  }
+}

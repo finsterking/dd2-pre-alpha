@@ -1,0 +1,77 @@
+{
+  "code": "G-BT06/043",
+  "id": 22363,
+  "base": "BT08/014",
+  "ability_table": "BT09",
+  "name": "Pure Maiden, Katrina",
+  "name_jp": "純潔の乙女 カトリーナ",
+  "reading_jp": "純潔の乙女 カトリーナ",
+  "flavor": "",
+  "illustrator": "BISAI",
+  "art": "../../art/printed/G-BT06_043_en.png",
+  "art_jp": "../../art/printed/G-BT06_043_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 35,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26341#0",
+      "_note": "Super mod row G-BT06/043#0 (their card 26341), imported as is; remapped triggers[0].event = 64, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 1, triggers[0].filter2 = 0, triggers[0].filter2_value = 0, triggers[0].filter_value = 22363, steps[0].conditions[1].filter_value = 426, steps[0].selects[0].filter_value = 22363, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "triggers[0].event": 64,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[0].filter_value": 22363,
+        "steps[0].conditions[1].filter_value": 426,
+        "steps[0].selects[0].filter_value": 22363,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "Bloom-{AUTO}{{RC}}{GB:1}:When your other \"Pure Maiden, Katrina\" is placed on {RC}, if you have a vanguard with \"Ranunculus\" in its card name, choose up to five of your \"Pure Maiden, Katrina\" on {RC}, and they get {POWER}4000 until end of turn.",
+      "text_jp": "開花-{AUTO}【{RC}】{GB:1}：他のあなたの「純潔の乙女 カトリーナ」が{RC}に登場した時、あなたの「ラナンキュラス」を含むヴァンガードがいるなら、{RC}の「純潔の乙女 カトリーナ」を５枚まで選び、そのターン中、{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 52
+      },
+      "_close": "exact",
+      "_note": "Bloom marker row: keyword 52 (filter 8 = 52 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Sylph"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT06_043EN",
+    "base_score": 208
+  }
+}

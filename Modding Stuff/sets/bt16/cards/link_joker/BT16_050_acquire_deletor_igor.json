@@ -1,0 +1,71 @@
+{
+  "code": "BT16/050",
+  "id": 17850,
+  "base": "BT08/026",
+  "ability_table": "BT09",
+  "name": "Acquire Deletor, Igor",
+  "name_jp": "享受する根絶者 ヰゴール",
+  "reading_jp": "享受する根絶者 ヰゴール",
+  "flavor": "",
+  "illustrator": "DaisukeIzuka",
+  "art": "../../art/printed/BT16_050_en.png",
+  "art_jp": "../../art/printed/BT16_050_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 6,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT01/059#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/048#0:steps[0].costs[0]",
+        "steps[0].effects[1]": "BT09/012#1:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "flags": "0x10000",
+        "circle_count": 1,
+        "circle": 2,
+        "triggers[0].event": 909,
+        "steps[0].effects[1].amount": 1
+      },
+      "_note": "BT01/059#0 (a damage card face up) on RC, event 909 (your opponent's vanguard is deleted, engine delete.c) with [put this unit into your soul] (may pay): face up + draw",
+      "text": "{AUTO}{{RC}}:[Put this unit into your soul] When your opponent's vanguard is deleted, you may pay the cost. If you do, draw a card, choose a card from your damage zone, and turn it face up.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]相手のヴァンガードがデリートされた時、コストを払ってよい。払ったら、１枚引き、あなたのダメージゾーンから１枚選び、表にする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Alien"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT16_050EN",
+    "base_score": 138
+  }
+}

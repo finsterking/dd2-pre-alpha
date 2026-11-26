@@ -1,0 +1,79 @@
+{
+  "code": "G-CHB01/065",
+  "id": 24165,
+  "base": "BT08/011",
+  "ability_table": "BT09",
+  "name": "Greenshot Elf",
+  "name_jp": "グリーンショット・エルフ",
+  "reading_jp": "グリーンショット・エルフ",
+  "flavor": "",
+  "illustrator": "海鵜げそ",
+  "art": "../../art/printed/G-CHB01_065_en.png",
+  "art_jp": "../../art/printed/G-CHB01_065_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26393#0",
+      "_note": "Super mod row G-BT06/095#0 (their card 26393), imported as is; remapped triggers[0].event = 64, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 1, triggers[0].filter2 = 0, triggers[0].filter2_value = 0, triggers[0].filter_value = 22415, steps[0].selects[0].filter_value = 22415, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "triggers[0].event": 64,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[0].filter_value": 22415,
+        "steps[0].selects[0].filter_value": 22415,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "_source": "G-BT06/095 #0 (g_bt06_transcension_of_blade_and_blossom)",
+      "text": "Bloom-{AUTO}{{RC}}{GB:1}:When your other \"Greenshot Elf\" is placed on {RC}, choose up to five of your \"Greenshot Elf\" on {RC}, and until end of turn, they get {POWER}2000 and \"Boost ({i:38})\".",
+      "text_jp": "開花-{AUTO}【{RC}】{GB:1}：他のあなたの「グリーンショット・エルフ」が{RC}に登場した時、あなたの{RC}の「グリーンショット・エルフ」を５枚まで選び、そのターン中、{POWER}2000し、『ブースト』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 52
+      },
+      "_close": "exact",
+      "_note": "Bloom marker row: keyword 52 (filter 8 = 52 reads it)",
+      "_source": "G-BT06/095 hidden (g_bt06_transcension_of_blade_and_blossom)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCHB01_065EN",
+    "base_score": 999
+  },
+  "_source": "g_bt06_transcension_of_blade_and_blossom G-BT06/095"
+}

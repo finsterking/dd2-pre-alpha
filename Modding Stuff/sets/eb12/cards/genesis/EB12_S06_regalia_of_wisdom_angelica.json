@@ -1,0 +1,78 @@
+{
+  "code": "EB12/S06",
+  "id": 9766,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Regalia of Wisdom, Angelica",
+  "name_jp": "叡智の神器 アンジェリカ",
+  "reading_jp": "叡智の神器 アンジェリカ",
+  "flavor": "",
+  "illustrator": "百瀬寿",
+  "art": "../../art/printed/EB12_S06_en.png",
+  "art_jp": "../../art/printed/EB12_S06_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB01/034#2",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "BT09/012#1:steps[0].effects[0]",
+        "steps[0].effects[1]": "EB01/034#2:steps[0].effects[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": "0x10000",
+        "triggers[0].filter_value": 7,
+        "steps[0].costs_count": 1,
+        "steps[0].costs[0].cost": "0x30002",
+        "steps[0].effects[0].amount": 2,
+        "steps[0].effects[1].amount": 10000
+      },
+      "_note": "EB01/034#2 (a clan rides this unit: choose your vanguard, +N until end of turn) with LB4, may SB3, draw two first",
+      "text": "{AUTO}{LB:4} (This ability is active if you have four or more damage):[{SB:3}] When a <<Genesis>> rides this unit, you may pay the cost. If you do, draw two cards, choose your vanguard, and that unit gets {POWER}10000 until end of turn.",
+      "text_jp": "{AUTO}{LB:4}（あなたのダメージが４枚以上で有効）：[{SB:3}]《ジェネシス》がこのユニットにライドした時、コストを払ってよい。払ったら、２枚引き、あなたのヴァンガードを１枚選び、そのターン中、{POWER}10000。",
+      "_hand": true
+    },
+    {
+      "from": "BT04/018#1",
+      "entries": {
+        "steps[0].effects[0]": "BT07/031#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT04/010#0:steps[0].effects[0]"
+      },
+      "set": {
+        "steps[0].effects_count": 2,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[1].amount": 1000
+      },
+      "_note": "BT04/018#1 (VC attacks a vanguard): SC1, then +1000 until end of that battle",
+      "text": "{AUTO}{{VC}}:When this unit attacks a vanguard, {SC:1}, and this unit gets {POWER}1000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットがヴァンガードにアタックした時、{SC:1}し、そのバトル中、このユニットの{POWER}1000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "TD13/001"
+}

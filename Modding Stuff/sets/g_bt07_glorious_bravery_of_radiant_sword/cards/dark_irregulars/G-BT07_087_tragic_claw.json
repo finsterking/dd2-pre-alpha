@@ -1,0 +1,98 @@
+{
+  "code": "G-BT07/087",
+  "id": 23087,
+  "base": "BT07/018",
+  "ability_table": "BT09",
+  "name": "Tragic Claw",
+  "name_jp": "トラジック・クロー",
+  "reading_jp": "トラジック・クロー",
+  "flavor": "",
+  "illustrator": "ウスダヒロ",
+  "art": "../../art/printed/G-BT07_087_en.png",
+  "art_jp": "../../art/printed/G-BT07_087_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31230#0",
+      "set": {
+        "triggers[0].join": 2,
+        "triggers[0].event": 114,
+        "triggers[0].scope": 0,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "triggers[1].event": 591,
+        "triggers[1].scope": 0,
+        "triggers[1].grade": 0,
+        "triggers[1].filters": 0,
+        "triggers[1].filter": 0,
+        "triggers[1].filter_value": 0,
+        "triggers[1].join": 2
+      },
+      "_note": "Super row 31230#0 on events 114 / 591",
+      "_close": "exact: 114 (RC) + 591 (VC)",
+      "text": "{AUTO}{{VC}/{RC}}:When your other unit is placed in the same column as this unit, you may {SC:1}.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：他のあなたのユニットがこのユニットと同じ縦列に登場した時、{SC:1}してよい。",
+      "_hand": true
+    },
+    {
+      "from": "super:31230#1",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 1000,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].subject": 70,
+        "triggers[0].join": 2,
+        "triggers[0].event": 114,
+        "triggers[0].scope": 0,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "triggers[1].event": 591,
+        "triggers[1].scope": 0,
+        "triggers[1].grade": 0,
+        "triggers[1].filters": 0,
+        "triggers[1].filter": 0,
+        "triggers[1].filter_value": 0,
+        "triggers[1].join": 2
+      },
+      "_note": "Super row 31230#1 on events 114 / 591 (GB1 + Darkness)",
+      "_close": "exact: 114 (RC) + 591 (VC)",
+      "text": "{AUTO}{{RC}}{GB:1} Darkness (This ability is active if cards have been put into your soul during this turn):When your other unit is placed in the same column as this unit, if the number of cards in your soul is ten or more, this unit gets \"Boost ({i:38})\" until end of turn, and if the number of cards in your soul is fifteen or more, this unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}深闇（このターン中、あなたのソウルにカードが置かれているなら有効）：他のあなたのユニットがこのユニットと同じ縦列に登場した時、あなたのソウルが10枚以上なら、そのターン中、このユニットは『ブースト』を得て、あなたのソウルが15枚以上なら、そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT07_087EN",
+    "base_score": 207
+  }
+}

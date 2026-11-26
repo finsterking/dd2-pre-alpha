@@ -1,0 +1,85 @@
+{
+  "code": "G-FC01/012",
+  "id": 31482,
+  "base": "BT01/035",
+  "ability_table": "BT09",
+  "name": "Rikudo Stealth Dragon, Jorurirakan",
+  "name_jp": "六道忍竜 ジョウルリラカン",
+  "reading_jp": "六道忍竜 ジョウルリラカン",
+  "flavor": "",
+  "illustrator": "touge369",
+  "art": "../../art/printed/G-FC01_012_en.png",
+  "art_jp": "../../art/printed/G-FC01_012_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを {VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:5382#1",
+      "_note": "Super mod row G-FC01/012#1 (their card 5382), imported as is; remapped steps[2].conditions[0].filter_value = 429, steps[3].conditions[0].filter_value = 429, steps[2].conditions[0].kind = 5, steps[2].conditions[0].zone = 0x360006, steps[3].conditions[0].kind = 5, steps[3].conditions[0].zone = 0x360006",
+      "set": {
+        "steps[2].conditions[0].filter_value": 429,
+        "steps[3].conditions[0].filter_value": 429,
+        "steps[2].conditions[0].kind": 5,
+        "steps[2].conditions[0].zone": "0x360006",
+        "steps[3].conditions[0].kind": 6,
+        "steps[3].conditions[0].zone": "0x360006",
+        "steps[3].conditions[0].count_compare": 0,
+        "steps[2].effects[0].target": "0x210000",
+        "steps[3].effects[0].target": "0x210000"
+      },
+      "_close": "INEXACT (inferred): the end-of-turn rows are held on 'this unit' (0x21), the shape retail G units use; the 0x23 shape was lost in game (G-BT02/033)",
+      "text": "{AUTO}{{VC}}:[{CB:2}] When this unit attacks a vanguard, you may pay the cost. If you do, choose one of your opponent's rear-guards, bind it face up, your opponent chooses a card from his or her hand, binds it face down, and if you have a heart card with \"Shura Stealth Dragon\" in its card name, at the end of that turn, put the cards that were bound with this effect into the drop zone, and if you do not, at the end of that turn, your opponent puts the cards that were bound with this effect into his or her hand.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:2}]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、相手のリアガードを１枚選び、表でバインドし、相手は自分の手札から１枚選び、裏でバインドし、あなたのカード名に「修羅忍竜」を含むハーツカードがあるなら、そのターンの終了時、この効果でバインドされたカードをドロップゾーンに置き、ないなら、そのターンの終了時、相手はこの効果でバインドされたカードを手札に加える。",
+      "_hand": true
+    },
+    {
+      "from": "super:5382#2",
+      "_note": "Super mod hidden row G-FC01/012#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:5382#3",
+      "_note": "Super mod hidden row G-FC01/012#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "gfc01_012",
+    "base_score": 183
+  }
+}

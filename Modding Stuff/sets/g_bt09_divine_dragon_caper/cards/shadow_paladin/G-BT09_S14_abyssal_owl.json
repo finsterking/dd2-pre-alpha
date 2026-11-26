@@ -1,0 +1,73 @@
+{
+  "code": "G-BT09/S14",
+  "id": 22942,
+  "base": "BT04/010",
+  "ability_table": "BT09",
+  "name": "Abyssal Owl",
+  "name_jp": "アビサル・オウル",
+  "reading_jp": "アビサル・オウル",
+  "flavor": "",
+  "illustrator": "獣道",
+  "art": "../../art/printed/G-BT09_S14_en.png",
+  "art_jp": "../../art/printed/G-BT09_S14_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14768#0",
+      "set": {
+        "steps[1].effects_count": 2,
+        "steps[2].selects[0].zone": "0x40009",
+        "steps[2].selects[0].number": "0x10001",
+        "steps[2].selects[0].chooser": 0,
+        "steps[2].selects[0].filters": 0,
+        "steps[2].selects[0].filter": 0,
+        "steps[2].selects[0].filter_value": 0,
+        "steps[2].selects[0].filter2": 0,
+        "steps[2].selects[0].filter2_value": 0,
+        "steps[2].selects[0].grade": 3,
+        "steps[2].selects[0].grade_compare": 1,
+        "steps[2].costs_count": 1,
+        "steps[2].costs[0].zone": "0x40001",
+        "steps[2].costs[0].filters": 0,
+        "steps[2].costs[0].filter": 0,
+        "steps[2].costs[0].filter_value": 0,
+        "steps[2].costs[0].cost": "0x3001b",
+        "steps[2].selects_count": 0,
+        "steps[2].effects_count": 0
+      },
+      "_note": "Super row 14768#0: look 7, Luard to hand; then (a card was put into hand, kind 19) discard hand cards with grades totalling 3+ (native cost type 27 amount 3, the Stride cost)",
+      "_close": "INEXACT: the discard is a later-step cost (if it cannot be paid the step is skipped)",
+      "text": "{AUTO}:When this unit is placed on {RC} from hand, look at 7 cards from the top of your deck, search for up to one card with \"Luard\" in its card name from among them, reveal it, put it into your hand, and shuffle your deck. If you put a card into your hand, choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them.",
+      "text_jp": "{AUTO}：このユニットが手札から{RC}に登場した時、あなたの山札の上から７枚見て、「ルアード」を含むカードを１枚まで探し、公開し、手札に加え、山札をシャッフルする。手札に加えたら、あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる。",
+      "_hand": true
+    },
+    {
+      "from": "super:14768#1",
+      "_note": "Super mod row G-BT09/029#1 (their card 14768), imported as is; remapped steps[0].conditions[0].kind = 1074, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "steps[0].conditions[0].kind": 1074,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}Ritual 3 (Active if there are three or more grade 1 cards in your drop zone):When this unit is retired from {RC} for the effect or cost of your card with \"Luard\" in its card name, {CC:1}. (Include this card in the number of cards for ritual too)",
+      "text_jp": "{AUTO}儀式３（あなたのドロップゾーンにグレード１が３枚以上で有効）：あなたの「ルアード」を含むカードの、効果かコストで、このユニットが{RC}から退却した時、{CC:1}。（このカードも儀式の枚数に含む）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT09/029"
+}

@@ -1,0 +1,62 @@
+{
+  "code": "G-BT10/001",
+  "id": 25101,
+  "base": "BT05/004",
+  "ability_table": "BT09",
+  "name": "Draganger, Ogma",
+  "name_jp": "黒炎をまとう竜 オグマ",
+  "reading_jp": "黒炎をまとう竜 オグマ",
+  "flavor": "",
+  "illustrator": "天野英",
+  "art": "../../art/printed/G-BT10_001_en.png",
+  "art_jp": "../../art/printed/G-BT10_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 7,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only: Super row 15569#1 flagged",
+      "_close": "INEXACT: text only (cond 808 subject_value 15 count 3 cmp 1: no mapping; numbers our cards never use: action 909)",
+      "text": "{ACT}{{VC}}{1/TURN}Ritual 5 (Active if there are five or more grade 1 cards in your drop zone):[[{CB:1} & {SB:1} & Choose a face down card from your G zone, and turn it face up] Choose up to five of your grade 1 rear-guards, retire them, and for each rear-guard retired by this effect, your opponent chooses a card from his or her hand or rear-guards, and puts it into the drop zone. If a total of three or more rear-guards were put into the drop zone by both fighters with this effect,, you draw a card.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}儀式５（あなたのドロップゾーンにグレード１が５枚以上で有効）：[{CB:1}，{SB:1}，あなたのＧゾーンから裏のカードを１枚選び、表にする]あなたのグレード１のリアガードを５枚まで選び、退却させ、退却させたユニット１枚につき、相手は自分の、手札かリアガードを１枚選び、ドロップゾーンに置く。この効果でお互いのリアガードが合計３枚以上ドロップゾーンに置かれたら、あなたは１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "GBT10_001EN",
+    "base_score": 203
+  }
+}

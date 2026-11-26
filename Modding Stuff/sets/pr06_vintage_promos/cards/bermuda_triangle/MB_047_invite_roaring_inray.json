@@ -1,0 +1,83 @@
+{
+  "code": "MB/047",
+  "id": 27314,
+  "base": "EB02/005",
+  "ability_table": "BT09",
+  "name": "Invite Roaring, Inray",
+  "name_jp": "射止める爆音 インレイ",
+  "reading_jp": "射止める爆音 インレイ",
+  "flavor": "",
+  "illustrator": "みよしの",
+  "art": "../../art/printed/MB_047_en.png",
+  "art_jp": "../../art/printed/MB_047_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15122#0",
+      "_note": "Super mod row MB/047#0 (their card 15122), imported as is; remapped triggers[0].event = 159, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0, steps = 1",
+      "clear": [
+        "steps[1].effects[0]",
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "triggers[0].event": 159,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps": 1
+      },
+      "text": "{AUTO}{{VC}/{RC}}:Harmony (When your other unit is placed in the same column as this unit, both units become in harmony until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：♪♪（他のあなたのユニットが同じ縦列に登場した時、そのターン中、双方を♪♪状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:15122#1",
+      "clear": [
+        "steps[1].conditions[0]"
+      ],
+      "set": {
+        "steps[1].conditions_count": 0
+      },
+      "_note": "Super 15122#1 (ACT RC CB1, move this unit to an open RC; this unit +1000) without their 808 check",
+      "_close": "APPROX: +1000 even if it did not move (no open RC); a native 'it moved' condition is not known",
+      "text": "{ACT}{{RC}}:[{CB:1}] Choose one of your open {RC}, and move this unit to that {RC}. If you moved it, this unit gets {POWER}1000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】：[{CB:1}]あなたの、ユニットのいない{RC}を１つ選び、このユニットを移動する。移動したら、そのターン中、このユニットの{POWER}1000。",
+      "_hand": true
+    },
+    {
+      "from": "super:15122#2",
+      "_note": "Super mod hidden row MB/047#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "mb_047",
+    "base_score": 203
+  }
+}

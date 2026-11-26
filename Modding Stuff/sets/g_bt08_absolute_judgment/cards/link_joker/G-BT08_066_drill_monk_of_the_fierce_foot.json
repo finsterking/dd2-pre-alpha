@@ -1,0 +1,71 @@
+{
+  "code": "G-BT08/066",
+  "id": 22736,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Drill Monk of the Fierce Foot",
+  "name_jp": "烈脚のドリルモンク",
+  "reading_jp": "烈脚のドリルモンク",
+  "flavor": "",
+  "illustrator": "葛谷荘人",
+  "art": "../../art/printed/G-BT08_066_en.png",
+  "art_jp": "../../art/printed/G-BT08_066_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 28,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14518#0",
+      "set": {
+        "steps[1].selects[0].filters": 0,
+        "steps[1].selects[0].filter": 0,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[1].selects[0].zone": "0x3001d"
+      },
+      "_note": "Super row 14518#0: lock-cost, the opponent locks one of their RGs (select 0, chooser 1), you lock one of yours in that card's column (native low 0x1D)",
+      "_close": "exact (exe zone low 0x1D)",
+      "text": "{AUTO}:[Choose one of your other rear-guards, and lock it] When this unit is placed on {VC} or {RC}, you may pay the cost. If you do, your opponent chooses one of his or her rear-guards, locks it, you choose one of your rear-guards in the same column as that locked card, and lock it.",
+      "text_jp": "{AUTO}：[他のあなたのリアガードを１枚選び、呪縛する]このユニットが、{VC}か{RC}に登場した時、コストを払ってよい。払ったら、相手は自分のリアガードを１枚選び、呪縛し、あなたはその呪縛カードと同じ縦列にいるあなたのリアガードを１枚選び、呪縛する。",
+      "_hand": true
+    },
+    {
+      "from": "super:14518#1",
+      "_note": "Super mod row G-BT08/066#1 (their card 14518), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[1].effects[1].action = 906",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[1].effects[1].action": 906
+      },
+      "text": "{AUTO}{{RC}}{GB:1}:When this unit attacks a vanguard, you may choose one of your locked cards. If you do, this unit gets {POWER}2000 until end of turn, and that locked card cannot be unlocked during your next end phase.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：このユニットがヴァンガードにアタックした時、あなたの呪縛カードを１枚選んでよい。選んだら、そのターン中、このユニットの{POWER}2000し、その呪縛カードは次のあなたのエンドフェイズに解呪されない。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyberoid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT08_066EN",
+    "base_score": 139
+  }
+}

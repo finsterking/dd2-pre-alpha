@@ -1,0 +1,42 @@
+{
+  "schema": "dd2-set-mod/v1",
+  "id": "vintage_g_td05",
+  "name": "Vintage G-TD05",
+  "version": "0.1.1",
+  "enabled": true,
+  "priority": 21,
+  "overlay_mode": "additive",
+  "target_exe_sha256": "e5a4d4bbecd8d403235b90e549beacaa0b1319f716b7398211070985bcf226e1",
+  "content_counts": {
+    "cards": 19,
+    "abilities": 21,
+    "packs": 0
+  },
+  "asset_root": "assets",
+  "requires": [
+    "shared"
+  ],
+  "set_id": "G-TD05",
+  "card_id_range": [
+    31081,
+    31099
+  ],
+  "fragments": {
+    "cards": "data/cards.json",
+    "abilities": "data/abilities.json"
+  },
+  "precompiled_card_rows": {
+    "file": "compiled/card_rows.bin",
+    "row_size": 172,
+    "sha256": "0e9d89ab0c14b399e0f096ec736955d45b8a1f2f1e72638b1c1222c856da0e1b"
+  },
+  "precompiled_ability_rows": {
+    "file": "compiled/ability_rows.bin",
+    "row_size": 7144,
+    "sha256": "b9e18bbbb645d59e3e56f992627ed47a150c614b318c61cd8afec3343a0bbb33"
+  },
+  "name_parts": {},
+  "notes": [
+    "0.1.1: G-TD05 (ids 31080+N, specials 31099+nn), all rows regulation vintage; checklist in Modding Stuff/sets/g_td05_fateful_star_messiah/_data/coverage.md. Installed (build --to-mods)."
+  ]
+}

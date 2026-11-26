@@ -1,0 +1,62 @@
+{
+  "code": "G-BT10/002",
+  "id": 25102,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Favorite Champ, Victor",
+  "name_jp": "フェイバリットチャンプ ビクトール",
+  "reading_jp": "フェイバリットチャンプ ビクトール",
+  "flavor": "",
+  "illustrator": "田所哲平",
+  "art": "../../art/printed/G-BT10_002_en.png",
+  "art_jp": "../../art/printed/G-BT10_002_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only: Super row 15571#1 flagged",
+      "_close": "INEXACT: text only (action 905 amount 1 / 1: no mapping; cond 808 subject_value 17 count 3 cmp 1: no mapping; action 905 amount 65539 / -3: no mapping; cond 808 subject_value 17 co)",
+      "text": "{AUTO}{{VC}}{GB:2}:[{CB:2} & Choose a card from your hand, and discard it] At the end of the battle that this unit attacked, you may pay the cost. If you do, choose up to the same number of your rear-guards as the number of face up cards in your G zone, and {STAND} them. If you {STAND} three or more cards, choose three cards from your hand, and you may discard them. If you discarded three cards, {CC:1}, {STAND} this unit, and it gets drive -2 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】{GB:2}：[{CB:2}，あなたの手札から１枚選び、捨てる]このユニットがアタックしたバトルの終了時、コストを払ってよい。払ったら、あなたのリアガードをＧゾーンの表のカードと同じ枚数まで選び、{STAND}する。３枚以上{STAND}したら、あなたの手札から３枚選び、捨ててよい。３枚捨てたら、{CC:1}し、このユニットを{STAND}し、そのターン中、ドライブ－２。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "GBT10_002EN",
+    "base_score": 209
+  }
+}

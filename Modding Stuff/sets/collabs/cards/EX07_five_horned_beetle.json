@@ -1,0 +1,56 @@
+{
+  "code": "D-BT11/EX07",
+  "id": 18007,
+  "base": "D-BT11/095",
+  "name": "Five Horned Beetle",
+  "name_jp": "ゴホンヅノカブト",
+  "reading_jp": "ゴホンヅノカブト",
+  "flavor": "As the name suggests, a beetle with five horns which lives in a bamboo forest. It is gentle and doesn't fight violently.",
+  "flavor_jp": "",
+  "illustrator": "©SEGA",
+  "art": "art/D-BT13_EX07_en.png",
+  "art_jp": "art/D-BT11_EX07_jp.png",
+  "illust_art": "art/D-BT13_EX07_en.png",
+  "illust_crop": "84,125,266,330",
+  "stats": {
+    "nation": "Stoicheia",
+    "grade": 1,
+    "power": 8000,
+    "shield": 5000,
+    "race": 78,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "persona": 0,
+    "attack": "Punch"
+  },
+  "copies": 4,
+  "_collab": "mushiking",
+  "_card_kind": "Normal Unit",
+  "_en_print": "D-BT13/EX07EN",
+  "_mushi": {
+    "skill": 90,
+    "finishing": "Hitting",
+    "finishing_race": 79,
+    "super_finishing": "Dangun",
+    "super_finishing_jp": "ダンガン",
+    "power": 120,
+    "stamina": 120,
+    "hitting": 60,
+    "pinching": 30,
+    "throwing": 30,
+    "_about": "printed Mushi stats read by the Attack set orders (EX11-EX19) through the crest EX20; the full table is registry.json \"mushi_stats\""
+  },
+  "abilities": [
+    {
+      "from": "DZ-BT07/081#1",
+      "_note": "text-only row (kind 1, no steps; Moon Gate DZ-BT07/081#1): the printed stat block as one text paragraph. EN = the official EN list text (4 lines), JP = the official JP text (12 lines).",
+      "text": "Power120\nSkill90\nFinishing Attack:Hitting\nSuper Finishing Attack:\"Dangun\"",
+      "text_jp": "必殺わざ：ダゲキ\n超必殺わざ：ダンガン\n【体長】７３ミリメートル\n【生まれたところ】タイ・マレー半島\n【せいかく】バランスタイプ\n【学名】Eupatorus Gracilicornis\nたいりょく：120\nダゲキわざ：60\nハサミわざ：30\nナゲわざ：30\nテクニック：90\nつよさ：120"
+    }
+  ],
+  "_status": "exact",
+  "_note": "<Mushi> unit: no ability; the printed stats (text-only row) are read by the Attack set orders EX11-EX19 through the engine table of collab_mk.c (conditions 1210-1212 on the attacking unit, by card id, else card name)",
+  "_engine": "none on this card (its stats are a row of the table in engine/collab_mk.c, DLL v10.6.96 (collab_mk.c))",
+  "_test": "see the Attack cards EX11-EX19 and the crest EX20"
+}

@@ -1,0 +1,92 @@
+{
+  "code": "G-BT05/050",
+  "id": 22050,
+  "base": "BT09/030",
+  "ability_table": "BT09",
+  "name": "Octagon Magus",
+  "name_jp": "オクタゴン・メイガス",
+  "reading_jp": "オクタゴン・メイガス",
+  "flavor": "",
+  "illustrator": "ふもえ",
+  "art": "../../art/printed/G-BT05_050_en.png",
+  "art_jp": "../../art/printed/G-BT05_050_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:7582#0",
+      "steps": {
+        "1": "BT04/039#0:0",
+        "2": "BT06/004#0:1",
+        "3": "super:7582#0:1"
+      },
+      "clear": [
+        "steps[0].effects[0]",
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "steps[0].conditions[0].filter_value": 261,
+        "steps": 4,
+        "steps[0].effects_count": 0,
+        "steps[1].conditions_count": 1,
+        "steps[1].conditions[0].kind": 1050,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].filters": 0,
+        "steps[1].conditions[0].filter": 0,
+        "steps[1].conditions[0].filter_value": 0,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 0,
+        "steps[2].conditions_count": 1,
+        "steps[2].conditions[0].kind": 1051,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].filters": 0,
+        "steps[2].conditions[0].filter": 0,
+        "steps[2].conditions[0].filter_value": 0,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].conditions[0].count_compare": 0,
+        "steps[1].selects[0].filters": 0,
+        "steps[1].selects[0].filter": 0,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[1].selects[0].number": "0x10001",
+        "steps[1].selects[0].chooser": 0,
+        "steps[1].effects_count": 1,
+        "steps[1].effects[0].action": 520,
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].amount": 0,
+        "steps[3].conditions[0].kind": 1052,
+        "steps[3].conditions[0].zone": 0,
+        "steps[3].conditions[0].step": 0
+      },
+      "_note": "Super row 7582#0 with the EB07 declaration (declare.c 1050 / 520 / 1051); right = condition 1052",
+      "text": "{AUTO}:When this unit is placed on {GC}, if you have a vanguard with \"Magus\" in its card name, declare a card name, and reveal the top card of your deck. If the revealed card is the card you declared, this unit gets {SHIELD}10000 until end of that battle.",
+      "text_jp": "{AUTO}：このユニットが{GC}に登場した時、あなたの「メイガス」を含むヴァンガードがいるなら、カード名を１つ宣言し、山札の上を公開する。そのカードが宣言したカードなら、そのバトル中、このユニットの{SHIELD}10000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT05_050EN",
+    "base_score": 209
+  }
+}

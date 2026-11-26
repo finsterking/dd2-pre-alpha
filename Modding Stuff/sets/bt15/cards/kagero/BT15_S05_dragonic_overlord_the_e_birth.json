@@ -1,0 +1,220 @@
+{
+  "code": "BT15/S05",
+  "id": 17725,
+  "base": "BT01/004",
+  "ability_table": "BT09",
+  "name": "Dragonic Overlord \"The Яe-birth\"",
+  "name_jp": "ドラゴニック・オーバーロード “The Яe-birth”",
+  "reading_jp": "ドラゴニック・オーバーロード “The Яe-birth”",
+  "flavor": "Continue to battle, until you collapse using all your strength…… Now, stand up again in the battlefield!",
+  "illustrator": "タカヤマトシアキ",
+  "art": "../../art/printed/BT15_S05_en.png",
+  "art_jp": "../../art/printed/BT15_S05_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 60,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/007#0",
+      "entries": {
+        "steps[0].costs[1]": "D-SS04/001#1:steps[0].costs[1]",
+        "steps[0].selects[0]": "D-SS04/001#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "D-SS04/001#1:steps[0].effects[0]",
+        "steps[1].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[1].effects[0]": "BT09/007#0:steps[0].effects[0]",
+        "steps[1].effects[1]": "BT01/004#1:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "steps": 2,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[1].filters": 1,
+        "steps[0].costs[1].filter": 16,
+        "steps[0].costs[1].filter_value": 8,
+        "steps[0].selects[0].zone": "0x30001",
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 16,
+        "steps[0].selects[0].filter_value": 8,
+        "steps[0].selects[0].number": "0x40001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[1].conditions[0].zone": "0x10064",
+        "steps[1].conditions[0].filters": 0,
+        "steps[1].conditions[0].filter": 0,
+        "steps[1].conditions[0].filter_value": 0,
+        "steps[1].conditions[0].count": 5,
+        "steps[1].conditions[0].count_compare": 1,
+        "steps[1].effects[0].amount": 10000,
+        "steps[1].effects[1].amount": 4
+      },
+      "_note": "BT09/007#0 frame (ACT VC LB4 [CB & retire]) with [CB1 & lock one of your Kagero rear-guards] and, in the same step, up to four more Kagero rear-guards locked (action 242) = 'one or more'; step 1: five or more locked cards you have (kind 7 on zone 0x10064) -> +10000 until end of turn and hidden row #4 granted (action 88, amount 4; it was #3 before the Lord row was inserted 2026-11-15). INTENDED (user 2026-11-07): lock one, then choose up to four more is how the 3DS games play it; do not turn it into one \"lock one or more\" cost (that was 0.1.19 only)",
+      "text": "{ACT}{{VC}}{LB:4} (This ability is active if you have four or more damage):[{CB:1} & Choose one or more of your <<Kagero>> rear-guards, and lock them] If the number of locked cards you have is five or more, until end of turn, this unit gets {POWER}10000 and \"{AUTO}{{VC}}:[Choose two <<Kagero>> from your hand, and discard them] At the end of the battle that this unit attacked a vanguard, you may pay the cost. If you do, {STAND} this unit. This ability cannot be used for the rest of that turn. (Even if you do not pay the cost, this ability cannot be used for the rest of that turn.)\".",
+      "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:1}，あなたの《かげろう》のリアガードを１枚以上選び、呪縛する]あなたの呪縛カードが５枚以上なら、そのターン中、このユニットの{POWER}10000し、『{AUTO}【{VC}】：[あなたの手札から《かげろう》を２枚選び、捨てる]このユニットがヴァンガードにアタックしたバトルの終了時、コストを払ってよい。払ったら、このユニットを{STAND}する。そのターン中、この能力は使えなくなる。（コストを払わなくても、この能力は使えなくなる）』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "text": "(The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "text_jp": "（呪縛されたカードは裏向きになり何もできない。持ち主のターンの終わりに表に戻る）",
+      "_todo": true,
+      "_placeholder": true
+    },
+    {
+      "from": "BT05/005#1",
+      "_note": "BT05/005#1: same text (Dragonic Overlord in soul -> +2000)",
+      "text": "{CONT}{{VC}}:If you have a card named \"Dragonic Overlord\" in your soul, this unit gets {POWER}2000.",
+      "text_jp": "{CONT}【{VC}】：あなたのソウルに「ドラゴニック・オーバーロード」があるなら、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "_note": "Lord (BT09/002#2, exact). recheck 2026-11-15: added: the printed card (EN + JP) has it, the contributor's specs had no Lord row",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT08/005#2",
+      "entries": {
+        "steps[0].costs[0]": "BT08/087#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "PR/0079#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[1].selects[0]",
+        "steps[1].effects[0]"
+      ],
+      "set": {
+        "flags": "0x10001",
+        "steps": 1,
+        "triggers[0].event": 123,
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 16,
+        "steps[0].costs[0].filter_value": 8,
+        "steps[0].costs[0].cost": "0x20003"
+      },
+      "_note": "hidden row #3 (granted by #0): VC, event 123 (end of the battle this unit attacked a vanguard), [discard two Kagero] (may pay): STAND this unit, once per turn",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT09/019#2",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].amount": 15,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 17600
+      },
+      "_note": "hidden: on RC, this unit is also a <<Link Joker>> (BT09/019#2, action 382 on this card) while your vanguard is named as card 17600 (Omega Glendios / Яeverse Cradle grant it to Я rear-guards)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT09/019#2",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].amount": 15,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 17606
+      },
+      "_note": "hidden: on RC, this unit is also a <<Link Joker>> (BT09/019#2, action 382 on this card) while your vanguard is named as card 17606 (Omega Glendios / Яeverse Cradle grant it to Я rear-guards)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT09/019#2",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].amount": 15,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 32018
+      },
+      "_note": "hidden: on RC, this unit is also a <<Link Joker>> (BT09/019#2, action 382 on this card) while your vanguard is Edict Star-vader, Halcion (FC02/018 #1)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "DZ-BT07/116#1",
+      "entries": {
+        "steps[0].effects[1]": "DZ-BT04/071#0:steps[0].effects[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "steps[0].effects_count": 2,
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 32018,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0
+      },
+      "_note": "hidden CONT on RC (FC02/018 #0): while your vanguard is Halcion and you have four or more damage, this unit gets Boost (action 19, DZ-BT07/116#1) and Intercept (action 70, DZ-BT04/071#0)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT02/056#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "triggers[0].join": 2,
+        "triggers[0].event": 6,
+        "triggers[1].join": 2,
+        "triggers[1].event": 26,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 32018
+      },
+      "_note": "hidden AUTO (FC02/018 #0): when this unit is placed on GC (event 6) or intercepts (event 26) while your vanguard is Halcion with four or more damage, it gets 5000 Shield until end of that battle (BT02/056#0)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "BT15/005"
+}

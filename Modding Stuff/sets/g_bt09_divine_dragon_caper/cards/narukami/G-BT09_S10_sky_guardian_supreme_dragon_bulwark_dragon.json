@@ -1,0 +1,108 @@
+{
+  "code": "G-BT09/S10",
+  "id": 22938,
+  "base": "BT09/008",
+  "ability_table": "BT09",
+  "name": "Sky Guardian Supreme Dragon, Bulwark Dragon",
+  "name_jp": "護天覇竜 ブルワーク・ドラゴン",
+  "reading_jp": "護天覇竜 ブルワーク・ドラゴン",
+  "flavor": "",
+  "illustrator": "NINNIN",
+  "art": "../../art/printed/G-BT09_S10_en.png",
+  "art_jp": "../../art/printed/G-BT09_S10_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 31,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14754#0",
+      "_note": "Super mod row G-BT09/015#0 (their card 14754), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "{i:60}(Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "{i:60}（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンに表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-【コスト】[手札から{i:4}を１枚選び、捨てる]ことで、裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:14754#1",
+      "_note": "Super mod row G-BT09/015#1 (their card 14754), imported as is",
+      "text": "{CONT}{{GC}}Thunderstrike 3 (Active when your opponent's bind zone has three or more cards):This unit gets {SHIELD}10000。",
+      "text_jp": "{CONT}【{GC}】雷激３（相手のバインドゾーンが３枚以上で有効）：このユニットの{SHIELD}10000。",
+      "_hand": true
+    },
+    {
+      "from": "super:14754#2",
+      "steps": {
+        "0": "super:14754#2:1"
+      },
+      "set": {
+        "steps": 2,
+        "steps[0].effects_count": 1,
+        "steps[0].selects_count": 1,
+        "steps[0].selects[0].filter": 912,
+        "steps[0].selects[0].filter_value": 1,
+        "steps[1].selects[0].filter": 912,
+        "steps[1].selects[0].filter_value": 1,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].zone": "0x9000e",
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0,
+        "steps[0].conditions[0].subject_value": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 4,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps[0].conditions[0].kind": 7,
+        "steps[1].conditions_count": 1,
+        "steps[1].conditions[0].zone": "0x9000e",
+        "steps[1].conditions[0].grade": 0,
+        "steps[1].conditions[0].grade_compare": 0,
+        "steps[1].conditions[0].subject_value": 0,
+        "steps[1].conditions[0].filters": 0,
+        "steps[1].conditions[0].filter": 0,
+        "steps[1].conditions[0].filter_value": 0,
+        "steps[1].conditions[0].count": 8,
+        "steps[1].conditions[0].count_compare": 1,
+        "steps[1].conditions[0].kind": 7
+      },
+      "_note": "Super row 14754#2 (event 47 retired from GC): two steps on the opponent's bind count >= 4 / >= 8, each: up to one of their REST front-row rear-guards (0x3000f + filter 912 1) -> retire",
+      "_close": "exact",
+      "text": "{AUTO}:When it is retired from {GC}, for every four cards in your opponent’s bind zone, choose up to one {REST} rear-guard in your opponent’s front row, and retire it.",
+      "text_jp": "{AUTO}：{GC}から退却した時、相手のバインドゾーン４枚につき、相手の前列の{REST}しているリアガードを１枚まで選び、退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT09/015"
+}

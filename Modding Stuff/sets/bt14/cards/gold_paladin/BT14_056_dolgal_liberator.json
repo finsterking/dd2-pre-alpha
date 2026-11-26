@@ -1,0 +1,70 @@
+{
+  "code": "BT14/056",
+  "id": 17356,
+  "base": "BT09/036",
+  "ability_table": "BT09",
+  "name": "Dolgal Liberator",
+  "name_jp": "どーるがる・解放者",
+  "reading_jp": "どーるがる・解放者",
+  "flavor": "",
+  "illustrator": "morie",
+  "art": "../../art/printed/BT14_056_en.png",
+  "art_jp": "../../art/printed/BT14_056_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/005#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "BT04/010#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "triggers[0].event": 905,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 193,
+        "steps[0].conditions[0].filter_value": 6,
+        "steps[0].conditions[1].zone": "0x20093",
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].effects[0].amount": 5000
+      },
+      "_note": "BT02/005#0 (+N EOT) on engine event 905 (10.6.92 otherev.c: the game's 307 'your unit's attack hits a vanguard' for your OTHER units only) filtered to Liberator; conditions: Gold Paladin vanguard, the opponent's vanguard was attacked; [CB1]. Until 0.1.15 on 307 (this unit too: Dolgal is a Liberator) with a step condition 0x2e0006 that no retail row uses",
+      "_close": "exe-checked 2026-11-09 (notes/guess_audit_20261109.md): the hit event is read during the battle, so 'the opponent's vanguard is being attacked' names the unit that was hit; both codes pass the exe checks",
+      "text": "{AUTO}{{VC}/{RC}}:[{CB:1}] When another of your units with \"Liberator\" in its card name attacks, and hits a vanguard, if you have a <<Gold Paladin>> vanguard, you may pay the cost. If you do, this unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[{CB:1}]他のあなたのカード名に「解放者」を含むユニットのアタックがヴァンガードにヒットした時、あなたの《ゴールドパラディン》のヴァンガードがいるなら、コストを払ってよい。払ったら、そのターン中、このユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT14_056EN",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "code": "BT15/062",
+  "id": 17662,
+  "base": "BT01/050",
+  "ability_table": "BT09",
+  "name": "Dragon Knight, Razer",
+  "name_jp": "ドラゴンナイト レザー",
+  "reading_jp": "ドラゴンナイト レザー",
+  "flavor": "Alright, leave it to me!",
+  "illustrator": "DESIGN: 松島一夫 ILLUST: 古賀あずさ",
+  "art": "../../art/printed/BT15_062_en.png",
+  "art_jp": "../../art/printed/BT15_062_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-LBT01/053#0",
+      "set": {
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 16,
+        "triggers[0].filter_value": 8,
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "D-LBT01/053#0 (RC: when your vanguard's attack hits, event 40, +5000 EOT) with trigger filter 16 = 8 (the attacking vanguard is a <<Kagero>>, as the real BT04/015#0 'When your <<Dimension Police>> vanguard's attack hits'), +3000. recheck 2026-11-15: was a step condition 'you have a <<Kagero>> vanguard' (same result in play; now the real vintage encoding)",
+      "text": "{AUTO}{{RC}}:When your <<Kagero>> vanguard's attack hits an opponent's unit, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：あなたの《かげろう》のヴァンガードのアタックが相手のユニットにヒットした時、そのターン中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT15_062EN",
+    "base_score": 203
+  }
+}

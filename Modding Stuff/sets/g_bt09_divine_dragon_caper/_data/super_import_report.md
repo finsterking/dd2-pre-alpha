@@ -1,0 +1,54 @@
+# G-BT09 from the Super mod's rows
+
+imported: 153, hidden imported: 33, flagged: 32, hidden flagged: 7, not in pool: 4, kind count differs: 4, auto: stride grade +2: 3
+
+- G-BT09/001 #2 Conquering Supreme Dragon, Dragonic Vanquisher "VMAX": 14738#2: numbers our cards never use: action 924
+- G-BT09/002 #1 Storm of Lament, Wailing Thavas: 14740#1: action 905 amount 4194305 / 1: no mapping
+- G-BT09/002 #2 Storm of Lament, Wailing Thavas: 14740#2: action 912 amount 0x201 cond_kind 0x10007: no mapping; numbers our cards never use: action 914
+- G-BT09/003 #2 Holy Seraph, Altiel: 14742#2: action 905 amount 1 / 1: no mapping; numbers our cards never use: action 938
+- G-BT09/004 #1 True Revenger, Raging Rapt Dragon: 14743#2: numbers our cards never use: action 922
+- G-BT09/004 hidden row 4 (ours would be 3): filter 9 value 0x29000001 is not a card id (a Super-only meaning: G sentinels' 0x2000002); filter 9 value 0x29000001 is not a card id (a Super-only meaning: G sentinels' 0x2000002); numbers our cards never use: action 950
+- G-BT09/005 #1 Dragdriver, Luard: 14744#1: action 905 amount 1 / 1: no mapping
+- G-BT09/008 #1 Great Hero, Rising Supernova: 14747#1: filter 9 value 0x2a000002 is not a card id (a Super-only meaning: G sentinels' 0x2000002); action 905 amount 1 / 1: no mapping
+- G-BT09/009 #2 Metapulsar, Split Pegasus: 14748#2: zone low 0xf0: no card of ours uses it (their own meaning)
+- G-BT09/011 hidden row 2 (ours would be 2): filter 9 value 0x29010001 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT09/015 #2 Sky Guardian Supreme Dragon, Bulwark Dragon: 14754#2: action 905 amount 1 / 4: no mapping
+- G-BT09/019 #1 Pulsar Tamer, Lugal-ure: 14758#1: numbers our cards never use: action 904
+- G-BT09/020 #2 Blue Wave Brave General, Artiom: 14759#2: numbers our cards never use: action 979
+- G-BT09/024 hidden row 2 (ours would be 2): numbers our cards never use: action 833
+- G-BT09/025 #0 Black Mirage, Hageete: 14764#0: numbers our cards never use: action 909
+- G-BT09/028 hidden row 1 (ours would be 1): filter 9 value 0x2700041a is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT09/029 #0 Abyssal Owl: 14768#0: action 905 amount 8388610 / 3: no mapping
+- G-BT09/032 #1 Eradicator, Dragonic Deathscythe: 14771#1: event 499 with filter 9 0x200002fe: no mapping (EV499; sub-event 8); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT09/033 hidden row 2 (ours would be 2): numbers our cards never use: action 924
+- G-BT09/034 #2 Ascetic Dracokid: 14773#2: event 499 with filter 9 0x780002fc: no mapping (EV499; sub-event 7); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT09/040 #0 Pulsar, Stratos Falcon: 14779#0: numbers our cards never use: cond 402
+- G-BT09/043 #0 Kelpie Rider, Nikitas: 14782#0: numbers our cards never use: event 65
+- G-BT09/045 #0 Elastic Bipolar, Rathiel: 14784#0: event 499 with filter 9 0x780002fa: no mapping (EV499; sub-event 41); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002); filter 9 value 0x2000800 is not a card id (a Super-only meaning: G sentinels' 0x2000002); action 905 amount 1 / -5: no mapping; action 905 amount 131073 / None: no mapping
+- G-BT09/046 #0 Artistic Celestial Machariel: 14785#0: event 499 with filter 9 0x780002fc: no mapping (EV499; sub-event 4); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002); cond 808 subject_value 20 count 1 cmp 1: no mapping
+- G-BT09/047 #0 Black Relief, Aratoron: 14786#0: event 499 with filter 9 0x780002fa: no mapping (EV499; sub-event 41); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002); filter 9 value 0x2000800 is not a card id (a Super-only meaning: G sentinels' 0x2000002); action 905 amount 1 / -5: no mapping
+- G-BT09/048: not in the Super pool
+- G-BT09/049: not in the Super pool
+- G-BT09/065 #0 Groundbreaking General, Bisham: 14802#0: numbers our cards never use: action 938
+- G-BT09/079 #1 Mayhem Tiger: 14816#1: event 499 with filter 9 0x780002fc: no mapping (EV499; sub-event 5); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT09/080 #1 Airforce Eliza: 14817#1: filter 9 value 0x2a000002 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT09/081 hidden row 2 (ours would be 2): numbers our cards never use: action 924
+- G-BT09/083 #1 Mecha Coach: 14820#1: event 499 with filter 9 0x2a000002: no mapping (EV499; sub-event 7); filter 9 value 0x2a000002 is not a card id (a Super-only meaning: G sentinels' 0x2000002); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002); filter 9 value 0x11000000 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT09/086: not in the Super pool
+- G-BT09/093 #0 Blue Wave Marine General, Damia: 14829#0: numbers our cards never use: event 65561
+- G-BT09/104 Light Elemental, Honoly: 2 paragraph(s) of kind 1, Super has 1: whole card by hand
+- G-BT09/S01 #2 Holy Seraph, Altiel: 14845#2: action 905 amount 1 / 1: no mapping; numbers our cards never use: action 938
+- G-BT09/S02 #1 True Revenger, Raging Rapt Dragon: 14846#2: numbers our cards never use: action 922
+- G-BT09/S02 hidden row 4 (ours would be 3): filter 9 value 0x29000001 is not a card id (a Super-only meaning: G sentinels' 0x2000002); filter 9 value 0x29000001 is not a card id (a Super-only meaning: G sentinels' 0x2000002); numbers our cards never use: action 950
+- G-BT09/S03 #1 Dragdriver, Luard: 14847#1: action 905 amount 1 / 1: no mapping
+- G-BT09/S06 #1 Great Hero, Rising Supernova: 14850#1: filter 9 value 0x2a000002 is not a card id (a Super-only meaning: G sentinels' 0x2000002); action 905 amount 1 / 1: no mapping
+- G-BT09/S07 #2 Metapulsar, Split Pegasus: 14851#2: zone low 0xf0: no card of ours uses it (their own meaning)
+- G-BT09/S10 #2 Sky Guardian Supreme Dragon, Bulwark Dragon: 14854#2: action 905 amount 1 / 4: no mapping
+- G-BT09/S13: not in the Super pool
+- G-BT09/S14 #0 Abyssal Owl: 14857#0: action 905 amount 8388610 / 3: no mapping
+- G-BT09/S19 Lightning of Triumphant Return, Reseph: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-BT09/S19: old-text trigger, their first AUTO 14862#0 imported
+- G-BT09/S22 Liar Lips: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-BT09/S22: old-text trigger, their first AUTO 14865#0 imported
+- G-BT09/S26 Kelpie Rider, Petros: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-BT09/S26: old-text trigger, their first AUTO 14869#0 imported

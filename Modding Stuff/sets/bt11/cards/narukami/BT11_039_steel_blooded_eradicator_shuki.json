@@ -1,0 +1,60 @@
+{
+  "code": "BT11/039",
+  "id": 13239,
+  "base": "BT09/097",
+  "ability_table": "BT09",
+  "name": "Steel-blooded Eradicator, Shuki",
+  "name_jp": "鉄血の抹消者 シュキ",
+  "reading_jp": "鉄血の抹消者 シュキ",
+  "flavor": "",
+  "illustrator": "安達洋介",
+  "art": "../../art/printed/BT11_039_en.png",
+  "art_jp": "../../art/printed/BT11_039_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Discharge"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/005#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT06/038#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "triggers[0].event": 328,
+        "steps[0].conditions[0].filter": 2,
+        "steps[0].conditions[0].filter_value": 194
+      },
+      "text": "{AUTO}{{RC}}:When your opponent's rear-guard is put into the drop zone due to an effect from one of your cards, if you have a vanguard with \"Eradicator\" in its card name, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：あなたのカードの効果で、相手のリアガードがドロップゾーンに置かれた時、あなたのカード名に「抹消者」を含むヴァンガードがいるなら、そのターン中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT11_039EN",
+    "base_score": 209
+  }
+}

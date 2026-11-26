@@ -1,0 +1,97 @@
+{
+  "code": "PR/0582",
+  "id": 27410,
+  "base": "BT09/085",
+  "ability_table": "BT09",
+  "name": "Tapering Beaver",
+  "name_jp": "テーパリング・ビーバー",
+  "reading_jp": "テーパリング・ビーバー",
+  "flavor": "",
+  "illustrator": "むなぁげ",
+  "art": "../../art/printed/PR_0582_en.png",
+  "art_jp": "../../art/printed/PR_0582_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 2,
+    "power": 5000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17340#0",
+      "_note": "Super mod row PR/0582#0 (their card 17340), imported as is; remapped triggers[0].event = 946, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 26, triggers[0].filter_value = 20000, steps[0].effects[0].action = 88, steps[0].effects[0].amount = __STATE3__, steps[0].effects[0].duration = 1, steps[0].effects[0].target = 0x210000, steps[0].effects_count = 2, steps[0].effects[1].index = 1, steps[0].effects[1].action = 949, steps[0].effects[1].target = 0x210000, steps[0].effects[1].amount = 0",
+      "set": {
+        "triggers[0].event": 946,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 26,
+        "triggers[0].filter_value": 20000,
+        "steps[0].effects[0].action": 88,
+        "steps[0].effects[0].amount": 3,
+        "steps[0].effects[0].duration": 1,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].action": 949,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].amount": 0
+      },
+      "text": "{AUTO}{{RC}}:Success 20000(When your rear-guard's {i:11} becomes 20000 or greater, this unit becomes successful until end of turn)",
+      "text_jp": "{AUTO}【{RC}】：達成20000（あなたのリアガードがパワー20000以上になった時、そのあなたのターン中、このユニットを達成状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only: Super row 17340#1 flagged",
+      "_close": "INEXACT: text only (numbers our cards never use: action 1302)",
+      "text": "{AUTO}{{RC}}:[{SB:1}] When this unit becomes successful, you may pay the cost. If you do, increase this unit's {i:11} by this unit's {i:11} until end of turn. At the end of that turn, retire this unit.",
+      "text_jp": "{AUTO}【{RC}】：[{SB:1}]このユニットが達成状態になった時、コストを払ってよい。払ったら、そのターン中、このユニットのパワーを増やす。増やす数値は、このユニットのパワーである。そのターンの終了時、このユニットを退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "super:17340#2",
+      "_note": "Super mod hidden row PR/0582#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 203
+      },
+      "_note": "successful (Success, G-TCB02) marker row: keyword 203",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0582",
+    "base_score": 189
+  }
+}

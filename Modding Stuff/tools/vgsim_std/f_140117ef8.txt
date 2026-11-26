@@ -1,0 +1,53 @@
+; card_unit_kind_is  0x140117ee0-0x140117f72  (146 bytes)
+; (card, kind): 1 unit, 3 / 5 with links + flag 0x4000 / 0x8000
+  140117ee0  mov qword ptr [rsp + 8], rbx
+  140117ee5  mov qword ptr [rsp + 0x18], rsi
+  140117eea  push rdi
+  140117eeb  sub rsp, 0x20
+  140117eef  mov esi, edx
+  140117ef1  mov rdi, rcx
+  140117ef4  add rcx, 0x68
+  140117ef8  mov edx, 0x5f
+  140117efd  mov r9b, 1
+  140117f00  xor r8d, r8d
+  140117f03  call 0x140112a30                                     ; sub_140112a30
+  140117f08  test al, al
+  140117f0a  je loc_140117f13
+  140117f0c  mov ebx, 1
+  140117f11  jmp loc_140117f5d
+loc_140117f13:
+  140117f13  mov ecx, dword ptr [rdi + 0x3c]
+  140117f16  mov ebx, dword ptr [rdi]
+  140117f18  movzx edx, word ptr [rdi + 0x20]
+  140117f1c  test ecx, ecx
+  140117f1e  jle loc_140117f3d
+  140117f20  mov eax, dword ptr [rdi + 0x5c]
+  140117f23  shr eax, 0xe
+  140117f26  test al, 1
+  140117f28  je loc_140117f3d
+  140117f2a  movzx ecx, dx
+  140117f2d  call 0x140126390                                     ; sub_140126390
+  140117f32  test al, al
+  140117f34  je loc_140117f5d
+  140117f36  mov ebx, 3
+  140117f3b  jmp loc_140117f5d
+loc_140117f3d:
+  140117f3d  mov eax, dword ptr [rdi + 0x5c]
+  140117f40  shr eax, 0xf
+  140117f43  test al, 1
+  140117f45  je loc_140117f5d
+  140117f47  test ecx, ecx
+  140117f49  jle loc_140117f5d
+  140117f4b  movzx ecx, dx
+  140117f4e  call 0x1401263c0                                     ; sub_1401263c0
+  140117f53  test al, al
+  140117f55  mov ecx, 5
+  140117f5a  cmovne ebx, ecx
+loc_140117f5d:
+  140117f5d  cmp ebx, esi
+  140117f5f  mov rbx, qword ptr [rsp + 0x30]
+  140117f64  mov rsi, qword ptr [rsp + 0x40]
+  140117f69  sete al
+  140117f6c  add rsp, 0x20
+  140117f70  pop rdi
+  140117f71  ret

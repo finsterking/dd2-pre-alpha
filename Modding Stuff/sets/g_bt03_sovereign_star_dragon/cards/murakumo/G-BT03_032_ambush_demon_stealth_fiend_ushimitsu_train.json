@@ -1,0 +1,83 @@
+{
+  "code": "G-BT03/032",
+  "id": 31562,
+  "base": "BT09/009",
+  "ability_table": "BT09",
+  "name": "Ambush Demon Stealth Fiend, Ushimitsu Train",
+  "name_jp": "伏魔忍妖 ウシミツトレイン",
+  "reading_jp": "伏魔忍妖 ウシミツトレイン",
+  "flavor": "",
+  "illustrator": "Kotakan",
+  "art": "../../art/printed/G-BT03_032_en.png",
+  "art_jp": "../../art/printed/G-BT03_032_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 20,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:5469#3",
+      "_note": "Super mod row G-BT03/032#3 (their card 5469), imported as is; granted row 4 -> ours 2. 2026-11-18 g_grants.py: the end-of-turn part is given to the called units (action 88 on 0x6B), not scheduled",
+      "set": {
+        "steps[1].effects[2].amount": 2,
+        "steps[1].effects[2].action": 88,
+        "steps[1].effects[2].target": "0x6b0000",
+        "steps[1].effects[2].duration": 1
+      },
+      "text": "{AUTO}{{VC}}:When this unit's attack hits a vanguard, choose one of your rear-guards, search your deck for up to two cards with the same card name as that unit, call them to separate {RC}, shuffle your deck, and at the end of that turn, put the units called with this effect to the bottom of your deck in any order.",
+      "text_jp": "{AUTO}【{VC}】：このユニットのアタックがヴァンガードにヒットした時、あなたのリアガードを１枚選び、あなたの山札からそのユニットと同じカード名のカードを２枚まで探し、別々の{RC}にコールし、その山札をシャッフルし、そのターンの終了時、この効果でコールしたユニットを好きな順番で山札の下に置く。",
+      "_hand": true
+    },
+    {
+      "from": "super:5469#4",
+      "_note": "Super mod hidden row G-BT03/032#4 (granted). 2026-11-18 g_grants.py: given to each called unit: event 70 on RC, acting on this unit",
+      "set": {
+        "kind": 0,
+        "triggers[0].event": 70,
+        "triggers[0].scope": 2,
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].selects_count": 0,
+        "steps[0].effects[0].target": "0x210000"
+      },
+      "clear": [
+        "steps[0].selects[0]"
+      ],
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Ghost"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT03_032EN",
+    "base_score": 209
+  }
+}

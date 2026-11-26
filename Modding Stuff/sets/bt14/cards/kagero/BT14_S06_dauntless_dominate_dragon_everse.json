@@ -1,0 +1,197 @@
+{
+  "code": "BT14/S06",
+  "id": 17426,
+  "base": "BT01/004",
+  "ability_table": "BT09",
+  "name": "Dauntless Dominate Dragon \"Яeverse\"",
+  "name_jp": "ドーントレスドミネイト・ドラゴン “Я”",
+  "reading_jp": "ドーントレスドミネイト・ドラゴン “Я”",
+  "flavor": "",
+  "illustrator": "スズキゴロウ",
+  "art": "../../art/printed/BT14_S06_en.png",
+  "art_jp": "../../art/printed/BT14_S06_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 60,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT08/002#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].costs[1]": "D-SS04/001#1:steps[0].costs[1]",
+        "steps[0].effects[0]": "BT04/012#1:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].selects[0]"
+      ],
+      "set": {
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[1].filters": 1,
+        "steps[0].costs[1].filter": 16,
+        "steps[0].costs[1].filter_value": 8,
+        "steps[0].effects[0].duration": 1,
+        "steps[0].effects[0].amount": 3
+      },
+      "_note": "BT08/002#0 (ACT VC LB4, 1/turn) with [CB1 & lock a Kagero rear-guard]: grants hidden row #3 to this unit until end of turn",
+      "text": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:1} & Choose one of your <<Kagero>> rear-guards, and lock it] Until end of turn, this unit gets \"{AUTO}{{VC}}:When this unit's drive check reveals a grade 1 or greater <<Kagero>>, choose up to one of your opponent's grade 1 or less rear-guards, retire it, and this unit gets {POWER}3000 until end of turn.\". This ability cannot be used for the rest of that turn. (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:1}，あなたの《かげろう》のリアガードを１枚選び、呪縛する]そのターン中、このユニットは『{AUTO}【{VC}】：このユニットのドライブチェックでグレード１以上の《かげろう》がでた時、あなたは相手のグレード１以下のリアガードを１枚まで選び、退却させ、そのターン中、このユニットの{POWER}3000。』を得る。そのターン中、この能力は使えなくなる。（呪縛されたカードは、裏向きになり何もできない。持ち主のターンの終わりに表に戻る）",
+      "_hand": true
+    },
+    {
+      "from": "BT04/001#0",
+      "set": {
+        "steps[0].conditions[0].filter": 2,
+        "steps[0].conditions[0].filter_value": 279,
+        "steps[0].effects[0].amount": 2000
+      },
+      "_note": "BT04/001#0 (soul holds a named card) as name part 279, declared by this mod so it does not need the mod of the named card",
+      "text": "{CONT}{{VC}}:If you have a card named \"Dauntless Drive Dragon\" in your soul, this unit gets {POWER}2000.",
+      "text_jp": "{CONT}【{VC}】：あなたのソウルに「ドーントレスドライブ・ドラゴン」があるなら、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    },
+    {
+      "from": "PR/0003#0",
+      "entries": {
+        "steps[0].selects[0]": "BT01/002#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT01/033#1:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT09/007#0:steps[0].effects[0]"
+      },
+      "set": {
+        "kind": 0,
+        "triggers[0].event": "0x1010d",
+        "triggers[0].grade": 1,
+        "triggers[0].filter_value": 8,
+        "steps[0].selects[0].zone": "0x30011",
+        "steps[0].selects[0].grade": 1,
+        "steps[0].selects[0].grade_compare": 2,
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[1].amount": 3000
+      },
+      "_note": "hidden row #3: drive check grade 1+ Kagero: retire up to one opponent's grade 1 or less rear-guard, this unit +3000 EOT",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT09/019#2",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].amount": 15,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 17600
+      },
+      "_note": "hidden: on RC, this unit is also a <<Link Joker>> (BT09/019#2, action 382 on this card) while your vanguard is named as card 17600 (Omega Glendios / Яeverse Cradle grant it to Я rear-guards)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT09/019#2",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].amount": 15,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 17606
+      },
+      "_note": "hidden: on RC, this unit is also a <<Link Joker>> (BT09/019#2, action 382 on this card) while your vanguard is named as card 17606 (Omega Glendios / Яeverse Cradle grant it to Я rear-guards)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT09/019#2",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].amount": 15,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 32018
+      },
+      "_note": "hidden: on RC, this unit is also a <<Link Joker>> (BT09/019#2, action 382 on this card) while your vanguard is Edict Star-vader, Halcion (FC02/018 #1)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "DZ-BT07/116#1",
+      "entries": {
+        "steps[0].effects[1]": "DZ-BT04/071#0:steps[0].effects[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "steps[0].effects_count": 2,
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 32018,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0
+      },
+      "_note": "hidden CONT on RC (FC02/018 #0): while your vanguard is Halcion and you have four or more damage, this unit gets Boost (action 19, DZ-BT07/116#1) and Intercept (action 70, DZ-BT04/071#0)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT02/056#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "triggers[0].join": 2,
+        "triggers[0].event": 6,
+        "triggers[1].join": 2,
+        "triggers[1].event": 26,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 32018
+      },
+      "_note": "hidden AUTO (FC02/018 #0): when this unit is placed on GC (event 6) or intercepts (event 26) while your vanguard is Halcion with four or more damage, it gets 5000 Shield until end of that battle (BT02/056#0)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "BT14/006"
+}

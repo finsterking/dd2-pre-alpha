@@ -1,0 +1,81 @@
+{
+  "code": "G-CHB02/069",
+  "id": 24319,
+  "base": "BT09/088",
+  "ability_table": "BT09",
+  "name": "Reader Pig",
+  "name_jp": "リーダー・ピッグ",
+  "reading_jp": "リーダー・ピッグ",
+  "flavor": "",
+  "illustrator": "獣道",
+  "art": "../../art/printed/G-CHB02_069_en.png",
+  "art_jp": "../../art/printed/G-CHB02_069_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15532#0",
+      "set": {
+        "steps[0].effects[0].action": 21,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].cond_zone": "0x20001",
+        "steps[0].effects[0].cond_kind": 5,
+        "steps[0].effects[0].cond_filters": 1,
+        "steps[0].effects[0].cond_filter": 2,
+        "steps[0].effects[0].cond_filter_value": 467
+      },
+      "_note": "Super row 15532#0: placed on RC, may: back-row attack until end of turn (retail 21) if your vanguard has Honorary Professor (entry condition), retire it at the end of the turn (row #2)",
+      "_close": "INEXACT: the Honorary Professor vanguard is checked once when it is placed, not continuously",
+      "text": "{AUTO}:When this unit is placed on {RC}, until end of turn, you may have this unit get \"{CONT}{{RC}}:If you have a vanguard with \"Honorary Professor\" in its card name, this unit can attack a vanguard from the back row.\". If you do, at the end of that turn, retire this unit.",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時、そのターン中、このユニットは『{CONT}【{RC}】：あなたの「特別名誉博士」を含むヴァンガードがいるなら、このユニットは後列からヴァンガードにアタックできる。』を得てよい。得たら、そのターンの終了時、このユニットを退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_note": "row 1: their 924 CONT, replaced by action 21 on #0 (text row)",
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:15532#2",
+      "_note": "row 2: at the end of that turn, retire this unit",
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCHB02_069EN",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "code": "BT17/S02",
+  "id": 12852,
+  "base": "BT01/004",
+  "ability_table": "BT09",
+  "name": "Perdition Dragon, Pain Laser Dragon",
+  "name_jp": "煉獄竜 ペインレーザー・ドラゴン",
+  "reading_jp": "煉獄竜 ペインレーザー・ドラゴン",
+  "flavor": "",
+  "illustrator": "安達洋介",
+  "art": "../../art/printed/BT17_S02_en.png",
+  "art_jp": "../../art/printed/BT17_S02_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 60,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/007#0",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT04/002#1:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].conditions[2]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "BT09/047#0:steps[0].costs[1]",
+        "steps[0].selects[0]": "BT04/075#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT04/002#0:steps[0].effects[0]",
+        "steps[0].effects[2]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "keyword": 0,
+        "active_kind": 0,
+        "active_value": 0,
+        "flags": 0,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].kind": 1007,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].conditions[2].zone": "0x60001",
+        "steps[0].conditions[2].filters": 0,
+        "steps[0].conditions[2].filter": 0,
+        "steps[0].conditions[2].filter_value": 0,
+        "steps[0].conditions[2].count": 4,
+        "steps[0].conditions[2].count_compare": 1,
+        "steps[0].costs[0].zone": "0x60001",
+        "steps[0].costs[0].cost": "0x4000b",
+        "steps[0].selects[0].filter_value": 12712,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 442,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].action": 441
+      },
+      "_note": "Legion (TD14's legion_act: DZ-BT09/008#0's shape on BT09/007#0's ACT VC frame, no LB): opponent's vanguard grade 3+, 1007, four or more drop cards; four drop cards to the deck bottom; up to one Perdition Dragon, Menace Laser Dragon (id 12712) from the deck: 442, 441, shuffle",
+      "text": "{ACT}{{VC}}:{i:55} \"Perdition Dragon, Menace Laser Dragon\" (If your opponent's vanguard is grade 3 or greater, this unit may return four cards from your drop zone into your deck once, search your deck for the specified card, and Legion)",
+      "text_jp": "{ACT}【{VC}】：{i:55} 「煉獄竜 メナスレーザー・ドラゴン」（相手ヴァンガードがグレード３以上なら、このユニットは１度だけドロップゾーンから４枚山札に戻し、山札から指定カードを探し、双闘できる）",
+      "_hand": true
+    },
+    {
+      "from": "BT01/033#1",
+      "entries": {
+        "steps[0].selects[0]": "D-BT02/098#0:steps[0].selects[0]",
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]"
+      },
+      "set": {
+        "steps": 2,
+        "steps[1].effects[0].action": 15,
+        "triggers[0].join": 1,
+        "triggers[0].event": 483,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x10001"
+      },
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "_note": "BT01/033#1's VC frame on event 483 (this unit Legion) [CB1] (may pay): D-BT02/098#0's two steps: choose a column (select mode 3), all of your opponent's rear-guards in it (zone 0x30022) retired (15) instead of 'to the deck bottom'",
+      "steps": {
+        "1": "D-BT02/098#0:1"
+      },
+      "_close": "APPROX: the player chooses the column, not a rear-guard in it (the same units are retired)",
+      "text": "{AUTO}{{VC}}:[{CB:1}] When this unit Legion, you may pay the cost. If you do, choose one of your opponent's rear-guards, and retire all of your opponent's rear-guards in the same column as that unit.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]このユニットが双闘した時、コストを払ってよい。払ったら、相手のリアガードを１枚選び、そのユニットと同じ縦列にいる相手のリアガードをすべて退却させる。",
+      "_hand": true
+    },
+    {
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "flags": "0x10000",
+        "triggers[0].event": 12,
+        "steps[0].costs[0].cost": "0x10002",
+        "steps[0].effects[0].amount": 3000
+      },
+      "from": "EB02/008#0",
+      "entries": {
+        "steps[0].costs[0]": "PR/0005#0:steps[0].costs[0]"
+      },
+      "_note": "EB02/008#0 (VC/RC [cost] attacks, +N EOB) on event 12 (attacks a vanguard) with [SB1], +3000",
+      "text": "{AUTO}{{VC}}:[{SB:1}] When this unit attacks a vanguard, you may pay the cost. If you do, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：[{SB:1}]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "BT17/002"
+}

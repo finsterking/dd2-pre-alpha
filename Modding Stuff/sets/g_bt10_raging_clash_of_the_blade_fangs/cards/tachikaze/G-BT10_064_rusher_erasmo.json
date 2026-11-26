@@ -1,0 +1,100 @@
+{
+  "code": "G-BT10/064",
+  "id": 25164,
+  "base": "BT08/076",
+  "ability_table": "BT09",
+  "name": "Rusher Erasmo",
+  "name_jp": "ラッシャーエラスモ",
+  "reading_jp": "ラッシャーエラスモ",
+  "flavor": "",
+  "illustrator": "谷裕司",
+  "art": "../../art/printed/G-BT10_064_en.png",
+  "art_jp": "../../art/printed/G-BT10_064_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 10,
+    "grade": 2,
+    "power": 7000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15726#0",
+      "_note": "Super mod row G-BT10/064#0 (their card 15726), imported as is; remapped steps[2].conditions[0].kind = 59, steps[2].conditions[0].zone = 0, steps[2].conditions[0].subject_value = 0, steps[2].conditions[0].count = 0, steps[2].conditions[0].count_compare = 0, steps[2].effects[0].action = 88, steps[2].effects[0].amount = __STATE1__, steps[2].effects_count = 2, steps[2].effects[1].index = 1, steps[2].effects[1].action = 919, steps[2].effects[1].target = 0x210000",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "steps[2].conditions[0].kind": 59,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].subject_value": 0,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].conditions[0].count_compare": 0,
+        "steps[2].effects[0].action": 88,
+        "steps[2].effects[0].amount": 3,
+        "steps[2].effects_count": 2,
+        "steps[2].effects[1].index": 1,
+        "steps[2].effects[1].action": 919,
+        "steps[2].effects[1].target": "0x210000",
+        "steps[1].selects[0].chooser": 256
+      },
+      "_close": "exact (Engorge as G-TCB01: chooser 256 = choose one or more; probe c3b_bt10_engorge_probe.py)",
+      "text": "{AUTO}{{VC}/{RC}}:Engorge (When this unit attacks, you may retire one or more of your other rear-guards. If you do, it is engorged until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：暴喰（アタック時、他のあなたのリアガードを１枚以上退却させてよい。退却させたら、そのターン中、暴喰状態になる）",
+      "_hand": true
+    },
+    {
+      "from": "super:15726#1",
+      "_note": "Super row 15726#1 (their cond 802 count 16 -> gc1.c 1074 'from RC'); the engorged part is lost",
+      "_close": "INEXACT: fires on any retire from RC; 'engorged' needs a g-engine piece (the state at the moment the unit left RC, e.g. 1078 count kept on the card's last instance)",
+      "set": {
+        "steps[0].conditions[0].kind": 1074,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}:[{SB:1}] When this unit is engorged and retired from {RC}, you may pay the cost. If you do, call this card to an open {RC}.",
+      "text_jp": "{AUTO}：[{SB:1}]暴喰状態のこのユニットが{RC}から退却した時、コストを払ってよい。払ったら、このカードをユニットのいない{RC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:15726#2",
+      "_note": "Super mod row G-BT10/064#2 (their card 15726), imported as is",
+      "text": "{CONT}{{RC}}{GB:1}:This unit gets \"Boost ({i:38})\".",
+      "text_jp": "{CONT}【{RC}】{GB:1}：このユニットは『ブースト』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 201,
+        "kind": 0
+      },
+      "_note": "engorged (state 1) marker row: keyword 201",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT10_064EN",
+    "base_score": 208
+  }
+}

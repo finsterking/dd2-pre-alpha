@@ -1,0 +1,62 @@
+{
+  "code": "EB12/L02",
+  "id": 9782,
+  "base": "BT09/029",
+  "ability_table": "BT09",
+  "name": "Regalia of Fate, Norn",
+  "name_jp": "運命の神器 ノルン",
+  "reading_jp": "運命の神器 ノルン",
+  "flavor": "",
+  "illustrator": "ひと和",
+  "art": "../../art/printed/EB12_L02_en.png",
+  "art_jp": "../../art/printed/EB12_L02_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 52,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "entries": {
+        "steps[0].effects[0]": "BT09/092#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "flags": 0,
+        "triggers[0].event": 192,
+        "triggers[0].scope": 1,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].selects[0].zone": "0x20001",
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 58,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].amount": 5000,
+        "steps[0].effects[0].duration": 1
+      },
+      "_note": "BT04/013#0 frame on event 193 (this card put into the drop zone from your soul, D-BT08/027#1's trigger): one of your vanguards with part 58 +5000 EOT",
+      "text": "{AUTO}:When this card is put into the drop zone from your soul, choose one of your vanguards with \"Regalia\" in its card name, and that unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}：このカードがソウルからドロップゾーンに置かれた時、あなたのカード名に「神器」を含むヴァンガードを１枚選び、そのターン中、{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "EB12/012"
+}

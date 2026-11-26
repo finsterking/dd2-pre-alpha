@@ -1,0 +1,64 @@
+{
+  "code": "G-TCB01/048",
+  "id": 22258,
+  "base": "BT01/069",
+  "ability_table": "BT09",
+  "name": "Stealth Rogue of the Mirrored Moon, Tsubakuro",
+  "name_jp": "鏡月の忍鬼 ツバクロ",
+  "reading_jp": "鏡月の忍鬼 ツバクロ",
+  "flavor": "",
+  "illustrator": "いけだ",
+  "art": "../../art/printed/G-TCB01_048_en.png",
+  "art_jp": "../../art/printed/G-TCB01_048_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 42,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26111#0",
+      "_note": "Super mod row G-TCB01/048#0 (their card 26111), imported as is; remapped triggers[0].grade = 0, triggers[0].event = 914, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0",
+      "set": {
+        "triggers[0].grade": 0,
+        "triggers[0].event": 914,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "text": "{AUTO}{{RC}}:Afterimage (When your opponent puts a bound card into his or her hand, if your hand has six or less cards, you may return this unit to your hand)",
+      "text_jp": "{AUTO}【{RC}】：残影（バインドされているカードが相手の手札に加えられた時、あなたの手札が６枚以下なら、このユニットを手札に戻してよい）",
+      "_hand": true
+    },
+    {
+      "from": "super:26111#1",
+      "_note": "Super mod row G-TCB01/048#1 (their card 26111), imported as is",
+      "text": "{CONT}{{GC}}{GB:1}:This unit gets {SHIELD}5000.",
+      "text_jp": "{CONT}【{GC}】{GB:1}：このユニットの{SHIELD}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "gtcb01_048",
+    "base_score": 183
+  }
+}

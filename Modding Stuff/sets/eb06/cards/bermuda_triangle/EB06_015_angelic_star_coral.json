@@ -1,0 +1,65 @@
+{
+  "code": "EB06/015",
+  "id": 17475,
+  "base": "EB02/015",
+  "ability_table": "BT09",
+  "name": "Angelic Star, Coral",
+  "name_jp": "エンジェリックスター コーラル",
+  "reading_jp": "エンジェリックスター コーラル",
+  "flavor": "",
+  "illustrator": "木村樹祟",
+  "art": "../../art/printed/EB06_015_en.png",
+  "art_jp": "../../art/printed/EB06_015_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB02/015#0",
+      "set": {
+        "triggers[0].filter_value": 17482,
+        "steps[1].selects[0].filter_value": 17464,
+        "steps[1].selects[0].filter2_value": 17470
+      },
+      "_note": "EB02/015#0: same text with Fresh Star / Aurora Star / Shiny Star, Coral",
+      "text": "{AUTO}:When a card named \"Fresh Star, Coral\" rides this unit, look at up to seven cards from the top of your deck, search for up to one card named \"Aurora Star, Coral\" or \"Shiny Star, Coral\" from among them, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}：「フレッシュスター コーラル」がこのユニットにライドした時、あなたの山札の上から７枚まで見て、「オーロラスター コーラル」か「シャイニースター コーラル」を１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "EB02/015#1",
+      "set": {
+        "triggers[0].filter_value": 17482
+      },
+      "_note": "EB02/015#1: same text with \"Fresh Star, Coral\"",
+      "text": "{AUTO}:When a <<Bermuda Triangle>> not named \"Fresh Star, Coral\" rides this unit, you may call this card to {RC}.",
+      "text_jp": "{AUTO}：「フレッシュスター コーラル」以外の《バミューダ△》がこのユニットにライドした時、このカードを{RC}にコールしてよい。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "EB06_015EN",
+    "base_score": 203
+  }
+}

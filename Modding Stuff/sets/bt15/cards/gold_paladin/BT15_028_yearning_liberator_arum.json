@@ -1,0 +1,87 @@
+{
+  "code": "BT15/028",
+  "id": 17628,
+  "base": "BT09/038",
+  "ability_table": "BT09",
+  "name": "Yearning Liberator, Arum",
+  "name_jp": "憧れの解放者 アルム",
+  "reading_jp": "憧れの解放者 アルム",
+  "flavor": "Someday, in order to save the world.",
+  "illustrator": "ことぶきつかさ",
+  "art": "../../art/printed/BT15_028_en.png",
+  "art_jp": "../../art/printed/BT15_028_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT09/047#0",
+      "steps": {
+        "1": "D-LBT04/007#1:1"
+      },
+      "entries": {
+        "steps[0].costs[0]": "BT02/048#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "BT01/010#1:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT04/002#0:steps[0].effects[1]",
+        "steps[1].selects[0]": "BT04/075#1:steps[0].selects[0]",
+        "steps[1].effects[0]": "D-BT01/047#0:steps[1].effects[0]",
+        "steps[1].conditions[0]": "DZ-BT04/044#0:steps[3].conditions[0]"
+      },
+      "clear": [
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "steps": 2,
+        "steps[0].conditions[0].zone": "0x20009",
+        "steps[0].conditions[0].grade": 3,
+        "steps[0].conditions[0].grade_compare": 1,
+        "steps[0].conditions[0].filter_value": 6,
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 263,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[1].selects[0].zone": "0x40001",
+        "steps[1].selects[0].filter": 2,
+        "steps[1].selects[0].filter_value": 263,
+        "steps[1].selects[0].number": "0x10001",
+        "steps[1].selects[0].chooser": 0
+      },
+      "_note": "BT09/047#0 (ACT RC: cost, deck search up to one named card, shuffle) with [put this unit into soul], a grade 3 or greater Gold Paladin vanguard (step 0 condition): up to one Blaster Blade Liberator (part 263) revealed and put into the hand (BT01/010#1's action 11), shuffle; step 1, gated by condition kind 19 'if you put a card into hand' (this ability's store, type 0; real DZ-BT04/044#0 step 3): choose a Blaster Blade Liberator from the hand (must choose) and put it on top of the deck (action 39). History: 0.1.6 did 8, 12, 39 in one step and the card stayed in the deck; 0.1.7's kind 45 (= 'if you called') never held; 0.1.18's kind 5 on 0x1b0000 tested the step-0 select list after its card had moved to the hand (no real row does that; kind 19 is the real layout)",
+      "_close": "APPROX: the found card passes through the hand (revealed, shuffled, then a Blaster Blade Liberator from the hand goes on top); the player may pick another Blaster Blade Liberator copy from the hand instead of the found one (same card name)",
+      "text": "{ACT}{{RC}}:[Put this unit into your soul] If you have a grade 3 or greater <<Gold Paladin>> vanguard, search your deck for up to one card named \"Blaster Blade Liberator\", reveal it to your opponent, shuffle your deck, and put it on the top of your deck.",
+      "text_jp": "{ACT}【{RC}】：[このユニットをソウルに置く]あなたのグレード３以上の《ゴールドパラディン》のヴァンガードがいるなら、あなたの山札から「ブラスター・ブレード・解放者」を１枚まで探し、相手に見せ、その山札をシャッフルし、そのカードを山札の上に置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT15_028EN",
+    "base_score": 209
+  }
+}

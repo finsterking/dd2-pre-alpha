@@ -1,0 +1,110 @@
+{
+  "code": "G-TCB02/001",
+  "id": 23301,
+  "base": "BT09/009",
+  "ability_table": "BT09",
+  "name": "Ambush Demon Stealth Dragon, Shibarakku Buster",
+  "name_jp": "伏魔忍竜 シバラックバスター",
+  "reading_jp": "伏魔忍竜 シバラックバスター",
+  "flavor": "",
+  "illustrator": "前河悠一",
+  "art": "../../art/printed/G-TCB02_001_en.png",
+  "art_jp": "../../art/printed/G-TCB02_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:31376#1",
+      "steps": {
+        "0": "super:31376#2:0",
+        "1": "super:31376#2:1",
+        "2": "super:31376#3:0",
+        "3": "super:31376#3:1",
+        "4": "super:31376#3:2"
+      },
+      "set": {
+        "steps": 5,
+        "keyword": 16,
+        "steps[0].conditions_count": 0,
+        "steps[4].effects[0].target": "0x210000",
+        "steps[4].effects[0].action": 65,
+        "steps[4].effects[0].amount": 5,
+        "steps[4].effects[0].duration": 0
+      },
+      "_note": "Super row 31376#1 with their 922 split: costs (step 0, step 1 = drop card to deck), choose a unit, same-name deck search + call + shuffle + row 4 granted to the called unit, row 5 (deck bottom at end of turn) held by this card",
+      "_close": "exact (4-part cost over two steps: the step-0 discard always feeds the step-1 drop-to-deck cost; g-engine P2)",
+      "text": "{ACT}{{VC}}{1/TURN}{GB:2}:[{CB:1} & {SB:2} & Choose a card from your hand, and discard it & Choose a card from your drop zone, and return it to your deck] Choose one of your units, search your deck for up to one unit with the same card name as that unit, call it to {RC}, and shuffle your deck. Until end of turn, the unit called with this effect gets \"{CONT}{{RC}}:This unit performs a drive check only for the first battle during this turn.\", and at the end of that turn, put that unit on the bottom of your deck.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}{GB:2}：[{CB:1}，{SB:2}，手札から１枚選び、捨てる，ドロップゾーンから１枚選び、山札に戻す]あなたのユニットを１枚選び、山札からそのユニットと同名のカードを１枚まで探し、{RC}にコールし、山札をシャッフルする。そのターン中、この効果でコールされたユニットに『{CONT}【{RC}】：このターンで１回目のバトルのみ、このユニットはドライブチェックを行う。』を与え、そのターンの終了時、そのユニットを山札の下に置く。",
+      "_hand": true
+    },
+    {
+      "from": "super:31376#2",
+      "_note": "Super mod hidden row G-TCB02/001#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:31376#3",
+      "_note": "Super mod hidden row G-TCB02/001#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:31376#4",
+      "_note": "Super mod hidden row G-TCB02/001#4 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:31376#5",
+      "_note": "Super mod hidden row G-TCB02/001#5 (granted)",
+      "set": {
+        "steps[0].effects[0].target": "0x6b0000"
+      },
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "gtcb02_001",
+    "base_score": 209
+  }
+}

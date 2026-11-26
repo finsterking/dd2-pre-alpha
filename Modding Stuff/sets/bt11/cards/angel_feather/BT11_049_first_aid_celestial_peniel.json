@@ -1,0 +1,68 @@
+{
+  "code": "BT11/049",
+  "id": 13249,
+  "base": "BT09/081",
+  "ability_table": "BT09",
+  "name": "First Aid Celestial, Peniel",
+  "name_jp": "手当の守護天使 ペヌエル",
+  "reading_jp": "手当の守護天使 ペヌエル",
+  "flavor": "",
+  "illustrator": "碧風羽",
+  "art": "../../art/printed/BT11_049_en.png",
+  "art_jp": "../../art/printed/BT11_049_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 4,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 9,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Tackle"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT02/048#0",
+      "entries": {
+        "steps[1].selects[0]": "BT06/001#1:steps[0].selects[0]",
+        "steps[1].effects[0]": "BT06/001#1:steps[0].effects[0]",
+        "steps[1].effects[1]": "BT06/001#1:steps[0].effects[1]"
+      },
+      "set": {
+        "steps[1].conditions[0].filter_value": 4,
+        "steps[1].selects[0].filter": 2,
+        "steps[1].selects[0].filter_value": 214
+      },
+      "_note": "BT02/048#0 (ACT RC [put this unit into soul], clan vanguard) with BT06/001#1's step: choose a face up card (0x70002) with part 214, call it (action 4), top card -> damage face down (action 319)",
+      "text": "{ACT}{{RC}}:[Put this unit into your soul] If you have an <<Angel Feather>> vanguard, choose a face up card with \"Celestial\" in its card name from your damage zone, call it to {RC}, and put the top card of your deck into your damage zone face down.",
+      "text_jp": "{ACT}【{RC}】：[このユニットをソウルに置く]あなたの《エンジェルフェザー》のヴァンガードがいるなら、あなたのダメージゾーンから表のカード名に「守護天使」を含むカードを１枚選び、{RC}にコールし、あなたの山札の上から１枚をダメージゾーンに裏で置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT11_049EN",
+    "base_score": 209
+  }
+}

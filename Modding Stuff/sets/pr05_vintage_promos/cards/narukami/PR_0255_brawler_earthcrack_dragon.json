@@ -1,0 +1,55 @@
+{
+  "code": "PR/0255",
+  "id": 27223,
+  "base": "BT09/008",
+  "ability_table": "BT09",
+  "name": "Brawler, Earthcrack Dragon",
+  "name_jp": "喧嘩屋 アースクラック・ドラゴン",
+  "reading_jp": "喧嘩屋 アースクラック・ドラゴン",
+  "flavor": "",
+  "illustrator": "百瀬寿",
+  "art": "../../art/printed/PR_0255_en.png",
+  "art_jp": "../../art/printed/PR_0255_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 31,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:4292#0",
+      "_note": "Super mod row PR/0255#0 (their card 4292), imported as is; remapped steps[0].conditions[0].filter_value = 291, steps[0].costs[0].filter_value = 291",
+      "set": {
+        "steps[0].conditions[0].filter_value": 291,
+        "steps[0].costs[0].filter_value": 291,
+        "flags": "0x10000"
+      },
+      "text": "{AUTO}:[{CB:1}-card with \"Brawler\" in its card name] When this unit is placed on {VC} or {RC}, if you have a vanguard with \"Brawler\" in its card name, you may pay the cost. If you do, choose a rear-guard in your opponent's front row, and retire it.",
+      "text_jp": "{AUTO}：[{CB:1}-カード名に「喧嘩屋」を含むカード]このユニットが{VC}か{RC}に登場した時、あなたのカード名に「喧嘩屋」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、相手の前列のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Thunder Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0255",
+    "base_score": 209
+  }
+}

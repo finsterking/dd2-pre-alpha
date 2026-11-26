@@ -1,0 +1,108 @@
+{
+  "code": "D-PR/1441",
+  "id": 13696,
+  "base": "DZ-BT06/057",
+  "name": "Dimensional Robo, Daicrawler",
+  "name_jp": "次元ロボ ダイクローラー",
+  "reading_jp": "ジゲンロボ ダイクローラー",
+  "flavor": "",
+  "flavor_jp": "進め。ただ真っ直ぐに。",
+  "illustrator": "KURI(スタジオ東條)",
+  "art": "art/D-PR_1018EN.png",
+  "art_jp": "art/D-PR_1441_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Brandt Gate",
+    "grade": 2,
+    "power": 10000,
+    "shield": 5000,
+    "rarity": 17,
+    "race": 56,
+    "race2": 0,
+    "skill": 2,
+    "persona": 0,
+    "attack": "Tackle"
+  },
+  "copies": 4,
+  "_worker": "C_de_ds_bg",
+  "_printings": [
+    "D-PR/1442"
+  ],
+  "abilities": [
+    {
+      "from": "DZ-BT06/023#0",
+      "entries": {
+        "steps[0].conditions[0]": "D-BT10/009#0:steps[0].conditions[0]",
+        "steps[0].effects[0]": "DZ-BT02/082#0:steps[0].effects[0]"
+      },
+      "set": {
+        "steps[0].conditions[0].filter_value": 127,
+        "steps[0].effects[0].amount": 2
+      },
+      "_note": "Nahid DZ-BT06/023#0 (event 22 'this card is discarded from hand during your turn'), condition 'you have a vanguard with \"Dimensional Robo\"' (127, zone 0x20001), Energy Charge 2 (target 1 action 289, Zaira DZ-BT02/082).",
+      "text": "{AUTO}:When this card is discarded from hand during your turn, if you have a vanguard with \"Dimensional Robo\" in its card name, {EC:2}.",
+      "text_jp": "{AUTO}：あなたのターンにこのカードが手札から捨てられた時、あなたのヴァンガードが「次元ロボ」を含むなら、{EC:2}。"
+    },
+    {
+      "from": "D-BT03/095#0",
+      "entries": {
+        "steps[0].conditions[0]": "D-BT09/068#0:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "D-PR/628#1:steps[1].conditions[0]",
+        "steps[0].conditions[2]": "D-PR/628#1:steps[1].conditions[0]",
+        "steps[1].conditions[0]": "D-PR/628#1:steps[1].conditions[0]",
+        "steps[1].costs[0]": "D-PR/1036#0:steps[0].costs[0]",
+        "steps[1].effects[0]": "DZ-BT03/011#1:steps[0].effects[1]",
+        "steps[2].conditions[0]": "D-BT05/029#1:steps[0].conditions[0]",
+        "steps[2].conditions[1]": "D-BT05/029#1:steps[0].conditions[0]",
+        "steps[2].effects[0]": "EB01/004#2:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].costs[0]",
+        "steps[0].selects[0]",
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "steps[1].conditions[0].zone": "0x2e0008",
+        "steps[1].conditions[0].grade": 0,
+        "steps[1].conditions[0].grade_compare": 0,
+        "steps[1].conditions[0].kind": 6,
+        "steps[1].conditions[0].count_compare": 0,
+        "steps[0].conditions[2].zone": "0x2e007c",
+        "steps[0].conditions[2].grade": 0,
+        "steps[0].conditions[2].grade_compare": 0,
+        "steps[0].conditions[2].kind": 6,
+        "steps[0].conditions[2].count_compare": 0,
+        "steps[0].conditions[1].zone": "0x2e007b",
+        "steps[0].conditions[1].grade": 0,
+        "steps[0].conditions[1].grade_compare": 0,
+        "steps[0].conditions[1].kind": 6,
+        "steps[0].conditions[1].count_compare": "0x10000",
+        "steps": 3,
+        "circle": 7,
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].filter": 2,
+        "steps[0].conditions[0].filter_value": 127,
+        "steps[0].conditions[0].count": 2,
+        "steps[0].conditions[0].count_compare": "0x10001",
+        "steps[1].effects[0].action": 188,
+        "steps[1].effects[0].amount": 1,
+        "steps[2].conditions[0].kind": 1019,
+        "steps[2].conditions[0].count": 1,
+        "steps[2].conditions[0].count_compare": "0x10001",
+        "steps[2].conditions[1].kind": 1000,
+        "steps[2].conditions[1].subject": 60,
+        "steps[2].conditions[1].subject_value": "0xD",
+        "steps[2].conditions[1].count": 1,
+        "steps[2].conditions[1].count_compare": 1,
+        "steps[2].effects[0].target_filter": 2,
+        "steps[2].effects[0].target_filter_value": 127,
+        "steps[2].effects[0].duration": 1,
+        "steps[2].effects[0].amount": 5000
+      },
+      "_note": "AUTO {Soul} (circle 7) on Fortitudo D-BT03/095#0's event 60 ('your unit {STAND} by a card's ability'; event 60 is fired without a source list, so the event card is the stood unit). 'Your vanguard' = the triggering card (zone 0x2e0000) is not front-left, not front-right (step 0, kind 6 on 0x2e007b / 0x2e007c) and not in the back row (step 1, kind 6 on 0x2e0008), i.e. on VC, the test DZ-BT09/026 uses; step 0 also needs 'two vanguards with \"Dimensional Robo\"' (kind 7 zone 0x20001 filter 2 = 127 count 2: a D-Legion leader + mate). Step 1: COST [bind this card] (0x10009 on 0x230000, Variance Ray Dragon D-PR/1036), the drive of all your vanguards (0xd0001) becomes 1 until end of turn (action 188 amount 1). Step 2 (only if step 1's cost was paid: engine condition 1019 count 1) AND 'your vanguard D-Legioned this turn' = engine condition 1000 on history type 60 Attach with flags 0xD (your card, by your vanguard's ability: D-Legion attaches the mate with the game's attach, action 441 -> 263; as DZ-BT09/030): all your front row rear-guards with \"Dimensional Robo\" (target 0x30007 filter 2 = 127) +5000 until end of turn.",
+      "text": "{AUTO}{Soul}:When your vanguard {STAND} by a card's ability, if you have two vanguards with \"Dimensional Robo\" in their card names, {COST}[bind this card], and the drive of all of your vanguards becomes 1 until end of turn. If your vanguard D-Legion this turn, all of your front row rear-guards with \"Dimensional Robo\" in their card names get {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}【ソウル】：あなたのヴァンガードがカードの能力で{STAND}した時、「次元ロボ」を含むあなたのヴァンガードが２枚なら、{COST}[このカードをバインドする]ことで、そのターン中、あなたのヴァンガードすべてのドライブを１にする。このターンにあなたのヴァンガードが{i:50}したなら、そのターン中、あなたの前列の「次元ロボ」を含むリアガードすべての{POWER}5000。"
+    }
+  ],
+  "_status": "exact (engine: conditions 1000 / 1019); untested: D-Legion recorded as an Attach history record (type 60)"
+}

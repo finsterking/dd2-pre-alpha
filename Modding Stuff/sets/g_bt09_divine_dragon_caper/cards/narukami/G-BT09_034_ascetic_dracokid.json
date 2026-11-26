@@ -1,0 +1,88 @@
+{
+  "code": "G-BT09/034",
+  "id": 22854,
+  "base": "BT06/041",
+  "ability_table": "BT09",
+  "name": "Ascetic Dracokid",
+  "name_jp": "アセティック・ドラコキッド",
+  "reading_jp": "アセティック・ドラコキッド",
+  "flavor": "",
+  "illustrator": "full_atsushi",
+  "art": "../../art/printed/G-BT09_034_en.png",
+  "art_jp": "../../art/printed/G-BT09_034_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 31,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14773#0",
+      "_note": "Super mod row G-BT09/034#0 (their card 14773), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:14773#1",
+      "_note": "Super mod row G-BT09/034#1 (their card 14773), imported as is",
+      "text": "{AUTO}{{RC}}Thunderstrike 1 (Active when your opponent's bind zone has one or more cards):When this unit boosts ({i:38}), this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】雷激１（相手のバインドゾーンが１枚以上で有効）：このユニットがブーストした時、そのバトル中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:14773#2",
+      "set": {
+        "triggers[0].join": 2,
+        "triggers[0].event": "0x103018c",
+        "triggers[0].scope": 0,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "triggers[1].join": 2,
+        "triggers[1].scope": 0,
+        "triggers[1].event": 953,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0,
+        "steps[0].conditions[0].subject_value": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[0].kind": 1011
+      },
+      "_note": "Super row 14773#2 on events 396 + 0x103 / 953, condition 1011 (your turn): the opponent retires one of their rear-guards, bind it face up",
+      "_close": "exact (test engine event 953; shortcut: an opponent's rear-guard put into the drop by a non-retire effect counts)",
+      "text": "{AUTO}{{RC}}{GB:1}:[Retire this unit] When any players' rear-guard other than this unit is retired from {RC} due to card effects during your turn, you may pay the cost. If you do, your opponent chooses one of his or her rear-guards, retires it, and binds it face up.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[このユニットを退却させる]あなたのターン中、カードの効果で、他のいずれかのリアガードが{RC}から退却した時、コストを払ってよい。払ったら、相手は自分のリアガードを１枚選び、退却させ、表でバインドする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Thunder Dragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT09_034EN",
+    "base_score": 203
+  }
+}

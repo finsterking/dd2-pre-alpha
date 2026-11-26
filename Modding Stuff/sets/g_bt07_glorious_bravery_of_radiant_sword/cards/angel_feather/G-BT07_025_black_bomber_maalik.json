@@ -1,0 +1,79 @@
+{
+  "code": "G-BT07/025",
+  "id": 23025,
+  "base": "BT09/078",
+  "ability_table": "BT09",
+  "name": "Black Bomber, Maalik",
+  "name_jp": "黒衣の爆撃 マーリク",
+  "reading_jp": "黒衣の爆撃 マーリク",
+  "flavor": "",
+  "illustrator": "ゼンジ",
+  "art": "../../art/printed/G-BT07_025_en.png",
+  "art_jp": "../../art/printed/G-BT07_025_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 4,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 9,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31171#0",
+      "set": {
+        "triggers[0].filter": 908,
+        "triggers[0].filter_value": 4096
+      },
+      "_note": "Super row 31171#0: placed on RC from the damage zone (filter 908 previous position) -> grants row 1 EOT",
+      "_close": "exact",
+      "text": "{AUTO}:When this unit is placed on {RC} from your damage zone, until end of turn, this unit gets \"Rescue 1-{AUTO}{{RC}}{GB:1}:At the end of the battle that this unit attacked or boosted ({i:38}), if that battle is a battle that a vanguard was attacked, choose a card from your damage zone, heal it, choose one of your vanguards, and deal one damage.\".",
+      "text_jp": "{AUTO}：このユニットがダメージゾーンから{RC}に登場した時、そのターン中、このユニットは『救援１-{AUTO}【{RC}】{GB:1}：このユニットが、アタックかブーストしたバトルの終了時、そのバトルがヴァンガードにアタックしていたバトルなら、ダメージゾーンから１枚選び、回復し、あなたのヴァンガードを１枚選び、１ダメージ。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:31171#1",
+      "set": {
+        "triggers[0].event": 123,
+        "triggers[1].event": 121,
+        "triggers[0].scope": 0,
+        "triggers[1].scope": 0,
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002",
+        "steps[0].conditions[0].count": 1,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps[0].conditions[1].kind": 0,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0
+      },
+      "_note": "row 1: Rescue 1 on events 123 / 121 (end of the battle this unit attacked / boosted a vanguard)",
+      "_close": "exact: action 26 deals the damage with a damage check outside the battle (retail DZ-BT04/002 #1, c2-engine 2026-11-19)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT07_025EN",
+    "base_score": 209
+  }
+}

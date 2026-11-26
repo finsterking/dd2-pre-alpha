@@ -1,0 +1,58 @@
+{
+  "code": "G-CHB01/042",
+  "id": 24142,
+  "base": "BT08/065",
+  "ability_table": "BT09",
+  "name": "Maiden of Sweet Berry",
+  "name_jp": "メイデン・オブ・スイートベリー",
+  "reading_jp": "メイデン・オブ・スイートベリー",
+  "flavor": "",
+  "illustrator": "田所哲平",
+  "art": "../../art/printed/G-CHB01_042_en.png",
+  "art_jp": "../../art/printed/G-CHB01_042_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 51,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14931#0",
+      "set": {
+        "steps[0].selects[0].filter_value": 24142,
+        "steps[0].costs_count": 0
+      },
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "_note": "Super row 14931#0 without its 'cost 0' (the ? cost): GB1 ACT RC, one of your units not named this (filter 3), same name from the deck (0x5001f) to RC, this unit to the deck (105), shuffle",
+      "_close": "exact",
+      "text": "{ACT}{{RC}}{GB:1}:[?] Choose up to one of your units not named \"Maiden of Sweet Berry\", search your deck for up to one card with the same card name as that unit, call it to {RC}, return this unit to your deck, and shuffle your deck. (A ? cost is paid by declaring that you are paying it)",
+      "text_jp": "{ACT}【{RC}】{GB:1}：[(0)] 「メイデン・オブ・スイートベリー」以外のあなたのユニットを１枚まで選び、山札からそのユニットと同名のカードを１枚まで探し、{RC}にコールし、このユニットを山札に戻し、山札をシャッフルする。（(0)は支払いを宣言することでコストを払える）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dryad"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCHB01_042EN",
+    "base_score": 208
+  }
+}

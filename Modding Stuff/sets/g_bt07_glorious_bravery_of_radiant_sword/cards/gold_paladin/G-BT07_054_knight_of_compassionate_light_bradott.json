@@ -1,0 +1,68 @@
+{
+  "code": "G-BT07/054",
+  "id": 23054,
+  "base": "BT09/006",
+  "ability_table": "BT09",
+  "name": "Knight of Compassionate Light, Bradott",
+  "name_jp": "慈光の騎士 ブラドット",
+  "reading_jp": "慈光の騎士 ブラドット",
+  "flavor": "",
+  "illustrator": "シノマル",
+  "art": "../../art/printed/G-BT07_054_en.png",
+  "art_jp": "../../art/printed/G-BT07_054_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31197#0",
+      "set": {
+        "steps[2].conditions[0].filter": 8,
+        "steps[2].conditions[0].filter_value": 59,
+        "steps[3].conditions[0].filter": 8,
+        "steps[3].conditions[0].filter_value": 59,
+        "steps[0].conditions[0].kind": 1000,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].subject": 50,
+        "steps[1].selects_count": 1,
+        "steps[1].selects[0].zone": "0x1e0000",
+        "steps[1].selects[0].number": "0x10001",
+        "steps[1].effects_count": 1,
+        "steps[1].effects[0].action": 944,
+        "steps[1].effects[0].target": "0x210000",
+        "steps[1].effects[0].amount": 0,
+        "steps[1].effects[0].duration": 1
+      },
+      "_note": "Super row 31197#0: Unite (1000), SB1, reveal the deck top; select 0 = the revealed card, action 944 (test engine: + its original power) EOT; unite (filter 8 = 59) -> call, else bottom",
+      "_close": "exact (test engine action 944)",
+      "text": "{ACT}{{VC}}{1/TURN}Unite (This ability is active if you have called two or more cards to {RC} or {GC} during this turn):[{SB:1}] Reveal the top card of your deck, and increase this unit's {i:11} by the {i:11} of the card revealed with this effect until end of turn. If the revealed card has the unite ability, call that unit to an open {RC}, and if not, put that card on the bottom of your deck.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}結束（このターン中、あなたが{RC}か{GC}に２枚以上コールしていれば有効）：[{SB:1}]山札の上から１枚を公開し、そのターン中、このユニットのパワーを増やす。増やす数値は、この効果で公開されたカードのパワーである。公開されたカードが結束能力を持つなら、そのカードをユニットのいない{RC}にコールし、違うなら、そのカードを山札の下に置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT07_054EN",
+    "base_score": 209
+  }
+}

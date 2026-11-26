@@ -1,0 +1,64 @@
+{
+  "code": "G-TD07/014",
+  "id": 21194,
+  "base": "BT09/102",
+  "ability_table": "BT09",
+  "name": "Happiness Collector",
+  "name_jp": "ハピネス・コレクター",
+  "reading_jp": "ハピネス・コレクター",
+  "flavor": "",
+  "illustrator": "がおう",
+  "art": "../../art/printed/G-TD07_014_en.png",
+  "art_jp": "../../art/printed/G-TD07_014_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 65,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:8196#0",
+      "_note": "Super mod row G-TD07/014#0 (their card 8196), imported as is",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_hand": true
+    },
+    {
+      "from": "super:8196#1",
+      "_note": "Super mod row G-TD07/014#1 (their card 8196), imported as is; remapped triggers[0].grade = 0, triggers[0].event = 443, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0",
+      "set": {
+        "triggers[0].grade": 0,
+        "triggers[0].event": 443,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "text": "{AUTO}{{RC}}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):[Put this unit into your soul] When your other unit is placed on {RC} from your soul, you may pay the cost. If you do, draw a card, and {SC:1}.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）：[このユニットをソウルに置く]他のあなたのユニットがソウルから{RC}に登場した時、コストを払ってよい。払ったら、１枚引き、{SC:1}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD07_014EN",
+    "base_score": 209
+  }
+}

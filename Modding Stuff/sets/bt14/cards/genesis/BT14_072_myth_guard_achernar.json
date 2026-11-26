@@ -1,0 +1,62 @@
+{
+  "code": "BT14/072",
+  "id": 17372,
+  "base": "BT09/030",
+  "ability_table": "BT09",
+  "name": "Myth Guard, Achernar",
+  "name_jp": "マイスガード アケルナル",
+  "reading_jp": "マイスガード アケルナル",
+  "flavor": "",
+  "illustrator": "STS",
+  "art": "../../art/printed/BT14_072_en.png",
+  "art_jp": "../../art/printed/BT14_072_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/005#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "triggers[0].event": 907,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter_value": 17372,
+        "steps[0].conditions[0].filter_value": 7
+      },
+      "_note": "BT02/005#0 (+3000 EOT) on RC, engine event 907 (10.6.92 otherev.c: the game's 192 'this card from the soul to the drop' for any of your cards) filtered to this card's name, Genesis vanguard. Until 0.1.15 on event 193, which reaches only the card itself: never triggered (vgsim exe check)",
+      "text": "{AUTO}{{RC}}:When your \"Myth Guard, Achernar\" is put into the drop zone from your soul, if you have a <<Genesis>> vanguard, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：あなたの「マイスガード アケルナル」がソウルからドロップゾーンに置かれた時、あなたの《ジェネシス》のヴァンガードがいるなら、そのターン中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT14_072EN",
+    "base_score": 139
+  }
+}

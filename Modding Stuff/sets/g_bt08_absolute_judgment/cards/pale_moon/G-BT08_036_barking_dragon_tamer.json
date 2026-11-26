@@ -1,0 +1,68 @@
+{
+  "code": "G-BT08/036",
+  "id": 22706,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Barking Dragon Tamer",
+  "name_jp": "バーキング・ドラゴン・テイマー",
+  "reading_jp": "バーキング・ドラゴン・テイマー",
+  "flavor": "",
+  "illustrator": "DESIGN: 伊藤彰 ILLUST: 魔界の住民",
+  "art": "../../art/printed/G-BT08_036_en.png",
+  "art_jp": "../../art/printed/G-BT08_036_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14489#0",
+      "set": {
+        "steps[0].effects_count": 1,
+        "steps[1].selects[0].number": 62390273,
+        "steps[2].effects[0].action": 950,
+        "steps[2].effects[0].amount": 1000,
+        "steps[2].effects[0].amount2": 0,
+        "steps[2].effects[0].cond_kind": 0,
+        "steps[2].effects[0].cond_grade": 0
+      },
+      "_note": "Super row 14489#0 (placed on VC, CB1 + SB1 + discard 1): retire all your RGs; the opponent chooses and retires the same number (952, FC03/010 shape); this unit +1000 per unit retired (action 950) EOT; your hand cards cannot be normal called (hidden row 1: 119 via 18) EOT",
+      "_close": "exact (950 / 952, G test engine)",
+      "text": "{AUTO}:[{CB:1} & {SB:1} & Choose a card from your hand, and discard it] When this unit is placed on {VC}, you may pay the cost. If you do, retire all of your rear-guards, your opponent chooses the same number of his or her rear-guards as the number of your rear-guards retired with this effect, and retires them. Until end of turn, this unit gets {POWER}1000 for each unit retired with this effect, and you cannot normal call.",
+      "text_jp": "{AUTO}：[{CB:1}，{SB:1}，手札から１枚選び、捨てる]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、あなたのリアガードすべてを退却させ、相手は自分のリアガードを、この効果で退却させたあなたのリアガードと同じ枚数選び、退却させる。そのターン中、この効果で退却させた１枚につき、このユニットの{POWER}1000し、あなたはノーマルコールできない。",
+      "_hand": true
+    },
+    {
+      "from": "super:14489#1",
+      "_note": "Super mod hidden row G-BT08/036#1 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT08_036EN",
+    "base_score": 209
+  }
+}

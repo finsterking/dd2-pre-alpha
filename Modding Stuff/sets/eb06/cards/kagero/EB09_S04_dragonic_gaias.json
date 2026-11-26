@@ -1,0 +1,55 @@
+{
+  "code": "EB09/S04",
+  "id": 17564,
+  "base": "BT01/050",
+  "ability_table": "BT09",
+  "name": "Dragonic Gaias",
+  "name_jp": "ドラゴニック・ガイアース",
+  "reading_jp": "ドラゴニック・ガイアース",
+  "flavor": "",
+  "illustrator": "DESIGN: 伊藤彰 ILLUST: touge666",
+  "art": "../../art/printed/EB09_S04_en.png",
+  "art_jp": "../../art/printed/EB09_S04_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 40,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-BT12/088#0",
+      "entries": {
+        "steps[0].costs[0]": "PR/0005#0:steps[0].costs[0]",
+        "steps[0].costs[1]": "BT04/044#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "EB01/034#2:steps[0].effects[1]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "triggers[0].filters": 2,
+        "triggers[0].filter": 4,
+        "triggers[0].filter_value": 1,
+        "triggers[0].filter2": 16,
+        "triggers[0].filter2_value": 8,
+        "steps[0].costs[0].cost": "0x20002",
+        "steps[0].effects[0].target": "0x200000",
+        "steps[0].effects[0].duration": 2
+      },
+      "_note": "D-BT12/088#0 (event 80: your other unit in this column attacks -> the attacker +N) with [SB2 & REST this unit] (may), a Kagero normal unit (trigger filters 4 = 1, clan), +1 critical until end of that battle",
+      "text": "{AUTO}{{RC}}:[{SB:2} & {REST} this unit] When a <<Kagero>> normal unit in the same column as this unit attacks, you may pay the cost. If you do, that unit gets {CRIT}1 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：[{SB:2}，このユニットを{REST}する]このユニットと同じ縦列にいるあなたの《かげろう》のノーマルユニットがアタックした時、コストを払ってよい。払ったら、そのバトル中、そのユニットの{CRIT}１。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "EB09/007"
+}

@@ -1,0 +1,55 @@
+{
+  "code": "BT12/010",
+  "id": 14210,
+  "base": "BT04/024",
+  "ability_table": "BT09",
+  "name": "Dark Cloak Revenger, Tartu",
+  "name_jp": "黒衣の撃退者 タルトゥ",
+  "reading_jp": "黒衣の撃退者 タルトゥ",
+  "flavor": "",
+  "illustrator": "おにねこ",
+  "art": "../../art/printed/BT12_010_en.png",
+  "art_jp": "../../art/printed/BT12_010_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Slash_Dark"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/002#0",
+      "set": {
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 218
+      },
+      "_note": "BT04/002#0 ([CB2] placed, SP vanguard, search a G1- to this column) with name part Revenger",
+      "text": "{AUTO}:[{CB:2}] When this unit is placed on {VC} or {RC}, if you have a <<Shadow Paladin>> vanguard, you may pay the cost. If you do, search your deck for up to one grade 1 or less card with \"Revenger\" in its card name, call it to {RC} in the same column as this unit, and shuffle your deck.",
+      "text_jp": "{AUTO}：[{CB:2}]このユニットが{VC}か{RC}に登場した時、あなたの《シャドウパラディン》のヴァンガードがいるなら、コストを払ってよい。払ったら、あなたの山札からカード名に「撃退者」を含むグレード１以下のカードを１枚まで探し、このユニットと同じ縦列の{RC}にコールし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "BT12_010EN",
+    "base_score": 203
+  }
+}

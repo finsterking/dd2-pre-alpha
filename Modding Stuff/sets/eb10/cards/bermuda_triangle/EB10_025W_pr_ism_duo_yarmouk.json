@@ -1,0 +1,47 @@
+{
+  "code": "EB10/025W",
+  "id": 16925,
+  "base": "BT02/075",
+  "ability_table": "BT09",
+  "name": "PR♥ISM-Duo, Yarmouk",
+  "name_jp": "PR♥ISM-Duo ヤルムーク",
+  "reading_jp": "PR♥ISM-Duo ヤルムーク",
+  "flavor": "",
+  "illustrator": "ぜろきち",
+  "art": "../../art/printed/EB10_025W_en.png",
+  "art_jp": "../../art/printed/EB10_025W_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-LBT01/053#0",
+      "set": {
+        "triggers[0].event": 124,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 16,
+        "triggers[0].filter_value": 21,
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "D-LBT01/053#0 (RC: on an event, +N EOT) on event 124 (your other rear-guard returned to your hand by any effect, EB06/027 #1; NOT 162, which the game fires only when the effect's source is on VC, 0x1400f43cb) with a Bermuda Triangle trigger filter: +3000",
+      "_close": "hand: one trigger per returned unit (the game's event 124 fires per card)",
+      "text": "{AUTO}{{RC}}:When your other <<Bermuda Triangle>> units are returned to your hand from {RC}, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：他のあなたの《バミューダ△》が{RC}から手札に戻された時、そのターン中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "EB10/025B"
+}

@@ -1,0 +1,73 @@
+{
+  "code": "BT11/083",
+  "id": 13283,
+  "base": "BT08/034",
+  "ability_table": "BT09",
+  "name": "Savage Patriarch",
+  "name_jp": "サベイジ・パトリアーチ",
+  "reading_jp": "サベイジ・パトリアーチ",
+  "flavor": "",
+  "illustrator": "パトリシア",
+  "art": "../../art/printed/BT11_083_en.png",
+  "art_jp": "../../art/printed/BT11_083_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 10,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Punch"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT06/041#1",
+      "entries": {
+        "steps[0].costs[0]": "BT06/041#1:steps[0].costs[1]",
+        "steps[0].effects[0]": "BT09/012#1:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].costs[1]",
+        "steps[0].selects[0]"
+      ],
+      "set": {
+        "triggers[0].filters": 2,
+        "triggers[0].filter": 16,
+        "triggers[0].filter_value": 10,
+        "triggers[0].filter2": 8,
+        "triggers[0].filter2_value": 26,
+        "steps[0].effects[0].amount": 1
+      },
+      "text": "{AUTO}{{RC}}:[Put this unit into your soul] When an attack hits a vanguard during the battle that this unit boosted ({i:38}) a <<Tachikaze>> with {LB:4}, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]このユニットが{LB:4}を持つ《たちかぜ》を{i:38}（ブースト）したバトル中、アタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT11_083EN",
+    "base_score": 208
+  }
+}

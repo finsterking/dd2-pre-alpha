@@ -1,0 +1,65 @@
+{
+  "code": "G-TD01/013",
+  "id": 31013,
+  "base": "BT02/010",
+  "ability_table": "BT09",
+  "name": "Withdrawn Gear Raven",
+  "name_jp": "引っ込み思案のギアレイヴン",
+  "reading_jp": "引っ込み思案のギアレイヴン",
+  "flavor": "",
+  "illustrator": "木下勇樹",
+  "art": "../../art/printed/G-TD01_013_en.png",
+  "art_jp": "../../art/printed/G-TD01_013_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 13,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT01/011#0",
+      "_note": "Sentinel (BT01/011#0)",
+      "text": "{CONT}:Sentinel(You may only have up to four cards with \"{CONT}:Sentinel\" in a deck.)",
+      "text_jp": "{CONT}：守護者（守護者はデッキに４枚までしか入れることができない）",
+      "_hand": true
+    },
+    {
+      "from": "BT09/014#1",
+      "set": {
+        "steps[0].costs[0].filters": 0,
+        "steps[0].costs[0].filter": 0,
+        "steps[0].costs[0].filter_value": 0,
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0
+      },
+      "_note": "BT09/014#1 (perfect guard) without the clan filters on the cost and on the unit being attacked",
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC}, you may pay the cost. If you do, choose one of your units that is being attacked, and that unit cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}：[あなたの手札から１枚選び、捨てる]このユニットが{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされているユニットを１枚選び、そのバトル中、そのユニットは、ヒットされない。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD01_013EN",
+    "base_score": 133
+  }
+}

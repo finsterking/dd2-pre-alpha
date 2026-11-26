@@ -1,0 +1,80 @@
+{
+  "code": "G-BT06/091",
+  "id": 22411,
+  "base": "BT01/078",
+  "ability_table": "BT09",
+  "name": "Seven Seas Apprentice, Nightrunner",
+  "name_jp": "七海見習い ナイトランナー",
+  "reading_jp": "七海見習い ナイトランナー",
+  "flavor": "",
+  "illustrator": "叶之明",
+  "art": "../../art/printed/G-BT06_091_en.png",
+  "art_jp": "../../art/printed/G-BT06_091_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 20,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 4,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26389#0",
+      "_note": "Super mod row G-BT06/091#0 (their card 26389), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:26389#1",
+      "_note": "Super mod row G-BT06/091#1 (their card 26389), imported as is; remapped steps[0].conditions[0].filter_value = 464. 2026-11-18 g_grants.py: the end-of-turn part is given to the called units (action 88 on 0x6B), not scheduled",
+      "set": {
+        "steps[0].conditions[0].filter_value": 464,
+        "steps[0].effects[1].action": 88,
+        "steps[0].effects[1].target": "0x6b0000",
+        "steps[0].effects[1].amount": 2,
+        "steps[0].effects[1].duration": 1
+      },
+      "text": "{AUTO}Drop zone:[Put four cards from the top of your deck into your drop zone] At the beginning of your main phase, if you have a vanguard with \"Seven Seas\" in its card name, you may pay the cost. If you do, call this card to {RC} as {REST}, and at the end of that turn, retire this unit.",
+      "text_jp": "{AUTO}【ドロップゾーン】：[山札の上から４枚をドロップゾーンに置く]あなたのメインフェイズ開始時、あなたの「七海」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、このカードを{RC}に{REST}でコールし、そのターンの終了時、このユニットを退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "super:26389#2",
+      "_note": "Super mod hidden row G-BT06/091#2 (granted). 2026-11-18 g_grants.py: given to each called unit: event 70 on RC, acting on this unit",
+      "set": {
+        "kind": 0,
+        "triggers[0].event": 70,
+        "triggers[0].scope": 2,
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].target": "0x210000"
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Vampire"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT06_091EN",
+    "base_score": 203
+  }
+}

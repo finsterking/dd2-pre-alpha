@@ -1,0 +1,68 @@
+{
+  "code": "BT11/057",
+  "id": 13257,
+  "base": "BT09/038",
+  "ability_table": "BT09",
+  "name": "Witch of Prohibited Books, Cinnamon",
+  "name_jp": "禁書の魔女 シナモン",
+  "reading_jp": "禁書の魔女 シナモン",
+  "flavor": "",
+  "illustrator": "田口美穂",
+  "art": "../../art/printed/BT11_057_en.png",
+  "art_jp": "../../art/printed/BT11_057_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "MagicCircle"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT08/091#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/048#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "BT05/076#0:steps[0].effects[0]"
+      },
+      "set": {
+        "triggers[0].filters": 2,
+        "triggers[0].filter_value": 7,
+        "triggers[0].filter2": 18,
+        "triggers[0].filter2_value": 3
+      },
+      "_note": "BT08/091#0 (event 30) with trigger clan 7 + grade >= 3 (filter 18), cost 'put this unit into soul' (BT02/048#0), effect Soul Charge 2 (BT05/076#0 action 7)",
+      "text": "{AUTO}{{RC}}:[Put this unit into your soul] When an attack hits a vanguard during the battle that this unit boosted ({i:38}) a grade 3 or greater <<Genesis>>, you may pay the cost. If you do, {SC:2}.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]このユニットがグレード３以上の《ジェネシス》を{i:38}（ブースト）したバトル中、アタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、{SC:2}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT11_057EN",
+    "base_score": 139
+  }
+}

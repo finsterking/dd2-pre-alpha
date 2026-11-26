@@ -1,0 +1,61 @@
+{
+  "code": "BT17/094",
+  "id": 12794,
+  "base": "BT09/073",
+  "ability_table": "BT09",
+  "name": "Carvingraizer",
+  "name_jp": "カービングライザー",
+  "reading_jp": "カービングライザー",
+  "flavor": "",
+  "illustrator": "イシバシヨウスケ",
+  "art": "../../art/printed/BT17_094_en.png",
+  "art_jp": "../../art/printed/BT17_094_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-BT08/088#0",
+      "entries": {},
+      "set": {
+        "steps[0].effects[0].target": "0x1000b",
+        "steps[0].effects[0].target_filters": 1,
+        "steps[0].effects[0].target_filter": 2,
+        "steps[0].effects[0].target_filter_value": 415,
+        "steps[0].effects[0].amount": 2000
+      },
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "_note": "D-BT08/088#0 (CONT RC, during your turn) without the condition: your other Raizer units in this unit's column (0x1000b, part 415) +2000",
+      "text": "{CONT}{{RC}}:During your turn, all of your other units with \"Raizer\" in its card name in the same column as this unit get {POWER}2000.",
+      "text_jp": "{CONT}【{RC}】：あなたのターン中、このユニットと同じ縦列にいる他のあなたのカード名に「ライザー」を含むユニットすべての{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT17_094EN",
+    "base_score": 209
+  }
+}

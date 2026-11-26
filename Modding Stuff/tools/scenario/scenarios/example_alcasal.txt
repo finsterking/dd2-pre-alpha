@@ -1,0 +1,21 @@
+# Example: Eternal Idea Alcasal attacks (CB1: call from soul; the called-over unit goes to the soul, not the drop)
+name = Alcasal soul call (example)
+turn = me            # me / cpu: whose turn the scenario starts on (that player goes first: turn 1, no draw)
+
+[me]
+vc = DZ-BT12/005                     # Eternal Idea Alcasal
+front_left = DZ-BT12/006             # Demonic Sword of Awakening, Welkaina
+back_left = DZ-BT12/082              # Nocti Vagant
+soul = DZ-BT12/085, DZ-BT12/084, DZ-BT12/079, DZ-BT12/047 x2   # ride line + 2 Lielua
+hand = DZ-BT12/049, DZ-BT12/050, +2  # Signalize Queen's Order, Vitalize Queen's Shield, 2 random cards
+damage = +2                          # 2 random face-up cards (CB 2 available)
+# drop = ...
+# bind = ...
+# order = ...
+# deck = DZ-BT12/006                 # top of the deck, top first; the rest is shuffled
+# ride_deck = ...                    # only these stay in the ride deck
+# energy = 3
+
+[cpu]
+hand = +5
+damage = +3

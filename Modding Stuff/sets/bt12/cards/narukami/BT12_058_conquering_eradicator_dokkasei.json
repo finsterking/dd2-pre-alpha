@@ -1,0 +1,65 @@
+{
+  "code": "BT12/058",
+  "id": 14258,
+  "base": "BT09/097",
+  "ability_table": "BT09",
+  "name": "Conquering Eradicator, Dokkasei",
+  "name_jp": "征圧の抹消者 ドッカセイ",
+  "reading_jp": "征圧の抹消者 ドッカセイ",
+  "flavor": "",
+  "illustrator": "山橋健一",
+  "art": "../../art/printed/BT12_058_en.png",
+  "art_jp": "../../art/printed/BT12_058_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "ThunderBolt_Blue"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/007#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "triggers[0].join": 1,
+        "triggers[0].event": 2,
+        "triggers[1].event": 0,
+        "triggers[1].join": 0,
+        "steps[0].costs[0].zone": "0x210000",
+        "steps[0].costs[0].cost": "0x10006",
+        "steps[0].selects[0].number": "0x20001",
+        "steps[0].selects[0].chooser": 256
+      },
+      "_note": "BT06/007#0 (cannot intercept until end of turn, action 71) on event 2 only, cost {REST} this unit (type 6), up to two",
+      "text": "{AUTO}:[{REST} this unit] When this unit is placed on {RC}, if you have a <<Narukami>> vanguard, you may pay the cost. If you do, choose up to two of your opponent's rear-guards, and those units cannot intercept ({i:37}) until end of turn.",
+      "text_jp": "{AUTO}：[このユニットを{REST}する]このユニットが{RC}に登場した時、あなたの《なるかみ》のヴァンガードがいるなら、コストを払ってよい。払ったら、相手のリアガードを２枚まで選び、そのターン中、そのユニットは{i:37}（インターセプト）できない。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT12_058EN",
+    "base_score": 209
+  }
+}

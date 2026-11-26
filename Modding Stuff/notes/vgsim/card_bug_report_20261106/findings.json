@@ -1,0 +1,108 @@
+{
+ "intro": [
+  "**Vintage only.** Every vintage card mod (BT10-BT15, TD08-TD14, EB06-EB09, and the vintage cards in customs) was played in **vgsim**, our own Vanguard engine that runs the game's ability rows, and every ability of every card was watched: did it fire, did it do what its text says, did it pay the right cost, did it respect 1/Turn, did the game stay in a legal state. The standard sets were started and then stopped at your request; their results are kept for later (`card_bug_report_20261106/findings_standard_pending.json`).",
+  "",
+  "- **Decks (421):** all 39 vintage CPU recipes, all 229 vintage lists in `decks/*.txt` and `decks/from_games` that resolve, and 153 generated decks so that every vintage mod card is in a legal deck of its clan (the set's own cards first, then retail cards of the same clan / nation, with a grade 3 line that meets the cards' \"vanguard named X\" gates).",
+  "- **Fights:** 1000 checked fights per deck, 421,000 in all. **Opponent: a mirror** (the same deck on both sides), both played by vgsim's greedy AI. The game state is checked after every move: **0 crashes, 0 broken states.**",
+  "- **Abilities the AI never used** were replayed with an AI that always uses them (50 fights each, the *eager* pass) and resolved once on a set-up board (the *forced* pass). Abilities that still never fired say why (their gate never held in these decks, or they were never offered).",
+  "- **Printed text vs row:** every vintage ability row was also compared with its printed text (cost, amounts, duration, 1/Turn, markup...). Only the hand-checked hits are below; the raw list is `card_bug_report_20261106/static_warnings.json` (mostly noise).",
+  "",
+  "Findings are sorted by where the fault lives: our card data, rows copied from retail, and simulator gaps (listed separately: those are not card bugs). Everything marked **(inferred)** comes from reading code or data, not from the game; check it in the game."
+ ],
+ "summary_notes": [
+  "In short: in 421,000 vintage fights vgsim saw **no crash, no broken game state, no 1/Turn ability resolving twice and no Counter / Soul Blast paid beyond the printed cost** on a vintage mod card. The hand-checked card-data findings are one inferred rules problem (four cards) and three text / duration details. Most abilities that never fired have gates these decks rarely meet: Break Ride (\"when X rides this unit\" at LB4), forerunners that were not the starting vanguard, \"when it boosts a unit named X\" without X in the deck. Each of those resolved correctly on a set-up board (`forced` in the per-set files).",
+  "",
+  "Not played in this run: 8 trigger abilities (EB06/034, EB09/034, EB07/033-035, EB08/033-035): a set with more trigger cards than 16 slots lost the last ones. The deck generator now rotates them, but that version has not been played yet.",
+  "",
+  "Known approximations from the sets' own coverage notes (`[approx]`, `GUESS to test`, `[TEXT ONLY]`: Glendios's win, Cold Death, Rubidium, Selenium, Tetra-drive, Little Storm...) are shown next to each ability in the per-set files and are not repeated here."
+ ],
+ "findings": [
+  {
+   "id": "bt15_001_vc_markup",
+   "cat": "ours",
+   "mod": "vintage_bt15",
+   "code": "BT15/001, BT15/S01",
+   "name": "Revenger, Desperate Dragon",
+   "nation": "United Sanctuary / Shadow Paladin",
+   "ability": 1,
+   "what": "Card text markup: the second ability is written `{AUTO}[{VC}]:`, so the game shows a plain [VC] instead of the circle icon.",
+   "often": "every time the card text is shown",
+   "printed_vs": "printed: `{AUTO}[{VC}]:[Choose one of your <<Shadow Paladin>> rear-guards and retire it] At the beginning of your main phase...`; every other card: `{AUTO}{{VC}}:`",
+   "row": "text only (the row is fine)",
+   "fix": "sets/bt15/cards/shadow_paladin/BT15_001_revenger_desperate_dragon.json and BT15_S01_...: abilities[1].text `{AUTO}[{VC}]:` -> `{AUTO}{{VC}}:`, then rebuild vintage_bt15",
+   "evidence": "text check",
+   "confidence": "confirmed",
+   "top": 2
+  },
+  {
+   "id": "zone_20093_vc_holders",
+   "cat": "withdrawn",
+   "mod": "vintage_bt13",
+   "code": "BT13/018 (#0), BT13/008 + S08 (#3), BT13/020 (#3), BT14/056 (#0)",
+   "name": "Cobalt Wave Dragon; Blue Wave Dragon, Tetra-drive Dragon; Honorary Professor, Chatnoir; Dolgal Liberator",
+   "nation": "Magallanica / Aqua Force; Zoo / Great Nature; United Sanctuary / Gold Paladin",
+   "ability": 0,
+   "what": "\"When your rear-guard attacks a vanguard\" is built as event 176 (your rear-guard attacks) + a condition on zone 0x20093. No retail row uses 0x20093; retail uses low 0x93 only as \"this unit's battle opponent\" (0x10093). These abilities sit on the vanguard (or on a unit that is not in the battle), which has no battle opponent while a rear-guard attacks, so the condition can never hold.",
+   "often": "never true in the vintage fights: Cobalt Wave #0 cancelled 967 of 967 triggers (the third-battle part was met; rear-guards attack after the vanguard), Dolgal 476 of 476. Tetra-drive #3 and Chatnoir #3 were never given in these fights, so for them this is read from the row only.",
+   "printed_vs": "Cobalt Wave: \"When your rear-guard attacks a vanguard, if it is the third battle or more, this unit gets +2000/+1 critical\": never happened. Same for Tetra-drive's 4th-battle bonus, Chatnoir's given AUTO and Dolgal's +5000.",
+   "row": "BT13/018 #0, BT13/008 #3, BT13/020 #3: event 176 + condition zone 0x20093 (kind 5); BT14/056 #0: event 307 + the same condition",
+   "fix": "Use the retail event for \"your rear-guard attacks a vanguard\": 248 (as D-BT12/013's given ability), and drop the 0x20093 condition. DZ-BT09/032 and DZ-BT11/EX11 also use 0x20093, but there the holder is the attacker, so they should work.",
+   "evidence": "hunt + retail rows; how the game reads 0x20093 is not proven. The viewer command plays hunt-seeded fights of a deck with Cobalt Wave until its AUTO is cancelled and writes that fight's viewer to tools/vgsim/runs/views.",
+   "confidence": "inferred",
+   "top": 0,
+   "viewer_command": "python -E -X utf8 -m vgsim huntview --ability 14848#0 --cancelled",
+   "note": "false alarm, checked against VGDD2.exe (see simulator gap 6)"
+  },
+  {
+   "id": "eb08_027_text_cost",
+   "cat": "ours",
+   "mod": "vintage_eb07_eb08_td12",
+   "code": "EB08/027",
+   "name": "Blade Arm Leprechaun",
+   "nation": "Star Gate / Nova Grappler",
+   "ability": 0,
+   "what": "The English text prints no cost but says \"you may pay the cost\"; the row pays Soul Blast 1 (as the Japanese text does). Players cannot see the cost.",
+   "often": "every boost of a \"Blau\" unit",
+   "printed_vs": "printed: `{AUTO}{{RC}}: When this unit boosts a unit with \"Blau\" in its card name, you may pay the cost...`; JP and row: [Soul Blast 1]",
+   "row": "#0 step 0 cost 0x10002 (SB1)",
+   "fix": "Text only: `{AUTO}{{RC}}:[{SB:1}] When this unit boosts...` (also drops the stray space after the colon). Already noted in the spec's _close (the official English text omits the cost).",
+   "evidence": "text check",
+   "confidence": "confirmed",
+   "top": 3
+  },
+  {
+   "id": "bt12_062_duration",
+   "cat": "retail",
+   "mod": "vintage_bt12",
+   "code": "BT12/062",
+   "name": "Innocent Blade, Heartless",
+   "nation": "Star Gate / Link Joker",
+   "ability": 1,
+   "what": "\"Gets [Power]+3000 until end of that battle\" is stored as until end of turn. Only matters if this vanguard attacks twice in one turn.",
+   "often": "every attack on a vanguard",
+   "printed_vs": "text: until end of that battle; row: duration 1 (end of turn)",
+   "row": "#1 step 0 effect 0 duration 1",
+   "fix": "Optional: duration 2. The source row (retail BT02/004 Soul Saver Dragon #0) has the same duration 1.",
+   "evidence": "text check",
+   "confidence": "confirmed",
+   "top": 0
+  }
+ ],
+ "gaps": [
+  "Seven simulator bugs found by this hunt were fixed before the final numbers (none of them was a card bug; each has a test):",
+  "",
+  "1. \"When this unit boosts a unit named X / a <<clan>> with LB4\": vgsim tested the booster instead of the boosted unit, so all 47 such abilities (retail Wingal too) never fired.",
+  "2. Name parts on mod cards: vgsim compared the English name part (\"BattleSister\") with the English name. The game's loader uses its own English needle for mod cards (\"Battle Sister\"); vgsim now does the same.",
+  "3. Rest costs with a zone (\"choose one of your rear-guards and {REST} it\", Cruel Dragon's \"{REST} your vanguard\") rested the card itself.",
+  "4. The bind action only bound cards from the top of the deck; \"bind all of your opponent's rear-guards\" (Kabukicongo) bound nothing.",
+  "5. Abilities given \"until end of that battle\" were never taken back (Immortal, Asura Kaiser stood its vanguard after every later battle).",
+  "6. Zone lows 0x2c / 0x93 were read relative to the ability's holder (\"this unit's battle opponent\"). VGDD2.exe reads them from the global battle list: 0x2c = your unit in the current battle, 0x93 = the opponent's unit in the current battle (the exe swaps the player, then runs 0x2c's code), the zone high gives the circle; 0x20093 = the opponent's vanguard is being attacked. Retail Psychic Grey BT08/050 reads it from the booster. Fixed (test: Psychic Grey + Cobalt Wave). This also withdrew the 0x20093 finding: Chatnoir, Tetra-drive, Cobalt Wave and Dolgal are fine on this point.",
+  "7. ACTs from the soul and the order zone were never offered (Dimension Creeper, TD12 Daimariner / Daibattles / Daibrave, and 20 retail cards)."
+ ],
+ "method": [
+  "- Tools (all in `Modding Stuff/tools/vgsim`): `python -E -X utf8 -m vgsim hunt --reg vintage -n 1000 -j 14` (the fights), `vgsim eager` (abilities the AI never used, with an AI that always uses them), `vgsim force` (each ability once on a set-up board), `vgsim textcheck` (rows vs printed text), `vgsim bugreport` (this file), `vgsim huntview` (the fight viewer for a finding).",
+  "- Raw results: `tools/vgsim/runs/hunt/<deck>.json`, `runs/eager.json`, `runs/force.json`. The generated decks are those of the generator before the trigger rotation (results also in `runs/hunt_gen_388`).",
+  "- The greedy AI plays to win the next exchange; it rarely uses abilities with no immediate gain (Cruel Dragon's hand ACT, the TD14 Legion ACTs), and it attacks with the vanguard first (so Aqua Force's \"Nth battle\" abilities rarely meet their condition). The eager pass covers the first kind.",
+  "- vgsim reads the same ability rows the game reads, but it is not the game: where the two could differ, the finding says (inferred)."
+ ]
+}

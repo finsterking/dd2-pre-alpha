@@ -1,0 +1,140 @@
+{
+  "code": "D-PR/1390",
+  "id": 13680,
+  "base": "D-BT12/067",
+  "name": "Thorns of Gourmet, Nizroch",
+  "name_jp": "美食の荊棘 ニズログ",
+  "reading_jp": "ビショクノケイキョク ニズログ",
+  "flavor": "",
+  "flavor_jp": "貴様の飢え……我が満たしてやろう。",
+  "illustrator": "羽山晃平",
+  "art": "art/D-PR_987EN.png",
+  "art_jp": "art/D-PR_1390_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Dark States",
+    "grade": 2,
+    "power": 10000,
+    "shield": 5000,
+    "rarity": 17,
+    "race": 42,
+    "race2": 0,
+    "skill": 2,
+    "persona": 0,
+    "attack": "DarkSpike"
+  },
+  "copies": 4,
+  "_worker": "C_de_ds_bg",
+  "_printings": [
+    "D-PR/1391"
+  ],
+  "abilities": [
+    {
+      "from": "D-BT10/009#0",
+      "entries": {
+        "steps[1].conditions[0]": "DZ-SS11/023#2:steps[0].conditions[0]",
+        "steps[1].costs[0]": "DZ-BT07/010#1:steps[0].costs[0]",
+        "steps[1].costs[1]": "DZ-SS03/017#0:steps[0].costs[0]",
+        "steps[1].effects[0]": "D-BT10/009#0:steps[0].effects[0]",
+        "steps[2].conditions[0]": "DZ-SS11/023#2:steps[0].conditions[0]",
+        "steps[2].selects[0]": "DZ-BT02/066#0:steps[0].selects[0]",
+        "steps[2].effects[0]": "DZ-BT01/010#1:steps[0].effects[2]",
+        "steps[3].conditions[0]": "DZ-SS11/023#2:steps[0].conditions[0]",
+        "steps[3].conditions[1]": "D-BT05/029#1:steps[0].conditions[0]",
+        "steps[3].costs[0]": "DZ-BT07/010#1:steps[0].costs[0]",
+        "steps[3].costs[1]": "DZ-SS03/017#0:steps[0].costs[0]",
+        "steps[3].effects[0]": "D-BT10/009#0:steps[0].effects[0]",
+        "steps[4].conditions[0]": "DZ-SS11/023#2:steps[0].conditions[0]",
+        "steps[4].conditions[1]": "D-BT05/029#1:steps[0].conditions[0]",
+        "steps[4].costs[0]": "D-PR/1081#0:steps[0].costs[0]",
+        "steps[4].costs[1]": "DZ-SS03/017#0:steps[0].costs[0]",
+        "steps[4].effects[0]": "D-BT10/009#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].costs[0]",
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "steps": 5,
+        "steps[0].conditions[0].filter_value": 88,
+        "steps[1].conditions[0].kind": 6,
+        "steps[1].costs[1].filters": 0,
+        "steps[1].costs[1].filter": 0,
+        "steps[1].costs[1].filter_value": 0,
+        "steps[1].costs[1].grade_compare": 1,
+        "steps[1].effects[0].amount": 2,
+        "steps[2].effects[0].target": "0x210000",
+        "steps[2].effects[0].action": 502,
+        "steps[2].effects[0].amount": 0,
+        "steps[2].effects[0].duration": 0,
+        "steps[3].conditions[0].count_compare": "0x10000",
+        "steps[3].conditions[1].kind": 1124,
+        "steps[3].conditions[1].count": 0,
+        "steps[3].costs[1].filters": 0,
+        "steps[3].costs[1].filter": 0,
+        "steps[3].costs[1].filter_value": 0,
+        "steps[3].costs[1].grade_compare": 1,
+        "steps[3].effects[0].amount": 2,
+        "steps[4].conditions[0].count_compare": "0x10000",
+        "steps[4].conditions[1].kind": 1124,
+        "steps[4].conditions[1].count": 1,
+        "steps[4].costs[1].filters": 0,
+        "steps[4].costs[1].filter": 0,
+        "steps[4].costs[1].filter_value": 0,
+        "steps[4].costs[1].grade_compare": 1,
+        "steps[4].effects[0].amount": 2
+      },
+      "_note": "Hanada Halfway D-BT10/009#0 frame (event 2 placed on RC). Step 0 = the shared condition alone: you have a vanguard with \"Evil Eye\" (88). The conditional alternative cost needs two cost parts per option, which the game's marker layout (0x10012 + one cost entry per option) cannot hold, so it is a choice (DZ-BT08/062 / Siska DZ-BT02/066 layout): step 1 (vanguard NOT grade 3+, kind 6 zone 0x20009): COST [SB2 & discard a grade 3 or greater card from hand] (zone 0x40009 grade 3 compare 1, Nightrose DZ-SS03/017#0's discard), draw two. Step 2 (vanguard grade 3+): choice select 0x10004 (labels 1502/1503) + engine action 502 (remember the pick). Steps 3/4 (vanguard grade 3+ AND engine condition 1124 option 0 / 1): COST [SB2 & discard ...] / [EB3 & discard ...], draw two. 1124 instead of kind 18 because the step 3 cost payment (choosing cards) overwrites the game's choice list.",
+      "text": "{AUTO}:If your vanguard is grade 3 or greater, this cost can be paid with \"{EB:3} & discard a grade 3 or greater card from hand\". When this unit is placed on {RC}, if you have a vanguard with \"Evil Eye\" in its card name, {COST}[{SB:2} & discard a grade 3 or greater card from hand], and draw two cards.",
+      "text_jp": "{AUTO}：あなたのヴァンガードがグレード３以上なら、このコストは『{EB:3}，手札からグレード３以上を１枚捨てる』でも払える。このユニットが{RC}に登場した時、あなたのヴァンガードが「凶眼」を含むなら、{COST}[{SB:2}，手札からグレード３以上を１枚捨てる]ことで、２枚引く。"
+    },
+    {
+      "from": "D-BT08/073#0",
+      "entries": {
+        "steps[0].conditions[0]": "D-PR/1036#0:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "D-BT09/068#0:steps[0].conditions[0]",
+        "steps[1].conditions[0]": "D-PR/1036#0:steps[0].conditions[0]",
+        "steps[1].conditions[1]": "D-BT09/068#0:steps[0].conditions[0]",
+        "steps[1].effects[0]": "D-BT08/073#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "steps": 2,
+        "steps[0].conditions[0].filter_value": 88,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].count": 1,
+        "steps[0].effects[0].amount": 5000,
+        "steps[1].conditions[0].filter_value": 88,
+        "steps[1].conditions[0].count_compare": "0x10000",
+        "steps[1].conditions[1].count": 4,
+        "steps[1].effects[0].amount": 5000
+      },
+      "_note": "Silberkes D-BT08/073#0 frame (AUTO RC, event 3, POWER until end of that battle), cost removed. Step 0: grade 3 or greater vanguard with \"Evil Eye\" (88, zone 0x20009) AND your bind zone has 1+ trigger units (Byurakan Manticore D-BT09/068: kind 7 zone 0x90002 filter 4 = 2) -> +5000. Step 1: same with 4+ -> another +5000 (= +10000 instead of +5000).",
+      "text": "{AUTO}{{RC}}:When this unit attacks, if you have a grade 3 or greater vanguard with \"Evil Eye\" in its card name, and your bind zone has one or more trigger units, this unit gets {POWER}5000 until end of that battle. If your bind zone has four or more trigger units, it gets {POWER}10000 instead of 5000.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがアタックした時、あなたのヴァンガードが「凶眼」を含むグレード３以上で、あなたのバインドゾーンにトリガーユニットが１枚以上なら、そのバトル中、このユニットの{POWER}5000。４枚以上なら、5000ではなく10000。"
+    }
+  ],
+  "choices": [
+    {
+      "ability": 0,
+      "step": 2,
+      "label_ids": [
+        1502,
+        1503
+      ],
+      "options": [
+        {
+          "en": "{COST}[{SB:2} & discard a grade 3 or greater card\nfrom hand], and draw two cards.",
+          "jp": "{COST}[{SB:2}，手札からグレード３以上を１枚捨てる]\nことで、２枚引く。"
+        },
+        {
+          "en": "{COST}[{EB:3} & discard a grade 3 or greater card\nfrom hand], and draw two cards.",
+          "jp": "{COST}[{EB:3}，手札からグレード３以上を１枚捨てる]\nことで、２枚引く。"
+        }
+      ]
+    }
+  ],
+  "_status": "exact (engine v10.6.30: action 502 / condition 1124; #0's conditional alternative cost is shown as a two-option choice when your vanguard is grade 3 or greater)"
+}

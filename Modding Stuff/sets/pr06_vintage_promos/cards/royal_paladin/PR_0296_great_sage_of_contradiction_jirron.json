@@ -1,0 +1,68 @@
+{
+  "code": "PR/0296",
+  "id": 27351,
+  "base": "BT03/018",
+  "ability_table": "BT09",
+  "name": "Great Sage of Contradiction, Jirron",
+  "name_jp": "撞着の大賢者 ジーロン",
+  "reading_jp": "撞着の大賢者 ジーロン",
+  "flavor": "",
+  "illustrator": "魔界の住民",
+  "art": "../../art/printed/PR_0296_en.png",
+  "art_jp": "../../art/printed/PR_0296_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 32,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "(G units cannot be in your main deck.)",
+      "text_jp": "（Ｇユニットはメインデッキに入れることができない）",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_note": "the Stride rule's text; its row (kind 8, cost 0x3001b, DZ-BT06/005#0) is on paragraph #0, as on retail DZ-BT06/005",
+      "_close": "exact: Stride works from the #0 row (engine gunits.c, user-confirmed 2026-10-30 on G-TD01/001)",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。（超越した時、ハーツ１枚のパワーとカード名を得る。このユニットは、ターンの終わりに表で戻る）",
+      "_hand": true
+    },
+    {
+      "from": "super:26012#2",
+      "_note": "Super mod row PR/0296#2 (their card 26012), imported as is",
+      "text": "{AUTO}:When this unit is placed on {VC}, choose up to one card from your hand, call it to {RC}, choose one of your units, and it gets {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}：このユニットが{VC}に登場した時、あなたの手札から１枚まで選び、{RC}にコールし、あなたのユニットを１枚選び、そのターン中、{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Giant"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0296",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "code": "FC02/022",
+  "id": 32022,
+  "base": "BT06/013",
+  "ability_table": "BT09",
+  "name": "Ice Floe Swordsman, Nightsnow",
+  "name_jp": "流氷の剣士 ナイトスノウ",
+  "reading_jp": "流氷の剣士 ナイトスノウ",
+  "flavor": "",
+  "illustrator": "りりんら",
+  "art": "../../art/printed/FC02_022_en.png",
+  "art_jp": "../../art/printed/FC02_022_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 20,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 4,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/057#0",
+      "entries": {
+        "steps[0].costs[1]": "BT04/001#1:steps[0].costs[1]",
+        "steps[0].selects[0]": "BT06/028#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT04/002#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT09/092#0:steps[0].effects[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": 1,
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].costs[1].cost": "0x10007",
+        "steps[0].costs[1].filters": 0,
+        "steps[0].costs[1].filter": 0,
+        "steps[0].costs[1].filter_value": 0,
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].selects[0].place": 0,
+        "steps[0].selects[0].number": "0x10002",
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].effects[1].target": "0x1f0000",
+        "steps[0].effects[1].amount": 5000,
+        "steps[0].effects[1].duration": 1
+      },
+      "_note": "BT02/057#0's ACT frame (LB4, once per turn) with [CB1 & retire one of your rear-guards]: a card from your drop zone called (BT06/028#0's select in call mode), it gets +5000 EOT (0x1F)",
+      "text": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:1} & Choose one of your rear-guards, and retire it] Choose a card from your drop zone, call it to {RC}, and that unit gets {POWER}5000 until end of turn. This ability cannot be used for the rest of that turn.",
+      "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:1}，あなたのリアガードを１枚選び、退却させる]あなたのドロップゾーンから１枚選び、{RC}にコールし、そのターン中、そのユニットの{POWER}5000。そのターン中、この能力は使えなくなる。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT13/008#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].costs[1]": "PR/0005#0:steps[0].costs[0]"
+      },
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "circle": 9,
+        "steps[0].costs[0].cost": "0x20001",
+        "steps[0].costs[1].cost": "0x20002",
+        "steps[0].conditions[0].zone": "0x20009",
+        "steps[0].conditions[0].grade": 3,
+        "steps[0].conditions[0].grade_compare": 5
+      },
+      "_note": "D-BT13/008#0 (ACT from a zone: ride this card as STAND, select 0x230000 mode 0xC + action 132) in the drop zone (header circle 9) with [CB2 & SB2] and a grade 3 vanguard of yours (zone 0x20009 grade = 3)",
+      "text": "{ACT}{Drop zone}:[{CB:2} & {SB:2}] If you have a grade 3 vanguard, ride this card as {STAND}.",
+      "text_jp": "{ACT}【ドロップゾーン】：[{CB:2}，{SB:2}]あなたのグレード３のヴァンガードがいるなら、このカードを{STAND}でライドする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Vampire"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "-",
+    "img": "FC02_022EN",
+    "base_score": 203
+  }
+}

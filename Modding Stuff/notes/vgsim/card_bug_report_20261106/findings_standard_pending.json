@@ -1,0 +1,72 @@
+{
+ "note": "Standard findings from the stopped standard hunt (2026-11-06). Not in the vintage report; kept for the standard report when the user asks for it.",
+ "findings": [
+  {
+   "id": "dzbt10_117_ractine_vanguard",
+   "cat": "ours",
+   "mod": "dzbt10",
+   "code": "DZ-BT10/117 (and its other prints)",
+   "name": "Step-Up Together, Ractine",
+   "nation": "Lyrical Monasterio",
+   "ability": 1,
+   "what": "\"When the **rear-guard's** attack this unit boosted hits ... return the boosted unit to hand\": the row does not check that the boosted unit is a rear-guard. When Ractine boosts the vanguard and the attack hits, the vanguard is returned to the hand and the player has no vanguard.",
+   "often": "374 of 1000 fights of its deck ended with no vanguard (vgsim counts every unit as a \"Friend\", so in the game it needs three Friends first and happens less often)",
+   "view": {
+    "deck": "gen_dzbt10_s6_6",
+    "seed": 700021,
+    "first": 0
+   },
+   "printed_vs": "printed: only a rear-guard's attack; happened: Ractine boosted the vanguard, the attack hit, the vanguard went to the hand (vgsim then stopped: \"no vanguard\")",
+   "row": "#1: event 28 (the attack this unit boosted hits, any attacker) + condition zone 0x790000 kind 5 (no rear-guard check), effect action 28 on 0x790000",
+   "fix": "Restrict it to rear-guards, the retail way: trigger on event 43 (\"this unit boosts a rear-guard\", as D-LBT02/024) and do the return from a hidden row scheduled for \"that attack hits\"; or add a condition that the boosted unit is on RC. The \"3 or more other Friends\" part (action 130) is not modelled by vgsim, so in the game the gate holds less often than here.",
+   "evidence": "hunt (turn 3 of the viewer: Ractine boosts the vanguard, the hit returns the vanguard)",
+   "confidence": "confirmed",
+   "top": 1
+  },
+  {
+   "id": "dzbt10_029_barwell_vanguard",
+   "cat": "ours",
+   "mod": "dzbt10",
+   "code": "DZ-BT10/029, DZ-BT10/FR19",
+   "name": "Gravidia Barwell",
+   "nation": "Brandt Gate",
+   "ability": 1,
+   "what": "\"At the end of the battle this unit boosted ... choose one of the boosted **rear-guards**, and return it to hand\": the choice is not limited to rear-guards. When Barwell boosts the vanguard, the vanguard is chosen and returned to the hand, and the player has no vanguard.",
+   "often": "302 + 115 of 1000 fights of its deck (the two prints) ended with no vanguard",
+   "printed_vs": "printed: one of the boosted rear-guards; happened: the boosted vanguard was returned to the hand",
+   "row": "#1: event 21 (end of the battle this unit boosted, any unit) + select zone 0x790000, action 28",
+   "fix": "Use event 160 (\"at the end of the battle this unit boosted a rear-guard\"), as retail D-LBT03/014 #1 does for the same sentence; keep select 0x790000 and action 28.",
+   "evidence": "hunt (turn 6 of the viewer)",
+   "view": {
+    "deck": "gen_dzbt10_s3_3",
+    "seed": 700021,
+    "first": 0
+   },
+   "confidence": "confirmed",
+   "top": 2
+  },
+  {
+   "id": "dzbt11_022_vairina_part",
+   "cat": "author",
+   "mod": "dzbt11",
+   "code": "DZ-BT11/022, FR04, SR07",
+   "name": "Blaze Maiden, Eesure",
+   "nation": "Dragon Empire",
+   "ability": 0,
+   "what": "\"Choose a card with \\\"Vairina\\\" in its card name from your drop\" cannot choose the mod's own Vairina (DZ-BT11/001 Judgment Blades Equip, Ars Vairina and its FFR/SEC/SR prints). Retail Vairina cards still work.",
+   "often": "whenever Ars Vairina is the only Vairina in the drop",
+   "printed_vs": "the row uses retail name part 64; the game compares it with Japanese names, and mod cards only have English names. The loader's English table for retail parts (retail_fragment_english_all.h) leaves 64 out (24/27 retail cards), so nothing lets a mod card match it.",
+   "row": "#0 select filter 2 = name part 64",
+   "fix": "modloader/native/dd2_modloader.cpp kRetailFragmentEnglish: add `{64, u\"Vairina\"}` (that table is only used for mod cards, so the 3 retail misses do not matter), rebuild the loader. Leuhan (140) is also left out, but no mod card is named Leuhan.",
+   "evidence": "loader source. vgsim copies the loader's rule: in a Dragon Empire deck with 4 Ars Vairina and no retail Vairina, Eesure paid its cost 26 times in 40 fights and found nothing every time, 11 of them with Ars Vairina in the drop (turn 7 of the viewer).",
+   "view": {
+    "deck": "gen_dzbt11_s1_1",
+    "seed": 5,
+    "first": 1,
+    "eager": "11522#0"
+   },
+   "confidence": "inferred",
+   "top": 0
+  }
+ ]
+}

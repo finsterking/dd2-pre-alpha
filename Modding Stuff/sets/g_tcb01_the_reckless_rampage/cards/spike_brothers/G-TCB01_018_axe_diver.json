@@ -1,0 +1,118 @@
+{
+  "code": "G-TCB01/018",
+  "id": 22228,
+  "base": "BT01/074",
+  "ability_table": "BT09",
+  "name": "Axe Diver",
+  "name_jp": "アックスダイバー",
+  "reading_jp": "アックスダイバー",
+  "flavor": "",
+  "illustrator": "siron",
+  "art": "../../art/printed/G-TCB01_018_en.png",
+  "art_jp": "../../art/printed/G-TCB01_018_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 10,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26084#0",
+      "_note": "Super mod row G-TCB01/018#0 (their card 26084), imported as is; remapped steps[0].effects[0].action = 88, steps[0].effects[0].amount = __STATE2__",
+      "set": {
+        "steps[0].effects[0].action": 88,
+        "steps[0].effects[0].amount": 2
+      },
+      "text": "{AUTO}:Charge (When this unit is placed on {RC} due to an effect, you may have it become charging for that turn. If you do, put it on the bottom of your deck at the end of its battle)",
+      "text_jp": "{AUTO}：突撃（効果で{RC}に登場したターン中、突撃状態にしてよい。そうしたら、参加したバトル終了時に山札の下に置く）",
+      "_hand": true
+    },
+    {
+      "from": "super:26084#1",
+      "set": {
+        "steps[0].conditions[0].filter_value": 471,
+        "steps[2].conditions[0].kind": 7,
+        "steps[2].conditions[0].filters": 1,
+        "steps[2].conditions[0].filter": 8,
+        "steps[2].conditions[0].filter_value": 202,
+        "steps[2].conditions[0].subject_value": 0,
+        "steps[1].selects[0].zone": "0x4b0001",
+        "steps[1].selects[0].filters": 0,
+        "steps[1].selects[0].filter": 0,
+        "steps[1].selects[0].filter_value": 0,
+        "steps": 2,
+        "steps[1].effects_count": 3,
+        "steps[1].effects[1].index": 1,
+        "steps[1].effects[1].action": 1,
+        "steps[1].effects[1].target": "0x1f0000",
+        "steps[1].effects[1].amount": 5000,
+        "steps[1].effects[1].duration": 1,
+        "steps[1].effects[1].cond_zone": "0x210000",
+        "steps[1].effects[1].cond_filters": 1,
+        "steps[1].effects[1].cond_filter": 8,
+        "steps[1].effects[1].cond_filter_value": 202,
+        "steps[1].effects[1].cond_kind": "0x10007",
+        "steps[1].effects[1].cond_count": 1,
+        "steps[1].effects[2].index": 2,
+        "steps[1].effects[2].action": 1,
+        "steps[1].effects[2].target": "0x210000",
+        "steps[1].effects[2].amount": 5000,
+        "steps[1].effects[2].duration": 1,
+        "steps[1].effects[2].cond_zone": "0x210000",
+        "steps[1].effects[2].cond_filters": 1,
+        "steps[1].effects[2].cond_filter": 8,
+        "steps[1].effects[2].cond_filter_value": 202,
+        "steps[1].effects[2].cond_kind": "0x10007",
+        "steps[1].effects[2].cond_count": 1
+      },
+      "_note": "Super row 26084#1: the bound card called back = zone 0x4B0001; the charging +5000s as effect conditions (charging marker keyword 202) after the call",
+      "_close": "exact",
+      "text": "{AUTO}{GB:1}:[{CB:1} & {SB:1}] When this unit is placed on {RC}, if you have a vanguard with \"Rising\" in its card name, you may pay the cost. If you do, choose up to one of your other rear-guards, bind it face up, and call that card from the bind zone to an open {RC}. Then, if this unit is charging, the unit called with this effect and this unit get {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}{GB:1}：[{CB:1}，{SB:1}]このユニットが{RC}に登場した時、あなたの「ライジング」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、他のあなたのリアガードを１枚まで選び、表でバインドし、バインドゾーンからそのカードをユニットのいない{RC}にコールする。さらに、このユニットが突撃状態なら、そのターン中、この効果でコールしたユニットとこのユニットの{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "D-LBT03/001#1",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "keyword": 202,
+        "triggers[0].join": 3,
+        "triggers[0].event": 299,
+        "triggers[1].join": 2,
+        "triggers[1].event": 21,
+        "triggers[2].join": 2,
+        "triggers[2].event": 417
+      },
+      "_note": "charging (state 2) marker row: keyword 202, end of its battle -> deck bottom (D-LBT03/001#1)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Ogre"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "gtcb01_018",
+    "base_score": 203
+  }
+}

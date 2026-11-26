@@ -1,0 +1,53 @@
+{
+  "code": "BT15/043",
+  "id": 17643,
+  "base": "BT04/001",
+  "ability_table": "BT09",
+  "name": "Gigantech Keeper",
+  "name_jp": "ギガンテック・キーパー",
+  "reading_jp": "ギガンテック・キーパー",
+  "flavor": "Preparing those who will succeed him. That is the role of a leader.",
+  "illustrator": "椿春雨",
+  "art": "../../art/printed/BT15_043_en.png",
+  "art_jp": "../../art/printed/BT15_043_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 32,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT05/074#0",
+      "set": {
+        "steps[0].selects[0].filter_value": 5
+      },
+      "text": "{AUTO}{{RC}}:When this unit's attack hits a vanguard, choose one of your <<Shadow Paladin>>, and that unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：このユニットのアタックがヴァンガードにヒットした時、あなたの《シャドウパラディン》を１枚選び、そのターン中、{POWER}3000。",
+      "_todo": true,
+      "_auto": "same shape as BT05/074#0: <<Dimension Police>>-><<Shadow Paladin>> at steps[0].selects[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Giant"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT15_043EN",
+    "base_score": 203
+  }
+}

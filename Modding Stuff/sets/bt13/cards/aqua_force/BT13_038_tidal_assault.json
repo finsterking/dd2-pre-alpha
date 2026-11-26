@@ -1,0 +1,53 @@
+{
+  "code": "BT13/038",
+  "id": 14868,
+  "base": "BT09/025",
+  "ability_table": "BT09",
+  "name": "Tidal Assault",
+  "name_jp": "タイダル・アサルト",
+  "reading_jp": "タイダル・アサルト",
+  "flavor": "",
+  "illustrator": "ひと和",
+  "art": "../../art/printed/BT13_038_en.png",
+  "art_jp": "../../art/printed/BT13_038_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 1,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0079#0",
+      "set": {
+        "triggers[0].event": 123
+      },
+      "_note": "PR/0079#0 (1/turn, Aqua Force vanguard: stand, -5000) on event 123 instead of 11",
+      "text": "{AUTO}{{RC}}:At the end of the battle that this unit attacked a vanguard, if you have an <<Aqua Force>> vanguard, {STAND} this unit, and this unit gets {i:11}5000 until end of turn. This ability cannot be used for the rest of that turn.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがヴァンガードにアタックしたバトルの終了時、あなたの《アクアフォース》のヴァンガードがいるなら、このユニットを{STAND}し、そのターン中、このユニットの{i:11}5000。そのターン中、この能力は使えなくなる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Aquaroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT13_038EN",
+    "base_score": 209
+  }
+}

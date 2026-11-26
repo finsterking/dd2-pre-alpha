@@ -1,0 +1,60 @@
+{
+  "code": "BT15/090",
+  "id": 17690,
+  "base": "BT09/060",
+  "ability_table": "BT09",
+  "name": "Battle Siren, Ketty",
+  "name_jp": "戦場の歌姫 ケティ",
+  "reading_jp": "戦場の歌姫 ケティ",
+  "flavor": "Hm-hm, shall we take this seriously?",
+  "illustrator": "安達洋介",
+  "art": "../../art/printed/BT15_090_en.png",
+  "art_jp": "../../art/printed/BT15_090_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT02/059#0",
+      "set": {
+        "steps[0].selects[0].filter_value": 22
+      },
+      "text": "{ACT}{{RC}}:[Put this unit into your soul] Choose up to one of your <<Aqua Force>>, and that unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】：[このユニットをソウルに置く]あなたの《アクアフォース》を１枚まで選び、そのターン中、{POWER}3000。",
+      "_todo": true,
+      "_auto": "same shape as BT02/059#0: <<Royal Paladin>>-><<Aqua Force>> at steps[0].selects[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT15_090EN",
+    "base_score": 209
+  }
+}

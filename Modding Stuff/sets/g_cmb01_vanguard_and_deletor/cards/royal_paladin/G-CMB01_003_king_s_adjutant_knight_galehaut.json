@@ -1,0 +1,60 @@
+{
+  "code": "G-CMB01/003",
+  "id": 31903,
+  "base": "BT03/018",
+  "ability_table": "BT09",
+  "name": "King's Adjutant Knight, Galehaut",
+  "name_jp": "王佐の騎士 ガルハール",
+  "reading_jp": "王佐の騎士 ガルハール",
+  "flavor": "",
+  "illustrator": "あおじ",
+  "art": "../../art/printed/G-CMB01_003_en.png",
+  "art_jp": "../../art/printed/G-CMB01_003_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:7207#0",
+      "_note": "Super mod row G-CMB01/003#0 (their card 7207), imported as is; remapped steps[1].selects[0].filter_value = 31903",
+      "set": {
+        "steps[1].selects[0].filter_value": 31903
+      },
+      "text": "{AUTO}:[{CB:2}] When this unit is placed on {VC}, you may pay the cost. If you do, search your deck for up to one card with \"Alfred\" in its card name, ride it as {STAND}, and shuffle your deck. If you rode a card, choose up to one card named \"King's Adjutant Knight, Galehaut\" from your soul, and call it to {RC}.",
+      "text_jp": "{AUTO}：[{CB:2}]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、あなたの山札からカード名に「アルフレッド」を含むカードを１枚まで探し、{STAND}でライドし、その山札をシャッフルする。ライドしたら、あなたのソウルから「王佐の騎士 ガルハール」を１枚まで選び、{RC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:7207#1",
+      "_note": "Super mod row G-CMB01/003#1 (their card 7207), imported as is",
+      "text": "{AUTO}{{RC}}:When this unit's attack hits a vanguard, if you have a vanguard with \"Alfred\" in its card name, {CC:1}.",
+      "text_jp": "{AUTO}【{RC}】：このユニットのアタックがヴァンガードにヒットした時、あなたのカード名に「アルフレッド」を含むヴァンガードがいるなら、{CC:1}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GCMB01_003EN",
+    "base_score": 203
+  }
+}

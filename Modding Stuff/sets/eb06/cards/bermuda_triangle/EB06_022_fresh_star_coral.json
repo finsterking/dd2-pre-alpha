@@ -1,0 +1,81 @@
+{
+  "code": "EB06/022",
+  "id": 17482,
+  "base": "EB02/004",
+  "ability_table": "BT09",
+  "name": "Fresh Star, Coral",
+  "name_jp": "フレッシュスター コーラル",
+  "reading_jp": "フレッシュスター コーラル",
+  "flavor": "",
+  "illustrator": "木村樹祟",
+  "art": "../../art/printed/EB06_022_en.png",
+  "art_jp": "../../art/printed/EB06_022_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/001#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 17475,
+        "steps[0].effects[0].amount": 1000
+      },
+      "_note": "BT04/001#0 (CONT VC: card named X in your soul -> +N) with card 17475, +1000",
+      "text": "{CONT}{{VC}}:If you have a card named \"Angelic Star, Coral\" in your soul, this unit gets {POWER}1000.",
+      "text_jp": "{CONT}【{VC}】：あなたのソウルに「エンジェリックスター コーラル」があるなら、このユニットの{POWER}1000。",
+      "_hand": true
+    },
+    {
+      "from": "EB02/015#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT08/077#1:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "BT04/010#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "steps[1].selects[0].filter2": 0,
+        "steps[1].selects[0].filter2_value": 0,
+        "triggers[0].filters": 2,
+        "triggers[0].filter": "0x10003",
+        "triggers[0].filter_value": 17470,
+        "triggers[0].filter2": 16,
+        "triggers[0].filter2_value": 21,
+        "steps[0].conditions[0].filter_value": 17475,
+        "steps[0].conditions[1].filter": 18,
+        "steps[0].conditions[1].filter_value": 2,
+        "steps[1].selects[0].filters": 1,
+        "steps[1].selects[0].filter": 1,
+        "steps[1].selects[0].filter_value": 17470,
+        "steps[1].effects[0].action": 132
+      },
+      "_note": "EB02/015#0 (look at seven, a named card) on a Bermuda not named \"Shiny Star, Coral\" riding this unit (EB02/015#1's trigger filters), if \"Angelic Star, Coral\" is in your soul and your vanguard is now grade 2 or greater (second condition, filter 18: a grade 1 re-riding this grade 1 is a legal ride and must not fire it; event 5 ignores the trigger grade); \"Shiny Star, Coral\" is ridden (action 132, as BT03/007#1) instead of put into the hand",
+      "text": "{AUTO}:When a grade 2 <<Bermuda Triangle>> not named \"Shiny Star, Coral\" rides this unit, if you have a card named \"Angelic Star, Coral\" in your soul, look at up to seven cards from the top of your deck, search for up to one card named \"Shiny Star, Coral\" from among them, ride it, and shuffle your deck.",
+      "text_jp": "{AUTO}：「シャイニースター コーラル」以外のグレード２の《バミューダ△》がこのユニットにライドした時、あなたのソウルに「エンジェリックスター コーラル」があるなら、あなたの山札の上から７枚まで見て、「シャイニースター コーラル」を１枚まで探し、ライドし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "EB06_022EN",
+    "base_score": 203
+  }
+}

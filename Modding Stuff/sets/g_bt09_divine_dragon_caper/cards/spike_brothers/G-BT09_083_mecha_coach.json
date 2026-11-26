@@ -1,0 +1,70 @@
+{
+  "code": "G-BT09/083",
+  "id": 22903,
+  "base": "BT01/076",
+  "ability_table": "BT09",
+  "name": "Mecha Coach",
+  "name_jp": "メカ・コーチ",
+  "reading_jp": "メカ・コーチ",
+  "flavor": "",
+  "illustrator": "高坂巧",
+  "art": "../../art/printed/G-BT09_083_en.png",
+  "art_jp": "../../art/printed/G-BT09_083_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 64,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14820#0",
+      "_note": "Super mod row G-BT09/083#0 (their card 14820), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:14820#1",
+      "set": {
+        "triggers[0].event": "0x103013e",
+        "triggers[0].scope": 0,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 8,
+        "triggers[0].filter_value": 202,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "steps[0].effects[0].target_filter": 917,
+        "steps[0].effects[0].target_filter_value": 1
+      },
+      "_note": "Super row 14820#1 on 318 + 0x103 + trigger filter 8 = 202 (charging attacker); bind your RGs in its column (filter 917), call them to separate open RCs as REST",
+      "_close": "exact (test engine filter 917)",
+      "text": "{AUTO}{{RC}}:[Put this unit into your soul] At the end of the battle that another of your charging rear-guards attacked, you may pay the cost. If you do, bind all of your rear-guards in the same column as the unit that attacked face up, and call them to separate open {RC} as {REST}.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]他のあなたの突撃状態のリアガードがアタックしたバトルの終了時、コストを払ってよい。払ったら、アタックしたユニットと同じ縦列にいるあなたのリアガードすべてを表でバインドし、それらのカードをユニットのいない別々の{RC}に{REST}でコールする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Workeroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT09_083EN",
+    "base_score": 203
+  }
+}

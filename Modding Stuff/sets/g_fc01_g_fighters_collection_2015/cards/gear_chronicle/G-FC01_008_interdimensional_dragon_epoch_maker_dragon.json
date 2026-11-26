@@ -1,0 +1,88 @@
+{
+  "code": "G-FC01/008",
+  "id": 31478,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Interdimensional Dragon, Epoch-maker Dragon",
+  "name_jp": "時空竜 エポックメイカー・ドラゴン",
+  "reading_jp": "時空竜 エポックメイカー・ドラゴン",
+  "flavor": "",
+  "illustrator": "前河悠一",
+  "art": "../../art/printed/G-FC01_008_en.png",
+  "art_jp": "../../art/printed/G-FC01_008_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 12,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを {VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:5378#1",
+      "_note": "Super mod row G-FC01/008#1 (their card 5378), imported as is. 2026-11-18 g_grants.py: the end-of-turn part is given to the called units (action 88 on 0x6B), not scheduled",
+      "set": {
+        "steps[1].effects[2].action": 88,
+        "steps[1].effects[2].target": "0x6b0000",
+        "steps[1].effects[2].amount": 2,
+        "steps[1].effects[2].duration": 1,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].action": 914,
+        "steps[1].conditions[0].kind": 133
+      },
+      "text": "{AUTO}{{VC}}:When this unit's attack hits a vanguard, you may choose one of your rear-guards, and bind it face up. If you do, search your deck for up to one grade 3 card, call it to {RC}, shuffle your deck, at the end of your turn, put the unit that was called with this effect on the bottom of your deck. If you put a card on the bottom of your deck this way, choose a card that was bound with this effect, and call it to {RC}.",
+      "text_jp": "{AUTO}【{VC}】：このユニットのアタックがヴァンガードにヒットした時、あなたのリアガードを１枚選び、表でバインドしてよい。バインドしたら、あなたの山札からグレード３のカードを１枚まで探し、 {RC}にコールし、その山札をシャッフルし、あなたのターンの終了時、この効果でコールしたユニットを山札の下に置く。置いたら、この効果でバインドしたカードを１枚選び、 {RC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:5378#2",
+      "_note": "Super mod hidden row G-FC01/008#2 (granted). 2026-11-18 g_grants.py: given to each called unit: event 70 on RC, acting on this unit",
+      "set": {
+        "kind": 0,
+        "triggers[0].event": 70,
+        "triggers[0].scope": 2,
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[1].selects[0].zone": "0x90002",
+        "steps[1].selects[0].filter": 905,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[1].selects[0].number": "0x10002",
+        "steps[1].conditions[0].kind": 61
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "gfc01_008",
+    "base_score": 139
+  }
+}

@@ -1,0 +1,36 @@
+; sub_140114d00  0x140114d00-0x140114d6e  (110 bytes)
+  140114d00  push rbx
+  140114d02  sub rsp, 0x20
+  140114d06  mov rbx, rcx
+  140114d09  mov r9b, 1
+  140114d0c  add rcx, 0x68
+  140114d10  xor r8d, r8d
+  140114d13  mov edx, 0x2d
+  140114d18  call 0x140112a30                                     ; sub_140112a30
+  140114d1d  test al, al
+  140114d1f  jne loc_140114d66
+  140114d21  mov rdx, qword ptr [rip + 0xae86c8]                  ; 0x140bfd3f0 g_game
+  140114d28  xor r8d, r8d
+  140114d2b  test rdx, rdx
+  140114d2e  mov ecx, r8d
+  140114d31  lea rax, [rdx + 0x6b0]
+  140114d38  cmovne rcx, rax
+  140114d3c  test rcx, rcx
+  140114d3f  je loc_140114d48
+  140114d41  lea r8, [rcx + 0xd80]
+loc_140114d48:
+  140114d48  mov rcx, r8
+  140114d4b  call 0x1400b1c70                                     ; trigger_effect_source_check
+  140114d50  mov rdx, rax
+  140114d53  mov rcx, rbx
+  140114d56  call 0x140114e30                                     ; sub_140114e30
+  140114d5b  test al, al
+  140114d5d  setne al
+  140114d60  add rsp, 0x20
+  140114d64  pop rbx
+  140114d65  ret
+loc_140114d66:
+  140114d66  xor al, al
+  140114d68  add rsp, 0x20
+  140114d6c  pop rbx
+  140114d6d  ret

@@ -1,0 +1,87 @@
+{
+  "code": "EB12/010",
+  "id": 9710,
+  "base": "BT09/005",
+  "ability_table": "BT09",
+  "name": "Myth Guard, Procyon",
+  "name_jp": "マイスガード プロキオン",
+  "reading_jp": "マイスガード プロキオン",
+  "flavor": "",
+  "illustrator": "ToMo",
+  "art": "../../art/printed/EB12_010_en.png",
+  "art_jp": "../../art/printed/EB12_010_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/004#0",
+      "entries": {
+        "steps[0].costs[0]": "PR/0005#0:steps[0].costs[0]"
+      },
+      "clear": [
+        "steps[0].selects[0]"
+      ],
+      "set": {
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x60002",
+        "steps[0].effects[0].target": "0xe0001",
+        "steps[0].effects[0].target_filters": 1,
+        "steps[0].effects[0].target_filter": 2,
+        "steps[0].effects[0].target_filter_value": 412,
+        "steps[0].effects[0].action": 17
+      },
+      "_note": "BT09/004#0 (VC LB4: attacks a vanguard, [cost] may pay, STAND chosen rear-guards) with [SB6]: all of your rear-guards with Myth Guard (part 412) STAND (action 17 on 0xe0001 with the part filter, EB04/002#0's form)",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{SB:6}] When this unit attacks a vanguard, you may pay the cost. If you do, {STAND} all of your Rear-guards with \"Myth Guard\" in its card name.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{SB:6}]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、あなたのカード名に「マイスガード」を含むリアガードをすべて{STAND}する。",
+      "_hand": true
+    },
+    {
+      "from": "BT07/087#1",
+      "clear": [
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].costs[0].cost": "0x30001",
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 412,
+        "steps[0].selects[0].grade": 0,
+        "steps[0].selects[0].grade_compare": 0,
+        "steps[0].selects[0].number": "0x60001"
+      },
+      "_note": "BT07/087#1 (ACT [CB1 & soul]: a deck card into the soul, shuffle) on VC with [CB3] only: up to six cards with Myth Guard (part 412) into the soul",
+      "_close": "APPROX: 'with different card names' is not enforced",
+      "text": "{ACT}{{VC}}:[{CB:3}] Search your deck for up to 6 cards with different card name with \"Myth Guard\" in its card name, put them into your soul, and shuffle your deck.",
+      "text_jp": "{ACT}【{VC}】：[{CB:3}]あなたの山札からカード名に「マイスガード」を含むカード名の異なるカードを６枚まで探し、ソウルに置き、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "EB12_010EN",
+    "base_score": 139
+  }
+}

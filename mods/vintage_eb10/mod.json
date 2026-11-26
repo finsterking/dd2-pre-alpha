@@ -1,0 +1,55 @@
+{
+  "schema": "dd2-set-mod/v1",
+  "id": "vintage_eb10",
+  "name": "Vintage EB10",
+  "version": "0.1.3",
+  "enabled": true,
+  "priority": 19,
+  "overlay_mode": "additive",
+  "target_exe_sha256": "e5a4d4bbecd8d403235b90e549beacaa0b1319f716b7398211070985bcf226e1",
+  "content_counts": {
+    "cards": 86,
+    "abilities": 128,
+    "packs": 0
+  },
+  "asset_root": "assets",
+  "requires": [
+    "shared"
+  ],
+  "set_id": "EB10",
+  "card_id_range": [
+    16801,
+    16968
+  ],
+  "fragments": {
+    "cards": "data/cards.json",
+    "abilities": "data/abilities.json"
+  },
+  "precompiled_card_rows": {
+    "file": "compiled/card_rows.bin",
+    "row_size": 172,
+    "sha256": "0f830f6577c9781adf5cd15330280e41ed3009cc3444142884edd8858094c6f7"
+  },
+  "precompiled_ability_rows": {
+    "file": "compiled/ability_rows.bin",
+    "row_size": 7144,
+    "sha256": "69d3568b99e15af1f2be06195a5096c77d95ab0b875fbbb06d90557e07957314"
+  },
+  "name_parts": {
+    "407": {
+      "en": "Duo",
+      "jp": "Duo"
+    },
+    "405": {
+      "en": "Bluish Flame",
+      "jp": "青き炎"
+    },
+    "406": {
+      "en": "Deletor",
+      "jp": "根絶者"
+    }
+  },
+  "notes": [
+    "0.1.3: checklist in Modding Stuff/sets/eb10/_data/coverage.md. Every card has a B and a W print (same name, one copy limit). Name parts 400+ are this project's; declares 405-407 (BT16's / FC02's) too."
+  ]
+}

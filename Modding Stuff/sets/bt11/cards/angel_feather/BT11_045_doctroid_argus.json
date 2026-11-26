@@ -1,0 +1,60 @@
+{
+  "code": "BT11/045",
+  "id": 13245,
+  "base": "BT07/100",
+  "ability_table": "BT09",
+  "name": "Doctroid Argus",
+  "name_jp": "ドクトロイド・アーガス",
+  "reading_jp": "ドクトロイド・アーガス",
+  "flavor": "",
+  "illustrator": "ToMo",
+  "art": "../../art/printed/BT11_045_en.png",
+  "art_jp": "../../art/printed/BT11_045_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 4,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 64,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "CrossSlash"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0005#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 4,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].effects[0].amount": 4000,
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 16,
+        "steps[0].costs[0].filter_value": 4
+      },
+      "_note": "PR/0005#0 with clan 4, cost 0x10001 filtered (16, 4), +4000",
+      "_close": "exe-checked 2026-11-07 (notes/vgsim_exe_verify_20261107.md): cost candidates come from the cost selector for every type, so a cost filter limits a Counter Blast too (cost_req_candidates 0x1402dcd80)",
+      "text": "{AUTO}{{VC}/{RC}}:[{CB:1}-<<Angel Feather>>] When this unit attacks, if you have an <<Angel Feather>> vanguard, you may pay the cost. If you do, this unit gets {POWER}4000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[{CB:1}-《エンジェルフェザー》]このユニットがアタックした時、あなたの《エンジェルフェザー》のヴァンガードがいるなら、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Workeroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT11_045EN",
+    "base_score": 207
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "code": "G-CB01/032",
+  "id": 31712,
+  "base": "EB02/004",
+  "ability_table": "BT09",
+  "name": "Full Throttle Idol, Lurie",
+  "name_jp": "全開アイドル ルリー",
+  "reading_jp": "全開アイドル ルリー",
+  "flavor": "",
+  "illustrator": "とりしも",
+  "art": "../../art/printed/G-CB01_032_en.png",
+  "art_jp": "../../art/printed/G-CB01_032_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:5754#0",
+      "_note": "Super mod row G-CB01/032#0 (their card 5754), imported as is; remapped steps = 1; granted row 3 -> ours 2; granted row 3 -> ours 2",
+      "clear": [
+        "steps[1].effects[0]",
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "steps": 1,
+        "steps[0].effects[0].amount": 2,
+        "steps[0].effects[1].amount": 2
+      },
+      "text": "{AUTO}{{VC}/{RC}}:Harmony (When your other unit is placed in the same column as this unit, both units become in harmony until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：♪♪（他のあなたのユニットが同じ縦列に登場した時、そのターン中、双方を♪♪状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:5754#1",
+      "_note": "Super mod row G-CB01/032#1 (their card 5754), imported as is",
+      "text": "{AUTO}{{RC}}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):When this unit attacks, if this unit is in harmony, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）：このユニットがアタックした時、このユニットが♪♪状態なら、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "super:5754#3",
+      "_note": "Super mod hidden row G-CB01/032#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCB01_032EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "code": "BT12/022",
+  "id": 14222,
+  "base": "BT04/045",
+  "ability_table": "BT09",
+  "name": "Revenger, Dark Bond Trumpeter",
+  "name_jp": "撃退者 ダークボンド・トランペッター",
+  "reading_jp": "撃退者 ダークボンド・トランペッター",
+  "flavor": "",
+  "illustrator": "竜徹",
+  "art": "../../art/printed/BT12_022_en.png",
+  "art_jp": "../../art/printed/BT12_022_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 9,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Sound2"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/002#0",
+      "set": {
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 218,
+        "steps[0].selects[0].grade": 0,
+        "steps[0].selects[0].place": 0,
+        "steps[0].effects[0].action": 29
+      },
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {VC} or {RC}, if you have a <<Shadow Paladin>> vanguard, you may pay the cost. If you do, search your deck for up to one grade 0 or less card with \"Revenger\" in its card name, call it to {RC} as {REST}, and shuffle your deck.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{VC}か{RC}に登場した時、あなたの《シャドウパラディン》のヴァンガードがいるなら、コストを払ってよい。払ったら、あなたの山札からカード名に「撃退者」を含むグレード０以下のカードを１枚まで探し、{RC}に{REST}でコールし、その山札をシャッフルする。",
+      "_note": "BT04/002#0 ([CB2] placed on VC or RC, <<Shadow Paladin>> vanguard, deck search, shuffle) with [CB1], a grade 0 or less card with filter 2 = 218 (Revenger), called to {RC} as {REST} (action 29, select mode 2, no place = any RC, as the real BT05/041#0 deck search 'call it to {RC} as {REST}')"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT12_022EN",
+    "base_score": 203
+  }
+}

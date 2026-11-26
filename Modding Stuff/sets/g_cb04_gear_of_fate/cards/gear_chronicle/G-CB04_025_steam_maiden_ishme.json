@@ -1,0 +1,60 @@
+{
+  "code": "G-CB04/025",
+  "id": 23475,
+  "base": "BT09/101",
+  "ability_table": "BT09",
+  "name": "Steam Maiden, Ishme",
+  "name_jp": "スチームメイデン イシュメ",
+  "reading_jp": "スチームメイデン イシュメ",
+  "flavor": "",
+  "illustrator": "まろ",
+  "art": "../../art/printed/G-CB04_025_en.png",
+  "art_jp": "../../art/printed/G-CB04_025_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 14,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14635#0",
+      "set": {
+        "steps[0].conditions[1].filter_value": 469,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[1].action": 21,
+        "steps[0].effects[1].amount2": 0
+      },
+      "_note": "Super row 14635#0: GB1, Chronoscommand VG, opponent has <= 1 RG -> +5000 + back-row attack (retail 21, any back RC, D-BT04/013#1)",
+      "_close": "exact",
+      "text": "{CONT}{{RC}}{GB:1}:If you have a vanguard with \"Chronoscommand\" in its card name, and the number of your opponent's rear-guards is one or less, this unit gets {POWER}5000, and this unit can attack a vanguard from the back row.",
+      "text_jp": "{CONT}【{RC}】{GB:1}：あなたの「クロノスコマンド」を含むヴァンガードがいて、相手のリアガードが１枚以下なら、このユニットの{POWER}5000し、このユニットは後列からヴァンガードにアタックできる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gearoid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCB04_025EN",
+    "base_score": 139
+  }
+}

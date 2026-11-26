@@ -1,0 +1,184 @@
+{
+  "code": "BT14/003",
+  "id": 17303,
+  "base": "BT09/006",
+  "ability_table": "BT09",
+  "name": "Salvation Lion, Grand Ezel Scissors",
+  "name_jp": "救国の獅子 グランドエイゼル・シザーズ",
+  "reading_jp": "救国の獅子 グランドエイゼル・シザーズ",
+  "flavor": "",
+  "illustrator": "DESIGN: 伊藤彰 ILLUST: 竜徹",
+  "art": "../../art/printed/BT14_003_en.png",
+  "art_jp": "../../art/printed/BT14_003_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/007#0",
+      "steps": {
+        "1": "BT09/007#0:0"
+      },
+      "entries": {
+        "steps[0].costs[1]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "DZ-BT06/FFR18#1:steps[0].effects[0]",
+        "steps[0].selects[0]": "DZ-BT06/FFR18#1:steps[0].selects[0]",
+        "steps[1].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[1].effects[2]": "BT09/022#0:steps[2].effects[0]"
+      },
+      "clear": [
+        "steps[0].effects[1]",
+        "steps[1].costs[0]",
+        "steps[1].costs[1]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "steps": 2,
+        "steps[0].costs[0].cost": "0x20001",
+        "steps[0].costs[1].cost": "0x20002",
+        "steps[0].selects[0].zone": "0x10064",
+        "steps[0].selects[0].number": "0x5",
+        "steps[0].selects[0].chooser": 0,
+        "steps[1].conditions[0].zone": "0x30001",
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].filter": 16,
+        "steps[1].conditions[0].filter_value": 6,
+        "steps[1].conditions[0].count": 5,
+        "steps[1].conditions[0].count_compare": 5,
+        "steps[1].effects[2].amount": 3
+      },
+      "_note": "BT09/007#0 (ACT LB4, +10000 / +1 crit EOT) with [CB2 & SB2]: step 0 unlocks your locked cards (DZ-BT06/FFR18#1's 'any number of locked cards' select on zone 0x10064 = YOUR locked cards, exe 0x1400b7d49; 0x10066 until 0.1.14 was any player's, so the opponent's could be unlocked too), step 1 if you have exactly five Gold Paladin rear-guards: +10000 / +1 crit and hidden row #3 at the end of the turn. The select is mode 5 (all of them, as EB07/005's rest): every locked card of yours is unlocked (until 0.1.16 mode 1 with count 0xFFFF: you chose which)",
+      "text": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:2} & {SB:2}] Unlock all of your locked cards, if the number of <<Gold Paladin>> rear-guards you have is five, until end of turn, this unit gets {POWER}10000/{CRIT}1, and at the end of that turn, {SC:1}, choose a card from your damage zone, and turn it face up.",
+      "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:2}，{SB:2}]あなたの呪縛カードをすべて解呪し、あなたの《ゴールドパラディン》のリアガードが５枚なら、そのターン中、このユニットの{POWER}10000/{CRIT}１し、そのターンの終了時、{SC:1}し、あなたのダメージゾーンから１枚選び、表にする。",
+      "_hand": true
+    },
+    {
+      "from": "BT07/083#0",
+      "steps": {
+        "1": "BT07/083#0:0",
+        "2": "BT07/083#0:0",
+        "3": "BT07/083#0:0"
+      },
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[1].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[2].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[3].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "steps": 4,
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].conditions[0].zone": "0x30001",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 16,
+        "steps[0].conditions[0].filter_value": 6,
+        "steps[0].conditions[0].count": 1,
+        "steps[0].effects[0].action": 1,
+        "steps[0].effects[0].amount": 1000,
+        "steps[0].effects[0].amount2": 0,
+        "steps[1].conditions[0].zone": "0x30001",
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].filter": 16,
+        "steps[1].conditions[0].filter_value": 6,
+        "steps[1].conditions[0].count": 2,
+        "steps[1].effects[0].action": 1,
+        "steps[1].effects[0].amount": 1000,
+        "steps[1].effects[0].amount2": 0,
+        "steps[2].conditions[0].zone": "0x30001",
+        "steps[2].conditions[0].filters": 1,
+        "steps[2].conditions[0].filter": 16,
+        "steps[2].conditions[0].filter_value": 6,
+        "steps[2].conditions[0].count": 3,
+        "steps[2].effects[0].action": 1,
+        "steps[2].effects[0].amount": 1000,
+        "steps[2].effects[0].amount2": 0,
+        "steps[3].conditions[0].zone": "0x30001",
+        "steps[3].conditions[0].filters": 1,
+        "steps[3].conditions[0].filter": 16,
+        "steps[3].conditions[0].filter_value": 6,
+        "steps[3].conditions[0].count": 4,
+        "steps[3].effects[0].action": 1,
+        "steps[3].effects[0].amount": 1000,
+        "steps[3].effects[0].amount2": 0
+      },
+      "_note": "BT07/083#0 (CONT, your turn) with Gold Paladin rear-guards >= N -> +1000 per step: steps 1 .. 4 of five; hidden row #4 holds the fifth (a CONT applies four steps at most)",
+      "text": "{CONT}{{VC}}:During your turn, this unit gets {POWER}1000 for each of your <<Gold Paladin>> rear-guards.",
+      "text_jp": "{CONT}【{VC}】：あなたのターン中、あなたの《ゴールドパラディン》のリアガード１枚につき、このユニットの{POWER}1000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    },
+    {
+      "from": "BT01/028#0",
+      "set": {
+        "kind": 0,
+        "circle_count": 0,
+        "circle": 0,
+        "triggers[0].event": 35
+      },
+      "_note": "hidden row #3: at the end of the turn, SC1 and a damage card face up (BT01/028#0's steps)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT07/083#0",
+      "steps": {},
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "steps": 1,
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].conditions[0].zone": "0x30001",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 16,
+        "steps[0].conditions[0].filter_value": 6,
+        "steps[0].conditions[0].count": 5,
+        "steps[0].effects[0].action": 1,
+        "steps[0].effects[0].amount": 1000,
+        "steps[0].effects[0].amount2": 0
+      },
+      "_note": "hidden row #4: +1000 with five Gold Paladin rear-guards, the step #1 has no room for",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "BT14_003EN",
+    "base_score": 209
+  }
+}

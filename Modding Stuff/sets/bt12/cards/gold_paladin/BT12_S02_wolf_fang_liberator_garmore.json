@@ -1,0 +1,99 @@
+{
+  "code": "BT12/S02",
+  "id": 14402,
+  "base": "BT09/006",
+  "ability_table": "BT09",
+  "name": "Wolf Fang Liberator, Garmore",
+  "name_jp": "狼牙の解放者 ガルモール",
+  "reading_jp": "狼牙の解放者 ガルモール",
+  "flavor": "",
+  "illustrator": "DaisukeIzuka",
+  "art": "../../art/printed/BT12_S02_en.png",
+  "art_jp": "../../art/printed/BT12_S02_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "CrossSlash_Light"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/096#0",
+      "steps": {
+        "1": "BT09/096#0:2",
+        "2": "BT09/096#0:1",
+        "3": "BT09/096#0:2"
+      },
+      "entries": {
+        "steps[0].effects[0]": "BT09/096#0:steps[1].effects[0]",
+        "steps[1].effects[1]": "BT09/096#0:steps[3].effects[0]",
+        "steps[2].conditions[0]": "DZ-BT01/109#0:steps[1].conditions[0]",
+        "steps[2].conditions[1]": "BT06/004#0:steps[1].conditions[0]",
+        "steps[3].conditions[0]": "D-BT10/024#0:steps[2].conditions[0]",
+        "steps[3].effects[1]": "BT09/096#0:steps[3].effects[0]"
+      },
+      "clear": [
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "circle": 1,
+        "steps": 4,
+        "steps[0].costs[0].cost": "0x30001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 193,
+        "steps[2].conditions[0].count_compare": "0x10000",
+        "steps[3].effects_count": 3,
+        "steps[3].effects[2].target": "0x210000",
+        "steps[3].effects[2].action": 530,
+        "steps[3].effects[2].amount": 2
+      },
+      "text": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:3}-card with \"Liberator\" in its card name] Look at the top card of your deck, search for up to one <<Gold Paladin>> from among them, call it to an open {RC}, and put the rest on the bottom of your deck. If you called, and you have an open {RC}, repeat this effect without paying the cost.",
+      "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:3}-カード名に「解放者」を含むカード]あなたの山札の上から１枚見て、《ゴールドパラディン》を１枚まで探し、ユニットのいない{RC}にコールし、残りのカードを山札の下に置く。コールして、ユニットのいないあなたの{RC}があるなら、この効果をコストを払わないで繰り返す。",
+      "_note": "BT09/096#0 (Runebau: look at the top card, select a <<Gold Paladin>> from it (0x1a0000, filter 16 = 6, place 1 open RC, up to one) -> call, the rest to the bottom) on VC with the LB4 header; [CB3-card with \"Liberator\"] = CB3 with filter 2 = 193 on the cost entry (filtered CB: code-verified 2026-10-26, untested in game, as BT10/003). Steps: 0 = cost + look; 1 = call + rest to the bottom (this two-step layout = the real EB03/028#0); 2 = the repeat, only if you called (condition kind 45, real DZ-BT01/109#0 / D-BT05/048#0 right after a call step) AND you have four or less rear-guards = an open RC (kind 7 on 0x30001 count 4 compare 2, real BT06/004#0): look at the top card again; 3 = if a card is being looked at (kind 7 on 0x1a0000, D-BT10/024#0): call + rest to the bottom; step 3 ends with engine v10.6.44 action 530 (amount 2, target this unit so the effect always runs): if the card chosen by step 3's select was called (now on RC) the ability continues at step 2 again (its conditions: you called + an open RC), so the look/call repeats until nothing is called or no RC is open (at most 8 repeats)"
+    },
+    {
+      "from": "BT04/010#0",
+      "entries": {
+        "steps[0].costs[0]": "BT07/007#0:steps[0].costs[0]"
+      },
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "flags": "0x10000",
+        "circle": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 193,
+        "steps[0].costs[0].cost": "0x1000b",
+        "steps[0].effects[0].amount": 4000
+      },
+      "_note": "BT04/010#0 on VC with the cost 'a Liberator RG to the bottom of the deck' (type 0xB, BT07/007#0)",
+      "text": "{AUTO}{{VC}}:[Choose a rear-guard with \"Liberator\" in its card name, and put it on the bottom of your deck] When this unit attacks a vanguard, you may pay the cost. If you do, this unit gets {POWER}4000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：[あなたのカード名に「解放者」を含むリアガードを１枚選び、山札の下に置く]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "BT12/002"
+}

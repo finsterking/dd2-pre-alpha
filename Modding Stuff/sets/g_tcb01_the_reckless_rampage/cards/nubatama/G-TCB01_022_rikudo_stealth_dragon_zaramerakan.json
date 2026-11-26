@@ -1,0 +1,69 @@
+{
+  "code": "G-TCB01/022",
+  "id": 22232,
+  "base": "BT01/035",
+  "ability_table": "BT09",
+  "name": "Rikudo Stealth Dragon, Zaramerakan",
+  "name_jp": "六道忍竜 ザラメラカン",
+  "reading_jp": "六道忍竜 ザラメラカン",
+  "flavor": "",
+  "illustrator": "猫えモン",
+  "art": "../../art/printed/G-TCB01_022_en.png",
+  "art_jp": "../../art/printed/G-TCB01_022_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:26088#1",
+      "_note": "Super mod row G-TCB01/022#1 (their card 26088), imported as is; remapped steps[1].conditions[0].filter = 8, steps[1].conditions[0].filter_value = 65",
+      "set": {
+        "steps[1].conditions[0].filter": 8,
+        "steps[1].conditions[0].filter_value": 65
+      },
+      "text": "{AUTO}{{VC}}:When this unit's attack hits a vanguard, choose a card from your opponent's hand at random, bind it face down, and if you have three or more rear-guards with the afterimage ability, your opponent chooses a card from his or her bind zone, and puts it into his or her drop zone. At the end of that turn, your opponent puts the card bound with this effect into his or her hand.",
+      "text_jp": "{AUTO}【{VC}】：このユニットのアタックがヴァンガードにヒットした時、相手の手札からランダムに１枚選び、裏でバインドし、あなたの残影能力を持つリアガードが３枚以上なら、相手は自分のバインドゾーンから１枚選び、自分のドロップゾーンに置く。そのターンの終了時、相手はこの効果でバインドされたカードを自分の手札に加える。",
+      "_hand": true
+    },
+    {
+      "from": "super:26088#2",
+      "_note": "Super mod hidden row G-TCB01/022#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "gtcb01_022",
+    "base_score": 183
+  }
+}

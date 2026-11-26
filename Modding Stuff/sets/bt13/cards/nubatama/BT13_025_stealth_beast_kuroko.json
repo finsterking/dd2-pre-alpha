@@ -1,0 +1,74 @@
+{
+  "code": "BT13/025",
+  "id": 14855,
+  "base": "BT01/070",
+  "ability_table": "BT09",
+  "name": "Stealth Beast, Kuroko",
+  "name_jp": "忍獣 クロコ",
+  "reading_jp": "忍獣 クロコ",
+  "flavor": "",
+  "illustrator": "齋藤タヶオ",
+  "art": "../../art/printed/BT13_025_en.png",
+  "art_jp": "../../art/printed/BT13_025_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 65,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "EB02/013#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+        "steps[0].effects[0]": "DZ-BT03/003#1:steps[0].effects[0]"
+      },
+      "set": {
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].conditions[0].filter_value": 9,
+        "steps[0].costs[0].cost": "0x10002",
+        "steps[0].selects[0].zone": "0x9000e",
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].selects[0].number": "0x20001",
+        "steps[0].selects[0].chooser": 256
+      },
+      "_note": "EB02/013#0 (event 30, hits a vanguard in the battle this boosted) any unit, [SB1], Nubatama vanguard, up to two cards of the opponent's bind zone to drop",
+      "text": "{AUTO}{{RC}}:[{SB:1}] When an attack hits a vanguard during the battle this unit boosted ({i:38}), if you have a <<Nubatama>> vanguard, you may pay the cost. If you do, choose up to two cards from your opponent's bind zone, and put them into his or her drop zone.",
+      "text_jp": "{AUTO}【{RC}】：[{SB:1}]このユニットが{i:38}（ブースト）したバトル中、アタックがヴァンガードにヒットした時、あなたの《ぬばたま》のヴァンガードがいるなら、コストを払ってよい。払ったら、相手のバインドゾーンから２枚まで選び、ドロップゾーンに置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT13_025EN",
+    "base_score": 203
+  }
+}

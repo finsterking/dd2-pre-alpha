@@ -1,0 +1,68 @@
+{
+  "code": "BT11/102",
+  "id": 13302,
+  "base": "BT09/061",
+  "ability_table": "BT09",
+  "name": "Mass Production Sailor",
+  "name_jp": "マスプロ・セイラー",
+  "reading_jp": "マスプロ・セイラー",
+  "flavor": "",
+  "illustrator": "山﨑奈苗",
+  "art": "../../art/printed/BT11_102_en.png",
+  "art_jp": "../../art/printed/BT11_102_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 1,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6,
+    "deck_limit": 16,
+    "attack": "Gun"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-BT03/094#1",
+      "_note": "D-BT03/094#1 (the 16-copies text row, kind 1, no effect); the limit itself is the card stat deck_limit 16 (master +0x64)",
+      "text": "{CONT}:You may have up to sixteen cards named \"Mass Production Sailor\" in your deck.",
+      "text_jp": "{CONT}：「マスプロ・セイラー」はデッキに16枚まで入れることができる。",
+      "_hand": true
+    },
+    {
+      "from": "BT04/080#0",
+      "entries": {
+        "steps[0].effects[1]": "BT04/080#0:steps[0].effects[0]"
+      },
+      "set": {
+        "steps[0].effects[1].action": 1,
+        "steps[0].effects[1].amount": 1000,
+        "steps[0].effects[1].amount2": 0
+      },
+      "_note": "BT04/080#0 (CONT RC your turn: +1000 per OTHER unit with this name, action 315) + a flat +1000 (action 1, same duration) for itself",
+      "_close": "exe-checked 2026-11-07: duration 0x80000 = your turn, not in the end phase (duration_active 0x1403186c0 case 8); action 315 counts the OTHER copies, the flat +1000 is this one",
+      "text": "{CONT}{{RC}}:During your turn, this unit gets {POWER}1000 for each unit named \"Mass Production Sailor\" on your {VC} or {RC}.",
+      "text_jp": "{CONT}【{RC}】：あなたのターン中、あなたの、{VC}か{RC}の、他の「マスプロ・セイラー」１枚につき、このユニットの{POWER}1000",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Aquaroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "BT11_102EN",
+    "base_score": 229
+  }
+}

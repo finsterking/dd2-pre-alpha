@@ -1,0 +1,72 @@
+{
+  "code": "BT11/014",
+  "id": 13214,
+  "base": "BT08/016",
+  "ability_table": "BT09",
+  "name": "Ravenous Dragon, Battlerex",
+  "name_jp": "餓竜 バトルレックス",
+  "reading_jp": "餓竜 バトルレックス",
+  "flavor": "",
+  "illustrator": "ショースケ",
+  "art": "../../art/printed/BT11_014_en.png",
+  "art_jp": "../../art/printed/BT11_014_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 10,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 41,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "FlameRadiation"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0003#0",
+      "entries": {
+        "steps[0].selects[0]": "BT01/033#1:steps[0].selects[0]",
+        "steps[0].effects[1]": "BT01/033#1:steps[0].effects[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "triggers[0].filter_value": 10,
+        "steps[0].effects[0].amount": 10000
+      },
+      "_note": "PR/0003#0 (drive check reveals a G3 <<Kagero>> -> +5000) with clan 10, LB4, +10000, and BT01/033#1's 'choose one of your rear-guards (0x30001), and retire it'",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):When this unit's drive check reveals a grade 3 <<Tachikaze>>, choose one of your rear-guards, and retire it, and this unit gets {POWER}10000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：このユニットのドライブチェックでグレード３の《たちかぜ》がでた時、あなたのリアガードを１枚選び、退却させ、そのバトル中、このユニットの{POWER}10000。",
+      "_hand": true
+    },
+    {
+      "from": "BT02/009#1",
+      "set": {
+        "triggers[0].filter_value": 10
+      },
+      "text": "{AUTO}{{VC}}:When this unit is boosted ({i:38}) by a <<Tachikaze>>, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットが《たちかぜ》に{i:38}（ブースト）された時、そのバトル中、このユニットの{POWER}3000。",
+      "_todo": true,
+      "_auto": "same shape as BT02/009#1: <<Spike Brothers>>-><<Tachikaze>> at triggers[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dinodragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "BT11_014EN",
+    "base_score": 208
+  }
+}

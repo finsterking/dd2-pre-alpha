@@ -1,0 +1,72 @@
+{
+  "code": "EB10/009B",
+  "id": 16809,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Duo Sweet Rhythm, Vilaine",
+  "name_jp": "Duo 甘美なる鼓動 ヴィレーヌ",
+  "reading_jp": "Duo 甘美なる鼓動 ヴィレーヌ",
+  "flavor": "",
+  "illustrator": "なつめえり",
+  "art": "../../art/printed/EB10_009B_en.png",
+  "art_jp": "../../art/printed/EB10_009B_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/001#0",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):When this unit attacks a vanguard, this unit gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}5000。",
+      "_todo": true,
+      "_preview": "same text as BT06/001#0"
+    },
+    {
+      "from": "EB02/003#1",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "BT09/012#1:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT02/020#0:steps[0].effects[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x20001",
+        "steps[0].effects[0].target": 1,
+        "steps[0].effects[0].action": 5,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].selects[0].zone": "0x30001",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256
+      },
+      "_note": "EB02/003#1 (placed on VC: Bermuda Triangle rear-guards back to hand) with [CB2] (may pay): draw, up to one Bermuda Triangle rear-guard back to your hand",
+      "text": "{AUTO}:[{CB:2}] When this unit is placed on {VC}, you may pay the cost. If you do, draw a card, choose up to one of your <<Bermuda Triangle>> rear-guards, and return it to your hand.",
+      "text_jp": "{AUTO}：[{CB:2}]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、１枚引き、あなたの《バミューダ△》のリアガードを１枚まで選び、手札に戻す。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "EB10_009EN-B",
+    "base_score": 203
+  }
+}

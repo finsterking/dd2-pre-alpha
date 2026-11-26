@@ -1,0 +1,59 @@
+{
+  "code": "G-CHB01/055",
+  "id": 24155,
+  "base": "BT07/015",
+  "ability_table": "BT09",
+  "name": "Steam Fighter, Nagish",
+  "name_jp": "スチームファイター ナギッシュ",
+  "reading_jp": "スチームファイター ナギッシュ",
+  "flavor": "",
+  "illustrator": "山﨑奈苗",
+  "art": "../../art/printed/G-CHB01_055_en.png",
+  "art_jp": "../../art/printed/G-CHB01_055_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 14,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/018#1",
+      "entries": {
+        "steps[0].conditions[0]": "BT06/079#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 2,
+        "circle": "0x20001",
+        "steps[0].effects[0].amount": 2000
+      },
+      "_note": "BT04/018#1 (attacks a vanguard, +N EOB) on VC / RC with condition 43 (more rear-guards than the opponent): +2000",
+      "_close": "INEXACT: +2000 once when you have more rear-guards, not +2000 for each one more (needs a 'difference' count)",
+      "text": "{AUTO}{{VC}/{RC}}:When this unit attacks a vanguard, for each rear-guard you have more than your opponent, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：このユニットがヴァンガードにアタックした時、あなたの、相手のリアガードより多いリアガード１枚につき、そのバトル中、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gearoid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCHB01_055EN",
+    "base_score": 137
+  }
+}

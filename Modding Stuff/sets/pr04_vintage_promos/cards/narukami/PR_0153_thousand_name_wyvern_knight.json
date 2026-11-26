@@ -1,0 +1,54 @@
+{
+  "code": "PR/0153",
+  "id": 27123,
+  "base": "BT09/039",
+  "ability_table": "BT09",
+  "name": "Thousand Name Wyvern Knight",
+  "name_jp": "千の名を持つ飛竜騎士",
+  "reading_jp": "千の名を持つ飛竜騎士",
+  "flavor": "",
+  "art": "../../art/printed/PR_0153_en.png",
+  "art_jp": "../../art/printed/PR_0153_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:2679#0",
+      "set": {
+        "steps[0].effects[0].action": 915,
+        "steps[0].effects[0].amount": 0
+      },
+      "_note": "Super 2679#0 (choose your Narukami Noble VG) + gc1.c 915 on this unit (0x210000) until end of turn",
+      "_close": "exact (gc1.c 915: also regarded as the chosen vanguard's card, as G-BT04/042)",
+      "text": "{ACT}{{RC}}:[{SB:1}] Choose your 《Narukami》 \"Noble\" vanguard, and this unit will be regarded as a unit with the same card name until end of turn.",
+      "text_jp": "{ACT}【{RC}】：[{SB:1}]あなたの《なるかみ》の〈ノーブル〉のヴァンガードを１枚選び、そのターン中、このユニットを同名のカードとしても扱う。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0153",
+    "base_score": 209
+  }
+}

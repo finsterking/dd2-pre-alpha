@@ -1,0 +1,58 @@
+{
+  "code": "MB/078",
+  "id": 27340,
+  "base": "BT09/031",
+  "ability_table": "BT09",
+  "name": "Rewind Dragon",
+  "name_jp": "リワインド・ドラゴン",
+  "reading_jp": "リワインド・ドラゴン",
+  "flavor": "",
+  "illustrator": "touge369",
+  "art": "../../art/printed/MB_078_en.png",
+  "art_jp": "../../art/printed/MB_078_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 25,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17280#0",
+      "set": {
+        "steps[1].conditions[0].kind": 7,
+        "steps[1].conditions[0].zone": "0x1b0000",
+        "steps[1].conditions[0].subject_value": 0,
+        "steps[1].conditions[0].count": 2,
+        "steps[1].conditions[0].count_compare": 1
+      },
+      "_note": "Super 17280#0 (ACT RC, retire this unit: any number of locked cards to the drop) with their 808 -> kind 7 on the chosen cards >= 2: draw 2",
+      "_close": "ok (inferred: kind 7 on 0x1b0000 = number chosen, G-set 'if you do' form)",
+      "text": "{ACT}{{RC}}:[Retire this unit] Choose any number of locked cards, put them into the drop zone, and if you put two or more cards, draw two cards.",
+      "text_jp": "{ACT}【{RC}】：[このユニットを退却させる]呪縛カードを好きな枚数選び、ドロップゾーンに置き、２枚以上置いたら、あなたは２枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "mb_078",
+    "base_score": 139
+  }
+}

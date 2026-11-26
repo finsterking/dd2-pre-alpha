@@ -1,0 +1,43 @@
+# G-BT05 from the Super mod's rows
+
+imported: 112, hidden imported: 32, flagged: 23, hidden flagged: 6, kind count differs: 4, auto: text row: 3, auto: stride grade +2: 1, not in pool: 1
+
+- G-BT05/004 #1 One Who Views the Planet, Globe Magus: 7536#1: event 499 with filter 9 0x780002fa: no mapping (EV499; sub-event 14); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT05/005 hidden row 3 (ours would be 3): action 912 in a CONT: per-zone CONT power not built (before G-BT08)
+- G-BT05/007 #1 Death Star-vader, Chaos Universe: 7539#1: numbers our cards never use: action 911
+- G-BT05/010 #0 Clockfencer Dragon: 7542#0: numbers our cards never use: action 904
+- G-BT05/012 Divine Sword, Kusanagi: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-BT05/012: old-text trigger, their first AUTO 7544#0 imported
+- G-BT05/015 Lightning of Triumphant Return, Reseph: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-BT05/015: old-text trigger, their first AUTO 7547#0 imported
+- G-BT05/016 hidden row 1 (ours would be 1): action 905 amount 1048577 / 1: no mapping
+- G-BT05/018 Blink Messiah: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-BT05/018: old-text trigger, their first AUTO 7550#0 imported
+- G-BT05/021 Darkside Sword Master: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-BT05/021: old-text trigger, their first AUTO 7553#0 imported
+- G-BT05/029 hidden row 1 (ours would be 1): numbers our cards never use: action 924
+- G-BT05/037 #0 Flying Peryton: 7569#0: select place 43: no exe meaning (their own)
+- G-BT05/040 #1 Fiery March Colossus: 7572#1: numbers our cards never use: action 914
+- G-BT05/041 hidden row 2 (ours would be 2): numbers our cards never use: action 904
+- G-BT05/042 #0 Twice-talented Gear Hound: 7574#0: numbers our cards never use: action 904
+- G-BT05/043 #0 Cornerstone Gear Turtle: 7575#0: numbers our cards never use: action 904
+- G-BT05/044 #0 Earth Elemental, Dogetts: 7576#0: numbers our cards never use: action 923
+- G-BT05/046 #0 Ring Magus: 7578#0: numbers our cards never use: action 901, cond 801
+- G-BT05/048 #0 Rhombus Magus: 7580#0: numbers our cards never use: action 901, cond 801
+- G-BT05/050 #0 Octagon Magus: 7582#0: numbers our cards never use: action 901, cond 801
+- G-BT05/051 #0 Cone Magus: 7583#0: numbers our cards never use: action 901, cond 801
+- G-BT05/053 #1 Semilunar Magus: 7585#1: numbers our cards never use: action 901, cond 801
+- G-BT05/084 #0: LB4 enabler, add id 22084 to bt17.c + vgsim
+- G-BT05/085 #0 Silver Thorn Magician, Colette: 8134#0: cond 808 subject_value 7 count 1 cmp 1: no mapping
+- G-BT05/086 #0 Nightmare Doll, Leslie: 8135#0: filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT05/088 #1 Dreaming Bicorn: 8137#1: event 499 with filter 9 0x780002fa: no mapping (EV499; sub-event 5); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT05/090 #0 Prankster Girl of Mirrorland: 8139#0: event 499 with filter 9 0x780002fa: no mapping (EV499; sub-event 4); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT05/093 #0 Heavy Ironhammer Colossus: 8142#0: numbers our cards never use: action 904
+- G-BT05/095 #0 Lost City Dragon: 8144#0: numbers our cards never use: action 904
+- G-BT05/101 #1 Tick Tock Worker: 8150#1: numbers our cards never use: action 904
+- G-BT05/S02 #1 One Who Views the Planet, Globe Magus: 8155#1: event 499 with filter 9 0x780002fa: no mapping (EV499; sub-event 14); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT05/S03 hidden row 3 (ours would be 3): action 912 in a CONT: per-zone CONT power not built (before G-BT08)
+- G-BT05/S05 #1 Death Star-vader, Chaos Universe: 8158#1: numbers our cards never use: action 911
+- G-BT05/S08 #0 Clockfencer Dragon: 8161#0: numbers our cards never use: action 904
+- G-BT05/S11 hidden row 1 (ours would be 1): action 905 amount 1048577 / 1: no mapping
+- G-BT05/SR01: not in the Super pool

@@ -1,0 +1,67 @@
+{
+  "code": "G-TCB01/035",
+  "id": 22245,
+  "base": "BT08/034",
+  "ability_table": "BT09",
+  "name": "Baby Camara",
+  "name_jp": "ベビーカマラ",
+  "reading_jp": "ベビーカマラ",
+  "flavor": "",
+  "illustrator": "獣道",
+  "art": "../../art/printed/G-TCB01_035_en.png",
+  "art_jp": "../../art/printed/G-TCB01_035_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 10,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 41,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26099#0",
+      "_note": "Super mod row G-TCB01/035#0 (their card 26099), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:26099#1",
+      "_note": "Super mod row G-TCB01/035#1 (their card 26099), imported as is; remapped steps[0].effects[1].amount = 3000, steps[0].effects[2].amount = 0, steps[0].effects[1].target = 0x1f0000, steps[0].effects[1].duration = 1, steps[0].effects[2].duration = 0, steps[0].effects[1].action = 1, steps[0].effects[2].action = 12, steps[0].effects[2].target = 1",
+      "set": {
+        "steps[0].effects[1].amount": 3000,
+        "steps[0].effects[2].amount": 0,
+        "steps[0].effects[1].target": "0x1f0000",
+        "steps[0].effects[1].duration": 1,
+        "steps[0].effects[2].duration": 0,
+        "steps[0].effects[1].action": 1,
+        "steps[0].effects[2].action": 12,
+        "steps[0].effects[2].target": 1
+      },
+      "text": "{AUTO}{GB:1}:{CB:1} When this unit is put into the drop zone from {RC} during your turn, you may pay the cost. If you do, search your deck for up to one grade 1 card, call it to {RC}, shuffle your deck, and that unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}{GB:1}：[{CB:1}]あなたのターン中、このユニットが{RC}からドロップゾーンに置かれた時、コストを払ってよい。払ったら、山札からグレード１のカードを１枚まで探し、{RC}にコールし、その山札をシャッフルし、そのターン中、そのユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dinodragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "gtcb01_035",
+    "base_score": 188
+  }
+}

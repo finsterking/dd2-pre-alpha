@@ -1,0 +1,62 @@
+{
+  "code": "BT16/049",
+  "id": 17849,
+  "base": "BT04/076",
+  "ability_table": "BT09",
+  "name": "Looting Deletor, Gunec",
+  "name_jp": "略奪する根絶者 ガノヱク",
+  "reading_jp": "略奪する根絶者 ガノヱク",
+  "flavor": "",
+  "illustrator": "瞑丸イヌチヨ",
+  "art": "../../art/printed/BT16_049_en.png",
+  "art_jp": "../../art/printed/BT16_049_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 1,
+    "power": 5000,
+    "shield": 5000,
+    "race": 6,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "entries": {
+        "steps[0].costs[0]": "PR/0005#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "BT09/012#1:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].selects[0]"
+      ],
+      "set": {
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x20002",
+        "steps[0].effects[0].amount": 1
+      },
+      "_note": "BT04/013#0 (placed on RC, [cost], may pay) with [SB2]: draw",
+      "text": "{AUTO}:[{SB:2}] When this unit is placed on {RC}, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}：[{SB:2}]このユニットが{RC}に登場した時、コストを払ってよい。払ったら、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Alien"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT16_049EN",
+    "base_score": 133
+  }
+}

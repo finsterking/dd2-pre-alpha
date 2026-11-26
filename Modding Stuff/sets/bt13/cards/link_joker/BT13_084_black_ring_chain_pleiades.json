@@ -1,0 +1,60 @@
+{
+  "code": "BT13/084",
+  "id": 14914,
+  "base": "BT09/074",
+  "ability_table": "BT09",
+  "name": "Black Ring Chain, Pleiades",
+  "name_jp": "連なる黒輪 プレアデス",
+  "reading_jp": "連なる黒輪 プレアデス",
+  "flavor": "",
+  "illustrator": "伊藤未生",
+  "art": "../../art/printed/BT13_084_en.png",
+  "art_jp": "../../art/printed/BT13_084_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 28,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT06/072#1",
+      "set": {
+        "steps[1].selects[0].filter2_value": 15
+      },
+      "text": "{ACT}{{RC}}:[{CB:1} & Put this unit into your soul] Look at up to five cards from the top of your deck, search for up to one grade 3 or greater <<Link Joker>> from among them, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{ACT}【{RC}】：[{CB:1}，このユニットをソウルに置く]あなたの山札の上から５枚まで見て、グレード３以上の《リンクジョーカー》を１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルする。",
+      "_todo": true,
+      "_auto": "same shape as BT06/072#1: 《Granblue》-><<Link Joker>> at steps[1].selects[0].filter2_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyberoid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT13_084EN",
+    "base_score": 139
+  }
+}

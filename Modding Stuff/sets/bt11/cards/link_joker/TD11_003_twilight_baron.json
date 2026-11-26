@@ -1,0 +1,61 @@
+{
+  "code": "TD11/003",
+  "id": 13603,
+  "base": "BT09/031",
+  "ability_table": "BT09",
+  "name": "Twilight Baron",
+  "name_jp": "トワイライトバロン",
+  "reading_jp": "トワイライトバロン",
+  "flavor": "",
+  "illustrator": "ToMo",
+  "art": "../../art/printed/TD11_003_en.png",
+  "art_jp": "../../art/printed/TD11_003_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 24,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "BlackThunder"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/001#0",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):When this unit attacks a vanguard, this unit gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}5000。",
+      "_todo": true,
+      "_preview": "same text as BT06/001#0"
+    },
+    {
+      "from": "BT04/010#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 15
+      },
+      "text": "{AUTO}{{RC}}:When this unit attacks a vanguard, if you have a <<Link Joker>> vanguard, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがヴァンガードにアタックした時、あなたの《リンクジョーカー》のヴァンガードがいるなら、そのバトル中、このユニットの{POWER}2000。",
+      "_todo": true,
+      "_auto": "same shape as BT04/010#0: <<Shadow Paladin>>-><<Link Joker>> at steps[0].conditions[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Golem"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "TD11_003EN",
+    "base_score": 139
+  }
+}

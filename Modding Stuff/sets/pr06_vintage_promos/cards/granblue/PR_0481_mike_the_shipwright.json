@@ -1,0 +1,60 @@
+{
+  "code": "PR/0481",
+  "id": 27398,
+  "base": "BT02/025",
+  "ability_table": "BT09",
+  "name": "Mike the Shipwright",
+  "name_jp": "船大工のまいく",
+  "reading_jp": "船大工のまいく",
+  "flavor": "",
+  "illustrator": "デザイン：目瀬友紀子 イラスト：Quily",
+  "art": "../../art/printed/PR_0481_en.png",
+  "art_jp": "../../art/printed/PR_0481_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 20,
+    "grade": 1,
+    "power": 5000,
+    "shield": 5000,
+    "race": 36,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15333#0",
+      "_note": "Super mod row PR/0481#0 (their card 15333), imported as is",
+      "text": "{CONT}:You may have up to sixteen \"Mike the Shipwright\" in your deck.",
+      "text_jp": "{CONT}：「船大工のまいく」はデッキに16枚まで入れることができる。",
+      "_hand": true
+    },
+    {
+      "from": "super:15333#1",
+      "_note": "Super mod row PR/0481#1 (their card 15333), imported as is; remapped steps[0].costs[0].filter_value = 27398",
+      "set": {
+        "steps[0].costs[0].filter_value": 27398
+      },
+      "text": "{ACT}{{VC}/{RC}}:[Choose one of your other \"Mike the Shipwright\" on {RC}, and put it into your soul] Increase this unit's {i:11} by this unit's {i:11} until end of turn.",
+      "text_jp": "{ACT}【{VC}/{RC}】：[他のあなたの{RC}の「船大工のまいく」を１枚選び、ソウルに置く]そのターン中、このユニットのパワーを増やす。増やすパワーは、このユニットのパワーである。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Skeleton"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0481",
+    "base_score": 203
+  }
+}

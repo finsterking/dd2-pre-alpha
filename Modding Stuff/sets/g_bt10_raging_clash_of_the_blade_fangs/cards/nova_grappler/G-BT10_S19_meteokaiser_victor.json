@@ -1,0 +1,65 @@
+{
+  "code": "G-BT10/S19",
+  "id": 25249,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Meteokaiser, Victor",
+  "name_jp": "メテオカイザー ビクトール",
+  "reading_jp": "メテオカイザー ビクトール",
+  "flavor": "",
+  "illustrator": "たにめそ",
+  "art": "../../art/printed/G-BT10_S19_en.png",
+  "art_jp": "../../art/printed/G-BT10_S19_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:26155#1",
+      "_note": "Super mod row G-BT06/006#1 (their card 26155), imported as is; remapped steps[0].costs[0].filter_value = 22326",
+      "set": {
+        "steps[0].costs[0].filter_value": 22326
+      },
+      "text": "{ACT}{{VC}}{1/TURN}:[Choose a face down card named \"Meteokaiser, Victor\" from your G zone, and turn it face up] Until end of turn, this unit gets \"{AUTO}{{VC}}:When this unit's attack hits a vanguard, choose up to one of your rear-guards, {STAND} it, and it gets {POWER}5000 until end of turn.\" and \"{AUTO}{{VC}}{GB:3}:When this unit attacks a vanguard, choose up to one of your rear-guards, {STAND} it, and it gets {POWER}5000 until end of turn.\".",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[Ｇゾーンから裏の「メテオカイザー ビクトール」を１枚選び、表にする]そのターン中、このユニットは『{AUTO}【{VC}】：このユニットのアタックがヴァンガードにヒットした時、あなたのリアガードを１枚まで選び、{STAND}し、そのターン中、{POWER}5000。』『{AUTO}【{VC}】{GB:3}：このユニットがヴァンガードにアタックした時、あなたのリアガードを１枚まで選び、{STAND}し、そのターン中、{POWER}5000。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:26155#2",
+      "_note": "Super mod hidden row G-BT06/006#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:26155#3",
+      "_note": "Super mod hidden row G-BT06/006#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT06/006"
+}

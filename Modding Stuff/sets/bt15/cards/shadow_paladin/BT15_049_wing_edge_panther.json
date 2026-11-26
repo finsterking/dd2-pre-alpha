@@ -1,0 +1,60 @@
+{
+  "code": "BT15/049",
+  "id": 17649,
+  "base": "PR/0088",
+  "ability_table": "BT09",
+  "name": "Wing Edge Panther",
+  "name_jp": "ウイングエッジ・パンサー",
+  "reading_jp": "ウイングエッジ・パンサー",
+  "flavor": "Those wings do more than just tear up the atmosphere.",
+  "illustrator": "サウトカシト",
+  "art": "../../art/printed/BT15_049_en.png",
+  "art_jp": "../../art/printed/BT15_049_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT02/059#0",
+      "set": {
+        "steps[0].selects[0].filter_value": 5
+      },
+      "text": "{ACT}{{RC}}:[Put this unit into your soul] Choose up to one of your <<Shadow Paladin>>, and that unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】：[このユニットをソウルに置く]あなたの《シャドウパラディン》を１枚まで選び、そのターン中、{POWER}3000。",
+      "_todo": true,
+      "_auto": "same shape as BT02/059#0: <<Royal Paladin>>-><<Shadow Paladin>> at steps[0].selects[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT15_049EN",
+    "base_score": 200
+  }
+}

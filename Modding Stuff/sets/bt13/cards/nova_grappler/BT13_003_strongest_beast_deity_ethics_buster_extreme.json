@@ -1,0 +1,87 @@
+{
+  "code": "BT13/003",
+  "id": 14833,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Strongest Beast Deity, Ethics Buster Extreme",
+  "name_jp": "最強獣神 エシックス・バスター・エクストリーム",
+  "reading_jp": "最強獣神 エシックス・バスター・エクストリーム",
+  "flavor": "",
+  "illustrator": "汐山このむ",
+  "art": "../../art/printed/BT13_003_en.png",
+  "art_jp": "../../art/printed/BT13_003_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT01/008#1",
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "triggers[0].event": "0x1010d",
+        "triggers[0].grade": 1,
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 162,
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 16,
+        "steps[0].selects[0].filter_value": 13
+      },
+      "_note": "BT01/008#1 on a drive check of a G1+ with Beast Deity, LB4, a Nova Grappler RG stands",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):When this unit's drive check reveals a grade 1 or greater card with \"Beast Deity\" in its card name, choose one of your <<Nova Grappler>> rear-guards, and {STAND} it.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：このユニットのドライブチェックでカード名に「獣神」を含むグレード１以上のカードがでた時、あなたの《ノヴァグラップラー》のリアガードを１枚選び、{STAND}する。",
+      "_hand": true
+    },
+    {
+      "from": "EB03/029#0",
+      "set": {
+        "steps[0].conditions[0].filters": 3,
+        "steps[0].conditions[0].filter": "0x10002",
+        "steps[0].conditions[0].filter_value": 271,
+        "steps[0].conditions[0].filter2": "0x1000f",
+        "steps[0].conditions[0].filter2_value": 272,
+        "steps[0].conditions[0].filter3": 15,
+        "steps[0].conditions[0].filter3_value": 273,
+        "steps[0].effects[0].amount": 2000
+      },
+      "_note": "EB03/029#0 (a card in soul -> +N): name part Ethics Buster, without Extreme or Я. The card is BT10/008 and S08, in mod vintage_bt10: a name part, because that mod may be off",
+      "_close": "exe-checked 2026-11-07 (notes/vgsim/vgsim_exe_verify_20261107.md): a selector holds three (filter, value) pairs, each added by query_filter_pair 0x1400b9060 (build_card_query 0x1400b9740), joined by their high half",
+      "text": "{CONT}{{VC}}:If you have a card named \"Beast Deity, Ethics Buster\" in your soul, this unit gets {POWER}2000.",
+      "text_jp": "{CONT}【{VC}】：あなたのソウルに「獣神 エシックス・バスター」があるなら、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "BT13_003EN",
+    "base_score": 209
+  }
+}

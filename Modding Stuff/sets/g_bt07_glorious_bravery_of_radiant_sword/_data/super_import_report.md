@@ -1,0 +1,57 @@
+# G-BT07 from the Super mod's rows
+
+imported: 175, hidden imported: 37, flagged: 30, kind count differs: 8, hidden flagged: 6, auto: stride grade +2: 5, not in pool: 1, auto: text row: 1
+
+- G-BT07/003 hidden row 2 (ours would be 2): numbers our cards never use: cond 402
+- G-BT07/004 #1 Knight of Spring's Light, Perimore: 31150#1: select place 43: no exe meaning (their own)
+- G-BT07/005 #2 Supreme Heavenly Emperor Dragon, Dragonic Blademaster "Taiten": 31151#2: action 905 amount 1 / None: no mapping
+- G-BT07/008 #1 Wings of Recurrence, Blade Wing Reijy: 31154#1: numbers our cards never use: event 327838
+- G-BT07/009 #1 Interdimensional Dragon, Bind Time Dragon: 31155#1: action 905 amount 3 / None: no mapping
+- G-BT07/010 #0 Chronofang Tiger: 31156#0: numbers our cards never use: action 907
+- G-BT07/010 #1 Chronofang Tiger: 31156#1: numbers our cards never use: action 904
+- G-BT07/013 Black Spark, Munkar: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-BT07/013: old-text trigger, their first AUTO 31159#0 imported
+- G-BT07/015 Scarface Lion: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-BT07/015: old-text trigger, their first AUTO 31161#0 imported
+- G-BT07/021 One-eyed Succubus: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-BT07/021: old-text trigger, their first AUTO 31167#0 imported
+- G-BT07/025 hidden row 1 (ours would be 1): filter 9 0x2000002 in steps[0].conditions[1]: by hand
+- G-BT07/026 #0 Nurse of Smash Heart: 31172#0: event 499 with filter 9 0x780002fa: no mapping (EV499; sub-event 41); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT07/032 #1 Dragon Fang Chain-shots, Sutherland: 31177#1: event 499 with filter 9 0x780002fa: no mapping (EV499; sub-event 11); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT07/039 #0 Nine-break Hustler: 31183#0: numbers our cards never use: action 909
+- G-BT07/040 #0 Doppel Vampir: 31184#0: numbers our cards never use: action 914
+- G-BT07/041: not in the Super pool
+- G-BT07/043 #1 Interdimensional Beast, Float-gear Hippogriff: 31186#1: numbers our cards never use: action 904
+- G-BT07/048 #0 Laser Clutcher, Ke'el: 31191#0: event 499 with filter 9 0x780002fa: no mapping (EV499; sub-event 42); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002); filter 9 value 0x2000800 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT07/050 #0 Celestial, Emergency Pegasus: 31193#0: action 905 amount 1 / -2: no mapping
+- G-BT07/051 #0 Drill Motor Nurse: 31194#0: event 499 with filter 9 0x780002fa: no mapping (EV499; sub-event 42); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002); filter 9 value 0x2000800 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT07/052 #1 Black Report, Ridwan: 31195#1: event 499 with filter 9 0x780002fa: no mapping (EV499; sub-event 41); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002); filter 9 value 0x2000800 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT07/054 #0 Knight of Compassionate Light, Bradott: 31197#0: numbers our cards never use: action 983
+- G-BT07/068 #1 Dragon Knight, Nadel: 31211#1: event 499 with filter 9 0x780002fa: no mapping (EV499; sub-event 44); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT07/068 hidden row 3 (ours would be 3): event 499 with filter 9 0x780002f9: no mapping (EV499; sub-event 0); filter 9 value 0x780002f9 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT07/069 #0 Seal Dragon, Doskin: 31212#0: numbers our cards never use: event 328162
+- G-BT07/072 #1 Inspire Yell Dragon: 31215#1: event 499 with filter 9 0x780002f9: no mapping (EV499; sub-event 0); filter 9 value 0x780002f9 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT07/075 hidden row 2 (ours would be 2): numbers our cards never use: action 914
+- G-BT07/087 #0 Tragic Claw: 31230#0: event 499 with filter 9 0x780002fa: no mapping (EV499; sub-event 11); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT07/087 #1 Tragic Claw: 31230#1: event 499 with filter 9 0x780002fa: no mapping (EV499; sub-event 11); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT07/091 hidden row 1 (ours would be 1): filter 9 value 0x29800000 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT07/096 #1 Steam Knight, Mudar: 31239#1: numbers our cards never use: action 904
+- G-BT07/101 #0 Steam Fighter, Nanneya: 31244#0: event 499 with filter 9 0x780002fa: no mapping (EV499; sub-event 45); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT07/104 #0 Snow Elemental, Hyakko: 31246#0: numbers our cards never use: action 925
+- G-BT07/S01 hidden row 2 (ours would be 2): numbers our cards never use: cond 402
+- G-BT07/S02 #1 Knight of Spring's Light, Perimore: 31248#1: select place 43: no exe meaning (their own)
+- G-BT07/S03 #2 Supreme Heavenly Emperor Dragon, Dragonic Blademaster "Taiten": 31249#2: action 905 amount 1 / None: no mapping
+- G-BT07/S06 #1 Wings of Recurrence, Blade Wing Reijy: 31252#1: numbers our cards never use: event 327838
+- G-BT07/S07 #1 Interdimensional Dragon, Bind Time Dragon: 31253#1: action 905 amount 3 / None: no mapping
+- G-BT07/S08 #0 Chronofang Tiger: 31254#0: numbers our cards never use: action 907
+- G-BT07/S08 #1 Chronofang Tiger: 31254#1: numbers our cards never use: action 904
+- G-BT07/S16 Scarface Lion: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-BT07/S16: old-text trigger, their first AUTO 31262#0 imported
+- G-BT07/S20 Black Spark, Munkar: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-BT07/S20: old-text trigger, their first AUTO 31266#0 imported
+- G-BT07/S24 Dragon Knight, Jannat: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-BT07/S24: old-text trigger, their first AUTO 31270#0 imported
+- G-BT07/S28 Cosmic Hero, Grandbeat: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-BT07/S28: old-text trigger, their first AUTO 31274#0 imported
+- G-BT07/S33 One-eyed Succubus: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-BT07/S33: old-text trigger, their first AUTO 31279#0 imported

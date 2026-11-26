@@ -1,0 +1,83 @@
+{
+  "code": "TD13/012",
+  "id": 14982,
+  "base": "BT09/030",
+  "ability_table": "BT09",
+  "name": "Apple Witch, Cider",
+  "name_jp": "林檎の魔女 シードル",
+  "reading_jp": "林檎の魔女 シードル",
+  "flavor": "",
+  "illustrator": "てるみぃ",
+  "art": "../../art/printed/TD13_012_en.png",
+  "art_jp": "../../art/printed/TD13_012_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/048#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]",
+        "steps[0].selects[0]": "D-BT11/065#0:steps[0].selects[0]"
+      },
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "triggers[0].event": 283,
+        "steps[0].conditions[0].filter_value": 58,
+        "steps[0].selects_count": 1,
+        "steps[0].selects[0].zone": "0x5f0001",
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 16,
+        "steps[0].selects[0].filter_value": 7,
+        "steps[0].selects[0].number": "0x1",
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].effects_count": 1,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].amount": 1
+      },
+      "_note": "event 283 (put on GC from hand); the game has no event for another card's guardian going to the drop, so the row goes on every Genesis guardian",
+      "_close": "printed on the vanguard; here each Genesis guardian on the circle when Cider resolves gets it. A guardian called later in that battle does not.",
+      "text": "{AUTO}:When this unit is placed on {GC} from your hand, choose your vanguard with \"Regalia\" in its card name, and until end of that battle, that unit gets \"{AUTO}{{VC}}:When your <<Genesis>> guardian is put into the drop zone, put that card into your soul.\".",
+      "text_jp": "{AUTO}：このユニットが手札から{GC}に登場した時、あなたのカード名に「神器」を含むヴァンガードを１枚選び、そのバトル中、『{AUTO}【{VC}】：あなたの《ジェネシス》のガーディアンがドロップゾーンに置かれた時、そのカードをソウルに置く。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "DZ-BT06/048#1",
+      "set": {
+        "flags": 0
+      },
+      "_note": "hidden row #1 granted to the guardians: put into the drop from GC, into the soul",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "TD13_012EN",
+    "base_score": 139
+  }
+}

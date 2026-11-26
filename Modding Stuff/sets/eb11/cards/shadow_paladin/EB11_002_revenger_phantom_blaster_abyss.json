@@ -1,0 +1,130 @@
+{
+  "code": "EB11/002",
+  "id": 9502,
+  "base": "BT05/004",
+  "ability_table": "BT09",
+  "name": "Revenger, Phantom Blaster \"Abyss\"",
+  "name_jp": "撃退者 ファントム・ブラスター “Abyss”",
+  "reading_jp": "撃退者 ファントム・ブラスター “Abyss”",
+  "flavor": "",
+  "illustrator": "碧風羽",
+  "art": "../../art/printed/EB11_002_en.png",
+  "art_jp": "../../art/printed/EB11_002_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/007#0",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT04/002#1:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].conditions[2]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "BT09/047#0:steps[0].costs[1]",
+        "steps[0].selects[0]": "BT04/075#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT04/002#0:steps[0].effects[0]",
+        "steps[0].effects[2]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "keyword": 0,
+        "active_kind": 0,
+        "active_value": 0,
+        "flags": 0,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].kind": 1007,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].conditions[2].zone": "0x60001",
+        "steps[0].conditions[2].filters": 0,
+        "steps[0].conditions[2].filter": 0,
+        "steps[0].conditions[2].filter_value": 0,
+        "steps[0].conditions[2].count": 4,
+        "steps[0].conditions[2].count_compare": 1,
+        "steps[0].costs[0].zone": "0x60001",
+        "steps[0].costs[0].cost": "0x4000b",
+        "steps[0].selects[0].filter_value": 9503,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 442,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].action": 441
+      },
+      "_note": "Legion (TD14's legion_act: DZ-BT09/008#0's shape on BT09/007#0's ACT VC frame, no LB): opponent's vanguard grade 3+, 1007, four or more drop cards; four drop cards to the deck bottom; up to one Blaster Dark Revenger \"Abyss\" (id 9503) from the deck: 442, 441, shuffle",
+      "text": "{ACT}{{VC}}:{i:55} \"Blaster Dark Revenger \"Abyss\"\" (If your opponent's vanguard is grade 3 or greater, this unit may return four cards from your drop zone into your deck once, search your deck for the specified card, and Legion)",
+      "text_jp": "{ACT}【{VC}】：{i:55} 「ブラスター・ダーク・撃退者 “Abyss” 」（相手ヴァンガードがグレード３以上なら、このユニットは１度だけドロップゾーンから４枚山札に戻し、山札から指定カードを探し、双闘できる）",
+      "_hand": true
+    },
+    {
+      "from": "EB03/002#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "keyword": 0,
+        "active_kind": 0,
+        "active_value": 0,
+        "flags": "0x10001",
+        "steps[0].costs[1].filter": 2,
+        "steps[0].costs[1].filter_value": 218,
+        "steps[0].conditions[0].kind": 1066,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].target": "0x20001"
+      },
+      "_note": "EB03/002#0 (VC: end of the battle this attacked a vanguard, event 123, [CB2 & retire three], may pay) without LB, the retire cost on Revenger cards (part 218), condition 1066 (this vanguard performed Legion this turn): STAND all of your vanguards (action 17 on 0x20001); once per turn whether or not paid (flags 0x10001)",
+      "text": "{AUTO}{{VC}}:[{CB:2} & Choose three of your rear-guards with \"Revenger\" in its card name, and retire them] During the turn that this unit Legion, at the end of the battle that this unit attacked a vanguard, you may pay the cost. If you do, {STAND} all of your vanguards. This ability cannot be used for the rest of that turn. (Even if you do not pay the cost, this ability cannot be used for the rest of that turn.)",
+      "text_jp": "{AUTO}【{VC}】：[{CB:2}，あなたのカード名に「撃退者」を含むリアガードを３枚選び、退却させる]このユニットが双闘したターン中、このユニットがヴァンガードにアタックしたバトルの終了時、コストを払ってよい。払ったら、あなたのヴァンガードをすべて{STAND}する。そのターン中、この能力は使えなくなる。（コストを払わなくても、この能力は使えなくなる）",
+      "_hand": true
+    },
+    {
+      "from": "BT04/018#1",
+      "_note": "BT04/018#1 as printed (VC: attacks a vanguard, +2000 EOB)",
+      "text": "{AUTO}{{VC}}:When this unit attacks a vanguard; this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "EB11_002EN",
+    "base_score": 203
+  }
+}

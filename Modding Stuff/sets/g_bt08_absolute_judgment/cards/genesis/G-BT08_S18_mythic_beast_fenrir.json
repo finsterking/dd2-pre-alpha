@@ -1,0 +1,60 @@
+{
+  "code": "G-BT08/S18",
+  "id": 22798,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Mythic Beast, Fenrir",
+  "name_jp": "神界獣 フェンリル",
+  "reading_jp": "神界獣 フェンリル",
+  "flavor": "",
+  "illustrator": "DaisukeIzuka",
+  "art": "../../art/printed/G-BT08_S18_en.png",
+  "art_jp": "../../art/printed/G-BT08_S18_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 52,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:5987#0",
+      "_note": "Super mod row G-BT04/007#0 (their card 5987), imported as is",
+      "text": "{AUTO}{{VC}}{GB:2}(This ability is active if you have two or more face up G units in total on your {VC} or G zone):[{SB:3}] When this unit attacks a vanguard, you may pay the cost. If you do, until end of that battle, this unit gets {CRIT}1, and your opponent cannot call grade 1 or greater units from hand to {GC}.",
+      "text_jp": "{AUTO}【{VC}】{GB:2}（あなたの {VC}かＧゾーンに表のＧユニットが２枚以上で有効）：[{SB:3}]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、そのバトル中、このユニットの{CRIT}１し、相手はグレード１以上のカードを手札から{GC}にコールできない。",
+      "_hand": true
+    },
+    {
+      "from": "super:5987#1",
+      "_note": "Super mod row G-BT04/007#1 (their card 5987), imported as is",
+      "text": "{AUTO}{{VC}}:During you turn, when your G unit {i:30}, {SC:3}, choose one of your vanguards, and until end of turn, it gets \"{AUTO}{{VC}}{1/TURN}:[{CB:1}] When your card is put into the drop zone from your soul, you may pay the cost. If you do, call that card to {RC}.\".",
+      "text_jp": "{AUTO}【{VC}】：あなたのターン中、あなたのＧユニットが{i:30}した時、{SC:3}し、あなたのヴァンガードを１枚選び、そのターン中、『{AUTO}【{VC}】{1/TURN}：[{CB:1}]あなたのカードがソウルからドロップゾーンに置かれた時、コストを払ってよい。払ったら、そのカードを{RC}にコールする。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:5987#2",
+      "_note": "Super mod hidden row G-BT04/007#2 (granted)",
+      "set": {
+        "triggers[0].event": 907,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT04/007"
+}

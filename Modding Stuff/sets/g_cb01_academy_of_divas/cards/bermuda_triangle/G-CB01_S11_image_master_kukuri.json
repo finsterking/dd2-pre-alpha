@@ -1,0 +1,49 @@
+{
+  "code": "G-CB01/S11",
+  "id": 31737,
+  "base": "EB02/007",
+  "ability_table": "BT09",
+  "name": "Image Master, Kukuri",
+  "name_jp": "空想委員 ククリ",
+  "reading_jp": "空想委員 ククリ",
+  "flavor": "",
+  "illustrator": "なつめえり",
+  "art": "../../art/printed/G-CB01_S11_en.png",
+  "art_jp": "../../art/printed/G-CB01_S11_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:5729#0",
+      "_note": "Super mod row G-CB01/011#0 (their card 5729), imported as is",
+      "text": "{CONT}:Sentinel(You may only have up to four cards with \"{CONT}:Sentinel\" in a deck.)",
+      "text_jp": "{CONT}：守護者（守護者はデッキに４枚までしか入れることができない）",
+      "_hand": true
+    },
+    {
+      "from": "super:5729#1",
+      "_note": "Super mod row G-CB01/011#1 (their card 5729), imported as is; remapped steps[1].conditions[0].filter_value = 31691",
+      "set": {
+        "steps[1].conditions[0].filter_value": 31691
+      },
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose one of your vanguards that is being attacked, and that unit cannot be hit until end of that battle. Then, if there is a card named \"Image Master, Kukuri\" in your drop zone, {CC:1}.",
+      "text_jp": "{AUTO}：[あなたの手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされているヴァンガードを１枚選び、そのバトル中、そのユニットは、ヒットされない。さらに、あなたのドロップゾーンに「空想委員 ククリ」があるなら、{CC:1}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-CB01/011"
+}

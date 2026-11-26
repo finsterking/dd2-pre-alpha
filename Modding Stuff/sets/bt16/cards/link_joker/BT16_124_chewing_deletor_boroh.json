@@ -1,0 +1,64 @@
+{
+  "code": "BT16/124",
+  "id": 17924,
+  "base": "BT09/073",
+  "ability_table": "BT09",
+  "name": "Chewing Deletor, Boroh",
+  "name_jp": "咀嚼する根絶者 ボロヲ",
+  "reading_jp": "咀嚼する根絶者 ボロヲ",
+  "flavor": "",
+  "illustrator": "田所哲平",
+  "art": "../../art/printed/BT16_124_en.png",
+  "art_jp": "../../art/printed/BT16_124_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 6,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0007#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "triggers[0].filter_value": 17809,
+        "steps[0].conditions[0].kind": 1065,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].amount": 5000
+      },
+      "_note": "PR/0007#0 (boosts a named unit, the boosted unit +N EOB) for Daunting Deletor, Oksizz, condition 1065, +5000",
+      "text": "{AUTO}{{RC}}:When this unit boosts ({i:38}) a unit named \"Daunting Deletor, Oksizz\", if your opponent has a deleted vanguard, the boosted ({i:38}) unit gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットが「威圧する根絶者 ヲクシズ」を{i:38}（ブースト）した時、相手のヴァンガードがデリートされているなら、そのバトル中、{i:38}（ブースト）されたユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Alien"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT16_124EN",
+    "base_score": 139
+  }
+}

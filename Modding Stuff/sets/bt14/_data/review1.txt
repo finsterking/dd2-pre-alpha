@@ -1,0 +1,524 @@
+
+######## genesis
+
+BT14/004 id 17304 Sunlight Goddess, Yatagarasu
+  #0 {AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{SB:9}] When this unit attacks a vanguard, you may pay the cost. If you do, draw two cards, choose up to two of your <<Genesis>> rear-guards, and {STAND} them.
+     kind=2 circle_count=1 circle=1 keyword=26 active_kind=1 active_value=4 flags=0x10000 t0.join=1 t0.event=12 steps=1 s0.costs_count=1 s0.cost0.cost=0x90002 s0.selects_count=1 s0.sel0.zone=0x30001 s0.sel0.filters=1 s0.sel0.filter=16 s0.sel0.filter_value=7 s0.sel0.number=0x20001 s0.sel0.chooser=256 s0.effects_count=2 s0.e0.target=1 s0.e0.action=5 s0.e0.amount=2 s0.e1.target=0x1b0000 s0.e1.action=17
+  #1 {AUTO}{{VC}}:During the battle that this unit was attacked, when your <<Genesis>> guardian is put into the drop zone, put that card into your soul. This ability cannot be used for the rest of that battle. (If two or more cards are put into the drop zone at the same time, put one card into the soul)
+     kind=1 circle_count=1 circle=1 steps=1 s0.effects_count=1 s0.e0.target=0x5f0001 s0.e0.target_filters=1 s0.e0.target_filter=16 s0.e0.target_filter_value=7 s0.e0.action=88 s0.e0.amount=3
+  #2 {CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)
+     kind=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x10095 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=52
+  #3 (hidden) hidden row #3 granted to Genesis guardians: put into the drop from GC -> into the soul (DZ-BT06/048#1, as TD13/012's), if your vanguard is the attacked unit (zone 0x2002c)
+     t0.join=1 t0.scope=3 t0.event=47 steps=1 s0.conditions_count=1 s0.c0.zone=0x2002c s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x230000 s0.e0.action=22
+
+BT14/005 id 17305 Omniscience Regalia, Minerva
+  #0 {AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:1} & Soul-Blast 3 & Choose three <<Genesis>> from your hand, and discard them] At the end of the battle that this unit attacked, you may pay the cost. If you do, {STAND} this unit, and this unit gets {POWER}5000 until end of turn. This ability cannot be used for the rest of that turn.
+     kind=2 circle_count=1 circle=1 keyword=26 active_kind=1 active_value=4 flags=0x10001 t0.join=1 t0.event=11 steps=1 s0.costs_count=3 s0.cost0.cost=0x10001 s0.cost1.cost=0x30002 s0.cost2.zone=0x40001 s0.cost2.filters=1 s0.cost2.filter=16 s0.cost2.filter_value=7 s0.cost2.cost=0x30003 s0.effects_count=2 s0.e0.target=0x210000 s0.e0.action=17 s0.e1.target=0x210000 s0.e1.action=1 s0.e1.amount=5000 s0.e1.duration=1
+  #1 {CONT}{{VC}}:If you have a card named "Regalia of Wisdom, Angelica" in your soul, this unit gets {POWER}2000.
+     kind=1 circle_count=1 circle=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x80001 s0.c0.filters=1 s0.c0.filter=1 s0.c0.filter_value=4007 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=2000
+  #2 {CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)
+     kind=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x10095 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=52
+
+BT14/013 id 17313 Shield Goddess, Aegis
+  #0 {CONT}:Sentinel (You may only have up to four cards with "{CONT}:Sentinel" in a deck.)
+     kind=1 keyword=1
+  #1 {AUTO}:[{CB:1}] When this unit is placed on {GC} from hand, if you have a <<Genesis>> vanguard, you may pay the cost. If you do, reveal five cards from the top of your deck. Call all <<Genesis>> to {GC} at {REST} from among them, and put the rest into your drop zone.
+     kind=2 flags=0x10000 t0.join=1 t0.scope=1 t0.event=283 steps=2 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=7 s0.c0.kind=5 s0.costs_count=1 s0.cost0.cost=0x10001 s0.effects_count=1 s0.e0.target=0x190001 s0.e0.target_number=5 s0.e0.action=8 s1.effects_count=2 s1.e0.target=0x1e0000 s1.e0.target_filters=1 s1.e0.target_filter=16 s1.e0.target_filter_value=7 s1.e0.action=136 s1.e1.target=0x1e0000 s1.e1.action=27
+
+BT14/027 id 17327 Battle Maiden, Mizuha
+  #0 {AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{SB:3}] When this unit attacks a vanguard, you may pay the cost. If you do, this unit gets {POWER}5000/{CRIT}1 until end of that battle.
+     kind=2 circle_count=1 circle=1 keyword=26 active_kind=1 active_value=4 flags=0x10000 t0.join=1 t0.event=12 steps=1 s0.costs_count=1 s0.cost0.cost=0x30002 s0.effects_count=2 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=5000 s0.e0.duration=2 s0.e1.target=0x210000 s0.e1.action=3 s0.e1.amount=1 s0.e1.duration=2
+  #1 {AUTO}{{VC}}:When this unit attacks a vanguard, this unit gets {POWER}3000 until end of that battle.
+     kind=2 circle_count=1 circle=1 t0.join=1 t0.scope=1 t0.event=12 steps=1 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=2
+
+BT14/028 id 17328 Goddess of Trees, Jupiter
+  #0 {AUTO}{{RC}}:When this unit attacks, if you have a vanguard with "Regalia" in its card name, this unit gets {POWER}3000 until end of that battle.
+     kind=2 circle_count=1 circle=2 t0.join=1 t0.event=3 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=2 s0.c0.filter_value=58 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=2
+
+BT14/029 id 17329 Battle Maiden, Amenohoakari
+  #0 {AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})
+     kind=2 flags=0x10000 t0.join=1 t0.event=330 steps=1 s0.selects_count=1 s0.sel0.zone=0x230000 s0.sel0.number=0x10002 s0.sel0.chooser=256 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=4
+  #1 {AUTO}{{RC}}:When this unit boosts ({i:38}) a grade 3 <<Genesis>>, you may {SC:1}.
+     kind=2 circle_count=1 circle=2 flags=0x10000 t0.join=1 t0.scope=1 t0.event=7 t0.filters=2 t0.filter=0x10010 t0.filter_value=7 t0.filter2=22 t0.filter2_value=3 steps=1 s0.effects_count=1 s0.e0.target=1 s0.e0.action=7 s0.e0.amount=1
+
+BT14/066 id 17366 Angelic Wiseman
+  #0 {AUTO}{{VC}/{RC}}:[{SB:3}] When this unit attacks, if you have a <<Genesis>> vanguard, you may pay the cost. If you do, this unit gets {POWER}4000 until end of that battle.
+     kind=2 circle_count=2 circle=0x10002 t0.join=1 t0.event=3 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=7 s0.c0.kind=5 s0.costs_count=1 s0.cost0.cost=0x30002 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=4000 s0.e0.duration=2
+
+BT14/067 id 17367 Myth Guard, Fomalhaut
+  #0 {AUTO}{{VC}}:When this unit's drive check reveals a <<Genesis>>, this unit gets {POWER}2000 until end of that battle.
+     kind=2 circle_count=1 circle=1 t0.join=1 t0.event=337 t0.filters=1 t0.filter=16 t0.filter_value=7 steps=1 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=2000 s0.e0.duration=2
+
+BT14/068 id 17368 Witch of Grapes, Grappa
+  #0 {AUTO}:When this card is put into the drop zone from your soul, if you have a <<Genesis>> vanguard, you may {SC:2}.
+     kind=2 flags=0x10000 t0.join=1 t0.event=192 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=7 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=1 s0.e0.action=7 s0.e0.amount=2
+
+BT14/069 id 17369 Myth Guard, Denebola
+  #0 {AUTO}{{RC}}:When your "Myth Guard, Denebola" is put into the drop zone from your soul, if you have a <<Genesis>> vanguard, this unit gets {POWER}3000 until end of turn.
+     kind=2 circle_count=1 circle=2 t0.join=1 t0.event=193 t0.filters=1 t0.filter=1 t0.filter_value=17369 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=7 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=1
+
+BT14/070 id 17370 Battle Maiden, Kayanarumi
+  #0 {AUTO}{{VC}/{RC}}:When this unit attacks, if the number of rear-guards you have is more than your opponent's, this unit gets {POWER}3000 until end of that battle.
+     kind=2 circle_count=2 circle=0x20001 t0.join=1 t0.event=3 steps=1 s0.conditions_count=1 s0.c0.zone=0x30001 s0.c0.kind=43 s0.c0.count_compare=3 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=2
+
+BT14/071 id 17371 Witch of Oranges, Valencia
+  #0 {AUTO}:When this card is put into the drop zone from your soul, if you have a <<Genesis>> vanguard, you may {SC:2}.
+     kind=2 flags=0x10000 t0.join=1 t0.event=192 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=7 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=1 s0.e0.action=7 s0.e0.amount=2
+
+BT14/072 id 17372 Myth Guard, Achernar
+  #0 {AUTO}{{RC}}:When your "Myth Guard, Achernar" is put into the drop zone from your soul, if you have a <<Genesis>> vanguard, this unit gets {POWER}3000 until end of turn.
+     kind=2 circle_count=1 circle=2 t0.join=1 t0.event=193 t0.filters=1 t0.filter=1 t0.filter_value=17372 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=7 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=1
+
+BT14/073 id 17373 Goddess of Union, Yuno
+  #0 {AUTO}{{RC}}:When this unit attacks, if you have a vanguard with "Regalia" in its card name, this unit gets {POWER}3000 until end of that battle.
+     kind=2 circle_count=1 circle=2 t0.join=1 t0.event=3 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=2 s0.c0.filter_value=58 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=2
+
+BT14/074 id 17374 Ordain Owl
+  #0 {ACT}{{RC}}:[Choose a grade 3 card with "Regalia" in its card name from your drop zone, and put it on the bottom of your deck] If you have a <<Genesis>> vanguard, choose one of your grade 3 units with "Regalia" in its card name, and that unit gets {POWER}5000 until end of turn.
+     kind=3 circle_count=1 circle=2 steps=2 s0.costs_count=1 s0.cost0.zone=0x60009 s0.cost0.filters=1 s0.cost0.filter=2 s0.cost0.filter_value=58 s0.cost0.grade=3 s0.cost0.grade_compare=5 s0.cost0.cost=0x1000b s1.conditions_count=1 s1.c0.zone=0x20001 s1.c0.filters=1 s1.c0.filter=16 s1.c0.filter_value=7 s1.c0.kind=5 s1.selects_count=1 s1.sel0.zone=0x10009 s1.sel0.filters=1 s1.sel0.filter=2 s1.sel0.filter_value=58 s1.sel0.grade=3 s1.sel0.grade_compare=5 s1.sel0.number=0x10001 s1.effects_count=1 s1.e0.target=0x1b0000 s1.e0.action=1 s1.e0.amount=5000 s1.e0.duration=1
+
+BT14/075 id 17375 Spectral Sheep
+  #0 {AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})
+     kind=2 flags=0x10000 t0.join=1 t0.event=330 steps=1 s0.selects_count=1 s0.sel0.zone=0x230000 s0.sel0.number=0x10002 s0.sel0.chooser=256 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=4
+  #1 {ACT}{{RC}}:[Put this unit into your soul & Choose a card from your hand, and discard it] If you have a <<Genesis>> vanguard, draw a card.
+     kind=3 circle_count=1 circle=2 steps=2 s0.costs_count=2 s0.cost0.zone=0x210000 s0.cost0.cost=0x10004 s0.cost1.zone=0x40001 s0.cost1.cost=0x10003 s1.conditions_count=1 s1.c0.zone=0x20001 s1.c0.filters=1 s1.c0.filter=16 s1.c0.filter_value=7 s1.c0.kind=5 s1.effects_count=1 s1.e0.target=1 s1.e0.action=5 s1.e0.amount=1
+
+######## gold_paladin
+
+BT14/002 id 17302 Liberator of Bonds, Gancelot Zenith
+  #0 {AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:1}-card with "Liberator" in its card name & Choose one of your grade 2 or less rear-guards, and put it on the bottom of your deck] When this unit attacks a vanguard, you may pay the cost. If you do, look at the top card of your deck, search for up to one <<Gold Paladin>> from among them, call it to an open {RC}, put th
+     kind=2 circle_count=1 circle=1 keyword=26 active_kind=1 active_value=4 flags=0x10000 t0.join=1 t0.event=12 steps=2 s0.costs_count=2 s0.cost0.filters=1 s0.cost0.filter=2 s0.cost0.filter_value=193 s0.cost0.cost=0x10001 s0.cost1.zone=0x30009 s0.cost1.grade=2 s0.cost1.grade_compare=2 s0.cost1.cost=0x1000b s0.effects_count=1 s0.e0.target=0x190001 s0.e0.target_number=1 s0.e0.action=9 s1.selects_count=1 s1.sel0.zone=0x1a0000 s1.sel0.filters=1 s1.sel0.filter=16 s1.sel0.filter_value=6 s1.sel0.place=1 s1.sel0.number=0x10002 s1.sel0.chooser=256 s1.effects_count=3 s1.e0.target=0x1b0000 s1.e0.action=4 s1.e1.target=0x1a0000 s1.e1.action=41 s1.e2.target=0x6b0000 s1.e2.action=1 s1.e2.amount=10000 s1.e2.duration=1
+  #1 {CONT}{{VC}}:If you have a card named "Solitary Liberator, Gancelot" in your soul, this unit gets {POWER}2000.
+     kind=1 circle_count=1 circle=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x80001 s0.c0.filters=1 s0.c0.filter=2 s0.c0.filter_value=278 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=2000
+  #2 {CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)
+     kind=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x10095 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=52
+
+BT14/003 id 17303 Salvation Lion, Grand Ezel Scissors
+  #0 {ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:2} & Soul-Blast 2] Unlock all of your locked cards, if the number of <<Gold Paladin>> rear-guards you have is five, until end of turn, this unit gets {POWER}10000/{CRIT}1, and at the end of that turn, {SC:1}, choose a card from your damage zone, and turn it face up.
+     kind=3 circle_count=1 circle=1 keyword=26 active_kind=1 active_value=4 steps=2 s0.costs_count=2 s0.cost0.cost=0x20001 s0.cost1.cost=0x20002 s0.selects_count=1 s0.sel0.zone=0x10001 s0.sel0.number=-65535 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=247 s1.conditions_count=1 s1.c0.zone=0x30001 s1.c0.filters=1 s1.c0.filter=16 s1.c0.filter_value=6 s1.c0.kind=7 s1.c0.count=5 s1.c0.count_compare=5 s1.effects_count=3 s1.e0.target=0x210000 s1.e0.action=1 s1.e0.amount=10000 s1.e0.duration=1 s1.e1.target=0x210000 s1.e1.action=3 s1.e1.amount=1 s1.e1.duration=1 s1.e2.target=0x230000 s1.e2.action=65 s1.e2.amount=3
+  #1 {CONT}{{VC}}:During your turn, this unit gets {POWER}1000 for each of your <<Gold Paladin>> rear-guards.
+     kind=1 circle_count=1 circle=1 steps=1 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=378 s0.e0.amount=1 s0.e0.amount2=1000 s0.e0.duration=0x80000
+  #2 {CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)
+     kind=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x10095 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=52
+  #3 (hidden) hidden row #3: at the end of the turn, SC1 and a damage card face up (BT01/028#0's steps)
+     t0.join=1 t0.scope=3 t0.event=35 steps=2 s0.effects_count=1 s0.e0.target=1 s0.e0.action=7 s0.e0.amount=1 s1.selects_count=1 s1.sel0.zone=0x70003 s1.sel0.number=0x10001 s1.effects_count=1 s1.e0.target=0x1b0000 s1.e0.action=128
+
+BT14/012 id 17312 Sword Formation Liberator, Igraine
+  #0 {CONT}:Sentinel (You may only have up to four cards with "{CONT}:Sentinel" in a deck.)
+     kind=1 keyword=1
+  #1 {AUTO}:[{CB:1}] When this unit is placed on {GC} from hand, if you have a <<Gold Paladin>> vanguard, you may pay the cost. If you do, reveal five cards from the top of your deck. Call all <<Gold Paladin>> to {GC} at {REST} from among them, and put the rest into your drop zone.
+     kind=2 flags=0x10000 t0.join=1 t0.scope=1 t0.event=283 steps=2 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=6 s0.c0.kind=5 s0.costs_count=1 s0.cost0.cost=0x10001 s0.effects_count=1 s0.e0.target=0x190001 s0.e0.target_number=5 s0.e0.action=8 s1.effects_count=2 s1.e0.target=0x1e0000 s1.e0.target_filters=1 s1.e0.target_filter=16 s1.e0.target_filter_value=6 s1.e0.action=136 s1.e1.target=0x1e0000 s1.e1.action=27
+
+BT14/024 id 17324 Treasure Liberator, Calogrenant
+  #0 {AUTO}{{VC}}:[{CB:1}] When this unit's drive check reveals a grade 3 <<Gold Paladin>>, you may pay the cost. If you do, look at the top card of your deck, search for up to one <<Gold Paladin>> from among them, call it to an open {RC}, and put the rest on the bottom of your deck.
+     kind=2 circle_count=1 circle=1 flags=0x10000 t0.join=1 t0.event=0x5010d t0.grade=3 t0.filters=1 t0.filter=16 t0.filter_value=6 steps=2 s0.costs_count=1 s0.cost0.cost=0x10001 s0.effects_count=1 s0.e0.target=0x190001 s0.e0.target_number=1 s0.e0.action=9 s1.selects_count=1 s1.sel0.zone=0x1a0000 s1.sel0.filters=1 s1.sel0.filter=16 s1.sel0.filter_value=6 s1.sel0.place=1 s1.sel0.number=0x10002 s1.sel0.chooser=256 s1.effects_count=2 s1.e0.target=0x1b0000 s1.e0.action=4 s1.e1.target=0x1a0000 s1.e1.action=41
+  #1 {AUTO}{{VC}}:When this unit attacks a vanguard, this unit gets {POWER}3000 until end of that battle.
+     kind=2 circle_count=1 circle=1 t0.join=1 t0.scope=1 t0.event=12 steps=1 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=2
+
+BT14/025 id 17325 Blue Skies Liberator, Hengist
+  #0 {AUTO}{{VC}/{RC}}:[{CB:2}] When this unit's attack hits, if you have a <<Gold Paladin>> vanguard, you may pay the cost. If you do, draw a card.
+     kind=2 circle_count=2 circle=0x20001 t0.join=1 t0.event=24 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=6 s0.c0.kind=5 s0.costs_count=1 s0.cost0.cost=0x20001 s0.effects_count=1 s0.e0.target=1 s0.e0.action=5 s0.e0.amount=1
+
+BT14/026 id 17326 Burning Scale Knight, Eliwood
+  #0 {AUTO}{{RC}}:[{CB:1}] When your grade 3 unit with "Ezel" in its card name is placed on {VC}, you may pay the cost. If you do, look at the top card of your deck, search for up to one <<Gold Paladin>> from among them, call it to an open {RC}, and put the rest on the bottom of your deck.
+     kind=2 circle_count=1 circle=2 flags=0x10000 t0.join=1 t0.event=119 t0.filters=2 t0.filter=0x10002 t0.filter_value=90 t0.filter2=22 t0.filter2_value=3 steps=2 s0.costs_count=1 s0.cost0.cost=0x10001 s0.effects_count=1 s0.e0.target=0x190001 s0.e0.target_number=1 s0.e0.action=9 s1.selects_count=1 s1.sel0.zone=0x1a0000 s1.sel0.filters=1 s1.sel0.filter=16 s1.sel0.filter_value=6 s1.sel0.place=1 s1.sel0.number=0x10002 s1.sel0.chooser=256 s1.effects_count=2 s1.e0.target=0x1b0000 s1.e0.action=4 s1.e1.target=0x1a0000 s1.e1.action=41
+
+BT14/054 id 17354 Sacred Guardian Beast, Ceryneia
+  #0 {AUTO}{{RC}}:When this unit's attack hits a vanguard, choose one of your <<Gold Paladin>>, and that unit gets {POWER}3000 until end of turn.
+     kind=2 circle_count=1 circle=2 t0.join=1 t0.event=14 steps=1 s0.selects_count=1 s0.sel0.zone=0x10001 s0.sel0.filters=1 s0.sel0.filter=16 s0.sel0.filter_value=6 s0.sel0.number=0x10001 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=1
+
+BT14/055 id 17355 Liberator, Burning Blow
+  #0 {AUTO}{{VC}}:When this unit's drive check reveals a <<Gold Paladin>>, this unit gets {POWER}2000 until end of that battle.
+     kind=2 circle_count=1 circle=1 t0.join=1 t0.event=337 t0.filters=1 t0.filter=16 t0.filter_value=6 steps=1 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=2000 s0.e0.duration=2
+
+BT14/056 id 17356 Dolgal Liberator
+  #0 {AUTO}{{VC}/{RC}}:[{CB:1}] When another of your units with "Liberator" in its card name attacks, and hits a vanguard, if you have a <<Gold Paladin>> vanguard, you may pay the cost. If you do, this unit gets {POWER}5000 until end of turn.
+     kind=2 circle_count=2 circle=0x20001 flags=0x10000 t0.join=1 t0.event=307 t0.filters=1 t0.filter=2 t0.filter_value=193 steps=1 s0.conditions_count=3 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=6 s0.c0.kind=5 s0.c1.zone=0x2e0006 s0.c1.kind=5 s0.c2.zone=0x20093 s0.c2.kind=5 s0.costs_count=1 s0.cost0.cost=0x10001 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=5000 s0.e0.duration=1
+
+BT14/057 id 17357 Sacred Twin Beast, Black Lion
+  #0 {CONT}{{VC}/{RC}}:During your turn, if the number of <<Gold Paladin>> rear-guards you have is four or more, this unit gets {POWER}3000.
+     kind=1 circle_count=2 circle=0x20001 steps=1 s0.conditions_count=1 s0.c0.zone=0x30001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=6 s0.c0.kind=7 s0.c0.count=4 s0.c0.count_compare=1 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=0x80000
+
+BT14/058 id 17358 Blue Axe Knight, Taliesin
+  #0 {AUTO}{{RC}}:When your grade 3 <<Gold Paladin>> is placed on {VC}, this unit gets {POWER}10000 until end of turn.
+     kind=2 circle_count=1 circle=2 t0.join=1 t0.event=119 t0.filters=2 t0.filter=0x10010 t0.filter_value=6 t0.filter2=22 t0.filter2_value=3 steps=1 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=10000 s0.e0.duration=1
+
+BT14/059 id 17359 Knight of Passion, Torre
+  #0 {AUTO}{{RC}}:When this unit attacks, if you have a vanguard with "Ezel" in its card name, this unit gets {POWER}3000 until end of that battle.
+     kind=2 circle_count=1 circle=2 t0.join=1 t0.event=3 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=2 s0.c0.filter_value=90 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=2
+
+BT14/060 id 17360 Sacred Twin Beast, White Lion
+  #0 {AUTO}:[{CB:1}] When this unit is placed on {RC}, if you have a vanguard with "Ezel" in its card name, you may pay the cost. If you do, {SC:1}, put the top card of your deck into your damage zone, and at the end of that turn, choose a card from your damage zone, return it to your deck, and shuffle your deck.
+     kind=2 flags=0x10000 t0.join=1 t0.event=2 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=2 s0.c0.filter_value=90 s0.c0.kind=5 s0.costs_count=1 s0.cost0.cost=0x10001 s0.effects_count=3 s0.e0.target=0x190001 s0.e0.target_number=1 s0.e0.action=137 s0.e1.target=0x210000 s0.e1.action=65 s0.e1.amount=1 s0.e2.target=1 s0.e2.action=7 s0.e2.amount=1
+  #1 (hidden) hidden row #1: a damage card back to the deck, shuffle (BT09/046#0's)
+     t0.join=1 t0.scope=1 t0.event=35 steps=1 s0.selects_count=1 s0.sel0.zone=0x70001 s0.sel0.number=0x10001 s0.effects_count=2 s0.e0.target=0x1b0000 s0.e0.action=105 s0.e1.target=1 s0.e1.action=12
+
+BT14/061 id 17361 Flying Sword Liberator, Gorlois
+  #0 {ACT}{{RC}}:[Choose a grade 3 card with "Gancelot" in its card name from your drop zone, and put it on the bottom of your deck] If you have a <<Gold Paladin>> vanguard, choose one of your grade 3 units with "Gancelot" in its card name, and that unit gets {POWER}5000 until end of turn.
+     kind=3 circle_count=1 circle=2 steps=2 s0.costs_count=1 s0.cost0.zone=0x60009 s0.cost0.filters=1 s0.cost0.filter=2 s0.cost0.filter_value=276 s0.cost0.grade=3 s0.cost0.grade_compare=5 s0.cost0.cost=0x1000b s1.conditions_count=1 s1.c0.zone=0x20001 s1.c0.filters=1 s1.c0.filter=16 s1.c0.filter_value=6 s1.c0.kind=5 s1.selects_count=1 s1.sel0.zone=0x10009 s1.sel0.filters=1 s1.sel0.filter=2 s1.sel0.filter_value=276 s1.sel0.grade=3 s1.sel0.grade_compare=5 s1.sel0.number=0x10001 s1.effects_count=1 s1.e0.target=0x1b0000 s1.e0.action=1 s1.e0.amount=5000 s1.e0.duration=1
+
+BT14/062 id 17362 Knife Throwing Knight, Maleagant
+  #0 {AUTO}:[{SB:2}] When this unit is placed on {RC}, if you have a <<Gold Paladin>> vanguard, you may pay the cost. If you do, choose up to two cards from your damage zone, and turn them face up.
+     kind=2 flags=0x10000 t0.join=1 t0.event=2 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=6 s0.c0.kind=5 s0.costs_count=1 s0.cost0.cost=0x20002 s0.selects_count=1 s0.sel0.zone=0x70003 s0.sel0.number=0x20001 s0.sel0.chooser=256 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=128
+
+BT14/063 id 17363 Scarlet Lion Cub, Caria
+  #0 {AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})
+     kind=2 flags=0x10000 t0.join=1 t0.event=330 steps=1 s0.selects_count=1 s0.sel0.zone=0x230000 s0.sel0.number=0x10002 s0.sel0.chooser=256 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=4
+  #1 {AUTO}{{RC}}:[Put this unit into your soul] When an attack hits a vanguard during the battle that this unit boosted ({i:38}) a vanguard with "Ezel" in its card name, you may pay the cost. If you do, look at up to two cards from the top of your deck, search for up to two <<Gold Paladin>> from among them, call them to open {RC} at {REST}, and put the rest on the bottom of your deck in any order.
+     kind=2 circle_count=1 circle=2 flags=0x10000 t0.join=1 t0.scope=1 t0.event=30 t0.filters=1 t0.filter=2 t0.filter_value=90 steps=2 s0.costs_count=1 s0.cost0.zone=0x210000 s0.cost0.cost=0x10004 s0.effects_count=1 s0.e0.target=0x190001 s0.e0.target_number=2 s0.e0.action=9 s1.selects_count=1 s1.sel0.zone=0x1a0000 s1.sel0.filters=1 s1.sel0.filter=16 s1.sel0.filter_value=6 s1.sel0.place=1 s1.sel0.number=0x20002 s1.sel0.chooser=256 s1.effects_count=1 s1.e0.target=0x1b0000 s1.e0.action=29
+
+BT14/064 id 17364 Liberator, Ground Crack
+
+BT14/065 id 17365 Naapgal Liberator
+  #0 (You may only have up to four cards with "{i:4}HEAL" in a deck.)
+     
+
+######## kagero
+
+BT14/006 id 17306 Dauntless Dominate Dragon "Яeverse"
+  #0 {ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:1} & Choose one of your <<Kagero>> rear-guards, and lock it] Until end of turn, this unit gets "{AUTO}{{VC}}:When this unit's drive check reveals a grade 1 or greater <<Kagero>>, choose up to one of your opponent's grade 1 or less rear-guards, retire it, and this unit gets {POWER}3000 until end of turn.". This ability c
+     kind=3 circle_count=1 circle=1 keyword=26 active_kind=1 active_value=4 flags=1 steps=1 s0.costs_count=2 s0.cost0.cost=0x10001 s0.cost1.zone=0x30001 s0.cost1.filters=1 s0.cost1.filter=16 s0.cost1.filter_value=8 s0.cost1.cost=0x10022 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=88 s0.e0.amount=3 s0.e0.duration=1
+  #1 {CONT}{{VC}}:If you have a card named "Dauntless Drive Dragon" in your soul, this unit gets {POWER}2000.
+     kind=1 circle_count=1 circle=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x80001 s0.c0.filters=1 s0.c0.filter=2 s0.c0.filter_value=279 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=2000
+  #2 {CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)
+     kind=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x10095 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=52
+  #3 (hidden) hidden row #3: drive check grade 1+ Kagero: retire up to one opponent's grade 1 or less rear-guard, this unit +3000 EOT
+     circle_count=1 circle=1 t0.join=1 t0.scope=3 t0.event=0x1010d t0.grade=1 t0.filters=1 t0.filter=16 t0.filter_value=8 steps=1 s0.selects_count=1 s0.sel0.zone=0x30011 s0.sel0.grade=1 s0.sel0.grade_compare=2 s0.sel0.number=0x10001 s0.sel0.chooser=256 s0.effects_count=2 s0.e0.target=0x1b0000 s0.e0.action=15 s0.e1.target=0x210000 s0.e1.action=1 s0.e1.amount=3000 s0.e1.duration=1
+
+BT14/030 id 17330 Vorpal Cannon Dragon
+  #0 {AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):When this unit attacks a vanguard, this unit gets {POWER}5000 until end of that battle.
+     kind=2 circle_count=1 circle=1 keyword=26 active_kind=1 active_value=4 t0.join=1 t0.event=12 steps=1 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=5000 s0.e0.duration=2
+  #1 {AUTO}:[{CB:2}] When this unit is placed on {VC}, you may pay the cost. If you do, choose one of your opponent's grade 2 or less rear-guards, and retire it.
+     kind=2 flags=0x10000 t0.join=1 t0.scope=1 t0.event=1 steps=1 s0.costs_count=1 s0.cost0.cost=0x20001 s0.selects_count=1 s0.sel0.zone=0x3000e s0.sel0.filters=1 s0.sel0.filter=19 s0.sel0.filter_value=2 s0.sel0.number=0x10001 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=15
+
+BT14/031 id 17331 Flame Dance, Agni
+  #0 {AUTO}{{VC}}:When this unit attacks a vanguard, if this unit's battle opponent's [Power]  is 12000 or greater, this unit gets {POWER}10000 until end of that battle.
+     kind=2 circle_count=1 circle=1 t0.join=1 t0.event=12 steps=1 s0.conditions_count=1 s0.c0.zone=0x10093 s0.c0.kind=10 s0.c0.count=12000 s0.c0.count_compare=1 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=10000 s0.e0.duration=2
+  #1 {AUTO}{{RC}}:When this unit attacks a vanguard, if you have a <<Kagero>> vanguard, this unit gets {POWER}2000 until end of that battle.
+     kind=2 circle_count=1 circle=2 t0.join=1 t0.scope=1 t0.event=12 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=8 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=2000 s0.e0.duration=2
+
+BT14/032 id 17332 Dominate Drive Dragon
+  #0 {AUTO}{{RC}}:When this unit attacks, if you have a vanguard with "Dauntless" in its card name, this unit gets {POWER}3000 until end of that battle.
+     kind=2 circle_count=1 circle=2 t0.join=1 t0.event=3 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=2 s0.c0.filter_value=274 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=2
+
+BT14/033 id 17333 Dragon Knight, Akram
+  #0 {AUTO}{{RC}}:[{SB:1}] When this unit boosts ({i:38}) a unit with "Dauntless" in its card name, you may pay the cost. If you do, the boosted unit gets {POWER}6000 until end of that battle.
+     kind=2 circle_count=1 circle=2 flags=0x10000 t0.join=1 t0.event=7 t0.filters=1 t0.filter=2 t0.filter_value=274 steps=1 s0.costs_count=1 s0.cost0.cost=0x10002 s0.effects_count=1 s0.e0.target=0x2b0000 s0.e0.action=1 s0.e0.amount=6000 s0.e0.duration=2
+
+BT14/034 id 17334 Dragon Knight, Sadegh
+  #0 {AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})
+     kind=2 flags=0x10000 t0.join=1 t0.event=330 steps=1 s0.selects_count=1 s0.sel0.zone=0x230000 s0.sel0.number=0x10002 s0.sel0.chooser=256 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=4
+  #1 {AUTO}{{RC}}:[Put this unit into your soul] When your opponent's rear-guard is put into the drop zone due to an effect from one of your cards, if you have a <<Kagero>> vanguard, you may pay the cost. If you do, your opponent chooses one of his or her rear-guards, and retires it.
+     kind=2 circle_count=1 circle=2 flags=0x10000 t0.join=1 t0.scope=1 t0.event=328 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=8 s0.c0.kind=5 s0.costs_count=1 s0.cost0.zone=0x210000 s0.cost0.cost=0x10004 s0.selects_count=1 s0.sel0.zone=0x30018 s0.sel0.number=0x10001 s0.sel0.chooser=1 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=15
+
+BT14/076 id 17376 Dragon Knight, Jaral
+  #0 {AUTO}{{VC}}:When this unit's drive check reveals a <<Kagero>>, this unit gets {POWER}2000 until end of that battle.
+     kind=2 circle_count=1 circle=1 t0.join=1 t0.event=337 t0.filters=1 t0.filter=16 t0.filter_value=8 steps=1 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=2000 s0.e0.duration=2
+
+BT14/077 id 17377 Flame Star Seal Dragon Knight
+  #0 {ACT}{{VC}/{RC}}:[{CB:1}] If you have a vanguard with "Seal Dragon" in its card name, all of your opponent's rear-guards cannot intercept ({i:37}) until end of turn.
+     kind=3 circle_count=2 circle=0x20001 steps=2 s0.costs_count=1 s0.cost0.cost=0x10001 s1.conditions_count=1 s1.c0.zone=0x20001 s1.c0.filters=1 s1.c0.filter=2 s1.c0.filter_value=215 s1.c0.kind=5 s1.effects_count=1 s1.e0.target=0xc000e s1.e0.action=71 s1.e0.duration=1
+
+BT14/078 id 17378 Dragon Knight, Razer
+  #0 {AUTO}{{RC}}:When your grade 3 <<Kagero>> is placed on {VC}, this unit gets {POWER}10000 until end of turn.
+     kind=2 circle_count=1 circle=2 t0.join=1 t0.event=119 t0.filters=2 t0.filter=0x10010 t0.filter_value=8 t0.filter2=22 t0.filter2_value=3 steps=1 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=10000 s0.e0.duration=1
+
+BT14/079 id 17379 Demonic Dragon Mage, Taksaka
+  #0 {AUTO}{{VC}/{RC}}:When this unit attacks, if the number of rear-guards you have is more than your opponent's, this unit gets {POWER}3000 until end of that battle.
+     kind=2 circle_count=2 circle=0x20001 t0.join=1 t0.event=3 steps=1 s0.conditions_count=1 s0.c0.zone=0x30001 s0.c0.kind=43 s0.c0.count_compare=3 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=2
+
+BT14/080 id 17380 Diable Drive Dragon
+  #0 {AUTO}{{RC}}:When this unit attacks, if you have a vanguard with "Dauntless" in its card name, this unit gets {POWER}3000 until end of that battle.
+     kind=2 circle_count=1 circle=2 t0.join=1 t0.event=3 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=2 s0.c0.filter_value=274 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=2
+
+BT14/081 id 17381 Explosive Claw Seal Dragon Knight
+  #0 {AUTO}{{VC}/{RC}}:When this unit attacks a grade 2 unit, if you have a <<Kagero>> vanguard, this unit gets {POWER}3000 until end of that battle.
+     kind=2 circle_count=2 circle=0x20001 t0.join=1 t0.event=0x500a5 t0.grade=2 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=8 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=2
+
+BT14/082 id 17382 Calamity Tower Wyvern
+  #0 {AUTO}:[{SB:2}] When this unit is placed on {RC}, if you have a <<Kagero>> vanguard, you may pay the cost. If you do, draw a card.
+     kind=2 t0.join=1 t0.event=2 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=8 s0.c0.kind=5 s0.costs_count=1 s0.cost0.cost=0x20002 s0.effects_count=1 s0.e0.target=1 s0.e0.action=5 s0.e0.amount=1
+
+BT14/083 id 17383 Egg Prison Seal Dragon Knight
+  #0 {AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})
+     kind=2 flags=0x10000 t0.join=1 t0.event=330 steps=1 s0.selects_count=1 s0.sel0.zone=0x230000 s0.sel0.number=0x10002 s0.sel0.chooser=256 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=4
+  #1 {ACT}{{RC}}:[Put this unit into your soul & Choose a card from your hand, and discard it] If you have a <<Kagero>> vanguard, draw a card.
+     kind=3 circle_count=1 circle=2 steps=2 s0.costs_count=2 s0.cost0.zone=0x210000 s0.cost0.cost=0x10004 s0.cost1.zone=0x40001 s0.cost1.cost=0x10003 s1.conditions_count=1 s1.c0.zone=0x20001 s1.c0.filters=1 s1.c0.filter=16 s1.c0.filter_value=8 s1.c0.kind=5 s1.effects_count=1 s1.e0.target=1 s1.e0.action=5 s1.e0.amount=1
+
+BT14/084 id 17384 Lizard Soldier, Goraha
+
+BT14/085 id 17385 Flame of Rest, Geara
+
+BT14/086 id 17386 Wyvern Strike, Flee
+
+BT14/087 id 17387 Dragon Dancer, Barbara
+  #0 (You may only have up to four cards with "{i:4}HEAL" in a deck.)
+     
+
+######## murakumo
+
+BT14/014 id 17314 Covert Demonic Dragon, Kagura Bloome
+  #0 {AUTO}{LB:4}(This ability is active if you have four or more damage):[{CB:1}] When a <<Murakumo>> rides this unit, you may pay the cost. If you do, choose your vanguard, and until end of turn, that unit gets {POWER}10000, search your deck for up to two cards with the same name as that card, call them to separate {RC}, shuffle your deck, and at the end of that turn, return the units called with thi
+     kind=2 keyword=26 active_kind=1 active_value=4 flags=0x10000 t0.join=1 t0.event=5 t0.filters=1 t0.filter=16 t0.filter_value=11 steps=3 s0.costs_count=1 s0.cost0.cost=0x10001 s0.selects_count=1 s0.sel0.zone=0x20001 s0.sel0.number=0x10001 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=1 s0.e0.amount=10000 s0.e0.duration=1 s1.selects_count=1 s1.sel0.zone=0x5001f s1.sel0.number=0x20002 s1.sel0.chooser=256 s1.effects_count=2 s1.e0.target=0x1b0000 s1.e0.action=4 s1.e1.target=1 s1.e1.action=12 s2.effects_count=1 s2.e0.target=0x230000 s2.e0.action=65 s2.e0.amount=3
+  #1 {AUTO}{{VC}}:When this unit is boosted ({i:38}) by a <<Murakumo>>, this unit gets {POWER}2000 until end of that battle.
+     kind=2 circle_count=1 circle=1 t0.join=1 t0.scope=1 t0.event=54 t0.filters=1 t0.filter=16 t0.filter_value=11 steps=1 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=2000 s0.e0.duration=2
+  #2 {CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)
+     kind=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x10095 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=52
+  #3 (hidden) hidden row #3: the called units back to the hand at the end of the turn (BT09/022#1 with action 28)
+     t0.join=1 t0.scope=3 t0.event=35 steps=1 s0.effects_count=1 s0.e0.target=0x870000 s0.e0.action=28
+
+BT14/015 id 17315 Covert Demonic Dragon, Hyakki Vogue "Яeverse"
+  #0 {ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[Choose two of your <<Murakumo>> rear-guards, and lock them] Choose up to three of your "Covert Demonic Dragon, Hyakki Vogue "Яeverse"", and those units get {POWER}10000 until end of turn. (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)
+     kind=3 circle_count=1 circle=1 keyword=26 active_kind=1 active_value=4 steps=1 s0.costs_count=1 s0.cost0.zone=0x30001 s0.cost0.filters=1 s0.cost0.filter=16 s0.cost0.filter_value=11 s0.cost0.cost=0x20022 s0.selects_count=1 s0.sel0.zone=0x10001 s0.sel0.filters=1 s0.sel0.filter=1 s0.sel0.filter_value=17315 s0.sel0.number=0x30001 s0.sel0.chooser=256 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=1 s0.e0.amount=10000 s0.e0.duration=1
+  #1 {AUTO}:[{CB:2}] When this unit is placed on {VC}, you may pay the cost. If you do, search your deck for up to one card named "Covert Demonic Dragon, Hyakki Vogue "Яeverse"", call it to {RC}, shuffle your deck, and at the end of that turn, return that unit to your hand.
+     kind=2 flags=0x10000 t0.join=1 t0.scope=1 t0.event=1 t1.scope=1 steps=3 s0.costs_count=1 s0.cost0.cost=0x20001 s1.selects_count=1 s1.sel0.zone=0x50001 s1.sel0.filters=1 s1.sel0.filter=1 s1.sel0.filter_value=17315 s1.sel0.number=0x10002 s1.sel0.chooser=256 s1.effects_count=2 s1.e0.target=0x1b0000 s1.e0.action=4 s1.e1.target=1 s1.e1.action=12 s2.effects_count=1 s2.e0.target=0x230000 s2.e0.action=65 s2.e0.amount=4
+  #2 {CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)
+     kind=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x10095 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=52
+  #3 (hidden) hidden row #3 (unused place keeper)
+     t0.join=1 t0.scope=3 t0.event=35 steps=1 s0.effects_count=1 s0.e0.target=0x870000 s0.e0.action=28
+  #4 (hidden) hidden row #4: the called unit back to the hand at the end of the turn
+     t0.join=1 t0.scope=4 t0.event=35 steps=1 s0.effects_count=1 s0.e0.target=0x870000 s0.e0.action=28
+
+BT14/016 id 17316 Silver Snow, Sasame
+  #0 {CONT}:Sentinel (You may only have up to four cards with "{CONT}:Sentinel" in a deck.)
+     kind=1 keyword=1
+  #1 {AUTO}:[{CB:1}] When this unit is placed on {GC} from hand, if you have a <<Murakumo>> vanguard, you may pay the cost. If you do, reveal five cards from the top of your deck. Call all <<Murakumo>> to {GC} at {REST} from among them, and put the rest into your drop zone.
+     kind=2 flags=0x10000 t0.join=1 t0.scope=1 t0.event=283 steps=2 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=11 s0.c0.kind=5 s0.costs_count=1 s0.cost0.cost=0x10001 s0.effects_count=1 s0.e0.target=0x190001 s0.e0.target_number=5 s0.e0.action=8 s1.effects_count=2 s1.e0.target=0x1e0000 s1.e0.target_filters=1 s1.e0.target_filter=16 s1.e0.target_filter_value=11 s1.e0.action=136 s1.e1.target=0x1e0000 s1.e1.action=27
+
+BT14/035 id 17335 Truth Seeking Stealth Rogue, Amakusa
+  #0 {AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):When this unit attacks a vanguard, this unit gets {POWER}5000 until end of that battle.
+     kind=2 circle_count=1 circle=1 keyword=26 active_kind=1 active_value=4 t0.join=1 t0.event=12 steps=1 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=5000 s0.e0.duration=2
+  #1 {AUTO}{{RC}}:When this unit attacks a vanguard, if you have a <<Murakumo>> vanguard, this unit gets {POWER}2000 until end of that battle.
+     kind=2 circle_count=1 circle=2 t0.join=1 t0.scope=1 t0.event=12 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=11 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=2000 s0.e0.duration=2
+
+BT14/036 id 17336 Demonic Hair Stealth Rogue, Grenjin
+  #0 {AUTO}{{VC}/{RC}}:[{CB:1}] When this unit's attack hits a vanguard, if this unit is boosted ({i:38}) by a <<Murakumo>>, and you have a <<Murakumo>> vanguard, you may pay the cost. If you do, search your deck for up to one card named "Demonic Hair Stealth Rogue, Grenjin", call it to {RC}, shuffle your deck, and at the end of that turn, put the unit called by this effect on the bottom of your deck.
+     kind=2 circle_count=2 circle=0x20001 flags=0x10000 t0.join=1 t0.event=14 steps=3 s0.conditions_count=2 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=11 s0.c0.kind=5 s0.c1.kind=300 s0.c1.count=11 s0.costs_count=1 s0.cost0.cost=0x10001 s1.selects_count=1 s1.sel0.zone=0x50001 s1.sel0.filters=1 s1.sel0.filter=1 s1.sel0.filter_value=17336 s1.sel0.number=0x10002 s1.sel0.chooser=256 s1.effects_count=2 s1.e0.target=0x1b0000 s1.e0.action=4 s1.e1.target=1 s1.e1.action=12 s2.effects_count=1 s2.e0.target=0x230000 s2.e0.action=65 s2.e0.amount=1
+  #1 (hidden) hidden row #1: the called unit to the deck bottom at the end of the turn
+     t0.join=1 t0.scope=1 t0.event=35 steps=1 s0.effects_count=1 s0.e0.target=0x870000 s0.e0.action=41
+
+BT14/037 id 17337 Bangasa Stealth Rogue, Sukerock
+  #0 {ACT}{{RC}}:[{SB:1}] If you have a <<Murakumo>> vanguard, choose one of your open {RC}, and move this unit to that circle. (The state of the card does not change)
+     kind=3 circle_count=1 circle=2 steps=2 s0.costs_count=1 s0.cost0.cost=0x10002 s1.conditions_count=1 s1.c0.zone=0x20001 s1.c0.filters=1 s1.c0.filter=16 s1.c0.filter_value=11 s1.c0.kind=5 s1.selects_count=1 s1.sel0.zone=0x210000 s1.sel0.place=1 s1.sel0.number=0x10007 s1.effects_count=1 s1.e0.target=0x1b0000 s1.e0.action=75
+
+BT14/088 id 17388 Stealth Beast, Chain Geek
+  #0 {CONT}{{VC}/{RC}}:During your turn, if the number of <<Murakumo>> rear-guards you have is four or more, this unit gets {POWER}3000.
+     kind=1 circle_count=2 circle=0x20001 steps=1 s0.conditions_count=1 s0.c0.zone=0x30001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=11 s0.c0.kind=7 s0.c0.count=4 s0.c0.count_compare=1 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=0x80000
+
+BT14/089 id 17389 Stealth Beast, Deathly Dagger
+  #0 {AUTO}{{RC}}:When this unit boosts ({i:38}) a <<Murakumo>>, if the number of units with the same name as the boosted ({i:38}) unit is two or more, the boosted ({i:38}) unit gets {POWER}3000 until end of that battle.
+     kind=2 circle_count=1 circle=2 t0.join=1 t0.event=7 t0.filters=1 t0.filter=1 t0.filter_value=11 steps=1 s0.conditions_count=1 s0.c0.zone=0x1005d s0.c0.kind=7 s0.c0.count=1 s0.c0.count_compare=1 s0.effects_count=1 s0.e0.target=0x2b0000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=2
+
+BT14/090 id 17390 Masago Stealth Rogue, Goemon
+  #0 {AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})
+     kind=2 flags=0x10000 t0.join=1 t0.event=330 steps=1 s0.selects_count=1 s0.sel0.zone=0x230000 s0.sel0.number=0x10002 s0.sel0.chooser=256 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=4
+  #1 {ACT}{{RC}}:[{SB:1}] If you have a <<Murakumo>> vanguard, choose one of your open {RC}, and move this unit to that circle. (The state of the card does not change)
+     kind=3 circle_count=1 circle=2 steps=2 s0.costs_count=1 s0.cost0.cost=0x10002 s1.conditions_count=1 s1.c0.zone=0x20001 s1.c0.filters=1 s1.c0.filter=16 s1.c0.filter_value=11 s1.c0.kind=5 s1.selects_count=1 s1.sel0.zone=0x210000 s1.sel0.place=1 s1.sel0.number=0x10007 s1.effects_count=1 s1.e0.target=0x1b0000 s1.e0.action=75
+
+BT14/091 id 17391 Dirk Stealth Rogue, Yaiba
+
+BT14/092 id 17392 Dark Knight Stealth Rogue, Clogg
+
+######## narukami
+
+BT14/007 id 17307 Eradicator, Ignition Dragon
+  #0 {AUTO}{LB:4}(This ability is active if you have four or more damage):[{CB:1}] When a <<Narukami>> rides this unit, you may pay the cost. If you do, your opponent chooses two of his or her rear-guards, retire them, choose your vanguard, and that unit gets {POWER}10000 until end of turn.
+     kind=2 keyword=26 active_kind=1 active_value=4 flags=0x10000 t0.join=1 t0.event=5 t0.filters=1 t0.filter=16 t0.filter_value=12 steps=2 s0.costs_count=1 s0.cost0.cost=0x10001 s0.selects_count=1 s0.sel0.zone=0x20001 s0.sel0.number=0x10001 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=1 s0.e0.amount=10000 s0.e0.duration=1 s1.selects_count=1 s1.sel0.zone=0x30018 s1.sel0.number=0x20001 s1.sel0.chooser=1 s1.effects_count=1 s1.e0.target=0x1b0000 s1.e0.action=15
+  #1 {AUTO}{{VC}}:When this unit attacks, if the number of rear-guards you have is more than your opponent's, this unit gets {POWER}2000 until end of that battle.
+     kind=2 circle_count=1 circle=1 t0.join=1 t0.scope=1 t0.event=3 steps=1 s0.conditions_count=1 s0.c0.zone=0x30001 s0.c0.kind=43 s0.c0.count_compare=3 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=2000 s0.e0.duration=2
+  #2 {CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)
+     kind=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x10095 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=52
+
+BT14/008 id 17308 Eradicator, Tempest Bolt Dragon
+  #0 {ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:3}-card with "Eradicator" in its card name] Retire all rear-guards of all fighters.
+     kind=3 circle_count=1 circle=1 keyword=26 active_kind=1 active_value=4 steps=1 s0.costs_count=1 s0.cost0.filters=1 s0.cost0.filter=2 s0.cost0.filter_value=194 s0.cost0.cost=0x30001 s0.effects_count=2 s0.e0.target=0xe000e s0.e0.action=15 s0.e1.target=0xe0001 s0.e1.action=15
+  #1 {CONT}{{VC}}:During your turn, this unit gets {POWER}2000 for each of all fighter's open {RC}.
+     kind=1 circle_count=1 circle=1 steps=1 s0.effects_count=2 s0.e0.target=0x210000 s0.e0.action=334 s0.e0.amount=1 s0.e0.amount2=2000 s0.e0.duration=0x80000 s0.e1.target=0x210000 s0.e1.action=80 s0.e1.amount=1 s0.e1.amount2=2000 s0.e1.duration=0x80000
+  #2 {CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)
+     kind=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x10095 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=52
+
+BT14/017 id 17317 Eradicator, Lorentz Force Dragon
+  #0 {AUTO}{{RC}}:[{CB:1}] When your grade 3 unit with "Eradicator" in its card name is placed on {VC}, you may pay the cost. If you do, your opponent chooses one of his or her rear-guards, and retires it.
+     kind=2 circle_count=1 circle=2 flags=0x10000 t0.join=1 t0.event=119 t0.filters=2 t0.filter=0x10002 t0.filter_value=194 t0.filter2=22 t0.filter2_value=3 steps=1 s0.costs_count=1 s0.cost0.cost=0x10001 s0.selects_count=1 s0.sel0.zone=0x30018 s0.sel0.number=0x10001 s0.sel0.chooser=1 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=15
+
+BT14/038 id 17338 Deadly Eradicator, Ouei
+  #0 {AUTO}{{RC}}:[Put this unit into your soul] When your grade 3 <<Narukami>> is placed on {VC}, you may pay the cost. If you do, choose one of your opponent's rear-guards in the front row, and retire it.
+     kind=2 circle_count=1 circle=2 flags=0x10000 t0.join=1 t0.event=119 t0.filters=2 t0.filter=0x10010 t0.filter_value=12 t0.filter2=22 t0.filter2_value=3 steps=1 s0.costs_count=1 s0.cost0.zone=0x210000 s0.cost0.cost=0x10004 s0.selects_count=1 s0.sel0.zone=0x3000f s0.sel0.number=0x10001 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=15
+
+BT14/039 id 17339 Spirit Beads Eradicator, Nata
+  #0 {AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})
+     kind=2 flags=0x10000 t0.join=1 t0.event=330 steps=1 s0.selects_count=1 s0.sel0.zone=0x230000 s0.sel0.number=0x10002 s0.sel0.chooser=256 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=4
+  #1 {ACT}{{RC}}:[Put this unit into your soul] Choose your vanguard with "Eradicator" in its card name, and until end of turn, this unit gets "{AUTO}{{VC}}:When your opponent's rear-guard is put into the drop zone due to an effect from one of your cards, this unit gets {POWER}3000 until end of turn.".
+     kind=3 circle_count=1 circle=2 steps=2 s0.costs_count=1 s0.cost0.zone=0x210000 s0.cost0.cost=0x10004 s1.selects_count=1 s1.sel0.zone=0x20001 s1.sel0.filters=1 s1.sel0.filter=2 s1.sel0.filter_value=194 s1.sel0.number=0x10001 s1.effects_count=1 s1.e0.target=0x1b0000 s1.e0.action=88 s1.e0.amount=2 s1.e0.duration=1
+  #2 (hidden) hidden row #2: opponent's rear-guard put into the drop by your card: this unit +3000 EOT
+     circle_count=1 circle=1 t0.join=1 t0.scope=2 t0.event=328 steps=1 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=1
+
+BT14/093 id 17393 Thundering Bow, Zahraa
+  #0 {AUTO}{{VC}/{RC}}:When this unit's attack hits a vanguard, if you have a <<Narukami>> vanguard, choose a card from your damage zone, and turn it face up.
+     kind=2 circle_count=2 circle=0x20001 t0.join=1 t0.event=14 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=12 s0.c0.kind=5 s0.selects_count=1 s0.sel0.zone=0x70003 s0.sel0.number=0x10001 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=128
+
+BT14/094 id 17394 Plasma Scimitar Dragoon
+  #0 {AUTO}{{RC}}:When your grade 3 <<Narukami>> is placed on {VC}, this unit gets {POWER}10000 until end of turn.
+     kind=2 circle_count=1 circle=2 t0.join=1 t0.event=119 t0.filters=2 t0.filter=0x10010 t0.filter_value=12 t0.filter2=22 t0.filter2_value=3 steps=1 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=10000 s0.e0.duration=1
+
+BT14/095 id 17395 Dragon Dancer, Agatha
+  #0 {AUTO}{{RC}}:[{SB:1}] When your opponent's rear-guard is put into the drop zone due to an effect from one of your cards, if you have a <<Narukami>> vanguard, you may pay the cost. If you do, choose one of your other <<Narukami>>, and that unit gets {POWER}3000 until end of turn.
+     kind=2 circle_count=1 circle=2 flags=0x10000 t0.join=1 t0.event=328 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=12 s0.c0.kind=5 s0.costs_count=1 s0.cost0.cost=0x10002 s0.selects_count=1 s0.sel0.zone=0x10006 s0.sel0.filters=1 s0.sel0.filter=16 s0.sel0.filter_value=12 s0.sel0.number=0x10001 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=1
+
+BT14/096 id 17396 Wyvern Strike, Zalus
+  #0 {ACT}{{RC}}:[{REST} this unit] Choose one of your other <<Narukami>>, and that unit gets {POWER}2000 until end of turn.
+     kind=3 circle_count=1 circle=2 steps=1 s0.costs_count=1 s0.cost0.zone=0x210000 s0.cost0.cost=0x10006 s0.selects_count=1 s0.sel0.zone=0x10006 s0.sel0.filters=1 s0.sel0.filter=16 s0.sel0.filter_value=12 s0.sel0.number=0x10001 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=1 s0.e0.amount=2000 s0.e0.duration=1
+
+BT14/097 id 17397 Wish Granting Djinn
+  #0 {AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})
+     kind=2 flags=0x10000 t0.join=1 t0.event=330 steps=1 s0.selects_count=1 s0.sel0.zone=0x230000 s0.sel0.number=0x10002 s0.sel0.chooser=256 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=4
+  #1 {ACT}{{RC}}:[Put this unit into your soul & Choose a card from your hand, and discard it] If you have a <<Narukami>> vanguard, draw a card.
+     kind=3 circle_count=1 circle=2 steps=2 s0.costs_count=2 s0.cost0.zone=0x210000 s0.cost0.cost=0x10004 s0.cost1.zone=0x40001 s0.cost1.cost=0x10003 s1.conditions_count=1 s1.c0.zone=0x20001 s1.c0.filters=1 s1.c0.filter=16 s1.c0.filter_value=12 s1.c0.kind=5 s1.effects_count=1 s1.e0.target=1 s1.e0.action=5 s1.e0.amount=1
+
+######## neo_nectar
+
+BT14/018 id 17318 Maiden of Venus Trap "Яeverse"
+  #0 {ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:1} & Choose one of your <<Neo Nectar>> rear-guards, and lock it] Look at up to five cards from the top of your deck, search for up to one <<Neo Nectar>> from among them, call it to {RC}, shuffle your deck, and that unit gets {POWER}5000 until end of turn. (The locked card is turned face down, and cannot do anything. It 
+     kind=3 circle_count=1 circle=1 keyword=26 active_kind=1 active_value=4 steps=2 s0.costs_count=2 s0.cost0.cost=0x10001 s0.cost1.zone=0x30001 s0.cost1.filters=1 s0.cost1.filter=16 s0.cost1.filter_value=25 s0.cost1.cost=0x10022 s0.effects_count=1 s0.e0.target=0x190001 s0.e0.target_number=5 s0.e0.action=9 s1.selects_count=1 s1.sel0.zone=0x1a0000 s1.sel0.filters=1 s1.sel0.filter=16 s1.sel0.filter_value=25 s1.sel0.number=0x10002 s1.sel0.chooser=256 s1.effects_count=3 s1.e0.target=0x1b0000 s1.e0.action=4 s1.e1.target=1 s1.e1.action=12 s1.e2.target=0x6b0000 s1.e2.action=1 s1.e2.amount=5000 s1.e2.duration=1
+  #1 {ACT}{{VC}}:[{CB:1}] This unit gets {POWER}2000 until end of turn.
+     kind=3 circle_count=1 circle=1 steps=1 s0.costs_count=1 s0.cost0.cost=0x10001 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=2000 s0.e0.duration=1
+  #2 {CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)
+     kind=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x10095 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=52
+
+BT14/019 id 17319 Deep Green Lord, Master Wisteria
+  #0 {AUTO}{LB:4}(This ability is active if you have four or more damage):[{CB:1}] When a <<Neo Nectar>> rides this unit, you may pay the cost. If you do, choose up to two of your <<Neo Nectar>> rear-guards, search your deck for up to one card with the same name as each of those cards, call them to separate {RC}, shuffle your deck, choose your vanguard, and that unit gets {POWER}10000 until end of turn
+     kind=2 keyword=26 active_kind=1 active_value=4 flags=0x10000 t0.join=1 t0.event=5 t0.filters=1 t0.filter=16 t0.filter_value=25 steps=3 s0.costs_count=1 s0.cost0.cost=0x10001 s0.selects_count=1 s0.sel0.zone=0x30001 s0.sel0.filters=1 s0.sel0.filter=16 s0.sel0.filter_value=25 s0.sel0.number=0x20001 s0.sel0.chooser=256 s1.selects_count=1 s1.sel0.zone=0x5001f s1.sel0.number=0x20002 s1.sel0.chooser=256 s1.effects_count=2 s1.e0.target=0x1b0000 s1.e0.action=4 s1.e1.target=1 s1.e1.action=12 s2.selects_count=1 s2.sel0.zone=0x20001 s2.sel0.number=0x10001 s2.effects_count=1 s2.e0.target=0x1b0000 s2.e0.action=1 s2.e0.amount=10000 s2.e0.duration=1
+  #1 {AUTO}{{VC}}:When this unit is boosted ({i:38}) by a <<Neo Nectar>>, this unit gets {POWER}2000 until end of that battle.
+     kind=2 circle_count=1 circle=1 t0.join=1 t0.scope=1 t0.event=54 t0.filters=1 t0.filter=16 t0.filter_value=25 steps=1 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=2000 s0.e0.duration=2
+  #2 {CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)
+     kind=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x10095 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=52
+
+BT14/020 id 17320 Red Rose Musketeer, Antonio
+  #0 {CONT}:Sentinel (You may only have up to four cards with "{CONT}:Sentinel" in a deck.)
+     kind=1 keyword=1
+  #1 {AUTO}:[Choose a <<Neo Nectar>> from your hand, and discard it] When this unit is placed on {GC}, you may pay the cost. If you do, choose one of your <<Neo Nectar>> that is being attacked, and that unit cannot be hit until end of that battle.
+     kind=2 t0.join=1 t0.scope=1 t0.event=6 steps=1 s0.costs_count=1 s0.cost0.zone=0x40001 s0.cost0.filters=1 s0.cost0.filter=16 s0.cost0.filter_value=25 s0.cost0.cost=0x10003 s0.selects_count=1 s0.sel0.zone=0x250000 s0.sel0.filters=1 s0.sel0.filter=16 s0.sel0.filter_value=25 s0.sel0.number=0x10001 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=13 s0.e0.duration=2
+
+BT14/040 id 17340 White Rose Musketeer, Alberto
+  #0 {AUTO}{{VC}/{RC}}:When this unit's attack hits a vanguard, if you have a <<Neo Nectar>> vanguard, choose a card from your damage zone, and turn it face up.
+     kind=2 circle_count=2 circle=0x20001 t0.join=1 t0.event=14 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=25 s0.c0.kind=5 s0.selects_count=1 s0.sel0.zone=0x70003 s0.sel0.number=0x10001 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=128
+
+BT14/041 id 17341 Maiden of Cherry Bloom
+  #0 {AUTO}{{VC}/{RC}}:[{CB:1} & Soul-Blast 1] When this unit's attack hits a vanguard, if you have a <<Neo Nectar>> vanguard, you may pay the cost. If you do, search your deck for up to one card named "Maiden of Cherry Stone", call it to {RC} at {REST}, and shuffle your deck.
+     kind=2 circle_count=2 circle=0x20001 flags=0x10000 t0.join=1 t0.event=14 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=25 s0.c0.kind=5 s0.costs_count=2 s0.cost0.cost=0x10001 s0.cost1.cost=0x10002 s0.selects_count=1 s0.sel0.zone=0x50001 s0.sel0.filters=1 s0.sel0.filter=1 s0.sel0.filter_value=17342 s0.sel0.number=0x10002 s0.sel0.chooser=256 s0.effects_count=2 s0.e0.target=0x1b0000 s0.e0.action=29 s0.e1.target=1 s0.e1.action=12
+
+BT14/042 id 17342 Maiden of Cherry Stone
+  #0 {AUTO}{{RC}}:[Put this unit on the top of your deck] When an attack hits a vanguard during the battle that this unit boosted ({i:38}), if you have a <<Neo Nectar>> vanguard, you may pay the cost. If you do, search your deck for up to one card named "Maiden of Cherry Bloom", call it to {RC} at {REST}, and shuffle your deck.
+     kind=2 circle_count=1 circle=2 flags=0x10000 t0.join=1 t0.event=30 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=25 s0.c0.kind=5 s0.costs_count=1 s0.cost0.zone=0x210000 s0.cost0.cost=0x10014 s0.selects_count=1 s0.sel0.zone=0x50001 s0.sel0.filters=1 s0.sel0.filter=1 s0.sel0.filter_value=17341 s0.sel0.number=0x10002 s0.sel0.chooser=256 s0.effects_count=2 s0.e0.target=0x1b0000 s0.e0.action=29 s0.e1.target=1 s0.e1.action=12
+
+BT14/098 id 17398 Jack in Pumpkin
+  #0 {AUTO}{{VC}/{RC}}:[{CB:1}-<<Neo Nectar>>] When this unit attacks, if you have a <<Neo Nectar>> vanguard, you may pay the cost. If you do, this unit gets {POWER}4000 until end of that battle.
+     kind=2 circle_count=2 circle=0x20001 flags=0x10000 t0.join=1 t0.event=3 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=25 s0.c0.kind=5 s0.costs_count=1 s0.cost0.filters=1 s0.cost0.filter=16 s0.cost0.filter_value=25 s0.cost0.cost=0x10001 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=4000 s0.e0.duration=2
+
+BT14/099 id 17399 Lotus Druid
+  #0 {AUTO}:When this unit is placed on {RC}, choose one of your other <<Neo Nectar>>, and that unit gets {POWER}2000 until end of turn.
+     kind=2 t0.join=1 t0.event=2 steps=1 s0.selects_count=1 s0.sel0.zone=0x10006 s0.sel0.filters=1 s0.sel0.filter=16 s0.sel0.filter_value=25 s0.sel0.number=0x10001 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=1 s0.e0.amount=2000 s0.e0.duration=1
+
+BT14/100 id 17400 Maiden of Physalis
+  #0 {AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})
+     kind=2 flags=0x10000 t0.join=1 t0.event=330 steps=1 s0.selects_count=1 s0.sel0.zone=0x230000 s0.sel0.number=0x10002 s0.sel0.chooser=256 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=4
+  #1 {AUTO}{{RC}}:[Put this unit into your soul] When an attack hits a vanguard during the battle that this unit boosted ({i:38}), if you have a <<Neo Nectar>> vanguard, you may pay the cost. If you do, look at up to five cards from the top of your deck, search for up to one grade 1 <<Neo Nectar>> from among them, call it to {RC} at {REST}, and shuffle your deck.
+     kind=2 circle_count=1 circle=2 flags=0x10000 t0.join=1 t0.scope=1 t0.event=30 steps=2 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=25 s0.c0.kind=5 s0.costs_count=1 s0.cost0.zone=0x210000 s0.cost0.cost=0x10004 s0.effects_count=1 s0.e0.target=0x190001 s0.e0.target_number=5 s0.e0.action=9 s1.selects_count=1 s1.sel0.zone=0x1a0009 s1.sel0.filters=1 s1.sel0.filter=16 s1.sel0.filter_value=25 s1.sel0.grade=1 s1.sel0.grade_compare=5 s1.sel0.number=0x10002 s1.sel0.chooser=256 s1.effects_count=2 s1.e0.target=0x1b0000 s1.e0.action=29 s1.e1.target=1 s1.e1.action=12
+
+BT14/101 id 17401 Maiden of Eggplant
+
+BT14/102 id 17402 Blue Rose Musketeer, Ernst
+  #0 {ACT}{{RC}}:[{CB:1} & Put this unit on the bottom of your deck] If you have a <<Neo Nectar>> vanguard, look at up to four cards from the top of your deck, search for up to one card with "Musketeer" in its card name from among them, call it to {RC}, and shuffle your deck.
+     kind=3 circle_count=1 circle=2 steps=2 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=25 s0.c0.kind=5 s0.costs_count=2 s0.cost0.cost=0x10001 s0.cost1.zone=0x210000 s0.cost1.cost=0x1000b s0.effects_count=1 s0.e0.target=0x190001 s0.e0.target_number=4 s0.e0.action=9 s1.selects_count=1 s1.sel0.zone=0x1a0000 s1.sel0.filters=1 s1.sel0.filter=2 s1.sel0.filter_value=167 s1.sel0.number=0x10002 s1.sel0.chooser=256 s1.effects_count=2 s1.e0.target=0x1b0000 s1.e0.action=4 s1.e1.target=1 s1.e1.action=12
+
+######## royal_paladin
+
+BT14/001 id 17301 Broken Heart Jewel Knight, Ashlei "Яeverse"
+  #0 {ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:1} & Choose one of your rear-guards with "Jewel Knight" in its card name, and lock it] Choose up to one rear-guard in your opponent's front row, retire it, search your deck for up to one card with "Jewel Knight" in its card name, call it to {RC}, and shuffle your deck. This ability cannot be used for the rest of that tu
+     kind=3 circle_count=1 circle=1 keyword=26 active_kind=1 active_value=4 flags=1 steps=2 s0.costs_count=2 s0.cost0.cost=0x10001 s0.cost1.zone=0x30001 s0.cost1.filters=1 s0.cost1.filter=2 s0.cost1.filter_value=192 s0.cost1.cost=0x10022 s0.selects_count=1 s0.sel0.zone=0x3000f s0.sel0.number=0x10001 s0.sel0.chooser=256 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=15 s1.selects_count=1 s1.sel0.zone=0x50001 s1.sel0.filters=1 s1.sel0.filter=2 s1.sel0.filter_value=192 s1.sel0.number=0x10002 s1.sel0.chooser=256 s1.effects_count=2 s1.e0.target=0x1b0000 s1.e0.action=4 s1.e1.target=1 s1.e1.action=12
+  #1 {CONT}{{VC}}:If you have a card named "Pure Heart Jewel Knight, Ashlei" in your soul, this unit gets {POWER}2000.
+     kind=1 circle_count=1 circle=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x80001 s0.c0.filters=1 s0.c0.filter=2 s0.c0.filter_value=280 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=2000
+  #2 {CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)
+     kind=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x10095 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=52
+
+BT14/009 id 17309 Sanctuary of Light, Planetal Dragon
+  #0 {AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):When this unit attacks a vanguard, all of your units with "Sanctuary of Light" in its card name gets {POWER}3000 until end of turn.
+     kind=2 circle_count=1 circle=1 keyword=26 active_kind=1 active_value=4 t0.join=1 t0.event=12 steps=1 s0.effects_count=1 s0.e0.target=0x10001 s0.e0.target_filters=1 s0.e0.target_filter=2 s0.e0.target_filter_value=277 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=1
+  #1 {AUTO}:[{CB:2}] When this unit is placed on {VC}, you may pay the cost. If you do, search your deck for up to one card with "Sanctuary of Light" in its card name, call it to {RC}, and shuffle your deck.
+     kind=2 flags=0x10000 t0.join=1 t0.scope=1 t0.event=1 t1.scope=1 steps=1 s0.costs_count=1 s0.cost0.cost=0x20001 s0.selects_count=1 s0.sel0.zone=0x50001 s0.sel0.filters=1 s0.sel0.filter=2 s0.sel0.filter_value=277 s0.sel0.number=0x10002 s0.sel0.chooser=256 s0.effects_count=2 s0.e0.target=0x1b0000 s0.e0.action=4 s0.e1.target=1 s0.e1.action=12
+  #2 {CONT}{{VC}}:If you have a card named "Sanctuary of Light, Determinator" in your soul, this unit gets {POWER}1000.
+     kind=1 circle_count=1 circle=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x80001 s0.c0.filters=1 s0.c0.filter=1 s0.c0.filter_value=17321 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=1000
+
+BT14/010 id 17310 Banding Jewel Knight, Miranda
+  #0 {AUTO}{{RC}}:When this unit attacks, if you have a vanguard with "Ashlei" in its card name, this unit gets {POWER}2000 until end of that battle.
+     kind=2 circle_count=1 circle=2 t0.join=1 t0.event=3 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=2 s0.c0.filter_value=275 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=2000 s0.e0.duration=2
+  #1 {AUTO}{{RC}}:When this unit's attack hits a vanguard, if you have a vanguard with "Ashlei" in its card name, choose one of your <<Royal Paladin>>, and that unit gets {POWER}3000 until end of turn.
+     kind=2 circle_count=1 circle=2 t0.join=1 t0.scope=1 t0.event=14 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=2 s0.c0.filter_value=275 s0.c0.kind=5 s0.selects_count=1 s0.sel0.zone=0x10001 s0.sel0.filters=1 s0.sel0.filter=16 s0.sel0.filter_value=2 s0.sel0.number=0x10001 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=1
+
+BT14/011 id 17311 Summoning Jewel Knight, Gloria
+  #0 {CONT}:Sentinel (You may only have up to four cards with "{CONT}:Sentinel" in a deck.)
+     kind=1 keyword=1
+  #1 {AUTO}:[{CB:1}] When this unit is placed on {GC} from hand, if you have a <<Royal Paladin>> vanguard, you may pay the cost. If you do, reveal five cards from the top of your deck. Call all <<Royal Paladin>> to {GC} at {REST} from among them, and put the rest into your drop zone.
+     kind=2 flags=0x10000 t0.join=1 t0.scope=1 t0.event=283 steps=2 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=2 s0.c0.kind=5 s0.costs_count=1 s0.cost0.cost=0x10001 s0.effects_count=1 s0.e0.target=0x190001 s0.e0.target_number=5 s0.e0.action=8 s1.effects_count=2 s1.e0.target=0x1e0000 s1.e0.target_filters=1 s1.e0.target_filter=16 s1.e0.target_filter_value=2 s1.e0.action=136 s1.e1.target=0x1e0000 s1.e1.action=27
+
+BT14/021 id 17321 Sanctuary of Light, Determinator
+  #0 {CONT}{{VC}}:If you have a card named "Sanctuary of Light, Little Storm" in your soul, this unit gets {POWER}1000.
+     kind=1 circle_count=1 circle=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x80001 s0.c0.filters=1 s0.c0.filter=1 s0.c0.filter_value=17346 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=1000
+  #1 {AUTO}:When this unit rides a card named "Sanctuary of Light, Little Storm", if you have a card named "Sanctuary of Light, Planet Lancer" in your soul, search your deck for up to one card with "Sanctuary of Light" in its card name, call it to {RC}, and shuffle your deck.
+     kind=2 t0.join=1 t0.scope=1 t0.event=4 t0.filters=1 t0.filter=1 t0.filter_value=17346 steps=1 s0.conditions_count=1 s0.c0.zone=0x80001 s0.c0.filters=1 s0.c0.filter=1 s0.c0.filter_value=17323 s0.c0.kind=5 s0.selects_count=1 s0.sel0.zone=0x50001 s0.sel0.filters=1 s0.sel0.filter=2 s0.sel0.filter_value=277 s0.sel0.number=0x10002 s0.sel0.chooser=256 s0.effects_count=2 s0.e0.target=0x1b0000 s0.e0.action=4 s0.e1.target=1 s0.e1.action=12
+
+BT14/022 id 17322 Linking Jewel Knight, Tilda
+  #0 {AUTO}{{RC}}:[{CB:1}] When your grade 3 unit with "Jewel Knight" in its card name is placed on {VC}, you may pay the cost. If you do, search your deck for up to one grade 1 or less <<Royal Paladin>>, call it to {RC}, and shuffle your deck.
+     kind=2 circle_count=1 circle=2 flags=0x10000 t0.join=1 t0.event=119 t0.filters=2 t0.filter=0x10002 t0.filter_value=192 t0.filter2=22 t0.filter2_value=3 steps=1 s0.costs_count=1 s0.cost0.cost=0x10001 s0.selects_count=1 s0.sel0.zone=0x50009 s0.sel0.filters=1 s0.sel0.filter=16 s0.sel0.filter_value=2 s0.sel0.grade=1 s0.sel0.grade_compare=2 s0.sel0.number=0x10002 s0.sel0.chooser=256 s0.effects_count=2 s0.e0.target=0x1b0000 s0.e0.action=4 s0.e1.target=1 s0.e1.action=12
+
+BT14/023 id 17323 Sanctuary of Light, Planet Lancer
+  #0 {AUTO}:When a card named "Sanctuary of Light, Little Storm" rides this unit, look at up to seven cards from the top of your deck, search for up to one card named "Sanctuary of Light, Planetal Dragon" or "Sanctuary of Light, Determinator" from among them, reveal it to your opponent, put it into your hand, and shuffle your deck.
+     kind=2 t0.join=1 t0.event=5 t0.filters=1 t0.filter=1 t0.filter_value=17346 steps=2 s0.effects_count=1 s0.e0.target=0x190001 s0.e0.target_number=7 s0.e0.action=9 s1.selects_count=1 s1.sel0.zone=0x1a0000 s1.sel0.filters=2 s1.sel0.filter=0x20001 s1.sel0.filter_value=17309 s1.sel0.filter2=1 s1.sel0.filter2_value=17321 s1.sel0.number=0x10001 s1.sel0.chooser=256 s1.effects_count=2 s1.e0.target=0x1b0000 s1.e0.action=11 s1.e1.target=1 s1.e1.action=12
+  #1 {AUTO}:When a <<Royal Paladin>> not named "Sanctuary of Light, Little Storm" rides this unit, you may call this card to {RC}.
+     kind=2 flags=0x10000 t0.join=1 t0.scope=1 t0.event=5 t0.filters=2 t0.filter=0x10003 t0.filter_value=17346 t0.filter2=16 t0.filter2_value=2 steps=1 s0.selects_count=1 s0.sel0.zone=0x230000 s0.sel0.number=0x10002 s0.sel0.chooser=256 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=4
+
+BT14/043 id 17343 Knight of Frevor, Hector
+  #0 {AUTO}{{VC}}:When this unit's drive check reveals a <<Royal Paladin>>, this unit gets {POWER}2000 until end of that battle.
+     kind=2 circle_count=1 circle=1 t0.join=1 t0.event=337 t0.filters=1 t0.filter=16 t0.filter_value=2 steps=1 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=2000 s0.e0.duration=2
+
+BT14/044 id 17344 Mystical Hermit
+  #0 {AUTO}{{RC}}:When this unit's attack hits a vanguard, choose one of your <<Royal Paladin>>, and that unit gets {POWER}3000 until end of turn.
+     kind=2 circle_count=1 circle=2 t0.join=1 t0.event=14 steps=1 s0.selects_count=1 s0.sel0.zone=0x10001 s0.sel0.filters=1 s0.sel0.filter=16 s0.sel0.filter_value=2 s0.sel0.number=0x10001 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=1
+
+BT14/045 id 17345 Jewel Knight, Tranmy
+  #0 {AUTO}:[{CB:1}] When this unit is placed on {VC} or {RC}, if you have a <<Royal Paladin>> vanguard, you may pay the cost. If you do, put the top card of your deck into your damage zone, and at the end of that turn, choose a card from your damage zone, return it to your deck, and shuffle your deck.
+     kind=2 t0.join=2 t0.event=1 t1.join=2 t1.event=2 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=2 s0.c0.kind=5 s0.costs_count=1 s0.cost0.cost=0x10001 s0.effects_count=2 s0.e0.target=0x190001 s0.e0.target_number=1 s0.e0.action=137 s0.e1.target=0x210000 s0.e1.action=65 s0.e1.amount=1
+  #1 (hidden) hidden row #1: a damage card back to the deck, shuffle (BT09/046#0's)
+     t0.join=1 t0.scope=1 t0.event=35 steps=1 s0.selects_count=1 s0.sel0.zone=0x70001 s0.sel0.number=0x10001 s0.effects_count=2 s0.e0.target=0x1b0000 s0.e0.action=105 s0.e1.target=1 s0.e1.action=12
+
+BT14/046 id 17346 Sanctuary of Light, Little Storm
+  #0 {CONT}{{VC}}:If you have a card named "Sanctuary of Light, Planet Lancer" in your soul, this unit gets {POWER}1000.
+     kind=1 circle_count=1 circle=1 steps=1 s0.conditions_count=1 s0.c0.zone=0x80001 s0.c0.filters=1 s0.c0.filter=1 s0.c0.filter_value=17323 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x210000 s0.e0.action=1 s0.e0.amount=1000
+  #1 {AUTO}:When a grade 2 <<Royal Paladin>> not named "Sanctuary of Light, Determinator" rides this unit, if you have a card named "Sanctuary of Light, Planet Lancer" in your soul, look at up to seven cards from the top of your deck, search for up to one card named "Sanctuary of Light, Determinator" from among them, ride it, and shuffle your deck.
+     kind=2 t0.join=1 t0.scope=1 t0.event=5 t0.filters=2 t0.filter=0x10003 t0.filter_value=17321 t0.filter2=22 t0.filter2_value=2 steps=2 s0.conditions_count=1 s0.c0.zone=0x80001 s0.c0.filters=1 s0.c0.filter=1 s0.c0.filter_value=17323 s0.c0.kind=5 s0.effects_count=1 s0.e0.target=0x190001 s0.e0.target_number=7 s0.e0.action=9 s1.selects_count=1 s1.sel0.zone=0x1a0000 s1.sel0.filters=1 s1.sel0.filter=1 s1.sel0.filter_value=17321 s1.sel0.number=0x10001 s1.sel0.chooser=256 s1.effects_count=2 s1.e0.target=0x1b0000 s1.e0.action=132 s1.e1.target=1 s1.e1.action=12
+
+BT14/047 id 17347 Jewel Knight, Melmy
+  #0 {AUTO}:[{CB:1}] When this unit is placed on {VC} or {RC}, if you have a <<Royal Paladin>> vanguard, you may pay the cost. If you do, put the top card of your deck into your damage zone, and at the end of that turn, choose a card from your damage zone, return it to your deck, and shuffle your deck.
+     kind=2 t0.join=2 t0.event=1 t1.join=2 t1.event=2 steps=1 s0.conditions_count=1 s0.c0.zone=0x20001 s0.c0.filters=1 s0.c0.filter=16 s0.c0.filter_value=2 s0.c0.kind=5 s0.costs_count=1 s0.cost0.cost=0x10001 s0.effects_count=2 s0.e0.target=0x190001 s0.e0.target_number=1 s0.e0.action=137 s0.e1.target=0x210000 s0.e1.action=65 s0.e1.amount=1
+  #1 (hidden) hidden row #1: a damage card back to the deck, shuffle (BT09/046#0's)
+     t0.join=1 t0.scope=1 t0.event=35 steps=1 s0.selects_count=1 s0.sel0.zone=0x70001 s0.sel0.number=0x10001 s0.effects_count=2 s0.e0.target=0x1b0000 s0.e0.action=105 s0.e1.target=1 s0.e1.action=12
+
+BT14/048 id 17348 Security Jewel Knight, Alwain
+  #0 {ACT}{{RC}}:[Choose a grade 3 card with "Ashlei" in its card name from your drop zone, and put it on the bottom of your deck] If you have a <<Royal Paladin>> vanguard, choose one of your grade 3 units with "Ashlei" in its card name, and that unit gets {POWER}5000 until end of turn.
+     kind=3 circle_count=1 circle=2 steps=2 s0.costs_count=1 s0.cost0.zone=0x60009 s0.cost0.filters=1 s0.cost0.filter=2 s0.cost0.filter_value=275 s0.cost0.grade=3 s0.cost0.grade_compare=5 s0.cost0.cost=0x1000b s1.conditions_count=1 s1.c0.zone=0x20001 s1.c0.filters=1 s1.c0.filter=16 s1.c0.filter_value=2 s1.c0.kind=5 s1.selects_count=1 s1.sel0.zone=0x10009 s1.sel0.filters=1 s1.sel0.filter=2 s1.sel0.filter_value=275 s1.sel0.grade=3 s1.sel0.grade_compare=5 s1.sel0.number=0x10001 s1.effects_count=1 s1.e0.target=0x1b0000 s1.e0.action=1 s1.e0.amount=5000 s1.e0.duration=1
+
+BT14/049 id 17349 Desire Jewel Knight, Heloise
+  #0 {AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})
+     kind=2 flags=0x10000 t0.join=1 t0.event=330 steps=1 s0.selects_count=1 s0.sel0.zone=0x230000 s0.sel0.number=0x10002 s0.sel0.chooser=256 s0.effects_count=1 s0.e0.target=0x1b0000 s0.e0.action=4
+  #1 {AUTO}{{RC}}:When this unit boosts ({i:38}), if the number of your other "Jewel Knight" rear-guards is three or more, the boosted ({i:38}) unit gets {POWER}3000 until end of that battle.
+     kind=2 circle_count=1 circle=2 t0.join=1 t0.scope=1 t0.event=7 steps=1 s0.conditions_count=1 s0.c0.zone=0x30006 s0.c0.filters=1 s0.c0.filter=2 s0.c0.filter_value=192 s0.c0.kind=7 s0.c0.count=3 s0.c0.count_compare=1 s0.effects_count=1 s0.e0.target=0x2b0000 s0.e0.action=1 s0.e0.amount=3000 s0.e0.duration=2
+
+BT14/050 id 17350 Jewel Knight, Noble Stinger
+
+BT14/051 id 17351 Jewel Knight, Sacred Unicorn
+
+BT14/052 id 17352 Jewel Knight, Opt Harpist
+
+BT14/053 id 17353 Jewel Knight, Hilmy
+  #0 (You may only have up to four cards with "{i:4}HEAL" in a deck.)
+     

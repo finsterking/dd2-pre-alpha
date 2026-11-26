@@ -1,0 +1,76 @@
+{
+  "code": "BT11/022",
+  "id": 13222,
+  "base": "BT09/005",
+  "ability_table": "BT09",
+  "name": "Reverse Aura Phoenix",
+  "name_jp": "リバースオーラ・フェニックス",
+  "reading_jp": "リバースオーラ・フェニックス",
+  "flavor": "",
+  "illustrator": "Morechand",
+  "art": "../../art/printed/BT11_022_en.png",
+  "art_jp": "../../art/printed/BT11_022_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 4,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 55,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "FirePillar"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT01/028#0",
+      "steps": {
+        "0": "BT02/042#0:0",
+        "1": "BT02/042#0:1",
+        "2": "BT02/042#0:1"
+      },
+      "entries": {
+        "steps[0].costs[0]": "BT07/007#0:steps[0].costs[0]",
+        "steps[1].effects[0]": "BT07/048#0:steps[0].effects[0]",
+        "steps[1].effects[1]": "BT04/034#0:steps[0].effects[0]",
+        "steps[2].effects[0]": "BT07/048#0:steps[0].effects[0]",
+        "steps[2].effects[1]": "BT09/007#0:steps[0].effects[0]"
+      },
+      "set": {
+        "steps": 3,
+        "flags": "0x10000",
+        "steps[0].costs[0].zone": "0x70001",
+        "steps[0].costs[0].filters": 0,
+        "steps[0].costs[0].filter": 0,
+        "steps[0].costs[0].filter_value": 0,
+        "steps[0].costs[0].cost": "0x1000b",
+        "steps[1].conditions[0].filter_value": 4,
+        "steps[1].effects[1].target": "0x210000",
+        "steps[2].conditions[0].kind": 5,
+        "steps[2].conditions[0].filter_value": 4,
+        "steps[2].effects[1].amount": 3000
+      },
+      "text": "{AUTO}{{VC}}:[Choose a card from your damage zone, and put it on the bottom of your deck] At the beginning of your main phase, you may pay the cost. If you do, put the top card of your deck into your damage zone. If the card put into the damage zone is an <<Angel Feather>>, this unit gets {POWER}3000 until end of turn, and if not, {REST} this unit.",
+      "text_jp": "{AUTO}【{VC}】：[あなたのダメージゾーンから１枚選び、山札の下に置く]あなたのメインフェイズ開始時、コストを払ってよい。払ったら、あなたの山札の上から１枚をダメージゾーンに置く。置いたカードが《エンジェルフェザー》なら、そのターン中、このユニットの{POWER}3000し、違うなら、このユニットを{REST}する。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT11_022EN",
+    "base_score": 209
+  }
+}

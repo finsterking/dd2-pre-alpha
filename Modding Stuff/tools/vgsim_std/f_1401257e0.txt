@@ -1,0 +1,181 @@
+; card_has_name  0x1401257e0-0x140125a08  (552 bytes)
+; (card, name, mode 1 eq / 2 contains / 3 not eq / 4 not contains, original, with84)
+  1401257e0  mov qword ptr [rsp + 8], rbx
+  1401257e5  mov qword ptr [rsp + 0x10], rsi
+  1401257ea  mov qword ptr [rsp + 0x18], rdi
+  1401257ef  push rbp
+  1401257f0  push r12
+  1401257f2  push r13
+  1401257f4  push r14
+  1401257f6  push r15
+  1401257f8  mov rbp, rsp
+  1401257fb  sub rsp, 0x60
+  1401257ff  movzx r14d, r9b
+  140125803  mov r15d, r8d
+  140125806  mov rbx, rdx
+  140125809  mov rdi, rcx
+  14012580c  test rcx, rcx
+  14012580f  jne loc_140125818
+  140125811  xor al, al
+  140125813  jmp loc_1401259ea
+loc_140125818:
+  140125818  call 0x1403a41f0                                     ; game_alloc
+  14012581d  mov qword ptr [rbp - 0x28], rax
+  140125821  xor r12d, r12d
+  140125824  mov qword ptr [rbp - 0x1c], r12
+  140125828  mov qword ptr [rbp - 0x10], r12
+  14012582c  mov rcx, qword ptr [rax]
+  14012582f  mov r9, qword ptr [rcx + 8]
+  140125833  lea r8, [rbp - 8]
+  140125837  mov edx, 0x190
+  14012583c  mov rcx, rax
+  14012583f  call r9
+  140125842  mov rsi, rax
+  140125845  test rax, rax
+  140125848  jne loc_140125870
+  14012584a  xorps xmm0, xmm0
+  14012584d  movups xmmword ptr [rbp - 0x38], xmm0
+  140125851  lea rax, [rip + 0x585d10]                            ; 0x1406ab568 "bad allocation"
+  140125858  mov qword ptr [rbp - 0x38], rax
+  14012585c  lea rax, [rip + 0x585cc5]                            ; 0x1406ab528 vtable std::exception
+  140125863  mov qword ptr [rbp - 0x40], rax
+  140125867  lea rcx, [rbp - 0x38]
+  14012586b  call 0x14060280c                                     ; sub_140602800+0xc
+loc_140125870:
+  140125870  mov r13d, 0x32
+  140125876  mov rdx, qword ptr [rbp - 0x10]
+  14012587a  test rdx, rdx
+  14012587d  je loc_1401258c0
+  14012587f  mov ecx, r13d
+  140125882  cmp dword ptr [rbp - 0x18], r13d
+  140125886  cmovl ecx, dword ptr [rbp - 0x18]
+  14012588a  movsxd r8, ecx
+  14012588d  shl r8, 3
+  140125891  mov rcx, rsi
+  140125894  call 0x140602818                                     ; sub_140602800+0x18
+  140125899  movsxd r8, dword ptr [rbp - 0x18]
+  14012589d  mov rcx, qword ptr [rbp - 0x28]
+  1401258a1  mov rax, qword ptr [rcx]
+  1401258a4  lea r8, [r8*8]
+  1401258ac  mov rdx, qword ptr [rbp - 0x10]
+  1401258b0  call qword ptr [rax + 0x30]
+  1401258b3  mov eax, dword ptr [rbp - 0x1c]
+  1401258b6  cmp eax, r13d
+  1401258b9  cmovg eax, r13d
+  1401258bd  mov dword ptr [rbp - 0x1c], eax
+loc_1401258c0:
+  1401258c0  mov qword ptr [rbp - 0x10], rsi
+  1401258c4  mov dword ptr [rbp - 0x18], r13d
+  1401258c8  movzx r9d, byte ptr [rbp + 0x50]
+  1401258cd  movzx r8d, r14b
+  1401258d1  lea rdx, [rbp - 0x28]
+  1401258d5  mov rcx, rdi
+  1401258d8  call 0x140117100                                     ; card_names
+  1401258dd  mov edx, dword ptr [rbp - 0x1c]
+  1401258e0  test al, al
+  1401258e2  je loc_140125977
+  1401258e8  test rbx, rbx
+  1401258eb  je loc_140125977
+  1401258f1  xor cl, cl
+  1401258f3  lea eax, [r15 - 3]
+  1401258f7  movzx edi, cl
+  1401258fa  mov ecx, 1
+  1401258ff  cmp eax, ecx
+  140125901  cmovbe edi, ecx
+  140125904  mov esi, r12d
+  140125907  test edx, edx
+  140125909  jle loc_14012597a
+  14012590b  mov r14, r12
+  14012590e  nop
+loc_140125910:
+  140125910  mov rax, qword ptr [rbp - 0x10]
+  140125914  mov rcx, qword ptr [rax + r14]
+  140125918  mov eax, r15d
+  14012591b  sub eax, 1
+  14012591e  je loc_14012595a
+  140125920  sub eax, 1
+  140125923  je loc_140125950
+  140125925  sub eax, 1
+  140125928  je loc_14012593e
+  14012592a  cmp eax, 1
+  14012592d  jne loc_140125977
+  14012592f  mov rdx, rbx
+  140125932  call 0x1402c8ba0                                     ; wstr_contains
+  140125937  xor al, 1
+  140125939  and dil, al
+  14012593c  jmp loc_140125968
+loc_14012593e:
+  14012593e  mov rdx, rcx
+  140125941  mov rcx, rbx
+  140125944  call 0x1402c8c50                                     ; wstr_equal
+  140125949  xor al, 1
+  14012594b  and dil, al
+  14012594e  jmp loc_140125968
+loc_140125950:
+  140125950  mov rdx, rbx
+  140125953  call 0x1402c8ba0                                     ; wstr_contains
+  140125958  jmp loc_140125965
+loc_14012595a:
+  14012595a  mov rdx, rcx
+  14012595d  mov rcx, rbx
+  140125960  call 0x1402c8c50                                     ; wstr_equal
+loc_140125965:
+  140125965  or dil, al
+loc_140125968:
+  140125968  inc esi
+  14012596a  add r14, 8
+  14012596e  mov edx, dword ptr [rbp - 0x1c]
+  140125971  cmp esi, edx
+  140125973  jl loc_140125910
+  140125975  jmp loc_14012597a
+loc_140125977:
+  140125977  xor dil, dil
+loc_14012597a:
+  14012597a  test edx, edx
+  14012597c  jns loc_1401259a4
+  14012597e  movsxd rcx, edx
+  140125981  shl rcx, 3
+  140125985  neg edx
+  140125987  mov r8d, edx
+  14012598a  nop word ptr [rax + rax]
+loc_140125990:
+  140125990  mov rax, qword ptr [rbp - 0x10]
+  140125994  xor edx, edx
+  140125996  mov qword ptr [rax + rcx], rdx
+  14012599a  lea rcx, [rcx + 8]
+  14012599e  sub r8, 1
+  1401259a2  jne loc_140125990
+loc_1401259a4:
+  1401259a4  mov dword ptr [rbp - 0x1c], r12d
+  1401259a8  mov rsi, qword ptr [rbp - 0x10]
+  1401259ac  test rsi, rsi
+  1401259af  je loc_1401259e6
+  1401259b1  movsxd rbx, dword ptr [rbp - 0x18]
+  1401259b5  test ebx, ebx
+  1401259b7  cmovs r12d, ebx
+  1401259bb  movsxd r8, r12d
+  1401259be  shl r8, 3
+  1401259c2  mov rdx, rsi
+  1401259c5  xor ecx, ecx
+  1401259c7  call 0x140602818                                     ; sub_140602800+0x18
+  1401259cc  mov rcx, qword ptr [rbp - 0x28]
+  1401259d0  mov r8, qword ptr [rcx]
+  1401259d3  mov r10, qword ptr [r8 + 0x30]
+  1401259d7  lea r8, [rbx*8]
+  1401259df  mov rdx, rsi
+  1401259e2  call r10
+  1401259e5  nop
+loc_1401259e6:
+  1401259e6  movzx eax, dil
+loc_1401259ea:
+  1401259ea  lea r11, [rsp + 0x60]
+  1401259ef  mov rbx, qword ptr [r11 + 0x30]
+  1401259f3  mov rsi, qword ptr [r11 + 0x38]
+  1401259f7  mov rdi, qword ptr [r11 + 0x40]
+  1401259fb  mov rsp, r11
+  1401259fe  pop r15
+  140125a00  pop r14
+  140125a02  pop r13
+  140125a04  pop r12
+  140125a06  pop rbp
+  140125a07  ret

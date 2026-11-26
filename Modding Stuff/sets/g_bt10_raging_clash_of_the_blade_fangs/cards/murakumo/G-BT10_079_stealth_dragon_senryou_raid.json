@@ -1,0 +1,60 @@
+{
+  "code": "G-BT10/079",
+  "id": 25179,
+  "base": "BT09/047",
+  "ability_table": "BT09",
+  "name": "Stealth Dragon, Senryou Raid",
+  "name_jp": "忍竜 センリョウレイド",
+  "reading_jp": "忍竜 センリョウレイド",
+  "flavor": "",
+  "illustrator": "Moopic",
+  "art": "../../art/printed/G-BT10_079_en.png",
+  "art_jp": "../../art/printed/G-BT10_079_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 2,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15741#0",
+      "_note": "Super mod row G-BT10/079#0 (their card 15741), imported as is; remapped steps[0].conditions[0].filter_value = 459",
+      "set": {
+        "steps[0].conditions[0].filter_value": 459
+      },
+      "text": "{AUTO}{{RC}}:[{REST} this unit] At the end of your turn, if you have a vanguard with \"Hyakki\" in its card name, you may pay the cost. If you do, draw a card, and retire this unit.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットを{REST}する]あなたのターンの終了時、あなたの「ヒャッキ」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、１枚引き、このユニットを退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "super:15741#1",
+      "_note": "Super mod row G-BT10/079#1 (their card 15741), imported as is",
+      "text": "{ACT}{{RC}}:[{SB:1} & Rest] this unit] Choose one of your grade 3 or greater units, and it gets {POWER}5000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】：[{SB:1}，このユニットを{REST}する]あなたのグレード３以上のユニットを１枚選び、そのターン中、{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT10_079EN",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "code": "MB/065",
+  "id": 27329,
+  "base": "BT01/037",
+  "ability_table": "BT09",
+  "name": "Zombie Whale of the Ocean Depths",
+  "name_jp": "海淵のゾンビホエール",
+  "reading_jp": "海淵のゾンビホエール",
+  "flavor": "",
+  "illustrator": "南保あたる",
+  "art": "../../art/printed/MB_065_en.png",
+  "art_jp": "../../art/printed/MB_065_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 20,
+    "grade": 3,
+    "power": 12000,
+    "shield": 0,
+    "race": 38,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17269#0",
+      "_note": "Super mod row MB/065#0 (their card 17269), imported as is",
+      "text": "{AUTO}:Hollow (When this unit is placed on {RC}, you may have it become hollowed. If you do, retire it at the end of turn)",
+      "text_jp": "{AUTO}：亡霊（{RC}に登場時、亡霊状態にしてよい。そうしたら、ターン終了時に退却）",
+      "_hand": true
+    },
+    {
+      "from": "super:17269#1",
+      "_note": "Super mod row MB/065#1 (their card 17269), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002, steps[0].effects[0].action = 918, steps[0].effects[0].cond_kind = 0",
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002",
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "{AUTO}{{RC}}{GB:1}:When this unit attacks a vanguard, if this unit is hollowed, this unit gets {POWER}1000 until end of that battle for every two cards in your drop zone.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：このユニットがヴァンガードにアタックした時、このユニットが亡霊状態なら、あなたのドロップゾーン２枚につき、そのバトル中、このユニットの{POWER}1000。",
+      "_hand": true
+    },
+    {
+      "from": "super:17269#2",
+      "_note": "Super mod row MB/065#2 (their card 17269), imported as is",
+      "text": "{CONT}{{VC}/{RC}}:If the number of cards in your drop zone is five or less, this unit gets {i:11}3000.",
+      "text_jp": "{CONT}【{VC}/{RC}】：あなたのドロップゾーンが５枚以下なら、このユニットの{i:11}3000。",
+      "_hand": true
+    },
+    {
+      "from": "super:17269#3",
+      "_note": "Super mod hidden row MB/065#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Zombie"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "mb_065",
+    "base_score": 183
+  }
+}

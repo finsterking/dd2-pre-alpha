@@ -1,0 +1,61 @@
+{
+  "code": "BT17/111",
+  "id": 12811,
+  "base": "BT08/027",
+  "ability_table": "BT09",
+  "name": "Metalborg, Mec Rogue",
+  "name_jp": "鋼闘機 メックローグ",
+  "reading_jp": "鋼闘機 メックローグ",
+  "flavor": "",
+  "illustrator": "イーベル",
+  "art": "../../art/printed/BT17_111_en.png",
+  "art_jp": "../../art/printed/BT17_111_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "D-LBT01/053#0",
+      "set": {
+        "triggers[0].event": 908,
+        "steps[0].effects[0].amount": 5000
+      },
+      "_note": "D-LBT01/053#0 (RC: on an event, +N EOT) on event 908 (your vanguard performed Legion), +5000",
+      "text": "{AUTO}{{RC}}:When your vanguard Legion, this unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：あなたのヴァンガードが双闘した時、そのターン中、このユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT17_111EN",
+    "base_score": 208
+  }
+}

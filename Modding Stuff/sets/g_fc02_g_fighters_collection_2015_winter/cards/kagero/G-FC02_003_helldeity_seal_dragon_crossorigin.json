@@ -1,0 +1,75 @@
+{
+  "code": "G-FC02/003",
+  "id": 22153,
+  "base": "BT01/004",
+  "ability_table": "BT09",
+  "name": "Helldeity Seal Dragon, Crossorigin",
+  "name_jp": "神獄封竜 クロスオリジン",
+  "reading_jp": "神獄封竜 クロスオリジン",
+  "flavor": "",
+  "illustrator": "lack",
+  "art": "../../art/printed/G-FC02_003_en.png",
+  "art_jp": "../../art/printed/G-FC02_003_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 60,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:25927#1",
+      "set": {
+        "steps[0].conditions[0].filter_value": 215,
+        "steps[1].conditions[0].filter_value": 215,
+        "steps[2].conditions[0].filter_value": 215,
+        "steps[3].conditions[0].filter_value": 215,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x360006",
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[0].zone": "0x360006",
+        "steps[2].conditions[0].kind": 5,
+        "steps[2].conditions[0].zone": "0x360006",
+        "steps[3].conditions[0].kind": 5,
+        "steps[3].conditions[0].zone": "0x360006",
+        "steps[0].selects[0].number": 62324737,
+        "steps[0].effects_count": 1,
+        "steps[2].selects[0].number": 62586882
+      },
+      "_note": "Super row 25927#1: retire up to 951 opponent's RGs; opponent reveals 4, calls 955 grade 2 of them (chooser 1) to separate RCs, shuffles their deck (12 on 14); 2+ grade 2 opponent RGs -> crit +1",
+      "_close": "exact (numbers 951 / 955, G test engine)",
+      "text": "{ACT}{{VC}}{1/TURN}:[{CB:1} & Choose a face down card from your G zone, and turn it face up] If you have a heart card with \"Seal Dragon\" in its card name, for each face up card named \"Helldeity Seal Dragon, Crossorigin\" in your G zone, choose up to one of your opponent's rear-guards, and retire it. Your opponent reveals four cards from the top of his or her deck, and chooses a grade 2 card from among them for each unit put into the drop zone with this effect. Your opponent calls the chosen cards to separate open {RC}, and shuffles his or her deck. If your opponent has two or more grade 2 rear-guards, this unit gets {CRIT}1 until end of turn.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{CB:1}，Ｇゾーンから裏のカードを１枚選び、表にする]あなたの「封竜」を含むハーツカードがあるなら、Ｇゾーンの表の「神獄封竜 クロスオリジン」１枚につき、相手のリアガードを１枚まで選び、退却させる。相手は自分の山札の上から４枚公開し、その中から、この効果でドロップゾーンに置かれたユニット１枚につき、グレード２のカードを１枚選ぶ。相手はその選んだカードをユニットのいない別々の{RC}にコールし、その山札をシャッフルする。相手のグレード２のリアガードが２枚以上なら、そのターン中、このユニットの{CRIT}１。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Flame Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "gfc02_003",
+    "base_score": 203
+  }
+}

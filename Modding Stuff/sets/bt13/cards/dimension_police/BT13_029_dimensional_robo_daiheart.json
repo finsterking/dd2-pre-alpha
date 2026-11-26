@@ -1,0 +1,85 @@
+{
+  "code": "BT13/029",
+  "id": 14859,
+  "base": "BT08/009",
+  "ability_table": "BT09",
+  "name": "Dimensional Robo, Daiheart",
+  "name_jp": "次元ロボ ダイハート",
+  "reading_jp": "次元ロボ ダイハート",
+  "flavor": "",
+  "illustrator": "ILLUST: 明貴美加 彩色・背景: 鷲尾奈津子(スタジオ・ガジェットスミス)",
+  "art": "../../art/printed/BT13_029_en.png",
+  "art_jp": "../../art/printed/BT13_029_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/026#0",
+      "set": {
+        "steps[0].conditions[0].count": 13000,
+        "steps[0].effects[0].amount": 1
+      },
+      "_note": "BT04/026#0 (beginning of attack step, power >= N, grants a row until end of battle) with 13000, hidden row #1",
+      "text": "{AUTO}{{VC}}:At the beginning of your attack step, if this unit's {i:11} is 13000 or greater, until end of that battle, this unit gets \"{AUTO}{{VC}}:[Choose two grade 3 cards with \"Dimensional Robo\" in its card name from your hand, and put them into your soul] When this unit's attack hits a vanguard, you may pay the cost. If you do, search your deck for up to one grade 3 card with \"Dimensional Robo\" in its card name, ride it at {REST}, and shuffle your deck.\".",
+      "text_jp": "{AUTO}【{VC}】：あなたのアタックステップ開始時、このユニットのパワーが13000以上なら、そのバトル中、このユニットは『{AUTO}【{VC}】：[あなたの手札からカード名に「次元ロボ」を含むグレード３のカードを２枚選び、ソウルに置く]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、あなたの山札からカード名に「次元ロボ」を含むグレード３のカードを１枚まで探し、{REST}でライドし、その山札をシャッフルする。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "BT04/026#1",
+      "entries": {
+        "steps[0].costs[0]": "EB03/001#0:steps[0].costs[1]",
+        "steps[0].effects[1]": "BT05/003#0:steps[0].effects[1]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps[0].costs[0].filters": 2,
+        "steps[0].costs[0].filter": "0x10002",
+        "steps[0].costs[0].filter_value": 127,
+        "steps[0].costs[0].filter2": 22,
+        "steps[0].costs[0].filter2_value": 3,
+        "steps[0].costs[0].cost": "0x20004",
+        "steps[0].selects[0].zone": "0x50001",
+        "steps[0].selects[0].filters": 2,
+        "steps[0].selects[0].filter": "0x10002",
+        "steps[0].selects[0].filter_value": 127,
+        "steps[0].selects[0].filter2": 22,
+        "steps[0].selects[0].filter2_value": 3,
+        "steps[0].selects[0].number": "0x1000c",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].action": 167
+      },
+      "_note": "hidden row #1: hits a vanguard, [two G3 Dimensional Robo from hand into soul] (EB03/001#0), search one, ride as {REST} (action 167, number mode 0xC as DZ-BT03/006#2), shuffle",
+      "_close": "exe-checked 2026-11-09 (notes/vgsim/guess_audit_20261109.md): action 167 = action 132's handler with the rest flag (0x1403001a0) - the action's handler takes the effect's target list (effect dispatcher 0x1402f5140: [rbp+0x11b0])",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT13_029EN",
+    "base_score": 208
+  }
+}

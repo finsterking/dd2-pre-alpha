@@ -1,0 +1,55 @@
+{
+  "code": "PR/0444",
+  "id": 27389,
+  "base": "BT09/093",
+  "ability_table": "BT09",
+  "name": "Player of the Holy Harp, Nimane",
+  "name_jp": "聖琴の奏者 ニマーヌ",
+  "reading_jp": "聖琴の奏者 ニマーヌ",
+  "flavor": "",
+  "illustrator": "とい",
+  "art": "../../art/printed/PR_0444_en.png",
+  "art_jp": "../../art/printed/PR_0444_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15300#0",
+      "_note": "Super mod row PR/0444#0 (their card 15300), imported as is; remapped steps[0].conditions[0].kind = 1000, steps[0].conditions[0].zone = 0, steps[0].conditions[0].subject = 50",
+      "set": {
+        "steps[0].conditions[0].kind": 1000,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].subject": 50
+      },
+      "text": "{CONT}{{GC}}Unite (Active if you have called two or more cards to {RC} or {GC} during this turn):This unit gets {SHIELD}5000.",
+      "text_jp": "{CONT}【{GC}】結束（このターン中、{RC}か{GC}に２枚以上コールしていれば有効）：このユニットの{SHIELD}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0444",
+    "base_score": 209
+  }
+}

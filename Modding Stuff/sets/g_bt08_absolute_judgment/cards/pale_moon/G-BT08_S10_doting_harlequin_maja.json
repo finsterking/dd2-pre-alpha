@@ -1,0 +1,88 @@
+{
+  "code": "G-BT08/S10",
+  "id": 22790,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Doting Harlequin, Maja",
+  "name_jp": "愛満ちる幻道化 マーヤ",
+  "reading_jp": "愛満ちる幻道化 マーヤ",
+  "flavor": "",
+  "illustrator": "海鵜げそ",
+  "art": "../../art/printed/G-BT08_S10_en.png",
+  "art_jp": "../../art/printed/G-BT08_S10_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14471#0",
+      "_note": "Super mod row G-BT08/018#0 (their card 14471), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "{i:60}(Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "{i:60}（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンの表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:14471#1",
+      "set": {
+        "steps[0].effects[0].cond_filter": 8,
+        "steps[0].effects[0].cond_filter_value": 28,
+        "steps[1].conditions[0].filter": 8,
+        "steps[1].conditions[0].filter_value": 28,
+        "steps[2].conditions[0].filter": 8,
+        "steps[2].conditions[0].filter_value": 28,
+        "steps[1].effects[1].target": "0x1f0000"
+      },
+      "_note": "Super row 14471#1: magia GC AUTO, shield 5000, call up to one from soul, its end-of-turn soul return held by the called unit (0x1f0000; hidden row 2 on 0x210000)",
+      "_close": "exact",
+      "text": "Magia-{AUTO}:When this unit is placed on {GC}, if you have a vanguard with the magia ability, this unit gets {SHIELD}5000 until end of that battle, choose up to one card from your soul, call it to {RC}, and at the end of that turn, put the unit called with this effect into your soul. If you have a vanguard without the magia ability, you may {SC:3}.",
+      "text_jp": "奇術-{AUTO}：このユニットが{GC}に登場した時、あなたの奇術能力を持つヴァンガードがいるなら、そのバトル中、このユニットの{SHIELD}5000し、ソウルから１枚まで選び、{RC}にコールし、そのターンの終了時、この効果でコールされたユニットをソウルに置く。あなたの奇術能力を持たないヴァンガードがいるなら、{SC:3}してよい。",
+      "_hand": true
+    },
+    {
+      "from": "super:14471#2",
+      "set": {
+        "steps[0].effects[0].target": "0x210000"
+      },
+      "_close": "exact",
+      "_note": "Super hidden row 14471#2 (granted): at the end of that turn, this unit (the called unit holding the row) into the soul (was 0x6b0000 'units this ability called', read on Maja)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT08/018"
+}

@@ -1,0 +1,115 @@
+{
+  "code": "G-CB04/021",
+  "id": 23471,
+  "base": "BT09/042",
+  "ability_table": "BT09",
+  "name": "Causality Dragon",
+  "name_jp": "コーザリティ・ドラゴン",
+  "reading_jp": "コーザリティ・ドラゴン",
+  "flavor": "",
+  "illustrator": "touge369",
+  "art": "../../art/printed/G-CB04_021_en.png",
+  "art_jp": "../../art/printed/G-CB04_021_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 12,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14631#0",
+      "_note": "Super mod row G-CB04/021#0 (their card 14631), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0; grant of row 1 (Time Leap) until end of turn restored",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "_close": "exact",
+      "text": "{AUTO}{GB:1}:When this unit is placed on {RC}, if you have a vanguard with \"Chronojet\" in its card name, choose one of your units, until end of turn, it gets {POWER}2000, and \"Time Leap-{AUTO}{{VC}/{RC}}:When this unit's attack hits a vanguard, choose one of your other rear-guards, and you may time leap it.\".",
+      "text_jp": "{AUTO}{GB:1}：このユニットが{RC}に登場した時、あなたの「クロノジェット」を含むヴァンガードがいるなら、あなたのユニットを１枚選び、そのターン中、{POWER}2000し、『時翔-{AUTO}【{VC}/{RC}】：このユニットのアタックがヴァンガードにヒットした時、他のあなたのリアガードを１枚選び、タイムリープさせてよい。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:14631#1",
+      "steps": {
+        "1": "D-PR/676#0:1"
+      },
+      "set": {
+        "steps": 2,
+        "steps[0].effects[0].action": 49,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].amount2": 0,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].action": 914,
+        "steps[1].effects[1].action": 12,
+        "steps[1].effects[1].target": 1,
+        "steps[1].effects[1].duration": 0,
+        "steps[1].effects[2].action": 88,
+        "steps[1].effects[2].target": "0x6b0000",
+        "steps[1].effects[2].amount": 2,
+        "steps[1].effects[2].duration": 1
+      },
+      "_note": "Time Leap (tools/mod_pipeline/time_leap.py): Super row 14631#1 with their 904 -> bind (49), step 1 = D-PR/676 #0 step 1 (grade +1 from the deck, call, shuffle) + schedule row #2 (granted to the called unit: #2 is its own end-of-turn row)",
+      "_close": "exact (time_leap.py grant, test engine 914 / 905)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:31435#2",
+      "steps": {
+        "1": "D-PR/676#0:1"
+      },
+      "clear": [
+        "steps[1].effects[1]",
+        "steps[1].effects[2]"
+      ],
+      "set": {
+        "steps": 2,
+        "steps[0].effects[0].action": 41,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[1].selects[0].zone": "0x90002",
+        "steps[1].selects[0].filter": 905,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[1].selects[0].grade_compare": 0,
+        "steps[1].effects_count": 1,
+        "kind": 0,
+        "triggers[0].event": 70,
+        "triggers[0].scope": 2,
+        "circle_count": 1,
+        "circle": 2
+      },
+      "_note": "Time Leap end of turn, given to the called unit (time_leap.py grant): event 70 on RC, this unit to the deck bottom, then the time-leaped bound card (filter 905) called",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Dragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCB04_021EN",
+    "base_score": 139
+  }
+}

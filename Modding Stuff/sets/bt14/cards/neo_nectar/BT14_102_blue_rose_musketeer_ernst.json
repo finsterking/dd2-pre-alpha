@@ -1,0 +1,70 @@
+{
+  "code": "BT14/102",
+  "id": 17402,
+  "base": "BT05/053",
+  "ability_table": "BT09",
+  "name": "Blue Rose Musketeer, Ernst",
+  "name_jp": "青薔薇の銃士 エルンスト",
+  "reading_jp": "青薔薇の銃士 エルンスト",
+  "flavor": "",
+  "illustrator": "BISAI",
+  "art": "../../art/printed/BT14_102_en.png",
+  "art_jp": "../../art/printed/BT14_102_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/047#0",
+      "steps": {
+        "1": "EB03/014#1:1"
+      },
+      "entries": {
+        "steps[0].effects[0]": "EB03/014#1:steps[0].effects[0]",
+        "steps[1].effects[1]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].selects[0]",
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "steps": 2,
+        "steps[0].conditions[0].filter_value": 25,
+        "steps[0].effects[0].target_number": 4,
+        "steps[1].selects[0].filter": 2,
+        "steps[1].selects[0].filter_value": 167,
+        "steps[1].selects[0].place": 0,
+        "steps[1].selects[0].number": "0x10002"
+      },
+      "_note": "BT09/047#0 (ACT RC [CB1 & this unit to the deck bottom], clan vanguard): look at four, up to one Musketeer to RC (EB03/014#1), shuffle",
+      "text": "{ACT}{{RC}}:[{CB:1} & Put this unit on the bottom of your deck] If you have a <<Neo Nectar>> vanguard, look at up to four cards from the top of your deck, search for up to one card with \"Musketeer\" in its card name from among them, call it to {RC}, and shuffle your deck.",
+      "text_jp": "{ACT}【{RC}】：[{CB:1}，このユニットを山札の下に置く]あなたの《ネオネクタール》のヴァンガードがいるなら、あなたの山札の上から４枚まで見て、カード名に「銃士」を含むカードを１枚まで探し、{RC}にコールし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "BT14_102EN",
+    "base_score": 243
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "code": "G-BT10/014",
+  "id": 25114,
+  "base": "BT08/016",
+  "ability_table": "BT09",
+  "name": "Cliff Authority Retainer, Blockade Ganga",
+  "name_jp": "絶壁権臣 ブロッケイドガンガー",
+  "reading_jp": "絶壁権臣 ブロッケイドガンガー",
+  "flavor": "",
+  "illustrator": "いけだ",
+  "art": "../../art/printed/G-BT10_014_en.png",
+  "art_jp": "../../art/printed/G-BT10_014_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 10,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 41,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15584#0",
+      "_note": "Super mod row G-BT10/014#0 (their card 15584), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "[G Guardian](Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "【Ｇガーディアン】（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンに表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[あなたの手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:15584#1",
+      "_note": "Super mod row G-BT10/014#1 (their card 15584), imported as is",
+      "text": "{AUTO}:[Choose one of your rear-guards, and retire it] When this unit is placed on {GC}, you may pay the cost. If you do, this unit gets {SHIELD}10000 until end of that battle. Choose up to two of your rear-guards, and until end of turn, they get \"{AUTO}:When this unit is retired, return this card to your hand.\".",
+      "text_jp": "{AUTO}：[あなたのリアガードを１枚選び、退却させる]このユニットが{GC}に登場した時、コストを払ってよい。払ったら、そのバトル中、このユニットの{SHIELD}10000。あなたのリアガードを２枚まで選び、そのターン中、『{AUTO}：このユニットが退却した時、このカードを手札に戻す。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:15584#2",
+      "_note": "Super mod hidden row G-BT10/014#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dinodragon"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT10_014EN",
+    "base_score": 168
+  }
+}

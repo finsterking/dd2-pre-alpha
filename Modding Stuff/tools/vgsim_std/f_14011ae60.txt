@@ -1,0 +1,11 @@
+; query_init  0x14011ae60-0x14011ae7f  (31 bytes)
+  14011ae60  push rbx
+  14011ae62  sub rsp, 0x20
+  14011ae66  xor edx, edx
+  14011ae68  mov r8d, 0x660
+  14011ae6e  mov rbx, rcx
+  14011ae71  call 0x14060281e                                     ; sub_140602800+0x1e
+  14011ae76  mov rax, rbx
+  14011ae79  add rsp, 0x20
+  14011ae7d  pop rbx
+  14011ae7e  ret

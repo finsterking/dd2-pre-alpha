@@ -1,0 +1,57 @@
+{
+  "code": "BT13/093",
+  "id": 14923,
+  "base": "BT08/089",
+  "ability_table": "BT09",
+  "name": "Tidal Rescue Sea Turtle Soldier",
+  "name_jp": "海流教兵のウミガメ兵",
+  "reading_jp": "海流教兵のウミガメ兵",
+  "flavor": "",
+  "illustrator": "Ein",
+  "art": "../../art/printed/BT13_093_en.png",
+  "art_jp": "../../art/printed/BT13_093_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 2,
+    "power": 7000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/087#0",
+      "set": {
+        "steps[1].conditions[0].filter_value": 22,
+        "steps[2].conditions[0].filter_value": 22,
+        "steps[2].conditions[1].filter_value": 22,
+        "steps[3].conditions[0].filter_value": 22,
+        "steps[3].conditions[1].filter_value": 22
+      },
+      "_note": "BT09/087#0 (reveal the top card, a grade 1 or 2 of the clan is called) with clan 22 everywhere",
+      "text": "{AUTO}:When this unit is placed on {VC} or {RC}, reveal the top card of your deck. If that card is a grade 1 or grade 2 <<Aqua Force>>, call that card to {RC}, and if it is not, shuffle your deck.",
+      "text_jp": "{AUTO}：このユニットが{VC}か{RC}に登場した時、あなたの山札の上を公開する。そのカードがグレード１かグレード２の、《アクアフォース》なら、そのカードを{RC}にコールし、違うなら、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT13_093EN",
+    "base_score": 208
+  }
+}

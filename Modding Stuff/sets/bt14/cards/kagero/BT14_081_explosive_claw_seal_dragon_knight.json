@@ -1,0 +1,58 @@
+{
+  "code": "BT14/081",
+  "id": 17381,
+  "base": "BT01/050",
+  "ability_table": "BT09",
+  "name": "Explosive Claw Seal Dragon Knight",
+  "name_jp": "爆爪の封竜騎士",
+  "reading_jp": "爆爪の封竜騎士",
+  "flavor": "",
+  "illustrator": "仙田聡",
+  "art": "../../art/printed/BT14_081_en.png",
+  "art_jp": "../../art/printed/BT14_081_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 60,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/010#0",
+      "set": {
+        "circle_count": 2,
+        "circle": "0x20001",
+        "triggers[0].event": "0x500a5",
+        "triggers[0].grade": 2,
+        "steps[0].conditions[0].filter_value": 8,
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "BT04/010#0 on VC/RC, event 0x500a5 (attacks a grade 2 unit; DZ-BT01/012#1's event 165 with '= grade'), Kagero vanguard, +3000",
+      "text": "{AUTO}{{VC}/{RC}}:When this unit attacks a grade 2 unit, if you have a <<Kagero>> vanguard, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：このユニットがグレード２のユニットにアタックした時、あなたの《かげろう》のヴァンガードがいるなら、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Flame Dragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT14_081EN",
+    "base_score": 203
+  }
+}

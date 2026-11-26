@@ -1,0 +1,103 @@
+{
+  "code": "G-CB03/006",
+  "id": 22606,
+  "base": "EB02/005",
+  "ability_table": "BT09",
+  "name": "Prestige, Cetia",
+  "name_jp": "正統派 セティア",
+  "reading_jp": "正統派 セティア",
+  "flavor": "",
+  "illustrator": "風間雷太",
+  "art": "../../art/printed/G-CB03_006_en.png",
+  "art_jp": "../../art/printed/G-CB03_006_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31288#0",
+      "_note": "Super mod row G-CB03/006#0 (their card 31288), imported as is; remapped triggers[0].event = 159, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0, steps = 1",
+      "clear": [
+        "steps[1].effects[0]",
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "triggers[0].event": 159,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps": 1
+      },
+      "text": "{AUTO}{{VC}/{RC}}:Harmony (When your other unit is placed in the same column as this unit, both units become in harmony until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：♪♪（他のあなたのユニットが同じ縦列に登場した時、そのターン中、双方を♪♪状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:31288#1",
+      "_note": "Super mod row G-CB03/006#1 (their card 31288), imported as is",
+      "text": "{ACT}{{VC}/{RC}}:[{CB:1} & Choose one of your other rear-guards in harmony, and {REST} it] Until end of turn, this unit gets {POWER}5000, and \"{AUTO}{{RC}}{GB:1}:When this unit's attack hits a vanguard, {CC:1}/{SC:1}, choose up to one of your other rear-guards, and return it to your hand.\".",
+      "text_jp": "{ACT}【{VC}/{RC}】：[{CB:1}，他のあなたの♪♪状態のリアガードを１枚選び、{REST}する]そのターン中、このユニットの{POWER}5000し、『{AUTO}【{RC}】{GB:1}：このユニットのアタックがヴァンガードにヒットした時、{CC:1}/{SC:1}し、他のあなたのリアガードを１枚まで選び、手札に戻す。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:31288#2",
+      "_note": "Super mod hidden row G-CB03/006#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:31288#3",
+      "_note": "Super mod hidden row G-CB03/006#3 (granted); CC1 moved to its own step 2 (retail DZ-BT04/041 #1 step 1)",
+      "steps": {
+        "2": "DZ-BT04/041#1:1"
+      },
+      "set": {
+        "steps": 3,
+        "steps[0].effects_count": 1,
+        "steps[2].conditions_count": 0,
+        "steps[0].effects[0].action": 7,
+        "steps[0].effects[0].target": 1,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].duration": 0,
+        "steps[2].conditions[0].kind": 0,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].filters": 0,
+        "steps[2].conditions[0].filter": 0,
+        "steps[2].conditions[0].filter_value": 0,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].conditions[0].count_compare": 0
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GCB03_006EN",
+    "base_score": 203
+  }
+}

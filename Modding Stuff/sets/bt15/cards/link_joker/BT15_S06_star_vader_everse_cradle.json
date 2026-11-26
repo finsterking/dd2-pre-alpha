@@ -1,0 +1,134 @@
+{
+  "code": "BT15/S06",
+  "id": 17726,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Star-vader, \"Яeverse\" Cradle",
+  "name_jp": "星輝兵 “Я” クレイドル",
+  "reading_jp": "星輝兵 “Я” クレイドル",
+  "flavor": "Rejoice…… from hence forth, you are also Link Joker.",
+  "illustrator": "田所哲平",
+  "art": "../../art/printed/BT15_S06_en.png",
+  "art_jp": "../../art/printed/BT15_S06_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 24,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT03/041#0",
+      "entries": {
+        "steps[0].selects[0]": "BT01/002#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "D-SS04/001#1:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT09/007#0:steps[0].effects[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": 1,
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 273,
+        "steps[0].effects[1].amount": 5000
+      },
+      "_note": "as BT15/000 #2 with LB4 and this unit +5000 until end of turn",
+      "text": "{AUTO}{{VC}}{LB:4} (This ability is active if you have four or more damage):When your unit with \"Я\" in its card name is placed on {RC}, choose one of your opponent's rear-guards, lock it, and this unit gets {POWER}5000 until end of turn. This ability cannot be used for the rest of that turn. (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：あなたのカード名に「Я」を含むユニットが{RC}に登場した時、相手のリアガードを１枚選び、呪縛し、そのターン中、このユニットの{POWER}5000。そのターン中、この能力は使えなくなる。（呪縛されたカードは、裏向きになり何もできない。持ち主のターンの終わりに表に戻る）",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_note": "text-only row (D-BT05/039#1 with keyword 0 = a CONT that does nothing): the effect works through the hidden BT09/019#2 row on every Я unit (BT12-BT15 + SPs), gated by 'your vanguard is card 17606' (recheck 2026-11-15: a CONT action 382 here on top of the hidden rows gave one unit two statuses = clan 30)",
+      "_close": "the Link Joker status comes from the hidden rows on the Я cards; Яeverse Cradle itself grants nothing",
+      "text": "{CONT}{{VC}}: All of your rear-guards with \"Я\" in its card name is also a <<Link Joker>>.",
+      "text_jp": "{CONT}【{VC}】：あなたのカード名に「Я」を含むリアガードすべては《リンクジョーカー》にも属する。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "_note": "Lord (BT09/002#2)",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack )",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_hand": true
+    },
+    {
+      "from": "BT09/019#2",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].amount": 15,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 32018
+      },
+      "_note": "hidden: on RC, this unit is also a <<Link Joker>> (BT09/019#2, action 382 on this card) while your vanguard is Edict Star-vader, Halcion (FC02/018 #1)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "DZ-BT07/116#1",
+      "entries": {
+        "steps[0].effects[1]": "DZ-BT04/071#0:steps[0].effects[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "steps[0].effects_count": 2,
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 32018,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0
+      },
+      "_note": "hidden CONT on RC (FC02/018 #0): while your vanguard is Halcion and you have four or more damage, this unit gets Boost (action 19, DZ-BT07/116#1) and Intercept (action 70, DZ-BT04/071#0)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT02/056#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "triggers[0].join": 2,
+        "triggers[0].event": 6,
+        "triggers[1].join": 2,
+        "triggers[1].event": 26,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 32018
+      },
+      "_note": "hidden AUTO (FC02/018 #0): when this unit is placed on GC (event 6) or intercepts (event 26) while your vanguard is Halcion with four or more damage, it gets 5000 Shield until end of that battle (BT02/056#0)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "BT15/006"
+}

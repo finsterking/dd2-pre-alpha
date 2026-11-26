@@ -1,0 +1,85 @@
+{
+  "code": "G-BT06/034",
+  "id": 22354,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Flying Manticore",
+  "name_jp": "フライング・マンティコア",
+  "reading_jp": "フライング・マンティコア",
+  "flavor": "",
+  "illustrator": "Kotakan",
+  "art": "../../art/printed/G-BT06_034_en.png",
+  "art_jp": "../../art/printed/G-BT06_034_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 16,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26337#0",
+      "_note": "Super mod row G-BT06/034#0 (their card 26337), imported as is; remapped steps[1].selects[0].filter = 8, steps[1].selects[0].filter_value = 28",
+      "set": {
+        "steps[1].selects[0].filter": 8,
+        "steps[1].selects[0].filter_value": 28
+      },
+      "text": "Magia-{AUTO}{{RC}}{GB:1}:{CB:1} When this unit's attack hits a vanguard, you may pay the cost. If you do, {SC:1}, choose up to one card from your soul with the magia ability, call it to {RC}, that unit gets {POWER}2000 until end of turn, and at the end of that turn, put the unit called with this effect into your soul.",
+      "text_jp": "奇術-{AUTO}【{RC}】{GB:1}：[{CB:1}]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、{SC:1}し、ソウルから奇術能力を持つカードを１枚まで選び、{RC}にコールし、そのターン中、そのユニットの{POWER}2000し、そのターンの終了時、この効果でコールされたユニットをソウルに置く。",
+      "_hand": true
+    },
+    {
+      "from": "super:26337#1",
+      "_note": "Super mod row G-BT06/034#1 (their card 26337), imported as is; remapped steps[1].selects[0].filter = 8, steps[1].selects[0].filter_value = 28",
+      "set": {
+        "steps[1].selects[0].filter": 8,
+        "steps[1].selects[0].filter_value": 28
+      },
+      "text": "{AUTO}:[{CB:1} & {SB:1}] When this unit is placed on {VC}, you may pay the cost. If you do, look at five cards from the top of your deck, search for up to one card with the magia ability from among them, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}：[{CB:1}，{SB:1}]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、山札の上から５枚見て、奇術能力を持つカードを１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "super:26337#2",
+      "_note": "Super mod hidden row G-BT06/034#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 28
+      },
+      "_close": "exact",
+      "_note": "Magia marker row: keyword 28 (filter 8 = 28 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Chimera"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT06_034EN",
+    "base_score": 209
+  }
+}

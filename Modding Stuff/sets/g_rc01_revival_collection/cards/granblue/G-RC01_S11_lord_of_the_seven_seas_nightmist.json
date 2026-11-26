@@ -1,0 +1,96 @@
+{
+  "code": "G-RC01/S11",
+  "id": 24081,
+  "base": "BT06/013",
+  "ability_table": "BT09",
+  "name": "Lord of the Seven Seas, Nightmist",
+  "name_jp": "七海覇王 ナイトミスト",
+  "reading_jp": "七海覇王 ナイトミスト",
+  "flavor": "",
+  "illustrator": "萩谷薫",
+  "art": "../../art/printed/G-RC01_S11_en.png",
+  "art_jp": "../../art/printed/G-RC01_S11_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 20,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 4,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB01/034#2",
+      "steps": {
+        "1": "BT09/017#0:1"
+      },
+      "entries": {
+        "steps[1].effects[2]": "BT09/022#0:steps[2].effects[0]"
+      },
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "steps": 2,
+        "triggers[0].filter_value": 20,
+        "steps[0].effects[0].amount": 10000,
+        "steps[1].selects[0].zone": "0x60001",
+        "steps[1].selects[0].filter_value": 20,
+        "steps[1].selects[0].number": "0x20002",
+        "steps[1].effects[1].amount": 5000,
+        "steps[1].effects[2].amount": 3
+      },
+      "_note": "Break Ride template: your vanguard +10000; up to two Granblue from drop called (BT09/017#0, target 0x6b0000 for the power), hidden row #3 retires them at the end of that turn",
+      "_close": "exe-checked 2026-11-07 (notes/vgsim/vgsim_exe_verify_20261107.md): 0x6b = this turn's Call history by the source card (target_collect 0x1400b2e39, delayed: the granting card), so the end-of-turn row finds them",
+      "_source": "BT13/016 #0 (bt13)",
+      "text": "{AUTO}{LB:4}:When a <<Granblue>> rides this unit, choose your vanguard, and until end of turn, that unit gets {POWER}10000 and choose up to two <<Granblue>> from your drop zone, call them to {RC}, those units called with this effect get {POWER}5000 until end of turn, and at the end of that turn, retire those units.",
+      "text_jp": "{AUTO}{LB:4}（あなたのダメージが４枚以上で有効）：《グランブルー》がこのユニットにライドした時、あなたのヴァンガードを１枚選び、そのターン中、{POWER}10000し、あなたのドロップゾーンから《グランブルー》を２枚まで選び、{RC}にコールし、そのターン中、この効果でコールされたユニットの{POWER}5000し、そのターンの終了時、そのユニットを退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "EB02/001#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 20,
+        "steps[0].effects[0].amount": 2000
+      },
+      "_auto": "same shape as EB02/001#0: <<Bermuda Triangle>>-><<Granblue>> at steps[0].conditions[0].filter_value; 3000->2000 at steps[0].effects[0].amount",
+      "_source": "BT13/016 #1 (bt13)",
+      "text": "{CONT}{{VC}}:During your turn, if the number of <<Granblue>> rear-guards you have is four or more, this unit gets {POWER}2000.",
+      "text_jp": "{CONT}【{VC}】：あなたのターン中、あなたの《グランブルー》のリアガードが４枚以上なら、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "_preview": "same text as BT09/002#2",
+      "_source": "BT13/016 #2 (bt13)",
+      "text": "{CONT}{{VC}/{RC}}:Lord",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_hand": true
+    },
+    {
+      "from": "BT05/034#2",
+      "set": {
+        "steps[0].effects[0].action": 15
+      },
+      "_note": "hidden row #3: at the end of that turn, the units this ability called are retired",
+      "_source": "BT13/016 hidden (bt13)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_source": "bt13 BT13/016",
+  "_printing_of": "G-RC01/011"
+}

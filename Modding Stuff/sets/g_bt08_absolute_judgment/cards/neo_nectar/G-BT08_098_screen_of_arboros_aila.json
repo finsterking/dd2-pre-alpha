@@ -1,0 +1,74 @@
+{
+  "code": "G-BT08/098",
+  "id": 22768,
+  "base": "BT08/014",
+  "ability_table": "BT09",
+  "name": "Screen of Arboros, Aila",
+  "name_jp": "アルボロスの直衛 アイラ",
+  "reading_jp": "アルボロスの直衛 アイラ",
+  "flavor": "",
+  "illustrator": "魔界の住民",
+  "art": "../../art/printed/G-BT08_098_en.png",
+  "art_jp": "../../art/printed/G-BT08_098_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14550#0",
+      "set": {
+        "steps[1].conditions_count": 1,
+        "steps[1].conditions[0].zone": "0x1b0000",
+        "steps[1].conditions[0].grade": 0,
+        "steps[1].conditions[0].grade_compare": 0,
+        "steps[1].conditions[0].subject_value": 0,
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].filter": 1,
+        "steps[1].conditions[0].filter_value": 16463,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 0,
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].selects[0].zone": "0x40001",
+        "steps[1].selects[0].number": "0x1000c",
+        "steps[1].selects[0].chooser": 256,
+        "steps[1].selects[0].filters": 1,
+        "steps[1].selects[0].filter": 1,
+        "steps[1].selects[0].filter_value": 16463,
+        "steps[1].selects[0].filter2": 0,
+        "steps[1].selects[0].filter2_value": 0,
+        "steps[1].selects[0].grade": 0,
+        "steps[1].selects[0].grade_compare": 0
+      },
+      "_note": "Super row 14550#0; step 1 gated on the searched card being Branch (kind 5 on 0x1b0000), then up to one Branch from hand ridden (132)",
+      "_close": "exact (any Branch in hand is the same card)",
+      "text": "{ACT}{{VC}}:[Choose an \"Arboros Dragon, Ratoon\" on your {RC}, and put it into your soul] Search your deck for up to one card named \"Arboros Dragon, Branch\" or \"Arboros Dragon, Timber\" from your deck, reveal it to your opponent, put it into your hand, and shuffle your deck. If the card put into your hand due to this effect is \"Arboros Dragon, Branch\", you may ride that card as {STAND}.",
+      "text_jp": "{ACT}【{VC}】：[あなたの{RC}の「アルボロス・ドラゴン “新芽”」を１枚選び、ソウルに置く]山札から、「アルボロス・ドラゴン “若枝”」か「アルボロス・ドラゴン “樹”」を１枚まで探し、相手に見せ、手札に加え、山札をシャッフルする。この効果で手札に加えたカードが「アルボロス・ドラゴン “若枝”」なら、そのカードを{STAND}でライドしてよい。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT08_098EN",
+    "base_score": 208
+  }
+}

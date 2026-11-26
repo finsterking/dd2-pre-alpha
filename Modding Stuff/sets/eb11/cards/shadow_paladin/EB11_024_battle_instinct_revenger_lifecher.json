@@ -1,0 +1,55 @@
+{
+  "code": "EB11/024",
+  "id": 9524,
+  "base": "BT04/010",
+  "ability_table": "BT09",
+  "name": "Battle Instinct Revenger, Lifecher",
+  "name_jp": "戦意の撃退者 ライフチェア",
+  "reading_jp": "戦意の撃退者 ライフチェア",
+  "flavor": "",
+  "illustrator": "松島一夫",
+  "art": "../../art/printed/EB11_024_en.png",
+  "art_jp": "../../art/printed/EB11_024_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/063#0",
+      "set": {
+        "triggers[0].event": 12,
+        "steps[0].conditions[0].zone": "0x10001"
+      },
+      "_note": "BT06/063#0 (VC/RC: attacks, kind 43 compare 4 = fewer cards in hand than your opponent, +3000 EOB) on event 12 (attacks a vanguard) with zone 0x10001: fewer units than your opponent",
+      "_close": "exe-checked 2026-11-09 (notes/vgsim/guess_audit_20261109.md): kind 43 compares your count with your opponent's over the same query (exe condition case), any zone; the exe condition check reads the row as written",
+      "text": "{AUTO}{{VC}/{RC}}:When this unit attacks a vanguard, if the number of units you have is less than your opponent's, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：このユニットがヴァンガードにアタックした時、あなたのユニットが相手のユニットより少ないなら、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "EB11_024EN",
+    "base_score": 203
+  }
+}

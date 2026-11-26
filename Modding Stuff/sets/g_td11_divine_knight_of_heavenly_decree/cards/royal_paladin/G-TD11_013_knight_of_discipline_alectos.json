@@ -1,0 +1,83 @@
+{
+  "code": "G-TD11/013",
+  "id": 25013,
+  "base": "BT03/036",
+  "ability_table": "BT09",
+  "name": "Knight of Discipline, Alectos",
+  "name_jp": "練磨の騎士 アレクトス",
+  "reading_jp": "練磨の騎士 アレクトス",
+  "flavor": "",
+  "illustrator": "uni",
+  "art": "../../art/printed/G-TD11_013_en.png",
+  "art_jp": "../../art/printed/G-TD11_013_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14997#0",
+      "_note": "Super mod row G-TD11/013#0 (their card 14997), imported as is",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_hand": true
+    },
+    {
+      "from": "DZ-BT02/015#1",
+      "clear": [
+        "steps[0].conditions[0]",
+        "steps[0].selects[0]"
+      ],
+      "set": {
+        "keyword": 15,
+        "flags": "0x10000",
+        "steps[0].conditions_count": 0,
+        "steps[0].selects_count": 0,
+        "steps[0].costs_count": 2,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[1].zone": "0x210000",
+        "steps[0].costs[1].cost": "0x10004",
+        "steps[0].effects[0].target": 1,
+        "steps[0].effects[0].action": 5,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].duration": 0
+      },
+      "_note": "event 38 RC GB1, may pay CB1 + this unit to soul, draw 1",
+      "_close": "INEXACT: 'the brave abilities of your cards are active until end of turn' is not done (needs a g-engine piece: a turn flag the brave hand-count condition ORs with); event 38 is only YOUR battle phase (text: each battle phase)",
+      "text": "{AUTO}{{RC}}{GB:1}(Active if you have one or more face up G units in total on your {VC} or G zone):[{CB:1} & Put this unit into your soul] At the beginning of each battle phase, you may pay the cost. If you do, draw a card, and the brave abilities of your cards are active until end of turn.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットがあるなら有効）：[{CB:1}，このユニットをソウルに置く]各バトルフェイズの開始時、コストを払ってよい。払ったら、１枚引き、そのターン中、あなたのカードの勇敢能力は常に有効になる。",
+      "_hand": true
+    },
+    {
+      "from": "super:14997#2",
+      "_note": "Super mod row G-TD11/013#2 (their card 14997), imported as is",
+      "text": "{ACT}{{RC}}Brave (Active when you have three or less cards in your hand):[{REST} this unit] Choose one of your units, and it gets {POWER}3000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】勇敢（あなたの手札が３枚以下で有効）：[このユニットを{REST}する]あなたのユニットを１枚選び、そのターン中、{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD11_013EN",
+    "base_score": 203
+  }
+}

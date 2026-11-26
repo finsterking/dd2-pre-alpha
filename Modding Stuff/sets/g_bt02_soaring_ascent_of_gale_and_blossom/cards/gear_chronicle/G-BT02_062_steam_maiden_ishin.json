@@ -1,0 +1,72 @@
+{
+  "code": "G-BT02/062",
+  "id": 31362,
+  "base": "BT07/014",
+  "ability_table": "BT09",
+  "name": "Steam Maiden, Ishin",
+  "name_jp": "スチームメイデン イーシン",
+  "reading_jp": "スチームメイデン イーシン",
+  "flavor": "",
+  "illustrator": "チェロキー",
+  "art": "../../art/printed/G-BT02_062_en.png",
+  "art_jp": "../../art/printed/G-BT02_062_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 14,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:5104#0",
+      "set": {
+        "triggers[0].event": 911,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "_note": "Super row 5104#0 (RC GB1 [CB1]: the granted row EOT) on event 911 (gbt01.c: opponent's RG put into the deck by your other card)",
+      "_close": "shortcut (gbt01.c): deck bottom only and not by this card itself; every G-BT02 deck-put is to the bottom",
+      "text": "{AUTO}{{RC}}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):[{CB:1}] When your opponent's rear-guard is put into his or her deck due to an effect from one of your cards, you may pay the cost. If you do, until end of turn, this unit gets \"{AUTO}{{RC}}:When this unit attacks a vanguard, until end of that battle, your opponent cannot call grade 0 cards from hand to {GC}.\".",
+      "text_jp": "{AUTO}【{RC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）：[{CB:1}]あなたのカードの効果で、相手のリアガードが山札に置かれた時、コストを払ってよい。払ったら、そのターン中、このユニットは『{AUTO}【{RC}】：このユニットがヴァンガードにアタックした時、そのバトル中、相手はグレード０のカードを手札から{GC}にコールできない。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:5104#1",
+      "_note": "Super mod row G-BT02/062#1 (their card 5104), imported as is",
+      "text": "{CONT}{{VC}/{RC}}/{GC}:Resist (This unit cannot be chosen by the effects of your opponent's cards)",
+      "text_jp": "{CONT}【{VC}/{RC}/{GC}】：抵抗（相手のカードの効果で選ばれない）",
+      "_hand": true
+    },
+    {
+      "from": "super:5104#2",
+      "_note": "Super mod hidden row G-BT02/062#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gearoid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT02_062EN",
+    "base_score": 137
+  }
+}

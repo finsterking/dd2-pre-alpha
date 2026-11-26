@@ -1,0 +1,54 @@
+{
+  "code": "BT16/120",
+  "id": 17920,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Peeling Deletor, Progue",
+  "name_jp": "鳴り響く根絶者 プロヲーグ",
+  "reading_jp": "鳴り響く根絶者 プロヲーグ",
+  "flavor": "",
+  "illustrator": "NINNIN",
+  "art": "../../art/printed/BT16_120_en.png",
+  "art_jp": "../../art/printed/BT16_120_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 6,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-LBT01/053#0",
+      "set": {
+        "triggers[0].event": 909,
+        "steps[0].effects[0].amount": 2000
+      },
+      "_note": "D-LBT01/053#0 (RC: on an event, +N EOT) on event 909 (your opponent's vanguard is deleted), +2000",
+      "text": "{AUTO}{{RC}}:When your opponent's vanguard is deleted, this unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：相手のヴァンガードがデリートされた時、そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Alien"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT16_120EN",
+    "base_score": 139
+  }
+}

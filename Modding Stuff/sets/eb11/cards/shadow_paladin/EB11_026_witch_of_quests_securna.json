@@ -1,0 +1,88 @@
+{
+  "code": "EB11/026",
+  "id": 9526,
+  "base": "BT04/045",
+  "ability_table": "BT09",
+  "name": "Witch of Quests, Securna",
+  "name_jp": "探求の魔女 セキュアナ",
+  "reading_jp": "探求の魔女 セキュアナ",
+  "flavor": "",
+  "illustrator": "喜久屋めがね",
+  "art": "../../art/printed/EB11_026_en.png",
+  "art_jp": "../../art/printed/EB11_026_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "entries": {
+        "steps[0].costs[0]": "BT04/001#1:steps[0].costs[1]",
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].conditions[2]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps[0].costs[0].zone": "0x30006",
+        "steps[0].costs[0].cost": "0x10007",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 410,
+        "steps[0].conditions[0].filter_value": 410,
+        "steps[0].conditions[1].kind": 1093,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].conditions[2].kind": 7,
+        "steps[0].conditions[2].zone": "0x3000e",
+        "steps[0].conditions[2].filters": 0,
+        "steps[0].conditions[2].filter": 0,
+        "steps[0].conditions[2].filter_value": 0,
+        "steps[0].conditions[2].count": 2,
+        "steps[0].conditions[2].count_compare": 1,
+        "steps[0].conditions[2].grade": 0,
+        "steps[0].conditions[2].grade_compare": 2,
+        "steps[0].selects[0].zone": "0x2000e",
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].amount": -5000
+      },
+      "_note": "BT04/013#0 frame (placed on RC) with [retire another of your Witch rear-guards (0x30006, part 410)] (may pay), a vanguard with Witch, condition 1013 (it is Legion), two or more opponent's grade 0 rear-guards: one of your opponent's vanguards -5000 EOT",
+      "text": "{AUTO}:[Choose another of your rear-guards with \"Witch\" in its card name, and retire it] When this unit is placed on {RC}, if your vanguard with \"Witch\" in its card name is Legion, and the number of grade 0 rear-guards your opponent has is two or more, you may pay the cost. If you do, choose one of your opponent's vanguards, and that unit gets {i:11}5000 until end of turn.",
+      "text_jp": "{AUTO}：[他のあなたのカード名に「魔女」を含むリアガードを１枚選び、退却させる]このユニットが{RC}に登場した時、あなたのカード名に「魔女」を含むヴァンガードが双闘していて、相手のグレード０のリアガードが２枚以上なら、コストを払ってよい。払ったら、相手のヴァンガードを１枚選び、そのターン中、{i:11}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "EB11_026EN",
+    "base_score": 203
+  }
+}

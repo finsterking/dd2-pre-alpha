@@ -1,0 +1,78 @@
+{
+  "code": "G-FC02/011",
+  "id": 22161,
+  "base": "BT05/004",
+  "ability_table": "BT09",
+  "name": "Witch Queen of Transfiguration, Sinclair",
+  "name_jp": "変貌の魔女王 シンクレア",
+  "reading_jp": "変貌の魔女王 シンクレア",
+  "flavor": "",
+  "illustrator": "ひと和",
+  "art": "../../art/printed/G-FC02_011_en.png",
+  "art_jp": "../../art/printed/G-FC02_011_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 7,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:25935#1",
+      "_note": "Super mod row G-FC02/011#1 (their card 25935), imported as is; remapped steps[0].conditions[0].filter_value = 410, steps[0].conditions[0].kind = 5, steps[0].conditions[0].zone = 0x360006",
+      "set": {
+        "steps[0].conditions[0].filter_value": 410,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x360006"
+      },
+      "text": "{ACT}{{VC}}{1/TURN}:[{CB:1}] If you have a heart card with \"Witch\" in its card name, and your opponent has two or more grade 0 rear-guards, your opponent reveals ten cards from the top of his or her deck, chooses a grade 0 card from among them, rides it as {STAND}, shuffles his or her deck, and until end of turn, that unit gets \"{AUTO}{{VC}}:[{CB:1}] At the beginning of the guard step of the battle that your unit was attacked, you may pay the cost. If you do, choose any number of cards from your hand, and call them to {GC} as {REST}.\" and \"{AUTO}{{VC}}:At the end of the turn, choose up to one card from your soul, and ride it as {STAND}.\".",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{CB:1}]あなたの「魔女」を含むハーツカードがあり、相手のグレード０のリアガードが２枚以上なら、相手は自分の山札の上から10枚公開し、その中からグレード０のカードを１枚選び、{STAND}でライドし、その山札をシャッフルし、そのターン中、そのユニットに『{AUTO}【{VC}】：[{CB:1}]あなたのユニットがアタックされたバトルのガードステップ開始時、コストを払ってよい。払ったら、手札から好きな枚数選び、{GC}に{REST}でコールする。』『{AUTO}【{VC}】：ターンの終了時、ソウルから１枚まで選び、{STAND}でライドする。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:25935#2",
+      "_note": "Super mod hidden row G-FC02/011#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:25935#3",
+      "_note": "Super mod hidden row G-FC02/011#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "gfc02_011",
+    "base_score": 203
+  }
+}

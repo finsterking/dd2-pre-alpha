@@ -1,0 +1,112 @@
+; sub_140320c40  0x140320c40-0x140320ddc  (412 bytes)
+  140320c40  mov qword ptr [rsp + 8], rbx
+  140320c45  mov qword ptr [rsp + 0x10], rbp
+  140320c4a  mov qword ptr [rsp + 0x18], rsi
+  140320c4f  mov qword ptr [rsp + 0x20], rdi
+  140320c54  push r14
+  140320c56  sub rsp, 0x30
+  140320c5a  mov rbp, r9
+  140320c5d  movzx r14d, dx
+  140320c61  mov rbx, rcx
+  140320c64  call 0x1403a41f0                                     ; game_alloc
+  140320c69  mov r8, rax
+  140320c6c  lea rcx, [rsp + 0x20]
+  140320c71  mov rdx, rbx
+  140320c74  call 0x1404ed860                                     ; sub_1404ed860
+  140320c79  mov rdi, rax
+  140320c7c  lea rbx, [rax + 0x20]
+  140320c80  cmp qword ptr [rax + 0x18], rbx
+  140320c84  je loc_140320ca0
+  140320c86  call 0x1403a41f0                                     ; game_alloc
+  140320c8b  mov rdx, qword ptr [rdi + 0x18]
+  140320c8f  xor r8d, r8d
+  140320c92  mov rcx, rax
+  140320c95  mov r9, qword ptr [rax]
+  140320c98  call qword ptr [r9 + 0x30]
+  140320c9c  mov qword ptr [rdi + 0x18], rbx
+loc_140320ca0:
+  140320ca0  lea rcx, [rip + 0x4ea7c1]                            ; 0x14080b468 "FightActScout"
+  140320ca7  mov byte ptr [rbx], 0
+  140320caa  call 0x1403a3d30                                     ; sub_1403a3d30
+  140320caf  inc eax
+  140320cb1  movsxd rsi, eax
+  140320cb4  cmp rsi, 0x80
+  140320cbb  jbe loc_140320cda
+  140320cbd  call 0x1403a41f0                                     ; game_alloc
+  140320cc2  lea r8, [rsp + 0x21]
+  140320cc7  mov rdx, rsi
+  140320cca  mov rcx, qword ptr [rax]
+  140320ccd  mov r9, qword ptr [rcx + 8]
+  140320cd1  mov rcx, rax
+  140320cd4  call r9
+  140320cd7  mov rbx, rax
+loc_140320cda:
+  140320cda  mov r8, rsi
+  140320cdd  mov qword ptr [rdi + 0x18], rbx
+  140320ce1  lea rdx, [rip + 0x4ea780]                            ; 0x14080b468 "FightActScout"
+  140320ce8  mov rcx, rbx
+  140320ceb  call 0x140602812                                     ; sub_140602800+0x12
+  140320cf0  mov rax, qword ptr [rdi + 0x18]
+  140320cf4  lea rbx, [rip + 0x6ce5b7]                            ; 0x1409ef2b2
+  140320cfb  test rax, rax
+  140320cfe  cmovne rbx, rax
+  140320d02  mov rcx, rbx
+  140320d05  call 0x1403a3d30                                     ; sub_1403a3d30
+  140320d0a  test eax, eax
+  140320d0c  je loc_140320d3a
+  140320d0e  mov r8d, eax
+  140320d11  lea r9, [rip + 0x4e9868]                             ; 0x14080a580
+  140320d18  nop dword ptr [rax + rax]
+loc_140320d20:
+  140320d20  movzx edx, byte ptr [rbx]
+  140320d23  lea rbx, [rbx + 1]
+  140320d27  movzx ecx, al
+  140320d2a  xor rdx, rcx
+  140320d2d  shr eax, 8
+  140320d30  xor eax, dword ptr [r9 + rdx*4]
+  140320d34  sub r8, 1
+  140320d38  jne loc_140320d20
+loc_140320d3a:
+  140320d3a  mov dword ptr [rdi + 0xa0], eax
+  140320d40  call 0x1403a41f0                                     ; game_alloc
+  140320d45  lea r8, [rsp + 0x20]
+  140320d4a  mov edx, 0x1a0
+  140320d4f  mov rsi, rax
+  140320d52  mov rcx, qword ptr [rax]
+  140320d55  mov r9, qword ptr [rcx + 8]
+  140320d59  mov rcx, rax
+  140320d5c  call r9
+  140320d5f  mov rbx, rax
+  140320d62  test rax, rax
+  140320d65  je loc_140320d87
+  140320d67  mov r9d, dword ptr [rsp + 0x68]
+  140320d6c  mov r8, rbp
+  140320d6f  movzx edx, r14w
+  140320d73  mov rcx, rax
+  140320d76  call 0x1400c6240                                     ; sub_1400c6240
+  140320d7b  lea rax, [rip + 0x4e4336]                            ; 0x1408050b8 vtable fight::FightActScout
+  140320d82  mov qword ptr [rbx], rax
+  140320d85  jmp loc_140320d89
+loc_140320d87:
+  140320d87  xor ebx, ebx
+loc_140320d89:
+  140320d89  mov r9, rsi
+  140320d8c  lea r8, [rsp + 0x20]
+  140320d91  mov rdx, rbx
+  140320d94  mov rcx, rdi
+  140320d97  call 0x1404eee80                                     ; sub_1404eee80
+  140320d9c  mov rdx, rbx
+  140320d9f  mov rcx, rdi
+  140320da2  call 0x1404ef0f0                                     ; sub_1404ef0f0
+  140320da7  mov rax, qword ptr [rbx + 0xa8]
+  140320dae  mov rcx, qword ptr [rsp + 0x70]
+  140320db3  mov rbp, qword ptr [rsp + 0x48]
+  140320db8  mov rsi, qword ptr [rsp + 0x50]
+  140320dbd  mov rdi, qword ptr [rsp + 0x58]
+  140320dc2  mov qword ptr [rcx], rax
+  140320dc5  movups xmm0, xmmword ptr [rbx + 0xb0]
+  140320dcc  mov rbx, qword ptr [rsp + 0x40]
+  140320dd1  movups xmmword ptr [rcx + 8], xmm0
+  140320dd5  add rsp, 0x30
+  140320dd9  pop r14
+  140320ddb  ret

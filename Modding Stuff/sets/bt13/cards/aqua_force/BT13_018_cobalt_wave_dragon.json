@@ -1,0 +1,81 @@
+{
+  "code": "BT13/018",
+  "id": 14848,
+  "base": "BT09/011",
+  "ability_table": "BT09",
+  "name": "Cobalt Wave Dragon",
+  "name_jp": "コバルトウェーブ・ドラゴン",
+  "reading_jp": "コバルトウェーブ・ドラゴン",
+  "flavor": "",
+  "illustrator": "安達洋介",
+  "art": "../../art/printed/BT13_018_en.png",
+  "art_jp": "../../art/printed/BT13_018_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 40,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-BT07/090#0",
+      "entries": {
+        "steps[0].conditions[1]": "BT08/007#0:steps[0].conditions[0]",
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT09/007#0:steps[0].effects[1]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "circle": 1,
+        "steps[0].conditions[0].count": 3,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps[0].conditions[1].zone": "0x20093",
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].effects[0].amount": 2000
+      },
+      "_note": "D-BT07/090#0 (event 176, your RG attacks) on VC, LB4, third battle or more, the attacked unit is the opponent's vanguard (zone 0x20093), this unit +2000 / +1 crit EOT",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):When your rear-guard attacks a vanguard, if it is the third battle of that turn or more, this unit gets {POWER}2000/{CRIT}1 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：あなたのリアガードがヴァンガードにアタックした時、そのターンで３回目以降のバトル中なら、そのターン中、このユニットの{POWER}2000/{CRIT}１。",
+      "_hand": true
+    },
+    {
+      "from": "TD07/002#0",
+      "set": {
+        "triggers[0].event": 12,
+        "steps[0].conditions[0].count": 4,
+        "steps[0].effects[0].amount": 5000
+      },
+      "_note": "TD07/002#0 (VC, third or more, +3000) on event 12, fourth or more, +5000",
+      "text": "{AUTO}{{VC}}:When this unit attacks a vanguard, if it is the fourth battle of that turn or more, this unit gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットがヴァンガードにアタックした時、そのターンで４回目以降のバトル中なら、そのバトル中、このユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Tear Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "BT13_018EN",
+    "base_score": 209
+  }
+}

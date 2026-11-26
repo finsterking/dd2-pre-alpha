@@ -1,0 +1,104 @@
+{
+  "code": "G-BT08/043",
+  "id": 22713,
+  "base": "BT08/011",
+  "ability_table": "BT09",
+  "name": "Sunwheel Maiden, Rauni",
+  "name_jp": "日車の乙女 ラウニ",
+  "reading_jp": "日車の乙女 ラウニ",
+  "flavor": "",
+  "illustrator": "あおじ",
+  "art": "../../art/printed/G-BT08_043_en.png",
+  "art_jp": "../../art/printed/G-BT08_043_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14496#0",
+      "_note": "Super mod row G-BT08/043#0 (their card 14496), imported as is; remapped triggers[0].event = 64, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 1, triggers[0].filter2 = 0, triggers[0].filter2_value = 0, triggers[0].filter_value = 22713, steps[0].selects[0].filter_value = 22713, steps[0].selects[0].filter2_value = 22711, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "triggers[0].event": 64,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[0].filter_value": 22713,
+        "steps[0].selects[0].filter_value": 22713,
+        "steps[0].selects[0].filter2_value": 22711,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "Bloom-{AUTO}{{RC}}{GB:1}:When your other \"Sunwheel Maiden, Rauni\" is placed on {RC}, choose up to a total of five of your \"Sunwheel Maiden, Rauni\" or \"Summer's Height Flower Maiden, Marjukka\" on {RC}, and until end of turn, they get \"{CONT}{{RC}}:This unit gets {POWER}1000 for each of your units with the bloom ability.\".",
+      "text_jp": "開花-{AUTO}【{RC}】{GB:1}：他のあなたの「日車の乙女 ラウニ」が{RC}に登場した時、あなたの、{RC}の「日車の乙女 ラウニ」か「盛暑の花乙女 マルユッカ」を合計５枚まで選び、そのターン中、『{CONT}【{RC}】：あなたの開花能力を持つユニット１枚につき、このユニットの{POWER}1000。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:14496#1",
+      "set": {
+        "steps[0].effects[0].amount": 22711
+      },
+      "_note": "Super row 14496#1: CONT RC / deck, this card also regarded as Marjukka (retail 236, amount = our id 22711)",
+      "_close": "exact (retail action 236)",
+      "text": "{CONT}{{RC}}/Deck:This card is also regarded as \"Summer's Height Flower Maiden, Marjukka\".",
+      "text_jp": "{CONT}【{RC}/山札】：このカードを「盛暑の花乙女 マルユッカ」としても扱う。",
+      "_hand": true
+    },
+    {
+      "from": "super:14496#2",
+      "_note": "Super mod hidden row G-BT08/043#2 (granted)",
+      "set": {
+        "steps[0].effects[0].cond_filter": 8,
+        "steps[0].effects[0].cond_filter_value": 52,
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].while_value": 0,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 52
+      },
+      "_close": "exact",
+      "_note": "Bloom marker row: keyword 52 (filter 8 = 52 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT08_043EN",
+    "base_score": 208
+  }
+}

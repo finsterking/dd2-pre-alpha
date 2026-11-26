@@ -1,0 +1,78 @@
+{
+  "code": "DZ-BT05/EX09",
+  "id": 18109,
+  "base": "DZ-BT08/098",
+  "name": "Fashionable Witch, Berry",
+  "name_jp": "オシャレ魔女　ベリー",
+  "reading_jp": "オシャレマジョ　ベリー",
+  "flavor": "",
+  "flavor_jp": "",
+  "illustrator": "©SEGA",
+  "art": "art/DZ-BT05_EX09_jp.png",
+  "art_jp": "art/DZ-BT05_EX09_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Keter Sanctuary",
+    "grade": 0,
+    "power": 6000,
+    "shield": 5000,
+    "race": 83,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "persona": 0,
+    "attack": "StarMeteorite"
+  },
+  "copies": 4,
+  "_collab": "loveberry",
+  "_card_kind": "Normal Unit",
+  "abilities": [
+    {
+      "from": "DZ-BT01/112#0",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT05/031#0:steps[0].conditions[1]",
+        "steps[0].effects[0]": "D-SS03/003#0:steps[0].effects[1]",
+        "steps[0].effects[1]": "D-PR/862#0:steps[1].effects[0]"
+      },
+      "clear": [
+        "steps[0].selects[0]"
+      ],
+      "set": {
+        "steps": 1,
+        "triggers[0].grade": 1,
+        "triggers[0].filters": 2,
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 300,
+        "triggers[0].filter2": 7,
+        "triggers[0].filter2_value": 83,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].filter2": 0,
+        "steps[0].conditions[0].filter2_value": 0,
+        "steps[0].conditions[0].filter3": 0,
+        "steps[0].conditions[0].filter3_value": 0,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0,
+        "steps[0].conditions[0].kind": 1240,
+        "steps[0].conditions[0].count": 16,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].target_filter_value": 18136,
+        "steps[0].effects[1].amount": 3
+      },
+      "text": "{AUTO}:When this unit is rode upon by a grade 1 <Fashionable Witch> with \"Berry\" in its card name, if that unit was placed from the ride deck, you get a \"Love and Berry: Fashionable Witches Machine\" crest, and {EC:3}.",
+      "text_jp": "{AUTO}：このユニットが「ベリー」を含むグレード１の〈オシャレ魔女〉にライドされた時、そのユニットがライドデッキから登場したなら、あなたは「オシャレ魔女 ラブ and ベリー 筐体」のクレストを得て、{EC:3}。",
+      "_note": "the trigger of Ascensior DZ-BT01/112#0 \"rode upon by a grade N card with X in its card name\" (event 173 with the grade compare \"equal\" in its high half, 0x500AD) with grade 1, filter 2 = 300 \"Berry\" and a second trigger filter 7 = 83 <Fashionable Witch>, all tested on the riding unit. Step 0 condition: engine kind 1240 count 16 \"that unit was placed from the ride deck\" (the card of your vanguard came from ePosition 16: its previous zone, or the RideFromRideDeck record of this turn names that very card). Effects: you get the \"Love and Berry: Fashionable Witches Machine\" crest (target 0x280001 filter 1 = 18136, action 200, as Masergear Dragon D-SS03/003#0) and {EC:3} (action 289 amount 3)."
+    }
+  ],
+  "name_parts": {
+    "300": {
+      "en": "Berry",
+      "jp": "ベリー"
+    }
+  },
+  "_status": "exact",
+  "_engine": "engine v10.6.96 (collab_lb.c): condition kind 1240 (your vanguard was placed from the ride deck)",
+  "_test": "Start with this card as the first vanguard, ride the grade 1 \"Berry\" witch (Cool Change, Berry / Cute Change, Love) from the ride deck: the crest appears in the crest zone and energy +3; the crest's own \"when this crest is put during your ride phase\" AUTO then offers a Fashion Magic Card from the drop (the card discarded for the ride). Riding the grade 1 from HAND (ride deck ride not used) gives nothing; riding the other girl's grade 1 gives nothing. vgdd2_engine.log shows \"condition 1240: vanguard ... came from position 16\"."
+}

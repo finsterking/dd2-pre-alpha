@@ -1,0 +1,55 @@
+{
+  "code": "BT17/086",
+  "id": 12786,
+  "base": "BT08/084",
+  "ability_table": "BT09",
+  "name": "Ancient Dragon, Chaoticbird",
+  "name_jp": "古代竜 カオティックバード",
+  "reading_jp": "古代竜 カオティックバード",
+  "flavor": "",
+  "illustrator": "木下勇樹",
+  "art": "../../art/printed/BT17_086_en.png",
+  "art_jp": "../../art/printed/BT17_086_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 10,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-BT08/027#1",
+      "set": {
+        "triggers[0].event": 144,
+        "triggers[0].scope": 0,
+        "steps[0].conditions[0].filter_value": 219
+      },
+      "_note": "D-BT08/027#1 (soul -> drop, [CB1], call this card to RC) on BT02/034#0's event 144 (put into the drop zone from RC), any turn, vanguard condition name part 219",
+      "text": "{AUTO}:[{CB:1}] When this unit is put into the drop zone from {RC}, if you have a vanguard with \"Ancient Dragon\" in its card name, you may pay the cost. If you do, call this unit to {RC}.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{RC}からドロップゾーンに置かれた時、あなたのカード名に「古代竜」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、このカードを{RC}にコールする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "BT17_086EN",
+    "base_score": 228
+  }
+}

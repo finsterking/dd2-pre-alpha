@@ -1,0 +1,291 @@
+; zone_high_resolve  0x1400b8980-0x1400b89a4  (1753 bytes, in 8 pieces: 0x1400b89a4-0x1400b8a27, 0x1400b8a27-0x1400b8d25, 0x1400b8d25-0x1400b8e0c, 0x1400b8e0c-0x1400b8e6d, 0x1400b8e6d-0x1400b8ea7, 0x1400b8ea7-0x1400b8eac, 0x1400b8eac-0x1400b9059)
+; selector zone high half = zones searched
+  1400b8980  sub rsp, 0x28
+  1400b8984  movsx eax, word ptr [r9 + 2]
+  1400b8989  mov r8, rdx
+  1400b898c  mov edx, dword ptr [r9 + 0x20]
+  1400b8990  dec eax
+  1400b8992  cmp eax, 0x94
+  1400b8997  ja loc_1400b8eac
+  1400b899d  lea r9, [rip - 0xb89a4]                              ; 0x140000000 __ImageBase (switch tables are relative to it)
+; ---- piece 2 of 8: 0x1400b89a4-0x1400b8a27 (same function, placed apart by the compiler)
+  1400b89a4  mov qword ptr [rsp + 0x20], rbx
+  1400b89a9  cdqe
+  1400b89ab  movzx eax, byte ptr [r9 + rax + 0xb8fc4]
+  1400b89b4  mov ecx, dword ptr [r9 + rax*4 + 0xb8eb4]
+  1400b89bc  add rcx, r9
+  1400b89bf  jmp rcx
+  1400b89c1  mov edx, 0x2d
+  1400b89c6  jmp loc_1400b8e8e
+  1400b89cb  mov edx, 6
+  1400b89d0  jmp loc_1400b8e8e
+  1400b89d5  mov edx, 0xb
+  1400b89da  jmp loc_1400b8e8e
+  1400b89df  mov edx, 0xd
+  1400b89e4  jmp loc_1400b8e8e
+  1400b89e9  mov edx, 0xe
+  1400b89ee  jmp loc_1400b8e8e
+  1400b89f3  mov edx, 0x10
+  1400b89f8  jmp loc_1400b8e8e
+  1400b89fd  mov edx, 0x11
+  1400b8a02  jmp loc_1400b8e8e
+  1400b8a07  mov edx, 0x15
+  1400b8a0c  jmp loc_1400b8e8e
+  1400b8a11  mov rax, qword ptr [rsp + 0x50]
+  1400b8a16  mov rbx, qword ptr [rsp + 0x20]
+  1400b8a1b  mov byte ptr [rax + 0x63b], 1
+  1400b8a22  add rsp, 0x28
+  1400b8a26  ret
+; ---- piece 3 of 8: 0x1400b8a27-0x1400b8d25 (same function, placed apart by the compiler)
+  1400b8a27  mov edx, 0x17
+  1400b8a2c  jmp loc_1400b8e8e
+  1400b8a31  mov edx, 0x18
+  1400b8a36  jmp loc_1400b8e8e
+  1400b8a3b  mov edx, 0x23
+  1400b8a40  jmp loc_1400b8e8e
+  1400b8a45  mov edx, 0x24
+  1400b8a4a  jmp loc_1400b8e8e
+  1400b8a4f  mov edx, 0x27
+  1400b8a54  jmp loc_1400b8e8e
+  1400b8a59  mov rcx, qword ptr [rsp + 0x50]
+  1400b8a5e  mov edx, 3
+  1400b8a63  mov r8d, 0xffffffff
+  1400b8a69  call 0x14011ae80                                     ; query_add_zone
+  1400b8a6e  mov edx, 4
+  1400b8a73  jmp loc_1400b8e8e
+  1400b8a78  mov rcx, qword ptr [rsp + 0x50]
+  1400b8a7d  mov edx, 3
+  1400b8a82  mov r8d, 0xffffffff
+  1400b8a88  call 0x14011ae80                                     ; query_add_zone
+  1400b8a8d  mov edx, 9
+  1400b8a92  jmp loc_1400b8e8e
+  1400b8a97  mov rcx, qword ptr [rsp + 0x50]
+  1400b8a9c  mov edx, 6
+  1400b8aa1  mov r8d, 0xffffffff
+  1400b8aa7  call 0x14011ae80                                     ; query_add_zone
+  1400b8aac  mov edx, 5
+  1400b8ab1  jmp loc_1400b8e8e
+  1400b8ab6  mov rcx, qword ptr [rsp + 0x50]
+  1400b8abb  mov edx, 2
+  1400b8ac0  mov r8d, 0xffffffff
+  1400b8ac6  call 0x14011ae80                                     ; query_add_zone
+  1400b8acb  mov edx, 0x20
+  1400b8ad0  jmp loc_1400b8e8e
+  1400b8ad5  mov edx, 1
+  1400b8ada  jmp loc_1400b8e8e
+  1400b8adf  mov rcx, qword ptr [rsp + 0x50]
+  1400b8ae4  mov edx, 2
+  1400b8ae9  mov r8d, 0xffffffff
+  1400b8aef  call 0x14011ae80                                     ; query_add_zone
+  1400b8af4  mov edx, 3
+  1400b8af9  jmp loc_1400b8e8e
+  1400b8afe  mov rcx, qword ptr [rsp + 0x50]
+  1400b8b03  mov edx, 7
+  1400b8b08  mov r8d, 0xffffffff
+  1400b8b0e  call 0x14011ae80                                     ; query_add_zone
+  1400b8b13  mov edx, 0x2a
+  1400b8b18  jmp loc_1400b8e8e
+  1400b8b1d  mov rcx, qword ptr [rsp + 0x50]
+  1400b8b22  mov edx, 5
+  1400b8b27  mov r8d, 0xffffffff
+  1400b8b2d  call 0x14011ae80                                     ; query_add_zone
+  1400b8b32  mov edx, 9
+  1400b8b37  jmp loc_1400b8e8e
+  1400b8b3c  mov rcx, qword ptr [rsp + 0x50]
+  1400b8b41  mov edx, 9
+  1400b8b46  mov r8d, 0xffffffff
+  1400b8b4c  call 0x14011ae80                                     ; query_add_zone
+  1400b8b51  mov edx, 7
+  1400b8b56  jmp loc_1400b8e8e
+  1400b8b5b  mov rcx, qword ptr [rsp + 0x50]
+  1400b8b60  mov edx, 5
+  1400b8b65  mov r8d, 0xffffffff
+  1400b8b6b  call 0x14011ae80                                     ; query_add_zone
+  1400b8b70  mov edx, 7
+  1400b8b75  jmp loc_1400b8e8e
+  1400b8b7a  mov rbx, qword ptr [rsp + 0x50]
+  1400b8b7f  mov edx, 5
+  1400b8b84  mov rcx, rbx
+  1400b8b87  mov r8d, 0xffffffff
+  1400b8b8d  call 0x14011ae80                                     ; query_add_zone
+  1400b8b92  mov edx, 3
+  1400b8b97  mov r8d, 0xffffffff
+  1400b8b9d  mov rcx, rbx
+  1400b8ba0  call 0x14011ae80                                     ; query_add_zone
+  1400b8ba5  mov edx, 9
+  1400b8baa  mov rcx, rbx
+  1400b8bad  jmp loc_1400b8e93
+  1400b8bb2  mov rcx, qword ptr [rsp + 0x50]
+  1400b8bb7  mov edx, 6
+  1400b8bbc  mov r8d, 0xffffffff
+  1400b8bc2  call 0x14011ae80                                     ; query_add_zone
+  1400b8bc7  mov edx, 7
+  1400b8bcc  jmp loc_1400b8e8e
+  1400b8bd1  mov rcx, qword ptr [rsp + 0x50]
+  1400b8bd6  mov edx, 9
+  1400b8bdb  mov r8d, 0xffffffff
+  1400b8be1  call 0x14011ae80                                     ; query_add_zone
+  1400b8be6  mov edx, 8
+  1400b8beb  jmp loc_1400b8e8e
+  1400b8bf0  mov edx, 5
+loc_1400b8bf5:
+  1400b8bf5  mov rbx, qword ptr [rsp + 0x50]
+  1400b8bfa  mov r8d, 0xffffffff
+  1400b8c00  mov rcx, rbx
+  1400b8c03  call 0x14011ae80                                     ; query_add_zone
+  1400b8c08  mov edx, 9
+loc_1400b8c0d:
+  1400b8c0d  mov r8d, 0xffffffff
+  1400b8c13  mov rcx, rbx
+  1400b8c16  call 0x14011ae80                                     ; query_add_zone
+  1400b8c1b  mov edx, 7
+  1400b8c20  mov rcx, rbx
+  1400b8c23  jmp loc_1400b8e93
+  1400b8c28  mov edx, 6
+  1400b8c2d  jmp loc_1400b8bf5
+  1400b8c2f  mov rbx, qword ptr [rsp + 0x50]
+  1400b8c34  mov edx, 6
+  1400b8c39  mov rcx, rbx
+  1400b8c3c  mov r8d, 0xffffffff
+  1400b8c42  call 0x14011ae80                                     ; query_add_zone
+  1400b8c47  mov edx, 5
+  1400b8c4c  jmp loc_1400b8c0d
+  1400b8c4e  mov rcx, qword ptr [rsp + 0x50]
+  1400b8c53  mov edx, 3
+  1400b8c58  mov r8d, 0xffffffff
+  1400b8c5e  call 0x14011ae80                                     ; query_add_zone
+  1400b8c63  mov edx, 7
+  1400b8c68  jmp loc_1400b8e8e
+  1400b8c6d  mov rcx, qword ptr [rsp + 0x50]
+  1400b8c72  mov edx, 0x16
+  1400b8c77  mov r8d, 0xffffffff
+  1400b8c7d  call 0x14011ae80                                     ; query_add_zone
+  1400b8c82  mov edx, 7
+  1400b8c87  jmp loc_1400b8e8e
+  1400b8c8c  mov rcx, qword ptr [rsp + 0x50]
+  1400b8c91  mov edx, 0xe
+  1400b8c96  mov r8d, 0xffffffff
+  1400b8c9c  call 0x14011ae80                                     ; query_add_zone
+  1400b8ca1  mov edx, 9
+  1400b8ca6  jmp loc_1400b8e8e
+  1400b8cab  mov rcx, qword ptr [rsp + 0x50]
+  1400b8cb0  mov edx, 3
+  1400b8cb5  mov r8d, 0xffffffff
+  1400b8cbb  call 0x14011ae80                                     ; query_add_zone
+  1400b8cc0  mov edx, 0x2c
+  1400b8cc5  jmp loc_1400b8e8e
+  1400b8cca  mov rcx, qword ptr [rsp + 0x50]
+  1400b8ccf  mov edx, 0xb
+  1400b8cd4  mov r8d, 0xffffffff
+  1400b8cda  call 0x14011ae80                                     ; query_add_zone
+  1400b8cdf  mov edx, 0x13
+  1400b8ce4  jmp loc_1400b8e8e
+  1400b8ce9  mov rbx, qword ptr [rsp + 0x50]
+  1400b8cee  mov edx, 7
+  1400b8cf3  mov rcx, rbx
+  1400b8cf6  mov r8d, 0xffffffff
+  1400b8cfc  call 0x14011ae80                                     ; query_add_zone
+  1400b8d01  mov edx, 8
+  1400b8d06  mov r8d, 0xffffffff
+  1400b8d0c  mov rcx, rbx
+  1400b8d0f  call 0x14011ae80                                     ; query_add_zone
+  1400b8d14  mov byte ptr [rbx + 0x602], 1
+  1400b8d1b  mov rbx, qword ptr [rsp + 0x20]
+  1400b8d20  add rsp, 0x28
+  1400b8d24  ret
+; ---- piece 4 of 8: 0x1400b8d25-0x1400b8e0c (same function, placed apart by the compiler)
+  1400b8d25  mov rcx, qword ptr [rsp + 0x50]
+  1400b8d2a  mov edx, 6
+  1400b8d2f  mov r8d, 0xffffffff
+  1400b8d35  call 0x14011ae80                                     ; query_add_zone
+  1400b8d3a  mov edx, 9
+  1400b8d3f  jmp loc_1400b8e8e
+  1400b8d44  mov rcx, qword ptr [rsp + 0x50]
+  1400b8d49  mov edx, 7
+  1400b8d4e  mov r8d, 0xffffffff
+  1400b8d54  call 0x14011ae80                                     ; query_add_zone
+  1400b8d59  mov edx, 0xc
+  1400b8d5e  jmp loc_1400b8e8e
+  1400b8d63  mov rcx, qword ptr [rsp + 0x50]
+  1400b8d68  mov edx, 7
+  1400b8d6d  mov r8d, 0xffffffff
+  1400b8d73  call 0x14011ae80                                     ; query_add_zone
+  1400b8d78  mov edx, 8
+  1400b8d7d  jmp loc_1400b8e8e
+  1400b8d82  mov edx, 2
+  1400b8d87  jmp loc_1400b8e8e
+  1400b8d8c  mov rcx, qword ptr [rsp + 0x50]
+  1400b8d91  mov edx, 3
+  1400b8d96  mov r8d, 0xffffffff
+  1400b8d9c  call 0x14011ae80                                     ; query_add_zone
+  1400b8da1  mov edx, 0xa
+  1400b8da6  jmp loc_1400b8e8e
+  1400b8dab  mov rcx, qword ptr [rsp + 0x50]
+  1400b8db0  mov edx, 9
+  1400b8db5  mov r8d, 0xffffffff
+  1400b8dbb  call 0x14011ae80                                     ; query_add_zone
+  1400b8dc0  mov edx, 0xa
+  1400b8dc5  jmp loc_1400b8e8e
+  1400b8dca  mov rcx, qword ptr [rsp + 0x50]
+  1400b8dcf  mov edx, 7
+  1400b8dd4  mov r8d, 0xffffffff
+  1400b8dda  call 0x14011ae80                                     ; query_add_zone
+  1400b8ddf  mov edx, 0xa
+  1400b8de4  jmp loc_1400b8e8e
+  1400b8de9  mov rcx, r8
+  1400b8dec  call 0x1403175e0                                     ; resolve_number
+  1400b8df1  mov rcx, qword ptr [rsp + 0x50]
+  1400b8df6  mov r8d, eax
+  1400b8df9  mov edx, 6
+  1400b8dfe  mov rbx, qword ptr [rsp + 0x20]
+  1400b8e03  add rsp, 0x28
+  1400b8e07  jmp 0x14011ae80                                      ; query_add_zone
+; ---- piece 5 of 8: 0x1400b8e0c-0x1400b8e6d (same function, placed apart by the compiler)
+  1400b8e0c  mov edx, 0x21
+  1400b8e11  jmp loc_1400b8e8e
+  1400b8e13  mov edx, 0x1e
+  1400b8e18  jmp loc_1400b8e8e
+  1400b8e1a  mov edx, 0x25
+  1400b8e1f  jmp loc_1400b8e8e
+  1400b8e21  mov edx, 0x26
+  1400b8e26  jmp loc_1400b8e8e
+  1400b8e28  mov edx, 0x22
+  1400b8e2d  jmp loc_1400b8e8e
+  1400b8e2f  mov edx, 0x28
+  1400b8e34  jmp loc_1400b8e8e
+  1400b8e36  mov edx, 0x29
+  1400b8e3b  jmp loc_1400b8e8e
+  1400b8e3d  mov edx, 0x2b
+  1400b8e42  jmp loc_1400b8e8e
+  1400b8e44  mov rbx, qword ptr [rsp + 0x50]
+  1400b8e49  mov edx, 3
+  1400b8e4e  mov rcx, rbx
+  1400b8e51  mov r8d, 0xffffffff
+  1400b8e57  call 0x14011ae80                                     ; query_add_zone
+  1400b8e5c  mov byte ptr [rbx + 0x637], 1
+  1400b8e63  mov rbx, qword ptr [rsp + 0x20]
+  1400b8e68  add rsp, 0x28
+  1400b8e6c  ret
+; ---- piece 6 of 8: 0x1400b8e6d-0x1400b8ea7 (same function, placed apart by the compiler)
+  1400b8e6d  mov rcx, qword ptr [rsp + 0x50]
+  1400b8e72  mov edx, 3
+  1400b8e77  mov r8d, 0xffffffff
+  1400b8e7d  call 0x14011ae80                                     ; query_add_zone
+  1400b8e82  mov edx, 5
+  1400b8e87  jmp loc_1400b8e8e
+  1400b8e89  mov edx, 0x16
+loc_1400b8e8e:
+  1400b8e8e  mov rcx, qword ptr [rsp + 0x50]
+loc_1400b8e93:
+  1400b8e93  mov r8d, 0xffffffff
+  1400b8e99  mov rbx, qword ptr [rsp + 0x20]
+  1400b8e9e  add rsp, 0x28
+  1400b8ea2  jmp 0x14011ae80                                      ; query_add_zone
+; ---- piece 7 of 8: 0x1400b8ea7-0x1400b8eac (same function, placed apart by the compiler)
+  1400b8ea7  mov rbx, qword ptr [rsp + 0x20]
+; ---- piece 8 of 8: 0x1400b8eac-0x1400b9059 (same function, placed apart by the compiler)
+loc_1400b8eac:
+  1400b8eac  add rsp, 0x28
+  1400b8eb0  ret
+  1400b8eb1  nop dword ptr [rax]
+; 421 bytes at 0x1400b8eb4 do not decode as code (data inside the function?)

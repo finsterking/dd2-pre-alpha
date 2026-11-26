@@ -1,0 +1,110 @@
+; table_ability_can_trigger  0x1400b0270-0x1400b0399  (370 bytes, in 3 pieces: 0x1400b0399-0x1400b03bc, 0x1400b03bc-0x1400b03e2)
+; FightTableAbility vf2: granted (+0x18 set) needs its grant status; then FightAbilityBase vf2 0x1400abf00 (card kind 4/6 only from position 0x13, statuses 0xA6/0xD5/0xEA block)
+; vtable slot of: fight::FightTableAbility[2]
+  1400b0270  mov qword ptr [rsp + 0x10], rsi
+  1400b0275  push rdi
+  1400b0276  sub rsp, 0x20
+  1400b027a  cmp qword ptr [rdx + 0xd0], 0
+  1400b0282  mov rdi, rdx
+  1400b0285  mov rsi, rcx
+  1400b0288  je loc_1400b0375
+  1400b028e  cmp qword ptr [rcx + 0x18], 0
+  1400b0293  jne loc_1400b0399
+  1400b0299  mov rax, qword ptr [rcx]
+  1400b029c  call qword ptr [rax + 0x28]
+  1400b029f  sub eax, 1
+  1400b02a2  je loc_1400b038a
+  1400b02a8  cmp eax, 1
+loc_1400b02ab:
+  1400b02ab  jne loc_1400b0375
+  1400b02b1  mov rcx, qword ptr [rdi + 0xd0]
+  1400b02b8  call 0x1401180b0                                     ; sub_1401180b0
+  1400b02bd  test al, al
+  1400b02bf  je loc_1400b0308
+  1400b02c1  movsx rax, word ptr [rdi + 4]
+  1400b02c6  cmp ax, 1
+  1400b02ca  ja loc_1400b0308
+  1400b02cc  add rax, 0x1c
+  1400b02d0  imul rcx, rax, 0x38
+  1400b02d4  add rcx, qword ptr [rip + 0xb4d115]                  ; 0x140bfd3f0 g_game
+  1400b02db  call 0x1400549b0                                     ; fighter_of
+  1400b02e0  test rax, rax
+  1400b02e3  je loc_1400b0308
+  1400b02e5  mov rcx, rax
+  1400b02e8  call 0x140133870                                     ; sub_140133870
+  1400b02ed  mov r9b, 1
+  1400b02f0  xor r8d, r8d
+  1400b02f3  mov edx, 0xc4
+  1400b02f8  mov rcx, rax
+  1400b02fb  call 0x140112a30                                     ; sub_140112a30
+  1400b0300  test al, al
+  1400b0302  jne loc_1400b03d5
+loc_1400b0308:
+  1400b0308  mov edx, 0xa3
+  1400b030d  mov rcx, rdi
+  1400b0310  call 0x140119f70                                     ; sub_140119f70
+  1400b0315  test al, al
+  1400b0317  jne loc_1400b03d5
+  1400b031d  mov edx, 0xe6
+  1400b0322  mov rcx, rdi
+  1400b0325  call 0x140119f70                                     ; sub_140119f70
+  1400b032a  test al, al
+  1400b032c  jne loc_1400b03d5
+  1400b0332  movsx rax, word ptr [rdi + 4]
+  1400b0337  cmp ax, 1
+  1400b033b  ja loc_1400b0375
+  1400b033d  add rax, 0x1c
+  1400b0341  imul rcx, rax, 0x38
+  1400b0345  add rcx, qword ptr [rip + 0xb4d0a4]                  ; 0x140bfd3f0 g_game
+  1400b034c  call 0x1400549b0                                     ; fighter_of
+  1400b0351  test rax, rax
+  1400b0354  je loc_1400b0375
+  1400b0356  mov rcx, rax
+  1400b0359  call 0x140133870                                     ; sub_140133870
+  1400b035e  mov r9b, 1
+  1400b0361  xor r8d, r8d
+  1400b0364  mov edx, 0xe6
+  1400b0369  mov rcx, rax
+  1400b036c  call 0x140112a30                                     ; sub_140112a30
+loc_1400b0371:
+  1400b0371  test al, al
+  1400b0373  jne loc_1400b03d5
+loc_1400b0375:
+  1400b0375  mov rdx, rdi
+  1400b0378  mov rcx, rsi
+  1400b037b  mov rsi, qword ptr [rsp + 0x38]
+  1400b0380  add rsp, 0x20
+  1400b0384  pop rdi
+  1400b0385  jmp 0x1400abf00                                      ; sub_1400abf00 [fight::FightAbilityBase::vf2 (+36 classes)]
+loc_1400b038a:
+  1400b038a  mov edx, 0x63
+  1400b038f  mov rcx, rdi
+  1400b0392  call 0x140119f70                                     ; sub_140119f70
+  1400b0397  jmp loc_1400b0371
+; ---- piece 2 of 3: 0x1400b0399-0x1400b03bc (same function, placed apart by the compiler)
+loc_1400b0399:
+  1400b0399  mov qword ptr [rsp + 0x30], rbx
+  1400b039e  call 0x1400abb30                                     ; sub_1400abb30
+  1400b03a3  mov rdx, qword ptr [rsi]
+  1400b03a6  mov rcx, rsi
+  1400b03a9  mov rbx, rax
+  1400b03ac  call qword ptr [rdx + 0x28]
+  1400b03af  mov eax, dword ptr [rbx + 0x1c]
+  1400b03b2  mov rbx, qword ptr [rsp + 0x30]
+  1400b03b7  cmp eax, 0xb
+  1400b03ba  je loc_1400b03c4
+; ---- piece 3 of 3: 0x1400b03bc-0x1400b03e2 (same function, placed apart by the compiler)
+  1400b03bc  cmp eax, 0x2f
+  1400b03bf  jmp loc_1400b02ab
+loc_1400b03c4:
+  1400b03c4  mov edx, 0x63
+  1400b03c9  mov rcx, rdi
+  1400b03cc  call 0x140119f70                                     ; sub_140119f70
+  1400b03d1  test al, al
+  1400b03d3  je loc_1400b0375
+loc_1400b03d5:
+  1400b03d5  mov rsi, qword ptr [rsp + 0x38]
+  1400b03da  xor al, al
+  1400b03dc  add rsp, 0x20
+  1400b03e0  pop rdi
+  1400b03e1  ret

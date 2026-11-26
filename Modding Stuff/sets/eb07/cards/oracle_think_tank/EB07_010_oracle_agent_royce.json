@@ -1,0 +1,54 @@
+{
+  "code": "EB07/010",
+  "id": 14660,
+  "base": "BT09/029",
+  "ability_table": "BT09",
+  "name": "Oracle Agent, Royce",
+  "name_jp": "オラクルエージェント ロイス",
+  "reading_jp": "オラクルエージェント ロイス",
+  "flavor": "",
+  "illustrator": "影木栄貴",
+  "art": "../../art/printed/EB07_010_en.png",
+  "art_jp": "../../art/printed/EB07_010_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Whip"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0107#0",
+      "set": {
+        "steps[1].selects[0].filter_value": 3
+      },
+      "text": "{AUTO}{{VC}/{RC}}:[{CB:1}] When this unit's attack hits a vanguard, you may pay the cost. If you do, look at up to five cards from the top of your deck, search for up to one grade 3 or greater <<Oracle Think Tank>> from among them, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[{CB:1}]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、あなたの山札の上から５枚まで見て、グレード３以上の《オラクルシンクタンク》を１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルする。",
+      "_todo": true,
+      "_auto": "same shape as PR/0107#0: <<Narukami>>-><<Oracle Think Tank>> at steps[1].selects[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "EB07_010EN",
+    "base_score": 209
+  }
+}

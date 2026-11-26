@@ -1,0 +1,100 @@
+{
+  "code": "G-BT06/016",
+  "id": 22336,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Curtain Call Announcer, Mephisto",
+  "name_jp": "終演を告げる者 メフィスト",
+  "reading_jp": "終演を告げる者 メフィスト",
+  "flavor": "",
+  "illustrator": "前河悠一",
+  "art": "../../art/printed/G-BT06_016_en.png",
+  "art_jp": "../../art/printed/G-BT06_016_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 42,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:26163#1",
+      "set": {
+        "steps[0].effects[1].target_filter": 8,
+        "steps[0].effects[1].target_filter_value": 28,
+        "steps[1].conditions[0].filter": 8,
+        "steps[1].conditions[0].filter_value": 28,
+        "steps[0].effects_count": 1,
+        "steps[1].selects[0].number": 62259202,
+        "steps[2].effects[0].action": 88,
+        "steps[2].effects[0].target": "0x6b0000",
+        "steps[2].effects[0].amount": 3,
+        "steps[2].effects[0].duration": 1
+      },
+      "_note": "Super row 26163#1 without their 905 counter: grant row 2, 2+ face-up magia -> call up to N soul cards +5000, soul at end of turn; N = number 950 (gc1.c E20, test engine: face-up magia in your G zone / 2). 2026-11-18 g_grants.py: the end-of-turn part is given to the called units (action 88 on 0x6B), not scheduled",
+      "_close": "exact (E20: number 950)",
+      "text": "Magia-{ACT}{{VC}}{1/TURN}:[Choose a face down card from your G zone, and turn it face up] Until end of turn, this unit gets \"{CONT}{{VC}}:During your turn, all of your units get {POWER}1000 for each face up card named \"Curtain Call Announcer, Mephisto\" in your G zone.\", and choose up to one card from your soul for every two face up cards in your G zone with the magia ability. Call the chosen cards to separate {RC}, and those units get {POWER}5000 until end of turn. At the end of that turn, put the units called with this effect into your soul.",
+      "text_jp": "奇術-{ACT}【{VC}】{1/TURN}：[Ｇゾーンから裏のカードを１枚選び、表にする]そのターン中、このユニットは『{CONT}【{VC}】：あなたのターン中、Ｇゾーンの表の「終演を告げる者 メフィスト」１枚につき、あなたのユニットすべての{POWER}1000。』を得、Ｇゾーンの表の奇術能力を持つカード２枚につき、ソウルから１枚まで選ぶ。選んだカードを別々の{RC}にコールし、そのターン中、そのユニットの{POWER}5000。そのターンの終了時、この効果でコールされたユニットをソウルに置く。",
+      "_hand": true
+    },
+    {
+      "from": "super:26163#2",
+      "_note": "Super mod hidden row G-BT06/016#2 (granted)",
+      "set": {
+        "steps[0].effects[0].cond_filter_value": 22336,
+        "steps[0].effects[1].cond_filter_value": 22336,
+        "steps[0].effects[2].cond_filter_value": 22336,
+        "steps[1].effects[0].cond_filter_value": 22336
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:26163#3",
+      "_note": "Super mod hidden row G-BT06/016#3 (granted). 2026-11-18 g_grants.py: given to each called unit: event 70 on RC, acting on this unit",
+      "set": {
+        "kind": 0,
+        "triggers[0].event": 70,
+        "triggers[0].scope": 2,
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].target": "0x210000"
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT06_016EN",
+    "base_score": 209
+  }
+}

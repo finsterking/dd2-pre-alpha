@@ -1,0 +1,70 @@
+{
+  "code": "FC02/029",
+  "id": 32029,
+  "base": "BT09/039",
+  "ability_table": "BT09",
+  "name": "Military Brawler, Lisei",
+  "name_jp": "武断の喧嘩屋 リセイ",
+  "reading_jp": "武断の喧嘩屋 リセイ",
+  "flavor": "",
+  "illustrator": "touge666",
+  "art": "../../art/printed/FC02_029_en.png",
+  "art_jp": "../../art/printed/FC02_029_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/002#1",
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].selects[0]"
+      ],
+      "set": {
+        "flags": 0,
+        "circle": 2,
+        "steps[0].conditions[0].kind": 1093,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "BT16/044's row: event 71 on RC, condition 1013: +3000 EOT",
+      "_close": "exact by CR 7.18.2 (a unit put into the drop zone from the field is retired, user ruling 2026-11-07, engine 10.6.65): the game's retired event (71)",
+      "text": "{AUTO}{{RC}}:During your turn, when your opponent's rear-guard is put into the drop zone, and your vanguard is Legion, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：あなたのターン中、相手のリアガードがドロップゾーンに置かれた時、あなたのヴァンガードが双闘しているなら、そのターン中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "-",
+    "img": "FC02_029EN",
+    "base_score": 209
+  }
+}

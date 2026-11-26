@@ -1,0 +1,75 @@
+{
+  "code": "G-FC01/010",
+  "id": 31480,
+  "base": "BT05/004",
+  "ability_table": "BT09",
+  "name": "True Revenger, Dragruler Revenant",
+  "name_jp": "真・撃退者 ドラグルーラー・レブナント",
+  "reading_jp": "真・撃退者 ドラグルーラー・レブナント",
+  "flavor": "",
+  "illustrator": "NINNIN",
+  "art": "../../art/printed/G-FC01_010_en.png",
+  "art_jp": "../../art/printed/G-FC01_010_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを {VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:5380#1",
+      "set": {
+        "steps[0].conditions[0].filter_value": 218,
+        "steps[0].costs[0].filter_value": 218,
+        "steps[0].selects[0].filter_value": 218,
+        "steps[1].conditions[0].filter_value": 218,
+        "steps[0].effects[1].action": 1,
+        "steps[0].effects[2].action": 12,
+        "steps[0].effects[1].target": "0x1f0000",
+        "steps[0].effects[1].duration": 1,
+        "steps[0].effects[2].duration": 0,
+        "steps[0].effects[1].amount": 3000,
+        "steps[0].effects[2].amount": 0,
+        "steps[0].effects[2].target": 1,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x360006",
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[0].zone": "0x360006"
+      },
+      "_note": "Super row 5380#1 (ACT VC 1/turn [retire a Revenger RG], Revenger heart: a grade 1 or less Revenger from the deck to RC, it +3000; then this unit +3000): call, power (0x1F0000), shuffle in that order",
+      "text": "{ACT}{{VC}}{1/TURN}:[Choose one of your rear-guards with \"Revenger\" in its card name, and retire it] If you have a heart card with \"Revenger\" in its card name, search your deck for up to one grade 1 or less card with \"Revenger\" in its card name, call it to {RC}, shuffle your deck, and that unit and this unit get {POWER}3000 until end of turn.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[あなたのカード名に「撃退者」を含むリアガードを１枚選び、退却させる]あなたのカード名に「撃退者」を含むハーツカードがあるなら、あなたの山札からカード名に「撃退者」を含むグレード１以下のカードを１枚まで探し、 {RC}にコールし、その山札をシャッフルし、そのターン中、そのユニットとこのユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "gfc01_010",
+    "base_score": 203
+  }
+}

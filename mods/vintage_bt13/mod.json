@@ -1,0 +1,67 @@
+﻿{
+    "schema":  "dd2-set-mod/v1",
+    "id":  "vintage_bt13",
+    "name":  "Vintage BT13 + TD13",
+    "version":  "0.1.26",
+    "enabled":  true,
+    "priority":  15,
+    "overlay_mode":  "additive",
+    "target_exe_sha256":  "e5a4d4bbecd8d403235b90e549beacaa0b1319f716b7398211070985bcf226e1",
+    "content_counts":  {
+                           "cards":  131,
+                           "abilities":  264,
+                           "packs":  0
+                       },
+    "asset_root":  "assets",
+    "requires":  [
+                     "shared"
+                 ],
+    "set_id":  "BT13",
+    "card_id_range":  [
+                          14831,
+                          14987
+                      ],
+    "fragments":  {
+                      "cards":  "data/cards.json",
+                      "abilities":  "data/abilities.json"
+                  },
+    "precompiled_card_rows":  {
+                                  "file":  "compiled/card_rows.bin",
+                                  "row_size":  172,
+                                  "sha256":  "132561aa15de01bdeecc7b105855c6e5c98bde095bb6499ef45655ae16ae57cc"
+                              },
+    "precompiled_ability_rows":  {
+                                     "file":  "compiled/ability_rows.bin",
+                                     "row_size":  7144,
+                                     "sha256":  "a03385ae19f5c8a5442d220a5bfa2a80eb47228d24b2e25f734f8d84f86f3e58"
+                                 },
+    "name_parts":  {
+                       "214":  {
+                                   "en":  "Celestial",
+                                   "jp":  "守護天使"
+                               },
+                       "217":  {
+                                   "en":  "Star-vader",
+                                   "jp":  "星輝兵"
+                               },
+                       "270":  {
+                                   "en":  "Prophecy Celestial, Ramiel",
+                                   "jp":  "神託の守護天使 レミエル"
+                               },
+                       "271":  {
+                                   "en":  "Beast Deity, Ethics Buster",
+                                   "jp":  "獣神 エシックス・バスター"
+                               },
+                       "272":  {
+                                   "en":  "Buster Extreme",
+                                   "jp":  "バスター・エクストリーム"
+                               },
+                       "273":  {
+                                   "en":  "Я",
+                                   "jp":  "Я"
+                               }
+                   },
+    "notes":  [
+                  "0.1.26: checklist in Modding Stuff/sets/bt13/_data/coverage.md. Name parts 270+ are this project\u0027s."
+              ]
+}

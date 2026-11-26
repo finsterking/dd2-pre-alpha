@@ -1,0 +1,72 @@
+{
+  "code": "EB08/016",
+  "id": 14766,
+  "base": "EB04/027",
+  "ability_table": "BT09",
+  "name": "Morgenrot",
+  "name_jp": "モルゲンロート",
+  "reading_jp": "モルゲンロート",
+  "flavor": "",
+  "illustrator": "石田バル",
+  "art": "../../art/printed/EB08_016_en.png",
+  "art_jp": "../../art/printed/EB08_016_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Punch"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "PR/0107#0",
+      "set": {
+        "triggers[0].event": 294,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 260,
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].target_number": 3,
+        "steps[1].selects[0].zone": "0x1a0000",
+        "steps[1].selects[0].filter": 2,
+        "steps[1].selects[0].filter_value": 260,
+        "steps[1].selects[0].grade": 0,
+        "steps[1].selects[0].grade_compare": 0
+      },
+      "_note": "PR/0107#0 from RC on event 294 with Blau: look 3, Blau to hand, shuffle",
+      "text": "{AUTO}{{RC}}:[{CB:1}] When your vanguard with \"Blau\" in its card name's attack hits a vanguard, you may pay the cost. If you do, look at up to three cards from the top of your deck, search for up to one card with \"Blau\" in its card name from among them, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}]あなたのカード名に「ブラウ」を含むヴァンガードのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、あなたの山札の上から３枚まで見て、カード名に「ブラウ」を含むカードを１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "EB08_016EN",
+    "base_score": 206
+  }
+}

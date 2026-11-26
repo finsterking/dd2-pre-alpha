@@ -1,0 +1,62 @@
+{
+  "code": "BT11/S11",
+  "id": 13411,
+  "base": "BT09/008",
+  "ability_table": "BT09",
+  "name": "Armor Break Dragon",
+  "name_jp": "アーマーブレイク・ドラゴン",
+  "reading_jp": "アーマーブレイク・ドラゴン",
+  "flavor": "",
+  "illustrator": "イトウヨウイチ",
+  "art": "../../art/printed/BT11_S11_en.png",
+  "art_jp": "../../art/printed/BT11_S11_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 31,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "ThunderBreath_Blue"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/007#0",
+      "entries": {
+        "steps[0].effects[0]": "D-SD06/001#1:steps[0].effects[0]",
+        "steps[0].effects[1]": "D-SD06/001#1:steps[0].effects[0]",
+        "steps[1].effects[0]": "BT09/007#0:steps[0].effects[0]",
+        "steps[1].effects[1]": "BT09/007#0:steps[0].effects[1]"
+      },
+      "set": {
+        "steps[0].costs[0].cost": "0x30001",
+        "steps[0].costs[1].zone": "0x40001",
+        "steps[0].costs[1].filters": 0,
+        "steps[0].costs[1].filter": 0,
+        "steps[0].costs[1].filter_value": 0,
+        "steps[0].costs[1].cost": "0x30003",
+        "steps[0].effects[0].target": "0xe0007",
+        "steps[1].effects[1].amount": 2
+      },
+      "text": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:3} & Choose three cards from your hand, and discard them] Retire all rear-guards in each fighter's front row, and this unit gets {POWER}10000/{CRIT}2 until end of turn.",
+      "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:3}，あなたの手札から３枚選び、捨てる]すべてのファイターの前列のリアガードをすべて退却させ、そのターン中、このユニットの{POWER}10000/{CRIT}２。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "BT11/016"
+}

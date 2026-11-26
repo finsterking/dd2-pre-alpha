@@ -1,0 +1,66 @@
+{
+  "code": "G-CB03/S07",
+  "id": 22657,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Hand in Hand, Leona",
+  "name_jp": "触れ合う手と手 レオナ",
+  "reading_jp": "触れ合う手と手 レオナ",
+  "flavor": "",
+  "illustrator": "さくらねこ",
+  "art": "../../art/printed/G-CB03_S07_en.png",
+  "art_jp": "../../art/printed/G-CB03_S07_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31289#0",
+      "_note": "Super mod row G-CB03/007#0 (their card 31289), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "{i:60}(Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "{i:60}（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンの表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:31289#1",
+      "_note": "Super mod row G-CB03/007#1 (their card 31289), imported as is",
+      "text": "{AUTO}:When this unit is placed on {GC}, choose one of your rear-guards, and you may return it to your hand. If you do, choose a card from your hand, call it to {GC}, and if that unit has the same card name as the card returned to your hand with this effect, that unit gets {SHIELD}5000 until end of that battle.",
+      "text_jp": "{AUTO}：このユニットが{GC}に登場した時、あなたのリアガードを１枚選び、手札に戻してよい。戻したら、手札から１枚選び、{GC}にコールし、そのユニットがこの効果で手札に戻されたカードと同名のユニットなら、そのバトル中、そのユニットの{SHIELD}5000。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-CB03/007"
+}

@@ -1,0 +1,77 @@
+{
+  "code": "G-BT02/S07",
+  "id": 31427,
+  "base": "BT09/013",
+  "ability_table": "BT09",
+  "name": "Famous Professor, Bigbelly",
+  "name_jp": "名物博士 ビッグベリー",
+  "reading_jp": "名物博士 ビッグベリー",
+  "flavor": "",
+  "illustrator": "ねじ太",
+  "art": "../../art/printed/G-BT02_S07_en.png",
+  "art_jp": "../../art/printed/G-BT02_S07_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 65,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:4864#0",
+      "_note": "Super mod row G-BT02/008#0 (their card 4864), imported as is",
+      "set": {
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].action": 88,
+        "steps[0].effects[1].amount": 2,
+        "steps[0].effects[1].duration": 1
+      },
+      "_close": "exact (g_grants Phoeniciax shape: the end-of-turn part is given to the chosen unit)",
+      "text": "{AUTO}{{VC}}{GB:2}(This ability is active if you have two or more face up G units in total on your {VC} or G zone):When this unit attacks a vanguard, choose one of your rear-guards, it gets {POWER}4000 until end of turn, at the end of that turn, draw a card, and retire that unit.",
+      "text_jp": "{AUTO}【{VC}】{GB:2}（あなたの{VC}かＧゾーンに表のＧユニットが２枚以上で有効）：このユニットがヴァンガードにアタックした時、あなたのリアガードを１枚選び、そのターン中、{POWER}4000し、そのターンの終了時、１枚引き、そのユニットを退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "super:4864#1",
+      "_note": "Super mod row G-BT02/008#1 (their card 4864), imported as is",
+      "text": "{AUTO}{{VC}}:[{CB:1}] During your turn, when your G unit {i:30}, you may pay the cost. If you do, choose up to two of your rear-guards, until end of turn, they get {POWER}4000, and \"{AUTO}{{RC}}:When an attack by a unit in the same column as this unit hits a vanguard, if the attacking unit's {i:11} is 20000 or greater, draw a card.\".",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]あなたのターン中、あなたのＧユニットが{i:30}した時、コストを払ってよい。払ったら、あなたのリアガードを２枚まで選び、そのターン中、{POWER}4000し、『{AUTO}【{RC}】：このユニットと同じ縦列にいるユニットのアタックがヴァンガードにヒットした時、アタックしているユニットのパワーが20000以上なら、１枚引く。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:4864#2",
+      "_note": "Super row 4864#2 given to the chosen unit: end of turn, its owner draws 1, retire this unit",
+      "set": {
+        "kind": 0,
+        "triggers[0].event": 70,
+        "triggers[0].scope": 2,
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[1].target": "0x210000"
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:4864#3",
+      "_note": "Super mod hidden row G-BT02/008#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT02/008"
+}

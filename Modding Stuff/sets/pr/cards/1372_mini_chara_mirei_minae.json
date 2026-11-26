@@ -1,0 +1,49 @@
+{
+  "code": "D-PR/1372",
+  "id": 13663,
+  "base": "D-BT05/022",
+  "_base": "base = the card it is regarded as (D-BT05/022: same nation, grade 0, power 4000, shield 10000, heal trigger, its attack animation); stats as printed (no race)",
+  "name": "Mini-chara, Mirei Minae",
+  "name_jp": "ミニキャラ 御薬袋ミレイ",
+  "reading_jp": "ミニキャラ ミナエミレイ",
+  "flavor": "",
+  "flavor_jp": "",
+  "illustrator": "©VANGUARD Divinez　Character Design ©2021-2025 CLAMP・ST　illust:Quily",
+  "art": "art/D-PR_970EN.png",
+  "art_jp": "art/D-PR_1372_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Dragon Empire",
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "rarity": 17,
+    "race": 0,
+    "race2": 0,
+    "skill": 1,
+    "persona": 0,
+    "trigger": 4,
+    "attack": "Geyser"
+  },
+  "copies": 4,
+  "_worker": "A_minichara",
+  "_printings": [],
+  "abilities": [
+    {
+      "from": "DZ-SS11/026#0",
+      "set": {
+        "steps[0].effects[0].amount": 2821
+      },
+      "text": "{CONT}:This card is regarded as \"Stealth Fiend, Amaviera\".",
+      "text_jp": "{CONT}：このカードは「忍妖 アマヴィエラ」として扱う。",
+      "_note": "Vyrgilla DZ-SS11/026#0 ('This card is regarded as \"Soul Saver Dragon\"': circle-less CONT, this card 0x230000, action 246, amount = card id) with amount = 2821 = Stealth Fiend, Amaviera (D-BT05/022); EN wording = Vyrgilla's."
+    },
+    {
+      "from": "D-BT05/022#0",
+      "text": "{AUTO}:When this unit is put on {GC}, if your opponent's attacking unit has attacked two or more times this turn, this unit gets {SHIELD}15000 until end of that battle.",
+      "text_jp": "{AUTO}：このユニットが{GC}に置かれた時、アタックしている相手のユニットが、このターン２回以上アタックしているなら、そのバトル中、このユニットの{SHIELD}15000。",
+      "_note": "Stealth Fiend, Amaviera's own row D-BT05/022#0 unchanged (the same printed ability): event 6 placed on GC; step 0 condition kind 86 on the attacking unit 0x20000e: attacked 2 or more times this turn (count 2, compare 1); this unit 0x210000 shield +15000 until end of that battle. EN text = the game's D-BT05/SP19 (no reminder, like this card's JP)."
+    }
+  ],
+  "_status": "exact"
+}

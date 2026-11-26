@@ -1,0 +1,106 @@
+{
+  "code": "BT14/019",
+  "id": 17319,
+  "base": "BT05/009",
+  "ability_table": "BT09",
+  "name": "Deep Green Lord, Master Wisteria",
+  "name_jp": "深翠の主 マスター・ウィステリア",
+  "reading_jp": "深翠の主 マスター・ウィステリア",
+  "flavor": "",
+  "illustrator": "三好載克",
+  "art": "../../art/printed/BT14_019_en.png",
+  "art_jp": "../../art/printed/BT14_019_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 54,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/010#1",
+      "steps": {
+        "2": "EB01/034#2:0"
+      },
+      "entries": {
+        "steps[1].selects[1]": "BT09/010#1:steps[1].selects[0]",
+        "steps[1].effects[1]": "BT09/010#1:steps[1].effects[0]",
+        "steps[1].effects[2]": "BT09/010#1:steps[1].effects[1]"
+      },
+      "clear": [
+        "steps[2].effects[1]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": "0x10000",
+        "kind": 2,
+        "circle_count": 0,
+        "circle": 0,
+        "steps": 3,
+        "triggers[0].join": 1,
+        "triggers[0].event": 5,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 16,
+        "triggers[0].filter_value": 25,
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 16,
+        "steps[0].selects[0].filter_value": 25,
+        "steps[0].selects[0].filter2": 0,
+        "steps[0].selects[0].filter2_value": 0,
+        "steps[0].selects[0].number": "0x20001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[1].selects[0].number": "0x10002",
+        "steps[1].selects[1].zone": "0x500f6",
+        "steps[1].selects[1].number": "0x10002",
+        "steps[1].effects[1].target": "0x1c0000",
+        "steps[2].effects[0].amount": 10000
+      },
+      "_note": "BT09/010#1 ([CB1] choose rear-guards, search the same name, call, shuffle) on EB01/034#2's trigger (a Neo Nectar rides this unit), LB4: up to two Neo Nectar rear-guards (step 0); step 1 has two deck selects, up to one each, called: select 0 on zone low 0x1f (the game's: the same name as the LAST chosen rear-guard, 0x1400b60fe) and select 1 on zone low 0xF6 (engine 10.6.93 namesel.c: the same name as the FIRST one, only when two were chosen), then shuffle; step 2 your vanguard +10000 EOT. Until 0.1.17 one select of up to two on 0x1f: only the second chosen rear-guard's name could be found",
+      "text": "{AUTO}{LB:4}(This ability is active if you have four or more damage):[{CB:1}] When a <<Neo Nectar>> rides this unit, you may pay the cost. If you do, choose up to two of your <<Neo Nectar>> rear-guards, search your deck for up to one card with the same name as each of those cards, call them to separate {RC}, shuffle your deck, choose your vanguard, and that unit gets {POWER}10000 until end of turn.",
+      "text_jp": "{AUTO}{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:1}]《ネオネクタール》がこのユニットにライドした時、コストを払ってよい。払ったら、あなたの《ネオネクタール》のリアガードを２枚まで選び、あなたの山札からそのユニットと同名のカードをそれぞれ１枚まで探し、別々の{RC}にコールし、その山札をシャッフルし、あなたのヴァンガードを１枚選び、そのターン中、{POWER}10000。",
+      "_hand": true
+    },
+    {
+      "from": "BT02/009#1",
+      "set": {
+        "triggers[0].filter_value": 25,
+        "steps[0].effects[0].amount": 2000
+      },
+      "text": "{AUTO}{{VC}}:When this unit is boosted ({i:38}) by a <<Neo Nectar>>, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットが《ネオネクタール》に{i:38}（ブースト）された時、そのバトル中、このユニットの{POWER}2000。",
+      "_todo": true,
+      "_auto": "same shape as BT02/009#1: <<Spike Brothers>>-><<Neo Nectar>> at triggers[0].filter_value; 3000->2000 at steps[0].effects[0].amount"
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "BT14_019EN",
+    "base_score": 203
+  }
+}

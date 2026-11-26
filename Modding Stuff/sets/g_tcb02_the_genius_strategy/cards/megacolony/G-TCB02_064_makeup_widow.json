@@ -1,0 +1,74 @@
+{
+  "code": "G-TCB02/064",
+  "id": 23364,
+  "base": "BT04/066",
+  "ability_table": "BT09",
+  "name": "Makeup Widow",
+  "name_jp": "メイクアップ・ウィドー",
+  "reading_jp": "メイクアップ・ウィドー",
+  "flavor": "",
+  "illustrator": "やまだ六角",
+  "art": "../../art/printed/G-TCB02_064_en.png",
+  "art_jp": "../../art/printed/G-TCB02_064_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 23,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 3,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14265#0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 6,
+        "steps[0].conditions[1].zone": "0x100E4",
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "triggers[0].event": 45
+      },
+      "_note": "Super row 14265#0 on event 45 (end of each turn): GB1 + Dark Device, soul this -> CC1, ...",
+      "_close": "exact",
+      "text": "{AUTO}{{RC}}{GB:1} Dark Device (Active when your opponent has no {STAND} units in the same column as this unit):[Put this unit into your soul] At the end of each turn, you may pay the cost. If you do, {CC:1}, choose one of your opponent's grade 1 or less units, and that unit cannot {STAND} during your opponent's next stand phase.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}暗躍（同じ縦列に相手の{STAND}しているユニットがいないなら有効）：[このユニットをソウルに置く]各ターンの終了時、コストを払ってよい。払ったら、{CC:1}し、相手のグレード１以下のユニットを１枚選び、そのユニットは、次の相手のスタンドフェイズ中、{STAND}できない。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 67
+      },
+      "_close": "exact",
+      "_note": "Dark Device marker row: keyword 67 (the Dark Device row itself carries GB)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Insect"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "gtcb02_064",
+    "base_score": 223
+  }
+}

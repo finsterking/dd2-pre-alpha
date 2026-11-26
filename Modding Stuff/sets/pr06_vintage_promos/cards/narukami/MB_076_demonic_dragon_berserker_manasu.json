@@ -1,0 +1,63 @@
+{
+  "code": "MB/076",
+  "id": 27338,
+  "base": "BT09/015",
+  "ability_table": "BT09",
+  "name": "Demonic Dragon Berserker, Manasu",
+  "name_jp": "魔竜戦鬼 マナス",
+  "reading_jp": "魔竜戦鬼 マナス",
+  "flavor": "",
+  "illustrator": "羽山晃平",
+  "art": "../../art/printed/MB_076_en.png",
+  "art_jp": "../../art/printed/MB_076_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 50,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17278#0",
+      "_note": "Super mod row MB/076#0 (their card 17278), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{{VC}/{RC}}{GB:1}:When this unit attacks a vanguard, this unit gets {POWER}4000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】{GB:1}：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "super:17278#1",
+      "_note": "Super mod row MB/076#1 (their card 17278), imported as is",
+      "text": "{AUTO}{{RC}}Thunderstrike 1 (Active when your opponent's bind zone has one or more cards):When this unit's attack hits a rear-guard, retire that rear-guard, and bind it face up.",
+      "text_jp": "{AUTO}【{RC}】雷激１（相手のバインドゾーンが１枚以上で有効）：このユニットのアタックがリアガードにヒットした時、そのリアガードを退却させ、表でバインドする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dragonman"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "mb_076",
+    "base_score": 209
+  }
+}

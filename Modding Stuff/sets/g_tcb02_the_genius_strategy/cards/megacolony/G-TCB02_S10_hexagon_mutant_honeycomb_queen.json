@@ -1,0 +1,75 @@
+{
+  "code": "G-TCB02/S10",
+  "id": 23410,
+  "base": "BT04/017",
+  "ability_table": "BT09",
+  "name": "Hexagon Mutant, Honeycomb Queen",
+  "name_jp": "六角怪人 ハニカムクイーン",
+  "reading_jp": "六角怪人 ハニカムクイーン",
+  "flavor": "",
+  "illustrator": "海鵜げそ",
+  "art": "../../art/printed/G-TCB02_S10_en.png",
+  "art_jp": "../../art/printed/G-TCB02_S10_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 23,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 3,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31393#0",
+      "_note": "Super mod row G-TCB02/016#0 (their card 31393), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:31393#1",
+      "_note": "Super mod row G-TCB02/016#1 (their card 31393), imported as is",
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose one of your vanguards that is being attacked, and that unit cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}：[手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされているヴァンガードを１枚選び、そのバトル中、そのユニットは、ヒットされない。",
+      "_hand": true
+    },
+    {
+      "from": "super:31393#2",
+      "_note": "Super mod row G-TCB02/016#2 (their card 31393), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[1].kind = 6, steps[0].conditions[1].zone = 0x100E4, steps[0].conditions[1].count = 0, steps[0].conditions[1].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 6,
+        "steps[0].conditions[1].zone": "0x100E4",
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0
+      },
+      "text": "{AUTO}{{RC}}{GB:1} Dark Device (Active when your opponent has no {STAND} units in the same column as this unit):[{SB:1}] When your unit's attack hits a vanguard, you may pay the cost. If you do, return this unit to your hand.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}暗躍（同じ縦列に相手の{STAND}しているユニットがいないなら有効）：[{SB:1}]あなたのユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、このユニットを手札に戻す。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 67
+      },
+      "_close": "exact",
+      "_note": "Dark Device marker row: keyword 67 (the Dark Device row itself carries GB)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-TCB02/016"
+}

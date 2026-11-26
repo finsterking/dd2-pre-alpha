@@ -1,0 +1,101 @@
+{
+  "code": "BT14/002",
+  "id": 17302,
+  "base": "BT09/006",
+  "ability_table": "BT09",
+  "name": "Liberator of Bonds, Gancelot Zenith",
+  "name_jp": "絆の解放者 ガンスロッド・ゼニス",
+  "reading_jp": "絆の解放者 ガンスロッド・ゼニス",
+  "flavor": "",
+  "illustrator": "萩谷薫",
+  "art": "../../art/printed/BT14_002_en.png",
+  "art_jp": "../../art/printed/BT14_002_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 7,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0070#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].costs[1]": "BT09/047#0:steps[0].costs[1]",
+        "steps[1].effects[1]": "BT09/092#0:steps[0].effects[0]",
+        "steps[1].effects[2]": "PR/0070#0:steps[1].effects[1]"
+      },
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": "0x10000",
+        "circle_count": 1,
+        "circle": 1,
+        "triggers[0].event": 12,
+        "triggers[0].join": 1,
+        "triggers[1].join": 0,
+        "triggers[1].event": 0,
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 193,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[1].zone": "0x30009",
+        "steps[0].costs[1].grade": 2,
+        "steps[0].costs[1].grade_compare": 2,
+        "steps[0].costs[1].cost": "0x1000b",
+        "steps[1].effects[1].amount": 10000,
+        "steps[1].effects[1].target": "0x1f0000"
+      },
+      "_note": "PR/0070#0 (look at the top card, up to one GP to an open RC, the rest to the bottom) on VC event 12 with LB4, [CB1-Liberator & a grade 2 or less rear-guard to the deck bottom]; the called unit +10000 EOT",
+      "_close": "exe-checked 2026-11-07 (notes/vgsim_exe_verify_20261107.md): the cost selector's zone (0x30009) gives the candidates for every type (0x1402dcd80)",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:1}-card with \"Liberator\" in its card name & Choose one of your grade 2 or less rear-guards, and put it on the bottom of your deck] When this unit attacks a vanguard, you may pay the cost. If you do, look at the top card of your deck, search for up to one <<Gold Paladin>> from among them, call it to an open {RC}, put the rest on the bottom of your deck, and that unit gets {POWER}10000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:1}-カード名に「解放者」を含むカード，あなたのグレード２以下のリアガードを１枚選び、山札の下に置く]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、あなたの山札の上から１枚見て、《ゴールドパラディン》を１枚まで探し、ユニットのいない{RC}にコールし、残りのカードを山札の下に置き、そのターン中、そのユニットの{POWER}10000。",
+      "_hand": true
+    },
+    {
+      "from": "BT04/001#0",
+      "set": {
+        "steps[0].conditions[0].filter": 2,
+        "steps[0].conditions[0].filter_value": 278,
+        "steps[0].effects[0].amount": 2000
+      },
+      "_note": "BT04/001#0 (soul holds a named card) as name part 278, declared by this mod so it does not need the mod of the named card",
+      "text": "{CONT}{{VC}}:If you have a card named \"Solitary Liberator, Gancelot\" in your soul, this unit gets {POWER}2000.",
+      "text_jp": "{CONT}【{VC}】：あなたのソウルに「孤高の解放者 ガンスロッド」があるなら、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "BT14_002EN",
+    "base_score": 209
+  }
+}

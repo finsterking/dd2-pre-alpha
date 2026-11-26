@@ -1,0 +1,84 @@
+{
+  "code": "EB12/022",
+  "id": 9722,
+  "base": "BT09/030",
+  "ability_table": "BT09",
+  "name": "Purification Regalia, Pure Angel",
+  "name_jp": "清めの神器 ピュア・エンジェル",
+  "reading_jp": "清めの神器 ピュア・エンジェル",
+  "flavor": "",
+  "illustrator": "ヤマモトヒロユキ",
+  "art": "../../art/printed/EB12_022_en.png",
+  "art_jp": "../../art/printed/EB12_022_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 9,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT08/025#0",
+      "entries": {
+        "steps[0].effects[1]": "BT08/039#1:steps[0].effects[1]"
+      },
+      "set": {
+        "steps[0].selects[0].zone": "0x20001",
+        "steps[0].selects[0].filter_value": 58,
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[0].amount": 5000,
+        "steps[0].effects[1].amount": 1,
+        "steps[0].effects[1].duration": 1
+      },
+      "_note": "BT08/025#0 (placed on RC [CB1], may pay: a chosen Dimensional Robo +4000 EOT) choosing your vanguard with Regalia (part 58): +5000 EOT and hidden row #1 until end of turn (VC: attack hits a vanguard, [SB3] may: draw)",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {RC}, you may pay the cost. If you do, choose one of your vanguards with \"Regalia\" in its card name, until end of turn, that unit gets {POWER}5000 and \"{AUTO}{{VC}}:{SB:3} When this unit's attack hits a vanguard, you may pay the cost. If you do, draw a card.\".",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{RC}に登場した時、コストを払ってよい。払ったら、あなたのカード名に「神器」を含むヴァンガードを１枚選び、そのターン中、{POWER}5000し、『{AUTO}【{VC}】：[{SB:3}]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、１枚引く。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "TD07/005#0",
+      "entries": {
+        "steps[0].costs[0]": "PR/0005#0:steps[0].costs[0]"
+      },
+      "clear": [
+        "steps[0].conditions[0]",
+        "steps[0].conditions[1]"
+      ],
+      "set": {
+        "kind": 0,
+        "flags": "0x10000",
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].costs[0].cost": "0x30002"
+      },
+      "_note": "hidden row #1 (granted by #0 to your Regalia vanguard until end of turn): TD07/005#0 (attack hits a vanguard, event 14: draw) on VC with [SB3] (may pay), no clan / battle conditions 2026-11-18: kind 0 (hidden): the copied row kept kind 2, so it was also a live AUTO of this card with no cost (vgsim glint L5; BT11/007 shape)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "EB12_022EN",
+    "base_score": 139
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "code": "G-BT07/S09",
+  "id": 23209,
+  "base": "BT06/012",
+  "ability_table": "BT09",
+  "name": "Doctroid Remnon",
+  "name_jp": "ドクトロイド・レムノン",
+  "reading_jp": "ドクトロイド・レムノン",
+  "flavor": "",
+  "illustrator": "uni",
+  "art": "../../art/printed/G-BT07_S09_en.png",
+  "art_jp": "../../art/printed/G-BT07_S09_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 4,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 64,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31158#0",
+      "_note": "Super mod row G-BT07/012#0 (their card 31158), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:31158#1",
+      "_note": "Super mod row G-BT07/012#1 (their card 31158), imported as is",
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose up to one of your vanguards that is being attacked, and that unit cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}：[手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされているヴァンガードを１枚選び、そのバトル中、そのユニットは、ヒットされない。",
+      "_hand": true
+    },
+    {
+      "from": "super:31158#2",
+      "_note": "Super mod row G-BT07/012#2 (their card 31158), imported as is; remapped steps[0].conditions[1].filter_value = 23012, steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002",
+      "set": {
+        "steps[0].conditions[1].filter_value": 23012,
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002"
+      },
+      "text": "Rescue 1-{AUTO}{GB:1}:{CB:1} When this unit is placed on {GC}, if you have a face up card named \"Doctroid Remnon\" in your damage zone, you may pay the cost. If you do, choose a card from your damage zone, heal it, choose one of your vanguards, and deal one damage. (Perform a damage check. Triggers will also activate)",
+      "text_jp": "救援１-{AUTO}{GB:1}：[{CB:1}]このユニットが{GC}に登場した時、あなたのダメージゾーンに表の「ドクトロイド・レムノン」があるなら、コストを払ってよい。払ったら、ダメージゾーンから１枚選び、回復し、あなたのヴァンガードを１枚選び、１ダメージ。（ダメージチェックを行う。トリガーも発動する）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT07/012"
+}

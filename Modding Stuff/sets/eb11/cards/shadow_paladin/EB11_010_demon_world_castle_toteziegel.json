@@ -1,0 +1,87 @@
+{
+  "code": "EB11/010",
+  "id": 9510,
+  "base": "BT04/001",
+  "ability_table": "BT09",
+  "name": "Demon World Castle, ToteZiegel",
+  "name_jp": "魔界城 トートツィーゲル",
+  "reading_jp": "魔界城 トートツィーゲル",
+  "flavor": "",
+  "illustrator": "Eel",
+  "art": "../../art/printed/EB11_010_en.png",
+  "art_jp": "../../art/printed/EB11_010_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 21,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/057#0",
+      "steps": {
+        "0": "BT04/002#0:0"
+      },
+      "entries": {
+        "steps[0].costs[1]": "BT04/001#1:steps[0].costs[1]"
+      },
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": 1,
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].costs[0].cost": "0x20001",
+        "steps[0].costs[1].zone": "0x30001",
+        "steps[0].costs[1].cost": "0x20007",
+        "steps[0].costs[1].filters": 1,
+        "steps[0].costs[1].filter": 2,
+        "steps[0].costs[1].filter_value": 411,
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].selects[0].grade": 2,
+        "steps[0].selects[0].grade_compare": 2,
+        "steps[0].selects[0].number": "0x30002",
+        "steps[0].selects[0].place": 0
+      },
+      "_note": "BT02/057#0's ACT VC frame (LB4) with BT04/002#0's step: [CB2 & retire two Demon World Castle rear-guards (part 411)], up to three grade 2 or less cards from the deck called to separate RCs (place 0 as retail EB02/001: a card may go over a rear-guard; 2026-11-15, was place 1 = open RCs only), shuffle; once per turn",
+      "text": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:2} & Choose two of your rear-guards with \"Demon World Castle\" in its card name, and retire them] Search for up to three grade 2 or less cards from your deck, call them to separate {RC}, and shuffle your deck. This ability cannot be used for the rest of that turn.",
+      "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:2}，あなたのカード名に「魔界城」を含むリアガードを２枚選び、退却させる]あなたの山札からグレード２以下のカードを３枚まで探し、別々の{RC}にコールし、その山札をシャッフルする。そのターン中、この能力は使えなくなる。",
+      "_hand": true
+    },
+    {
+      "from": "BT02/004#0",
+      "text": "{AUTO}{{VC}}:When this unit attacks a vanguard, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}3000。",
+      "_todo": true,
+      "_preview": "same text as BT02/004#0"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Golem"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "EB11_010EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "code": "G-CHB01/069",
+  "id": 24169,
+  "base": "BT08/014",
+  "ability_table": "BT09",
+  "name": "Maiden Dancing in the Wind, Francoise",
+  "name_jp": "風に舞う乙女 フランソワ",
+  "reading_jp": "風に舞う乙女 フランソワ",
+  "flavor": "",
+  "illustrator": "にもし",
+  "art": "../../art/printed/G-CHB01_069_en.png",
+  "art_jp": "../../art/printed/G-CHB01_069_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14958#0",
+      "set": {
+        "steps[0].effects[0].action": 915,
+        "steps[0].effects[0].amount": 0
+      },
+      "_note": "Super row 14958#0: their 902 -> gc1.c action 915 (also regarded as the chosen unit's name) until end of turn",
+      "_close": "exact (test engine action 915, as G-BT04/042)",
+      "text": "{ACT}{{RC}}{1/TURN}:[{SB:1}] Choose one of your units, and this unit is also regarded as a unit with the same card name as that unit until end of turn.",
+      "text_jp": "{ACT}【{RC}】{1/TURN}：[{SB:1}]あなたのユニットを１枚選び、そのターン中、このユニットはそのユニットの同名カードとしても扱う。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCHB01_069EN",
+    "base_score": 208
+  }
+}

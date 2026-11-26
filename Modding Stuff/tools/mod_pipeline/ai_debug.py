@@ -1,0 +1,556 @@
+"""Deck rules + optional logging on top of the generic CPU AI (notes/ai/cpu_ai_research_20261030.md). Replaces lua/fight_ai/fight_ai_0099.bla
+with a small chunk that runs the retail bytecode, then wraps its hooks. The retail AI says yes to every skill it can pay for; the rules below
+say when not to. They are keyed by card id, so other decks on this AI are untouched, and a rule that errors falls back to the retail answer.
+Compiled with Lua 5.3 from pip lupa (--target PATH, the second argument): same bytecode format as the game.
+
+python -E -X utf8 ai_debug.py on|off|retail LUPA_FOLDER     then quick_install.py --changed shared
+  on = rules + vgdd2_ai_debug.log next to the game exe, off = rules only, retail = the unmodified file
+  on / off also append ai_training.patch_block(99): the trained CPU changes (tools/vgsim/ai_patches/plan.json)
+"""
+import sys
+import tempfile
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+GAME = HERE.parents[2]
+sys.path[:0] = [str(HERE.parent), str(HERE.parent / "donor_modtool")] + sys.argv[2:3]   # (importable: own_ai.py)
+import lupa.lua53 as lua53  # noqa: E402
+import modtool  # noqa: E402
+
+LOGICAL = "lua/fight_ai/fight_ai_0099.bla"
+OUT = GAME / "mods" / "shared" / "resources" / LOGICAL
+WRAPPER = r'''
+local log = LOGGING and io and io.open("vgdd2_ai_debug.log", "a")
+local function w(...)
+  if not log then return end
+  local parts = {...}
+  for i = 1, #parts do parts[i] = tostring(parts[i]) end
+  log:write(table.concat(parts, " "), "\n")
+  log:flush()
+end
+w("=== AI loaded", _VERSION)
+local retail, err = load(RETAIL, "=fight_ai_0099", "b")
+if not retail then w("LOAD ERROR", err) return end
+local ok, e = xpcall(retail, debug and debug.traceback or tostring)
+if not ok then w("MAIN ERROR", e) end
+w("DeckCardTbl", DeckCardTbl and #DeckCardTbl, "ComPrioList", ComPrioList and #ComPrioList)
+
+-- Revengers (Taiji Arakawa). Conditions read from the card text; ride order as the 3DS AI's Mordred decks (084): Mordred first, LB4 ride over it.
+local RAGING, MORDRED, TARTU, BLASTER_DARK, BAAL, CLAUDAS = 14201, 13501, 14210, 13506, 13510, 14223
+local function counter() return Fight.GetCounterNum() end
+local function damage() return Fight.GetDamageNum() end
+local function vg_grade() return PosCardList.GetGrade(ePosition_VanguardCircle, 0) end
+local function own_rear() return GetNum_Unit_FromCircleList(RCircleList) end
+local function free_rc() return GetNum_Empty_FromCircleList(RCircleList) end
+local RULES = {
+  -- retire three rear-guards, ride a Raging Form from hand: paying without one in hand throws the board away
+  [RAGING] = {[0] = function() return own_rear() >= 3 and GetNum_CardIdFromPos(ePosition_Hand, RAGING) >= 1 end,
+              -- CB1 for +3000: keep the last counter blast
+              [1] = function() return counter() >= 2 end},
+  [TARTU] = {[0] = function() return counter() >= 2 and free_rc() >= 1 end},  -- needs a circle for the unit it calls
+  [BLASTER_DARK] = {[0] = function() return counter() >= 2 and GetNum_Unit_FromCircleList_R(FrontRCircleList) >= 1 end},  -- needs a target
+  [BAAL] = {[0] = function() return counter() >= 4 end},  -- +1000 is a poor use of a counter blast
+  [CLAUDAS] = {[1] = function() return counter() >= 3 and vg_grade() >= eGradeKind_3 end},  -- CB1, then Blaster Dark's CB2
+}
+-- Misaki Tokura's anime deck (Ride to Victory, decks/top_misaki_anime.txt). Rules from the card text and Lock On Victory's AI (notes/ai/lov_ai_rules_20261101.md).
+local CEO, GODDESS, LIBRA, LOZENGE, KAGUYA, HARE = 15005, 16602, 15016, 15026, 16668, 15867
+local CHOCOLAT, SUSANOO, SAYORI, WISEMAN, GEMINI, DARK_CAT = 15018, 16628, 16629, 15025, 15053, 14093
+local function in_hand(id) return GetNum_CardIdFromPos(ePosition_Hand, id) end
+local function g3_in_hand() return in_hand(CEO) + in_hand(GODDESS) end
+RULES[LIBRA] = {[0] = function() return counter() >= 4 or (counter() >= 2 and damage() < 3) end}  -- CB2 for one card: keep two for Goddess's search at LB4
+local BIRD, NIKE, ALARMER = 15267, 15055, 15266
+local TRIGGERS = {[BIRD] = true, [NIKE] = true, [ALARMER] = true, [LOZENGE] = true}
+local NEXT_GRADE = {[0] = {GEMINI, DARK_CAT, SAYORI, HARE, CHOCOLAT}, [1] = {WISEMAN, SUSANOO, LIBRA}, [2] = {CEO, GODDESS}}
+local function ride_accident()     -- as check_ride_accident: no card of the next grade in hand
+  local want = NEXT_GRADE[vg_grade()]
+  if not want then return false end
+  for _, id in ipairs(want) do
+    if in_hand(id) > 0 then return false end
+  end
+  return true
+end
+RULES[BIRD] = {[0] = ride_accident}      -- ACT into soul to draw: only to find a ride (Lock On Victory deck 037)
+RULES[KAGUYA] = {[1] = function() return false end}      -- the clan script gives this ACT no value: never
+-- Chocolat is -6, not the clan's -3 scaled: its table weight is high, and in the 2026-11-02 fight -3 tied it with Dark Cat on the first ride.
+local RIDE_OFFSET = {[SUSANOO] = -2, [SAYORI] = -2, [LIBRA] = -1, [HARE] = -1, [DARK_CAT] = -1, [CHOCOLAT] = -6}
+local GUARD_OFFSET = {[BIRD] = -1, [LOZENGE] = -1, [KAGUYA] = -1, [WISEMAN] = 1}
+-- Reverse Kai's normal deck = Lock On Victory's Kai deck "Link Joker 1" (decks/top_kai_reverse_chaos.txt, user 2026-11-03: "take his ai from" it).
+-- Rides: Lock On Victory's Link Joker values / 1000 (clan/15 calc_ride_value); Kai's favourites Infinite Zero and Chaos Breaker (chara/018,
+-- ride value x1.5) above Nebula Lord, Infinite Zero first (its deck script's +2000 vs Chaos Breaker's +1000); the AI table's base ride
+-- weights are 23 / 25 / 24 for Infinite Zero / Chaos Breaker / Nebula Lord, so the offsets make 29 / 28 / 26. Guards: its Link Joker deck script (recipe/052) guards with the triggers first (+10000).
+-- Not ported: Chaos Breaker's lock only while the opponent has 2 or fewer locked cards (no rival lock count in Dear Days 2's AI calls).
+for id, v in pairs({[13601] = 6, [14837] = 3, [14205] = 2, [13606] = -2, [14845] = -2, [14214] = -3, [14268] = -2, [13611] = -2,
+                    [14271] = 5}) do RIDE_OFFSET[id] = v end      -- Infinite Zero, Chaos Breaker, Nebula Lord, Radon, Colony Maker, Promethium, Lanthanum, Neon, Fenrir
+for id, v in pairs({[13614] = 10, [14272] = 10, [13615] = 10, [13617] = 10}) do GUARD_OFFSET[id] = v end   -- Meteor Liger, Weiss Soldat, Nebula Captor, Stellar Garage
+-- Matt's Greedon Masques (sets/fighters/matt/deck.txt), from the card text and his first fights' log (2026-11-02): Masques went into the soul as Boshokku's
+-- cost, rear-guards attacked before the vanguard so Greedon had none standing for his restand, and searches scored every card 0, which takes nothing.
+local GREEDON, MASQUES, HYDRAGRUM, CHEMDAH = 1902, 4903, 4635, 4621
+local DEVILS = {1979, 1977, 1933, 2218, 4620, 4940, 4642}      -- "Desire Devil" cards of the deck
+local function soul_devils()
+  local n = 0
+  for _, id in ipairs(DEVILS) do n = n + GetNum_CardIdFromPos(ePosition_Soul, id) end
+  return n
+end
+-- Rules below follow Dear Days 1's own Greedon CPU (fight_ai_1000: IsUseGreedonSkill, CallList_Special, IsUseBooster_Special, Attacker_Special, AbilityCost_Special).
+local function stand_rears() return GetNum_Stand_FromCircleList(RCircleList) end
+local function restand_cost()
+  local vg = PosCardList.GetCardId(ePosition_VanguardCircle, 0)
+  return vg == MASQUES and 3 or vg == GREEDON and 4 or nil
+end
+local function greedon_restand_ready()       -- Greedon also pays SB2; a Greedon in the soul stays for his seven damage
+  local vg = PosCardList.GetCardId(ePosition_VanguardCircle, 0)
+  if vg == MASQUES then return soul_devils() >= 3 and stand_rears() >= 3 end
+  if vg == GREEDON then
+    return PosCardList.GetSize(ePosition_Soul) - math.min(GetNum_CardIdFromPos(ePosition_Soul, GREEDON), 1) >= 2 and stand_rears() >= 4
+  end
+  return false
+end
+local MATT_SEARCH = {[4620] = 30, [4940] = 28, [4642] = 26, [2218] = 24, [4635] = 20, [4903] = 18, [4621] = 16}
+local function matt_target(source, id)
+  if id == MASQUES and in_hand(MASQUES) == 0 then return 40 end
+  if id == HYDRAGRUM then return in_hand(HYDRAGRUM) == 0 and 35 or 12 end
+  return MATT_SEARCH[id] or 5
+end
+local MATT_SOURCES = {[MASQUES] = true, [HYDRAGRUM] = true, [CHEMDAH] = true, [1933] = true}
+local MATT_RIDE = {[1979] = true, [1977] = true, [1933] = true, [GREEDON] = true, [MASQUES] = true}
+local FUUJO, KENEN, CLEAN_SWEEP = 4620, 2218, 4321
+local MATT_TRIGGERS = {[3168] = true, [1334] = true, [12236] = true, [12239] = true}
+-- The list CallList_Special names: the common code then also puts these grade 2s behind a front unit, where it otherwise leaves them in hand.
+local MATT_BODIES = {KENEN, CLEAN_SWEEP, FUUJO, CHEMDAH, 4940, 4642, 3168, 1334, 12236, 12239}
+local function is_devil(id)
+  for _, d in ipairs(DEVILS) do if d == id then return true end end
+  return false
+end
+local function matt_vg() return MATT_RIDE[PosCardList.GetCardId(ePosition_VanguardCircle, 0)] end
+RULES[GREEDON] = {[1] = greedon_restand_ready}
+RULES[MASQUES] = {[3] = greedon_restand_ready}
+RULES[KENEN] = {[0] = function() return GetNum_Empty_FromCircleList(RCircleList) > 0 end}      -- calls the top card: needs a free circle
+RULES[FUUJO] = {[1] = function() return soul_devils() >= 4 end}      -- binds itself from the soul: keeps three devils for Masques
+RULES[CHEMDAH] = {[0] = function()
+  return in_hand(HYDRAGRUM) == 0 and (soul_devils() >= 4 or PosCardList.GetSize(ePosition_Soul) > soul_devils())      -- SB1 must not cost the third devil
+end}
+RULES[CLEAN_SWEEP] = {[0] = function() return not greedon_restand_ready() end}      -- may take his own rear-guards: not when they pay the restand
+local function allowed(id, skill)
+  local rule = RULES[id] and RULES[id][skill]
+  if not rule then return true end
+  local fine, answer = pcall(rule)
+  if not fine then w("  RULE ERROR", id, skill, answer) return true end
+  w("  rule", id, "skill", skill, "->", answer, "cb", counter(), "dmg", damage())
+  return answer
+end
+local function gate(name)
+  local original = _G[name]
+  if type(original) ~= "function" then return end
+  _G[name] = function(cardEnum, cardIdx, abilityIdx, ...)
+    if not allowed(AbilityList.GetCardId(cardIdx), abilityIdx) then
+      AbilityList.SetWeightAbility(cardIdx, 0)
+      return false
+    end
+    return original(cardEnum, cardIdx, abilityIdx, ...)
+  end
+end
+gate("AutoAbility_Special")
+gate("StartupAbility_Special")
+-- G assist: the game asks these (FightGAssistStep, requests 0x1b / 0x1c) when no next grade is in hand. Retail 0099 lacks them, so the CPU never assisted;
+-- same bodies as retail 0097, on the helpers of lua/common/function_ride
+if not FightLuaUpdate_GAssistPlaying and Common_IsGAssist then
+  FightLuaUpdate_GAssistPlaying = function() Common_IsGAssist() end
+  FightLuaUpdate_GAssistAppend = function() Common_GAssist_AppendHand() end
+  FightLuaUpdate_GAssistRemove = function() Common_GAssist_RemoveCard() end
+end
+-- Stand trigger: retail 0099 (a standard AI, no stand triggers there) lacks it, so a vintage CPU on this AI waited forever after revealing one
+-- (Misaki, user 2026-11-03). Same body as retail 0097, on lua/common/function_trigger's helper.
+if not FightLuaUpdate_StandTrigger then      -- looked up when called: the common files may load after this chunk
+  FightLuaUpdate_StandTrigger = function()
+    if Common_StandTrigger then Common_StandTrigger() else w("  NO Common_StandTrigger") end
+  end
+end
+local ride_original = RidePhase_Special
+RidePhase_Special = function(targetEnum, targetIdx, ...)
+  ride_original(targetEnum, targetIdx, ...)
+  local id = DeckCardTbl[targetEnum] and DeckCardTbl[targetEnum].id
+  if id == MASQUES then            -- can only be ridden from a Greedon, so the game offers it only then; over itself it is a persona ride
+    pcall(function() LuaCardList.SetWeight(targetIdx, PosCardList.GetCardId(ePosition_VanguardCircle, 0) == GREEDON and 40 or 33) end)
+    return
+  end
+  if RIDE_OFFSET[id] then          -- Lock On Victory's clan ride values / 1000; a last resort stays rideable
+    pcall(function() LuaCardList.SetWeight(targetIdx, math.max(1, LuaCardList.GetWeight(targetIdx) + RIDE_OFFSET[id])) end)
+    return
+  end
+  if id ~= RAGING and id ~= MORDRED and id ~= CEO and id ~= GODDESS then return end
+  local fine, weight = pcall(function()
+    local vg = PosCardList.GetCardId(ePosition_VanguardCircle, 0)
+    if id == CEO or id == GODDESS then
+      -- CEO first: +4000 and a soul charge every turn. Goddess over it from 3 damage: +2000 with CEO in soul, and her search at LB4.
+      if vg_grade() < eGradeKind_3 then return id == CEO and 33 or 31 end
+      return vg == CEO and id == GODDESS and damage() >= 3 and 33 or 0
+    end
+    if vg_grade() < eGradeKind_3 then return id == MORDRED and 33 or 31 end
+    if vg == MORDRED and id == RAGING and damage() >= 4 then return 33 end
+    return 0  -- already grade 3: Mordred's ride skill needs LB4, and a spare Raging Form is for its own skill
+  end)
+  if fine then
+    LuaCardList.SetWeight(targetIdx, weight)
+    w("  ride", id, "weight", weight, "dmg", damage())
+  else
+    w("  RIDE RULE ERROR", weight)
+  end
+end
+
+-- The generic AI scores every card an ability offers to call as 0, and 0 means "call nothing": no forerunner, and a paid deck search calls no one.
+local CALL_SOURCES = {[CLAUDAS] = true, [MORDRED] = true, [TARTU] = true, [LOZENGE] = true, [KAGUYA] = true}
+local CALL_SCORE = {[BLASTER_DARK] = 30, [13505] = 25, [TARTU] = 20, [13511] = 15, [14221] = 12, [CLAUDAS] = 11, [BAAL] = 10,
+                    [14249] = 5, [13514] = 5, [13515] = 5, [13517] = 5, [14211] = 1, [LOZENGE] = 11, [KAGUYA] = 11}
+-- Reverse Kai (user 2026-11-03: forerunners not called, Colony Maker paid and called nothing): White Night Fenrir and Soh Koh call
+-- themselves; Colony Maker's search calls Neon or Lanthanum, a trigger only if nothing else; Promethium (perfect guard) keeps score 0.
+for _, id in ipairs({14271, 16697, 14845}) do CALL_SOURCES[id] = true end
+for id, s in pairs({[14271] = 11, [16697] = 11, [13611] = 20, [14268] = 18, [13614] = 2, [14272] = 2, [13615] = 2, [13617] = 2}) do CALL_SCORE[id] = s end
+
+-- Same weight-0 problem on searches and chosen cards: Goddess paid CB2 and took nothing (log, 2026-11-01). Perfect guard first if none is held, then a grade 3.
+local SEARCH_SCORE = {[GODDESS] = 30, [SUSANOO] = 28, [CEO] = 24, [SAYORI] = 20, [WISEMAN] = 18, [LIBRA] = 17, [GEMINI] = 12, [DARK_CAT] = 11}
+local function target_score(source, id)
+  if source == HARE then    -- hand to soul: CEO under Goddess, or a spare grade 3; nothing else is worth a card
+    if id == CEO and PosCardList.GetCardId(ePosition_VanguardCircle, 0) == GODDESS and GetNum_CardIdFromPos(ePosition_Soul, CEO) == 0 then return 30 end
+    if (id == CEO or id == GODDESS) and in_hand(id) >= 2 then return 20 end
+    return 0
+  end
+  if id == CHOCOLAT then return in_hand(CHOCOLAT) == 0 and 40 or damage() >= 4 and 29 or 12 end
+  if id == GODDESS or id == CEO then
+    if g3_in_hand() == 0 then return 35 end
+    if vg_grade() >= eGradeKind_3 then return 8 end      -- already on grade 3 with a spare: a Susanoo or a guard does more
+  end
+  return SEARCH_SCORE[id] or 5
+end
+-- Harvey's Dungaree (decks/top_harvey_dungaree.txt, user 2026-11-05: "harveys ai needs work"): the abilities that choose one of the RIVAL's
+-- rear-guards scored every choice 0, so the pick was arbitrary. Shiden / Raien (cannot intercept until end of turn): a front-row grade 2,
+-- the units that intercept, strongest first; back row last (it cannot intercept anyway). Sealed Demon Dragon Dungaree's ACT and Dungaree
+-- "Unlimited"'s attack AUTO retire a front-row rear-guard: the strongest, an interceptor a little ahead. Kai Reverse's Vermillion deck runs Raien too.
+local RIVAL_TARGET = {[16006] = "no_intercept", [16038] = "no_intercept", [16407] = "retire", [14204] = "retire"}
+local function rival_target_score(kind, idx)
+  local pos = LuaCardList.GetCurrentPosition(idx)
+  local power = math.min(LuaCardList.GetPower(idx) // 1000, 40)
+  local g2 = LuaCardList.GetGrade(idx) == eGradeKind_2
+  if not Util.IsFrontCircle(pos) then return 1 end
+  if kind == "no_intercept" then return (g2 and 100 or 40) + power end
+  return 50 + power + (g2 and 10 or 0)
+end
+RIVAL_TARGET[12410] = "retire"     -- Hao: Soaring Sun Presence, Forwd&Revertis retires an opponent's grade 2+ rear-guard
+-- Hao's Shojodoji (sets/fighters/hao/deck_shojodoji.txt, user 2026-11-05: "hao's ai isnt playing the deck right"): his searches scored every
+-- card 0 and took nothing, so the bind zone held only ride cards for Cloudwater Flitfoot to call. Sakura Romance / World-shaper (top five:
+-- one Stealth unit to soul, the other bound / called), Ougijishi and Forktail (one Stealth card into soul), Izasaou (one into hand): the
+-- engine pieces first. Tsukuyodachi pays itself back from soul and bind, Raidon Kunai guards from bind, Ougijishi and Unpreceden refill.
+local HAO_SOURCES = {[4057] = true, [4054] = true, [6702] = true, [2819] = true, [4916] = true}
+local HAO_PICK = {[13084] = 30, [13109] = 28, [6702] = 26, [4001] = 24, [4916] = 22, [6744] = 18, [2819] = 14, [13115] = 12, [12410] = 10, [6700] = 8}
+local function hao_score(source, id)
+  if source == 4916 and id == 6700 and in_hand(6700) == 0 then return 40 end      -- Izasaou: Cloudwater Flitfoot if none is held
+  return HAO_PICK[id] or 2
+end
+-- Hao's turn as Shojodoji players run it (Bushiroad DZ-BT03 notes: persona ride, an Ougijishi in the front row, a 7-attack chain):
+-- Cloudwater Flitfoot's ACT binds three Stealth cards from SOUL (they are what its attack AUTO calls later), the front rear-guards
+-- attack, then the vanguard's AUTO puts two RESTED rear-guards into soul (Ougijishi going there in the battle phase gives the front row
+-- +5000, Tsukuyodachi binds itself back, Unpreceden gets +10000 from two going there) and calls two fresh Stealth units from bind.
+HAO_SOURCES[6744] = true            -- Kinran: a grade 2+ Stealth unit from drop to hand
+local HAO_BIND = {[13084] = 30, [6702] = 28, [4001] = 26, [13109] = 24, [4054] = 20, [4057] = 20, [6744] = 18, [4916] = 16, [13115] = 14, [4059] = 5, [6700] = 3}
+local HAO_ROW = {[6702] = 25, [13084] = 20, [13115] = 8}
+local HAO_CALL = {[6702] = 30, [4001] = 28, [6744] = 22, [13109] = 20, [13115] = 18, [4054] = 15, [4057] = 14, [13084] = 12, [4916] = 10, [4059] = 2}
+local function hao_cost(position, id)
+  if position == ePosition_Soul then return HAO_BIND[id] or 10 end                -- ACT: bind three Stealth cards from soul
+  if Util.IsRearguardCircle(position) then                                         -- AUTO: two rear-guards into soul, rested ones first
+    local stand = PosCardList.IsStand(position, 0)
+    return (stand and 10 or 60) + (HAO_ROW[id] or 0)
+  end
+end
+local TARGET_SOURCES = {[GODDESS] = true, [HARE] = true}
+local target_original = AbilityTarget_Special
+AbilityTarget_Special = function(cardEnum, abilityIdx, targetEnum, targetIdx, ...)
+  target_original(cardEnum, abilityIdx, targetEnum, targetIdx, ...)
+  local fine, e3 = pcall(function()
+    local source = LuaCard.GetCardId(eLuaCard_AbilityPlayer)
+    local id = DeckCardTbl[targetEnum] and DeckCardTbl[targetEnum].id
+    if MATT_SOURCES[source] and id and LuaCard.GetSide(eLuaCard_AbilityPlayer) ~= eSide_Rival then
+      LuaCardList.SetWeight(targetIdx, matt_target(source, id))
+      w("  target from", source, "card", id)
+    elseif source == 1035 and id == MASQUES and in_hand(MASQUES) == 1 and LuaCard.GetSide(eLuaCard_AbilityPlayer) ~= eSide_Rival then
+      LuaCardList.SetWeight(targetIdx, 1)      -- Recusal Hate Dragon's discard: not the only Masques
+    elseif HAO_SOURCES[source] and id and LuaCard.GetSide(eLuaCard_AbilityPlayer) ~= eSide_Rival then
+      LuaCardList.SetWeight(targetIdx, hao_score(source, id))
+      w("  Hao target from", source, "card", id, "score", hao_score(source, id))
+    elseif RIVAL_TARGET[source] and LuaCard.GetSide(eLuaCard_AbilityPlayer) ~= eSide_Rival then
+      local score = rival_target_score(RIVAL_TARGET[source], targetIdx)
+      LuaCardList.SetWeight(targetIdx, score)
+      w("  rival target from", source, "card", LuaCardList.GetCardId(targetIdx, 0), "score", score)
+    elseif TARGET_SOURCES[source] and id and LuaCard.GetSide(eLuaCard_AbilityPlayer) ~= eSide_Rival then
+      LuaCardList.SetWeight(targetIdx, target_score(source, id))
+      w("  target from", source, "card", id)
+    end
+  end)
+  if not fine then w("  TARGET RULE ERROR", e3) end
+end
+local call_original = AbilityCallCard_Special
+AbilityCallCard_Special = function(cardEnum, abilityIdx, targetEnum, targetIdx, ...)
+  call_original(cardEnum, abilityIdx, targetEnum, targetIdx, ...)
+  local fine, e2 = pcall(function()
+    local source = LuaCard.GetCardId(eLuaCard_AbilityPlayer)
+    local score = CALL_SCORE[DeckCardTbl[targetEnum] and DeckCardTbl[targetEnum].id]
+    local hid = DeckCardTbl[targetEnum] and DeckCardTbl[targetEnum].id
+    if (source == 6700 or source == 4054) and hid and LuaCard.GetSide(eLuaCard_AbilityPlayer) ~= eSide_Rival then
+      LuaCardList.SetWeight(targetIdx, HAO_CALL[hid] or 6)       -- Hao: Cloudwater Flitfoot's bind-zone call, World-shaper's call
+      w("  Hao call from", source, "target", hid, "score", HAO_CALL[hid] or 6)
+    elseif CALL_SOURCES[source] and score and LuaCard.GetSide(eLuaCard_AbilityPlayer) ~= eSide_Rival then
+      LuaCardList.SetWeight(targetIdx, score)
+      w("  call from", source, "target", DeckCardTbl[targetEnum].id, "score", score)
+    elseif not CALL_SOURCES[source] and LuaCardList.GetWeight(targetIdx) == 0 and LuaCard.GetSide(eLuaCard_AbilityPlayer) ~= eSide_Rival then
+      -- Every other ability call scored 0 = "call nothing" (Harvey's Dan Dan forerunner, 2026-11-05; Alestiel's deck calls): a default
+      -- by the AI table's own values. Perfect guards (guardPrio 0) stay in the deck, triggers (guardPrio 50+) only if nothing else.
+      local c = DeckCardTbl[targetEnum]
+      local default = 0
+      if c and c.guardPrio and c.guardPrio > 0 then
+        if c.grade == 0 then default = c.guardPrio >= 50 and 1 or 11
+        else default = math.max(2, (c.prio or 0) // 3) end
+      end
+      if default > 0 then
+        LuaCardList.SetWeight(targetIdx, default)
+        w("  default call from", source, "target", c.id, "score", default)
+      end
+    end
+  end)
+  if not fine then w("  CALL RULE ERROR", e2) end
+end
+
+-- Top or bottom (think_top_or_bottom): a trigger stays on top. Option 0 = top: in the 2026-11-02 fight a card given weight 50 on option 0 was the next card drawn.
+local select_original = AbilitySelect_Special
+AbilitySelect_Special = function(cardEnum, abilityIdx, selectIdx, targetIdx, ...)
+  select_original(cardEnum, abilityIdx, selectIdx, targetIdx, ...)
+  local fine, e4 = pcall(function()
+    local id = DeckCardTbl[cardEnum] and DeckCardTbl[cardEnum].id
+    if id ~= CEO or abilityIdx ~= 1 then return end
+    local top = PosCardList.GetCardId(ePosition_Deck, 0)
+    if selectIdx == 0 then
+      IndexList.SetWeight(targetIdx, TRIGGERS[top] and 100 or 1)
+    elseif selectIdx == 1 then
+      IndexList.SetWeight(targetIdx, 50)
+    end
+    w("  top or bottom", top, "option", selectIdx)
+  end)
+  if not fine then w("  SELECT RULE ERROR", e4) end
+end
+-- Guard: runs after the retail choice; assumes a higher weight guards first, as the retail table's trigger values do.
+local guard_original = FightLuaUpdate_Guard
+if guard_original then
+  FightLuaUpdate_Guard = function(...)
+    local result = table.pack(guard_original(...))
+    pcall(function()
+      for i = 0, LuaCardList.GetSize() - 1 do
+        local offset = GUARD_OFFSET[LuaCardList.GetCardId(i, 0)]
+        local weight = LuaCardList.GetWeight(i)
+        if offset and weight > 1 then LuaCardList.SetWeight(i, math.max(1, weight + offset)) end
+      end
+    end)
+    return table.unpack(result, 1, result.n)
+  end
+end
+
+-- Calling: no calls under grade 3 (DD1's rule: the hand guards until then), the order Hydragrum first, triggers only as the fourth rear-guard when that pays a restand.
+local main_select_original = MainPhaseUseCardSelect_Special
+MainPhaseUseCardSelect_Special = function(targetEnum, targetIdx, ...)
+  main_select_original(targetEnum, targetIdx, ...)
+  local fine, e5 = pcall(function()
+    if not matt_vg() then return end
+    local id = DeckCardTbl[targetEnum] and DeckCardTbl[targetEnum].id
+    if vg_grade() < eGradeKind_3 then
+      LuaCardList.SetWeight(targetIdx, 0)
+    elseif id == HYDRAGRUM then
+      LuaCardList.SetWeight(targetIdx, 50)
+    elseif GetNum_Empty_FromCircleList(RCircleList) == 0 then
+      LuaCardList.SetWeight(targetIdx, 0)
+    elseif MATT_TRIGGERS[id] and own_rear() == 3 and (soul_devils() >= 3 or PosCardList.GetSize(ePosition_Soul) >= 2) then
+      LuaCardList.SetWeight(targetIdx, 1)
+    end
+  end)
+  if not fine then w("  MAIN RULE ERROR", e5) end
+end
+local call_list_original = CallList_Special
+CallList_Special = function(...)
+  local fine, cost = pcall(restand_cost)
+  if fine and cost then return MATT_BODIES end
+  return call_list_original(...)
+end
+-- Riding from the ride deck discards a card. Every card's table value is 0, and in the 2026-11-02 fights the game then took Masques (log, RideRemove): a higher weight goes first.
+local RIDE_DISCARD = {[CLEAN_SWEEP] = 30, [FUUJO] = 26, [KENEN] = 24, [4642] = 22, [4940] = 20, [CHEMDAH] = 14, [HYDRAGRUM] = 5, [1035] = 3, [12201] = 2, [MASQUES] = 1}
+local ride_cost_original = RideCost_Special
+RideCost_Special = function(targetEnum, targetIdx, ...)
+  ride_cost_original(targetEnum, targetIdx, ...)
+  local fine, e7 = pcall(function()
+    if not matt_vg() then return end
+    local id = DeckCardTbl[targetEnum] and DeckCardTbl[targetEnum].id
+    LuaCardList.SetWeight(targetIdx, RIDE_DISCARD[id] or 8)      -- 8: the triggers
+  end)
+  if not fine then w("  RIDE COST RULE ERROR", e7) end
+end
+-- Retail gives a startup ability weight 1, so it waits behind every call. Hydragrum's ride from the drop and Masques' search come before calling.
+local startup_gated = StartupAbility_Special
+StartupAbility_Special = function(cardEnum, cardIdx, abilityIdx, ...)
+  local result = startup_gated(cardEnum, cardIdx, abilityIdx, ...)
+  local fine, e8 = pcall(function()
+    local id = AbilityList.GetCardId(cardIdx)
+    if id == HYDRAGRUM then
+      local can = in_hand(MASQUES) >= 1
+      AbilityList.SetWeightAbility(cardIdx, can and 60 or 0)
+      result = can
+      w("  Hydragrum from the drop", can)
+    elseif id == MASQUES and result then
+      AbilityList.SetWeightAbility(cardIdx, 40)
+    end
+  end)
+  if not fine then w("  STARTUP RULE ERROR", e8) end
+  return result
+end
+-- A booster rests, so it cannot pay: no boost when the stand rear-guards are exactly the restand's cost.
+local booster_original = IsUseBooster_Special
+IsUseBooster_Special = function(isUseBooster, boosterEnum, ...)
+  local result = booster_original(isUseBooster, boosterEnum, ...)
+  local fine, stop = pcall(function()
+    return LuaCard.GetCurrentPosition(eLuaCard_TmpAttacker) == ePosition_VanguardCircle and greedon_restand_ready() and stand_rears() - 1 < restand_cost()
+  end)
+  if fine and stop then
+    w("  no boost, stand", stand_rears())
+    return false
+  end
+  return result
+end
+-- What pays: the restand takes units that retire at end of turn, then Fuujo (retires a rival rear-guard from the soul), the back row, then the weakest front unit;
+-- the soul pays with other cards before devils, and Boshokku's hand cost feeds a devil to the soul.
+local ability_cost_original = AbilityCost_Special
+AbilityCost_Special = function(cardEnum, abilityIdx, targetEnum, targetIdx, ...)
+  ability_cost_original(cardEnum, abilityIdx, targetEnum, targetIdx, ...)
+  local fine, e6 = pcall(function()
+    if LuaCard.GetCardId(eLuaCard_AbilityPlayer) == 6700 and LuaCard.GetSide(eLuaCard_AbilityPlayer) ~= eSide_Rival then   -- Hao
+      local hid = DeckCardTbl[targetEnum] and DeckCardTbl[targetEnum].id
+      local weight = hao_cost(LuaCardList.GetCurrentPosition(targetIdx), hid)
+      if weight then LuaCardList.SetWeight(targetIdx, weight); w("  Hao cost", hid, "weight", weight) end
+      return
+    end
+    if not matt_vg() or LuaCard.GetSide(eLuaCard_AbilityPlayer) == eSide_Rival then return end
+    local source = LuaCard.GetCardId(eLuaCard_AbilityPlayer)
+    local id = DeckCardTbl[targetEnum] and DeckCardTbl[targetEnum].id
+    local position = LuaCardList.GetCurrentPosition(targetIdx)
+    local weight
+    if position == ePosition_Soul then
+      if id == GREEDON and PosCardList.GetCardId(ePosition_VanguardCircle, 0) == GREEDON then weight = 1
+      elseif is_devil(id) then weight = soul_devils() > 3 and 5 or 2
+      else weight = 20 end
+    elseif position == ePosition_Hand then
+      if source == 1933 then weight = id == MASQUES and 0 or is_devil(id) and 30 or MATT_TRIGGERS[id] and 1 or 10
+      elseif source == HYDRAGRUM and id == MASQUES then weight = 100 end
+    elseif (source == GREEDON or source == MASQUES) and Util.IsRearguardCircle(position) then
+      if LuaCardList.IsAdditional(targetIdx, eAdditionalKind_AppendThatTurnEndAutoAbility) then weight = 120
+      elseif id == FUUJO then weight = 110
+      elseif Util.IsBackCircle(position) then weight = 100
+      else weight = 90 - math.min(LuaCardList.GetPower(targetIdx) // 1000, 50) end
+      if is_devil(id) then weight = weight + 2 end
+    end
+    if weight then LuaCardList.SetWeight(targetIdx, weight) end
+  end)
+  if not fine then w("  COST RULE ERROR", e6) end
+end
+-- Costs: a higher weight is paid first. Never Masques while there is no Masques on the vanguard circle and this is the only copy in hand.
+local cost_original = FightLuaUpdate_Cost
+if cost_original then
+  FightLuaUpdate_Cost = function(...)
+    local result = table.pack(cost_original(...))
+    pcall(function()
+      if PosCardList.GetCardId(ePosition_VanguardCircle, 0) == MASQUES and in_hand(MASQUES) >= 2 then return end
+      if LuaCard.GetCardId(eLuaCard_AbilityPlayer) == HYDRAGRUM then return end      -- its cost reveals Masques and rides it
+      for i = 0, LuaCardList.GetSize() - 1 do
+        if LuaCardList.GetCardId(i, 0) == MASQUES and in_hand(MASQUES) >= 1 then
+          LuaCardList.SetWeight(i, 0)
+          w("  cost keeps Masques")
+        end
+      end
+    end)
+    return table.unpack(result, 1, result.n)
+  end
+end
+-- Attack order: the highest weight attacks first. Greedon and Masques restand at the end of their own battle by putting STAND rear-guards into the soul.
+local attacker_original = FightLuaUpdate_Attacker
+if attacker_original then
+  FightLuaUpdate_Attacker = function(...)
+    local result = table.pack(attacker_original(...))
+    pcall(function()
+      local vg = PosCardList.GetCardId(ePosition_VanguardCircle, 0)
+      -- Harvey: Dungaree "Unlimited" retires a front-row rear-guard when it attacks (LB4, CB2), so it goes before the rear-guards
+      -- (Dungaree guide, urgametips: attacking with a rear-guard first cost the retire)
+      local unlimited = vg == 14204 and damage() >= 4 and counter() >= 2
+      if not greedon_restand_ready() and not unlimited then return end
+      for i = 0, LuaCardList.GetSize() - 1 do
+        if LuaCardList.GetCardId(i, 0) == vg then
+          LuaCardList.SetWeight(i, 100)
+          w("  vanguard attacks first", vg, "stand", stand_rears(), "devils", soul_devils())
+        end
+      end
+    end)
+    return table.unpack(result, 1, result.n)
+  end
+end
+
+local function cards()
+  if not LuaCardList then return "no LuaCardList" end
+  local got, size = pcall(LuaCardList.GetSize)
+  if not got then return "GetSize failed: " .. tostring(size) end
+  local out = {"size " .. tostring(size)}
+  for i = 0, size do
+    local a, id = pcall(LuaCardList.GetCardId, i, 0)
+    local b, weight = pcall(LuaCardList.GetWeight, i)
+    out[#out + 1] = i .. ":" .. tostring(a and id or "?") .. "/" .. tostring(b and weight or "?")
+  end
+  return table.concat(out, " ")
+end
+if log then
+  local names = {}
+  for name, f in pairs(_G) do
+    if type(name) == "string" and name:find("^FightLuaUpdate_") and type(f) == "function" then names[name] = f end
+  end
+  for name, f in pairs(names) do
+    _G[name] = function(...)
+      w("call", name)
+      local result = table.pack(xpcall(f, debug and debug.traceback or tostring, ...))
+      if result[1] then
+        w("  ok", cards())
+        return table.unpack(result, 2, result.n)
+      end
+      w("  ERROR", name, result[2])
+      w("  cards", cards())
+    end
+  end
+end
+'''
+
+
+def main():
+    mode = sys.argv[1]
+    if mode not in ("on", "off", "retail"):
+        raise SystemExit("use: ai_debug.py on|off|retail LUPA_FOLDER")
+    modtool.set_home(tempfile.mkdtemp(prefix="ai_debug_"), str(GAME))
+    arc = modtool.Archive(modtool.APP_DIR)
+    retail = arc.read(arc.by_path(LOGICAL))
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    if mode == "retail":
+        OUT.write_bytes(retail)
+    else:
+        import ai_training                       # the trained changes (notes/ai/ai_training_20261107.md), after the rules
+        OUT.write_bytes(wrapped(retail, mode, ai_training.patch_block(99)))
+    print(f"{OUT.name}: {OUT.stat().st_size} bytes ({mode})")
+
+
+def wrapped(retail, mode, block):
+    """The rules wrapper around a retail AI chunk + a training block, compiled (also own_ai.py: one file per CPU deck)."""
+    # a decimal escape swallows up to 3 digits, so always write 3
+    literal = "".join(f"\\{b:03d}" for b in retail)
+    source = f'local LOGGING = {"true" if mode == "on" else "false"}\nlocal RETAIL = "{literal}"\n' + WRAPPER + block
+    runtime = lua53.LuaRuntime(encoding=None)
+    runtime.globals()[b"src"] = source.encode()
+    return runtime.execute(b"local f = assert(load(src, '=ai_debug', 't')); return string.dump(f)")
+
+
+if __name__ == "__main__":
+    main()

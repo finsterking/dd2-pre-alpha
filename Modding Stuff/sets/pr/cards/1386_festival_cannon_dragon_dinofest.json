@@ -1,0 +1,72 @@
+{
+  "code": "D-PR/1386",
+  "id": 13677,
+  "base": "DZ-BT05/074",
+  "name": "Festival Cannon Dragon, Dinofest",
+  "name_jp": "祭砲竜 ディノフェスト",
+  "reading_jp": "サイホウリュウ ディノフェスト",
+  "flavor": "",
+  "flavor_jp": "お祭りは、盛り上がってなんぼだかんな！",
+  "illustrator": "©大円坊 真／小学館",
+  "art": "art/D-PR_1002EN.png",
+  "art_jp": "art/D-PR_1386_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Dragon Empire",
+    "grade": 1,
+    "power": 8000,
+    "shield": 5000,
+    "rarity": 17,
+    "race": 41,
+    "race2": 0,
+    "skill": 1,
+    "persona": 0,
+    "attack": "Grenades"
+  },
+  "copies": 4,
+  "_worker": "C_de_ds_bg",
+  "_printings": [],
+  "abilities": [
+    {
+      "from": "D-PR/088#0",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-SS11/023#2:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "D-PR/088#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "triggers[0].event": 7,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].zone": "0x30012"
+      },
+      "_note": "Dragritter Antal D-PR/088#0 (opponent has no units in the same column: kind 6 on zone 0x10012, +5000 until end of that battle) with event 7 ('this unit boosts', any) and two conditions: your vanguard is grade 3 or greater (zone 0x20009, DZ-SS11/023#2) AND your opponent has no REAR-GUARD in the same column (zone 0x30012 = Antal's same-column-opponent qualifier 0x12 on RC, as Sawchomimus DZ-BT09/066).",
+      "text": "{AUTO}{{RC}}:When this unit boosts, if your vanguard is grade 3 or greater, and your opponent does not have a rear-guards in the same column as this unit, this unit gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがブーストした時、あなたのヴァンガードがグレード３以上で、このユニットと同じ縦列に相手のリアガードがいないなら、そのバトル中、このユニットの{POWER}5000。"
+    },
+    {
+      "from": "DZ-BT02/082#0",
+      "steps": {
+        "1": "DZ-BT05/072#0:1"
+      },
+      "entries": {
+        "steps[0].conditions[0]": "D-PR/707#0:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "D-BT03/029#0:steps[0].conditions[0]",
+        "steps[0].effects[0]": "DZ-BT05/072#0:steps[0].effects[0]"
+      },
+      "set": {
+        "steps": 2,
+        "steps[1].selects[0].zone": "0x1a005d",
+        "steps[1].selects[0].filters": 3,
+        "steps[1].selects[0].filter": "0x20007",
+        "steps[1].selects[0].filter_value": 41,
+        "steps[1].selects[0].filter2": 18,
+        "steps[1].selects[0].filter2_value": 2,
+        "steps[1].selects[0].filter3": 4,
+        "steps[1].selects[0].filter3_value": 1
+      },
+      "_note": "Zaira DZ-BT02/082#0 frame (event 21 'at the end of the battle this unit boosted', COST [bind this unit] = 0x10009 on 0x210000). Conditions: more rear-guards than your opponent (kind 43 zone 0x30001 compare 3, or-flag 0x20000; Cerrgaon D-PR/707) OR your opponent's rear-guard was retired this turn (kind 34, D-BT03/029). Look at the top five, then Colorass DZ-BT05/072 step 1 (choose up to one, reveal it and put it into hand, shuffle) with the select zone 0x1a005d (looked cards with a different card name from this card, Badiia DZ-BT05/002) and the chain (different name AND <Dinodragon> 0x20007/41) OR grade 2 or greater (18/2), AND normal unit (4/1): the selector folds left to right, so this is ((different name AND Dinodragon) OR grade>=2) AND normal unit = 'grade 2+ unit card' (grade 2+ units are always normal units) or 'Dinodragon normal unit with a different name'. Not encoded: 'non-sentinel' (no third pair left; zone low 0x3D would replace 0x5D): no <Dinodragon> sentinel exists in the game (nor in this 2025 set).",
+      "text": "{AUTO}{{RC}}:At the end of the battle this unit boosted, if you have more rear-guards than your opponent, or your opponent's rear-guard was retired this turn, {COST}[bind this unit], look at the top five cards of your deck, choose up to one grade 2 or greater unit card or up to one non-sentinel <Dinodragon> normal unit with a different card name from this card from among them, reveal it and put it into hand, and shuffle the deck.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがブーストしたバトル終了時、あなたのリアガードが相手より多いか、このターンに相手のリアガードが退却しているなら、{COST}[このユニットをバインドする]ことで、あなたの山札を上から５枚見て、グレード２以上のユニットカードか、このカードと別名の守護者を持たない〈ディノドラゴン〉のノーマルユニットを１枚まで選び、公開して手札に加え、山札をシャッフルする。"
+    }
+  ],
+  "_status": "approx: #1's 'non-sentinel' is not encoded (selector has no slot left); no <Dinodragon> sentinel exists in the game, so the result is the same with the current card pool"
+}

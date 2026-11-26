@@ -1,0 +1,61 @@
+{
+  "code": "MB/070",
+  "id": 27332,
+  "base": "BT09/064",
+  "ability_table": "BT09",
+  "name": "Battle Maiden, Renge",
+  "name_jp": "戦巫女 レンゲ",
+  "reading_jp": "戦巫女 レンゲ",
+  "flavor": "",
+  "illustrator": "まるえ",
+  "art": "../../art/printed/MB_070_en.png",
+  "art_jp": "../../art/printed/MB_070_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17272#0",
+      "_note": "Super mod row MB/070#0 (their card 17272), imported as is",
+      "text": "{AUTO}:Revelation-{RC} (When this unit is placed on the specified circle, look at the top card of your deck, and you may put that card into your soul. If you do, {REST} one of your {STAND} rear-guards.)",
+      "text_jp": "{AUTO}：天啓-{RC}（指定サークルに登場時、山札の上を見て、そのカードをソウルに置いてよい。置いたら、あなたの{STAND}のリアガードを１枚{REST}する）",
+      "_hand": true
+    },
+    {
+      "from": "super:17272#1",
+      "_note": "Super mod row MB/070#1 (their card 17272), imported as is; remapped steps[0].selects[0].filter = 8, steps[0].selects[0].filter_value = 69",
+      "set": {
+        "steps[0].selects[0].filter": 8,
+        "steps[0].selects[0].filter_value": 69
+      },
+      "text": "{AUTO}:When this unit is placed on {RC}, choose one of your other units with a Revelation ability, and it gets {POWER}2000 until end of turn.",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時、あなたの他の天啓能力を持つユニットを１枚選び、そのターン中、{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "mb_070",
+    "base_score": 139
+  }
+}

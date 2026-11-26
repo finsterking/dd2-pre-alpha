@@ -1,0 +1,85 @@
+{
+  "code": "G-TCB01/053",
+  "id": 22263,
+  "base": "BT09/100",
+  "ability_table": "BT09",
+  "name": "Stealth Dragon, Onibidoshi",
+  "name_jp": "忍竜 オニビドウシ",
+  "reading_jp": "忍竜 オニビドウシ",
+  "flavor": "",
+  "illustrator": "葛谷荘人",
+  "art": "../../art/printed/G-TCB01_053_en.png",
+  "art_jp": "../../art/printed/G-TCB01_053_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 5,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26116#0",
+      "_note": "Super mod row G-TCB01/053#0 (their card 26116), imported as is; remapped triggers[0].grade = 0, triggers[0].event = 914, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0",
+      "set": {
+        "triggers[0].grade": 0,
+        "triggers[0].event": 914,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "text": "{AUTO}{{RC}}:Afterimage (When your opponent puts a bound card into his or her hand, if your hand has six or less cards, you may return this unit to your hand)",
+      "text_jp": "{AUTO}【{RC}】：残影（バインドされているカードが相手の手札に加えられた時、あなたの手札が６枚以下なら、このユニットを手札に戻してよい）",
+      "_hand": true
+    },
+    {
+      "from": "super:26116#1",
+      "steps": {
+        "0": "super:26116#2:0",
+        "1": "super:26116#2:1"
+      },
+      "set": {
+        "steps": 2,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].kind": 43,
+        "steps[0].conditions[0].zone": "0x40001",
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 4
+      },
+      "_note": "Super row 26116#1 (placed on RC, GB1, hand < opponent's: kind 43 as retail BT06/063) with row 2's body: draw, this unit to the deck (105), shuffle; one of your other units +3000 EOT",
+      "_close": "exact",
+      "text": "{AUTO}{GB:1}:When this unit is placed on {RC}, if the number of cards in your hand is less than your opponent's, draw a card, return this unit to your deck, shuffle your deck, choose one of your other units, and it gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}{GB:1}：このユニットが{RC}に登場した時、手札が相手の手札より少ないなら、１枚引き、このユニットを山札に戻し、その山札をシャッフルし、他のあなたのユニットを１枚選び、そのターン中、{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "super:26116#2",
+      "_note": "Super mod hidden row G-TCB01/053#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Winged Dragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "gtcb01_053",
+    "base_score": 179
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "code": "EB07/005",
+  "id": 14655,
+  "base": "BT09/029",
+  "ability_table": "BT09",
+  "name": "Battle Sister, Cocotte",
+  "name_jp": "バトルシスター ここっと",
+  "reading_jp": "バトルシスター ここっと",
+  "flavor": "",
+  "illustrator": "りりんら",
+  "art": "../../art/printed/EB07_005_en.png",
+  "art_jp": "../../art/printed/EB07_005_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "LightMagic"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/098#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps[0].conditions[0].filter_value": 3,
+        "steps[0].costs_count": 1,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 169,
+        "steps[0].effects[0].target_number": 1,
+        "steps[1].selects[0].filter": 2,
+        "steps[1].selects[0].filter_value": 169
+      },
+      "_note": "BT06/098#0 with CB1 of Battle Sister, look 1, Battle Sister to hand, else bottom",
+      "_close": "exe-checked 2026-11-07 (notes/vgsim_exe_verify_20261107.md): a cost filter limits a Counter Blast too (cost_req_candidates 0x1402dcd80)",
+      "text": "{AUTO}{{VC}/{RC}}:[{CB:1}-card with \"Battle Sister\" in its card name] When this unit's attack hits a vanguard, if you have an <<Oracle Think Tank>> vanguard, you may pay the cost. If you do, look at the top card of your deck, search for up to one card with \"Battle Sister\" in its card name from among them, reveal it to your opponent, put it into your hand, and put the rest on the bottom of your deck.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[{CB:1}-カード名に「バトルシスター」を含むカード]このユニットのアタックがヴァンガードにヒットした時、あなたの《オラクルシンクタンク》のヴァンガードがいるなら、コストを払ってよい。払ったら、あなたの山札の上から１枚見て、カード名に「バトルシスター」を含むカードを１枚まで探し、相手に見せ、手札に加え、残りのカードを山札の下に置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "EB07_005EN",
+    "base_score": 209
+  }
+}

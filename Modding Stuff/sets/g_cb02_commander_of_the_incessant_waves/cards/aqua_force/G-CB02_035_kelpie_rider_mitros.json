@@ -1,0 +1,81 @@
+{
+  "code": "G-CB02/035",
+  "id": 21135,
+  "base": "BT09/028",
+  "ability_table": "BT09",
+  "name": "Kelpie Rider, Mitros",
+  "name_jp": "ケルピーライダー ミトロス",
+  "reading_jp": "ケルピーライダー ミトロス",
+  "flavor": "",
+  "illustrator": "霜月",
+  "art": "../../art/printed/G-CB02_035_en.png",
+  "art_jp": "../../art/printed/G-CB02_035_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 1,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:7287#0",
+      "_note": "Super mod row G-CB02/035#0 (their card 7287), imported as is",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_hand": true
+    },
+    {
+      "from": "super:7287#1",
+      "_note": "Super mod row G-CB02/035#1 (their card 7287), imported as is; remapped steps[0].conditions[0].filter_value = 424, steps[0].selects[0].filter_value = 424; granted row 3 -> ours 2. 2026-11-18 g_grants.py: the end-of-turn part is given to the called units (action 88 on 0x6B), not scheduled",
+      "set": {
+        "steps[0].conditions[0].filter_value": 424,
+        "steps[0].selects[0].filter_value": 424,
+        "steps[0].effects[2].amount": 2,
+        "steps[0].effects[2].action": 88,
+        "steps[0].effects[2].target": "0x6b0000",
+        "steps[0].effects[2].duration": 1
+      },
+      "text": "{AUTO}{{RC}}{GB:1} Wave-3rd time or more (This ability is active during the specified battles of each turn):[Put this unit into your soul] When your vanguard attacks, if you have a grade 3 or greater vanguard with \"Thavas\" in its card name, you may pay the cost. If you do, search your deck for up to one grade 3 card with \"Thavas\" in its card name, call it to {RC}, shuffle your deck, and at the end of that turn, return that unit to your hand.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}連波-３回目以降（各ターンの指定されたバトルで有効）：[このユニットをソウルに置く]あなたのヴァンガードがアタックした時、あなたのカード名に「サヴァス」を含むグレード３以上のヴァンガードがいるなら、コストを払ってよい。払ったら、あなたの山札からカード名に「サヴァス」を含むグレード３のカードを１枚まで探し、{RC}にコールし、その山札をシャッフルし、そのターンの終了時、そのユニットを手札に戻す。",
+      "_hand": true
+    },
+    {
+      "from": "super:7287#3",
+      "_note": "Super mod hidden row G-CB02/035#3 (granted). 2026-11-18 g_grants.py: given to each called unit: event 70 on RC, acting on this unit",
+      "set": {
+        "kind": 0,
+        "triggers[0].event": 70,
+        "triggers[0].scope": 2,
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].target": "0x210000"
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Aquaroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCB02_035EN",
+    "base_score": 209
+  }
+}

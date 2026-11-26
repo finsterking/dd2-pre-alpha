@@ -1,0 +1,69 @@
+{
+  "code": "G-CHB01/020",
+  "id": 24120,
+  "base": "BT05/009",
+  "ability_table": "BT09",
+  "name": "White Clover Musketeer, Mia Reeta",
+  "name_jp": "白詰草の銃士 ミア・リータ",
+  "reading_jp": "白詰草の銃士 ミア・リータ",
+  "flavor": "",
+  "illustrator": "麻谷知世",
+  "art": "../../art/printed/G-CHB01_020_en.png",
+  "art_jp": "../../art/printed/G-CHB01_020_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 54,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14909#0",
+      "_note": "Super mod row G-CHB01/020#0 (their card 14909), imported as is",
+      "text": "{AUTO}{{VC}}{GB:1}:At the end of your turn, choose up to two normal units with \"Musketeer\" in their card names from your drop zone, and put them on the bottom of your deck in any order.",
+      "text_jp": "{AUTO}【{VC}】{GB:1}：あなたのターンの終了時、ドロップゾーンから「銃士」を含むノーマルユニットを２枚まで選び、山札の下に好きな順番で置く。",
+      "_hand": true
+    },
+    {
+      "from": "super:14909#1",
+      "_note": "Super mod row G-CHB01/020#1 (their card 14909), imported as is; remapped triggers[0].filter = 2, triggers[0].filter_value = 167",
+      "set": {
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 167
+      },
+      "text": "{AUTO}{{VC}}:When your G unit with \"Musketeer\" in its original card name {i:30} during your turn, choose one of your vanguards, and until end of turn, it gets \"{ACT}{{VC}}{1/TURN}:[{CB:1} & Choose one of your rear-guards with \"Musketeer\" in its card name, and retire it] Look at four cards from the top of your deck, search for up to two cards with \"Musketeer\" in their card names from among them, call them to separate {RC}, and put the rest into your drop zone.\".",
+      "text_jp": "{AUTO}【{VC}】：あなたのターン中、あなたの「銃士」を元々含むＧユニットが{i:30}した時、あなたのヴァンガードを１枚選び、そのターン中、『{ACT}【{VC}】{1/TURN}：[{CB:1}，あなたの「銃士」を含むリアガードを１枚選び、退却させる]あなたの山札の上から４枚見て、「銃士」を含むカードを２枚まで探し、別々の{RC}にコールし、残りのカードをドロップゾーンに置く。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:14909#2",
+      "_note": "Super mod hidden row G-CHB01/020#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GCHB01_020EN",
+    "base_score": 203
+  }
+}

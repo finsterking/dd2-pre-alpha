@@ -1,0 +1,115 @@
+{
+  "code": "G-TCB02/067",
+  "id": 23367,
+  "base": "BT09/085",
+  "ability_table": "BT09",
+  "name": "Field Glass Otter",
+  "name_jp": "フィールドグラス・オッター",
+  "reading_jp": "フィールドグラス・オッター",
+  "flavor": "",
+  "illustrator": "Hirokorin",
+  "art": "../../art/printed/G-TCB02_067_en.png",
+  "art_jp": "../../art/printed/G-TCB02_067_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14268#0",
+      "_note": "Super mod row G-TCB02/067#0 (their card 14268), imported as is; remapped triggers[0].event = 946, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 26, triggers[0].filter_value = 20000, steps[0].effects[0].action = 88, steps[0].effects[0].amount = __STATE3__, steps[0].effects[0].duration = 1, steps[0].effects[0].target = 0x210000, steps[0].effects_count = 2, steps[0].effects[1].index = 1, steps[0].effects[1].action = 949, steps[0].effects[1].target = 0x210000, steps[0].effects[1].amount = 0",
+      "set": {
+        "triggers[0].event": 946,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 26,
+        "triggers[0].filter_value": 20000,
+        "steps[0].effects[0].action": 88,
+        "steps[0].effects[0].amount": 4,
+        "steps[0].effects[0].duration": 1,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].action": 949,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].amount": 0
+      },
+      "text": "{AUTO}{{RC}}:Success 20000(When your rear-guard's {i:11} becomes 20000 or greater, this unit becomes successful until end of turn)",
+      "text_jp": "{AUTO}【{RC}】：達成20000（あなたのリアガードのパワーが20000以上になった時、そのターン中、このユニットを達成状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:14268#1",
+      "_note": "Super mod row G-TCB02/067#1 (their card 14268), imported as is; delayed row held by this card (65 on 0x210000, retail shape)",
+      "set": {
+        "steps[0].effects[1].target": "0x210000"
+      },
+      "text": "{AUTO}{GB:1}:When this unit is placed on {RC}, choose one of your other rear-guards, it gets {POWER}4000 until end of turn, and at the end of that turn, retire that unit.",
+      "text_jp": "{AUTO}{GB:1}：このユニットが{RC}に登場した時、他のあなたのリアガードを１枚まで選び、そのターン中、{POWER}4000し、そのターンの終了時、そのユニットを退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "super:14268#2",
+      "_note": "Super mod row G-TCB02/067#2 (their card 14268), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].filters = 1, steps[0].conditions[0].filter = 8, steps[0].conditions[0].filter_value = 203, steps[0].conditions[0].count = 1, steps[0].conditions[0].count_compare = 1",
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 8,
+        "steps[0].conditions[0].filter_value": 203,
+        "steps[0].conditions[0].count": 1,
+        "steps[0].conditions[0].count_compare": 1
+      },
+      "text": "{AUTO}{{RC}}:At the end of your turn, if this unit is successful, you may return this unit to your hand.",
+      "text_jp": "{AUTO}【{RC}】：あなたのターンの終了時、このユニットが達成状態なら、このユニットを手札に戻してよい。",
+      "_hand": true
+    },
+    {
+      "from": "super:14268#3",
+      "_note": "Super mod hidden row G-TCB02/067#3 (granted); acts on 0x860000 (retail BT02/039 / BT05/012 shape)",
+      "set": {
+        "steps[0].effects[0].target": "0x860000"
+      },
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 203,
+        "kind": 0
+      },
+      "_note": "successful (Success, G-TCB02) marker row: keyword 203",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "gtcb02_067",
+    "base_score": 209
+  }
+}

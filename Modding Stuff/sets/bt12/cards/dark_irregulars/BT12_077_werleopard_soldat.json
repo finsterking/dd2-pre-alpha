@@ -1,0 +1,58 @@
+{
+  "code": "BT12/077",
+  "id": 14277,
+  "base": "BT07/034",
+  "ability_table": "BT09",
+  "name": "Werleopard Soldat",
+  "name_jp": "ヴェアレオパルド・ゾルダート",
+  "reading_jp": "ヴェアレオパルド・ゾルダート",
+  "flavor": "",
+  "illustrator": "morie",
+  "art": "../../art/printed/BT12_077_en.png",
+  "art_jp": "../../art/printed/BT12_077_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 65,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Claw_Dark"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT05/025#0",
+      "set": {
+        "steps[0].conditions[0].filters": 2,
+        "steps[0].conditions[0].filter": 16,
+        "steps[0].conditions[0].filter_value": 17,
+        "steps[0].conditions[0].filter2": 8,
+        "steps[0].conditions[0].filter2_value": 26,
+        "steps[0].conditions[0].count": 1
+      },
+      "text": "{AUTO}{{VC}/{RC}}:When this unit attacks, if you have a <<Dark Irregulars>> vanguard or rear-guard with {LB:4}, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：このユニットがアタックした時、あなたの{LB:4}を持つ《ダークイレギュラーズ》の、ヴァンガードかリアガードがいるなら、そのバトル中、このユニットの{POWER}3000。",
+      "_note": "BT05/025#0 (VC/RC, event 3, condition zone 0x290001 = your vanguard + rear-guards, kind 7, +3000 until end of that battle) with count 1 and the filter pair clan 16 = 17 + keyword 8 = 26 (Limit Break): the same rows as BT10/045#0 Claudin (proven 'a <<Clan>> vanguard or rear-guard with {LB:4}' pattern). Recheck 2026-11-03: was BT08/040#2 with zone 0x10001 kind 5 (same meaning)"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT12_077EN",
+    "base_score": 207
+  }
+}

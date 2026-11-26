@@ -1,0 +1,81 @@
+{
+  "code": "BT17/018",
+  "id": 12718,
+  "base": "BT02/019",
+  "ability_table": "BT09",
+  "name": "Shieldraizer",
+  "name_jp": "シールドライザー",
+  "reading_jp": "シールドライザー",
+  "flavor": "",
+  "illustrator": "石田バル",
+  "art": "../../art/printed/BT17_018_en.png",
+  "art_jp": "../../art/printed/BT17_018_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT01/011#0",
+      "text": "{CONT}:Sentinel (You may only have up to four cards with \"{CONT}:Sentinel\" in a deck.)",
+      "text_jp": "{CONT}：守護者（守護者はデッキに４枚までしか入れることができない）",
+      "_todo": true,
+      "_preview": "same text as BT01/011#0"
+    },
+    {
+      "from": "BT02/025#0",
+      "steps": {
+        "1": "DZ-BT08/054#0:2"
+      },
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "DZ-BT02/079#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "flags": "0x10000",
+        "steps": 2,
+        "triggers[0].event": 283,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].effects[0].target_number": 5,
+        "steps[1].effects[0].target": "0x1e0000",
+        "steps[1].effects[0].target_compare": 0,
+        "steps[1].effects[0].target_filters": 0,
+        "steps[1].effects[0].target_filter": 0,
+        "steps[1].effects[0].target_filter_value": 0,
+        "steps[1].effects[0].action": 136
+      },
+      "_note": "BT02/025#0 frame on event 283 (placed on GC from hand) with [CB1] (may pay): reveal the top five (DZ-BT02/079#0), then all revealed cards to GC (action 136 on 0x1e0000, no clan filter: the text calls all five); BT15's quintet() without the vanguard condition",
+      "_close": "APPROX: the five are called standing (the game's call-to-GC act has no REST; guardians never stand up anyway)",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {GC} from hand, you may pay the cost. If you do, call five cards from the top of your deck to {GC} at {REST}.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたの山札の上から５枚を{GC}に{REST}でコールする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "BT17_018EN",
+    "base_score": 203
+  }
+}

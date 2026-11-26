@@ -1,0 +1,112 @@
+{
+  "code": "G-CHB02/036",
+  "id": 24286,
+  "base": "BT09/013",
+  "ability_table": "BT09",
+  "name": "Omniscience Dragon, Kieltimka",
+  "name_jp": "全智竜 キルティムカ",
+  "reading_jp": "全智竜 キルティムカ",
+  "flavor": "",
+  "illustrator": "中村エイト",
+  "art": "../../art/printed/G-CHB02_036_en.png",
+  "art_jp": "../../art/printed/G-CHB02_036_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 66,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:15499#1",
+      "_note": "Super mod row G-CHB02/036#1 (their card 15499), imported as is; remapped triggers[0].event = 946, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 26, triggers[0].filter_value = 25000, steps[0].effects[0].action = 88, steps[0].effects[0].amount = __STATE3__, steps[0].effects[0].duration = 1, steps[0].effects[0].target = 0x210000, steps[0].effects_count = 2, steps[0].effects[1].index = 1, steps[0].effects[1].action = 949, steps[0].effects[1].target = 0x210000, steps[0].effects[1].amount = 0",
+      "set": {
+        "triggers[0].event": 946,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 26,
+        "triggers[0].filter_value": 25000,
+        "steps[0].effects[0].action": 88,
+        "steps[0].effects[0].amount": 4,
+        "steps[0].effects[0].duration": 1,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].action": 949,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].amount": 0
+      },
+      "text": "{AUTO}{{VC}}:Success 25000(When your rear-guard's {i:11} becomes 25000 or greater during your turn, this unit becomes successful until end of turn)",
+      "text_jp": "{AUTO}【{VC}】：達成25000（あなたのリアガードがパワー25000以上になった時、そのあなたのターン中、このユニットを達成状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:15499#2",
+      "set": {
+        "triggers[0].event": 947,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[2].conditions[0].kind": 51,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].subject_value": 0,
+        "steps[2].conditions[0].count": 4,
+        "steps[2].conditions[0].count_compare": 5
+      },
+      "_note": "Super row 15499#2 on event 947 (this unit becomes successful): up to four drop cards to the deck bottom; four (cond 51 == 4) -> a rear-guard +4000, row #3 scheduled",
+      "_close": "exact (test engine event 947)",
+      "text": "{AUTO}{{VC}}:When this unit becomes successful, choose up to four cards from your drop zone, and put them on the bottom of your deck in any order. If you put four cards, choose up to one of your rear-guards, it gets {POWER}4000 until end of turn, and at the end of that turn, draw a card, and retire that unit.",
+      "text_jp": "{AUTO}【{VC}】：このユニットが達成状態になった時、あなたのドロップゾーンから４枚まで選び、山札の下に好きな順番で置く。４枚置いたら、あなたのリアガードを１枚選び、そのターン中、{POWER}4000し、そのターンの終了時、１枚引き、そのユニットを退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "super:15499#3",
+      "_note": "Super mod hidden row G-CHB02/036#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 203
+      },
+      "_note": "successful (Success, G-TCB02) marker row: keyword 203",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Wild Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCHB02_036EN",
+    "base_score": 189
+  }
+}

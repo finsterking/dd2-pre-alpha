@@ -1,0 +1,63 @@
+{
+  "code": "G-BT06/055",
+  "id": 22375,
+  "base": "BT04/024",
+  "ability_table": "BT09",
+  "name": "Dark Saga Painter",
+  "name_jp": "ダークサーガ・ペインター",
+  "reading_jp": "ダークサーガ・ペインター",
+  "flavor": "",
+  "illustrator": "田所哲平",
+  "art": "../../art/printed/G-BT06_055_en.png",
+  "art_jp": "../../art/printed/G-BT06_055_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 35,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26353#0",
+      "_note": "Super mod row G-BT06/055#0 (their card 26353), imported as is; remapped steps[0].conditions[0].filter_value = 474",
+      "set": {
+        "steps[0].conditions[0].filter_value": 474
+      },
+      "text": "{AUTO}{GB:1}:When this unit is placed on {RC}, if you have a vanguard with \"Diablo\" in its card name, draw a card, choose a card from your hand, and discard it。",
+      "text_jp": "{AUTO}{GB:1}：このユニットが{RC}に登場した時、あなたの「Diablo」を含むヴァンガードがいるなら、１枚引き、手札から１枚選び、捨てる。",
+      "_hand": true
+    },
+    {
+      "from": "super:26353#1",
+      "_note": "Super mod row G-BT06/055#1 (their card 26353), imported as is; remapped steps[0].conditions[0].filter_value = 474",
+      "set": {
+        "steps[0].conditions[0].filter_value": 474
+      },
+      "text": "{CONT}Deck:If you have a vanguard with \"iablo\" in its card name, this card gets grade -1..",
+      "text_jp": "{CONT}【山札】：あなたの「Diablo」を含むヴァンガードがいるなら、このカードのグレード－１。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Sylph"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT06_055EN",
+    "base_score": 203
+  }
+}

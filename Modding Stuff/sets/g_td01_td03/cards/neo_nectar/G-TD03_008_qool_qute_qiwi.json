@@ -1,0 +1,53 @@
+{
+  "code": "G-TD03/008",
+  "id": 31048,
+  "base": "BT08/062",
+  "ability_table": "BT09",
+  "name": "Qool Qute Qiwi",
+  "name_jp": "カコカワ・キウイ",
+  "reading_jp": "カコカワ・キウイ",
+  "flavor": "",
+  "illustrator": "ウスダヒロ",
+  "art": "../../art/printed/G-TD03_008_en.png",
+  "art_jp": "../../art/printed/G-TD03_008_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 51,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/056#0",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "_note": "BT02/056#0 (intercepts: shield +5000 until end of that battle) without its clan-vanguard condition",
+      "text": "{AUTO}:When this unit intercepts ({i:37}), this unit gets {SHIELD}5000 until end of that battle.",
+      "text_jp": "{AUTO}：このユニットが{i:37}（インターセプト）した時、そのバトル中、このユニットの{SHIELD}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dryad"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD03_008EN",
+    "base_score": 208
+  }
+}

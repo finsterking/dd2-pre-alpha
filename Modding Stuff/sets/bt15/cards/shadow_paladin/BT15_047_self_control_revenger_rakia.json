@@ -1,0 +1,65 @@
+{
+  "code": "BT15/047",
+  "id": 17647,
+  "base": "BT04/010",
+  "ability_table": "BT09",
+  "name": "Self-Control Revenger, Rakia",
+  "name_jp": "克己の撃退者 ラキア",
+  "reading_jp": "克己の撃退者 ラキア",
+  "flavor": "And! Those who are near may witness as well!",
+  "illustrator": "touge666",
+  "art": "../../art/printed/BT15_047_en.png",
+  "art_jp": "../../art/printed/BT15_047_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT03/041#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]",
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]"
+      },
+      "set": {
+        "circle": 2,
+        "flags": 0,
+        "triggers[0].filters": 2,
+        "triggers[0].filter": "0x10010",
+        "triggers[0].filter_value": 5,
+        "triggers[0].filter2": 19,
+        "triggers[0].filter2_value": 0,
+        "steps[0].conditions[0].filter_value": 218,
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "BT03/041#0 (event 64: your unit placed on RC, + trigger filters) with a grade 0 or less (filter 19) <<clan>> 5 unit, a vanguard with Revenger (part 218), +3000 until end of turn",
+      "text": "{AUTO}{{RC}}:When a grade 0 or less <<Shadow Paladin>> is placed on {RC}, if you have a vanguard with \"Revenger\" in its card name, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：あなたのグレード０以下の《シャドウパラディン》が{RC}に登場した時、あなたのカード名に「撃退者」を含むヴァンガードがいるなら、そのターン中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT15_047EN",
+    "base_score": 203
+  }
+}

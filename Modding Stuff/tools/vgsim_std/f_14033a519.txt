@@ -1,0 +1,113 @@
+; sub_14033a480  0x14033a480-0x14033a61d  (413 bytes)
+  14033a480  push rsi
+  14033a482  push rdi
+  14033a483  push r12
+  14033a485  push r13
+  14033a487  push r15
+  14033a489  sub rsp, 0x40
+  14033a48d  mov rdx, qword ptr [rip + 0x8c2f5c]                  ; 0x140bfd3f0 g_game
+  14033a494  mov rdi, rcx
+  14033a497  xor ecx, ecx
+  14033a499  test rdx, rdx
+  14033a49c  lea rax, [rdx + 0x6b0]
+  14033a4a3  cmovne rcx, rax
+  14033a4a7  test rcx, rcx
+  14033a4aa  je loc_14033a4b3
+  14033a4ac  add rcx, 0xd80
+loc_14033a4b3:
+  14033a4b3  call 0x1400b1c70                                     ; trigger_effect_source_check
+  14033a4b8  mov rcx, rdi
+  14033a4bb  mov r13, rax
+  14033a4be  call 0x1400c8730                                     ; sub_1400c8730
+  14033a4c3  mov r12d, dword ptr [rdi + 0x14c]
+  14033a4ca  mov r15d, eax
+  14033a4cd  mov qword ptr [rsp + 0x70], rbx
+  14033a4d2  xor esi, esi
+  14033a4d4  mov qword ptr [rsp + 0x78], rbp
+  14033a4d9  mov qword ptr [rsp + 0x80], r14
+loc_14033a4e1:
+  14033a4e1  cmp esi, r12d
+  14033a4e4  je loc_14033a5dd
+  14033a4ea  movsxd rcx, esi
+  14033a4ed  imul rbx, rcx, 0xb98
+  14033a4f4  add rbx, qword ptr [rdi + 0x158]
+  14033a4fb  mov rcx, rbx
+  14033a4fe  call 0x14011a740                                     ; sub_14011a740
+  14033a503  cmp dword ptr [rbx + 0x324], 1
+  14033a50a  jne loc_14033a529
+  14033a50c  cmp dword ptr [rbx + 0x328], 1
+  14033a513  jne loc_14033a529
+  14033a515  movzx ecx, word ptr [rbx + 4]
+  14033a519  mov edx, 0xe5
+  14033a51e  mov r9, r13
+  14033a521  mov r8, rbx
+  14033a524  call 0x140312ed0                                     ; fire_event_source
+loc_14033a529:
+  14033a529  cmp word ptr [rbx + 0x10], 9
+  14033a52e  jne loc_14033a540
+  14033a530  mov edx, 0x1d
+  14033a535  mov r8d, r15d
+  14033a538  mov rcx, rdi
+  14033a53b  call 0x1400c7810                                     ; sub_1400c7810
+loc_14033a540:
+  14033a540  mov rcx, qword ptr [rip + 0x8c2ea9]                  ; 0x140bfd3f0 g_game
+  14033a547  xor edx, edx
+  14033a549  movzx r14d, word ptr [rbx + 4]
+  14033a54e  test rcx, rcx
+  14033a551  lea rax, [rcx + 0x6b0]
+  14033a558  cmovne rdx, rax
+  14033a55c  test rdx, rdx
+  14033a55f  jne loc_14033a565
+  14033a561  xor ecx, ecx
+  14033a563  jmp loc_14033a56c
+loc_14033a565:
+  14033a565  lea rcx, [rdx + 0xd80]
+loc_14033a56c:
+  14033a56c  call 0x1400b1c70                                     ; trigger_effect_source_check
+  14033a571  mov rdx, qword ptr [rip + 0x8c2e78]                  ; 0x140bfd3f0 g_game
+  14033a578  xor r8d, r8d
+  14033a57b  test rdx, rdx
+  14033a57e  mov rbp, rax
+  14033a581  lea rcx, [rdx + 0x6b0]
+  14033a588  cmovne r8, rcx
+  14033a58c  test r8, r8
+  14033a58f  jne loc_14033a595
+  14033a591  xor ecx, ecx
+  14033a593  jmp loc_14033a59c
+loc_14033a595:
+  14033a595  lea rcx, [r8 + 0xd80]
+loc_14033a59c:
+  14033a59c  call 0x14014cc50                                     ; sub_14014cc50
+  14033a5a1  test rax, rax
+  14033a5a4  je loc_14033a5aa
+  14033a5a6  mov rax, qword ptr [rax + 8]
+loc_14033a5aa:
+  14033a5aa  mov dword ptr [rsp + 0x38], 1
+  14033a5b2  mov r8d, 0x43
+  14033a5b8  mov dword ptr [rsp + 0x30], r15d
+  14033a5bd  mov r9, rbp
+  14033a5c0  mov qword ptr [rsp + 0x28], rax
+  14033a5c5  movzx edx, r14w
+  14033a5c9  mov rcx, rdi
+  14033a5cc  mov qword ptr [rsp + 0x20], rbx
+  14033a5d1  call 0x1400c52e0                                     ; sub_1400c52e0
+  14033a5d6  inc esi
+  14033a5d8  jmp loc_14033a4e1
+loc_14033a5dd:
+  14033a5dd  mov edx, 0x1c
+  14033a5e2  mov r8d, r15d
+  14033a5e5  mov rcx, rdi
+  14033a5e8  call 0x1400c7810                                     ; sub_1400c7810
+  14033a5ed  mov rax, qword ptr [rdi]
+  14033a5f0  mov edx, 6
+  14033a5f5  mov rcx, rdi
+  14033a5f8  mov r14, qword ptr [rsp + 0x80]
+  14033a600  mov rbp, qword ptr [rsp + 0x78]
+  14033a605  mov rbx, qword ptr [rsp + 0x70]
+  14033a60a  add rsp, 0x40
+  14033a60e  pop r15
+  14033a610  pop r13
+  14033a612  pop r12
+  14033a614  pop rdi
+  14033a615  pop rsi
+  14033a616  jmp qword ptr [rax + 0x128]

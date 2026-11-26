@@ -1,0 +1,117 @@
+{
+  "code": "G-TD09/011",
+  "id": 23571,
+  "base": "BT09/042",
+  "ability_table": "BT09",
+  "name": "Steam Sniper, Lishma",
+  "name_jp": "スチームスナイパー リシュマ",
+  "reading_jp": "スチームスナイパー リシュマ",
+  "flavor": "",
+  "illustrator": "齋藤タヶオ",
+  "art": "../../art/printed/G-TD09_011_en.png",
+  "art_jp": "../../art/printed/G-TD09_011_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 14,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14601#0",
+      "steps": {
+        "1": "D-PR/676#0:1"
+      },
+      "set": {
+        "steps": 2,
+        "steps[0].effects[0].action": 49,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].amount2": 0,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].action": 914,
+        "steps[1].effects[1].action": 12,
+        "steps[1].effects[1].target": 1,
+        "steps[1].effects[1].duration": 0,
+        "steps[1].effects[2].action": 65,
+        "steps[1].effects[2].target": "0x230000",
+        "steps[1].effects[2].amount": 2,
+        "steps[0].selects_count": 1,
+        "steps[0].selects[0].zone": "0x210000",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x1b0000"
+      },
+      "_note": "Time Leap (tools/mod_pipeline/time_leap.py): Super row 14601#0 with their 904 -> bind (49), step 1 = D-PR/676 #0 step 1 (grade +1 from the deck, call, shuffle) + schedule row #2 (zone 0x210000 selected first)",
+      "_close": "exact (time_leap.py, test engine 914 / 905)",
+      "text": "Time Leap-{AUTO}{{RC}}:[{SB:1} & Choose a card from your hand, and discard it] At the end of the battle that this unit boosted ({i:38}) a vanguard, you may pay the cost. If you do, time leap this unit. (Bind it, call a grade +1 card from your deck, and shuffle your deck. At the end of the turn, put the called unit on the bottom of your deck, and call the bound card)",
+      "text_jp": "時翔-{AUTO}【{RC}】：[{SB:1}，手札から１枚選び、捨てる]このユニットがヴァンガードをブーストしたバトルの終了時、コストを払ってよい。払ったら、このユニットをタイムリープさせる。（バインドし、山札からグレード＋１をコールし、シャッフル。ターン終了時、コールされたユニットを山札の下に置き、バインドされたカードをコール）",
+      "_hand": true
+    },
+    {
+      "from": "super:14601#1",
+      "set": {
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "triggers[0].event": 195,
+        "triggers[0].filters": 0
+      },
+      "_note": "Super row 14601#1 on event 195 (this unit placed on RC from your bind zone): GB1, CB1 draw",
+      "_close": "exact",
+      "text": "{AUTO}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):[{CB:1}] When this unit is placed on {RC} from your bind zone, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）：[{CB:1}]このユニットがバインドゾーンから{RC}に登場した時、コストを払ってよい。払ったら、１枚引く。",
+      "_hand": true
+    },
+    {
+      "from": "super:31435#2",
+      "steps": {
+        "1": "D-PR/676#0:1"
+      },
+      "clear": [
+        "steps[1].effects[1]",
+        "steps[1].effects[2]"
+      ],
+      "set": {
+        "steps": 2,
+        "steps[0].effects[0].action": 41,
+        "steps[0].effects[0].target": "0x6b0000",
+        "steps[1].selects[0].zone": "0x90002",
+        "steps[1].selects[0].filter": 905,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[1].selects[0].grade_compare": 0,
+        "steps[1].effects_count": 1
+      },
+      "_note": "Time Leap end of turn (time_leap.py): the called unit to the deck bottom, the bound card called",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gearoid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD09_011EN",
+    "base_score": 139
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "code": "BT15/003",
+  "id": 17603,
+  "base": "BT09/006",
+  "ability_table": "BT09",
+  "name": "Liberator, Monarch Sanctuary Alfred",
+  "name_jp": "解放者 モナークサンクチュアリ・アルフレッド",
+  "reading_jp": "解放者 モナークサンクチュアリ・アルフレッド",
+  "flavor": "In order to rid the crisis from this world, we have to be the cornerstone of the sanctuary.",
+  "illustrator": "伊藤彰",
+  "art": "../../art/printed/BT15_003_en.png",
+  "art_jp": "../../art/printed/BT15_003_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT03/041#0",
+      "entries": {
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT09/007#0:steps[0].effects[1]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 5,
+        "flags": 0,
+        "triggers[0].event": 256,
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 263,
+        "steps[0].effects[0].amount": 10000
+      },
+      "_note": "BT03/041#0 (VC: your unit placed on RC + trigger filter) with LB5 on event 256 (your other unit placed on RC from your deck, real D-BT12/082#0, as BT12/052; it shares event 64's trigger case, so the name filter works), 'Blaster Blade Liberator' (part 263), +10000 / +1 critical until end of turn. Was event 64 until 0.1.14: it fired on hand calls too (user, 2026-11-06)",
+      "text": "{AUTO}{{VC}}{LB:5}(This ability is active if you have five or more damage):When your \"Blaster Blade Liberator\" is placed on {RC} from your deck, this unit gets {POWER}10000/{CRIT}1 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】{LB:5}（あなたのダメージが５枚以上で有効）：あなたの「ブラスター・ブレード・解放者」が山札から{RC}に登場した時、そのターン中、このユニットの{POWER}10000/{CRIT}１。",
+      "_hand": true
+    },
+    {
+      "from": "BT07/004#0",
+      "steps": {
+        "1": "BT07/041#0:1",
+        "2": "BT07/041#0:2",
+        "3": "BT07/041#0:3"
+      },
+      "entries": {
+        "steps[0].costs[1]": "PR/0005#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "BT07/066#1:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT07/066#1:steps[0].effects[0]",
+        "steps[0].selects[0]": "D-BT01/046#0:steps[1].selects[0]",
+        "steps[0].selects[1]": "D-BT01/046#0:steps[1].selects[0]"
+      },
+      "set": {
+        "flags": 1,
+        "steps": 4,
+        "steps[0].costs[0].cost": "0x30001",
+        "steps[0].costs[1].cost": "0x20002",
+        "steps[0].selects[0].zone": "0x30001",
+        "steps[0].selects[0].number": "0x5",
+        "steps[0].selects[1].zone": "0x10064",
+        "steps[0].selects[1].number": "0x5",
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].target_filters": 0,
+        "steps[0].effects[0].target_filter": 0,
+        "steps[0].effects[0].target_filter_value": 0,
+        "steps[0].effects[0].action": 39,
+        "steps[0].effects[1].target": "0x1c0000",
+        "steps[0].effects[1].target_filters": 0,
+        "steps[0].effects[1].target_filter": 0,
+        "steps[0].effects[1].target_filter_value": 0,
+        "steps[0].effects[1].action": 39,
+        "steps[1].effects[0].target_number": 5,
+        "steps[2].selects[0].filter": 2,
+        "steps[2].selects[0].filter_value": 193,
+        "steps[2].selects[0].number": "0x50002"
+      },
+      "_note": "BT07/004#0 frame (ACT VC LB4) with [CB3 & SB2], once per turn (flags 1): step 0 = mode-5 selects (all of them, in any order; real mode-5 field select DZ-BT06/FFR04#1) of your rear-guards (0x30001: the game's RC query skips locked cards) and of your locked cards (0x10064: zone low 0x64 sets the locked-only query flag +0x633, 0x1400b7d49), each list put on top of the deck (action 39 on 0x1b0000 / 0x1c0000); then BT07/041#0's steps: look at five, up to five Liberators (part 193) called to separate RCs (number 0x50002, no place, as real BT07/066#1 after emptying the field), the rest to the bottom in any order",
+      "text": "{ACT}{{VC}}{LB:4} (This ability is active if you have four or more damage):[{CB:3} & SB2] Put all of your rear-guards and locked cards on the top of your deck in any order, look at five cards from the top of your deck, search for up to five cards with \"Liberator\" in its card name from among them, call them to separate {RC}, and put the rest on the bottom of your deck in any order. This ability cannot be used for the rest of that turn.",
+      "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:3}，{SB:2}]あなたの、リアガードすべてと呪縛カードすべてを山札の上に好きな順番で置き、あなたの山札の上から５枚見て、カード名に「解放者」を含むカードを５枚まで探し、別々の{RC}にコールし、残りのカードを山札の下に好きな順番で置く。そのターン中、この能力は使えなくなる。",
+      "_hand": true
+    },
+    {
+      "from": "DZ-BT02/072#0",
+      "set": {
+        "steps[0].effects[0].amount2": 1000
+      },
+      "text": "{CONT}{{VC}}:During your turn, this unit gets {POWER}1000 for each of your rear-guards.",
+      "text_jp": "{CONT}【{VC}】：あなたのターン中、あなたのリアガード１枚につき、このユニットの{POWER}1000。",
+      "_todo": true,
+      "_auto": "same shape as DZ-BT02/072#0: 2000->1000 at steps[0].effects[0].amount2"
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "BT15_003EN",
+    "base_score": 209
+  }
+}

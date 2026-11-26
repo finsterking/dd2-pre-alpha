@@ -1,0 +1,85 @@
+{
+  "code": "G-TCB02/007",
+  "id": 23307,
+  "base": "EB03/004",
+  "ability_table": "BT09",
+  "name": "Sky-slicing Rending General, Superior Mantis",
+  "name_jp": "斬空裂将 スペリオルマンティス",
+  "reading_jp": "斬空裂将 スペリオルマンティス",
+  "flavor": "",
+  "illustrator": "HMK84",
+  "art": "../../art/printed/G-TCB02_007_en.png",
+  "art_jp": "../../art/printed/G-TCB02_007_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 23,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 3,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31385#0",
+      "_note": "Super mod row G-TCB02/007#0 (their card 31385), imported as is; remapped steps[0].conditions[0].kind = 6, steps[0].conditions[0].zone = 0x100E4, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "steps[0].conditions[0].kind": 6,
+        "steps[0].conditions[0].zone": "0x100E4",
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}Dark Device (Active when your opponent has no {STAND} units in the same column as this unit):[{CB:1}] When this unit is placed on {VC} or {RC}, you may pay the cost. If you do, choose one of your opponent's rear-guards in the same column, and that unit cannot {STAND} during your opponent's next stand phase.",
+      "text_jp": "{AUTO}暗躍（同じ縦列に相手の{STAND}しているユニットがいないなら有効）：[{CB:1}]このユニットが、{VC}か{RC}に登場した時、コストを払ってよい。払ったら、同じ縦列にいる相手のリアガードを１枚選び、そのユニットは、次の相手のスタンドフェイズ中、{STAND}できない。",
+      "_hand": true
+    },
+    {
+      "from": "super:31385#1",
+      "_note": "Super mod row G-TCB02/007#1 (their card 31385), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[1].kind = 6, steps[0].conditions[1].zone = 0x100E4, steps[0].conditions[1].count = 0, steps[0].conditions[1].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 6,
+        "steps[0].conditions[1].zone": "0x100E4",
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0
+      },
+      "text": "{AUTO}{GB:1} Dark Device:When this unit is placed on {RC}, choose one of your opponent's rear-guards, and that unit cannot {STAND} during your opponent's next stand phase.",
+      "text_jp": "{AUTO}{GB:1}暗躍：このユニットが{RC}に登場した時、相手のリアガードを１枚選び、そのユニットは、次の相手のスタンドフェイズ中、{STAND}できない。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 67
+      },
+      "_close": "exact",
+      "_note": "Dark Device marker row: keyword 67 (the Dark Device row itself carries GB)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Insect"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "gtcb02_007",
+    "base_score": 203
+  }
+}

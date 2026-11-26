@@ -1,0 +1,79 @@
+{
+  "code": "EB11/014",
+  "id": 9514,
+  "base": "BT04/010",
+  "ability_table": "BT09",
+  "name": "Witch of Precious Stones, Dana",
+  "name_jp": "貴石の魔女 ダーナ",
+  "reading_jp": "貴石の魔女 ダーナ",
+  "flavor": "",
+  "illustrator": "雅",
+  "art": "../../art/printed/EB11_014_en.png",
+  "art_jp": "../../art/printed/EB11_014_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "steps": {
+        "1": "D-SS09/001#0:1"
+      },
+      "entries": {
+        "steps[0].selects[0]": "BT01/002#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT01/033#1:steps[0].effects[0]",
+        "steps[0].costs[0]": "PR/0005#0:steps[0].costs[0]",
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "clear": [
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "steps": 2,
+        "flags": "0x10000",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[1].selects[0].zone": "0x60009",
+        "steps[1].selects[0].grade": 0,
+        "steps[1].selects[0].grade_compare": 2,
+        "steps[1].selects[0].number": "0x10002",
+        "steps[1].selects[0].chooser": 1,
+        "steps[1].selects[0].filters": 0,
+        "steps[1].selects[0].filter": 0,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[0].costs[0].cost": "0x10002",
+        "steps[0].conditions[0].filter_value": 410
+      },
+      "_note": "BT04/013#0 frame (placed on RC) [cost] (may pay): one of your opponent's rear-guards retired; step 1 = D-SS09/001#0's 'your opponent calls that card' step on your opponent's drop zone (0x6000e), grade 0, chooser 1 (the opponent chooses the card and where it goes)",
+      "_close": "exe-checked 2026-11-09 (notes/vgsim/guess_audit_20261109.md): a chooser-1 select reads its zone from the chooser's side (retail D-BT08/034 'your opponent chooses three cards from their drop' = 0x60001 chooser 1; D-BT06/045 0x11000e = your Prison), so their grade 0 cards are zone 0x60009; the call by the chooser is D-SS09/001#0's step. APPROX: the rear-guard is retired first (the text calls over it)",
+      "text": "{AUTO}:[{SB:1}] When this unit is placed on {RC}, if you have a vanguard with \"Witch\" in its card name, you may pay the cost. If you do, choose one of your opponent's {RC} with a rear-guard, your opponent chooses a grade 0 card from his or her drop zone, and calls it to that {RC}.",
+      "text_jp": "{AUTO}：[{SB:1}]このユニットが{RC}に登場した時、あなたのカード名に「魔女」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、相手のリアガードがいる{RC}を１つ選び、相手は自分のドロップゾーンからグレード０のカードを１枚選び、その{RC}にコールする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "EB11_014EN",
+    "base_score": 203
+  }
+}

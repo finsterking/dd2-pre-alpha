@@ -1,0 +1,72 @@
+{
+  "code": "EB10/019B",
+  "id": 16819,
+  "base": "EB02/006",
+  "ability_table": "BT09",
+  "name": "Duo White Crystal, Ricca",
+  "name_jp": "Duo 純白の結晶 リッカ",
+  "reading_jp": "Duo 純白の結晶 リッカ",
+  "flavor": "",
+  "illustrator": "ことぶきつかさ",
+  "art": "../../art/printed/EB10_019B_en.png",
+  "art_jp": "../../art/printed/EB10_019B_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "steps": {
+        "1": "BT02/048#0:1"
+      },
+      "entries": {
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+        "steps[0].effects[0]": "BT03/055#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].costs[0]",
+        "steps[0].selects[0]",
+        "steps[1].conditions[0]"
+      ],
+      "set": {
+        "steps": 2,
+        "triggers[0].event": 288,
+        "steps[0].conditions[0].filter_value": 21,
+        "steps[0].effects[0].target": 1,
+        "steps[0].effects[0].action": 7,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].duration": 0,
+        "steps[1].selects[0].chooser": 0
+      },
+      "_note": "FC02's PR/0217EN shape: event 288 (this unit returned to hand from RC), Bermuda Triangle vanguard: Soul Charge 1, then a face down damage card face up (BT02/048#0 step 1)",
+      "text": "{AUTO}:When this unit is returned to your hand from {RC}, if you have a <<Bermuda Triangle>> vanguard, {SC:1}, choose a card from your damage zone, and turn it face up.",
+      "text_jp": "{AUTO}：このユニットが{RC}から手札に戻された時、あなたの《バミューダ△》のヴァンガードがいるなら、{SC:1}し、あなたのダメージゾーンから１枚選び、表にする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "EB10_019EN-B",
+    "base_score": 203
+  }
+}

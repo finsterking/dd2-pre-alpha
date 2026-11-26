@@ -1,0 +1,62 @@
+{
+  "code": "BT12/095",
+  "id": 14295,
+  "base": "BT09/042",
+  "ability_table": "BT09",
+  "name": "Tightrope Tumbler",
+  "name_jp": "タイトロープ・タンブラー",
+  "reading_jp": "タイトロープ・タンブラー",
+  "flavor": "",
+  "illustrator": "NAKAGAWA",
+  "art": "../../art/printed/BT12_095_en.png",
+  "art_jp": "../../art/printed/BT12_095_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 23,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Tackle"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT07/039#1",
+      "entries": {
+        "steps[0].effects[0]": "BT05/076#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "flags": "0x10000",
+        "steps[0].conditions[0].filter_value": 18,
+        "steps[0].effects[0].amount": 2
+      },
+      "_note": "BT07/039#1 (event 140 placed on RC from your soul, clan vanguard), may Soul Charge 2",
+      "text": "{AUTO}:When this unit is placed on {RC} from soul, if you have a <<Pale Moon>> vanguard, you may {SC:2}.",
+      "text_jp": "{AUTO}：このユニットがソウルから{RC}に登場した時、あなたの《ペイルムーン》のヴァンガードがいるなら、{SC:2}してよい。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Goblin"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT12_095EN",
+    "base_score": 209
+  }
+}

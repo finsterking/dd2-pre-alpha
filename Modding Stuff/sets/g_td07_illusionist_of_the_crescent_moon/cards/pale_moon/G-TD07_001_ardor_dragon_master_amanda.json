@@ -1,0 +1,90 @@
+{
+  "code": "G-TD07/001",
+  "id": 21181,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Ardor Dragon Master, Amanda",
+  "name_jp": "熱情の神竜使い アマンダ",
+  "reading_jp": "熱情の神竜使い アマンダ",
+  "flavor": "",
+  "illustrator": "雅",
+  "art": "../../art/printed/G-TD07_001_en.png",
+  "art_jp": "../../art/printed/G-TD07_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 7,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "(This card cannot be in your main deck)",
+      "text_jp": "（Ｇユニットはメインデッキに入れることができない）",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_note": "the Stride rule's text; its row (kind 8, cost 0x3001b, DZ-BT06/005#0) is on paragraph #0, as on retail DZ-BT06/005",
+      "_close": "exact: Stride works from the #0 row (engine gunits.c, user-confirmed 2026-10-30 on G-TD01/001)",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down. (When this card strides, it gains the power and card name of one heart. At the end of the turn, return it face up)",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。（超越した時、ハーツ１枚のパワーとカード名を得る。このユニットは、ターンの終わりに表で戻る）",
+      "_hand": true
+    },
+    {
+      "from": "super:8184#2",
+      "_note": "Super mod row G-TD07/001#2 (their card 8184), imported as is. 2026-11-18 g_grants.py: the end-of-turn part is given to the called units (action 88 on 0x6B), not scheduled",
+      "set": {
+        "steps[2].effects[0].action": 88,
+        "steps[2].effects[0].target": "0x6b0000",
+        "steps[2].effects[0].amount": 3,
+        "steps[2].effects[0].duration": 1
+      },
+      "text": "Magia-{AUTO}{{VC}}:When this unit's attack hits a vanguard, {SC:1}, choose up to one card from your soul, call it to {RC}, that unit gets {POWER}2000 until end of turn, and at the end of that turn, put the unit called with this effect into your soul.",
+      "text_jp": "奇術-{AUTO}【{VC}】：このユニットのアタックがヴァンガードにヒットした時、{SC:1}し、ソウルから１枚まで選び、{RC}にコールし、そのターン中、そのユニットの{POWER}2000し、そのターンの終了時、この効果でコールされたユニットをソウルに置く。",
+      "_hand": true
+    },
+    {
+      "from": "super:8184#3",
+      "_note": "Super mod hidden row G-TD07/001#3 (granted). 2026-11-18 g_grants.py: given to each called unit: event 70 on RC, acting on this unit",
+      "set": {
+        "kind": 0,
+        "triggers[0].event": 70,
+        "triggers[0].scope": 2,
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].target": "0x210000"
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD07_001EN",
+    "base_score": 209
+  }
+}

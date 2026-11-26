@@ -1,0 +1,75 @@
+{
+  "code": "EB11/009",
+  "id": 9509,
+  "base": "BT04/001",
+  "ability_table": "BT09",
+  "name": "Witch of Cursed Talisman, Etain",
+  "name_jp": "呪札の魔女 エーディン",
+  "reading_jp": "呪札の魔女 エーディン",
+  "flavor": "",
+  "illustrator": "てるみぃ",
+  "art": "../../art/printed/EB11_009_en.png",
+  "art_jp": "../../art/printed/EB11_009_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 7,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/009#0",
+      "entries": {
+        "steps[0].costs[1]": "BT04/001#1:steps[0].costs[1]",
+        "steps[0].effects[0]": "BT01/033#1:steps[0].effects[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x20001",
+        "steps[0].costs[1].zone": "0x30001",
+        "steps[0].costs[1].filters": 1,
+        "steps[0].costs[1].filter": 16,
+        "steps[0].costs[1].filter_value": 5,
+        "steps[0].costs[1].cost": "0x20007",
+        "steps[0].selects[0].zone": "0x300e1",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x1b0000"
+      },
+      "_note": "BT09/009#0 (VC LB4: beginning of the guard step of the battle this unit was attacked, event 345, may pay) with [CB2 & retire two of your Shadow Paladin rear-guards]: one of your opponent's rear-guards retired that is not attacking or boosting (zone 0x300e1, approxfix.c)",
+      "_close": "exact for 'not attacking or boosting' (engine 10.6.137 zone low 0xE1: not the attacker, a booster or an attacked unit); the printed {ACT} is the card's misprint, the row is the AUTO the real card has",
+      "text": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:2} & Choose two of your <<Shadow Paladin>> rear-guards, and retire them] At the beginning of the guard step of the battle that this unit was attacked, you may pay the cost. If you do, choose an opponent's rear-guard not attacking or boosting ({i:38}), and retire it.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:2}，あなたの《シャドウパラディン》のリアガードを２枚選び、退却させる]このユニットがアタックされたバトルのガードステップ開始時、コストを払ってよい。払ったら、アタックか{i:38}（ブースト）しているユニット以外の相手のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "BT02/004#0",
+      "text": "{AUTO}{{VC}}:When this unit attacks a vanguard, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}3000。",
+      "_todo": true,
+      "_preview": "same text as BT02/004#0"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "EB11_009EN",
+    "base_score": 203
+  }
+}

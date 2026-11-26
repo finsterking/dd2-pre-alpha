@@ -1,0 +1,99 @@
+{
+  "code": "EB07/S02",
+  "id": 14702,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Battle Sister, Parfait",
+  "name_jp": "バトルシスター ぱるふぇ",
+  "reading_jp": "バトルシスター ぱるふぇ",
+  "flavor": "",
+  "illustrator": "安達洋介",
+  "art": "../../art/printed/EB07_S02_en.png",
+  "art_jp": "../../art/printed/EB07_S02_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 7,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "BigSlash"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "TD04/002#0",
+      "entries": {
+        "steps[0].effects[1]": "D-LBT03/066#0:steps[0].effects[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[0].amount": 3000,
+        "steps[0].effects[1].amount": 3,
+        "steps[0].effects[1].duration": "0x80000"
+      },
+      "text": "{CONT}{{VC}}{LB:4}(This ability is active if you have four or more damage):During your turn, if the number of cards in your hand is four or more, this unit gets {POWER}3000 and \"{AUTO}{{VC}}:When this unit's attack hits a vanguard, draw a card.\".",
+      "text_jp": "{CONT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：あなたのターン中、あなたの手札が４枚以上なら、このユニットの{POWER}3000し、『{AUTO}【{VC}】：このユニットのアタックがヴァンガードにヒットした時、１枚引く。』を得る。",
+      "_note": "TD04/002#0 (VC, hand 4+, power during your turn) + LB4 header, +3000, and a CONT grant (action 88 amount 3, D-LBT03/066#0 entry) of hidden row #3 with duration \"during your turn\" 0x80000 as the real D-BT10/035#0 grant"
+    },
+    {
+      "from": "EB05/002#0",
+      "set": {
+        "keyword": 0,
+        "active_kind": 0,
+        "active_value": 0,
+        "steps[0].costs[0].cost": "0x20001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 169,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 3,
+        "steps[0].conditions[0].count_compare": 2,
+        "steps[0].conditions[0].zone": "0x40001",
+        "steps[0].effects[0].amount": 1
+      },
+      "_note": "EB05/002#0 with CB2 of Battle Sister, hand three or less, draw 1",
+      "_close": "exe-checked 2026-11-07 (notes/vgsim_exe_verify_20261107.md): a cost filter limits a Counter Blast too (cost_req_candidates 0x1402dcd80)",
+      "text": "{ACT}{{VC}}:[{CB:2}-card with \"Battle Sister\" in its card name] If the number of cards in your hand is three or less, draw a card.",
+      "text_jp": "{ACT}【{VC}】：[{CB:2}-カード名に「バトルシスター」を含むカード]あなたの手札が３枚以下なら、１枚引く。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    },
+    {
+      "from": "BT07/040#0",
+      "entries": {
+        "steps[0].effects[0]": "BT09/012#1:steps[0].effects[0]"
+      },
+      "set": {
+        "kind": 0,
+        "steps[0].costs_count": 0,
+        "steps[0].selects_count": 0,
+        "steps[0].effects[0].amount": 1
+      },
+      "_note": "hidden row #3 granted to the vanguard: hit, draw",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "EB07/002"
+}

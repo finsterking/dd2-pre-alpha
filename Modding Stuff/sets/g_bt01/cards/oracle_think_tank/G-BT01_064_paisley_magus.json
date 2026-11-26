@@ -1,0 +1,70 @@
+{
+  "code": "G-BT01/064",
+  "id": 31164,
+  "base": "BT02/068",
+  "ability_table": "BT09",
+  "name": "Paisley Magus",
+  "name_jp": "ペイズリー・メイガス",
+  "reading_jp": "ペイズリー・メイガス",
+  "flavor": "",
+  "illustrator": "垣野内成美",
+  "art": "../../art/printed/G-BT01_064_en.png",
+  "art_jp": "../../art/printed/G-BT01_064_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 1
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:4575#0",
+      "_note": "Super mod row G-BT01/064#0 (their card 4575), imported as is; remapped steps[0].conditions[0].filter_value = 261, steps[1].conditions[0].filter_value = 261",
+      "set": {
+        "steps[0].conditions[0].filter_value": 261,
+        "steps[1].conditions[0].filter_value": 261
+      },
+      "text": "{AUTO}:When this unit is placed on {RC}, if you have a vanguard with \"Magus\" in its card name, look at the top card of your deck, and put that card on the top or the bottom of your deck.",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時、あなたのカード名に「メイガス」を含むヴァンガードがいるなら、あなたの山札の上から１枚見て、山札の上か下に置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Critical",
+    "rar": "C",
+    "img": "GBT01_064EN",
+    "base_score": 243
+  },
+  "choices": [
+    {
+      "ability": 0,
+      "step": 1,
+      "options": [
+        {
+          "en": "Put it on the top of the deck.",
+          "jp": "山札の上に置く"
+        },
+        {
+          "en": "Put it on the bottom of the deck.",
+          "jp": "山札の下に置く"
+        }
+      ]
+    }
+  ]
+}

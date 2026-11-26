@@ -1,0 +1,72 @@
+{
+  "code": "BT12/097",
+  "id": 14297,
+  "base": "BT09/102",
+  "ability_table": "BT09",
+  "name": "Silver Thorn Assistant, Ionela",
+  "name_jp": "銀の茨のお手伝い イオネラ",
+  "reading_jp": "銀の茨のお手伝い イオネラ",
+  "flavor": "",
+  "illustrator": "かわすみ",
+  "art": "../../art/printed/BT12_097_en.png",
+  "art_jp": "../../art/printed/BT12_097_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 65,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Tackle"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT05/031#0",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "circle_count": 1,
+        "circle": 10,
+        "triggers[0].event": 30,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 252,
+        "steps[0].effects[0].target_number": 2,
+        "steps[1].selects[0].filter": 2,
+        "steps[1].selects[0].filter_value": 252,
+        "steps[1].effects[0].action": 22
+      },
+      "text": "{AUTO}{{RC}}:When an attack hits a vanguard during the battle that this unit boosted ({i:38}) a vanguard with \"Silver Thorn\" in its card name, look at up to two cards from the top of your deck, search for up to one card with \"Silver Thorn\" in its card name from among them, put it into your soul, and put the rest on the bottom of your deck in any order.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがカード名に「銀の茨」を含むヴァンガードを{i:38}（ブースト）したバトル中、アタックがヴァンガードにヒットした時、あなたの山札の上から２枚まで見て、カード名に「銀の茨」を含むカードを１枚まで探し、ソウルに置き、残りのカードを山札の下に好きな順番で置く。",
+      "_note": "as BT12/092 (BT05/031#0 look at 2, up to one \"Silver Thorn\" into the soul (action 22), the rest to the bottom) on event 30 (an attack hits a vanguard during the battle this unit boosted) with trigger filter name part 252 on the boosted unit; header circle 10 = back-centre RC (real D-BT06/009#0): a unit boosts the unit in front of it, so the boosted unit is the vanguard exactly when this unit is on the back-centre RC"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT12_097EN",
+    "base_score": 209
+  }
+}

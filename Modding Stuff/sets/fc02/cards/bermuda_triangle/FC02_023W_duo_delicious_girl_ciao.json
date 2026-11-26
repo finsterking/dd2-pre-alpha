@@ -1,0 +1,99 @@
+{
+  "code": "FC02/023W",
+  "id": 32050,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Duo Delicious Girl, Ciao",
+  "name_jp": "Duo デリシャスガール チャオ",
+  "reading_jp": "Duo デリシャスガール チャオ",
+  "flavor": "",
+  "illustrator": "碧風羽",
+  "art": "../../art/printed/FC02_023W_en.png",
+  "art_jp": "../../art/printed/FC02_023W_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/002#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "D-LBT01/016#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "D-LBT01/016#0:steps[0].effects[0]",
+        "steps[0].selects[1]": "BT07/017#1:steps[1].selects[0]"
+      },
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": "0x10000",
+        "steps": 1,
+        "circle_count": 1,
+        "circle": 1,
+        "triggers[0].join": 1,
+        "triggers[0].event": 58,
+        "triggers[1].join": 0,
+        "triggers[1].event": 0,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].selects_count": 2,
+        "steps[0].effects_count": 2,
+        "steps[0].selects[0].zone": "0x30001",
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 407,
+        "steps[0].selects[0].grade": 0,
+        "steps[0].selects[0].grade_compare": 0,
+        "steps[0].selects[0].place": 0,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].selects[1].zone": "0x3001f",
+        "steps[0].selects[1].filters": 0,
+        "steps[0].selects[1].filter": 0,
+        "steps[0].selects[1].filter_value": 0,
+        "steps[0].selects[1].grade": 0,
+        "steps[0].selects[1].grade_compare": 0,
+        "steps[0].selects[1].place": 0,
+        "steps[0].selects[1].number": "0x10001",
+        "steps[0].selects[1].chooser": 0,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 28,
+        "steps[0].effects[1].target": "0x1c0000",
+        "steps[0].effects[1].action": 28
+      },
+      "_note": "event 58 (beginning of your main phase) on VC, LB4, [CB1] (may pay); ONE step like D-LBT01/045 (gfix-engine-5 2026-11-22: chosen lists purge moved cards before every select, the old 2-step row found nothing in game): select 0 = one of your rear-guards with Duo (part 407), select 1 = one of your rear-guards with its name (zone low 0x1F, picked before anything moves); list 0 and list 1 back to your hand (28)",
+      "_close": "INEXACT: select 1 may offer the unit select 0 chose (no 'other than the chosen' low); zone low 0x1f reads the name from the LIVE card of the last chosen record (exe-checked 2026-11-09)",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:1}] At the beginning of your main phase, you may pay the cost. If you do, choose one of your rear-guards with \"Duo\" in its card name, return it to your hand, choose one of your rear-guards with the same card name as that unit, and return it to hand.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:1}]あなたのメインフェイズ開始時、コストを払ってよい。払ったら、あなたのカード名に「Duo」を含むリアガードを１枚選び、手札に戻し、そのユニットと同名のあなたのリアガードを１枚選び、手札に戻す。",
+      "_hand": true
+    },
+    {
+      "from": "D-LBT01/053#0",
+      "set": {
+        "circle": 1,
+        "triggers[0].event": 124,
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "D-LBT01/053#0 on VC, event 124 (your other rear-guard returned to your hand by any effect, as EB10/020B): +3000 EOT, one trigger per returned unit. Was 162 until 2026-11-25 (tester report 'works once per turn'): the game fires 162 only when the returning effect's source is on VC (0x1400f43cb). Same fix as the author's DZ-BT12.3.1.",
+      "text": "{AUTO}{{VC}}:When your unit is returned to your hand from {RC}, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】：あなたのユニットが{RC}から手札に戻された時、そのターン中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "FC02/023"
+}

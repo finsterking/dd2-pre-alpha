@@ -1,0 +1,30 @@
+; sub_140166e00  0x140166e00-0x140166e66  (102 bytes, bounds guessed: no .pdata entry)
+  140166e00  cmp byte ptr [rcx + 0x281], 0
+  140166e07  jne loc_140166e63
+  140166e09  cmp byte ptr [rcx + 0x282], 0
+  140166e10  jne loc_140166e63
+  140166e12  cmp byte ptr [rcx + 0x283], 0
+  140166e19  jne loc_140166e63
+  140166e1b  cmp byte ptr [rcx + 0x2a0], 0
+  140166e22  jne loc_140166e63
+  140166e24  cmp byte ptr [rcx + 0x2a1], 0
+  140166e2b  jne loc_140166e63
+  140166e2d  cmp byte ptr [rcx + 0x2a2], 0
+  140166e34  jne loc_140166e63
+  140166e36  cmp byte ptr [rcx + 0x285], 0
+  140166e3d  jne loc_140166e63
+  140166e3f  mov eax, dword ptr [rcx + 0x338]
+  140166e45  cmp eax, dword ptr [rcx + 8]
+  140166e48  jg loc_140166e63
+  140166e4a  cmp byte ptr [rcx + 0x295], 0
+  140166e51  jne loc_140166e63
+  140166e53  cmp byte ptr [rcx + 0x296], 0
+  140166e5a  je loc_140166e60
+  140166e5c  test eax, eax
+  140166e5e  jg loc_140166e63
+loc_140166e60:
+  140166e60  xor al, al
+  140166e62  ret
+loc_140166e63:
+  140166e63  mov al, 1
+  140166e65  ret

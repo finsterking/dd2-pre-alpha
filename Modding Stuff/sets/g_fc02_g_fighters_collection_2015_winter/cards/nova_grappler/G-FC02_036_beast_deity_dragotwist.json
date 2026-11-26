@@ -1,0 +1,60 @@
+{
+  "code": "G-FC02/036",
+  "id": 22186,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Beast Deity, Dragotwist",
+  "name_jp": "獣神 ドラゴツイスト",
+  "reading_jp": "獣神 ドラゴツイスト",
+  "flavor": "",
+  "illustrator": "めろん22",
+  "art": "../../art/printed/G-FC02_036_en.png",
+  "art_jp": "../../art/printed/G-FC02_036_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:25960#0",
+      "set": {
+        "steps[0].effects_count": 0,
+        "steps[0].selects_count": 1,
+        "steps[0].selects[0].zone": "0x210000",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[1].selects[0].filter": 903,
+        "steps[1].selects[0].filter_value": 0
+      },
+      "_note": "Super row 25960#0: their 443 (note this unit's power) -> select 0 = this unit; filter 27 -> 903",
+      "_close": "exact",
+      "text": "{AUTO}{{RC}}:[{CB:1}] When this unit {STAND} during your battle phase, if you have a vanguard with \"Beast Deity\" in its card name, you may pay the cost. If you do, choose up to one of your opponent's rear-guards with {i:11} less than or equal to this unit's {i:11} , and retire it.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}]あなたのバトルフェイズ中、このユニットが{STAND}した時、あなたの「獣神」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、このユニットのパワー以下のパワーの相手のリアガードを１枚まで選び、退却させる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "gfc02_036",
+    "base_score": 209
+  }
+}

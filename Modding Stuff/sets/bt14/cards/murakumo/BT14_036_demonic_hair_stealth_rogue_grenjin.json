@@ -1,0 +1,84 @@
+{
+  "code": "BT14/036",
+  "id": 17336,
+  "base": "BT09/021",
+  "ability_table": "BT09",
+  "name": "Demonic Hair Stealth Rogue, Grenjin",
+  "name_jp": "魔髪の忍鬼 グレンジシ",
+  "reading_jp": "魔髪の忍鬼 グレンジシ",
+  "flavor": "",
+  "illustrator": "前河悠一",
+  "art": "../../art/printed/BT14_036_en.png",
+  "art_jp": "../../art/printed/BT14_036_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 42,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/038#0",
+      "steps": {
+        "1": "BT09/022#0:1",
+        "2": "BT09/022#0:2"
+      },
+      "entries": {
+        "steps[0].conditions[1]": "BT06/005#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[1].selects[0]": "BT09/047#0:steps[0].selects[0]"
+      },
+      "clear": [
+        "steps[0].selects[0]",
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "flags": "0x10000",
+        "steps": 3,
+        "steps[0].conditions[0].filter_value": 11,
+        "steps[0].conditions[1].count": 11,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[1].selects[0].filter_value": 17336,
+        "steps[2].effects[0].amount": 1
+      },
+      "_note": "BT06/038#0 (VC/RC hits a vanguard, clan vanguard) + BT06/005#0's 'boosted by a <<clan>>' (kind 300), [CB1]: this card's name from the deck to RC, shuffle (BT09/022#0), hidden row #1 puts it on the deck bottom at the end of the turn (BT09/022#1)",
+      "text": "{AUTO}{{VC}/{RC}}:[{CB:1}] When this unit's attack hits a vanguard, if this unit is boosted ({i:38}) by a <<Murakumo>>, and you have a <<Murakumo>> vanguard, you may pay the cost. If you do, search your deck for up to one card named \"Demonic Hair Stealth Rogue, Grenjin\", call it to {RC}, shuffle your deck, and at the end of that turn, put the unit called by this effect on the bottom of your deck.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[{CB:1}]このユニットのアタックがヴァンガードにヒットした時、このユニットが《むらくも》に{i:38}（ブースト）されていて、あなたの《むらくも》のヴァンガードがいるなら、コストを払ってよい。払ったら、あなたの山札から「魔髪の忍鬼 グレンジシ」を１枚まで探し、{RC}にコールし、その山札をシャッフルし、そのターンの終了時、この効果でコールされたユニットを山札の下に置く。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/022#1",
+      "set": {
+        "steps[0].effects[0].target": "0x6b0000"
+      },
+      "_note": "hidden row #1: the called unit to the deck bottom at the end of the turn. Target 0x6b0000 (every unit this ability called this turn), not BT09/022#1's 0x870000: 0x87 also keeps only cards in the schedule record's list (resolver case 0x1400b45af, list 0x1400abb30 +0x70/+0x78), and after this battle-phase call the unit stayed on RC (user 2026-11-04)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT14_036EN",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "code": "FC02/009",
+  "id": 32009,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Goddess of Four Seasons, Persephone",
+  "name_jp": "四季の女神 ペルセフォネ",
+  "reading_jp": "四季の女神 ペルセフォネ",
+  "flavor": "",
+  "illustrator": "Azusa",
+  "art": "../../art/printed/FC02_009_en.png",
+  "art_jp": "../../art/printed/FC02_009_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 52,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/057#0",
+      "steps": {
+        "0": "D-BT01/046#0:0",
+        "1": "D-BT01/046#0:1"
+      },
+      "entries": {
+        "steps[0].costs[0]": "PR/0005#0:steps[0].costs[0]",
+        "steps[1].effects[1]": "BT09/012#1:steps[0].effects[0]",
+        "steps[1].effects[2]": "BT03/055#0:steps[0].effects[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "steps": 2,
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].costs[0].cost": "0x60002",
+        "steps[1].effects[1].amount": 1,
+        "steps[1].effects[2].amount": 1
+      },
+      "_note": "BT02/057#0's ACT frame (LB4, [SB6]) with D-BT01/046#0's steps: look at the top three, put them back in any order (mode 5 + action 39), draw, SC1",
+      "text": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{SB:6}] Look at three cards from the top of your deck, put them on the top of your deck in any order, draw a card, and {SC:1}.",
+      "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{SB:6}]あなたの山札の上から３枚見て、山札の上に好きな順番で置き、１枚引き、{SC:1}する。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/033#1",
+      "steps": {
+        "1": "BT04/002#0:0"
+      },
+      "entries": {
+        "steps[1].effects[0]": "BT07/066#1:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[1].conditions[0]",
+        "steps[1].costs[0]"
+      ],
+      "set": {
+        "kind": 2,
+        "steps": 2,
+        "circle_count": 0,
+        "circle": 0,
+        "triggers[0].event": 1,
+        "triggers[0].scope": 0,
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].effects[0].action": 174,
+        "steps[1].selects[0].zone": "0x5001f",
+        "steps[1].selects[0].filters": 0,
+        "steps[1].selects[0].filter": 0,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[1].selects[0].grade": 0,
+        "steps[1].selects[0].grade_compare": 0,
+        "steps[1].selects[0].place": 0,
+        "steps[1].selects[0].number": "0x30001",
+        "steps[1].selects[0].chooser": 256,
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].action": 22,
+        "steps[1].effects[0].target_filters": 0,
+        "steps[1].effects[0].target_filter": 0,
+        "steps[1].effects[0].target_filter_value": 0
+      },
+      "_note": "placed on VC (event 1): step 0 chooses one of your rear-guards (action 174 = remember it), step 1 up to three deck cards with its name (zone low 0x1F reads select 0 of the step before: a step's selects are all queried before any is chosen, vgsim chosen_name / exe) into your soul (action 22), shuffle",
+      "text": "{AUTO}:When this unit is placed on {VC}, choose one of your rear-guards, search your deck for up to three cards with the same card name as that unit, put them into your soul, and shuffle your deck.",
+      "text_jp": "{AUTO}：このユニットが{VC}に登場した時、あなたのリアガードを１枚選び、あなたの山札からそのユニットと同名のカードを３枚まで探し、ソウルに置き、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "-",
+    "img": "FC02_009EN",
+    "base_score": 139
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "code": "G-BT10/050",
+  "id": 25150,
+  "base": "BT04/010",
+  "ability_table": "BT09",
+  "name": "Dragwizard, Midir",
+  "name_jp": "竜刻魔道士 ミディール",
+  "reading_jp": "竜刻魔道士 ミディール",
+  "flavor": "",
+  "illustrator": "椿春雨",
+  "art": "../../art/printed/G-BT10_050_en.png",
+  "art_jp": "../../art/printed/G-BT10_050_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15712#0",
+      "_note": "Super mod row G-BT10/050#0 (their card 15712), imported as is; remapped steps[0].effects[0].cond_filter = 8, steps[0].effects[0].cond_filter_value = 22, steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002, steps[0].effects[0].action = 918, steps[0].effects[0].cond_kind = 0",
+      "set": {
+        "steps[0].effects[0].cond_filter": 8,
+        "steps[0].effects[0].cond_filter_value": 22,
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002",
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "{ACT}{{RC}}{1/TURN}{GB:1} Ritual 3 (Active if there are three or more grade 1 cards in your drop zone):[{CB:1}] Until end of turn, this unit gets {POWER}1000 for each of your units with the ritual ability.",
+      "text_jp": "{ACT}【{RC}】{1/TURN}{GB:1}儀式３（あなたのドロップゾーンにグレード１が３枚以上で有効）：[{CB:1}]あなたの儀式能力を持つユニット１枚につき、そのターン中、このユニットの{POWER}1000。",
+      "_hand": true
+    },
+    {
+      "from": "super:15712#1",
+      "_note": "Super mod row G-BT10/050#1 (their card 15712), imported as is",
+      "text": "{AUTO}{{RC}}:[{SB:1} & Retire this unit] At the beginning of your main phase, you may pay the cost. If you do, {CC:1}.",
+      "text_jp": "{AUTO}【{RC}】：[{SB:1}，このユニットを退却させる]あなたのメインフェイズ開始時、コストを払ってよい。払ったら、{CC:1}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT10_050EN",
+    "base_score": 203
+  }
+}

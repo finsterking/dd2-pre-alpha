@@ -1,0 +1,110 @@
+{
+  "code": "BT15/081",
+  "id": 17681,
+  "base": "BT09/102",
+  "ability_table": "BT09",
+  "name": "Silver Thorn Beast Tamer, Emile",
+  "name_jp": "銀の茨の獣使い エミール",
+  "reading_jp": "銀の茨の獣使い エミール",
+  "flavor": "I am a beast tamer! Amazing, right?",
+  "illustrator": "田所哲平",
+  "art": "../../art/printed/BT15_081_en.png",
+  "art_jp": "../../art/printed/BT15_081_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT02/048#0",
+      "entries": {
+        "steps[0].effects[0]": "EB03/014#1:steps[0].effects[0]",
+        "steps[1].selects[0]": "EB03/014#1:steps[1].selects[0]",
+        "steps[1].selects[1]": "EB03/014#1:steps[1].selects[0]",
+        "steps[1].selects[2]": "EB03/014#1:steps[1].selects[0]",
+        "steps[1].effects[0]": "BT07/066#1:steps[0].effects[0]",
+        "steps[1].effects[1]": "BT07/066#1:steps[0].effects[0]",
+        "steps[1].effects[2]": "BT07/066#1:steps[0].effects[0]",
+        "steps[2].effects[0]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[1].conditions[0]"
+      ],
+      "set": {
+        "steps": 3,
+        "steps[0].effects[0].target_number": 5,
+        "steps[1].selects[0].filters": 2,
+        "steps[1].selects[0].filter": "0x10002",
+        "steps[1].selects[0].filter_value": 252,
+        "steps[1].selects[0].filter2": 22,
+        "steps[1].selects[0].filter2_value": 3,
+        "steps[1].selects[0].place": 0,
+        "steps[1].selects[0].number": "0x10001",
+        "steps[1].selects[0].chooser": 256,
+        "steps[1].effects[0].target": 1769472,
+        "steps[1].effects[0].target_filters": 0,
+        "steps[1].effects[0].target_filter": 0,
+        "steps[1].effects[0].target_filter_value": 0,
+        "steps[1].selects[1].filters": 2,
+        "steps[1].selects[1].filter": "0x10002",
+        "steps[1].selects[1].filter_value": 252,
+        "steps[1].selects[1].filter2": 22,
+        "steps[1].selects[1].filter2_value": 2,
+        "steps[1].selects[1].place": 0,
+        "steps[1].selects[1].number": "0x10001",
+        "steps[1].selects[1].chooser": 256,
+        "steps[1].effects[1].target": 1835008,
+        "steps[1].effects[1].target_filters": 0,
+        "steps[1].effects[1].target_filter": 0,
+        "steps[1].effects[1].target_filter_value": 0,
+        "steps[1].selects[2].filters": 2,
+        "steps[1].selects[2].filter": "0x10002",
+        "steps[1].selects[2].filter_value": 252,
+        "steps[1].selects[2].filter2": 22,
+        "steps[1].selects[2].filter2_value": 1,
+        "steps[1].selects[2].place": 0,
+        "steps[1].selects[2].number": "0x10001",
+        "steps[1].selects[2].chooser": 256,
+        "steps[1].effects[2].target": 1900544,
+        "steps[1].effects[2].target_filters": 0,
+        "steps[1].effects[2].target_filter": 0,
+        "steps[1].effects[2].target_filter_value": 0
+      },
+      "_note": "BT02/048#0 (ACT RC [soul]): look at five (action 9); step 1: three selects on the looked cards (Silver Thorn AND grade = 3 / 2 / 1, up to one each) into the soul (action 22 on 0x1b/0x1c/0x1d0000); step 2 shuffle",
+      "text": "{ACT}{{RC}}:[Put this unit into your soul] Look at five cards from the top of your deck, search for up to one grade 3, grade 2, and grade 1 card with \"Silver Thorn\" in its card name from among them, put them into your soul, and shuffle your deck.",
+      "text_jp": "{ACT}【{RC}】：[このユニットをソウルに置く]あなたの山札の上から５枚見て、グレード３とグレード２とグレード１の、カード名に「銀の茨」を含むカードをそれぞれ１枚まで選び、ソウルに置き、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT15_081EN",
+    "base_score": 209
+  }
+}

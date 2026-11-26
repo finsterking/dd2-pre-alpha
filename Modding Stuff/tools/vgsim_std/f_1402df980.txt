@@ -1,0 +1,41 @@
+; sub_1402df980  0x1402df980-0x1402dfa23  (163 bytes)
+  1402df980  mov qword ptr [rsp + 8], rbx
+  1402df985  push rdi
+  1402df986  sub rsp, 0x80
+  1402df98d  xor eax, eax
+  1402df98f  xorps xmm0, xmm0
+  1402df992  mov qword ptr [rsp + 0x70], rax
+  1402df997  mov edi, r8d
+  1402df99a  movzx eax, word ptr [rcx + 4]
+  1402df99e  xor r8d, r8d
+  1402df9a1  mov rcx, qword ptr [rip + 0x91da48]                  ; 0x140bfd3f0 g_game
+  1402df9a8  mov ebx, r9d
+  1402df9ab  movups xmmword ptr [rsp + 0x20], xmm0
+  1402df9b0  mov word ptr [rsp + 0x20], ax
+  1402df9b5  test rcx, rcx
+  1402df9b8  mov eax, 0x27
+  1402df9bd  mov word ptr [rsp + 0x22], ax
+  1402df9c2  mov rax, qword ptr [rdx + 8]
+  1402df9c6  mov edx, r8d
+  1402df9c9  movups xmmword ptr [rsp + 0x30], xmm0
+  1402df9ce  mov qword ptr [rsp + 0x38], rax
+  1402df9d3  lea rax, [rcx + 0x6b0]
+  1402df9da  cmovne rdx, rax
+  1402df9de  movups xmmword ptr [rsp + 0x40], xmm0
+  1402df9e3  movups xmmword ptr [rsp + 0x50], xmm0
+  1402df9e8  movups xmmword ptr [rsp + 0x60], xmm0
+  1402df9ed  test rdx, rdx
+  1402df9f0  je loc_1402df9f9
+  1402df9f2  lea r8, [rdx + 0xd80]
+loc_1402df9f9:
+  1402df9f9  lea rdx, [rsp + 0x20]
+  1402df9fe  mov rcx, r8
+  1402dfa01  call 0x14014cab0                                     ; sub_14014cab0
+  1402dfa06  mov r8d, ebx
+  1402dfa09  mov edx, edi
+  1402dfa0b  mov ecx, eax
+  1402dfa0d  call 0x1402c8220                                     ; ecompare
+  1402dfa12  mov rbx, qword ptr [rsp + 0x90]
+  1402dfa1a  add rsp, 0x80
+  1402dfa21  pop rdi
+  1402dfa22  ret

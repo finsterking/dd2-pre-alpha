@@ -1,0 +1,73 @@
+{
+  "code": "G-CHB01/071",
+  "id": 24171,
+  "base": "BT05/026",
+  "ability_table": "BT09",
+  "name": "Baby-blue-eyes Musketeer, May Len",
+  "name_jp": "瑠璃唐草の銃士 マイ・レン",
+  "reading_jp": "瑠璃唐草の銃士 マイ・レン",
+  "flavor": "",
+  "illustrator": "祀花よう子",
+  "art": "../../art/printed/G-CHB01_071_en.png",
+  "art_jp": "../../art/printed/G-CHB01_071_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14960#0",
+      "_note": "Super mod row G-CHB01/071#0 (their card 14960), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:14960#1",
+      "set": {
+        "steps": 2,
+        "steps[1].effects_count": 3,
+        "steps[1].effects[1].target": "0x1f0000",
+        "steps[1].effects[1].action": 1,
+        "steps[1].effects[1].amount": 3000,
+        "steps[1].effects[1].duration": 1,
+        "steps[1].effects[1].cond_zone": "0x1001f",
+        "steps[1].effects[1].cond_kind": "0x10007",
+        "steps[1].effects[1].cond_count": 2,
+        "steps[1].effects[2].target": 1,
+        "steps[1].effects[2].action": 12,
+        "steps[1].effects[2].amount": 0,
+        "steps[1].effects[2].duration": 0
+      },
+      "_note": "Super row 14960#1: [CB1 Musketeer & this into soul] look at four, up to one Musketeer to RC, +3000 on it if 2+ of your units share its name (entry cond 7 on 0x1001f), shuffle",
+      "_close": "exact",
+      "text": "{ACT}{{RC}}:[{CB:1}]‐card with \"Musketeer\" in its card name & Put this unit into your soul] Look at four cards from the top of your deck, search for up to one card with \"Musketeer\" in its card name from among them, call it to {RC}, and shuffle your deck. If you have another unit with the same card name as the unit called with this effect, the called unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】：[{CB:1}-「銃士」を含むカード，このユニットをソウルに置く]あなたの山札の上から４枚見て、「銃士」を含むカードを１枚まで探し、{RC}にコールし、山札をシャッフルする。この効果でコールされたユニットと同名の他のあなたのユニットがいるなら、そのターン中、そのコールされたユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCHB01_071EN",
+    "base_score": 203
+  }
+}

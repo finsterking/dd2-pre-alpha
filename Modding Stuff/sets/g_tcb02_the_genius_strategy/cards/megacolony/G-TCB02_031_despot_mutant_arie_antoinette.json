@@ -1,0 +1,85 @@
+{
+  "code": "G-TCB02/031",
+  "id": 23331,
+  "base": "EB03/004",
+  "ability_table": "BT09",
+  "name": "Despot Mutant, Arie Antoinette",
+  "name_jp": "専横怪人 アリーアントワネット",
+  "reading_jp": "専横怪人 アリーアントワネット",
+  "flavor": "",
+  "illustrator": "碧風羽",
+  "art": "../../art/printed/G-TCB02_031_en.png",
+  "art_jp": "../../art/printed/G-TCB02_031_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 23,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 3,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31408#0",
+      "_note": "Super mod row G-TCB02/031#0 (their card 31408), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[1].kind = 6, steps[0].conditions[1].zone = 0x100E4, steps[0].conditions[1].count = 0, steps[0].conditions[1].count_compare = 0, steps[0].effects[0].action = 918, steps[0].effects[0].cond_kind = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 6,
+        "steps[0].conditions[1].zone": "0x100E4",
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "{AUTO}{{RC}}{GB:1} Dark Device (Active when your opponent has no {STAND} units in the same column as this unit):[{CB:1}] When this unit attacks a vanguard, you may pay the cost. If you do, this unit gets {POWER}3000 for each of your opponent's rear-guards in the same column as this unit until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}暗躍（同じ縦列に相手の{STAND}しているユニットがいないなら有効）：[{CB:1}]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、そのバトル中、このユニットと同じ縦列にいる相手のリアガード１枚につき、このユニットの{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "super:31408#1",
+      "_note": "Super mod row G-TCB02/031#1 (their card 31408), imported as is; remapped steps[1].selects[0].filter = 8, steps[1].selects[0].filter_value = 67",
+      "set": {
+        "steps[1].selects[0].filter": 8,
+        "steps[1].selects[0].filter_value": 67
+      },
+      "text": "{AUTO}:[{CB:1} & {SB:1}] When this unit is placed on {VC}, you may pay the cost. If you do, look at five cards from the top of your deck, search for up to one card with the dark device ability from among them, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}：[{CB:1}，{SB:1}]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、山札の上から５枚見て、暗躍能力を持つカードを１枚まで探し、相手に見せ、手札に加え、山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 67
+      },
+      "_close": "exact",
+      "_note": "Dark Device marker row: keyword 67 (the Dark Device row itself carries GB)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Insect"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "gtcb02_031",
+    "base_score": 203
+  }
+}

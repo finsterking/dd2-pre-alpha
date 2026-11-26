@@ -1,0 +1,60 @@
+{
+  "code": "G-CB02/020",
+  "id": 21120,
+  "base": "BT09/027",
+  "ability_table": "BT09",
+  "name": "Battle Siren, Melania",
+  "name_jp": "戦場の歌姫 メラニア",
+  "reading_jp": "戦場の歌姫 メラニア",
+  "flavor": "",
+  "illustrator": "さくらねこ",
+  "art": "../../art/printed/G-CB02_020_en.png",
+  "art_jp": "../../art/printed/G-CB02_020_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:7272#0",
+      "_note": "Super mod row G-CB02/020#0 (their card 7272), imported as is; remapped steps[0].conditions[0].filter_value = 424",
+      "set": {
+        "steps[0].conditions[0].filter_value": 424
+      },
+      "text": "{AUTO}{{RC}}{GB:1} Wave-3rd time or more (This ability is active during the specified battles of each turn):[{CB:1}] When this unit attacks a vanguard, if you have a grade 3 or greater vanguard with \"Thavas\" in its card name, you may pay the cost. If you do, draw a card, and this unit gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}連波-３回目以降（各ターンの指定されたバトルで有効）：[{CB:1}]このユニットがヴァンガードにアタックした時、あなたのカード名に「サヴァス」を含むグレード３以上のヴァンガードがいるなら、コストを払ってよい。払ったら、１枚引き、そのバトル中、このユニットの{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "super:7272#1",
+      "_note": "Super mod row G-CB02/020#1 (their card 7272), imported as is",
+      "text": "{CONT}{{VC}/{RC}}/{GC}:Resist (This unit cannot be chosen by the effects of your opponent's cards)",
+      "text_jp": "{CONT}【 {VC}/{RC}/{GC}】：抵抗（相手のカードの効果で選ばれない）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCB02_020EN",
+    "base_score": 209
+  }
+}

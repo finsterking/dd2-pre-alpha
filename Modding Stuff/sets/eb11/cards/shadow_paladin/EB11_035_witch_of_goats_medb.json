@@ -1,0 +1,70 @@
+{
+  "code": "EB11/035",
+  "id": 9535,
+  "base": "BT04/050",
+  "ability_table": "BT09",
+  "name": "Witch of Goats, Medb",
+  "name_jp": "山羊の魔女 メイヴ",
+  "reading_jp": "山羊の魔女 メイヴ",
+  "flavor": "",
+  "illustrator": "田口美穂",
+  "art": "../../art/printed/EB11_035_en.png",
+  "art_jp": "../../art/printed/EB11_035_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT01/059#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].effects[1]": "BT03/055#0:steps[0].effects[0]"
+      },
+      "set": {
+        "steps[0].conditions[0].filter_value": 410,
+        "steps[0].conditions[1].kind": 7,
+        "steps[0].conditions[1].zone": "0x3000e",
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].count": 2,
+        "steps[0].conditions[1].count_compare": 1,
+        "steps[0].conditions[1].grade": 0,
+        "steps[0].conditions[1].grade_compare": 2,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].amount": 1,
+        "steps[0].selects[0].chooser": 256
+      },
+      "_note": "BT01/059#0 (placed on RC, clan vanguard: a face down damage card face up, action 128) with a Witch vanguard and two or more opponent's grade 0 rear-guards, plus SC1",
+      "text": "{AUTO}:When this unit is placed on {RC}, if you have a vanguard with \"Witch\" in its card name, and the number of grade 0 rear-guards your opponent has is two or more, {SC:1}, choose a card from your damage zone, and turn it face up.",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時、あなたのカード名に「魔女」を含むヴァンガードがいて、相手のグレード０のリアガードが２枚以上なら、{SC:1}し、あなたのダメージゾーンから１枚選び、表にする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "EB11_035EN",
+    "base_score": 223
+  }
+}

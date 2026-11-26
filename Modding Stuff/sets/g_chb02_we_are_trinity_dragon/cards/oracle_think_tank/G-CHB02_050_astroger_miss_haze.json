@@ -1,0 +1,59 @@
+{
+  "code": "G-CHB02/050",
+  "id": 24300,
+  "base": "BT09/066",
+  "ability_table": "BT09",
+  "name": "Astroger, Miss Haze",
+  "name_jp": "アストロージャー ミス・ヘイズ",
+  "reading_jp": "アストロージャー ミス・ヘイズ",
+  "flavor": "",
+  "illustrator": "モレシャン",
+  "art": "../../art/printed/G-CHB02_050_en.png",
+  "art_jp": "../../art/printed/G-CHB02_050_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 20,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15513#0",
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002",
+        "steps[0].conditions[1].kind": 332,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0
+      },
+      "_note": "Super row 15513#0: GB1, retired from GC (event 47), no damage this turn (332): [SB1] draw",
+      "_close": "exact",
+      "text": "{AUTO}{GB:1}:{SB:1} When this unit is retired from {GC}, if a card was not put into your damage zone during this turn, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}{GB:1}：[{SB:1}]このユニットが{GC}から退却した時、このターンにあなたのダメージゾーンにカードが置かれていないなら、コストを払ってよい。払ったら、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Ghost"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCHB02_050EN",
+    "base_score": 209
+  }
+}

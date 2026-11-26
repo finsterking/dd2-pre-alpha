@@ -1,0 +1,79 @@
+{
+  "code": "G-CHB02/026",
+  "id": 24276,
+  "base": "BT09/066",
+  "ability_table": "BT09",
+  "name": "Precious Ophidian",
+  "name_jp": "プレシャス・オフィディアン",
+  "reading_jp": "プレシャス・オフィディアン",
+  "flavor": "",
+  "illustrator": "TODEE",
+  "art": "../../art/printed/G-CHB02_026_en.png",
+  "art_jp": "../../art/printed/G-CHB02_026_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15397#0",
+      "_note": "Super mod row G-CHB02/026#0 (their card 15397), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{{RC}}{GB:1} Oracle (Active when you have five or more cards in your hand):[Retire this unit] At the beginning of your ride phase, you may pay the cost. If you do, until end of turn, you may {i:30} without paying the cost the next time you {i:30}.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}神託（あなたの手札が５枚以上で有効）：[このユニットを退却させる]あなたのライドフェイズ開始時、コストを払ってよい。払ったら、そのターン中、あなたは次の{i:30}のコストを払わずに{i:30}できる。",
+      "_hand": true
+    },
+    {
+      "from": "super:15397#1",
+      "_note": "Super mod row G-CHB02/026#1 (their card 15397), imported as is; remapped steps[0].conditions[0].filter = 8, steps[0].conditions[0].filter_value = 61",
+      "set": {
+        "steps[0].conditions[0].filter": 8,
+        "steps[0].conditions[0].filter_value": 61
+      },
+      "text": "{AUTO}:[{SB:1}] When this unit is placed on {RC}, if you have a vanguard with the oracle ability, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}：[{SB:1}]このユニットが{RC}に登場した時、あなたの神託能力を持つヴァンガードがいるなら、コストを払ってよい。払ったら、１枚引く。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 61
+      },
+      "_close": "exact",
+      "_note": "Oracle marker row: keyword 61 (filter 8 = 61 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCHB02_026EN",
+    "base_score": 209
+  }
+}

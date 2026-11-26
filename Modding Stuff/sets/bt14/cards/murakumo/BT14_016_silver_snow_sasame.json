@@ -1,0 +1,79 @@
+{
+  "code": "BT14/016",
+  "id": 17316,
+  "base": "BT05/013",
+  "ability_table": "BT09",
+  "name": "Silver Snow, Sasame",
+  "name_jp": "銀襴吹雪 ササメ",
+  "reading_jp": "銀襴吹雪 ササメ",
+  "flavor": "",
+  "illustrator": "Azusa",
+  "art": "../../art/printed/BT14_016_en.png",
+  "art_jp": "../../art/printed/BT14_016_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 20,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT01/011#0",
+      "text": "{CONT}:Sentinel (You may only have up to four cards with \"{CONT}:Sentinel\" in a deck.)",
+      "text_jp": "{CONT}：守護者（守護者はデッキに４枚までしか入れることができない）",
+      "_todo": true,
+      "_preview": "same text as BT01/011#0"
+    },
+    {
+      "from": "BT02/025#0",
+      "steps": {
+        "1": "DZ-BT08/054#0:2"
+      },
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "DZ-BT02/079#0:steps[0].effects[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps": 2,
+        "triggers[0].event": 283,
+        "steps[0].conditions[0].filter_value": 11,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].effects[0].target_number": 5,
+        "steps[1].effects[0].target": "0x1e0000",
+        "steps[1].effects[0].target_compare": 0,
+        "steps[1].effects[0].target_filters": 1,
+        "steps[1].effects[0].target_filter": 16,
+        "steps[1].effects[0].target_filter_value": 11,
+        "steps[1].effects[0].action": 136
+      },
+      "_note": "BT02/025#0 frame (placed, clan 11 vanguard, may pay) on event 283 with [CB1]: reveal the top five (DZ-BT02/079#0), then DZ-BT08/054#0's last step: revealed cards of the clan -> GC (action 136), the other revealed cards -> drop (action 27)",
+      "_close": "exe-checked 2026-11-07 (notes/vgsim_exe_verify_20261107.md): 0x1e (revealed cards) is a history list that goes through the target query's filters (0x1400bf0f0 -> 0x14011b360); action 136 builds FightActCallGuardian",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {GC} from hand, if you have a <<Murakumo>> vanguard, you may pay the cost. If you do, reveal five cards from the top of your deck. Call all <<Murakumo>> to {GC} at {REST} from among them, and put the rest into your drop zone.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが手札から{GC}に登場した時、あなたの《むらくも》のヴァンガードがいるなら、コストを払ってよい。払ったら、あなたの山札の上から５枚公開する。その中から《むらくも》をすべて{GC}に{REST}でコールし、残りのカードをドロップゾーンに置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Ghost"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "BT14_016EN",
+    "base_score": 203
+  }
+}

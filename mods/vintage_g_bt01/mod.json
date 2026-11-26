@@ -1,0 +1,75 @@
+{
+  "schema": "dd2-set-mod/v1",
+  "id": "vintage_g_bt01",
+  "name": "Vintage G-BT01",
+  "version": "0.1.2",
+  "enabled": true,
+  "priority": 21,
+  "overlay_mode": "additive",
+  "target_exe_sha256": "e5a4d4bbecd8d403235b90e549beacaa0b1319f716b7398211070985bcf226e1",
+  "content_counts": {
+    "cards": 115,
+    "abilities": 162,
+    "packs": 0
+  },
+  "asset_root": "assets",
+  "requires": [
+    "shared"
+  ],
+  "set_id": "G-BT01",
+  "card_id_range": [
+    31101,
+    31232
+  ],
+  "fragments": {
+    "cards": "data/cards.json",
+    "abilities": "data/abilities.json"
+  },
+  "precompiled_card_rows": {
+    "file": "compiled/card_rows.bin",
+    "row_size": 172,
+    "sha256": "70cbfe85dd5a49fae59be8d253508618d13f2bbd95555a562d0ca4d95c9bb695"
+  },
+  "precompiled_ability_rows": {
+    "file": "compiled/ability_rows.bin",
+    "row_size": 7144,
+    "sha256": "6a465c610faf9a94e4ccbe4b30adfcfb7419fdbef5d661538891d07a62b080c8"
+  },
+  "name_parts": {
+    "416": {
+      "en": "Altmile",
+      "jp": "アルトマイル"
+    },
+    "417": {
+      "en": "Susanoo",
+      "jp": "スサノオ"
+    },
+    "418": {
+      "en": "Dragonic Blademaster",
+      "jp": "ドラゴニック・ブレードマスター"
+    },
+    "419": {
+      "en": "Victor",
+      "jp": "ビクトール"
+    },
+    "404": {
+      "en": "Seeker",
+      "jp": "探索者"
+    },
+    "261": {
+      "en": "Magus",
+      "jp": "メイガス"
+    },
+    "414": {
+      "en": "Perdition",
+      "jp": "煉獄"
+    },
+    "415": {
+      "en": "Raizer",
+      "jp": "ライザー"
+    }
+  },
+  "notes": [
+    "0.1.2: G-BT01 (ids 31101-31215, specials 31220+), all rows regulation vintage; checklist in Modding Stuff/sets/g_bt01/_data/coverage.md. Built for vgsim only, not installed."
+  ]
+}

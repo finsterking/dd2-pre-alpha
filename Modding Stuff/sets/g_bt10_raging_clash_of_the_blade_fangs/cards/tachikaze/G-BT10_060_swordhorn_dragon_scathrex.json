@@ -1,0 +1,63 @@
+{
+  "code": "G-BT10/060",
+  "id": 25160,
+  "base": "BT08/016",
+  "ability_table": "BT09",
+  "name": "Swordhorn Dragon, Scathrex",
+  "name_jp": "剣角竜 スケイズレックス",
+  "reading_jp": "剣角竜 スケイズレックス",
+  "flavor": "",
+  "illustrator": "ToMo",
+  "art": "../../art/printed/G-BT10_060_en.png",
+  "art_jp": "../../art/printed/G-BT10_060_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 10,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 41,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15722#0",
+      "_note": "Super mod row G-BT10/060#0 (their card 15722), imported as is; remapped steps[0].costs[0].filter_value = 458",
+      "set": {
+        "steps[0].costs[0].filter_value": 458
+      },
+      "text": "{AUTO}{{VC}}:[Choose one of your rear-guards with \"Rex\" in its card name, and retire it] When this unit attacks a vanguard, you may pay the cost. If you do, draw a card, and this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：[あなたの「レックス」を含むリアガードを１枚選び、退却させる]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、１枚引き、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "super:15722#1",
+      "_note": "Super mod row G-BT10/060#1 (their card 15722), imported as is; remapped steps[0].selects[0].filter_value = 458",
+      "set": {
+        "steps[0].selects[0].filter_value": 458
+      },
+      "text": "{AUTO}:[Choose a card from your hand, and bind it face up] When this unit is placed on {VC} or {RC}, you may pay the cost. If you do, choose one of your other rear-guards with \"Rex\" in its card name, that unit and this unit get {POWER}2000 until end of turn.",
+      "text_jp": "{AUTO}：[あなたの手札から１枚選び、表でバインドする]このユニットが{VC}か{RC}に登場した時、コストを払ってよい。払ったら、他のあなたの「レックス」を含むリアガードを１枚選び、そのターン中、そのユニットとこのユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dinodragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT10_060EN",
+    "base_score": 188
+  }
+}

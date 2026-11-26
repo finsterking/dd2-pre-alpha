@@ -1,0 +1,60 @@
+{
+  "code": "BT13/071",
+  "id": 14901,
+  "base": "BT08/044",
+  "ability_table": "BT09",
+  "name": "Shock Monster, Vipple",
+  "name_jp": "電撃怪獣 ヴィップル",
+  "reading_jp": "電撃怪獣 ヴィップル",
+  "flavor": "",
+  "illustrator": "木下勇樹",
+  "art": "../../art/printed/BT13_071_en.png",
+  "art_jp": "../../art/printed/BT13_071_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 6,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT08/040#2",
+      "set": {
+        "steps[0].conditions[0].zone": "0x10001",
+        "steps[0].conditions[0].filters": 2,
+        "steps[0].conditions[0].filter": "0x10010",
+        "steps[0].conditions[0].filter_value": 14,
+        "steps[0].conditions[0].filter2": 8,
+        "steps[0].conditions[0].filter2_value": 26,
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "BT08/040#2 (VC/RC attacks) +3000; condition: one of your units with clan 14 and an ability of keyword 26 (filter 8 = Limit Break)",
+      "_close": "exe-checked 2026-11-07 (notes/vgsim/vgsim_exe_verify_20261107.md): selector filter 8 = has an ability with header keyword V (0x1400b9060); 26 = Limit Break",
+      "text": "{AUTO}{{VC}/{RC}}:When this unit attacks, if you have a <<Dimension Police>> vanguard or rear-guard with {LB:4}, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：このユニットがアタックした時、あなたの{LB:4}を持つ《ディメンジョンポリス》の、ヴァンガードかリアガードがいるなら、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Alien"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT13_071EN",
+    "base_score": 208
+  }
+}

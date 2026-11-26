@@ -1,0 +1,54 @@
+{
+  "code": "G-BT09/S03",
+  "id": 22931,
+  "base": "BT05/004",
+  "ability_table": "BT09",
+  "name": "Dragdriver, Luard",
+  "name_jp": "天空を舞う竜 ルアード",
+  "reading_jp": "天空を舞う竜 ルアード",
+  "flavor": "",
+  "illustrator": "lack",
+  "art": "../../art/printed/G-BT09_S03_en.png",
+  "art_jp": "../../art/printed/G-BT09_S03_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 7,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:14744#1",
+      "set": {
+        "steps[0].effects[0].target_filter_value": 22825,
+        "steps[1].effects[2].action": 918,
+        "steps[1].effects[2].cond_kind": 0,
+        "steps[0].effects_count": 0,
+        "steps[1].selects[0].number": 62324738
+      },
+      "_note": "Super row 14744#1 (Ritual 3, placed on VC, may SB1 + G card face up: up to 951 grade 1 deck cards called, shuffle, the called units +1000 per grade 1 card in your drop zone via action 918); their 905 dropped",
+      "_close": "exact (951 / 918, G test engine)",
+      "text": "{AUTO}Ritual 3:[{SB:1} & Choose a face down card from your G zone, and turn it face up] When this unit is placed on {VC}, you may pay the cost. If you do, search for up to the number of grade 1 cards from your deck equal to the number of face up \"Dragdriver, Luard\" in your G zone, call them to separate {RC}, shuffle your deck, and for each grade 1 card in your drop zone, those units get {POWER}1000 until end of turn.",
+      "text_jp": "{AUTO}儀式３：[{SB:1}，あなたのＧゾーンから裏のカードを１枚選び、表にする]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、あなたの山札からグレード１のカードをＧゾーンの表の「天空を舞う竜 ルアード」と同じ枚数まで探し、別々の{RC}にコールし、山札をシャッフルし、あなたのドロップゾーンのグレード１のカード１枚につき、そのターン中、そのユニットの{POWER}1000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT09/005"
+}

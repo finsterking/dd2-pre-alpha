@@ -1,0 +1,59 @@
+{
+  "code": "BT11/038",
+  "id": 13238,
+  "base": "BT09/015",
+  "ability_table": "BT09",
+  "name": "Demonic Sword Eradicator, Raioh",
+  "name_jp": "魔剣の抹消者 ライオウ",
+  "reading_jp": "魔剣の抹消者 ライオウ",
+  "flavor": "",
+  "illustrator": "瞑丸イヌチヨ",
+  "art": "../../art/printed/BT11_038_en.png",
+  "art_jp": "../../art/printed/BT11_038_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 42,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "ThunderBlade_Blue"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0087#0",
+      "set": {
+        "steps[0].costs[0].zone": "0x30006",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 194,
+        "steps[0].costs[0].cost": "0x10004",
+        "flags": "0x10000"
+      },
+      "_note": "PR/0087#0 with the cost 'put one of your rear-guards with \"Eradicator\" into your soul' (zone 0x30006, filter 2 = 194, cost type 4 as BT09/081#1)",
+      "text": "{AUTO}:[Choose another of your rear-guards with \"Eradicator\" in its card name, and put it into your soul] When this unit is placed on {VC} or {RC}, if you have a <<Narukami>> vanguard, you may pay the cost. If you do, choose one of your opponent's rear-guards in the front row, and retire it.",
+      "text_jp": "{AUTO}：[他のあなたのカード名に「抹消者」を含むリアガードを１枚選び、ソウルに置く]このユニットが{VC}か{RC}に登場した時、あなたの《なるかみ》のヴァンガードがいるなら、コストを払ってよい。払ったら、相手の前列のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT11_038EN",
+    "base_score": 209
+  }
+}

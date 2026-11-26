@@ -1,0 +1,28 @@
+; battle_attacker  0x14014df00-0x14014df4a  (74 bytes)
+; (game+0x6B0+0x60, 1) -> live attacking card or NULL (used by "during the battle this unit attacks")
+  14014df00  mov qword ptr [rsp + 8], rbx
+  14014df05  push rdi
+  14014df06  sub rsp, 0x20
+  14014df0a  mov rbx, rcx
+  14014df0d  test dl, dl
+  14014df0f  je loc_14014df2b
+  14014df11  add rcx, 8
+  14014df15  call 0x140119ec0                                     ; sub_140119ec0
+  14014df1a  test al, al
+  14014df1c  jne loc_14014df2b
+loc_14014df1e:
+  14014df1e  xor eax, eax
+  14014df20  mov rbx, qword ptr [rsp + 0x30]
+  14014df25  add rsp, 0x20
+  14014df29  pop rdi
+  14014df2a  ret
+loc_14014df2b:
+  14014df2b  lea rcx, [rbx + 8]
+  14014df2f  call 0x14011a090                                     ; sub_14011a090
+  14014df34  test al, al
+  14014df36  je loc_14014df1e
+  14014df38  mov rax, qword ptr [rbx + 0xd8]
+  14014df3f  mov rbx, qword ptr [rsp + 0x30]
+  14014df44  add rsp, 0x20
+  14014df48  pop rdi
+  14014df49  ret

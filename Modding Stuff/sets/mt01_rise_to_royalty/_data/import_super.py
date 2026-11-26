@@ -1,0 +1,416 @@
+"""Draft encodings for MT01 from the DD2 Super mod's ability rows (2026-11-13; the user has the OK to use its data).
+
+Per card: each printed AUTO / CONT / ACT paragraph gets the Super row of the same kind, in order. Left out of the match:
+their Stride machinery (condition 748, actions 848 / 950 / 951: their own numbers; we Stride from the kind-8 row) and their
+kind 0 / 8 rows. Every number in the row is checked:
+  - name parts (filter types 2 / 15) -> ours by the Japanese string (the game matches on it); none -> flagged
+  - card ids (filter types 1 / 3 / 9) -> ours by card code; none -> flagged
+  - event / condition / cost / action numbers our own cards never use -> flagged (our engine may not have them)
+  - any other value equal to a Super G-era card id -> flagged (a card id hiding in an amount)
+Clean rows go to super_hand.json ({code: {paragraph: encoding}}, hand_encodings.py merges it under its own entries) and their
+raw bytes to super_rows.json (the build tool's "super:<their id>#<index>" source). The report lists every flagged paragraph:
+those stay for hand encoding.
+
+cd "Modding Stuff/tools" && python -E -X utf8 ../sets/mt01_rise_to_royalty/_data/import_super.py
+"""
+import json
+import pickle
+import re
+import sys
+from collections import Counter
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+TOOLS = HERE.parents[2] / "tools"
+sys.path[:0] = [str(HERE), str(TOOLS), str(TOOLS / "donor_modtool")]
+import abilities  # noqa: E402
+from vgsim.super_check import clash_values, values  # noqa: E402
+
+SET = "MT01/"
+AUTO_CONDS = {733, 393, 717, 699, 802}
+POOL_ALIAS = {f"MT01/{n:03d}": f"DG01/{n:03d}" for n in (1, 6, 7, 10, 11, 12, 13)}   # MT01 = the EN print of DG01 (DAIGO Special Set); {our code: their code} for a card the Super pool lacks: the same text under a later printing
+# their event 499 + filter 9 0x780002FA = a catalogue of their own events, the trigger's grade field names which one
+# (notes/sets/g_era_engine_backlog.md E14 has the table); the ones with an exe event:
+EV2FA = {13: 443, 6: 911}   # 13 your other unit placed on RC from soul, 6 an opponent's rear-guard put into the deck
+GB_KEYWORD = {1: 15, 2: 16, 3: 31}   # their cond 699 count N = Generation Break N -> our header keyword (exe gate 0x140169670)
+EXE_KEYWORDS = set(range(1, 42))      # header keywords our exe gives a meaning or a label; their 60 Time Leap / 61 Oracle are not
+EV499 = {0x78000200: 476, 0x78000311: 911, 0x780002C9: 483, 0x780002CA: 908, 0x78000210: 912, 0x78000316: 913, 0x780002C8: 909, 0x78000319: 159, 0x78000308: 907}   # 907: your card from soul to drop (otherev.c)   # 159 ~ 'this unit becomes in harmony' (Harmony keyword row's own event, G-CB01)   # 909: opponent's VG deleted (delete.c)   # their event 499 + filter 9 V -> our event
+TEXT_ROW = {"from": "D-BT05/039#1", "set": {"keyword": 0}}
+STRIDE_GRADE_ROW = {"from": "DZ-SS02/009#0", "_note": "retail Masquerade Bunny's CONT hand row (action 206 amount 3): grade +2 while paying for Stride (their action 833)", "_close": "exact: grade 1 + 2 = the retail row's 'as a grade 3'"}
+AUTO_KNOWN = {("cond", 733), ("cond", 393), ("cond", 717), ("cond", 699), ("cond", 802), ("event", 499), ("action", 816), ("action", 993)}
+THEIR_STRIDE = {("cond", 748), ("action", 848), ("action", 950), ("action", 951)}
+KIND = {"{AUTO}": 2, "{CONT}": 1, "{ACT}": 3}
+ID_FILTERS, PART_FILTERS = {1, 3, 9}, {2, 15}
+
+
+def para_kind(text):
+    m = re.match(r"\s*(?:[A-Za-z' ]+-)?(\{AUTO\}|\{CONT\}|\{ACT\})", text or "")   # "Time Leap-{AUTO}" (G-TD06)
+    return KIND[m.group(1)] if m else None
+
+
+def main():
+    ours = pickle.load(open(TOOLS / "vgsim/cache/carddb.pkl", "rb"))
+    sup = pickle.load(open(TOOLS / "vgsim/cache/carddb_super.pkl", "rb"))
+    known = set()
+    for c in ours["cards"].values():
+        for a in c.abilities:
+            known |= values(a)
+    known -= clash_values() - {("cond", 0)}   # numbers only our mods use = our engine's own: the Super's same numbers mean other things
+    # 2026-11-18: select places / zone lows our cards (retail + our mods) use; a Super value outside them is their own meaning
+    # (G-BT06/018 place 40, G-BT06/081 low 0x48, G-BT05/037 place 43, G-FC02/028 place 44) -> flagged, never passed silently
+    known_places, known_lows = set(range(0, 16)) | set(range(20, 36)), set()
+    for c_ in ours["cards"].values():
+        for a_ in c_.abilities:
+            for k_, v_ in abilities.decode(a_.raw).items():
+                if isinstance(v_, int) and k_.endswith(".zone") and v_ >> 16:
+                    known_lows.add(v_ & 0xFFFF)
+                              # (their action 904 time leap, our 904 Yatagarasu; G-TD06, 2026-11-13)
+    our_part = {j: k for k, p in ours["name_parts"].items() for j in [p.get("jp"), p.get("addon_jp"), *(p.get("mod_jp") or [])] if j}   # mod / add-on parts (Metalborg, Eradicator) too
+    from encode_lib import EXTRA_PARTS, PART_JP                 # parts of our other mods + this set's new ones
+    new_parts = json.loads((HERE / "new_name_parts.json").read_text(encoding="utf-8"))
+    for en, pid in {**EXTRA_PARTS, **new_parts}.items():
+        our_part[PART_JP[en]] = pid
+    our_by_code = {c.code.upper(): c.id for c in ours["cards"].values()}
+    our_by_name = {}                              # a promo numbered differently (their PR/0226 = our PR/0133, G-BT04/025)
+    for c in sorted(ours["cards"].values(), key=lambda c: c.id):
+        our_by_name.setdefault(c.name, c.id)
+    specs = {json.loads(p.read_text(encoding="utf-8"))["code"]: p for p in (HERE.parent / "cards").glob("*/*.json")}
+    our_new = {}                                             # the specs' own ids count as ours too, and every G test set's
+    for p in sorted(HERE.parents[1].glob("g_*/cards/*/*.json")):   # (G-BT04/001 names G-BT03/003, 2026-11-13)
+        s_ = json.loads(p.read_text(encoding="utf-8"))
+        our_new.setdefault(s_["code"].upper(), s_["id"])
+    for code, p in specs.items():
+        our_new[code.upper()] = json.loads(p.read_text(encoding="utf-8"))["id"]
+    g_ids = {c.id for c in sup["cards"].values() if c.code.upper().startswith("G-")}
+
+    def remap(row):
+        """(set fields, problems) for one Super row"""
+        f = abilities.decode(row)
+        sets, bad = {}, []
+        for k_, v_ in f.items():
+            if not isinstance(v_, int):
+                continue
+            if k_.endswith(".place") and ".selects[" in k_ and v_ not in known_places:
+                bad.append(f"select place {v_}: no exe meaning (their own)")
+            if k_.endswith(".zone") and v_ >> 16 and (v_ & 0xFFFF) not in known_lows:
+                bad.append(f"zone low {v_ & 0xFFFF:#x}: no card of ours uses it (their own meaning)")
+        ev499 = None
+        # EVENT25_GRADE: their event 25 + high half 1 + trigger grade 3 ("your grade 3 or greater vanguard with X attacks"): the exe
+        # ignores event 25's high half and grade -> event 25 + filter pairs (the part) AND filter 18 grade >= N (retail DZ-BT01/043)
+        if f.get("triggers[0].event", 0) & 0xFFFF == 25 and f.get("triggers[0].event", 0) >> 16:
+            n = f.get("triggers[0].grade") or 3
+            sets.update({"triggers[0].event": 25, "triggers[0].grade": 0})
+            if f.get("triggers[0].filter"):
+                sets.update({"triggers[0].filters": 2, "triggers[0].filter": "0x10002", "triggers[0].filter2": 18,
+                             "triggers[0].filter2_value": n})
+            else:
+                sets.update({"triggers[0].filters": 1, "triggers[0].filter": 18, "triggers[0].filter_value": n})
+        # 2026-11-18 (G-TD08/004 Nightrose, G-BT06/009): their cost type 3 on the deck (zone high 0x19) = "put the top N cards of
+        # your deck into the drop zone"; ours is type 12 there (retail BT02/003 Ruin Shade 0x2000c on 0x190001), our type 3 = discard
+        for key, v in f.items():
+            if key.endswith(".cost") and isinstance(v, int) and v & 0xFFFF == 3 and f.get(key[:-4] + "zone", 0) >> 16 == 0x19:
+                sets[key] = (v & ~0xFFFF) | 12
+        # Bloom (2026-11-18, G-BT06): their sub-event 3 "your other <this card's name> is placed on RC" = event 64 (another unit
+        # placed on RC) + filter 1 this card's own id (their selects say "same name" the same way); the id is remapped below
+        if f.get("triggers[0].event") == 499 and f.get("triggers[0].grade") == 3 and 0x780002FA in (f.get("triggers[0].filter_value"), f.get("triggers[0].filter2_value")):
+            f.update({"triggers[0].filter": 1, "triggers[0].filter_value": f["triggers[0].card"], "triggers[0].filter2": 0, "triggers[0].filter2_value": 0})
+            sets.update({"triggers[0].event": 64, "triggers[0].grade": 0, "triggers[0].filters": 1, "triggers[0].filter": 1,
+                         "triggers[0].filter2": 0, "triggers[0].filter2_value": 0})
+            ev499 = 64
+        if f.get("triggers[0].event") == 499 and f.get("triggers[0].filter2") == 9 and f.get("triggers[0].filter2_value") in EV499:
+            # their event code in the SECOND filter, a real filter first (G-BT04/077: not named X + 'soul to drop' -> 907 + filter 3)
+            ev499 = EV499[f["triggers[0].filter2_value"]]
+            sets.update({"triggers[0].event": ev499, "triggers[0].filters": 1, "triggers[0].filter2": 0, "triggers[0].filter2_value": 0})
+        if f.get("triggers[0].event") == 499 and f.get("triggers[0].filter") == 9:
+            ev499 = EV499.get(f.get("triggers[0].filter_value"))
+            if f.get("triggers[0].filter_value") == 0x780002FA:
+                ev499 = EV2FA.get(f.get("triggers[0].grade", 0))
+                if ev499 is not None:
+                    sets["triggers[0].grade"] = 0
+            if ev499 is None:
+                bad.append(f"event 499 with filter 9 {f.get('triggers[0].filter_value', 0):#x}: no mapping (EV499; sub-event {f.get('triggers[0].grade', 0)})")
+            else:
+                sets.update({"triggers[0].event": ev499, "triggers[0].filters": 0, "triggers[0].filter": 0, "triggers[0].filter_value": 0})
+        for key, v in f.items():
+            leaf = key.split(".")[-1]
+            if leaf in ("filter", "filter2", "filter3", "target_filter", "target_filter2", "cond_filter", "cond_filter2", "replace"):
+                vk = key + "_value"
+                val = f.get(vk)
+                t = v & 0xFFFF
+                if t in PART_FILTERS and isinstance(val, int) and val:
+                    jp = sup["name_parts"].get(val, {}).get("jp")
+                    mine = our_part.get(jp)
+                    if mine is None:
+                        bad.append(f"name part {val} ({sup['name_parts'].get(val, {}).get('en')} / {jp}) not in ours")
+                    elif mine != val:
+                        sets[vk] = mine
+                elif t == 9 and val == 0x2000002 and key.split(".")[-1] in ("filter", "filter2", "filter3"):
+                    # their filter 9 0x2000002 = "a vanguard": in a trigger the event already names your vanguard -> dropped;
+                    # in a select ("one of your vanguards that is being attacked") -> our zone 0x25002E (MT01's sentinels)
+                    base = key.rsplit(".", 1)[0]
+                    if base.startswith("triggers["):
+                        sets[key], sets[vk] = 0, 0
+                        if f.get(base + ".filters") == 1:
+                            sets[base + ".filters"] = 0
+                    elif ".selects[" in base and f.get(base + ".filters") == 1:
+                        sets.update({base + ".zone": "0x25002e", base + ".filters": 0, key: 0, vk: 0})
+                    else:
+                        bad.append(f"filter 9 0x2000002 in {base}: by hand")
+                elif t == 9 and isinstance(val, int) and val >> 24 == 0x27 and 0 < val & 0xFFFFFF < 0x100:
+                    # their "has the <keyword> ability" (0x27 + keyword; 268 rows over G): our filter 8 = has a row with that header
+                    # keyword (their own keywords stay on their rows: 28 Magia, 60 Time Leap, 61 Oracle, 47 in harmony ...)
+                    sets[key], sets[vk] = (v & 0xFFFF0000) | 8, val & 0xFF
+                elif t == 9 and isinstance(val, int) and val >> 24 == 0x30:
+                    # their "with the Legion ability" -> gc1.c filter 909 (gc1_legion_ids.h; test build) (G-CB02/019, G-EB01/011)
+                    sets[key], sets[vk] = (v & 0xFFFF0000) | 909, 0
+                elif t == 9 and isinstance(val, int) and val >> 24 == 1 and val & 0xFFFFFF:
+                    # their previous-position mask (bit n = ePosition n; 0x1000 = from the damage zone): gc1.c filter 908 (test build)
+                    sets[key], sets[vk] = (v & 0xFFFF0000) | 908, val & 0xFFFFFF
+                elif t == 9 and isinstance(val, int) and (val >> 24) in (2, 4) and val & 0xFFFFFF and not (val & 0xFFFFFF) >> 7:
+                    # their position mask (bit n = ePosition n, the same numbering as ours): gc1.c filter 907 (test build) (G-CMB01/022)
+                    sets[key], sets[vk] = (v & 0xFFFF0000) | 907, val & 0xFFFFFF
+                elif t in ID_FILTERS and isinstance(val, int) and val and val not in sup["cards"] and not (ev499 and key in ("triggers[0].filter", "triggers[0].filter2")):
+                    bad.append(f"filter {t} value {val:#x} is not a card id (a Super-only meaning: G sentinels' 0x2000002)")
+                elif t in ID_FILTERS and isinstance(val, int) and val in sup["cards"]:
+                    sc = sup["cards"][val]
+                    alias = next((o for o, s in POOL_ALIAS.items() if s.upper() == sc.code.upper()), "")   # their DG01/001 = our MT01/001
+                    mine = our_new.get(sc.code.upper()) or our_new.get(alias) or our_by_code.get(sc.code.upper()) or our_by_name.get(sc.name)
+                    if not mine:
+                        bad.append(f"card id {val} ({sc.code}) not in ours")
+                    elif mine != val:
+                        sets[vk] = mine
+        for key, v in f.items():
+            if v in g_ids and not key.endswith(("card_id", ".card", "_value")) and "raw+" not in key:   # .card = entry owner
+                code_v = sup["cards"][v].code.upper() if v in sup["cards"] else None
+                mine = our_new.get(code_v) if code_v else None
+                if key.endswith(".amount") and mine and (sup["cards"][v].type == 22 or code_v == code.upper()):   # a G unit or this card by id (G-BT04/035): ours
+                    sets[key] = mine
+                elif not (key.endswith(".amount") and v % 1000 == 0):                 # 6000 = a power, not a card
+                    bad.append(f"{key} = {v} is a Super G card id")
+        # their conditions with a fixed meaning in our engine (2026-11-13): 733 "you have a heart card with X" -> kind 5 on
+        # 0x360006 (exe query zone 14 = cards on the VC circle + low 6 other than this card); 393 "Legion" -> 1006 (this unit,
+        # a VC ability) / 1093 (your vanguard, any other circle)
+        # SAME_NAME_LOW: their select zone low 0x86 = "the same name as the unit chosen before" (G-BT02/098 Canna); ours 0x86 is
+        # "the same name as the last card this ability put into the deck", our "same name as select 0's last card" is 0x1F
+        for key, v in f.items():
+            if key.endswith(".zone") and ".selects[" in key and isinstance(v, int) and v & 0xFFFF == 0x86:
+                sets[key] = hex((v & ~0xFFFF) | 0x1F)
+        # AFTER_CALL: power on select 0 (0x1B0000) after calling it: our exe needs 0x1F0000 (the called units), check_refs
+        for key, v in f.items():
+            if key.endswith(".action") and v in (1, 3, 88) and f.get(key[:-len("action")] + "target") == 0x1B0000:
+                base, j = key[:-len(".action")].rsplit("[", 1)
+                j = int(j.rstrip("]"))
+                if any(f.get(f"{base}[{k}].action") == 4 and f.get(f"{base}[{k}].target") == 0x1B0000 for k in range(j)):
+                    sets[key[:-len("action")] + "target"] = "0x1f0000"
+                    # check_refs wants the power right after the call: call, shuffle, power -> call, power, shuffle
+                    if j >= 2 and f.get(f"{base}[{j - 1}].action") == 12 and f.get(f"{base}[{j - 2}].action") == 4:
+                        a_, b_ = f"{base}[{j - 1}].", f"{base}[{j}]."
+                        fa = {k[len(a_):]: v for k, v in f.items() if k.startswith(a_) and k[len(a_):] not in ("card", "ability", "step", "index")}
+                        fb = {k[len(b_):]: v for k, v in f.items() if k.startswith(b_) and k[len(b_):] not in ("card", "ability", "step", "index")}
+                        for leaf in set(fa) | set(fb):
+                            sets[a_ + leaf] = fb.get(leaf, 0)
+                            sets[b_ + leaf] = fa.get(leaf, 0)
+                        sets[a_ + "target"] = "0x1f0000"
+                        sets.pop(b_ + "target", None)
+                        sets[b_ + "target"] = fa.get("target", 1)
+        # HARMONY (G-CB01): their keyword row grants the marker row (keyword 47) to both units, then signals "becomes in harmony"
+        # with their action 993 (heard by their event 499 / 0x319 -> our 159, the same placement): 993 dropped; a last step left
+        # with no effect is dropped too
+        drop = [key[:-len(".action")] for key, v in f.items() if key.endswith(".action") and v == 993]
+        if drop:
+            sets.setdefault("__clear__", []).extend(drop)
+            last = f.get("steps", 1) - 1
+            left = [k for k in range(8) if f.get(f"steps[{last}].effects[{k}].action") and f"steps[{last}].effects[{k}]" not in drop]
+            if last > 0 and not left:
+                sets["steps"] = last
+        # DELETE: their "delete" = actions 420 (lose all abilities) + 203 (original power 0) + 816 (their face-down marker) on one
+        # target; ours is one action 905 (delete.c, duration 4) as BT16's Deletors: 816 -> 905, the other two cleared
+        for key, v in list(f.items()):
+            if key.endswith(".action") and v == 816:
+                base, j = key[:-len(".action")].rsplit("[", 1)
+                tgt = f.get(key[:-len("action")] + "target")
+                trio = sorted({int(j.rstrip("]"))} | {k for k in range(8) if f.get(f"{base}[{k}].action") in (420, 203)
+                                                      and f.get(f"{base}[{k}].target") == tgt})
+                first = trio[0]                                  # the delete in the lowest slot, the rest cleared (no gaps)
+                sets[f"{base}[{first}].action"], sets[f"{base}[{first}].duration"] = 905, 4
+                sets[f"{base}[{first}].target"], sets[f"{base}[{first}].amount"] = hex(tgt or 0), 0
+                for k in trio[1:]:
+                    sets.setdefault("__clear__", []).append(f"{base}[{k}]")
+        # AFTER_RETIRE: their "retire it, and bind that card" puts the bind on target 0x1F0000, which in our exe is "the units this
+        # ability CALLED" (retail uses it only after a call): the bind takes the retire's own target instead (2026-11-13, G-BT02/013)
+        for key, v in f.items():
+            if key.endswith(".action") and v == 49 and f.get(key[:-len("action")] + "target") == 0x1F0000:
+                base, j = key[:-len(".action")].rsplit("[", 1)
+                j = int(j.rstrip("]"))
+                prev = f"{base}[{j - 1}]"
+                if j and f.get(prev + ".action") == 15:
+                    sets[key[:-len("action")] + "target"] = hex(f.get(prev + ".target", 0))
+        for key, v in f.items():
+            if key.endswith(".kind") and ".conditions[" in key and v in AUTO_CONDS:
+                base = key[:-len(".kind")]
+                if v == 733:
+                    sets[key], sets[base + ".zone"] = 5, "0x360006"
+                elif v == 717:
+                    sets[key] = 1065
+                elif v == 802:   # their "from RC" (with event 128: put into your bind zone from RC) -> gc1.c 1074 (test build)
+                    sets.update({key: 1074, base + ".count": 0, base + ".count_compare": 0})
+                elif v == 699:   # GB N (G-BT05): the header keyword when its slot is free, else "N face-up cards in your G zone"
+                    n = f.get(base + ".count", 1)
+                    if f.get("keyword", 0) not in EXE_KEYWORDS and sets.get("keyword") is None:
+                        sets.update({"keyword": GB_KEYWORD.get(n, 29), key: 0, base + ".count": 0, base + ".count_compare": 0})   # kind 0 = true
+                        if n not in GB_KEYWORD:
+                            sets["active_value"] = n
+                    else:
+                        sets.update({key: 7, base + ".zone": "0x470002"})
+                else:
+                    sets[key] = 1006 if f.get("circle") == 1 else 1093
+        # (their own keywords stay: the exe's gate is open for them, and filter 8 reads them: 47 = in harmony, G-CB01)
+        return sets, bad
+
+    hand, rows, report, why = {}, {}, [], Counter()
+    for code, path in sorted(specs.items()):
+        spec = json.loads(path.read_text(encoding="utf-8"))
+        spec["abilities"] = [a for a in spec["abilities"] if not a.get("_hidden")]   # printed paragraphs only (apply_hand adds hidden)
+        cands = [c for c in sup["cards"].values() if c.code.upper() == POOL_ALIAS.get(code, code).upper()]
+        if not cands:
+            report.append(f"{code}: not in the Super pool"); why["not in pool"] += 1
+            continue
+        sc = max(cands, key=lambda c: (c.name == spec["name"], len(c.abilities), -c.id))
+        for _a in sc.abilities:          # every raw row of the card: a hand entry may need one the match skipped (G-BT06/042 #2)
+            rows.setdefault(f"{sc.id}#{_a.index}", _a.raw.hex())
+        theirs = [a for a in sc.abilities if a.kind in (1, 2, 3) and not (values(a) & THEIR_STRIDE)]
+        _paras = [para_kind(a["text"]) for a in spec["abilities"]]
+        _empty = [a for a in theirs if a.kind == 1 and not any(st["effects"] for st in a.st)]
+        if _empty and sum(1 for a in theirs if a.kind == 1) - len(_empty) == _paras.count(1):   # their empty CONT markers
+            theirs = [a for a in theirs if a not in _empty]                                    # (G-CB02), not Sentinel rows
+        _theirs_only = [a for a in _empty if a.keyword not in EXE_KEYWORDS]   # their own marker keywords (50 Wave, G-CB02/011)
+        if _theirs_only and sum(1 for a in theirs if a.kind == 1) - len(_theirs_only) == _paras.count(1):
+            theirs = [a for a in theirs if a not in _theirs_only]
+        paras = [(i, para_kind(a["text"])) for i, a in enumerate(spec["abilities"])]
+        want = [(i, k) for i, k in paras if k]
+        for k in (1, 2, 3):
+            n_ours, n_theirs = sum(1 for _, x in want if x == k), sum(1 for a in theirs if a.kind == k)
+            if n_ours != n_theirs:
+                report.append(f"{code} {spec['name']}: {n_ours} paragraph(s) of kind {k}, Super has {n_theirs}: whole card by hand")
+                why["kind count differs"] += 1
+                autos = [a for a in theirs if a.kind == 2]
+                if spec["stats"]["type"] == 2 and [k for _, k in want] == [2] and len(autos) == 2:
+                    # an old-text trigger (errata added the damage-check draw as their 2nd AUTO): the printed AUTO = their 1st
+                    a = autos[0]
+                    sets_t, bad_t = remap(a.raw)
+                    clear_t = sets_t.pop("__clear__", None)
+                    if not bad_t:
+                        report.append(f"{code}: old-text trigger, their first AUTO {sc.id}#{a.index} imported")
+                        hand.setdefault(code, {})[str(want[0][0])] = {"from": f"super:{sc.id}#{a.index}", "set": sets_t,
+                            "_note": f"Super row {sc.code}#{a.index} (the printed RC AUTO; the errata's damage-check draw left out)"}
+                for a in theirs:                                  # kept for the hand entries ("super:<key>"), with their remaps
+                    rows[f"{sc.id}#{a.index}"] = a.raw.hex()
+                    sets_k, _bad = remap(a.raw)
+                    if sets_k:
+                        hand.setdefault("_flagged", {})[f"{sc.id}#{a.index}"] = sets_k
+                break
+        else:
+            pool = {k: [a for a in theirs if a.kind == k] for k in (1, 2, 3)}
+            used_idx = set()                                     # rows a printed paragraph took (not hidden rows again)
+            for i, k in want:
+                a = pool[k].pop(0)
+                used_idx.add(a.index)
+                vals = values(a)
+                if ("action", 833) in vals:
+                    hand.setdefault(code, {})[str(i)] = dict(STRIDE_GRADE_ROW)
+                    why["auto: stride grade +2"] += 1
+                    continue
+                if ("action", 817) in vals or ("action", 818) in vals:
+                    lb4 = ("action", 818) in vals
+                    hand.setdefault(code, {})[str(i)] = {**TEXT_ROW, "_close": "text", "_note": "text only: " + (
+                        f"LB4 enabler read by card id (add {our_new.get(code.upper())} to engine bt17.c g_bt17_lb_ids + vgsim LB4_ENABLERS)"
+                        if lb4 else "'from all clans and nations' (deck legality)")}
+                    if lb4:
+                        report.append(f"{code} #{i}: LB4 enabler, add id {our_new.get(code.upper())} to bt17.c + vgsim")
+                    why["auto: text row"] += 1
+                    continue
+                unknown = sorted(x for x in values(a) - known if x not in AUTO_KNOWN)
+                sets, bad = remap(a.raw)
+                # 2026-11-18 (G-BT04/010 / 035, G-BT06/103): their "gets \"{ACT}...\"" grants use 88; the game gives an ACT with
+                # 363 (status 154 AppendStartupAbility, retail BT06/059; their own G-BT03/053 / G-CB01/022 rows use it too)
+                if re.search(r'gets? "(?:\w+-)?\{ACT\}', spec["abilities"][i].get("text", "")):
+                    for k_, v_ in abilities.decode(a.raw).items():
+                        if k_.endswith(".action") and v_ == 88:
+                            sets[k_] = 363
+                if unknown:
+                    bad.append("numbers our cards never use: " + ", ".join(f"{t} {n}" for t, n in unknown))
+                key = f"{sc.id}#{a.index}"
+                rows[key] = a.raw.hex()                          # flagged rows too: hand entries may start from them
+                if bad:
+                    report.append(f"{code} #{i} {spec['name']}: {key}: " + "; ".join(bad)); why["flagged"] += 1
+                    # FALLBACK: a text-only row marked INEXACT (an OWN entry replaces it when the row gets a real encoding)
+                    hand.setdefault(code, {})[str(i)] = {**TEXT_ROW, "_fallback": True, "_note": f"text only: Super row {key} flagged",
+                                                         "_close": "INEXACT: text only (" + "; ".join(bad)[:160] + ")"}
+                    if sets:                                  # hand entries starting from this row inherit them
+                        hand.setdefault("_flagged", {})[key] = sets
+                    continue
+                enc = {"from": f"super:{key}", "_note": f"Super mod row {sc.code}#{a.index} (their card {sc.id}), imported as is"}
+                if sets.get("__clear__"):
+                    enc["clear"] = sets.pop("__clear__")
+                if sets:
+                    enc["set"] = sets
+                    enc["_note"] += "; remapped " + ", ".join(f"{k} = {v}" for k, v in sets.items())
+                hand.setdefault(code, {})[str(i)] = enc
+                why["imported"] += 1
+            # hidden rows (granted abilities) after the printed ones: a granting row names them by row number, so they
+            # must sit at the same index in our card (our hidden rows go after the printed paragraphs, as in theirs)
+            # granted rows are kind 0; an errata card's extra ACT / CONT rows (their #1 / #2) are not (2026-11-13, G-FC01/033)
+            hidden = [a for a in sc.abilities if a.index >= len(spec["abilities"]) and a.index not in used_idx and a.kind == 0]
+            moved = {}                                   # their row number -> ours, for the granting effects
+            skipped_hidden = set()                       # their hidden rows not imported: the effects granting them go
+            for n, a in enumerate(sorted(hidden, key=lambda a: a.index)):
+                at = len(spec["abilities"]) + n
+                sets, bad = remap(a.raw)
+                unknown = sorted(x for x in values(a) - known if x not in AUTO_KNOWN)
+                if unknown:
+                    bad.append("numbers our cards never use: " + ", ".join(f"{t} {x}" for t, x in unknown))
+                if bad:
+                    report.append(f"{code} hidden row {a.index} (ours would be {at}): " + "; ".join(bad))
+                    why["hidden flagged"] += 1
+                    skipped_hidden.add(a.index)
+                    rows[f"{sc.id}#{a.index}"] = a.raw.hex()   # flagged too: a hand entry may start from it (Time Leap)
+                    break
+                key = f"{sc.id}#{a.index}"
+                rows[key] = a.raw.hex()
+                enc = {"from": f"super:{key}", "_note": f"Super mod hidden row {sc.code}#{a.index} (granted)"}
+                if sets.get("__clear__"):
+                    enc["clear"] = sets.pop("__clear__")
+                if sets:
+                    enc["set"] = sets
+                hand.setdefault("_hidden", {}).setdefault(code, []).append(enc)
+                why["hidden imported"] += 1
+                if a.index != at:
+                    moved[a.index] = at
+            for i, enc in hand.get(code, {}).items():         # printed rows granting a skipped hidden row: that effect cleared
+                fr = str(enc.get("from", ""))
+                if skipped_hidden and fr.startswith("super:") and fr[6:] in rows:
+                    for key, v in abilities.decode(bytes.fromhex(rows[fr[6:]])).items():
+                        if key.endswith(".action") and v in (18, 88, 25, 65, 363) and \
+                                abilities.decode(bytes.fromhex(rows[fr[6:]])).get(key[:-len("action")] + "amount") in skipped_hidden:
+                            enc.setdefault("clear", []).append(key[:-len(".action")])
+                            enc["_close"] = "INEXACT: the granted / scheduled row is left out (its Super row was flagged)"
+            for i, enc in hand.get(code, {}).items():         # the printed rows that grant a moved row (actions 18 / 88: amount = row)
+                fr = str(enc.get("from", ""))
+                if moved and fr.startswith("super:") and fr[6:] in rows:
+                    for key, v in abilities.decode(bytes.fromhex(rows[fr[6:]])).items():
+                        if key.endswith(".action") and v in (18, 88, 25, 65, 363):
+                            amt = key[:-len("action")] + "amount"
+                            row_no = abilities.decode(bytes.fromhex(rows[fr[6:]])).get(amt)
+                            if row_no in moved:
+                                enc.setdefault("set", {})[amt] = moved[row_no]
+                                enc["_note"] += f"; granted row {row_no} -> ours {moved[row_no]}"
+    (HERE / "super_hand.json").write_text(json.dumps(hand, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (HERE / "super_rows.json").write_text(json.dumps(rows) + "\n", encoding="utf-8")
+    (HERE / "super_import_report.md").write_text(
+        "# MT01 from the Super mod's rows\n\n" + ", ".join(f"{k}: {v}" for k, v in why.most_common()) + "\n\n"
+        + "\n".join(f"- {r}" for r in report) + "\n", encoding="utf-8")
+    print(", ".join(f"{k}: {v}" for k, v in why.most_common()), f"| {len(hand) - ('_hidden' in hand)} cards with drafts")
+
+
+if __name__ == "__main__":
+    main()

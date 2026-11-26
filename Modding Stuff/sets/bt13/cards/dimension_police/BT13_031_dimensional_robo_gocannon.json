@@ -1,0 +1,66 @@
+{
+  "code": "BT13/031",
+  "id": 14861,
+  "base": "BT08/025",
+  "ability_table": "BT09",
+  "name": "Dimensional Robo, Gocannon",
+  "name_jp": "次元ロボ ゴーキャノン",
+  "reading_jp": "次元ロボ ゴーキャノン",
+  "flavor": "",
+  "illustrator": "イーベル",
+  "art": "../../art/printed/BT13_031_en.png",
+  "art_jp": "../../art/printed/BT13_031_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/048#0",
+      "entries": {
+        "steps[0].costs[1]": "EB04/028#1:steps[0].costs[0]",
+        "steps[0].selects[0]": "EB01/034#2:steps[0].selects[0]",
+        "steps[0].effects[0]": "EB01/034#2:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[1].conditions[0]"
+      ],
+      "set": {
+        "steps": 1,
+        "steps[0].costs[1].filter_value": 127,
+        "steps[0].costs[1].cost": "0x10004",
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 132
+      },
+      "_note": "BT02/048#0 (ACT RC [soul]) + [another Dimensional Robo RG into soul] (zone 0x30006, cost type 4); your vanguard with Daiyusha +1 crit EOT (EB01/034#2)",
+      "text": "{ACT}{{RC}}:[Put this unit into your soul & Choose one of your other rear-guards with \"Dimensional Robo\" in its card name, and put it into your soul] Choose your vanguard with \"Daiyusha\" in its card name, and that unit gets {CRIT}1 until end of turn.",
+      "text_jp": "{ACT}【{RC}】：[このユニットをソウルに置く，他のあなたのカード名に「次元ロボ」を含むリアガードを１枚選び、ソウルに置く]あなたのカード名に「ダイユーシャ」を含むヴァンガードを１枚選び、そのターン中、{CRIT}１。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT13_031EN",
+    "base_score": 208
+  }
+}

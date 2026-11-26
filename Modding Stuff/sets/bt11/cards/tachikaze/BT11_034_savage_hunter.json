@@ -1,0 +1,61 @@
+{
+  "code": "BT11/034",
+  "id": 13234,
+  "base": "BT08/016",
+  "ability_table": "BT09",
+  "name": "Savage Hunter",
+  "name_jp": "サベイジ・ハンター",
+  "reading_jp": "サベイジ・ハンター",
+  "flavor": "",
+  "illustrator": "koji",
+  "art": "../../art/printed/BT11_034_en.png",
+  "art_jp": "../../art/printed/BT11_034_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 10,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Hammer"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/001#0",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):When this unit attacks a vanguard, this unit gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}5000。",
+      "_todo": true,
+      "_preview": "same text as BT06/001#0"
+    },
+    {
+      "from": "BT04/010#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 10
+      },
+      "text": "{AUTO}{{RC}}:When this unit attacks a vanguard, if you have a <<Tachikaze>> vanguard, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがヴァンガードにアタックした時、あなたの《たちかぜ》のヴァンガードがいるなら、そのバトル中、このユニットの{POWER}2000。",
+      "_todo": true,
+      "_auto": "same shape as BT04/010#0: <<Shadow Paladin>>-><<Tachikaze>> at steps[0].conditions[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT11_034EN",
+    "base_score": 208
+  }
+}

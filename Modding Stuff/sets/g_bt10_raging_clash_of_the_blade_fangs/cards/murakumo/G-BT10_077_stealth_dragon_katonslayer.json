@@ -1,0 +1,65 @@
+{
+  "code": "G-BT10/077",
+  "id": 25177,
+  "base": "BT09/021",
+  "ability_table": "BT09",
+  "name": "Stealth Dragon, Katonslayer",
+  "name_jp": "忍竜 カトンスレイヤー",
+  "reading_jp": "忍竜 カトンスレイヤー",
+  "flavor": "",
+  "illustrator": "いけだ",
+  "art": "../../art/printed/G-BT10_077_en.png",
+  "art_jp": "../../art/printed/G-BT10_077_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 2,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15739#0",
+      "_note": "Super mod row G-BT10/077#0 (their card 15739), imported as is; remapped steps[0].conditions[0].filter_value = 459",
+      "set": {
+        "steps[0].conditions[0].filter_value": 459
+      },
+      "text": "{AUTO}{{RC}}:When this unit attacks a vanguard, if you have a vanguard with \"Hyakki\" in its card name, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがヴァンガードにアタックした時、あなたの「ヒャッキ」を含むヴァンガードがいるなら、そのバトル中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only: Super row 15739#1 flagged",
+      "_close": "INEXACT: text only (filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002))",
+      "text": "{AUTO}{{RC}}:[Put this unit into your soul & Choose a card from your drop zone, and put it on the bottom of your deck] When your unit with \"Hyakki\" in its card name is placed on the same row as this unit, you may pay the cost. If you do, {CC:1}.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く，あなたのドロップゾーンから１枚選び、山札の下に置く]あなたの「ヒャッキ」を含むユニットがこのユニットと同じ横列に登場した時、コストを払ってよい。払ったら、{CC:1}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT10_077EN",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "code": "G-BT06/027",
+  "id": 22347,
+  "base": "BT04/010",
+  "ability_table": "BT09",
+  "name": "Black Chain Spirit Dance Formation, Kahedin",
+  "name_jp": "黒鎖霊舞陣 カエダン",
+  "reading_jp": "黒鎖霊舞陣 カエダン",
+  "flavor": "",
+  "illustrator": "DaisukeIzuka",
+  "art": "../../art/printed/G-BT06_027_en.png",
+  "art_jp": "../../art/printed/G-BT06_027_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26331#0",
+      "_note": "Super mod row G-BT06/027#0 (their card 26331), imported as is; remapped steps[0].conditions[1].filter_value = 474, steps[0].conditions[0].kind = 1074, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "steps[0].conditions[1].filter_value": 474,
+        "steps[0].conditions[0].kind": 1074,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{GB:1}:When this unit is put into the drop zone from {RC} for the cost of your unit's ability, if you have a vanguard with \"Diablo\" in its card name, choose up to one of your vanguards, and until end of turn, it gets {POWER}5000, and \"{AUTO}{{VC}}:When this unit's attack hits a vanguard, search your deck for up to one grade 1 card, call it to {RC}, shuffle your deck, and if there is a unit named \"Black Chain Flame Dance Formation, Hoel\" on your {RC}, the unit called with this effect gets {POWER}5000 until end of turn.\".",
+      "text_jp": "{AUTO}{GB:1}：あなたのユニットの能力のコストで、このユニットが{RC}からドロップゾーンに置かれた時、あなたの「Diablo」を含むヴァンガードがいるなら、あなたのヴァンガードを１枚まで選び、そのターン中、{POWER}5000し、『{AUTO}【{VC}】：このユニットのアタックがヴァンガードにヒットした時、山札からグレード１のカードを１枚まで探し、{RC}にコールし、その山札をシャッフルし、{RC}に「黒鎖炎舞陣 ホエル」がいるなら、そのターン中、この効果でコールされたユニットの{POWER}5000。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:26331#1",
+      "_note": "Super mod hidden row G-BT06/027#1 (granted)",
+      "set": {
+        "steps[1].conditions[0].filter_value": 22333
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT06_027EN",
+    "base_score": 203
+  }
+}

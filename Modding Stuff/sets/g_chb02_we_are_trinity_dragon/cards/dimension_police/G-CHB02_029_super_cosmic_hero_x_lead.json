@@ -1,0 +1,93 @@
+{
+  "code": "G-CHB02/029",
+  "id": 24279,
+  "base": "BT08/001",
+  "ability_table": "BT09",
+  "name": "Super Cosmic Hero, X-lead",
+  "name_jp": "超宇宙勇機 エクスリード",
+  "reading_jp": "超宇宙勇機 エクスリード",
+  "flavor": "",
+  "illustrator": "NINNIN",
+  "art": "../../art/printed/G-CHB02_029_en.png",
+  "art_jp": "../../art/printed/G-CHB02_029_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:15492#1",
+      "_note": "Super mod row G-CHB02/029#1 (their card 15492), imported as is",
+      "text": "Burst-{AUTO}{{VC}}:When this unit's attack hits, if this unit's {i:11} is 35000 or greater, draw a card, then, if its {i:11} is 40000 or greater, choose one of your rear-guards, and {STAND} it.",
+      "text_jp": "超爆-{AUTO}【{VC}】：このユニットのアタックがヒットした時、このユニットのパワーが35000以上なら、１枚引き、さらに、パワーが40000以上なら、あなたのリアガードを１枚選び、{STAND}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:15492#2",
+      "set": {
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].action": 1,
+        "steps[0].effects[1].amount": 4000,
+        "steps[0].effects[1].amount2": 0,
+        "steps[0].effects[1].target_number": 0,
+        "steps[0].effects[1].duration": 1
+      },
+      "_note": "Super row 15492#2: [a G-zone card face up] up to five of your rear-guards REST, this unit +4000 EOT",
+      "_close": "INEXACT: the +4000 for one chosen rear-guard per rested unit is left out (their 909); this unit gets +4000 even if nothing was rested",
+      "text": "{ACT}{{VC}}{1/TURN}:[Choose a face down card from your G zone, and turn it face up] Choose up to five of your rear-guards, {REST} them, and for each unit that was {REST}, choose one of your rear-guards, and until end of turn, those units and this unit get {POWER}4000.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[あなたのＧゾーンから裏のカードを１枚選び、表にする]あなたのリアガードを５枚まで選び、{REST}し、{REST}されたユニット１枚につき、あなたのリアガードを１枚選び、そのターン中、そのユニットとこのユニットの{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "super:15492#3",
+      "_note": "Super mod hidden row G-CHB02/029#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 58
+      },
+      "_close": "exact",
+      "_note": "Burst marker row: keyword 58 (filter 8 = 58 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCHB02_029EN",
+    "base_score": 208
+  }
+}

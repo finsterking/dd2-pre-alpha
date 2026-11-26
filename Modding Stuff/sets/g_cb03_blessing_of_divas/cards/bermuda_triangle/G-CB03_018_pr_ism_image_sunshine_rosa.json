@@ -1,0 +1,55 @@
+{
+  "code": "G-CB03/018",
+  "id": 22618,
+  "base": "EB02/005",
+  "ability_table": "BT09",
+  "name": "PR♥ISM-Image, Sunshine Rosa",
+  "name_jp": "PR♥ISM-I サンシャイン・ローザ",
+  "reading_jp": "PR♥ISM-I サンシャイン・ローザ",
+  "flavor": "",
+  "illustrator": "たにはらなつき",
+  "art": "../../art/printed/G-CB03_018_en.png",
+  "art_jp": "../../art/printed/G-CB03_018_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31300#0",
+      "set": {
+        "steps[0].conditions[0].filter": 8,
+        "steps[0].conditions[0].filter_value": 26
+      },
+      "_note": "Super row 31300#0 (event 124 your other RG returned to hand, SB1): their 0x2700041a (vanguard with LB4) -> filter 8 keyword 26 (LB4 header keyword, retail EB03/007#0)",
+      "_close": "exact",
+      "text": "{AUTO}{{RC}}:[{SB:1}] When your other unit is returned to your hand from {RC}, if you have a vanguard with {LB:4}, you may pay the cost. If you do, choose one of your other units, and that unit and this unit get {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：[{SB:1}]他のあなたのユニットが{RC}から手札に戻された時、あなたの{LB:4}を持つヴァンガードがいるなら、コストを払ってよい。払ったら、他のあなたのユニットを１枚選び、そのターン中、そのユニットとこのユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCB03_018EN",
+    "base_score": 203
+  }
+}

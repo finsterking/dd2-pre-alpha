@@ -1,0 +1,53 @@
+{
+  "code": "BT15/011",
+  "id": 17611,
+  "base": "BT04/045",
+  "ability_table": "BT09",
+  "name": "Black-winged Swordbreaker",
+  "name_jp": "黒翼のソードブレイカー",
+  "reading_jp": "黒翼のソードブレイカー",
+  "flavor": "I will break your soul.",
+  "illustrator": "伊藤未生",
+  "art": "../../art/printed/BT15_011_en.png",
+  "art_jp": "../../art/printed/BT15_011_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 9,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT07/020#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 5
+      },
+      "_note": "BT07/020#0 Listener of Truth, Dindrane ([SB1] when this unit is placed on RC FROM YOUR DECK, event 210, <<clan>> vanguard, draw) with Shadow Paladin (clan 5). The printed EN card (art/bt15/printed) and the JP text (山札から(R)に登場した時) both say 'from your deck'; the EN API text copied into `text` leaves it out",
+      "text": "{AUTO}:[{SB:1}] When this unit is placed on {RC} from your deck, if you have a <<Shadow Paladin>> vanguard, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}：[{SB:1}]このユニットが山札から{RC}に登場した時、あなたの《シャドウパラディン》のヴァンガードがいるなら、コストを払ってよい。払ったら、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "BT15_011EN",
+    "base_score": 203
+  }
+}

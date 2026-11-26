@@ -1,0 +1,726 @@
+; close_step_events  0x1400cffd0-0x1400d0a11  (2625 bytes)
+; end of battle: events on the attacker record (rbx): 10 11 37 49 66 67 94 123 129 130 142 158 167 221 305 318 357 366
+  1400cffd0  mov qword ptr [rsp + 0x18], rbx
+  1400cffd5  mov qword ptr [rsp + 8], rcx
+  1400cffda  push rbp
+  1400cffdb  push rsi
+  1400cffdc  push rdi
+  1400cffdd  push r12
+  1400cffdf  push r13
+  1400cffe1  push r14
+  1400cffe3  push r15
+  1400cffe5  lea rbp, [rsp - 0xbb0]
+  1400cffed  sub rsp, 0xcb0
+  1400cfff4  mov r15, rcx
+  1400cfff7  mov rdx, qword ptr [rip + 0xb2d3f2]                  ; 0x140bfd3f0 g_game
+  1400cfffe  lea rax, [rdx + 0x6b0]
+  1400d0005  xor edi, edi
+  1400d0007  mov r8d, edi
+  1400d000a  test rdx, rdx
+  1400d000d  cmovne r8, rax
+  1400d0011  test r8, r8
+  1400d0014  mov ecx, edi
+  1400d0016  je loc_1400d001c
+  1400d0018  lea rcx, [r8 + 0x60]
+loc_1400d001c:
+  1400d001c  mov dl, 1
+  1400d001e  call 0x14014df50                                     ; sub_14014df50 [.?AV?$_Func_impl_no_alloc@P6AHXZH$$V@std@@::vf5 (+111 classes)]
+  1400d0023  mov rbx, rax
+  1400d0026  mov rcx, rax
+  1400d0029  call 0x14011a7b0                                     ; record_refresh
+  1400d002e  call 0x1403a41f0                                     ; game_alloc
+  1400d0033  mov qword ptr [rsp + 0x20], rax
+  1400d0038  mov qword ptr [rsp + 0x2c], rdi
+  1400d003d  mov qword ptr [rsp + 0x38], rdi
+  1400d0042  mov rcx, qword ptr [rax]
+  1400d0045  mov r9, qword ptr [rcx + 8]
+  1400d0049  lea r8, [rsp + 0x40]
+  1400d004e  mov edx, 0x5c0
+  1400d0053  mov rcx, rax
+  1400d0056  call r9
+  1400d0059  mov rsi, rax
+  1400d005c  lea rax, [rip + 0x5db505]                            ; 0x1406ab568 "bad allocation"
+  1400d0063  lea rcx, [rip + 0x5db4be]                            ; 0x1406ab528 vtable std::exception
+  1400d006a  test rsi, rsi
+  1400d006d  jne loc_1400d0087
+  1400d006f  xorps xmm0, xmm0
+  1400d0072  movups xmmword ptr [rbp - 0x60], xmm0
+  1400d0076  mov qword ptr [rbp - 0x60], rax
+  1400d007a  mov qword ptr [rbp - 0x68], rcx
+  1400d007e  lea rcx, [rbp - 0x60]
+  1400d0082  call 0x14060280c                                     ; sub_140602800+0xc
+loc_1400d0087:
+  1400d0087  mov r12d, 0xb8
+  1400d008d  mov rdx, qword ptr [rsp + 0x38]
+  1400d0092  test rdx, rdx
+  1400d0095  je loc_1400d00df
+  1400d0097  mov ecx, r12d
+  1400d009a  cmp dword ptr [rsp + 0x30], r12d
+  1400d009f  cmovl ecx, dword ptr [rsp + 0x30]
+  1400d00a4  movsxd r8, ecx
+  1400d00a7  shl r8, 3
+  1400d00ab  mov rcx, rsi
+  1400d00ae  call 0x140602818                                     ; sub_140602800+0x18
+  1400d00b3  movsxd r8, dword ptr [rsp + 0x30]
+  1400d00b8  mov rcx, qword ptr [rsp + 0x20]
+  1400d00bd  mov rax, qword ptr [rcx]
+  1400d00c0  lea r8, [r8*8]
+  1400d00c8  mov rdx, qword ptr [rsp + 0x38]
+  1400d00cd  call qword ptr [rax + 0x30]
+  1400d00d0  mov eax, dword ptr [rsp + 0x2c]
+  1400d00d4  cmp eax, r12d
+  1400d00d7  cmovg eax, r12d
+  1400d00db  mov dword ptr [rsp + 0x2c], eax
+loc_1400d00df:
+  1400d00df  mov qword ptr [rsp + 0x38], rsi
+  1400d00e4  mov dword ptr [rsp + 0x30], r12d
+  1400d00e9  mov rcx, qword ptr [rip + 0xb2d300]                  ; 0x140bfd3f0 g_game
+  1400d00f0  lea rax, [rcx + 0x6b0]
+  1400d00f7  mov rdx, rdi
+  1400d00fa  test rcx, rcx
+  1400d00fd  cmovne rdx, rax
+  1400d0101  test rdx, rdx
+  1400d0104  mov rcx, rdi
+  1400d0107  je loc_1400d010d
+  1400d0109  lea rcx, [rdx + 0x60]
+loc_1400d010d:
+  1400d010d  mov r8b, 1
+  1400d0110  lea rdx, [rsp + 0x20]
+  1400d0115  call 0x14014e190                                     ; sub_14014e190
+  1400d011a  call 0x1403a41f0                                     ; game_alloc
+  1400d011f  lea r9, [rbp + 0xbf8]
+  1400d0126  mov r8, rax
+  1400d0129  mov edx, dword ptr [rsp + 0x2c]
+  1400d012d  lea rcx, [rsp + 0x70]
+  1400d0132  call 0x140084a40                                     ; sub_140084a40
+  1400d0137  nop
+  1400d0138  mov esi, edi
+  1400d013a  mov r14d, dword ptr [rsp + 0x2c]
+  1400d013f  nop
+loc_1400d0140:
+  1400d0140  cmp esi, r14d
+  1400d0143  je loc_1400d0174
+  1400d0145  movsxd rcx, esi
+  1400d0148  mov rax, qword ptr [rsp + 0x38]
+  1400d014d  mov rdx, qword ptr [rax + rcx*8]
+  1400d0151  mov eax, dword ptr [rsp + 0x7c]
+  1400d0155  inc eax
+  1400d0157  mov dword ptr [rsp + 0x7c], eax
+  1400d015b  dec eax
+  1400d015d  movsxd rcx, eax
+  1400d0160  imul rcx, rcx, 0xb98
+  1400d0167  add rcx, qword ptr [rbp - 0x78]
+  1400d016b  call 0x140119920                                     ; card_ref_init
+  1400d0170  inc esi
+  1400d0172  jmp loc_1400d0140
+loc_1400d0174:
+  1400d0174  cmp qword ptr [rbx + 0xd0], 0
+  1400d017c  je loc_1400d0864
+  1400d0182  mov rcx, qword ptr [rip + 0xb2d267]                  ; 0x140bfd3f0 g_game
+  1400d0189  lea rax, [rcx + 0x6b0]
+  1400d0190  mov rdx, rdi
+  1400d0193  test rcx, rcx
+  1400d0196  cmovne rdx, rax
+  1400d019a  test rdx, rdx
+  1400d019d  mov rsi, rdi
+  1400d01a0  je loc_1400d01a6
+  1400d01a2  lea rsi, [rdx + 0x60]
+loc_1400d01a6:
+  1400d01a6  mov ecx, 3
+  1400d01ab  call 0x140276670                                     ; grade_value
+  1400d01b0  mov r9d, 5
+  1400d01b6  mov r8d, eax
+  1400d01b9  movzx edx, word ptr [rbx + 4]
+  1400d01bd  mov rcx, rsi
+  1400d01c0  call 0x14014e2d0                                     ; sub_14014e2d0
+  1400d01c5  test al, al
+  1400d01c7  je loc_1400d01da
+  1400d01c9  mov edx, 0xa
+  1400d01ce  mov r8, rbx
+  1400d01d1  movzx ecx, word ptr [rbx + 4]
+  1400d01d5  call 0x140313080                                     ; fire_event
+loc_1400d01da:
+  1400d01da  mov rcx, qword ptr [rip + 0xb2d20f]                  ; 0x140bfd3f0 g_game
+  1400d01e1  lea rax, [rcx + 0x6b0]
+  1400d01e8  mov rdx, rdi
+  1400d01eb  test rcx, rcx
+  1400d01ee  cmovne rdx, rax
+  1400d01f2  test rdx, rdx
+  1400d01f5  mov rsi, rdi
+  1400d01f8  je loc_1400d01fe
+  1400d01fa  lea rsi, [rdx + 0x60]
+loc_1400d01fe:
+  1400d01fe  mov ecx, 3
+  1400d0203  call 0x140276670                                     ; grade_value
+  1400d0208  mov r9d, 1
+  1400d020e  mov r8d, eax
+  1400d0211  movzx edx, word ptr [rbx + 4]
+  1400d0215  mov rcx, rsi
+  1400d0218  call 0x14014e2d0                                     ; sub_14014e2d0
+  1400d021d  test al, al
+  1400d021f  je loc_1400d0232
+  1400d0221  mov edx, 0x42
+  1400d0226  mov r8, rbx
+  1400d0229  movzx ecx, word ptr [rbx + 4]
+  1400d022d  call 0x140313080                                     ; fire_event
+loc_1400d0232:
+  1400d0232  mov rcx, qword ptr [rip + 0xb2d1b7]                  ; 0x140bfd3f0 g_game
+  1400d0239  lea rax, [rcx + 0x6b0]
+  1400d0240  mov rdx, rdi
+  1400d0243  test rcx, rcx
+  1400d0246  cmovne rdx, rax
+  1400d024a  test rdx, rdx
+  1400d024d  mov rcx, rdi
+  1400d0250  je loc_1400d0256
+  1400d0252  lea rcx, [rdx + 0x60]
+loc_1400d0256:
+  1400d0256  mov r8d, 2
+  1400d025c  movzx edx, word ptr [rbx + 4]
+  1400d0260  call 0x14014e3f0                                     ; sub_14014e3f0
+  1400d0265  test al, al
+  1400d0267  je loc_1400d027a
+  1400d0269  mov edx, 0x43
+  1400d026e  mov r8, rbx
+  1400d0271  movzx ecx, word ptr [rbx + 4]
+  1400d0275  call 0x140313080                                     ; fire_event
+loc_1400d027a:
+  1400d027a  mov rcx, rbx
+  1400d027d  call 0x14011a2a0                                     ; sub_14011a2a0
+  1400d0282  test al, al
+  1400d0284  je loc_1400d029e
+  1400d0286  cmp word ptr [rbx + 0x10], 2
+  1400d028b  jne loc_1400d029e
+  1400d028d  mov edx, 0x82
+  1400d0292  mov r8, rbx
+  1400d0295  movzx ecx, word ptr [rbx + 4]
+  1400d0299  call 0x140313080                                     ; fire_event
+loc_1400d029e:
+  1400d029e  mov rcx, rbx
+  1400d02a1  call 0x14011a2a0                                     ; sub_14011a2a0
+  1400d02a6  test al, al
+  1400d02a8  je loc_1400d02c8
+  1400d02aa  movzx ecx, word ptr [rbx + 0x10]
+  1400d02ae  call 0x140125fc0                                     ; sub_140125fc0
+  1400d02b3  test al, al
+  1400d02b5  je loc_1400d02c8
+  1400d02b7  mov edx, 0x165
+  1400d02bc  mov r8, rbx
+  1400d02bf  movzx ecx, word ptr [rbx + 4]
+  1400d02c3  call 0x140313080                                     ; fire_event
+loc_1400d02c8:
+  1400d02c8  mov edx, 0xb
+  1400d02cd  mov r8, rbx
+  1400d02d0  movzx ecx, word ptr [rbx + 4]
+  1400d02d4  call 0x140313080                                     ; fire_event
+  1400d02d9  mov edx, 0x5e
+  1400d02de  mov r8, rbx
+  1400d02e1  movzx ecx, word ptr [rbx + 4]
+  1400d02e5  call 0x140313080                                     ; fire_event
+  1400d02ea  mov rcx, rbx
+  1400d02ed  call 0x14011a380                                     ; trigger_source_on_vc_check
+  1400d02f2  test al, al
+  1400d02f4  je loc_1400d03b5
+  1400d02fa  mov edx, 0x81
+  1400d02ff  mov r8, rbx
+  1400d0302  movzx ecx, word ptr [rbx + 4]
+  1400d0306  call 0x140313080                                     ; fire_event
+  1400d030b  mov edx, 0x9e
+  1400d0310  mov r8, rbx
+  1400d0313  movzx ecx, word ptr [rbx + 4]
+  1400d0317  call 0x140313080                                     ; fire_event
+  1400d031c  mov ecx, 3
+  1400d0321  call 0x140276670                                     ; grade_value
+  1400d0326  mov r8d, 5
+  1400d032c  mov edx, eax
+  1400d032e  mov ecx, dword ptr [rbx + 0x2c]
+  1400d0331  call 0x1402c8220                                     ; ecompare
+  1400d0336  test al, al
+  1400d0338  je loc_1400d034b
+  1400d033a  mov edx, 0x8e
+  1400d033f  mov r8, rbx
+  1400d0342  movzx ecx, word ptr [rbx + 4]
+  1400d0346  call 0x140313080                                     ; fire_event
+loc_1400d034b:
+  1400d034b  mov rcx, qword ptr [rip + 0xb2d09e]                  ; 0x140bfd3f0 g_game
+  1400d0352  lea rax, [rcx + 0x6b0]
+  1400d0359  mov rdx, rdi
+  1400d035c  test rcx, rcx
+  1400d035f  cmovne rdx, rax
+  1400d0363  test rdx, rdx
+  1400d0366  mov rcx, rdi
+  1400d0369  je loc_1400d036f
+  1400d036b  lea rcx, [rdx + 0x60]
+loc_1400d036f:
+  1400d036f  call 0x14014d5c0                                     ; sub_14014d5c0
+  1400d0374  test al, al
+  1400d0376  je loc_1400d03b5
+  1400d0378  mov rcx, qword ptr [rip + 0xb2d071]                  ; 0x140bfd3f0 g_game
+  1400d037f  lea rax, [rcx + 0x6b0]
+  1400d0386  mov rdx, rdi
+  1400d0389  test rcx, rcx
+  1400d038c  cmovne rdx, rax
+  1400d0390  test rdx, rdx
+  1400d0393  mov rcx, rdi
+  1400d0396  je loc_1400d039c
+  1400d0398  lea rcx, [rdx + 0x60]
+loc_1400d039c:
+  1400d039c  call 0x14014def0                                     ; sub_14014def0
+  1400d03a1  mov edx, 0x10e
+  1400d03a6  mov r9, rax
+  1400d03a9  mov r8, rbx
+  1400d03ac  movzx ecx, word ptr [rbx + 4]
+  1400d03b0  call 0x140313200                                     ; event_core_walk
+loc_1400d03b5:
+  1400d03b5  mov rcx, rbx
+  1400d03b8  call 0x14011a2a0                                     ; sub_14011a2a0
+  1400d03bd  test al, al
+  1400d03bf  je loc_1400d03e3
+  1400d03c1  mov edx, 0xdd
+  1400d03c6  mov r8, rbx
+  1400d03c9  movzx ecx, word ptr [rbx + 4]
+  1400d03cd  call 0x140313080                                     ; fire_event
+  1400d03d2  mov edx, 0x13e
+  1400d03d7  mov r8, rbx
+  1400d03da  movzx ecx, word ptr [rbx + 4]
+  1400d03de  call 0x140313080                                     ; fire_event
+loc_1400d03e3:
+  1400d03e3  mov rcx, qword ptr [rip + 0xb2d006]                  ; 0x140bfd3f0 g_game
+  1400d03ea  lea rax, [rcx + 0x6b0]
+  1400d03f1  mov rdx, rdi
+  1400d03f4  test rcx, rcx
+  1400d03f7  cmovne rdx, rax
+  1400d03fb  test rdx, rdx
+  1400d03fe  mov rcx, rdi
+  1400d0401  je loc_1400d0407
+  1400d0403  lea rcx, [rdx + 0x60]
+loc_1400d0407:
+  1400d0407  call 0x14014def0                                     ; sub_14014def0
+  1400d040c  mov r13, rax
+  1400d040f  mov ecx, dword ptr [rax + 0xc]
+  1400d0412  test ecx, ecx
+  1400d0414  je loc_1400d05da
+  1400d041a  mov r15d, edi
+  1400d041d  jle loc_1400d05da
+  1400d0423  mov r12, rdi
+  1400d0426  nop word ptr [rax + rax]
+loc_1400d0430:
+  1400d0430  mov rsi, qword ptr [r13 + 0x18]
+  1400d0434  add rsi, r12
+  1400d0437  mov rcx, qword ptr [rip + 0xb2cfb2]                  ; 0x140bfd3f0 g_game
+  1400d043e  lea rax, [rcx + 0x6b0]
+  1400d0445  mov rdx, rdi
+  1400d0448  test rcx, rcx
+  1400d044b  cmovne rdx, rax
+  1400d044f  test rdx, rdx
+  1400d0452  mov rcx, rdi
+  1400d0455  je loc_1400d045b
+  1400d0457  lea rcx, [rdx + 0x60]
+loc_1400d045b:
+  1400d045b  mov edx, r15d
+  1400d045e  call 0x14014d840                                     ; sub_14014d840
+  1400d0463  movzx r14d, al
+  1400d0467  mov rcx, qword ptr [rsi + 0xd0]
+  1400d046e  call 0x1401194b0                                     ; is_vanguard
+  1400d0473  test al, al
+  1400d0475  je loc_1400d04d4
+  1400d0477  mov edx, 0x25
+  1400d047c  mov r8, rbx
+  1400d047f  movzx ecx, word ptr [rbx + 4]
+  1400d0483  call 0x140313080                                     ; fire_event
+  1400d0488  mov edx, 0x7b
+  1400d048d  mov r8, rbx
+  1400d0490  movzx ecx, word ptr [rbx + 4]
+  1400d0494  call 0x140313080                                     ; fire_event
+  1400d0499  test r14b, r14b
+  1400d049c  je loc_1400d04af
+  1400d049e  mov edx, 0xa7
+  1400d04a3  mov r8, rbx
+  1400d04a6  movzx ecx, word ptr [rbx + 4]
+  1400d04aa  call 0x140313080                                     ; fire_event
+loc_1400d04af:
+  1400d04af  mov ecx, 3
+  1400d04b4  call 0x140276670                                     ; grade_value
+  1400d04b9  mov r8d, 1
+  1400d04bf  mov edx, eax
+  1400d04c1  mov ecx, dword ptr [rsi + 0x2c]
+  1400d04c4  call 0x1402c8220                                     ; ecompare
+  1400d04c9  test al, al
+  1400d04cb  je loc_1400d04f2
+  1400d04cd  mov edx, 0x5c
+  1400d04d2  jmp loc_1400d04e6
+loc_1400d04d4:
+  1400d04d4  movzx ecx, word ptr [rsi + 0x10]
+  1400d04d8  call 0x1401261d0                                     ; sub_1401261d0
+  1400d04dd  test al, al
+  1400d04df  je loc_1400d04f2
+  1400d04e1  mov edx, 0x31
+loc_1400d04e6:
+  1400d04e6  mov r8, rbx
+  1400d04e9  movzx ecx, word ptr [rbx + 4]
+  1400d04ed  call 0x140313080                                     ; fire_event
+loc_1400d04f2:
+  1400d04f2  mov rcx, rbx
+  1400d04f5  call 0x14011a380                                     ; trigger_source_on_vc_check
+  1400d04fa  test al, al
+  1400d04fc  je loc_1400d052d
+  1400d04fe  mov ecx, 3
+  1400d0503  call 0x140276670                                     ; grade_value
+  1400d0508  mov r8d, 1
+  1400d050e  mov edx, eax
+  1400d0510  mov ecx, dword ptr [rsi + 0x2c]
+  1400d0513  call 0x1402c8220                                     ; ecompare
+  1400d0518  test al, al
+  1400d051a  je loc_1400d052d
+  1400d051c  mov edx, 0x16e
+  1400d0521  mov r8, rbx
+  1400d0524  movzx ecx, word ptr [rbx + 4]
+  1400d0528  call 0x140313080                                     ; fire_event
+loc_1400d052d:
+  1400d052d  mov rcx, rbx
+  1400d0530  call 0x14011a2a0                                     ; sub_14011a2a0
+  1400d0535  test al, al
+  1400d0537  je loc_1400d0555
+  1400d0539  movzx ecx, word ptr [rbx + 4]
+  1400d053d  call 0x140126e60                                     ; sub_140126e60
+  1400d0542  movzx ecx, ax
+  1400d0545  mov r9, rbx
+  1400d0548  mov r8, rsi
+  1400d054b  mov edx, 0x122
+  1400d0550  call 0x140312ed0                                     ; fire_event_source
+loc_1400d0555:
+  1400d0555  test r14b, r14b
+  1400d0558  jne loc_1400d0590
+  1400d055a  movzx ecx, word ptr [rbx + 4]
+  1400d055e  call 0x140126e60                                     ; sub_140126e60
+  1400d0563  movzx ecx, ax
+  1400d0566  mov r8, rsi
+  1400d0569  mov edx, 0x130
+  1400d056e  call 0x140313080                                     ; fire_event
+  1400d0573  mov rcx, rbx
+  1400d0576  call 0x14011a380                                     ; trigger_source_on_vc_check
+  1400d057b  test al, al
+  1400d057d  je loc_1400d0590
+  1400d057f  mov edx, 0x131
+  1400d0584  mov r8, rbx
+  1400d0587  movzx ecx, word ptr [rbx + 4]
+  1400d058b  call 0x140313080                                     ; fire_event
+loc_1400d0590:
+  1400d0590  movzx ecx, word ptr [rbx + 4]
+  1400d0594  call 0x140126e60                                     ; sub_140126e60
+  1400d0599  movzx ecx, ax
+  1400d059c  mov r9, rbx
+  1400d059f  mov r8, rsi
+  1400d05a2  mov edx, 0x1a1
+  1400d05a7  call 0x140312ed0                                     ; fire_event_source
+  1400d05ac  mov edx, 0x12b
+  1400d05b1  mov r9, rsi
+  1400d05b4  mov r8, rbx
+  1400d05b7  movzx ecx, word ptr [rbx + 4]
+  1400d05bb  call 0x140312ed0                                     ; fire_event_source
+  1400d05c0  inc r15d
+  1400d05c3  add r12, 0xb98
+  1400d05ca  cmp r15d, dword ptr [r13 + 0xc]
+  1400d05ce  jl loc_1400d0430
+  1400d05d4  mov r12d, 0xb8
+loc_1400d05da:
+  1400d05da  mov r15d, dword ptr [rsp + 0x2c]
+  1400d05df  test r15d, r15d
+  1400d05e2  je loc_1400d06a9
+  1400d05e8  mov r14d, edi
+  1400d05eb  nop dword ptr [rax + rax]
+loc_1400d05f0:
+  1400d05f0  cmp r14d, r15d
+  1400d05f3  je loc_1400d06a9
+  1400d05f9  movsxd rcx, r14d
+  1400d05fc  mov rax, qword ptr [rsp + 0x38]
+  1400d0601  mov rsi, qword ptr [rax + rcx*8]
+  1400d0605  mov rcx, rbx
+  1400d0608  call 0x14011a380                                     ; trigger_source_on_vc_check
+  1400d060d  test al, al
+  1400d060f  je loc_1400d0632
+  1400d0611  mov rdx, rsi
+  1400d0614  lea rcx, [rbp + 0x10]
+  1400d0618  call 0x140119920                                     ; card_ref_init
+  1400d061d  mov edx, 0x79
+  1400d0622  mov r9, rbx
+  1400d0625  lea r8, [rbp + 0x10]
+  1400d0629  movzx ecx, word ptr [rbx + 4]
+  1400d062d  call 0x140312ed0                                     ; fire_event_source
+loc_1400d0632:
+  1400d0632  mov rcx, rbx
+  1400d0635  call 0x14011a2a0                                     ; sub_14011a2a0
+  1400d063a  test al, al
+  1400d063c  je loc_1400d065f
+  1400d063e  mov rdx, rsi
+  1400d0641  lea rcx, [rbp + 0x10]
+  1400d0645  call 0x140119920                                     ; card_ref_init
+  1400d064a  mov edx, 0xa0
+  1400d064f  mov r9, rbx
+  1400d0652  lea r8, [rbp + 0x10]
+  1400d0656  movzx ecx, word ptr [rbx + 4]
+  1400d065a  call 0x140312ed0                                     ; fire_event_source
+loc_1400d065f:
+  1400d065f  mov rdx, rsi
+  1400d0662  lea rcx, [rbp + 0x10]
+  1400d0666  call 0x140119920                                     ; card_ref_init
+  1400d066b  mov edx, 0x15
+  1400d0670  mov r9, rbx
+  1400d0673  lea r8, [rbp + 0x10]
+  1400d0677  movzx ecx, word ptr [rbx + 4]
+  1400d067b  call 0x140312ed0                                     ; fire_event_source
+  1400d0680  mov rdx, rsi
+  1400d0683  lea rcx, [rbp + 0x10]
+  1400d0687  call 0x140119920                                     ; card_ref_init
+  1400d068c  mov edx, 0x19d
+  1400d0691  mov r9, rbx
+  1400d0694  lea r8, [rbp + 0x10]
+  1400d0698  movzx ecx, word ptr [rbx + 4]
+  1400d069c  call 0x140312ed0                                     ; fire_event_source
+  1400d06a1  inc r14d
+  1400d06a4  jmp loc_1400d05f0
+loc_1400d06a9:
+  1400d06a9  call 0x1403a41f0                                     ; game_alloc
+  1400d06ae  mov qword ptr [rsp + 0x48], rax
+  1400d06b3  mov qword ptr [rsp + 0x54], rdi
+  1400d06b8  mov qword ptr [rsp + 0x60], rdi
+  1400d06bd  mov rcx, qword ptr [rax]
+  1400d06c0  mov r9, qword ptr [rcx + 8]
+  1400d06c4  lea r8, [rsp + 0x68]
+  1400d06c9  mov edx, 0x85540
+  1400d06ce  mov rcx, rax
+  1400d06d1  call r9
+  1400d06d4  mov rsi, rax
+  1400d06d7  test rax, rax
+  1400d06da  jne loc_1400d0702
+  1400d06dc  xorps xmm0, xmm0
+  1400d06df  movups xmmword ptr [rbp - 0x60], xmm0
+  1400d06e3  lea rax, [rip + 0x5dae7e]                            ; 0x1406ab568 "bad allocation"
+  1400d06ea  mov qword ptr [rbp - 0x60], rax
+  1400d06ee  lea rax, [rip + 0x5dae33]                            ; 0x1406ab528 vtable std::exception
+  1400d06f5  mov qword ptr [rbp - 0x68], rax
+  1400d06f9  lea rcx, [rbp - 0x60]
+  1400d06fd  call 0x14060280c                                     ; sub_140602800+0xc
+loc_1400d0702:
+  1400d0702  mov rdx, qword ptr [rsp + 0x60]
+  1400d0707  test rdx, rdx
+  1400d070a  je loc_1400d0755
+  1400d070c  mov eax, r12d
+  1400d070f  cmp dword ptr [rsp + 0x58], r12d
+  1400d0714  cmovl eax, dword ptr [rsp + 0x58]
+  1400d0719  cdqe
+  1400d071b  imul r8, rax, 0xb98
+  1400d0722  mov rcx, rsi
+  1400d0725  call 0x140602818                                     ; sub_140602800+0x18
+  1400d072a  movsxd rdx, dword ptr [rsp + 0x58]
+  1400d072f  mov rcx, qword ptr [rsp + 0x48]
+  1400d0734  mov rax, qword ptr [rcx]
+  1400d0737  imul r8, rdx, 0xb98
+  1400d073e  mov rdx, qword ptr [rsp + 0x60]
+  1400d0743  call qword ptr [rax + 0x30]
+  1400d0746  mov eax, dword ptr [rsp + 0x54]
+  1400d074a  cmp eax, r12d
+  1400d074d  cmovg eax, r12d
+  1400d0751  mov dword ptr [rsp + 0x54], eax
+loc_1400d0755:
+  1400d0755  mov qword ptr [rsp + 0x60], rsi
+  1400d075a  mov dword ptr [rsp + 0x58], r12d
+  1400d075f  xorps xmm0, xmm0
+  1400d0762  xor eax, eax
+  1400d0764  movups xmmword ptr [rbp - 0x50], xmm0
+  1400d0768  movups xmmword ptr [rbp - 0x40], xmm0
+  1400d076c  movups xmmword ptr [rbp - 0x30], xmm0
+  1400d0770  movups xmmword ptr [rbp - 0x20], xmm0
+  1400d0774  movups xmmword ptr [rbp - 0x10], xmm0
+  1400d0778  mov qword ptr [rbp], rax
+  1400d077c  mov eax, 7
+  1400d0781  mov word ptr [rbp - 0x4e], ax
+  1400d0785  mov rcx, qword ptr [rip + 0xb2cc64]                  ; 0x140bfd3f0 g_game
+  1400d078c  lea rax, [rcx + 0x6b0]
+  1400d0793  mov rdx, rdi
+  1400d0796  test rcx, rcx
+  1400d0799  cmovne rdx, rax
+  1400d079d  test rdx, rdx
+  1400d07a0  mov rcx, rdi
+  1400d07a3  je loc_1400d07a9
+  1400d07a5  lea rcx, [rdx + 0x60]
+loc_1400d07a9:
+  1400d07a9  lea r9, [rsp + 0x48]
+  1400d07ae  xor r8d, r8d
+  1400d07b1  lea rdx, [rbp - 0x50]
+  1400d07b5  call 0x14014dd20                                     ; sub_14014dd20
+  1400d07ba  test al, al
+  1400d07bc  je loc_1400d07eb
+  1400d07be  mov edx, 0x6b
+  1400d07c3  lea r9, [rsp + 0x48]
+  1400d07c8  mov r8, rbx
+  1400d07cb  movzx ecx, word ptr [rbx + 4]
+  1400d07cf  call 0x140313200                                     ; event_core_walk
+  1400d07d4  mov edx, 0x15b
+  1400d07d9  lea r9, [rsp + 0x48]
+  1400d07de  mov r8, rbx
+  1400d07e1  movzx ecx, word ptr [rbx + 4]
+  1400d07e5  call 0x140313200                                     ; event_core_walk
+  1400d07ea  nop
+loc_1400d07eb:
+  1400d07eb  movsxd rcx, dword ptr [rsp + 0x54]
+  1400d07f0  test ecx, ecx
+  1400d07f2  jns loc_1400d081a
+  1400d07f4  imul rbx, rcx, 0xb98
+  1400d07fb  neg ecx
+  1400d07fd  mov esi, ecx
+  1400d07ff  nop
+loc_1400d0800:
+  1400d0800  mov rcx, qword ptr [rsp + 0x60]
+  1400d0805  add rcx, rbx
+  1400d0808  call 0x1401199a0                                     ; sub_1401199a0
+  1400d080d  add rbx, 0xb98
+  1400d0814  sub rsi, 1
+  1400d0818  jne loc_1400d0800
+loc_1400d081a:
+  1400d081a  mov dword ptr [rsp + 0x54], edi
+  1400d081e  mov rsi, qword ptr [rsp + 0x60]
+  1400d0823  test rsi, rsi
+  1400d0826  je loc_1400d085d
+  1400d0828  mov eax, edi
+  1400d082a  movsxd rbx, dword ptr [rsp + 0x58]
+  1400d082f  test ebx, ebx
+  1400d0831  cmovs eax, ebx
+  1400d0834  cdqe
+  1400d0836  imul r8, rax, 0xb98
+  1400d083d  mov rdx, rsi
+  1400d0840  xor ecx, ecx
+  1400d0842  call 0x140602818                                     ; sub_140602800+0x18
+  1400d0847  mov rcx, qword ptr [rsp + 0x48]
+  1400d084c  mov rax, qword ptr [rcx]
+  1400d084f  imul r8, rbx, 0xb98
+  1400d0856  mov rdx, rsi
+  1400d0859  call qword ptr [rax + 0x30]
+  1400d085c  nop
+loc_1400d085d:
+  1400d085d  mov r15, qword ptr [rbp + 0xbf0]
+loc_1400d0864:
+  1400d0864  mov rax, qword ptr [rip + 0xb2cb85]                  ; 0x140bfd3f0 g_game
+  1400d086b  mov rcx, qword ptr [rax + 0x690]
+  1400d0872  test rcx, rcx
+  1400d0875  jne loc_1400d087c
+  1400d0877  mov rbx, rdi
+  1400d087a  jmp loc_1400d0884
+loc_1400d087c:
+  1400d087c  call 0x1400549b0                                     ; fighter_of
+  1400d0881  mov rbx, rax
+loc_1400d0884:
+  1400d0884  xor edx, edx
+  1400d0886  lea rcx, [rbp + 0x10]
+  1400d088a  call 0x140119920                                     ; card_ref_init
+  1400d088f  mov edx, 0x10
+  1400d0894  lea r8, [rbp + 0x10]
+  1400d0898  movzx ecx, word ptr [rbx + 0x440]
+  1400d089f  call 0x140313080                                     ; fire_event
+  1400d08a4  mov rax, qword ptr [rip + 0xb2cb45]                  ; 0x140bfd3f0 g_game
+  1400d08ab  mov rcx, qword ptr [rax + 0x698]
+  1400d08b2  test rcx, rcx
+  1400d08b5  jne loc_1400d08bc
+  1400d08b7  mov rbx, rdi
+  1400d08ba  jmp loc_1400d08c4
+loc_1400d08bc:
+  1400d08bc  call 0x1400549b0                                     ; fighter_of
+  1400d08c1  mov rbx, rax
+loc_1400d08c4:
+  1400d08c4  xor edx, edx
+  1400d08c6  lea rcx, [rbp + 0x10]
+  1400d08ca  call 0x140119920                                     ; card_ref_init
+  1400d08cf  mov edx, 0x10
+  1400d08d4  lea r8, [rbp + 0x10]
+  1400d08d8  movzx ecx, word ptr [rbx + 0x440]
+  1400d08df  call 0x140313080                                     ; fire_event
+  1400d08e4  mov rax, qword ptr [r15]
+  1400d08e7  mov edx, 2
+  1400d08ec  mov rcx, r15
+  1400d08ef  call qword ptr [rax + 0x128]
+  1400d08f5  nop
+  1400d08f6  movsxd rcx, dword ptr [rsp + 0x7c]
+  1400d08fb  test ecx, ecx
+  1400d08fd  jns loc_1400d0929
+  1400d08ff  imul rbx, rcx, 0xb98
+  1400d0906  neg ecx
+  1400d0908  mov esi, ecx
+  1400d090a  nop word ptr [rax + rax]
+loc_1400d0910:
+  1400d0910  mov rcx, qword ptr [rbp - 0x78]
+  1400d0914  add rcx, rbx
+  1400d0917  call 0x1401199a0                                     ; sub_1401199a0
+  1400d091c  add rbx, 0xb98
+  1400d0923  sub rsi, 1
+  1400d0927  jne loc_1400d0910
+loc_1400d0929:
+  1400d0929  mov dword ptr [rsp + 0x7c], edi
+  1400d092d  mov rsi, qword ptr [rbp - 0x78]
+  1400d0931  test rsi, rsi
+  1400d0934  je loc_1400d0976
+  1400d0936  mov eax, edi
+  1400d0938  movsxd rbx, dword ptr [rbp - 0x80]
+  1400d093c  test ebx, ebx
+  1400d093e  cmovs eax, ebx
+  1400d0941  cdqe
+  1400d0943  imul r8, rax, 0xb98
+  1400d094a  mov rdx, rsi
+  1400d094d  xor ecx, ecx
+  1400d094f  call 0x140602818                                     ; sub_140602800+0x18
+  1400d0954  mov rcx, qword ptr [rsp + 0x70]
+  1400d0959  mov rax, qword ptr [rcx]
+  1400d095c  imul r8, rbx, 0xb98
+  1400d0963  mov rdx, rsi
+  1400d0966  call qword ptr [rax + 0x30]
+  1400d0969  mov eax, dword ptr [rsp + 0x7c]
+  1400d096d  test eax, eax
+  1400d096f  cmovg eax, edi
+  1400d0972  mov dword ptr [rsp + 0x7c], eax
+loc_1400d0976:
+  1400d0976  mov qword ptr [rbp - 0x78], rdi
+  1400d097a  mov dword ptr [rbp - 0x80], edi
+  1400d097d  mov qword ptr [rsp + 0x70], rdi
+  1400d0982  movsxd rax, dword ptr [rsp + 0x2c]
+  1400d0987  test eax, eax
+  1400d0989  jns loc_1400d09b6
+  1400d098b  mov rcx, rax
+  1400d098e  shl rcx, 3
+  1400d0992  neg eax
+  1400d0994  mov edx, eax
+  1400d0996  nop word ptr [rax + rax]
+loc_1400d09a0:
+  1400d09a0  mov rax, qword ptr [rsp + 0x38]
+  1400d09a5  xor r8d, r8d
+  1400d09a8  mov qword ptr [rcx + rax], r8
+  1400d09ac  lea rcx, [rcx + 8]
+  1400d09b0  sub rdx, 1
+  1400d09b4  jne loc_1400d09a0
+loc_1400d09b6:
+  1400d09b6  mov dword ptr [rsp + 0x2c], edi
+  1400d09ba  mov rsi, qword ptr [rsp + 0x38]
+  1400d09bf  test rsi, rsi
+  1400d09c2  je loc_1400d09f6
+  1400d09c4  movsxd rbx, dword ptr [rsp + 0x30]
+  1400d09c9  test ebx, ebx
+  1400d09cb  cmovs edi, ebx
+  1400d09ce  movsxd r8, edi
+  1400d09d1  shl r8, 3
+  1400d09d5  mov rdx, rsi
+  1400d09d8  xor ecx, ecx
+  1400d09da  call 0x140602818                                     ; sub_140602800+0x18
+  1400d09df  mov rcx, qword ptr [rsp + 0x20]
+  1400d09e4  mov rax, qword ptr [rcx]
+  1400d09e7  lea r8, [rbx*8]
+  1400d09ef  mov rdx, rsi
+  1400d09f2  call qword ptr [rax + 0x30]
+  1400d09f5  nop
+loc_1400d09f6:
+  1400d09f6  mov rbx, qword ptr [rsp + 0xd00]
+  1400d09fe  add rsp, 0xcb0
+  1400d0a05  pop r15
+  1400d0a07  pop r14
+  1400d0a09  pop r13
+  1400d0a0b  pop r12
+  1400d0a0d  pop rdi
+  1400d0a0e  pop rsi
+  1400d0a0f  pop rbp
+  1400d0a10  ret

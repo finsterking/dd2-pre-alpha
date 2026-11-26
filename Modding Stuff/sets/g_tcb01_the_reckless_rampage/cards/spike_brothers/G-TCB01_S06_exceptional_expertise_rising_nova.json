@@ -1,0 +1,64 @@
+{
+  "code": "G-TCB01/S06",
+  "id": 22306,
+  "base": "BT01/020",
+  "ability_table": "BT09",
+  "name": "Exceptional Expertise, Rising Nova",
+  "name_jp": "逸材 ライジング・ノヴァ",
+  "reading_jp": "逸材 ライジング・ノヴァ",
+  "flavor": "",
+  "illustrator": "touge369",
+  "art": "../../art/printed/G-TCB01_S06_en.png",
+  "art_jp": "../../art/printed/G-TCB01_S06_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 10,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26075#0",
+      "_note": "Super mod row G-TCB01/009#0 (their card 26075), imported as is",
+      "text": "{AUTO}{{VC}}{GB:2}:[Choose a card from your hand, and put it into your soul] When this unit attacks a vanguard, you may pay the cost. If you do, search your deck for up to one card, call it to an open {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}【{VC}】{GB:2}：[手札から１枚選び、ソウルに置く]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、山札から１枚まで探し、ユニットのいない{RC}にコールし、その山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "super:26075#1",
+      "_note": "Super mod row G-TCB01/009#1 (their card 26075), imported as is",
+      "text": "{AUTO}{{VC}}:During your turn, when your G unit {i:30}, choose up to one of your vanguards, until end of turn, it gets \"{AUTO}{{VC}}:[{CB:1} & Choose a card from your hand, and put it into your soul] When this unit attacks a vanguard, you may pay the cost. If you do, search your deck for up to one card, call it to an open {RC}, shuffle your deck, and that unit gets {POWER}5000 until end of turn.\".",
+      "text_jp": "{AUTO}【{VC}】：あなたのターン中、あなたのＧユニットが{i:30}した時、あなたのヴァンガードを１枚まで選び、『{AUTO}【{VC}】：[{CB:1}，手札から１枚選び、ソウルに置く]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、山札から１枚まで探し、ユニットのいない{RC}にコールし、その山札をシャッフルし、そのターン中、そのユニットの{POWER}5000。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:26075#2",
+      "_note": "Super mod hidden row G-TCB01/009#2 (granted)",
+      "set": {
+        "steps[0].effects[1].amount": 5000,
+        "steps[0].effects[2].amount": 0,
+        "steps[0].effects[1].target": "0x1f0000",
+        "steps[0].effects[1].duration": 1,
+        "steps[0].effects[2].duration": 0,
+        "steps[0].effects[1].action": 1,
+        "steps[0].effects[2].action": 12,
+        "steps[0].effects[2].target": 1
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-TCB01/009"
+}

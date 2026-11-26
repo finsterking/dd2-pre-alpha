@@ -1,0 +1,59 @@
+{
+  "code": "PR/0236",
+  "id": 27131,
+  "base": "BT08/065",
+  "ability_table": "BT09",
+  "name": "Dandelion Musketeer, Mirkka",
+  "name_jp": "タンポポの銃士 ミルッカ",
+  "reading_jp": "タンポポの銃士 ミルッカ",
+  "flavor": "",
+  "art": "../../art/printed/PR_0236_en.png",
+  "art_jp": "../../art/printed/PR_0236_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:4275#0",
+      "set": {
+        "steps[0].conditions[1].kind": 1000,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].index": 0,
+        "steps[0].conditions[1].subject": 370,
+        "steps[0].conditions[1].subject_value": 1,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0
+      },
+      "_note": "Super 4275#0 + condition 1000 subject 370 (engine pr04.c: your deck shuffled by your card's effect this turn), flags 1 = by your card",
+      "_close": "exact (engine pr04.c history 370; add-on engines only, from the engine build that ships pr04.c)",
+      "text": "{AUTO}{{RC}}:When this unit boosts ({i:38}) a 《Neo Nectar》, if you have a 《Neo Nectar》 vanguard, if your deck had been shuffled due to an effect from one of your cards during this turn, the boosted ({i:38}) unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットが《ネオネクタール》を{i:38}（ブースト）した時、あなたの《ネオネクタール》のヴァンガードがいて、そのターン中、あなたのカードの効果で、あなたの山札がシャッフルされていたなら、そのバトル中、{i:38}（ブースト）されたユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0236",
+    "base_score": 208
+  }
+}

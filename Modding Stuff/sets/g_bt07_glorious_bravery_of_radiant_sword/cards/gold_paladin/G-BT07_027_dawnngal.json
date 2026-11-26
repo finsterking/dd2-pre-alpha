@@ -1,0 +1,86 @@
+{
+  "code": "G-BT07/027",
+  "id": 23027,
+  "base": "BT09/007",
+  "ability_table": "BT09",
+  "name": "Dawnngal",
+  "name_jp": "どーんがる",
+  "reading_jp": "どーんがる",
+  "flavor": "",
+  "illustrator": "Eel",
+  "art": "../../art/printed/G-BT07_027_en.png",
+  "art_jp": "../../art/printed/G-BT07_027_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 55,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31173#0",
+      "_note": "Super mod row G-BT07/027#0 (their card 31173), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[1].kind = 1000, steps[0].conditions[1].zone = 0, steps[0].conditions[1].subject = 50",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 1000,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].subject": 50
+      },
+      "text": "{CONT}{{RC}}{GB:1} Unite (This ability is active if you have called two or more cards to {RC} or {GC} during this turn):This unit gets \"Intercept ({i:37})\" and \"{AUTO}:When this unit intercepts ({i:37}), this unit gets {SHIELD}5000 until end of that battle.\".",
+      "text_jp": "{CONT}【{RC}】{GB:1}結束（このターン中、あなたが{RC}か{GC}に２枚以上コールしていれば有効）：このユニットは、『インターセプト』と『{AUTO}：このユニットがインターセプトした時、そのバトル中、このユニットの{SHIELD}5000。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:31173#1",
+      "_note": "Super mod row G-BT07/027#1 (their card 31173), imported as is",
+      "text": "{AUTO}:When this unit is placed on {RC}, this unit gets \"Boost ({i:38})\" until end of turn.",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時、そのターン中、このユニットは『ブースト』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:31173#2",
+      "_note": "Super mod hidden row G-BT07/027#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 59
+      },
+      "_close": "exact",
+      "_note": "Unite marker row: keyword 59 (filter 8 = 59 reads it; the Unite row itself carries GB = 15 / 16)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT07_027EN",
+    "base_score": 209
+  }
+}

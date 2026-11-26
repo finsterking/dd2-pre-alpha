@@ -1,0 +1,93 @@
+{
+  "code": "G-BT08/S15",
+  "id": 22795,
+  "base": "BT03/018",
+  "ability_table": "BT09",
+  "name": "Blue Sky Knight, Altmile",
+  "name_jp": "青天の騎士 アルトマイル",
+  "reading_jp": "青天の騎士 アルトマイル",
+  "flavor": "",
+  "illustrator": "DESIGN: 竜徹 ILLUST: イシバシヨウスケ",
+  "art": "../../art/printed/G-BT08_S15_en.png",
+  "art_jp": "../../art/printed/G-BT08_S15_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB01/004#2",
+      "entries": {
+        "steps[0].effects[1]": "EB01/004#2:steps[0].effects[0]"
+      },
+      "set": {
+        "steps[0].effects[0].target_filters": 0,
+        "steps[0].effects[0].target_filter": 0,
+        "steps[0].effects[0].target_filter_value": 0,
+        "steps[0].effects[0].amount": 5000,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].target_filters": 0,
+        "steps[0].effects[1].target_filter": 0,
+        "steps[0].effects[1].target_filter_value": 0,
+        "steps[0].effects[1].amount": 5000,
+        "keyword": 16
+      },
+      "_note": "EB01/004#2 (CONT VC during your turn: front row rear-guards 0x30007 +N) without its clan filter, +5000, and the same on this unit (0x210000): all units in the front row; Generation Break 2 = keyword 16",
+      "text": "{CONT}{{VC}}{GB:2}(This ability is active if you have two or more face up G units in total on your {VC} or G zone):During your turn, all of the units in your front row get {POWER}5000.",
+      "text_jp": "{CONT}【{VC}】{GB:2}（あなたの{VC}かＧゾーンに表のＧユニットが２枚以上で有効）：あなたのターン中、あなたの前列のユニットすべての{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "DZ-BT06/FFR17#1",
+      "entries": {
+        "steps[0].selects[0]": "D-LBT04/007#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT04/002#0:steps[0].effects[0]",
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]"
+      },
+      "set": {
+        "steps": 2,
+        "steps[1].selects[0].zone": "0x10001",
+        "steps[1].selects[0].filters": 0,
+        "steps[1].selects[0].filter": 0,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[1].selects[0].number": "0x20001",
+        "steps[1].selects[0].chooser": 256,
+        "steps[1].effects[0].amount": 5000,
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].selects[0].filter2": 0,
+        "steps[0].selects[0].filter2_value": 0,
+        "steps[0].selects[0].place": 0,
+        "steps[0].selects[0].number": "0x20002",
+        "steps[0].selects[0].chooser": 256,
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x10001"
+      },
+      "clear": [
+        "steps[1].costs[0]"
+      ],
+      "_note": "DZ-BT06/FFR17#1 (VC: your G unit strides during your turn, [CB1], may pay): up to two cards from hand called (D-LBT04/007#1's hand select, no filters), then BT09/092#0's step: up to two of your units +5000 EOT",
+      "steps": {
+        "1": "BT09/092#0:0"
+      },
+      "_close": "exact: 'call them to separate RC' = place 0 in call mode, as retail BT02/011#1, EB02/001#2, BT09/001#0 (place 1 = open RC only, D-LBT04/007#1)",
+      "text": "{AUTO}{{VC}}:[{CB:1}] During your turn, when your G unit {i:30}, you may pay the cost. If you do, choose up to two cards from your hand, call them to separate {RC}, choose up to two of your units, and those units get {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]あなたのターン中、あなたのＧユニットが{i:30}した時、コストを払ってよい。払ったら、あなたの手札から２枚まで選び、別々の{RC}にコールし、あなたのユニットを２枚まで選び、そのターン中、{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-TD02/002"
+}

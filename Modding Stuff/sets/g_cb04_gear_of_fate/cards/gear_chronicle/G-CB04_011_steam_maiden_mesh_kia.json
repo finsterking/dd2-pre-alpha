@@ -1,0 +1,67 @@
+{
+  "code": "G-CB04/011",
+  "id": 23461,
+  "base": "BT09/042",
+  "ability_table": "BT09",
+  "name": "Steam Maiden, Mesh-kia",
+  "name_jp": "スチームメイデン メスキア",
+  "reading_jp": "スチームメイデン メスキア",
+  "flavor": "",
+  "illustrator": "田所哲平",
+  "art": "../../art/printed/G-CB04_011_en.png",
+  "art_jp": "../../art/printed/G-CB04_011_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 14,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14621#0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "triggers[0].event": 210,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 915,
+        "triggers[0].filter_value": 0,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "steps[0].conditions[1].zone": 0
+      },
+      "_note": "Super row 14621#0 on event 210 + trigger filter 915 value 0 (placed by a time leap, from the deck), their 1074 dropped",
+      "_close": "exact (test engine filter 915, item 15; shortcut: the time-leap card's other abilities that turn count too)",
+      "text": "{AUTO}{GB:1}:[{REST} this unit] When this unit is placed on {RC} from your deck due to time leap, you may pay the cost. If you do, draw a card, choose one of your other units, and it gets {POWER}4000 until end of turn.",
+      "text_jp": "{AUTO}{GB:1}：[このユニットを{REST}する]タイムリープで、このユニットが山札から{RC}に登場した時、コストを払ってよい。払ったら、１枚引き、他のあなたのユニットを１枚選び、そのターン中、{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gearoid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GCB04_011EN",
+    "base_score": 139
+  }
+}

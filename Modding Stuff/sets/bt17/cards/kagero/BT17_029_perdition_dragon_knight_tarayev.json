@@ -1,0 +1,64 @@
+{
+  "code": "BT17/029",
+  "id": 12729,
+  "base": "BT01/014",
+  "ability_table": "BT09",
+  "name": "Perdition Dragon Knight, Tarayev",
+  "name_jp": "煉獄竜騎士 タラーエフ",
+  "reading_jp": "煉獄竜騎士 タラーエフ",
+  "flavor": "",
+  "illustrator": "DaisukeIzuka",
+  "art": "../../art/printed/BT17_029_en.png",
+  "art_jp": "../../art/printed/BT17_029_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-LBT01/053#0",
+      "set": {
+        "triggers[0].event": "0x1100047",
+        "steps[0].effects[0].amount": 5000,
+        "steps[0].conditions[0].kind": 1093,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "_note": "D-LBT01/053#0 (RC: on an event, +N EOT) on event 0x1100047 (71 + marker 0x110: your opponent's rear-guard in this unit's column put into the drop zone), +5000, condition 1013",
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "text": "{AUTO}{{RC}}:When your opponent's rear-guard in the same column as this unit is put into the drop zone, if your vanguard is Legion, this unit gains {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：このユニットと同じ縦列にいる相手のリアガードがドロップゾーンに置かれた時、あなたのヴァンガードが双闘しているなら、そのターン中、このユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT17_029EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "code": "G-BT10/009",
+  "id": 25109,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Exxcessive Battler, Victor",
+  "name_jp": "ムッチャバトラー ビクトール",
+  "reading_jp": "ムッチャバトラー ビクトール",
+  "flavor": "",
+  "illustrator": "DESIGN: たにめそ ILLUST: funbolt",
+  "art": "../../art/printed/G-BT10_009_en.png",
+  "art_jp": "../../art/printed/G-BT10_009_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15579#0",
+      "_note": "Super mod row G-BT10/009#0 (their card 15579), imported as is; remapped keyword = 16, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 16,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "Rush‐{AUTO}{{VC}/{RC}}{GB:2}:When this unit {STAND} due to the effect of your card, all of the units in your front row get {POWER}2000 until end of turn.",
+      "text_jp": "闘魂-{AUTO}【{VC}/{RC}】{GB:2}：あなたのカードの効果で、このユニットが{STAND}した時、そのターン中、あなたの前列のユニットすべての{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:15579#1",
+      "_note": "Super mod row G-BT10/009#1 (their card 15579), imported as is",
+      "text": "{AUTO}{{VC}}:When your G unit {i:30} during your turn, choose one of your vanguards, and until end of turn, it gets \"{AUTO}{{VC}}{1/TURN}:[{SB:1}] When this unit attacks a vanguard, you may pay the cost. If you do, choose one of your rear-guards with the rush ability, and {STAND} all of your rear-guards in the same column as that unit.\".",
+      "text_jp": "{AUTO}【{VC}】：あなたのターン中、あなたのＧユニットが{i:30}した時、あなたのヴァンガードを１枚選び、そのターン中、『{AUTO}【{VC}】{1/TURN}：[{SB:1}]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、あなたの闘魂能力を持つリアガードを１枚選び、そのユニットと同じ縦列にいるあなたのリアガードすべてを{STAND}する。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:15579#2",
+      "_note": "Super mod hidden row G-BT10/009#2 (granted)",
+      "set": {
+        "steps[0].selects[0].filter": 8,
+        "steps[0].selects[0].filter_value": 51
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 51
+      },
+      "_close": "exact",
+      "_note": "Rush marker row: keyword 51 (filter 8 = 51 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GBT10_009EN",
+    "base_score": 209
+  }
+}

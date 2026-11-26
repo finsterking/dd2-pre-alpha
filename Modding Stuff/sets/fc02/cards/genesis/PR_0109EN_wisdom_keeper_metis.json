@@ -1,0 +1,109 @@
+{
+  "code": "PR/0109EN",
+  "id": 32031,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Wisdom Keeper, Metis",
+  "name_jp": "英知の守り手 メーティス",
+  "reading_jp": "英知の守り手 メーティス",
+  "flavor": "",
+  "illustrator": "三好載克",
+  "art": "../../art/printed/PR_0109EN_en.png",
+  "art_jp": "../../art/printed/PR_0109EN_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 24,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "entries": {
+        "steps[0].selects[0]": "BT04/013#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/012#1:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT03/055#0:steps[0].effects[0]",
+        "steps[0].effects[2]": "BT09/092#0:steps[0].effects[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": "0x10000",
+        "triggers[0].event": 5,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 16,
+        "triggers[0].filter_value": 7,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].selects[0].zone": "0x20001",
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].effects[0].target": 1,
+        "steps[0].effects[0].action": 5,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].duration": 0,
+        "steps[0].effects[1].target": 1,
+        "steps[0].effects[1].action": 7,
+        "steps[0].effects[1].amount": 3,
+        "steps[0].effects[1].duration": 0,
+        "steps[0].effects[2].target": "0x1b0000",
+        "steps[0].effects[2].action": 1,
+        "steps[0].effects[2].amount": 10000,
+        "steps[0].effects[2].duration": 1
+      },
+      "_note": "promo (EN): FC02/024's frame (event 5 rode upon + clan filter, LB4, [CB1]): draw one, Soul Charge 3, your vanguard +10000 EOT",
+      "text": "{AUTO}{LB:4}(This ability is active if you have four or more damage):[{CB:1}] When a <<Genesis>> rides this unit, you may pay the cost. If you do, draw a card, Soul-Charge 3, choose your vanguard, and that unit gets {POWER}10000 until end of turn.",
+      "text_jp": "{AUTO}{LB:4}(This ability is active if you have four or more damage):[{CB:1}] When a <<Genesis>> rides this unit, you may pay the cost. If you do, draw a card, Soul-Charge 3, choose your vanguard, and that unit gets {POWER}10000 until end of turn.",
+      "_hand": true
+    },
+    {
+      "from": "BT04/018#1",
+      "entries": {
+        "steps[0].effects[1]": "BT03/055#0:steps[0].effects[0]"
+      },
+      "set": {
+        "steps[0].effects[0].amount": 1000,
+        "steps[0].effects[1].target": 1,
+        "steps[0].effects[1].action": 7,
+        "steps[0].effects[1].amount": 1,
+        "steps[0].effects[1].duration": 0
+      },
+      "_note": "promo (EN): BT04/018#1 (VC: attacks a vanguard): Soul Charge 1 and this unit +1000 EOB",
+      "text": "{AUTO}{{VC}}:When this unit attacks a vanguard, Soul-Charge 1, and this unit gets {POWER}1000 until end of that battle.",
+      "text_jp": "{AUTO}{{VC}}:When this unit attacks a vanguard, Soul-Charge 1, and this unit gets {POWER}1000 until end of that battle.",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Golem"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0109",
+    "base_score": 139
+  }
+}

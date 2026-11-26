@@ -1,0 +1,119 @@
+{
+  "code": "D-BT12/EX08",
+  "id": 18048,
+  "base": "D-BT12/083",
+  "name": "Shining Smile, Yotsuba Nakano",
+  "name_jp": "輝く笑顔 中野四葉",
+  "reading_jp": "カガヤクエガオ ナカノヨツバ",
+  "flavor": "Yes! Leave it to me!",
+  "flavor_jp": "",
+  "illustrator": "©春場ねぎ・講談社／映画「五等分の花嫁」製作委員会",
+  "art": "art/DZ-BT02_EX08_en.png",
+  "art_jp": "art/D-BT12_EX08_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Keter Sanctuary",
+    "grade": 2,
+    "power": 10000,
+    "shield": 5000,
+    "race": 82,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 2,
+    "persona": 0,
+    "attack": "HeartMeteorite"
+  },
+  "copies": 4,
+  "_collab": "quintuplets",
+  "_card_kind": "Normal Unit",
+  "_en_print": "DZ-BT02/EX08EN",
+  "abilities": [
+    {
+      "from": "DZ-BT01/094#0",
+      "entries": {
+        "steps[0].conditions[0]": "D-BT06/073#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "D-BT01/004#1:steps[0].costs[0]",
+        "steps[0].costs[1]": "DZ-BT04/090#0:steps[0].costs[0]",
+        "steps[0].selects[0]": "D-BT03/083#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "D-BT03/083#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "DZ-BT03/032#0:steps[2].effects[2]",
+        "steps[1].conditions[0]": "D-BT08/073#0:steps[0].conditions[0]",
+        "steps[1].selects[0]": "D-BT08/082#0:steps[0].selects[0]",
+        "steps[1].effects[0]": "D-BT08/082#0:steps[0].effects[0]"
+      },
+      "set": {
+        "kind": 2,
+        "circle_count": 1,
+        "circle": 2,
+        "circle2": 0,
+        "keyword": 0,
+        "flags": 0,
+        "steps": 2,
+        "triggers[0].event": 24,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[0].join": 1,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].filter_value": 18047,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].costs_count": 2,
+        "steps[0].costs[1].filters": 1,
+        "steps[0].costs[1].filter": 7,
+        "steps[0].costs[1].filter_value": 82,
+        "steps[0].selects_count": 1,
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 7,
+        "steps[0].selects[0].filter_value": 82,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[0].cond_zone": 4718593,
+        "steps[0].effects[0].cond_filters": 1,
+        "steps[0].effects[0].cond_filter": 1,
+        "steps[0].effects[0].cond_filter_value": 18071,
+        "steps[0].effects[0].cond_kind": 5,
+        "steps[1].conditions_count": 1,
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].filter": 7,
+        "steps[1].conditions[0].filter_value": 82,
+        "steps[1].conditions[0].count": 5,
+        "steps[1].conditions[0].count_compare": 1,
+        "steps[1].costs_count": 0,
+        "steps[1].selects_count": 1,
+        "steps[1].effects_count": 1,
+        "steps[1].effects[0].action": 5,
+        "steps[1].effects[0].amount": 1
+      },
+      "_note": "event 24 (this unit's attack hits); search = Gravidia Pribram D-BT03/083#0; \"put into memory\" = the game's action 84 (put into the order zone) with the effect condition \"you have the crest The Quintuplets' Memories\" (cond_zone 0x480001, filter 1 = 18071, kind 5): the order zone is memory only while you have the crest (CR 17.14 + crest text); without it nothing is put (no official ruling found)",
+      "text": "{AUTO}{{RC}}:When this unit's attack hits, if your vanguard is \"The Quintessential Quintuplets, Yotsuba Nakano\", {COST}[{CB:1} & put a <Quintuplet> from drop on the bottom of the deck], search your deck for up to one <Quintuplet>, put it into memory, and shuffle the deck. If your memory has five or more <Quintuplet> with different card names, you may draw a card.",
+      "text_jp": "{AUTO}【{RC}】：このユニットのアタックがヒットした時、あなたのヴァンガードが「五等分の花嫁 中野四葉」なら、{COST}[{CB:1}，ドロップから〈五つ子〉を１枚山札の下に置く]ことで、あなたの山札から〈五つ子〉を１枚まで探し、思い出に置き、山札をシャッフルする。その後、あなたの思い出に〈五つ子〉が５種類以上なら、１枚引いてよい。"
+    }
+  ],
+  "choices": [
+    {
+      "ability": 0,
+      "step": 1,
+      "label_ids": [
+        3046,
+        3047
+      ],
+      "options": [
+        {
+          "en": "Draw a card.",
+          "jp": "１枚引く。"
+        },
+        {
+          "en": "Don't draw.",
+          "jp": "引かない。"
+        }
+      ]
+    }
+  ],
+  "_status": "exact",
+  "_engine": "none (game values only)",
+  "_test": [
+    "the card searched this way counts for the \"five names\" draw"
+  ]
+}

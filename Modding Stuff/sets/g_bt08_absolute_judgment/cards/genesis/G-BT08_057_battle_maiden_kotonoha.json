@@ -1,0 +1,109 @@
+{
+  "code": "G-BT08/057",
+  "id": 22727,
+  "base": "BT09/029",
+  "ability_table": "BT09",
+  "name": "Battle Maiden, Kotonoha",
+  "name_jp": "戦巫女 コトノハ",
+  "reading_jp": "戦巫女 コトノハ",
+  "flavor": "",
+  "illustrator": "ふもえ",
+  "art": "../../art/printed/G-BT08_057_en.png",
+  "art_jp": "../../art/printed/G-BT08_057_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14509#0",
+      "_note": "Super mod row G-BT08/057#0 (their card 14509), imported as is",
+      "text": "{AUTO}:Revelation-{RC}(When this unit is placed on the specified circle, look at the top card of your deck, and you may put that card into your soul. If you do, {REST} one of your rear-guards)",
+      "text_jp": "{AUTO}：天啓-{RC}（指定サークルに登場時、山札の上を見て、そのカードをソウルに置いてよい。置いたら、あなたのリアガードを１枚{REST}する）",
+      "_hand": true
+    },
+    {
+      "from": "super:14509#1",
+      "set": {
+        "triggers[0].event": 958,
+        "triggers[0].scope": 0,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps": 1,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0,
+        "steps[0].conditions[0].subject_value": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[0].kind": 1011,
+        "steps[0].effects[0].amount": 1000
+      },
+      "_note": "Super row 14509#1: your card into your soul during your turn (958, cond 1011) +1000",
+      "_close": "exact (test engine events 958 / 959)",
+      "text": "{AUTO}{{RC}}:When your card is put into your soul during your turn, this unit gets {POWER}1000 until end of turn. Then, if it was put into your soul due to the effect of your revelation ability, this unit gets {POWER}1000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：あなたのターン中、あなたのカードがソウルに置かれた時、そのターン中、このユニットの{POWER}1000。さらに、それが天啓能力の効果で置かれたなら、そのターン中、このユニットの{POWER}1000。",
+      "_hand": true
+    },
+    {
+      "from": "super:14509#1",
+      "set": {
+        "triggers[0].event": 959,
+        "triggers[0].scope": 0,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps": 1,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0,
+        "steps[0].conditions[0].subject_value": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[0].kind": 1011,
+        "steps[0].effects[0].amount": 1000
+      },
+      "_note": "Super row 14509#1 step 1: put into your soul by your revelation ability (959) +1000 more",
+      "_close": "exact (test engine events 958 / 959)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT08_057EN",
+    "base_score": 139
+  }
+}

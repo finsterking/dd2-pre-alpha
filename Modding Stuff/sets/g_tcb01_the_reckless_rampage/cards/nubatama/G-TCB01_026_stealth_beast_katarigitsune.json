@@ -1,0 +1,61 @@
+{
+  "code": "G-TCB01/026",
+  "id": 22236,
+  "base": "BT01/069",
+  "ability_table": "BT09",
+  "name": "Stealth Beast, Katarigitsune",
+  "name_jp": "忍獣 カタリギツネ",
+  "reading_jp": "忍獣 カタリギツネ",
+  "flavor": "",
+  "illustrator": "木下勇樹",
+  "art": "../../art/printed/G-TCB01_026_en.png",
+  "art_jp": "../../art/printed/G-TCB01_026_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 65,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31359#0",
+      "_note": "Super mod row G-TCB01/026#0 (their card 31359), imported as is; remapped steps[0].selects[0].filter_value = 470",
+      "set": {
+        "steps[0].selects[0].filter_value": 470
+      },
+      "text": "{AUTO}:[Choose a grade 3 card from your hand, and reveal it] When this unit is placed on {RC} from hand, you may pay the cost. If you do, search your deck for up to one grade 3 card with \"Shiranui\" in its card name, reveal it to your opponent, put it into your hand, shuffle your deck, choose a card from your hand, and discard it.",
+      "text_jp": "{AUTO}：[手札からグレード３のカードを１枚選び、公開する]このユニットが手札から{RC}に登場した時、コストを払ってよい。払ったら、山札から「シラヌイ」を含むグレード３のカードを１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルし、手札から１枚選び、捨てる。",
+      "_hand": true
+    },
+    {
+      "from": "DZ-SS02/009#0",
+      "_note": "retail Masquerade Bunny's CONT hand row (action 206 amount 3): grade +2 while paying for Stride (their action 833)",
+      "_close": "exact: grade 1 + 2 = the retail row's 'as a grade 3'",
+      "text": "{CONT}{Hand}:While you are paying the cost for {i:30}, this card gets grade +2.",
+      "text_jp": "{CONT}【手札】：あなたが{i:30}のコストを払う際、このカードのグレードを＋２する。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "gtcb01_026",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "code": "BT15/S02",
+  "id": 17722,
+  "base": "BT05/004",
+  "ability_table": "BT09",
+  "name": "Revenger, Dragruler Phantom",
+  "name_jp": "撃退者 ドラグルーラー・ファントム",
+  "reading_jp": "撃退者 ドラグルーラー・ファントム",
+  "flavor": "You have riled the dragon. Carve it in your soul, Catastrophe Pierce!",
+  "illustrator": "NINNIN",
+  "art": "../../art/printed/BT15_S02_en.png",
+  "art_jp": "../../art/printed/BT15_S02_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/001#1",
+      "steps": {
+        "1": "DZ-BT04/002#1:1"
+      },
+      "clear": [
+        "steps[0].effects[1]",
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "steps": 2,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[1].filter": 2,
+        "steps[0].costs[1].filter_value": 218,
+        "steps[0].costs[1].cost": "0x20007"
+      },
+      "_note": "BT04/001#1 (Phantom Blaster Dragon's ACT: [CB2 & retire three SP rear-guards] +10000/+1 crit EOT) with LB4, [CB1 & retire two Revengers (part 218)], +10000 only; step 1 = DZ-BT04/002#1's 'opponent's damage zone four or less: choose their vanguard, deal one damage' (action 26)",
+      "text": "{ACT}{{VC}}{LB:4} (This ability is active if you have four or more damage):[{CB:1} & Choose two of your rear-guards with \"Revenger\" in its card name, and retire them] This unit gets {POWER}10000 until end of turn, if the number of cards in your opponent's damage zone is four or less, choose one of your opponent's vanguard, and deal one damage. (Perform a damage check.)",
+      "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:1}，あなたのカード名に「撃退者」を含むリアガードを２枚選び、退却させる]そのターン中、このユニットの{POWER}10000し、相手のダメージゾーンが４枚以下なら、相手のヴァンガードを１枚選び、１ダメージ。（ダメージチェックを行う）",
+      "_hand": true
+    },
+    {
+      "from": "BT04/001#0",
+      "set": {
+        "steps[0].conditions[0].filter": 2,
+        "steps[0].conditions[0].filter_value": 402,
+        "steps[0].effects[0].amount": 2000
+      },
+      "_note": "BT04/001#0 (named card in soul -> +N) with the part 'Illusionary Revenger, Mordred Phantom' (282, BT12's card is in another mod) and +2000",
+      "text": "{CONT}{{VC}}:If you have a card named \"Illusionary Revenger, Mordred Phantom\" in your soul, this unit gets {POWER}2000.",
+      "text_jp": "{CONT}【{VC}】：あなたのソウルに「幽幻の撃退者 モルドレッド・ファントム」があるなら、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "BT15/002"
+}

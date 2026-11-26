@@ -1,0 +1,66 @@
+{
+  "code": "G-TCB02/049",
+  "id": 23349,
+  "base": "BT09/022",
+  "ability_table": "BT09",
+  "name": "Stealth Dragon, Mangy Shooter",
+  "name_jp": "忍竜 マンジシューター",
+  "reading_jp": "忍竜 マンジシューター",
+  "flavor": "",
+  "illustrator": "KAZTO FURUYA",
+  "art": "../../art/printed/G-TCB02_049_en.png",
+  "art_jp": "../../art/printed/G-TCB02_049_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 2,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31425#0",
+      "set": {
+        "steps[0].conditions[0].kind": 1077,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "triggers[0].event": 121,
+        "triggers[0].scope": 0,
+        "steps[0].conditions[1].kind": 0,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0
+      },
+      "_note": "Super row 31425#0 on event 121 (end of the battle this unit boosted a vanguard), their attacked-vanguard check dropped",
+      "_close": "exact",
+      "text": "Shadowstitch-{AUTO}{{RC}}:[Put this unit on the bottom of your deck] At the end of the battle that your unit attacked a vanguard, if this unit is boosting ({i:38}), and if that attack did not hit, you may pay the cost. If you do, choose one of your units, and it gets {POWER}5000 until end of turn.",
+      "text_jp": "影縫-{AUTO}【{RC}】：[このユニットを山札の下に置く]あなたのユニットがヴァンガードにアタックしたバトルの終了時、このユニットがブーストしていて、そのアタックがヒットしていなかったら、コストを払ってよい。払ったら、あなたのユニットを１枚選び、そのターン中、{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "gtcb02_049",
+    "base_score": 209
+  }
+}

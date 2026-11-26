@@ -1,0 +1,63 @@
+{
+  "code": "BT13/012",
+  "id": 14842,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Beast Deity, Brainy Papio",
+  "name_jp": "獣神 ブレイニーパピオ",
+  "reading_jp": "獣神 ブレイニーパピオ",
+  "flavor": "",
+  "illustrator": "イシバシヨウスケ",
+  "art": "../../art/printed/BT13_012_en.png",
+  "art_jp": "../../art/printed/BT13_012_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/008#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 2,
+        "circle": "0x20001",
+        "steps[0].conditions[0].filter_value": 13,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 162,
+        "steps[0].selects[0].zone": "0x30006"
+      },
+      "_note": "BT02/008#0 (hits a vanguard, a RG stands) on VC/RC, Nova Grappler vanguard, [CB1-Beast Deity], another RG",
+      "text": "{AUTO}{{VC}/{RC}}:[{CB:1}-card with \"Beast Deity\" in its card name] When this unit's attack hits a vanguard, if you have a <<Nova Grappler>> vanguard, you may pay the cost. If you do, choose one of your other <<Nova Grappler>> rear-guards, and {STAND} it.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[{CB:1}-カード名に「獣神」を含むカード]このユニットのアタックがヴァンガードにヒットした時、あなたの《ノヴァグラップラー》のヴァンガードがいるなら、コストを払ってよい。払ったら、他のあなたの《ノヴァグラップラー》のリアガードを１枚選び、{STAND}する。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "BT13_012EN",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "code": "BT16/104",
+  "id": 17904,
+  "base": "BT06/041",
+  "ability_table": "BT09",
+  "name": "Brawler, Volt Knuckle Dracokid",
+  "name_jp": "喧嘩屋 ボルトナックル・ドラコキッド",
+  "reading_jp": "喧嘩屋 ボルトナックル・ドラコキッド",
+  "flavor": "",
+  "illustrator": "uni",
+  "art": "../../art/printed/BT16_104_en.png",
+  "art_jp": "../../art/printed/BT16_104_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 31,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT05/056#0",
+      "set": {
+        "triggers[0].event": 7,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x3000f",
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 2,
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "BT05/056#0 (boost, boosted +N EOB) on event 7, no rear-guards in your opponent's front row, +3000",
+      "text": "{AUTO}{{RC}}:When this unit boosts ({i:38}), if there are no rear-guards in your opponent's front row, the boosted ({i:38}) unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットが{i:38}（ブースト）した時、相手の前列にリアガードがいないなら、そのバトル中、{i:38}（ブースト）されたユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Thunder Dragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT16_104EN",
+    "base_score": 203
+  }
+}

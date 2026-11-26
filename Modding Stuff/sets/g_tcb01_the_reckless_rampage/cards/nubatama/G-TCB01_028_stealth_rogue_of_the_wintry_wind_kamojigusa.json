@@ -1,0 +1,81 @@
+{
+  "code": "G-TCB01/028",
+  "id": 22238,
+  "base": "BT01/070",
+  "ability_table": "BT09",
+  "name": "Stealth Rogue of the Wintry Wind, Kamojigusa",
+  "name_jp": "木枯らしの忍鬼 カモジグサ",
+  "reading_jp": "木枯らしの忍鬼 カモジグサ",
+  "flavor": "",
+  "illustrator": "倉本可南",
+  "art": "../../art/printed/G-TCB01_028_en.png",
+  "art_jp": "../../art/printed/G-TCB01_028_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 42,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26093#0",
+      "_note": "Super mod row G-TCB01/028#0 (their card 26093), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:26093#1",
+      "_note": "Super mod row G-TCB01/028#1 (their card 26093), imported as is; remapped triggers[0].grade = 0, triggers[0].event = 914, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0",
+      "set": {
+        "triggers[0].grade": 0,
+        "triggers[0].event": 914,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "text": "{AUTO}{{RC}}:Afterimage (When your opponent puts a bound card into his or her hand, if your hand has six or less cards, you may return this unit to your hand)",
+      "text_jp": "{AUTO}【{RC}】：残影（バインドされているカードが相手の手札に加えられた時、あなたの手札が６枚以下なら、このユニットを手札に戻してよい）",
+      "_hand": true
+    },
+    {
+      "from": "super:26093#2",
+      "set": {
+        "steps[1].conditions[0].kind": 1080,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].filters": 0,
+        "steps[1].conditions[0].filter": 0,
+        "steps[1].conditions[0].filter_value": 0,
+        "steps[1].conditions[0].count": 1,
+        "steps[1].conditions[0].count_compare": 1
+      },
+      "_note": "Super row 26093#2; 'if a card was put' = condition 1080 (this ability put a card into the drop)",
+      "_close": "exact (condition 1080, G test engine)",
+      "text": "{AUTO}{GB:1}:When this unit is placed on {RC}, you may play \"Your opponent chooses a card from his or her bind zone, and puts it into his or her drop zone. If a card was put, you {CC:1}.\".",
+      "text_jp": "{AUTO}{GB:1}：このユニットが{RC}に登場した時、『相手は自分のバインドゾーンから１枚選び、自分のドロップゾーンに置く。置いたら、あなたは{CC:1}。』をしてよい。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "gtcb01_028",
+    "base_score": 203
+  }
+}

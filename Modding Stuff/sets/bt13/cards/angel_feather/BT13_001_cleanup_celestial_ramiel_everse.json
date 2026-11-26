@@ -1,0 +1,212 @@
+{
+  "code": "BT13/001",
+  "id": 14831,
+  "base": "BT09/005",
+  "ability_table": "BT09",
+  "name": "Cleanup Celestial, Ramiel \"Яeverse\"",
+  "name_jp": "粛清の守護天使 レミエル “Я”",
+  "reading_jp": "粛清の守護天使 レミエル “Я”",
+  "flavor": "",
+  "illustrator": "椿春雨",
+  "art": "../../art/printed/BT13_001_en.png",
+  "art_jp": "../../art/printed/BT13_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 4,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 9,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT08/002#0",
+      "steps": {
+        "1": "BT08/002#0:0",
+        "2": "BT08/002#0:0"
+      },
+      "entries": {
+        "steps[0].costs[0]": "D-SS04/001#1:steps[0].costs[1]",
+        "steps[0].effects[0]": "BT02/004#1:steps[0].effects[0]",
+        "steps[1].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[1].selects[0]": "BT01/002#0:steps[0].selects[0]",
+        "steps[1].effects[0]": "DZ-BT03/003#1:steps[0].effects[0]",
+        "steps[2].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[2].selects[0]": "BT03/002#1:steps[0].selects[0]",
+        "steps[2].effects[0]": "DZ-BT03/097#1:steps[1].effects[0]"
+      },
+      "clear": [
+        "steps[1].costs[0]",
+        "steps[2].costs[0]"
+      ],
+      "set": {
+        "flags": 0,
+        "steps": 3,
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 214,
+        "steps[0].costs[0].cost": "0x20022",
+        "steps[0].selects[0].zone": "0x10007",
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 214,
+        "steps[0].selects[0].number": "0x30001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[1].conditions[0].zone": "0x70002",
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].filter": 1,
+        "steps[1].conditions[0].filter_value": 14831,
+        "steps[1].conditions[0].count": 1,
+        "steps[2].conditions[0].zone": "0x70002",
+        "steps[2].conditions[0].filters": 1,
+        "steps[2].conditions[0].filter": 1,
+        "steps[2].conditions[0].filter_value": 14831,
+        "steps[2].conditions[0].count": 1,
+        "steps[1].selects[0].zone": "0x7000e"
+      },
+      "_note": "BT08/002#0 (ACT VC LB4) with [lock two Celestial RGs]; up to three front row Celestial +5000 EOT; steps 1-2: this name face up in damage -> opponent's damage card to drop (action 20), opponent chooses a RG, into damage (137)",
+      "_close": "exe-checked 2026-11-07 (notes/vgsim/vgsim_exe_verify_20261107.md): action 137 builds FightActPutDamageZone on its targets (any zone)",
+      "text": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[Choose two of your rear-guards with \"Celestial\" in its card name, and lock them] Choose up to three units in your front row with \"Celestial\" in its card name, those units get {POWER}5000 until end of turn, and if you have a face up card named \"Cleanup Celestial, Ramiel \"Яeverse\"\" in your damage zone, choose one card from your opponent's damage zone, put it into his or her drop zone, your opponent chooses one of his or her rear-guards, and puts it into his or her damage zone. (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[あなたのカード名に「守護天使」を含むリアガードを２枚選び、呪縛する]あなたの前列のカード名に「守護天使」を含むユニットを３枚まで選び、そのターン中、{POWER}5000し、あなたのダメージゾーンに表の「粛清の守護天使 レミエル “Я（リバース）”」があるなら、相手のダメージゾーンから１枚選び、ドロップゾーンに置き、相手は自分のリアガードを１枚選び、ダメージゾーンに置く。（呪縛されたカードは、裏向きになり何もできない。持ち主のターンの終わりに表に戻る）",
+      "_hand": true
+    },
+    {
+      "from": "EB03/029#0",
+      "set": {
+        "steps[0].conditions[0].filter": 2,
+        "steps[0].conditions[0].filter_value": 270,
+        "steps[0].effects[0].amount": 2000
+      },
+      "_note": "EB03/029#0 (a card in soul -> +N), name part because BT11 is another mod",
+      "text": "{CONT}{{VC}}:If you have a card named \"Prophecy Celestial, Ramiel\" in your soul, this unit gets {POWER}2000.",
+      "text_jp": "{CONT}【{VC}】：あなたのソウルに「神託の守護天使 レミエル」があるなら、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    },
+    {
+      "from": "BT09/019#2",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].amount": 15,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 17600
+      },
+      "_note": "hidden: on RC, this unit is also a <<Link Joker>> (BT09/019#2, action 382 on this card) while your vanguard is named as card 17600 (Omega Glendios / Яeverse Cradle grant it to Я rear-guards)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT09/019#2",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].amount": 15,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 17606
+      },
+      "_note": "hidden: on RC, this unit is also a <<Link Joker>> (BT09/019#2, action 382 on this card) while your vanguard is named as card 17606 (Omega Glendios / Яeverse Cradle grant it to Я rear-guards)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT09/019#2",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].amount": 15,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 32018
+      },
+      "_note": "hidden: on RC, this unit is also a <<Link Joker>> (BT09/019#2, action 382 on this card) while your vanguard is Edict Star-vader, Halcion (FC02/018 #1)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "DZ-BT07/116#1",
+      "entries": {
+        "steps[0].effects[1]": "DZ-BT04/071#0:steps[0].effects[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "steps[0].effects_count": 2,
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 32018,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0
+      },
+      "_note": "hidden CONT on RC (FC02/018 #0): while your vanguard is Halcion and you have four or more damage, this unit gets Boost (action 19, DZ-BT07/116#1) and Intercept (action 70, DZ-BT04/071#0)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT02/056#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "triggers[0].join": 2,
+        "triggers[0].event": 6,
+        "triggers[1].join": 2,
+        "triggers[1].event": 26,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 32018
+      },
+      "_note": "hidden AUTO (FC02/018 #0): when this unit is placed on GC (event 6) or intercepts (event 26) while your vanguard is Halcion with four or more damage, it gets 5000 Shield until end of that battle (BT02/056#0)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "BT13_001EN",
+    "base_score": 189
+  }
+}

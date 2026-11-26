@@ -1,0 +1,50 @@
+; sub_140169080  0x140169080-0x14016911f  (159 bytes)
+  140169080  mov qword ptr [rsp + 0x10], rbx
+  140169085  mov qword ptr [rsp + 0x18], rbp
+  14016908a  mov qword ptr [rsp + 0x20], rsi
+  14016908f  push rdi
+  140169090  sub rsp, 0x30
+  140169094  mov rbp, rcx
+  140169097  mov edx, 0xb4a
+  14016909c  lea rcx, [rsp + 0x40]
+  1401690a1  call 0x1402766f0                                     ; sub_1402766f0
+  1401690a6  nop
+  1401690a7  xor ebx, ebx
+  1401690a9  mov esi, dword ptr [rbp + 0xc]
+  1401690ac  nop dword ptr [rax]
+loc_1401690b0:
+  1401690b0  cmp ebx, esi
+  1401690b2  je loc_1401690fb
+  1401690b4  movsxd rax, ebx
+  1401690b7  imul rdi, rax, 0xb98
+  1401690be  add rdi, qword ptr [rbp + 0x18]
+  1401690c2  cmp qword ptr [rdi + 0xd0], 0
+  1401690ca  je loc_1401690f3
+  1401690cc  lea rcx, [rsp + 0x40]
+  1401690d1  call 0x140277030                                     ; card_name_of
+  1401690d6  mov rdx, rax
+  1401690d9  mov byte ptr [rsp + 0x20], 0
+  1401690de  xor r9d, r9d
+  1401690e1  mov r8d, 1
+  1401690e7  mov rcx, rdi
+  1401690ea  call 0x140119a80                                     ; record_has_name
+  1401690ef  test al, al
+  1401690f1  jne loc_1401690f7
+loc_1401690f3:
+  1401690f3  inc ebx
+  1401690f5  jmp loc_1401690b0
+loc_1401690f7:
+  1401690f7  mov bl, 1
+  1401690f9  jmp loc_1401690fd
+loc_1401690fb:
+  1401690fb  xor bl, bl
+loc_1401690fd:
+  1401690fd  lea rcx, [rsp + 0x40]
+  140169102  call 0x140003200                                     ; sub_140003200 [DataTransferBase::vf1 (+714 classes)]
+  140169107  movzx eax, bl
+  14016910a  mov rbx, qword ptr [rsp + 0x48]
+  14016910f  mov rbp, qword ptr [rsp + 0x50]
+  140169114  mov rsi, qword ptr [rsp + 0x58]
+  140169119  add rsp, 0x30
+  14016911d  pop rdi
+  14016911e  ret

@@ -1,0 +1,68 @@
+{
+  "code": "G-BT10/100",
+  "id": 25200,
+  "base": "BT04/078",
+  "ability_table": "BT09",
+  "name": "Extreme Battler Kachiwall",
+  "name_jp": "メチャバトラー カチワール",
+  "reading_jp": "メチャバトラー カチワール",
+  "flavor": "",
+  "illustrator": "村上ヒサシ",
+  "art": "../../art/printed/G-BT10_100_en.png",
+  "art_jp": "../../art/printed/G-BT10_100_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15760#0",
+      "_note": "Super mod row G-BT10/100#0 (their card 15760), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "Rush‐{AUTO}{{RC}}{GB:1}:[Put this unit on the bottom of your deck] When this unit {STAND} due to the effect of your card, you may pay the cost. If you do, draw a card, choose one of your rear-guards, {STAND} it, and shuffle your deck.",
+      "text_jp": "闘魂-{AUTO}【{RC}】{GB:1}：[このユニットを山札の下に置く]あなたのカードの効果で、このユニットが{STAND}した時、コストを払ってよい。払ったら、１枚引き、あなたのリアガードを１枚選び、{STAND}し、山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 51
+      },
+      "_close": "exact",
+      "_note": "Rush marker row: keyword 51 (filter 8 = 51 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "GBT10_100EN",
+    "base_score": 243
+  }
+}

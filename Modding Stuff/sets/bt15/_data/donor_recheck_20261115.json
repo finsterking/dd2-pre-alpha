@@ -1,0 +1,642 @@
+{
+ "BT15/000": {
+  "hand": {
+   "3": {
+    "from": "BT09/019#2",
+    "entries": {
+     "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]"
+    },
+    "set": {
+     "circle_count": 1,
+     "circle": 1,
+     "steps[0].effects[0].target": "0x30001",
+     "steps[0].effects[0].target_filters": 1,
+     "steps[0].effects[0].target_filter": 2,
+     "steps[0].effects[0].target_filter_value": 273,
+     "steps[0].effects[0].amount": 4000,
+     "steps[0].effects[0].duration": "0x80000"
+    },
+    "_note": "BT09/019#2's CONT frame on VC with its one effect replaced by BT09/007#0's power effect: your rear-guards with Я (target 0x30001 part 273) get +4000 during your turn (duration 0x80000). 'Also a <<Link Joker>>' is NOT granted here: every Я unit carries its own hidden BT09/019#2 row gated by 'your vanguard is card 17600 / 17606' (recheck 2026-11-15: this row's action 382 on top of the hidden row gave one unit two statuses, which the game sums to clan 30 = not Link Joker outside Lord)",
+    "_close": "the Link Joker part works through the hidden rows on the Я cards (BT12-BT15 + SPs); this row only gives the +4000"
+   }
+  }
+ },
+ "BT15/003": {
+  "hand": {
+   "1": {
+    "from": "BT07/004#0",
+    "steps": {
+     "1": "BT07/041#0:1",
+     "2": "BT07/041#0:2",
+     "3": "BT07/041#0:3"
+    },
+    "entries": {
+     "steps[0].costs[1]": "PR/0005#0:steps[0].costs[0]",
+     "steps[0].effects[0]": "BT07/066#1:steps[0].effects[0]",
+     "steps[0].effects[1]": "BT07/066#1:steps[0].effects[0]",
+     "steps[0].selects[0]": "D-BT01/046#0:steps[1].selects[0]",
+     "steps[0].selects[1]": "D-BT01/046#0:steps[1].selects[0]"
+    },
+    "set": {
+     "flags": 1,
+     "steps": 4,
+     "steps[0].costs[0].cost": "0x30001",
+     "steps[0].costs[1].cost": "0x20002",
+     "steps[0].selects[0].zone": "0x30001",
+     "steps[0].selects[0].number": "0x5",
+     "steps[0].selects[1].zone": "0x10064",
+     "steps[0].selects[1].number": "0x5",
+     "steps[0].effects[0].target": "0x1b0000",
+     "steps[0].effects[0].target_filters": 0,
+     "steps[0].effects[0].target_filter": 0,
+     "steps[0].effects[0].target_filter_value": 0,
+     "steps[0].effects[0].action": 39,
+     "steps[0].effects[1].target": "0x1c0000",
+     "steps[0].effects[1].target_filters": 0,
+     "steps[0].effects[1].target_filter": 0,
+     "steps[0].effects[1].target_filter_value": 0,
+     "steps[0].effects[1].action": 39,
+     "steps[1].effects[0].target_number": 5,
+     "steps[2].selects[0].filter": 2,
+     "steps[2].selects[0].filter_value": 193,
+     "steps[2].selects[0].number": "0x50002"
+    },
+    "_note": "BT07/004#0 frame (ACT VC LB4) with [CB3 & SB2], once per turn (flags 1): step 0 = mode-5 selects (all of them, in any order; real mode-5 field select DZ-BT06/FFR04#1) of your rear-guards (0x30001: the game's RC query skips locked cards) and of your locked cards (0x10064: zone low 0x64 sets the locked-only query flag +0x633, 0x1400b7d49), each list put on top of the deck (action 39 on 0x1b0000 / 0x1c0000); then BT07/041#0's steps: look at five, up to five Liberators (part 193) called to separate RCs (number 0x50002, no place, as real BT07/066#1 after emptying the field), the rest to the bottom in any order"
+   }
+  }
+ },
+ "BT15/005": {
+  "hand": {
+   "0": {
+    "from": "BT09/007#0",
+    "entries": {
+     "steps[0].costs[1]": "D-SS04/001#1:steps[0].costs[1]",
+     "steps[0].selects[0]": "D-SS04/001#1:steps[0].selects[0]",
+     "steps[0].effects[0]": "D-SS04/001#1:steps[0].effects[0]",
+     "steps[1].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+     "steps[1].effects[0]": "BT09/007#0:steps[0].effects[0]",
+     "steps[1].effects[1]": "BT01/004#1:steps[0].effects[1]"
+    },
+    "clear": [
+     "steps[0].effects[1]"
+    ],
+    "set": {
+     "steps": 2,
+     "steps[0].costs[0].cost": "0x10001",
+     "steps[0].costs[1].filters": 1,
+     "steps[0].costs[1].filter": 16,
+     "steps[0].costs[1].filter_value": 8,
+     "steps[0].selects[0].zone": "0x30001",
+     "steps[0].selects[0].filters": 1,
+     "steps[0].selects[0].filter": 16,
+     "steps[0].selects[0].filter_value": 8,
+     "steps[0].selects[0].number": "0x40001",
+     "steps[0].selects[0].chooser": 256,
+     "steps[1].conditions[0].zone": "0x10064",
+     "steps[1].conditions[0].filters": 0,
+     "steps[1].conditions[0].filter": 0,
+     "steps[1].conditions[0].filter_value": 0,
+     "steps[1].conditions[0].count": 5,
+     "steps[1].conditions[0].count_compare": 1,
+     "steps[1].effects[0].amount": 10000,
+     "steps[1].effects[1].amount": 4
+    },
+    "_note": "BT09/007#0 frame (ACT VC LB4 [CB & retire]) with [CB1 & lock one of your Kagero rear-guards] and, in the same step, up to four more Kagero rear-guards locked (action 242) = 'one or more'; step 1: five or more locked cards you have (kind 7 on zone 0x10064) -> +10000 until end of turn and hidden row #4 granted (action 88, amount 4; it was #3 before the Lord row was inserted 2026-11-15). INTENDED (user 2026-11-07): lock one, then choose up to four more is how the 3DS games play it; do not turn it into one \"lock one or more\" cost (that was 0.1.19 only)"
+   }
+  },
+  "lord": {
+   "from": "BT09/002#2",
+   "_note": "Lord (BT09/002#2, exact). recheck 2026-11-15: added: the printed card (EN + JP) has it, the contributor's specs had no Lord row"
+  }
+ },
+ "BT15/006": {
+  "hand": {
+   "1": {
+    "from": "D-BT05/039#1",
+    "set": {
+     "keyword": 0
+    },
+    "_note": "text-only row (D-BT05/039#1 with keyword 0 = a CONT that does nothing): the effect works through the hidden BT09/019#2 row on every Я unit (BT12-BT15 + SPs), gated by 'your vanguard is card 17606' (recheck 2026-11-15: a CONT action 382 here on top of the hidden rows gave one unit two statuses = clan 30)",
+    "_close": "the Link Joker status comes from the hidden rows on the Я cards; Яeverse Cradle itself grants nothing"
+   }
+  }
+ },
+ "BT15/008": {
+  "hand": {
+   "0": {
+    "from": "BT08/005#0",
+    "entries": {
+     "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+     "steps[0].costs[1]": "D-SS04/001#1:steps[0].costs[1]",
+     "steps[0].effects[2]": "EB01/034#2:steps[0].effects[1]"
+    },
+    "set": {
+     "flags": "0x10000",
+     "steps[0].costs[0].cost": "0x10001",
+     "steps[0].effects[1].amount": 4,
+     "steps[0].effects[2].target": "0x210000",
+     "steps[0].effects[2].duration": 2,
+     "steps[0].costs[1].zone": "0x30005"
+    },
+    "_note": "BT08/005#0 (Maelstrom: LB4 attacks a vanguard, fourth battle or more: +5000 EOB and grants a row) with [CB1 & lock one of your standing rear-guards] (lock cost 0x10022 of D-SS04/001#1, may pay), +1 critical EOB, granting hidden row #4 (action 88 amount 4). recheck 2026-11-15: the lock cost picks from zone 0x30005 (your {STAND} rear-guards, as the real costs of D-BT03/003#1 / D-BT11/004#3): \"{REST} it\" can only be paid with a standing unit; the rest itself is dropped because a lock turns the card face down and it is unlocked as {STAND} (CR 7.30 / 7.31); the granted row moved from #3 to #4 when the Lord row was inserted"
+   }
+  },
+  "lord": {
+   "from": "BT09/002#2",
+   "_note": "Lord (BT09/002#2, exact). recheck 2026-11-15: added: the printed card (EN + JP) has it, the contributor's specs had no Lord row"
+  },
+  "hidden0": {
+   "from": "BT08/005#2",
+   "clear": [
+    "steps[0].costs[0]"
+   ],
+   "set": {
+    "flags": 0,
+    "triggers[0].event": 305
+   },
+   "_note": "hidden row #4 (granted by #0): BT08/005#2 (Maelstrom's granted row: draw, then choose an opponent's rear-guard and retire it) without its CB1, on event 305 (end of the battle your vanguard attacked, if the attack did not hit during that battle: real EB01/019#0, installed BT10/006#0; the holder is the vanguard). recheck 2026-11-15: was event 11 + condition kind 250, which is 'your vanguard's attack has NOT hit THIS TURN' (history type 10 negated: DZ-BT03/023#1, DZ-BT12/043#0), not 'during that battle'"
+  }
+ },
+ "BT15/011": {
+  "hand": {
+   "0": {
+    "from": "BT07/020#0",
+    "set": {
+     "steps[0].conditions[0].filter_value": 5
+    },
+    "_note": "BT07/020#0 Listener of Truth, Dindrane ([SB1] when this unit is placed on RC FROM YOUR DECK, event 210, <<clan>> vanguard, draw) with Shadow Paladin (clan 5). The printed EN card (art/bt15/printed) and the JP text (山札から(R)に登場した時) both say 'from your deck'; the EN API text copied into `text` leaves it out"
+   }
+  }
+ },
+ "BT15/021": {
+  "hand": {
+   "0": {
+    "from": "BT04/002#0",
+    "set": {
+     "flags": "0x10000",
+     "steps[0].costs[0].cost": "0x10001",
+     "steps[0].conditions[0].filter_value": 5,
+     "steps[0].selects[0].filter_value": 5,
+     "steps[0].selects[0].grade": 0,
+     "steps[0].selects[0].grade_compare": 5,
+     "steps[0].selects[0].place": 0,
+     "steps[0].selects[0].number": "0x20002"
+    },
+    "_note": "BT04/002#0 ([CB2] placed on VC or RC, <<clan>> vanguard: deck search, call, shuffle) with [CB1], up to two grade 0 Shadow Paladins (grade compare 5 = equal), called to separate RCs: number 0x20002 and no place, as real BT05/022#0 'call them to separate (RC)' (an occupied RC may be chosen)"
+   }
+  }
+ },
+ "BT15/024": {
+  "hand": {
+   "1": {
+    "from": "EB03/026#1",
+    "entries": {
+     "steps[0].selects[0]": "BT04/002#0:steps[0].selects[0]",
+     "steps[0].effects[0]": "BT09/037#0:steps[2].effects[0]",
+     "steps[0].effects[1]": "BT04/002#0:steps[0].effects[1]"
+    },
+    "set": {
+     "triggers[0].filter": 2,
+     "triggers[0].filter_value": 403,
+     "steps[0].selects[0].filter_value": 5,
+     "steps[0].selects[0].grade": 1,
+     "steps[0].selects[0].grade_compare": 2,
+     "steps[0].selects[0].place": 0,
+     "steps[0].selects[0].number": "0x20002",
+     "triggers[0].event": 28
+    },
+    "_note": "EB03/026#1 frame (RC [CB1 & put this unit into soul], may pay) on event 28 = 'when an attack hits during the battle that this unit boosted' (any unit hit; real BT05/016#1 with a name-part trigger filter on the boosted unit), boosting a unit with Phantom (part 403): up to two grade 1 or less Shadow Paladins from the deck called at REST (action 29) to separate RCs (number 0x20002, no place, as real BT05/022#0), shuffle"
+   }
+  }
+ },
+ "BT15/028": {
+  "hand": {
+   "1": {
+    "from": "BT09/047#0",
+    "steps": {
+     "1": "D-LBT04/007#1:1"
+    },
+    "entries": {
+     "steps[0].costs[0]": "BT02/048#0:steps[0].costs[0]",
+     "steps[0].effects[0]": "BT01/010#1:steps[0].effects[0]",
+     "steps[0].effects[1]": "BT04/002#0:steps[0].effects[1]",
+     "steps[1].selects[0]": "BT04/075#1:steps[0].selects[0]",
+     "steps[1].effects[0]": "D-BT01/047#0:steps[1].effects[0]",
+     "steps[1].conditions[0]": "DZ-BT04/044#0:steps[3].conditions[0]"
+    },
+    "clear": [
+     "steps[0].costs[1]"
+    ],
+    "set": {
+     "steps": 2,
+     "steps[0].conditions[0].zone": "0x20009",
+     "steps[0].conditions[0].grade": 3,
+     "steps[0].conditions[0].grade_compare": 1,
+     "steps[0].conditions[0].filter_value": 6,
+     "steps[0].selects[0].filter": 2,
+     "steps[0].selects[0].filter_value": 263,
+     "steps[0].selects[0].number": "0x10001",
+     "steps[1].selects[0].zone": "0x40001",
+     "steps[1].selects[0].filter": 2,
+     "steps[1].selects[0].filter_value": 263,
+     "steps[1].selects[0].number": "0x10001",
+     "steps[1].selects[0].chooser": 0
+    },
+    "_note": "BT09/047#0 (ACT RC: cost, deck search up to one named card, shuffle) with [put this unit into soul], a grade 3 or greater Gold Paladin vanguard (step 0 condition): up to one Blaster Blade Liberator (part 263) revealed and put into the hand (BT01/010#1's action 11), shuffle; step 1, gated by condition kind 19 'if you put a card into hand' (this ability's store, type 0; real DZ-BT04/044#0 step 3): choose a Blaster Blade Liberator from the hand (must choose) and put it on top of the deck (action 39). History: 0.1.6 did 8, 12, 39 in one step and the card stayed in the deck; 0.1.7's kind 45 (= 'if you called') never held; 0.1.18's kind 5 on 0x1b0000 tested the step-0 select list after its card had moved to the hand (no real row does that; kind 19 is the real layout)",
+    "_close": "APPROX: the found card passes through the hand (revealed, shuffled, then a Blaster Blade Liberator from the hand goes on top); the player may pick another Blaster Blade Liberator copy from the hand instead of the found one (same card name)"
+   }
+  }
+ },
+ "BT15/035": {
+  "hand": {
+   "1": {
+    "from": "BT07/013#1",
+    "_note": "BT07/013#1 (Sword Magician, Sarah) copied whole: the same text ({AUTO}(VC) boosted by a <<Pale Moon>> -> +3000 until end of that battle; event 54 + clan 18). Recheck 2026-11-15: was BT02/009#1 + clan 18 (byte-identical result), now exact"
+   }
+  }
+ },
+ "BT15/037": {
+  "hand": {
+   "1": {
+    "from": "TD07/002#0",
+    "entries": {
+     "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]"
+    },
+    "set": {
+     "triggers[0].event": 46,
+     "triggers[0].filters": 1,
+     "triggers[0].filter": 16,
+     "triggers[0].filter_value": 22,
+     "steps[0].effects[0].amount": 2000
+    },
+    "_note": "TD07/002#0 (VC: this unit attacks, third battle or more -> +3000 EOB) on event 46 + trigger filter 16 = 22 ('when your <<Aqua Force>> attacks': any of your units, the vanguard included, as the real BT06/036#2 'When your <<Narukami>> attacks' on VC), +2000 until end of turn. recheck 2026-11-15: was event 176 (your REAR-GUARD attacks): this unit's own attacks as vanguard did not trigger it"
+   }
+  }
+ },
+ "BT15/039": {
+  "hand": {
+   "0": {
+    "from": "EB03/026#1",
+    "entries": {
+     "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+     "steps[0].selects[0]": "BT07/009#1:steps[0].selects[0]",
+     "steps[0].effects[0]": "BT04/002#0:steps[0].effects[0]"
+    },
+    "clear": [
+     "steps[0].costs[1]"
+    ],
+    "set": {
+     "triggers[0].filters": 0,
+     "triggers[0].filter": 0,
+     "triggers[0].filter_value": 0,
+     "steps[0].costs[0].cost": "0x10001",
+     "steps[0].costs[0].filters": 1,
+     "steps[0].costs[0].filter": 2,
+     "steps[0].costs[0].filter_value": 401,
+     "steps[0].conditions[0].filter_value": 22,
+     "steps[0].selects[0].filter_value": 22
+    },
+    "_note": "EB03/026#1 (RC, event 30: attack hits a vanguard in the battle this boosted, may pay) without its trigger filter and soul cost, with [CB1 of a Blue Storm card] (filtered CB on zone 0), an Aqua Force vanguard, and BT07/009#1's 'choose up to one <<clan>> from your hand, and call it to {RC}' select (zone 0x40001, clan, 0x10002, chooser 256, no place) with clan 22. recheck 2026-11-15: the select was D-LBT04/007#1's with place 1 (OPEN RC only); vintage 'call it to {RC}' may call over a rear-guard (real BT02/001#1, BT07/009#1, EB03/020#1 have no place)"
+   }
+  }
+ },
+ "BT15/051": {
+  "hand": {
+   "0": {
+    "from": "EB02/015#0",
+    "entries": {
+     "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]"
+    },
+    "set": {
+     "triggers[0].event": 210,
+     "triggers[0].filters": 0,
+     "triggers[0].filter": 0,
+     "triggers[0].filter_value": 0,
+     "steps[0].conditions[0].filter_value": 6,
+     "steps[0].effects[0].target_number": 5,
+     "steps[1].selects[0].filters": 2,
+     "steps[1].selects[0].filter": "0x10010",
+     "steps[1].selects[0].filter_value": 6,
+     "steps[1].selects[0].filter2": 18,
+     "steps[1].selects[0].filter2_value": 3
+    },
+    "_note": "EB02/015#0 (look, a card revealed to the hand, shuffle) on event 210 (placed on RC from your deck, as real BT07/041#0 / EB03/028#0) with a GP vanguard: look at five, up to one grade 3 or greater Gold Paladin (filters clan AND grade >=). The printed EN card (art/bt15/printed) and the JP text (山札から(R)に登場した時) both say 'from your deck'; the EN API text copied into `text` leaves it out"
+   }
+  }
+ },
+ "BT15/058": {
+  "hand": {
+   "0": {
+    "from": "D-LBT01/053#0",
+    "set": {
+     "triggers[0].filters": 1,
+     "triggers[0].filter": 16,
+     "triggers[0].filter_value": 8,
+     "steps[0].effects[0].amount": 3000
+    },
+    "_note": "D-LBT01/053#0 (RC: when your vanguard's attack hits, event 40, +5000 EOT) with trigger filter 16 = 8 (the attacking vanguard is a <<Kagero>>, as the real BT04/015#0 'When your <<Dimension Police>> vanguard's attack hits'), +3000. recheck 2026-11-15: was a step condition 'you have a <<Kagero>> vanguard' (same result in play; now the real vintage encoding)"
+   }
+  }
+ },
+ "BT15/062": {
+  "hand": {
+   "0": {
+    "from": "D-LBT01/053#0",
+    "set": {
+     "triggers[0].filters": 1,
+     "triggers[0].filter": 16,
+     "triggers[0].filter_value": 8,
+     "steps[0].effects[0].amount": 3000
+    },
+    "_note": "D-LBT01/053#0 (RC: when your vanguard's attack hits, event 40, +5000 EOT) with trigger filter 16 = 8 (the attacking vanguard is a <<Kagero>>, as the real BT04/015#0 'When your <<Dimension Police>> vanguard's attack hits'), +3000. recheck 2026-11-15: was a step condition 'you have a <<Kagero>> vanguard' (same result in play; now the real vintage encoding)"
+   }
+  }
+ },
+ "BT15/069": {
+  "hand": {
+   "0": {
+    "from": "BT09/046#0",
+    "set": {
+     "steps[0].conditions[0].filter_value": 15,
+     "steps[0].effects[1].action": 909,
+     "steps[0].effects[1].amount": 4,
+     "steps[0].effects[1].target": "0x230000",
+     "steps[0].effects[1].duration": 0
+    },
+    "_note": "BT09/046#0 (Stealth Beast, Spell Hound: the same text with <<Murakumo>>) with clan 15, but its delayed end-of-turn status (action 65 on this unit) is replaced by action 909 = turn slot 4 marked on this card (engine approxfix.c, the BT13/048 Gadriel fix, as EB06/018 / 025 in the 2026-11-13 recheck); hidden rows #1-#3 return the damage card at the end of the turn wherever the card is. Why (recheck 2026-11-15): a status keeps the card version it was made with, so once this unit left {VC}/{RC} that turn (called over by another unit, retired, put into soul) the damage card was never returned",
+    "_close": "one difference left: if the SAME card resolves #0 twice in one turn, the slot notes it once, so only one damage card goes back (printed: one per resolution); two different copies each return one. A card that ends the turn outside {VC}/{RC}/hand/soul/drop (deck, bind, damage) or locked returns none"
+   }
+  },
+  "hidden": [
+   {
+    "from": "BT09/046#1",
+    "entries": {
+     "steps[0].conditions[0]": "BT09/046#0:steps[0].conditions[0]"
+    },
+    "set": {
+     "kind": 2,
+     "flags": 0,
+     "circle_count": 2,
+     "circle": "0x20001",
+     "steps[0].conditions[0].kind": 1069,
+     "steps[0].conditions[0].zone": 0,
+     "steps[0].conditions[0].filters": 0,
+     "steps[0].conditions[0].filter": 0,
+     "steps[0].conditions[0].filter_value": 0,
+     "steps[0].conditions[0].count": 4,
+     "steps[0].conditions[0].count_compare": 0
+    },
+    "_note": "hidden row (no printed text), ALWAYS ON (kind 2, event 35 = end of the turn): BT09/046#1 (choose a damage card, back to the deck, shuffle) if THIS card used #0 this turn (condition 1069 on turn slot 4, as BT13/048 Gadriel / EB06/018); header circles 1 VC / 2 RC: still on the field"
+   },
+   {
+    "from": "BT09/046#1",
+    "entries": {
+     "steps[0].conditions[0]": "BT09/046#0:steps[0].conditions[0]"
+    },
+    "set": {
+     "kind": 2,
+     "flags": 0,
+     "circle_count": 2,
+     "circle": "0x70006",
+     "steps[0].conditions[0].kind": 1069,
+     "steps[0].conditions[0].zone": 0,
+     "steps[0].conditions[0].filters": 0,
+     "steps[0].conditions[0].filter": 0,
+     "steps[0].conditions[0].filter_value": 0,
+     "steps[0].conditions[0].count": 4,
+     "steps[0].conditions[0].count_compare": 0
+    },
+    "_note": "hidden row (no printed text), ALWAYS ON (kind 2, event 35 = end of the turn): BT09/046#1 (choose a damage card, back to the deck, shuffle) if THIS card used #0 this turn (condition 1069 on turn slot 4, as BT13/048 Gadriel / EB06/018); header circles 6 hand / 7 soul: returned to the hand or put into the soul"
+   },
+   {
+    "from": "BT09/046#1",
+    "entries": {
+     "steps[0].conditions[0]": "BT09/046#0:steps[0].conditions[0]"
+    },
+    "set": {
+     "kind": 2,
+     "flags": 0,
+     "circle_count": 1,
+     "circle": 9,
+     "steps[0].conditions[0].kind": 1069,
+     "steps[0].conditions[0].zone": 0,
+     "steps[0].conditions[0].filters": 0,
+     "steps[0].conditions[0].filter": 0,
+     "steps[0].conditions[0].filter_value": 0,
+     "steps[0].conditions[0].count": 4,
+     "steps[0].conditions[0].count_compare": 0
+    },
+    "_note": "hidden row (no printed text), ALWAYS ON (kind 2, event 35 = end of the turn): BT09/046#1 (choose a damage card, back to the deck, shuffle) if THIS card used #0 this turn (condition 1069 on turn slot 4, as BT13/048 Gadriel / EB06/018); header circle 9 drop: retired (called over)"
+   }
+  ]
+ },
+ "BT15/071": {
+  "hand": {
+   "0": {
+    "from": "BT09/046#0",
+    "set": {
+     "steps[0].conditions[0].filter_value": 15,
+     "steps[0].effects[1].action": 909,
+     "steps[0].effects[1].amount": 4,
+     "steps[0].effects[1].target": "0x230000",
+     "steps[0].effects[1].duration": 0
+    },
+    "_note": "BT09/046#0 (Stealth Beast, Spell Hound: the same text with <<Murakumo>>) with clan 15, but its delayed end-of-turn status (action 65 on this unit) is replaced by action 909 = turn slot 4 marked on this card (engine approxfix.c, the BT13/048 Gadriel fix, as EB06/018 / 025 in the 2026-11-13 recheck); hidden rows #1-#3 return the damage card at the end of the turn wherever the card is. Why (recheck 2026-11-15): a status keeps the card version it was made with, so once this unit left {VC}/{RC} that turn (called over by another unit, retired, put into soul) the damage card was never returned",
+    "_close": "one difference left: if the SAME card resolves #0 twice in one turn, the slot notes it once, so only one damage card goes back (printed: one per resolution); two different copies each return one. A card that ends the turn outside {VC}/{RC}/hand/soul/drop (deck, bind, damage) or locked returns none"
+   }
+  },
+  "hidden": [
+   {
+    "from": "BT09/046#1",
+    "entries": {
+     "steps[0].conditions[0]": "BT09/046#0:steps[0].conditions[0]"
+    },
+    "set": {
+     "kind": 2,
+     "flags": 0,
+     "circle_count": 2,
+     "circle": "0x20001",
+     "steps[0].conditions[0].kind": 1069,
+     "steps[0].conditions[0].zone": 0,
+     "steps[0].conditions[0].filters": 0,
+     "steps[0].conditions[0].filter": 0,
+     "steps[0].conditions[0].filter_value": 0,
+     "steps[0].conditions[0].count": 4,
+     "steps[0].conditions[0].count_compare": 0
+    },
+    "_note": "hidden row (no printed text), ALWAYS ON (kind 2, event 35 = end of the turn): BT09/046#1 (choose a damage card, back to the deck, shuffle) if THIS card used #0 this turn (condition 1069 on turn slot 4, as BT13/048 Gadriel / EB06/018); header circles 1 VC / 2 RC: still on the field"
+   },
+   {
+    "from": "BT09/046#1",
+    "entries": {
+     "steps[0].conditions[0]": "BT09/046#0:steps[0].conditions[0]"
+    },
+    "set": {
+     "kind": 2,
+     "flags": 0,
+     "circle_count": 2,
+     "circle": "0x70006",
+     "steps[0].conditions[0].kind": 1069,
+     "steps[0].conditions[0].zone": 0,
+     "steps[0].conditions[0].filters": 0,
+     "steps[0].conditions[0].filter": 0,
+     "steps[0].conditions[0].filter_value": 0,
+     "steps[0].conditions[0].count": 4,
+     "steps[0].conditions[0].count_compare": 0
+    },
+    "_note": "hidden row (no printed text), ALWAYS ON (kind 2, event 35 = end of the turn): BT09/046#1 (choose a damage card, back to the deck, shuffle) if THIS card used #0 this turn (condition 1069 on turn slot 4, as BT13/048 Gadriel / EB06/018); header circles 6 hand / 7 soul: returned to the hand or put into the soul"
+   },
+   {
+    "from": "BT09/046#1",
+    "entries": {
+     "steps[0].conditions[0]": "BT09/046#0:steps[0].conditions[0]"
+    },
+    "set": {
+     "kind": 2,
+     "flags": 0,
+     "circle_count": 1,
+     "circle": 9,
+     "steps[0].conditions[0].kind": 1069,
+     "steps[0].conditions[0].zone": 0,
+     "steps[0].conditions[0].filters": 0,
+     "steps[0].conditions[0].filter": 0,
+     "steps[0].conditions[0].filter_value": 0,
+     "steps[0].conditions[0].count": 4,
+     "steps[0].conditions[0].count_compare": 0
+    },
+    "_note": "hidden row (no printed text), ALWAYS ON (kind 2, event 35 = end of the turn): BT09/046#1 (choose a damage card, back to the deck, shuffle) if THIS card used #0 this turn (condition 1069 on turn slot 4, as BT13/048 Gadriel / EB06/018); header circle 9 drop: retired (called over)"
+   }
+  ]
+ },
+ "BT15/079": {
+  "hand": {
+   "0": {
+    "from": "BT07/039#0",
+    "entries": {
+     "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+     "steps[0].effects[1]": "BT09/022#0:steps[2].effects[0]"
+    },
+    "set": {
+     "triggers[0].event": 395,
+     "triggers[0].grade": 0,
+     "triggers[0].filter_value": 18,
+     "steps[0].conditions[0].filter_value": 18,
+     "steps[0].effects[1].amount": 5,
+     "steps[0].effects[1].target": "0x1f0000",
+     "steps[0].effects[1].action": 909,
+     "steps[0].effects[1].duration": 0
+    },
+    "_note": "BT07/039#0 (soul AUTO: when another of your <<clan>> is placed, you may call this card: up-to-one select on 0x230000 -> action 4) on event 395 (your unit placed on RC from the soul) with clan 18 and a Pale Moon vanguard. 'If you called, at the end of that turn, put this unit into your soul' = action 909 on 0x1f0000 (the card this resolution called; empty when you did not call) marks turn slot 5 on this card (engine approxfix.c), and always-on hidden row #1 puts it into the soul at the end of the turn. Recheck 2026-11-15: was action 65 on 0x230000 after the call (a delayed status made with the card version from before the call: it never fired, the unit stayed on RC)",
+    "_close": "one difference left: if this card is called by this ability, goes back to the soul and is called again by another effect in the same turn, it is still put into the soul at the end of that turn"
+   }
+  },
+  "hidden": [
+   {
+    "from": "BT09/022#1",
+    "entries": {
+     "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]"
+    },
+    "set": {
+     "kind": 2,
+     "flags": 0,
+     "circle_count": 1,
+     "circle": 2,
+     "steps[0].conditions[0].kind": 1069,
+     "steps[0].conditions[0].zone": 0,
+     "steps[0].conditions[0].filters": 0,
+     "steps[0].conditions[0].filter": 0,
+     "steps[0].conditions[0].filter_value": 0,
+     "steps[0].conditions[0].count": 5,
+     "steps[0].conditions[0].count_compare": 0,
+     "steps[0].effects[0].target": "0x210000",
+     "steps[0].effects[0].action": 22
+    },
+    "_note": "hidden row (no printed text), ALWAYS ON (kind 2, header circle 2 RC, event 35 = end of the turn): put this unit into the soul (action 22 on 0x210000) if THIS card was called by #0 this turn (condition 1069 on turn slot 5, marked by #0's action 909; the BT13/048 Gadriel pattern). Was a kind-0 row scheduled by action 65"
+   }
+  ]
+ },
+ "BT15/080": {
+  "hand": {
+   "0": {
+    "from": "BT07/039#0",
+    "entries": {
+     "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+     "steps[0].effects[1]": "BT09/022#0:steps[2].effects[0]"
+    },
+    "set": {
+     "triggers[0].event": 395,
+     "triggers[0].grade": 0,
+     "triggers[0].filter_value": 18,
+     "steps[0].conditions[0].filter_value": 18,
+     "steps[0].effects[1].amount": 5,
+     "steps[0].effects[1].target": "0x1f0000",
+     "steps[0].effects[1].action": 909,
+     "steps[0].effects[1].duration": 0
+    },
+    "_note": "BT07/039#0 (soul AUTO: when another of your <<clan>> is placed, you may call this card: up-to-one select on 0x230000 -> action 4) on event 395 (your unit placed on RC from the soul) with clan 18 and a Pale Moon vanguard. 'If you called, at the end of that turn, put this unit into your soul' = action 909 on 0x1f0000 (the card this resolution called; empty when you did not call) marks turn slot 5 on this card (engine approxfix.c), and always-on hidden row #1 puts it into the soul at the end of the turn. Recheck 2026-11-15: was action 65 on 0x230000 after the call (a delayed status made with the card version from before the call: it never fired, the unit stayed on RC)",
+    "_close": "one difference left: if this card is called by this ability, goes back to the soul and is called again by another effect in the same turn, it is still put into the soul at the end of that turn"
+   }
+  },
+  "hidden": [
+   {
+    "from": "BT09/022#1",
+    "entries": {
+     "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]"
+    },
+    "set": {
+     "kind": 2,
+     "flags": 0,
+     "circle_count": 1,
+     "circle": 2,
+     "steps[0].conditions[0].kind": 1069,
+     "steps[0].conditions[0].zone": 0,
+     "steps[0].conditions[0].filters": 0,
+     "steps[0].conditions[0].filter": 0,
+     "steps[0].conditions[0].filter_value": 0,
+     "steps[0].conditions[0].count": 5,
+     "steps[0].conditions[0].count_compare": 0,
+     "steps[0].effects[0].target": "0x210000",
+     "steps[0].effects[0].action": 22
+    },
+    "_note": "hidden row (no printed text), ALWAYS ON (kind 2, header circle 2 RC, event 35 = end of the turn): put this unit into the soul (action 22 on 0x210000) if THIS card was called by #0 this turn (condition 1069 on turn slot 5, marked by #0's action 909; the BT13/048 Gadriel pattern). Was a kind-0 row scheduled by action 65"
+   }
+  ]
+ },
+ "BT15/099": {
+  "hand": {
+   "1": {
+    "from": "BT02/048#0",
+    "steps": {
+     "1": "D-BT12/020#0:1"
+    },
+    "entries": {
+     "steps[0].selects[0]": "BT09/092#0:steps[0].selects[0]",
+     "steps[0].effects[0]": "BT01/008#1:steps[0].effects[0]"
+    },
+    "set": {
+     "steps": 2,
+     "steps[0].selects[0].zone": "0x30006",
+     "steps[0].selects[0].filter": 2,
+     "steps[0].selects[0].filter_value": 116,
+     "steps[1].conditions[0].count": 1,
+     "steps[1].effects[0].amount": 3000
+    },
+    "_note": "BT02/048#0 (ACT RC [put this unit into soul]); step 0: BT09/092#0's up-to-one select on your other rear-guards (0x30006) with part 116 \"Machining\" -> {STAND} (action 17, BT01/008#1); step 1 = D-BT12/020#0's step 1 ('if you {STAND} N units, they get +X'): condition kind 7 on 0x570000 (units stood by this ability) >= 1, that unit +3000 until end of turn. Recheck 2026-11-15: the +3000 was in step 0 on the chosen unit, so choosing a unit that was already {STAND} (the usual case in the main phase) still gave +3000"
+   }
+  }
+ },
+ "BT15/102": {
+  "hand": {
+   "1": {
+    "from": "EB01/029#0",
+    "set": {
+     "steps[0].conditions[0].filters": 1,
+     "steps[0].conditions[0].filter": 2,
+     "steps[0].conditions[0].filter2": 0,
+     "steps[0].conditions[0].filter2_value": 0
+    },
+    "_note": "EB01/029#0 (Machining Mantis: placed on VC or RC, a <<Megacolony>> with \"Machining\" in your soul -> +3000 until end of turn) without the clan pair: a card with part 116 \"Machining\" in your soul (kind 5 on 0x80001). Recheck 2026-11-15: was BT09/046#0 frame + BT09/007#0 effect (the same built row), now one real row with one change"
+   }
+  }
+ }
+}

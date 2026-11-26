@@ -1,0 +1,85 @@
+{
+  "code": "G-CB01/024",
+  "id": 31704,
+  "base": "EB02/030",
+  "ability_table": "BT09",
+  "name": "Dreamer Dreamer, Kruk",
+  "name_jp": "お寝坊注意！ クルク",
+  "reading_jp": "お寝坊注意！ クルク",
+  "flavor": "",
+  "illustrator": "田所哲平",
+  "art": "../../art/printed/G-CB01_024_en.png",
+  "art_jp": "../../art/printed/G-CB01_024_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:5745#0",
+      "_note": "Super mod row G-CB01/024#0 (their card 5745), imported as is; remapped steps = 1; granted row 3 -> ours 2; granted row 3 -> ours 2",
+      "clear": [
+        "steps[1].effects[0]",
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "steps": 1,
+        "steps[0].effects[0].amount": 2,
+        "steps[0].effects[1].amount": 2
+      },
+      "text": "{AUTO}{{VC}/{RC}}:Harmony (When your other unit is placed in the same column as this unit, both units become in harmony until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：♪♪（他のあなたのユニットが同じ縦列に登場した時、そのターン中、双方を♪♪状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:5745#1",
+      "_note": "Super mod row G-CB01/024#1 (their card 5745), imported as is; granted row 4 -> ours 3",
+      "set": {
+        "steps[0].effects[0].amount": 3
+      },
+      "text": "{CONT}{{RC}}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):If this unit is in harmony, this unit gets \"{AUTO}{{RC}}:[Put this unit on the top of your deck] At the end of the battle that this unit boosted ({i:38}), you may pay the cost. If you do, choose one of your other rear-guards, return it to your hand, choose up to one card from your hand, and call it to {RC}. Shuffle your deck.\".",
+      "text_jp": "{CONT}【{RC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）：このユニットが♪♪状態なら、このユニットは『{AUTO}【{RC}】：[このユニットを山札の上に置く]このユニットが{i:38}（ブースト）したバトルの終了時、コストを払ってよい。払ったら、他のあなたのリアガードを１枚選び、手札に戻し、あなたの手札から１枚まで選び、{RC}にコールする。あなたの山札をシャッフルする。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:5745#3",
+      "_note": "Super mod hidden row G-CB01/024#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:5745#4",
+      "_note": "Super mod hidden row G-CB01/024#4 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "R",
+    "img": "GCB01_024EN",
+    "base_score": 243
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "code": "EB06/010",
+  "id": 17470,
+  "base": "EB02/005",
+  "ability_table": "BT09",
+  "name": "Shiny Star, Coral",
+  "name_jp": "シャイニースター コーラル",
+  "reading_jp": "シャイニースター コーラル",
+  "flavor": "",
+  "illustrator": "木村樹祟",
+  "art": "../../art/printed/EB06_010_en.png",
+  "art_jp": "../../art/printed/EB06_010_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/001#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 17482,
+        "steps[0].effects[0].amount": 1000
+      },
+      "_note": "BT04/001#0 (CONT VC: card named X in your soul -> +N) with card 17482, +1000",
+      "text": "{CONT}{{VC}}:If you have a card named \"Fresh Star, Coral\" in your soul, this unit gets {POWER}1000.",
+      "text_jp": "{CONT}【{VC}】：あなたのソウルに「フレッシュスター コーラル」があるなら、このユニットの{POWER}1000。",
+      "_hand": true
+    },
+    {
+      "from": "EB02/005#0",
+      "steps": {
+        "1": "EB02/005#0:0"
+      },
+      "entries": {
+        "steps[1].conditions[0]": "BT08/077#1:steps[0].conditions[0]"
+      },
+      "clear": [
+        "steps[0].costs[0]",
+        "steps[1].costs[0]"
+      ],
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "steps": 2,
+        "steps[0].selects[0].zone": "0x30007",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[1].selects[0].zone": "0x30008",
+        "steps[1].selects[0].number": "0x10001",
+        "steps[1].selects[0].chooser": 256,
+        "steps[1].conditions[0].filter_value": 17482
+      },
+      "_note": "EB02/005#0 (hits a vanguard: another Bermuda rear-guard back to the hand) on VC, no cost: step 0 up to one front row Bermuda rear-guard (zone low 7), step 1 if \"Fresh Star, Coral\" is in your soul (BT08/077#1's soul condition) up to one back row one (low 8)",
+      "text": "{AUTO}{{VC}}:When this unit's attack hits a vanguard, choose up to one of your <<Bermuda Triangle>> in the front row, return it to your hand, and if you have a card named \"Fresh Star, Coral\" in your soul, choose up to one of your <<Bermuda Triangle>> in the back row, and return it to your hand.",
+      "text_jp": "{AUTO}【{VC}】：このユニットのアタックがヴァンガードにヒットした時、あなたの前列の《バミューダ△》のリアガードを１枚まで選び、手札に戻し、あなたのソウルに「フレッシュスター コーラル」があるなら、あなたの後列の《バミューダ△》のリアガードを１枚まで選び、手札に戻す。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "EB06_010EN",
+    "base_score": 203
+  }
+}

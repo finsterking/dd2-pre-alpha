@@ -1,0 +1,128 @@
+{
+  "code": "G-TCB02/005",
+  "id": 23305,
+  "base": "BT09/009",
+  "ability_table": "BT09",
+  "name": "Covert Demonic Dragon, Aragoto Spark",
+  "name_jp": "隠密魔竜 アラゴトスパーク",
+  "reading_jp": "隠密魔竜 アラゴトスパーク",
+  "flavor": "",
+  "illustrator": "DaisukeIzuka",
+  "art": "../../art/printed/G-TCB02_005_en.png",
+  "art_jp": "../../art/printed/G-TCB02_005_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31383#0",
+      "steps": {
+        "1": "BT07/017#1:1"
+      },
+      "set": {
+        "keyword": 16,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 1077,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps": 2,
+        "steps[0].effects_count": 0,
+        "steps[1].selects[0].zone": "0x500f7",
+        "steps[1].selects[0].number": "0x30002",
+        "steps[1].effects[0].action": 4,
+        "steps[1].effects_count": 3,
+        "steps[1].effects[2].index": 2,
+        "steps[1].effects[2].action": 65,
+        "steps[1].effects[2].amount": 2,
+        "steps[1].effects[2].target": "0x210000"
+      },
+      "_note": "Super row 31383#0 (VC end of battle, attack did not hit, GB2, up to three RGs) + step 1 = BT07/017#1 step 1 on 0x500F7: up to three same-name cards called to separate RCs, shuffle, back to hand at end of turn (row 2); delayed row held by this card (65 on 0x210000, retail shape)",
+      "_close": "INEXACT: no 'one per chosen name' cap (up to three of one name pass): a 'call with different names' select has no retail mode without a grade-sum limit (mode 46)",
+      "text": "Shadowstitch-{AUTO}{{VC}}{GB:2}:At the end of the battle that this unit attacked a vanguard, if that attack did not hit, choose up to three of your rear-guards, search your deck for up to one card with the same card name as each of those units, call them to separate {RC}, shuffle your deck, and at the end of that turn, return the units called with this effect to your hand.",
+      "text_jp": "影縫-{AUTO}【{VC}】{GB:2}：このユニットがヴァンガードにアタックしたバトルの終了時、そのアタックがヒットしていなかったら、あなたのリアガードを３枚まで選び、山札からそのユニットと同名のカードをそれぞれ１枚まで探し、別々の{RC}にコールし、山札をシャッフルし、そのターンの終了時、この効果でコールされたユニットを手札に戻す。",
+      "_hand": true
+    },
+    {
+      "from": "super:31383#1",
+      "set": {
+        "steps[1].conditions[0].kind": 28,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].subject_value": 0,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 0,
+        "steps[2].conditions[0].kind": 28,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].subject_value": 0,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].conditions[0].count_compare": 0,
+        "triggers[0].event": 269,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x2e00e2",
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "_note": "Super row 31383#1 on event 269 + condition 0x2e00e2: may put it on the deck bottom; if you did (28): draw, a unit +4000 EOT",
+      "_close": "exact (zone 0x2e00e2: high 0x2e with our low 0xE2, check in vgsim)",
+      "text": "{AUTO}{{VC}/{RC}}:When your drive check reveals a card with the same card name as a unit on your {VC} or {RC}, you may put the revealed card on the bottom of your deck. If you do, draw a card, choose one of your units, and it gets {POWER}4000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：あなたのドライブチェックで、{VC}か{RC}にいるユニットと同名のカードがでた時、でたカードを山札の下に置いてよい。置いたら、１枚引き、あなたのユニットを１枚選び、そのターン中、{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "super:31383#2",
+      "_note": "Super mod hidden row G-TCB02/005#2 (granted); acts on 0x6b0000 (retail BT02/039 / BT05/012 shape)",
+      "set": {
+        "steps[0].effects[0].target": "0x6b0000"
+      },
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 68
+      },
+      "_close": "exact",
+      "_note": "Shadowstitch marker row: keyword 68 (the Shadowstitch row itself carries GB)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "gtcb02_005",
+    "base_score": 209
+  }
+}

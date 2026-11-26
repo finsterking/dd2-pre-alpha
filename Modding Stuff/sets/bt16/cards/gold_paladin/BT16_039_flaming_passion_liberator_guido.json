@@ -1,0 +1,84 @@
+{
+  "code": "BT16/039",
+  "id": 17839,
+  "base": "BT09/038",
+  "ability_table": "BT09",
+  "name": "Flaming Passion Liberator, Guido",
+  "name_jp": "情火の解放者 グウィード",
+  "reading_jp": "情火の解放者 グウィード",
+  "flavor": "",
+  "illustrator": "かわすみ",
+  "art": "../../art/printed/BT16_039_en.png",
+  "art_jp": "../../art/printed/BT16_039_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT02/048#0",
+      "steps": {
+        "1": "EB03/014#1:0",
+        "2": "EB03/014#1:1"
+      },
+      "entries": {
+        "steps[3].effects[0]": "BT04/002#0:steps[0].effects[1]",
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "clear": [
+        "steps[1].costs[0]",
+        "steps[1].conditions[0]"
+      ],
+      "set": {
+        "steps": 4,
+        "steps[0].conditions[0].kind": 1093,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[1].effects[0].target_number": 3,
+        "steps[2].selects[0].filter": 2,
+        "steps[2].selects[0].filter_value": 193,
+        "steps[2].selects[0].number": "0x10002",
+        "steps[3].effects[0].target": 1
+      },
+      "_note": "BT02/048#0 (ACT RC [put this unit into your soul]) with EB03/014#1's look / call steps: condition 1013, look at three, up to one Liberator to an open RC, shuffle (DingDongDB's '{AUTO}RC' is the card's [ACT](RC))",
+      "text": "{ACT}{{RC}}:[Put this unit into your soul] If your vanguard is Legion, look at three cards from the top of your deck, search for up to one card with \"Liberator\" in its card name from among them, call it to an open {RC}, and shuffle your deck.",
+      "text_jp": "{ACT}【{RC}】：[このユニットをソウルに置く]あなたのヴァンガードが双闘しているなら、あなたの山札の上から３枚見て、カード名に「解放者」を含むカードを１枚まで探し、ユニットのいない{RC}にコールし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT16_039EN",
+    "base_score": 209
+  }
+}

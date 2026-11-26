@@ -1,0 +1,68 @@
+{
+  "code": "EB12/011",
+  "id": 9711,
+  "base": "BT09/029",
+  "ability_table": "BT09",
+  "name": "Witch of Golden Eagles, Jasmine",
+  "name_jp": "犬鷲の魔女 ジャスミン",
+  "reading_jp": "犬鷲の魔女 ジャスミン",
+  "flavor": "",
+  "illustrator": "伊藤未生",
+  "art": "../../art/printed/EB12_011_en.png",
+  "art_jp": "../../art/printed/EB12_011_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]",
+        "steps[0].effects[0]": "BT03/055#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT09/007#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].selects[0]"
+      ],
+      "set": {
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].conditions[0].filter_value": 410,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[0].target": 1,
+        "steps[0].effects[0].action": 7,
+        "steps[0].effects[0].amount": 3,
+        "steps[0].effects[1].amount": 3000
+      },
+      "_note": "BT04/013#0 frame (placed on RC [CB1], may pay), a vanguard with Witch (part 410): SC3 and this unit +3000 EOT",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {RC}, if you have a vanguard with \"Witch\" in its card name, you may pay the cost. If you do, {SC:3}, and this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{RC}に登場した時、あなたのカード名に「魔女」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、{SC:3}し、そのターン中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "EB12_011EN",
+    "base_score": 139
+  }
+}

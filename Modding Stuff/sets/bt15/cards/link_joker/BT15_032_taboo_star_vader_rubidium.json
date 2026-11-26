@@ -1,0 +1,70 @@
+{
+  "code": "BT15/032",
+  "id": 17632,
+  "base": "BT09/034",
+  "ability_table": "BT09",
+  "name": "Taboo Star-vader, Rubidium",
+  "name_jp": "禁忌の星輝兵 ルビジウム",
+  "reading_jp": "禁忌の星輝兵 ルビジウム",
+  "flavor": "Your attacks will not go through. That is the rule.",
+  "illustrator": "Azusa",
+  "art": "../../art/printed/BT15_032_en.png",
+  "art_jp": "../../art/printed/BT15_032_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 28,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT01/011#1",
+      "entries": {
+        "steps[0].costs[0]": "D-BT01/051#0:steps[0].costs[0]"
+      },
+      "set": {
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 17600,
+        "steps[0].selects[0].zone": "0x30001",
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 273,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 903,
+        "steps[0].effects[0].duration": 0
+      },
+      "_note": "Perfect Guard BT01/011#1's AUTO 'placed on GC' (event 6) frame with D-BT01/051's [Retire this unit] cost (zone 0x210000, cost 7); 'a card named Star-vader, \"Omega\" Glendios on your VC' = kind 5 on 0x20001 with filter 1 = card 17600; choose one of your rear-guards with Я (filter 2 = name part 273); action 903 (was 563) (engine 10.6.88 redirect.c): the defender's attacked record becomes that unit and the Guard additionals (guardians' shields, kind 4) on the old one move to it. Placeholder until 2026-11-06 (user: 'Rubudium just does not proc at all').",
+      "_close": "Check in game: the attack now battles the chosen Я rear-guard (a hit retires it, no damage check), the guardians' shield counts for it, the vanguard is not hit. The attack arrow is not redrawn (cosmetic).",
+      "text": "{AUTO}:[Retire this unit] When this unit is placed on {GC}, if you have a card named \"Star-vader, \"Omega\" Glendios\" on your {VC}, you may pay the cost. If you do, choose one of your rear-guards with \"Я\" in its card name, the unit that is being attacked during that battle changes to that unit, and all of your guardians guard that unit.",
+      "text_jp": "{AUTO}：[このユニットを退却させる]このユニットが{GC}に登場した時、あなたの{VC}に「星輝兵 “Ω” グレンディオス」がいるなら、コストを払ってよい。払ったら、あなたのカード名に「Я」を含むリアガードを１枚選び、そのバトルのアタックされているユニットをそのユニットに変更し、あなたのガーディアンすべてはそのユニットをガードする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyberoid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT15_032EN",
+    "base_score": 139
+  }
+}

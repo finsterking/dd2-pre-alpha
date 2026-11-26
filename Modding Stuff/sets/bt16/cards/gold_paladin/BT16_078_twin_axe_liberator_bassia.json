@@ -1,0 +1,69 @@
+{
+  "code": "BT16/078",
+  "id": 17878,
+  "base": "BT09/037",
+  "ability_table": "BT09",
+  "name": "Twin Axe Liberator, Bassia",
+  "name_jp": "双斧の解放者 バッシア",
+  "reading_jp": "双斧の解放者 バッシア",
+  "flavor": "",
+  "illustrator": "チェロキー",
+  "art": "../../art/printed/BT16_078_en.png",
+  "art_jp": "../../art/printed/BT16_078_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].costs[0]",
+        "steps[0].selects[0]"
+      ],
+      "set": {
+        "triggers[0].event": 210,
+        "steps[0].conditions[0].kind": 1093,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].amount": 5000
+      },
+      "_note": "BT04/013#0 frame (placed on RC) on event 210, condition 1013 (your vanguard is Legion): this unit +5000 EOT",
+      "text": "{AUTO}:When this unit is placed on {RC} from your deck, if your vanguard is Legion, this unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}：このユニットが山札から{RC}に登場した時、あなたのヴァンガードが双闘しているなら、そのターン中、このユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT16_078EN",
+    "base_score": 209
+  }
+}

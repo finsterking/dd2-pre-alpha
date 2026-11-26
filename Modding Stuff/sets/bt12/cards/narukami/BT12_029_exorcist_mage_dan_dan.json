@@ -1,0 +1,75 @@
+{
+  "code": "BT12/029",
+  "id": 14229,
+  "base": "BT06/041",
+  "ability_table": "BT09",
+  "name": "Exorcist Mage, Dan Dan",
+  "name_jp": "呪禁道士 ダンダン",
+  "reading_jp": "呪禁道士 ダンダン",
+  "flavor": "",
+  "illustrator": "uni",
+  "art": "../../art/printed/BT12_029_en.png",
+  "art_jp": "../../art/printed/BT12_029_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 38,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "ThunderBolt"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "D-PR/102#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+        "steps[0].effects[0]": "BT08/008#2:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 251,
+        "triggers[1].filters": 1,
+        "triggers[1].filter": 2,
+        "triggers[1].filter_value": 251,
+        "steps[0].conditions[0].filter_value": 12,
+        "steps[0].effects[0].target_number": 1
+      },
+      "text": "{CONT}{{RC}}:If you have a <<Narukami>> vanguard, all your other units with \"Dungaree\" in its card name get \"{AUTO}:When this unit is placed on {VC} or {RC}, bind one card face up from the top of your deck.\".",
+      "text_jp": "{CONT}【{RC}】：あなたの《なるかみ》のヴァンガードがいるなら、他のあなたのカード名に「ダンガリー」を含むユニットすべてに『{AUTO}：このユニットが{VC}か{RC}に登場した時、あなたの山札の上から１枚を表でバインドする。』を与える。",
+      "_note": "on this unit instead of a CONT grant: D-PR/102#0 (RC: 'when your other units are placed on {VC} or {RC}' = event 119 your unit placed on VC OR event 120 your other unit placed on RC) with trigger filter name part 251 Dungaree on both (filters on 119/120 test the placed unit, real PR/0083#0 / PR/0056#0); no cost; condition <<Narukami>> vanguard (BT04/010#0's condition, clan 12); bind the top card of your deck = the real Dungaree row BT08/008#2 (target 0x190001, action 49) with 1 card",
+      "_close": "the bind is this unit's AUTO, not one granted to the Dungaree: if this unit leaves the field before it resolves, nothing is bound (printed: the Dungaree's own ability would still resolve)"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Zombie"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT12_029EN",
+    "base_score": 203
+  }
+}

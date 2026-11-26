@@ -1,0 +1,59 @@
+{
+  "code": "BT13/083",
+  "id": 14913,
+  "base": "BT09/073",
+  "ability_table": "BT09",
+  "name": "Star-vader, Chaos Beat Dragon",
+  "name_jp": "星輝兵 カオスビート・ドラゴン",
+  "reading_jp": "星輝兵 カオスビート・ドラゴン",
+  "flavor": "",
+  "illustrator": "松島一夫",
+  "art": "../../art/printed/BT13_083_en.png",
+  "art_jp": "../../art/printed/BT13_083_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 25,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/045#0",
+      "entries": {
+        "steps[0].conditions[0]": "D-SS04/T01#3:steps[0].conditions[0]"
+      },
+      "set": {
+        "triggers[0].filter_value": 14837,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].amount": 5000
+      },
+      "_note": "BT04/045#0 (boosts a named unit) with Chaos Breaker Dragon, the opponent has a locked card (kind 5 zone 0x10065): THIS unit +5000 EOB, as printed. Until 0.1.15 kind 162 (your own rear-guards in the game)",
+      "text": "{AUTO}{{RC}}:When this unit boosts ({i:38}) a unit named \"Star-vader, Chaos Breaker Dragon\", if your opponent has a locked card, this unit gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットが「星輝兵 カオスブレイカー・ドラゴン」を{i:38}（ブースト）した時、相手の呪縛カードがあるなら、そのバトル中、{i:38}（ブースト）されたユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Dragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT13_083EN",
+    "base_score": 139
+  }
+}

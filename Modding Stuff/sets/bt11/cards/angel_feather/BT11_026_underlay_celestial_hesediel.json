@@ -1,0 +1,64 @@
+{
+  "code": "BT11/026",
+  "id": 13226,
+  "base": "BT09/079",
+  "ability_table": "BT09",
+  "name": "Underlay Celestial, Hesediel",
+  "name_jp": "礎の守護天使 ハスデヤ",
+  "reading_jp": "礎の守護天使 ハスデヤ",
+  "flavor": "",
+  "illustrator": "安達洋介",
+  "art": "../../art/printed/BT11_026_en.png",
+  "art_jp": "../../art/printed/BT11_026_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 4,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 9,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Thrust_Light"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB03/029#0",
+      "set": {
+        "circle_count": 2,
+        "circle": "0x20001",
+        "steps[0].conditions[0].zone": "0x70002",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 13202,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].amount": 3000,
+        "steps[0].effects[0].duration": "0x80000"
+      },
+      "_note": "EB03/029#0 (CONT VC, a named card in soul -> +1000) on VC/RC, face up Zerachiel in the damage zone, +3000 during your turn (duration 0x80000 as DZ-BT01/013#0)",
+      "text": "{CONT}{{VC}/{RC}}:During your turn, if you have a face up card named \"Solidify Celestial, Zerachiel\" in your damage zone, this unit gets {POWER}3000.",
+      "text_jp": "{CONT}【{VC}/{RC}】：あなたのターン中、あなたのダメージゾーンに表の「団結の守護天使 ザラキエル」があるなら、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT11_026EN",
+    "base_score": 209
+  }
+}

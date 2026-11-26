@@ -1,0 +1,69 @@
+{
+  "code": "BT13/097",
+  "id": 14927,
+  "base": "BT09/060",
+  "ability_table": "BT09",
+  "name": "Apprentice Gunner, Solon",
+  "name_jp": "見習い砲手 ソロン",
+  "reading_jp": "見習い砲手 ソロン",
+  "flavor": "",
+  "illustrator": "ふしみ彩香",
+  "art": "../../art/printed/BT13_097_en.png",
+  "art_jp": "../../art/printed/BT13_097_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 1,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT02/068#0",
+      "entries": {
+        "steps[0].costs[1]": "BT08/087#0:steps[0].costs[0]",
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]"
+      },
+      "clear": [
+        "steps[1].selects[0]",
+        "steps[1].conditions[0]"
+      ],
+      "set": {
+        "steps[0].conditions[0].filter_value": 22,
+        "steps[1].effects[0].cond_kind": 0
+      },
+      "_note": "BT02/068#0 (ACT RC [soul]) + [discard], no 'up to' on the draw; vanguard check in step 0, so the ACT is not offered without that vanguard (user 2026-11-03, as BT14's Flame Star)",
+      "text": "{ACT}{{RC}}:[Put this unit into your soul & Choose a card from your hand, and discard it] If you have an <<Aqua Force>> vanguard, draw a card.",
+      "text_jp": "{ACT}【{RC}】：[このユニットをソウルに置く，あなたの手札から１枚選び、捨てる]あなたの《アクアフォース》のヴァンガードがいるなら、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Aquaroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT13_097EN",
+    "base_score": 209
+  }
+}

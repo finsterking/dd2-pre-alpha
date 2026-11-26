@@ -1,0 +1,87 @@
+{
+  "code": "G-BT06/S05",
+  "id": 22445,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Exxtreme Battler, Danshark",
+  "name_jp": "メッチャバトラー ダンシャーク",
+  "reading_jp": "メッチャバトラー ダンシャーク",
+  "flavor": "",
+  "illustrator": "汐山このむ",
+  "art": "../../art/printed/G-BT06_S05_en.png",
+  "art_jp": "../../art/printed/G-BT06_S05_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26156#0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "_note": "Super row 26156#0: Rush (event 76, GB1) gives hidden row 2 until end of turn",
+      "_close": "exact",
+      "text": "Rush-{AUTO}{{RC}}{GB:1}:When this unit {STAND} due to an effect from one of your cards, until end of turn, this unit gets \"{AUTO}{{RC}}:[{CB:1}] When this unit's attack hits a vanguard, you may pay the cost. If you do, choose up to one of your opponent's rear-guards with {i:11} less than or equal to this unit's {i:11} , and retire it.\".",
+      "text_jp": "闘魂-{AUTO}【{RC}】{GB:1}：あなたのカードの効果で、このユニットが{STAND}した時、そのターン中、このユニットは『{AUTO}【{RC}】：[{CB:1}]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、このユニットのパワー以下のパワーの相手のリアガードを１枚まで選び、退却させる。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:26156#1",
+      "_note": "Super mod row G-BT06/007#1 (their card 26156), imported as is; remapped steps[1].selects[0].filter = 8, steps[1].selects[0].filter_value = 51",
+      "set": {
+        "steps[1].selects[0].filter": 8,
+        "steps[1].selects[0].filter_value": 51
+      },
+      "text": "{AUTO}:[{CB:1} & {SB:1}] When this unit is placed on {VC}, you may pay the cost. If you do, look at five cards from the top of your deck, search for up to one card with the rush ability from among them, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}：[{CB:1}，{SB:1}]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、山札の上から５枚見て、闘魂能力を持つカードを１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "super:26156#2",
+      "set": {
+        "steps[0].effects_count": 0,
+        "steps[0].selects_count": 1,
+        "steps[0].selects[0].zone": "0x210000",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[1].selects[0].filter": 903,
+        "steps[1].selects[0].filter_value": 0
+      },
+      "_note": "row 2 given by #0: Super row 26156#2, select this unit, then an opponent's rear-guard with power <= it (filter 903, installed gbt01.c) -> retire",
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 51
+      },
+      "_close": "exact",
+      "_note": "Rush marker row: keyword 51 (filter 8 = 51 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT06/007"
+}

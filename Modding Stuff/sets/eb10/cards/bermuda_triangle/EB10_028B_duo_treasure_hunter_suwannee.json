@@ -1,0 +1,60 @@
+{
+  "code": "EB10/028B",
+  "id": 16828,
+  "base": "EB02/015",
+  "ability_table": "BT09",
+  "name": "Duo Treasure Hunter, Suwannee",
+  "name_jp": "Duo 胸いっぱいの宝箱 スワニー",
+  "reading_jp": "Duo 胸いっぱいの宝箱 スワニー",
+  "flavor": "",
+  "illustrator": "ぜろきち",
+  "art": "../../art/printed/EB10_028B_en.png",
+  "art_jp": "../../art/printed/EB10_028B_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "PR/0033#0",
+      "set": {
+        "steps[0].selects[0].filter_value": 21
+      },
+      "_note": "PR/0033#0 (ACT RC [soul this]: up to one <<clan>> +3000 EOT) with Bermuda Triangle",
+      "text": "{ACT}{{RC}}:[Put this unit into your soul] Choose up to one of your <<Bermuda Triangle>> units, and that unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】：[このユニットをソウルに置く]あなたの《バミューダ△》を１枚まで選び、そのターン中、{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "EB10_028EN-B",
+    "base_score": 203
+  }
+}

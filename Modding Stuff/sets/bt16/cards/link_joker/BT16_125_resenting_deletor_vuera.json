@@ -1,0 +1,67 @@
+{
+  "code": "BT16/125",
+  "id": 17925,
+  "base": "BT09/073",
+  "ability_table": "BT09",
+  "name": "Resenting Deletor, Vuera",
+  "name_jp": "怨嗟する根絶者 ヴヱラ",
+  "reading_jp": "怨嗟する根絶者 ヴヱラ",
+  "flavor": "",
+  "illustrator": "NAKAGAWA",
+  "art": "../../art/printed/BT16_125_en.png",
+  "art_jp": "../../art/printed/BT16_125_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 6,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT01/043#0",
+      "entries": {
+        "steps[0].selects[0]": "BT04/013#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/092#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].amount": 2000,
+        "steps[0].effects[0].duration": 1
+      },
+      "_note": "BT01/043#0 (ACT [REST this unit & ...]) on RC with [REST this unit] only: another of your units (BT04/013#0's select) +2000 EOT",
+      "text": "{ACT}{{RC}}:[{REST} this unit] Choose another of your units, and that unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】：[このユニットを{REST}する]他のあなたのユニットを１枚選び、そのターン中、{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Alien"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT16_125EN",
+    "base_score": 139
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "code": "G-CHB02/014",
+  "id": 24264,
+  "base": "BT08/001",
+  "ability_table": "BT09",
+  "name": "Hyper Metalborg, Guilt Digger",
+  "name_jp": "超鋼闘機 ギルトディガー",
+  "reading_jp": "超鋼闘機 ギルトディガー",
+  "flavor": "",
+  "illustrator": "touge369",
+  "art": "../../art/printed/G-CHB02_014_en.png",
+  "art_jp": "../../art/printed/G-CHB02_014_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:15385#1",
+      "set": {
+        "steps[0].costs[0].filter_value": 413,
+        "steps[2].conditions[1].filter_value": 413,
+        "steps[2].selects[0].filter": 909,
+        "steps[2].selects[0].filter_value": 0,
+        "steps[1].conditions[0].kind": 733,
+        "steps[1].conditions[0].zone": "0x360006",
+        "steps[2].conditions[0].kind": 5,
+        "steps[2].conditions[0].zone": "0x360006",
+        "steps[2].conditions[1].kind": 5,
+        "steps[2].conditions[1].zone": "0x360006",
+        "steps": 2
+      },
+      "_note": "Super row 15385#1 steps 0-1: [a Metalborg G-zone card face up] two hearts -> +20000 / +1 critical",
+      "_close": "INEXACT: the one-heart branch (search a card that can Legion with that heart, put it on VC as a Legion heart, shuffle, draw; their 979) is left out",
+      "text": "{ACT}{{VC}}{1/TURN}:[Choose a face down card with \"Metalborg\" in its card name from your G zone, and turn it face up] If you have two heart cards, this unit gets {POWER}20000/{CRIT}1 until end of turn. If you have one heart card, and it has \"Metalborg\" in its card name, search your deck for up to one card that can Legion with that card, put it on {VC} as a heart card that is Legion with that card, shuffle your deck, and draw a card.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[あなたのＧゾーンから裏の「鋼闘機」を含むカードを１枚選び、表にする]あなたのハーツカードが２枚なら、そのターン中、このユニットの{POWER}20000/{CRIT}１。あなたの、ハーツカードが１枚で「鋼闘機」を含むカードなら、山札からそのカードと双闘できるカードを１枚まで探し、そのカードと双闘しているハーツカードとして{VC}に置き、山札をシャッフルし、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GCHB02_014EN",
+    "base_score": 208
+  }
+}

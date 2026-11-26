@@ -1,0 +1,53 @@
+{
+  "schema": "dd2-set-mod/v1",
+  "id": "own_cpu_ai",
+  "name": "Own CPU AI",
+  "version": "1.0.0",
+  "enabled": true,
+  "priority": 46,
+  "requires": [
+    "shared"
+  ],
+  "overlay_mode": "additive",
+  "target_exe_sha256": "e5a4d4bbecd8d403235b90e549beacaa0b1319f716b7398211070985bcf226e1",
+  "description": "Each CPU deck we added plays on its own AI file (6000 + its recipe) with only its own trained changes. Off = the AI files the decks shared before (0099 / 0098); the game's own AI is not touched.",
+  "content_counts": [
+    "cpu_ai"
+  ],
+  "resource_overrides": [
+    "lua/fight_ai/fight_ai_6170.bla",
+    "lua/fight_ai/fight_ai_6173.bla",
+    "lua/fight_ai/fight_ai_6247.bla",
+    "lua/fight_ai/fight_ai_6248.bla",
+    "lua/fight_ai/fight_ai_6249.bla",
+    "lua/fight_ai/fight_ai_6290.bla",
+    "lua/fight_ai/fight_ai_6291.bla",
+    "lua/fight_ai/fight_ai_6292.bla",
+    "lua/fight_ai/fight_ai_6293.bla",
+    "lua/fight_ai/fight_ai_6294.bla",
+    "lua/fight_ai/fight_ai_6295.bla",
+    "lua/fight_ai/fight_ai_6296.bla",
+    "lua/fight_ai/fight_ai_6297.bla",
+    "lua/fight_ai/fight_ai_6691.bla",
+    "lua/fight_ai/fight_ai_6720.bla",
+    "lua/fight_ai/fight_ai_6721.bla",
+    "lua/fight_ai/fight_ai_6722.bla",
+    "lua/fight_ai/fight_ai_var_6170.bla",
+    "lua/fight_ai/fight_ai_var_6173.bla",
+    "lua/fight_ai/fight_ai_var_6247.bla",
+    "lua/fight_ai/fight_ai_var_6248.bla",
+    "lua/fight_ai/fight_ai_var_6249.bla",
+    "lua/fight_ai/fight_ai_var_6290.bla",
+    "lua/fight_ai/fight_ai_var_6291.bla",
+    "lua/fight_ai/fight_ai_var_6292.bla",
+    "lua/fight_ai/fight_ai_var_6293.bla",
+    "lua/fight_ai/fight_ai_var_6294.bla",
+    "lua/fight_ai/fight_ai_var_6295.bla",
+    "lua/fight_ai/fight_ai_var_6296.bla",
+    "lua/fight_ai/fight_ai_var_6297.bla",
+    "lua/fight_ai/fight_ai_var_6691.bla",
+    "lua/fight_ai/fight_ai_var_6720.bla",
+    "lua/fight_ai/fight_ai_var_6721.bla",
+    "lua/fight_ai/fight_ai_var_6722.bla"
+  ]
+}

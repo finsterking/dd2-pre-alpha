@@ -1,0 +1,66 @@
+{
+  "code": "BT16/046",
+  "id": 17846,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Juxtapose Deletor, Gaele",
+  "name_jp": "並列する根絶者 ゲヰール",
+  "reading_jp": "並列する根絶者 ゲヰール",
+  "flavor": "",
+  "illustrator": "NINNIN",
+  "art": "../../art/printed/BT16_046_en.png",
+  "art_jp": "../../art/printed/BT16_046_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 6,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/007#0",
+      "set": {
+        "triggers[0].join": 1,
+        "triggers[0].event": 2,
+        "triggers[1].join": 0,
+        "triggers[1].event": 0,
+        "steps[0].conditions[0].kind": 1065,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].selects[0].zone": "0x3000f",
+        "steps[0].effects[0].action": 242,
+        "steps[0].effects[0].duration": 0
+      },
+      "_note": "BT06/007#0 (placed: choose an opponent's rear-guard, action) on event 2 with condition 1065 (your opponent has a deleted vanguard, engine delete.c): one of their front row rear-guards (0x3000f) locked (242)",
+      "text": "{AUTO}:When this unit is placed on {RC}, if your opponent's vanguard is deleted, choose one of your opponent's rear-guards in the front row, and lock it. (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時、相手のヴァンガードがデリートされているなら、相手の前列のリアガードを１枚選び、呪縛する。（呪縛されたカードは裏向きになり何もできない。持ち主のターンの終わりに表に戻る）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Alien"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT16_046EN",
+    "base_score": 139
+  }
+}

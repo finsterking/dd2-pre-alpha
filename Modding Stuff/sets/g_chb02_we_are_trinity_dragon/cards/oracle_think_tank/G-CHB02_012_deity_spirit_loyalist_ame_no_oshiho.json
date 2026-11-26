@@ -1,0 +1,77 @@
+{
+  "code": "G-CHB02/012",
+  "id": 24262,
+  "base": "BT09/029",
+  "ability_table": "BT09",
+  "name": "Deity Spirit Loyalist, Ame-no-oshiho",
+  "name_jp": "神魂烈士 アメノオシホ",
+  "reading_jp": "神魂烈士 アメノオシホ",
+  "flavor": "",
+  "illustrator": "伊藤未生",
+  "art": "../../art/printed/G-CHB02_012_en.png",
+  "art_jp": "../../art/printed/G-CHB02_012_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15383#0",
+      "_note": "Super mod row G-CHB02/012#0 (their card 15383), imported as is; remapped steps[1].selects[0].filter = 8, steps[1].selects[0].filter_value = 61, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "steps[1].selects[0].filter": 8,
+        "steps[1].selects[0].filter_value": 61,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{{RC}}{GB:1} Oracle (Active when you have five or more cards in your hand):[{CB:1}]] When this unit attacks, you may pay the cost. If you do, look at five cards from the top of your deck, search for up to one card with the oracle ability from among them, reveal it, put it into your hand, and shuffle your deck. If you put a card into your hand, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}神託（あなたの手札が５枚以上で有効）：[{CB:1}]このユニットがアタックした時、コストを払ってよい。払ったら、あなたの山札の上から５枚見て、神託能力を持つカードを１枚まで探し、公開し、手札に加え、山札をシャッフルする。手札に加えたら、そのターン中、このユニットの{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "super:15383#1",
+      "_note": "Super mod row G-CHB02/012#1 (their card 15383), imported as is",
+      "text": "{AUTO}{{RC}}:[Put this unit into your soul] At the beginning of your main phase, if the number of cards in your hand is four or less, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]あなたのメインフェイズ開始時、あなたの手札が４枚以下なら、コストを払ってよい。払ったら、１枚引く。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 61
+      },
+      "_close": "exact",
+      "_note": "Oracle marker row: keyword 61 (filter 8 = 61 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GCHB02_012EN",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "code": "G-CB02/024",
+  "id": 21124,
+  "base": "BT09/062",
+  "ability_table": "BT09",
+  "name": "Blue Wave Soldier, Brutal Trooper",
+  "name_jp": "蒼波兵 ブルータル・トルーパー",
+  "reading_jp": "蒼波兵 ブルータル・トルーパー",
+  "flavor": "",
+  "illustrator": "Lazur",
+  "art": "../../art/printed/G-CB02_024_en.png",
+  "art_jp": "../../art/printed/G-CB02_024_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 50,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 2,
+    "trigger": 1
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:7276#0",
+      "_note": "Super mod row G-CB02/024#0 (their card 7276), imported as is; remapped steps[1].conditions[0].filter_value = 450",
+      "set": {
+        "steps[1].conditions[0].filter_value": 450
+      },
+      "text": "{ACT}{{RC}}:[Put this unit on the top of your deck] If you have a vanguard with \"Blue Wave\" in its card name, choose up to one of your vanguards, and until end of turn, it gets \"{AUTO}{{VC}}Wave-2nd time or more (This ability is active during the specified battles of each turn):When this unit attacks a vanguard, draw a card.\". Shuffle your deck.",
+      "text_jp": "{ACT}【{RC}】：[このユニットを山札の上に置く]あなたのカード名に「蒼波」を含むヴァンガードがいるなら、あなたのヴァンガードを１枚まで選び、そのターン中、『{AUTO}【{VC}】連波-２回目以降（各ターンの指定されたバトルで有効）：このユニットがヴァンガードにアタックした時、１枚引く。』を与える。あなたの山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "super:7276#1",
+      "_note": "Super mod hidden row G-CB02/024#1 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dragonman"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Critical",
+    "rar": "R",
+    "img": "GCB02_024EN",
+    "base_score": 249
+  }
+}

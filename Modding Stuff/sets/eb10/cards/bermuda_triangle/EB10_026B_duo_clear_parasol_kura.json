@@ -1,0 +1,57 @@
+{
+  "code": "EB10/026B",
+  "id": 16826,
+  "base": "EB02/013",
+  "ability_table": "BT09",
+  "name": "Duo Clear Parasol, Kura",
+  "name_jp": "Duo 海月の傘 クーラ",
+  "reading_jp": "Duo 海月の傘 クーラ",
+  "flavor": "",
+  "illustrator": "はま",
+  "art": "../../art/printed/EB10_026B_en.png",
+  "art_jp": "../../art/printed/EB10_026B_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 1,
+    "power": 5000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/037#0",
+      "entries": {
+        "steps[0].selects[0]": "PR/0100#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT02/048#0:steps[1].effects[0]"
+      },
+      "set": {
+        "flags": "0x10000"
+      },
+      "_note": "BT02/037#0 (placed on RC, Bermuda Triangle vanguard, [SB2], may pay): up to two face down damage cards face up (PR/0100#0's select + action 128)",
+      "text": "{AUTO}:[{SB:2}] When this unit is placed on {RC}, if you have a <<Bermuda Triangle>> vanguard, you may pay the cost. If you do, choose up to two cards from your damage zone, and turn those cards face up.",
+      "text_jp": "{AUTO}：[{SB:2}]このユニットが{RC}に登場した時、あなたの《バミューダ△》のヴァンガードがいるなら、コストを払ってよい。払ったら、あなたのダメージゾーンから２枚まで選び、表にする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "EB10_026EN-B",
+    "base_score": 203
+  }
+}

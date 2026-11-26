@@ -1,0 +1,54 @@
+{
+  "code": "BT17/068",
+  "id": 12768,
+  "base": "BT01/049",
+  "ability_table": "BT09",
+  "name": "Perdition Battler, Maleisei",
+  "name_jp": "煉獄闘士 マレイセイ",
+  "reading_jp": "煉獄闘士 マレイセイ",
+  "flavor": "",
+  "illustrator": "谷裕司",
+  "art": "../../art/printed/BT17_068_en.png",
+  "art_jp": "../../art/printed/BT17_068_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 50,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-LBT01/053#0",
+      "set": {
+        "triggers[0].event": "0x110001b",
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "D-LBT01/053#0 (RC: on an event, +N EOT) on event 0x110001b (27 + marker 0x110: your opponent's rear-guard in this unit's column put into the drop zone, main phase), +3000",
+      "text": "{AUTO}{{RC}}:During your main phase, when your opponent's rear-guard in the same column as this unit is put into the drop zone, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：あなたのメインフェイズ中、このユニットと同じ縦列にいる相手のリアガードがドロップゾーンに置かれた時、そのターン中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dragonman"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT17_068EN",
+    "base_score": 203
+  }
+}

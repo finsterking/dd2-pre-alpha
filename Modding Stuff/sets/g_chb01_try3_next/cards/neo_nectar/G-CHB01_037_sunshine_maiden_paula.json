@@ -1,0 +1,86 @@
+{
+  "code": "G-CHB01/037",
+  "id": 24137,
+  "base": "BT08/011",
+  "ability_table": "BT09",
+  "name": "Sunshine Maiden, Paula",
+  "name_jp": "日差の乙女 ポーラ",
+  "reading_jp": "日差の乙女 ポーラ",
+  "flavor": "",
+  "illustrator": "ともひと",
+  "art": "../../art/printed/G-CHB01_037_en.png",
+  "art_jp": "../../art/printed/G-CHB01_037_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14926#0",
+      "_note": "Super mod row G-CHB01/037#0 (their card 14926), imported as is; remapped triggers[0].event = 64, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 1, triggers[0].filter2 = 0, triggers[0].filter2_value = 0, triggers[0].filter_value = 24137, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "triggers[0].event": 64,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[0].filter_value": 24137,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "Bloom-{AUTO}{{RC}}{GB:1}:When your other unit with the same card name as this unit is placed on {RC}, until end of turn, this unit gets \"{AUTO}{{RC}}:When this unit attacks, if you have a vanguard with \"Ranunculus\" in its card name, this unit gets {POWER}10000 until end of that battle.\".",
+      "text_jp": "開花-{AUTO}【{RC}】{GB:1}：このユニットと同名の他のあなたのユニットが{RC}に登場した時、そのターン中、このユニットは『{AUTO}【{RC}】：このユニットがアタックした時、あなたの「ラナンキュラス」を含むヴァンガードがいるなら、そのバトル中、このユニットの{POWER}10000。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:14926#1",
+      "_note": "Super mod hidden row G-CHB01/037#1 (granted)",
+      "set": {
+        "steps[0].conditions[0].filter_value": 426
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 52
+      },
+      "_close": "exact",
+      "_note": "Bloom marker row: keyword 52 (filter 8 = 52 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCHB01_037EN",
+    "base_score": 208
+  }
+}

@@ -1,0 +1,80 @@
+; sub_14014dd20  0x14014dd20-0x14014de12  (242 bytes)
+  14014dd20  mov qword ptr [rsp + 0x10], rbx
+  14014dd25  mov qword ptr [rsp + 8], rcx
+  14014dd2a  push rbp
+  14014dd2b  push rsi
+  14014dd2c  push rdi
+  14014dd2d  push r12
+  14014dd2f  push r13
+  14014dd31  push r14
+  14014dd33  push r15
+  14014dd35  sub rsp, 0x20
+  14014dd39  mov rbx, rcx
+  14014dd3c  mov rbp, r9
+  14014dd3f  mov rcx, r9
+  14014dd42  mov r12d, r8d
+  14014dd45  mov r13, rdx
+  14014dd48  call 0x140084f60                                     ; sub_140084f60
+  14014dd4d  mov eax, dword ptr [rbx + 0xcd4]
+  14014dd53  xor r15d, r15d
+  14014dd56  mov dword ptr [rsp + 0x78], eax
+  14014dd5a  nop word ptr [rax + rax]
+loc_14014dd60:
+  14014dd60  cmp r15d, eax
+  14014dd63  je loc_14014ddf6
+  14014dd69  mov rax, qword ptr [rbx + 0xce0]
+  14014dd70  mov rdx, r13
+  14014dd73  movsxd r8, r15d
+  14014dd76  mov r14, qword ptr [rax + r8*8]
+  14014dd7a  mov rcx, r14
+  14014dd7d  call 0x140150910                                     ; history_record_match
+  14014dd82  test al, al
+  14014dd84  je loc_14014ddea
+  14014dd86  mov esi, dword ptr [r14 + 0xbac]
+  14014dd8d  xor ebx, ebx
+  14014dd8f  nop
+loc_14014dd90:
+  14014dd90  cmp ebx, esi
+  14014dd92  je loc_14014dde5
+  14014dd94  movsxd rax, ebx
+  14014dd97  lea rdx, [r13 + 0x3c]
+  14014dd9b  imul rdi, rax, 0xb98
+  14014dda2  add rdi, qword ptr [r14 + 0xbb8]
+  14014dda9  mov rcx, rdi
+  14014ddac  call 0x1400b25b0                                     ; sub_1400b25b0
+  14014ddb1  test al, al
+  14014ddb3  je loc_14014dde1
+  14014ddb5  mov edx, r12d
+  14014ddb8  mov rcx, rdi
+  14014ddbb  call 0x140150d30                                     ; sub_140150d30
+  14014ddc0  test al, al
+  14014ddc2  je loc_14014dde1
+  14014ddc4  movsxd rcx, dword ptr [rbp + 0xc]
+  14014ddc8  mov rdx, rdi
+  14014ddcb  lea eax, [rcx + 1]
+  14014ddce  imul rcx, rcx, 0xb98
+  14014ddd5  mov dword ptr [rbp + 0xc], eax
+  14014ddd8  add rcx, qword ptr [rbp + 0x18]
+  14014dddc  call 0x1401198e0                                     ; sub_1401198e0
+loc_14014dde1:
+  14014dde1  inc ebx
+  14014dde3  jmp loc_14014dd90
+loc_14014dde5:
+  14014dde5  mov rbx, qword ptr [rsp + 0x60]
+loc_14014ddea:
+  14014ddea  mov eax, dword ptr [rsp + 0x78]
+  14014ddee  inc r15d
+  14014ddf1  jmp loc_14014dd60
+loc_14014ddf6:
+  14014ddf6  cmp dword ptr [rbp + 0xc], 0
+  14014ddfa  mov rbx, qword ptr [rsp + 0x68]
+  14014ddff  setg al
+  14014de02  add rsp, 0x20
+  14014de06  pop r15
+  14014de08  pop r14
+  14014de0a  pop r13
+  14014de0c  pop r12
+  14014de0e  pop rdi
+  14014de0f  pop rsi
+  14014de10  pop rbp
+  14014de11  ret

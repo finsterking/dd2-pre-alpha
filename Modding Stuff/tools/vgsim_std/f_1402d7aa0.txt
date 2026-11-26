@@ -1,0 +1,35 @@
+; sub_1402d7aa0  0x1402d7aa0-0x1402d7b0d  (109 bytes)
+  1402d7aa0  mov qword ptr [rsp + 8], rbx
+  1402d7aa5  mov qword ptr [rsp + 0x10], rbp
+  1402d7aaa  mov qword ptr [rsp + 0x18], rsi
+  1402d7aaf  push rdi
+  1402d7ab0  sub rsp, 0x20
+  1402d7ab4  mov rbx, rdx
+  1402d7ab7  mov rdi, r9
+  1402d7aba  movsx r9d, word ptr [rdx + 0xe]
+  1402d7abf  mov rsi, r8
+  1402d7ac2  mov r8d, dword ptr [rdx + 0x10]
+  1402d7ac6  mov rbp, rcx
+  1402d7ac9  mov rdx, rdi
+  1402d7acc  movzx ecx, word ptr [rbx + 0xc]
+  1402d7ad0  call 0x1402d7670                                     ; sub_1402d7670
+  1402d7ad5  test al, al
+  1402d7ad7  je loc_1402d7af6
+  1402d7ad9  lea rdx, [rbx + 0x14]
+  1402d7add  mov rcx, rdi
+  1402d7ae0  call 0x1400b2510                                     ; trigger_filter_apply
+  1402d7ae5  test al, al
+  1402d7ae7  je loc_1402d7af6
+  1402d7ae9  mov rdx, rsi
+  1402d7aec  mov rcx, rbp
+  1402d7aef  call 0x1402d8660                                     ; sub_1402d8660
+  1402d7af4  jmp loc_1402d7af8
+loc_1402d7af6:
+  1402d7af6  xor al, al
+loc_1402d7af8:
+  1402d7af8  mov rbx, qword ptr [rsp + 0x30]
+  1402d7afd  mov rbp, qword ptr [rsp + 0x38]
+  1402d7b02  mov rsi, qword ptr [rsp + 0x40]
+  1402d7b07  add rsp, 0x20
+  1402d7b0b  pop rdi
+  1402d7b0c  ret

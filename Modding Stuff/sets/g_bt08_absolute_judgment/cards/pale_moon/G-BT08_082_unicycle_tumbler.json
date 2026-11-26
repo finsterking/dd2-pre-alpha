@@ -1,0 +1,93 @@
+{
+  "code": "G-BT08/082",
+  "id": 22752,
+  "base": "BT09/042",
+  "ability_table": "BT09",
+  "name": "Unicycle Tumbler",
+  "name_jp": "ユニサイクル・タンブラー",
+  "reading_jp": "ユニサイクル・タンブラー",
+  "flavor": "",
+  "illustrator": "むなぁげ",
+  "art": "../../art/printed/G-BT08_082_en.png",
+  "art_jp": "../../art/printed/G-BT08_082_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14534#0",
+      "_note": "Super mod row G-BT08/082#0 (their card 14534), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[1].cond_kind": 0,
+        "steps[0].effects[1].cond_count": 0,
+        "steps[0].effects_count": 1
+      },
+      "_close": "exact (the magia half is a hidden row with trigger filter 918, G test engine)",
+      "text": "{AUTO}{GB:1}:When this unit is placed on {RC} from your soul, this unit gets {POWER}2000 until end of turn. Then, if this unit was placed due to the effect of your magia ability, until end of turn, this unit gets \"{AUTO}{{RC}}:[{SB:1}] When an attack hits the vanguard during the battle that this unit attacked or boosted ({i:38}), you may pay the cost. If you do, {CC:1}.\".",
+      "text_jp": "{AUTO}{GB:1}：このユニットがソウルから{RC}に登場した時、そのターン中、このユニットの{POWER}2000。さらに、このユニットが奇術能力の効果で登場したなら、そのターン中、このユニットは『{AUTO}【{RC}】：[{SB:1}]このユニットが、アタックかブーストしたバトル中、アタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、{CC:1}。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:14534#1",
+      "_note": "Super mod hidden row G-BT08/082#1 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:14534#0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[1].cond_kind": 0,
+        "steps[0].effects[1].cond_count": 0,
+        "steps[0].effects_count": 1,
+        "steps[0].effects[0].action": 88,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].duration": 1,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 918,
+        "triggers[0].filter_value": 28
+      },
+      "_note": "g-engine P4: the 'if placed due to your magia ability' half of G-BT08/082 #0 (trigger filter 918 / 28)",
+      "_close": "exact (trigger filter 918, G test engine)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT08_082EN",
+    "base_score": 209
+  }
+}

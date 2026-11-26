@@ -1,0 +1,67 @@
+{
+  "code": "G-BT09/028",
+  "id": 22848,
+  "base": "BT04/024",
+  "ability_table": "BT09",
+  "name": "Revenger, Detonate Heat Dragon",
+  "name_jp": "撃退者 デトネイトヒート・ドラゴン",
+  "reading_jp": "撃退者 デトネイトヒート・ドラゴン",
+  "flavor": "",
+  "illustrator": "谷裕司",
+  "art": "../../art/printed/G-BT09_028_en.png",
+  "art_jp": "../../art/printed/G-BT09_028_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 2,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14767#0",
+      "_note": "Super row 14767#0 (attacks a vanguard, Raging vanguard: +2000 EOB, row #1 until end of turn)",
+      "_close": "exact",
+      "set": {
+        "steps[0].conditions[0].filter_value": 485
+      },
+      "text": "{AUTO}{{RC}}:When this unit attacks a vanguard, if you have a vanguard with \"Raging\" in its card name, this unit gets {POWER}2000 until end of that battle. Then, this unit gets \"{AUTO}{{RC}}:[{CB:1} & Retire this unit] At the end of your turn, you may pay the cost. If you do, search for up to one <<Abyss Dragon>> with \"{LB:4}\" from your deck, reveal it, put it into your hand, and shuffle your deck.\" until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがヴァンガードにアタックした時、あなたの「レイジング」を含むヴァンガードがいるなら、そのバトル中、このユニットの{POWER}2000。さらに、そのターン中、このユニットは『{AUTO}【{RC}】：[{CB:1}，このユニットを退却させる]あなたのターンの終了時、コストを払ってよい。払ったら、あなたの山札から『{LB:4}』を持つ〈アビスドラゴン〉を１枚まで探し、公開し、手札に加え、山札をシャッフルする。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:14767#1",
+      "set": {
+        "steps[0].selects[0].filter2": 8,
+        "steps[0].selects[0].filter2_value": 26
+      },
+      "_note": "Super row 14767#1: end of your turn, may CB1 + retire this unit: search up to one Abyss Dragon with LB4 (filter 8 = 26), reveal, to hand, shuffle",
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT09_028EN",
+    "base_score": 203
+  }
+}

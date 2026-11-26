@@ -1,0 +1,71 @@
+{
+  "code": "G-CB04/S13",
+  "id": 23543,
+  "base": "BT09/102",
+  "ability_table": "BT09",
+  "name": "Chrono Dran",
+  "name_jp": "クロノ・ドラン",
+  "reading_jp": "クロノ・ドラン",
+  "flavor": "",
+  "illustrator": "DESIGN: 伊藤彰 ILLUST: 椿春雨",
+  "art": "../../art/printed/G-CB04_S13_en.png",
+  "art_jp": "../../art/printed/G-CB04_S13_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 12,
+    "race2": 34,
+    "rarity": 9,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:8178#0",
+      "_note": "Super mod row G-TD06/014#0 (their card 8178), imported as is",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_hand": true
+    },
+    {
+      "from": "super:8178#1",
+      "_note": "Super mod row G-TD06/014#1 (their card 8178), imported as is; remapped steps[0].conditions[0].kind = 1074, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0. 2026-11-18 g_grants.py: the end-of-turn part is given to the called units (action 88 on 0x6B), not scheduled",
+      "set": {
+        "steps[0].conditions[0].kind": 1074,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[1].effects[0].action": 88,
+        "steps[1].effects[0].target": "0x6b0000",
+        "steps[1].effects[0].amount": 2,
+        "steps[1].effects[0].duration": 1
+      },
+      "text": "{AUTO}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):[Put this card into your soul] When this unit is placed in your bind zone from {RC}, you may pay the cost. If you do, search your deck for up to one grade 3 or greater card with \"Chronojet\" in its card name, call it to {RC}, shuffle your deck, and at the end of that turn, return the unit called with this effect to your hand.",
+      "text_jp": "{AUTO}{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）：[このカードをソウルに置く]このユニットが{RC}からバインドゾーンに置かれた時、コストを払ってよい。払ったら、山札から「クロノジェット」を含むグレード３以上のカードを１枚まで探し、{RC}にコールし、その山札をシャッフルし、そのターンの終了時、この効果でコールされたユニットを手札に戻す。",
+      "_hand": true
+    },
+    {
+      "from": "super:8178#2",
+      "_note": "Super mod hidden row G-TD06/014#2 (granted). 2026-11-18 g_grants.py: given to each called unit: event 70 on RC, acting on this unit",
+      "set": {
+        "kind": 0,
+        "triggers[0].event": 70,
+        "triggers[0].scope": 2,
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].target": "0x210000"
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-TD06/014"
+}

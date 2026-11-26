@@ -1,0 +1,71 @@
+{
+  "code": "BT14/026",
+  "id": 17326,
+  "base": "BT09/036",
+  "ability_table": "BT09",
+  "name": "Burning Scale Knight, Eliwood",
+  "name_jp": "灼鱗の騎士 エリウッド",
+  "reading_jp": "灼鱗の騎士 エリウッド",
+  "flavor": "",
+  "illustrator": "前河悠一",
+  "art": "../../art/printed/BT14_026_en.png",
+  "art_jp": "../../art/printed/BT14_026_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0070#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]"
+      },
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "flags": "0x10000",
+        "triggers[0].join": 1,
+        "triggers[1].join": 0,
+        "triggers[1].event": 0,
+        "circle_count": 1,
+        "circle": 2,
+        "triggers[0].event": 119,
+        "triggers[0].filters": 2,
+        "triggers[0].filter": "0x10002",
+        "triggers[0].filter_value": 90,
+        "triggers[0].filter2": 22,
+        "triggers[0].filter2_value": 3,
+        "steps[0].costs[0].cost": "0x10001"
+      },
+      "_note": "PR/0070#0's look-and-call on PR/0083#0's trigger (event 119) with part Ezel AND grade 3, [CB1]",
+      "text": "{AUTO}{{RC}}:[{CB:1}] When your grade 3 unit with \"Ezel\" in its card name is placed on {VC}, you may pay the cost. If you do, look at the top card of your deck, search for up to one <<Gold Paladin>> from among them, call it to an open {RC}, and put the rest on the bottom of your deck.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}]あなたのカード名に「エイゼル」を含むグレード３のユニットが{VC}に登場した時、コストを払ってよい。払ったら、あなたの山札の上から１枚見て、《ゴールドパラディン》を１枚まで探し、ユニットのいない{RC}にコールし、残りのカードを山札の下に置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT14_026EN",
+    "base_score": 209
+  }
+}

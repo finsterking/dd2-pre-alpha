@@ -1,0 +1,103 @@
+{
+  "code": "PR/0578",
+  "id": 27407,
+  "base": "BT08/033",
+  "ability_table": "BT09",
+  "name": "Collision Dragon, Charging Pachycephalo",
+  "name_jp": "衝竜 チャージングパキケファロ",
+  "reading_jp": "衝竜 チャージングパキケファロ",
+  "flavor": "",
+  "illustrator": "LQH",
+  "art": "../../art/printed/PR_0578_en.png",
+  "art_jp": "../../art/printed/PR_0578_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 10,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 41,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17336#0",
+      "_note": "Super mod row PR/0578#0 (their card 17336), imported as is; remapped steps[2].conditions[0].kind = 59, steps[2].conditions[0].zone = 0, steps[2].conditions[0].subject_value = 0, steps[2].conditions[0].count = 0, steps[2].conditions[0].count_compare = 0, steps[2].effects[0].action = 88, steps[2].effects[0].amount = __STATE1__, steps[2].effects_count = 2, steps[2].effects[1].index = 1, steps[2].effects[1].action = 919, steps[2].effects[1].target = 0x210000",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "steps[2].conditions[0].kind": 59,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].subject_value": 0,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].conditions[0].count_compare": 0,
+        "steps[2].effects[0].action": 88,
+        "steps[2].effects[0].amount": 3,
+        "steps[2].effects_count": 2,
+        "steps[2].effects[1].index": 1,
+        "steps[2].effects[1].action": 919,
+        "steps[2].effects[1].target": "0x210000"
+      },
+      "text": "{AUTO}{{VC}/{RC}}:Engorge (When this unit attacks, you may retire one or more of your other rear-guards. If you do, it is engorged until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：暴喰（アタック時、他のあなたのリアガードを１枚以上退却させてよい。退却させたら、そのターン中、暴喰状態になる）",
+      "_hand": true
+    },
+    {
+      "from": "super:17336#1",
+      "_note": "Super mod row PR/0578#1 (their card 17336), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].filters = 1, steps[0].conditions[0].filter = 8, steps[0].conditions[0].filter_value = 201, steps[0].conditions[0].subject_value = 0",
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 8,
+        "steps[0].conditions[0].filter_value": 201,
+        "steps[0].conditions[0].subject_value": 0
+      },
+      "text": "{CONT}{{RC}}:If this unit is engorged, this unit gets {POWER}2000.",
+      "text_jp": "{CONT}【{RC}】：このユニットが暴喰状態なら、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only: Super row 17336#2 flagged",
+      "_close": "INEXACT: text only (numbers our cards never use: cond 1331)",
+      "text": "{AUTO}:[{SB:1}] When this unit is retired from {RC} for the effect or cost of your unit with \"Gaia\" in its card name, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}：[{SB:1}]あなたの「ガイア」を含むユニットの、効果かコストで、このユニットが{RC}から退却した時、コストを払ってよい。払ったら、１枚引く。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 201
+      },
+      "_note": "engorged (state 1) marker row: keyword 201",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dinodragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0578",
+    "base_score": 208
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "code": "D-PR/1416",
+  "id": 13690,
+  "base": "D-SS05/001",
+  "_base": "base = the card it is regarded as (D-SS05/001 Spiritual King of Ignition, Valnout: over trigger, grade 0, power 5000, shield 50000, deck limit 1, its attack animation); stats as printed (Lyrical Monasterio, Elf)",
+  "name": "Beauteous Eternity, Lururatye",
+  "name_jp": "華憐想奏 ルルーラティエ",
+  "reading_jp": "ビューティアス・エタニティ ルルーラティエ",
+  "flavor": "",
+  "flavor_jp": "",
+  "illustrator": "おおたけおかゆ",
+  "art": "art/BSF2025_04.png",
+  "art_jp": "art/D-PR_1416_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Lyrical Monasterio",
+    "grade": 0,
+    "power": 5000,
+    "shield": 50000,
+    "rarity": 17,
+    "race": 7,
+    "race2": 0,
+    "skill": 1,
+    "persona": 0,
+    "trigger": 5,
+    "deck_limit": 1,
+    "attack": "SoundFlower1"
+  },
+  "copies": 4,
+  "_worker": "B_triggers",
+  "_printings": [],
+  "abilities": [
+    {
+      "from": "D-SS05/001#0",
+      "text": "{CONT}:This card is regarded as \"Spiritual King of Ignition, Valnout\".\nAdditional Effect - Choose one of your {STAND} rear-guards, and it gets \"{AUTO}{{RC}}{1/TURN}:At the end of the battle this unit attacked, {STAND} this unit.\" until end of turn. If you did not choose a card, draw a card, choose up to one unit card from your hand, and call it to {RC}.",
+      "text_jp": "{CONT}：このカードは「焼尽の精霊王 ヴァルナート」として扱う。\n追加効果－{STAND}しているあなたのリアガードを１枚選び、そのターン中、『{AUTO}【{RC}】{1/TURN}：このユニットがアタックしたバトル終了時、このユニットを{STAND}させる。』を与える。選ばなかったら、１枚引き、あなたの手札からユニットカードを１枚まで選び、{RC}にコールする。",
+      "_note": "Valnout's own additional-effect row D-SS05/001#0 unchanged (kind 5; step 0: select one of your {STAND} rear-guards 0x30005, action 88 amount 1 = grant row #1 until end of turn; steps 1+2: condition 242 \"you did not choose a card\" -> draw 1, then call up to one unit card from hand, mode 2). Row #0 because the over trigger act only runs ability #0 of kind 5 (0x140329ff0). Whole printed text = this one paragraph (see the Gabwelius note). EN fixed: the converter kept only the quoted name of the CONT line (now \"{CONT}:This card is regarded as ...\", Vyrgilla's wording) and left \"[AUTO]{RC}[1/turn]\" unconverted in the granted quote (now {AUTO}{{RC}}{1/TURN}). Order note: CR 11.10.3.1 lets the player play the over trigger's sub-abilities in any order; the game fixes it per card: additional effect BEFORE the 100 million power only for the raw card ids 12200 (Valnout), 12401, 1024, 1145, 12400 (FightActAbilityOverTrigger state 0, compare loop 0x14032a510 on card+0x18; flag act+0x1b0), power first for every other id. This card (13690) is not in that list, so it resolves power first, then the additional effect: a unit it calls cannot get the 100 million, unlike with the real Valnout (see _status)."
+    },
+    {
+      "from": "D-SS05/001#1",
+      "_note": "Valnout's hidden granted row D-SS05/001#1 unchanged (kind 0; AUTO {RC} 1/turn, event 11 end of the battle this unit attacked, {STAND} this unit 0x210000 action 17); granted by #0 (action 88 amount 1)."
+    },
+    {
+      "from": "DZ-SS11/026#0",
+      "set": {
+        "steps[0].effects[0].amount": 12200
+      },
+      "_note": "Vyrgilla DZ-SS11/026#0 (circle-less CONT, this card 0x230000, action 246, amount = card id) with amount = 12200 = Spiritual King of Ignition, Valnout (D-SS05/001). No own paragraph (its text is the first line of #0's)."
+    }
+  ],
+  "_status": "exact (engine v10.6.35 prprint.c puts 13690 on the \"additional effect first\" list, as the real Valnout 12200)"
+}

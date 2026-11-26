@@ -1,0 +1,75 @@
+{
+  "code": "G-LD01/001",
+  "id": 31451,
+  "base": "BT05/004",
+  "ability_table": "BT09",
+  "name": "Dark Dragon, Phantom Blaster \"Diablo\"",
+  "name_jp": "暗黒竜 ファントム・ブラスター “Diablo”",
+  "reading_jp": "暗黒竜 ファントム・ブラスター “Diablo”",
+  "flavor": "",
+  "illustrator": "NINNIN",
+  "art": "../../art/printed/G-LD01_001_en.png",
+  "art_jp": "../../art/printed/G-LD01_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:5197#1",
+      "_note": "Super mod row G-LD01/001#1 (their card 5197), imported as is; remapped steps[0].costs[1].filter_value = 31451",
+      "set": {
+        "steps[0].costs[1].filter_value": 31451
+      },
+      "text": "{ACT}{{VC}}{1/TURN}:[{CB:1} & Choose a face down card named \"Dark Dragon, Phantom Blaster \"Diablo\"\" from your G zone, and turn it face up] If the number of face up cards in your G zone is two or more, until end of turn, this unit gets {POWER}10000/{CRIT}1, and \"{AUTO}{{VC}}:[Choose three of your rear-guards, and retire them] When this unit attacks a vanguard, you may pay the cost. If you do, your opponent may choose two of his or her rear-guards, and retire them. If two rear-guards were not retired, your opponent cannot call cards from hand to {GC} until end of that battle.\".",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{CB:1}，あなたのＧゾーンから裏の「暗黒竜 ファントム・ブラスター “Diablo”」を１枚選び、表にする]あなたのＧゾーンの表のカードが２枚以上なら、そのターン中、このユニットの{POWER}10000/{CRIT}１し、『{AUTO}【{VC}】：[あなたのリアガードを３枚選び、退却させる]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、相手は自分のリアガードを２枚選び、退却させてよい。２枚退却させないなら、そのバトル中、相手はカードを手札から{GC}にコールできない。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:5197#2",
+      "_note": "Super mod hidden row G-LD01/001#2 (granted). 2026-11-18 g_grants.py: their condition 227 -> the printed count",
+      "set": {
+        "steps[1].conditions[0].kind": 163,
+        "steps[1].conditions[0].count": 5,
+        "steps[1].conditions[0].count_compare": 4,
+        "steps[0].selects[0].chooser": 1
+      },
+      "_close": "exact (163 total < 5 = the cost's 3 + fewer than 2 of the opponent's; opponent chooses exactly two)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "LD",
+    "img": "GLD01_001EN",
+    "base_score": 203
+  }
+}

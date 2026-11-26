@@ -1,0 +1,51 @@
+{
+  "code": "G-BT10/S08",
+  "id": 25238,
+  "base": "BT05/009",
+  "ability_table": "BT09",
+  "name": "Governing Flower Princess, Selfina",
+  "name_jp": "経世の花乙姫 セルフィーナ",
+  "reading_jp": "経世の花乙姫 セルフィーナ",
+  "flavor": "",
+  "illustrator": "めろん22",
+  "art": "../../art/printed/G-BT10_S08_en.png",
+  "art_jp": "../../art/printed/G-BT10_S08_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 54,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only: Super row 15580#1 flagged",
+      "_close": "INEXACT: text only (filter 9 value 0x29010001 is not a card id (a Super-only meaning: G sentinels' 0x2000002); action 905 amount 1 / 1: no mapping; action 905 amount 2 / 1: no mapp)",
+      "text": "{ACT}{{VC}}{1/TURN}:[[{CB:1} & Choose a face down card from your G zone, and turn it face up] Choose the same number of your rear-guards as the number of face up cards in your G zone, and until end of turn, they get {POWER}2000, search your deck for up to the same number of cards with the same card name as those units as the number of face up \"Governing Flower Princess, Selfina\" in your G zone, call them to separate {RC}, shuffle your deck, and if you called two or more cards, this unit gets {CRIT}1.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{CB:1}，あなたのＧゾーンから裏のカードを１枚選び、表にする]あなたのリアガードをＧゾーンの表のカードと同じ枚数選び、そのターン中、{POWER}2000し、山札からそれらのユニットと同名のカードをＧゾーンの表の「経世の花乙姫 セルフィーナ」と同じ枚数まで探し、別々の{RC}にコールし、山札をシャッフルし、２枚以上コールしたら、このユニットの{CRIT}１。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT10/010"
+}

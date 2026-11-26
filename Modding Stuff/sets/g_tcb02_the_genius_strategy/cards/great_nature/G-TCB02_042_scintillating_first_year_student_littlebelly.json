@@ -1,0 +1,107 @@
+{
+  "code": "G-TCB02/042",
+  "id": 23342,
+  "base": "BT09/091",
+  "ability_table": "BT09",
+  "name": "Scintillating First-year Student, Littlebelly",
+  "name_jp": "キラキラの一年生 リトルベリー",
+  "reading_jp": "キラキラの一年生 リトルベリー",
+  "flavor": "",
+  "illustrator": "みよしの",
+  "art": "../../art/printed/G-TCB02_042_en.png",
+  "art_jp": "../../art/printed/G-TCB02_042_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31418#0",
+      "_note": "Super mod row G-TCB02/042#0 (their card 31418), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:31418#1",
+      "_note": "Super mod row G-TCB02/042#1 (their card 31418), imported as is; remapped triggers[0].event = 946, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 26, triggers[0].filter_value = 20000, steps[0].effects[0].action = 88, steps[0].effects[0].amount = __STATE3__, steps[0].effects[0].duration = 1, steps[0].effects[0].target = 0x210000, steps[0].effects_count = 2, steps[0].effects[1].index = 1, steps[0].effects[1].action = 949, steps[0].effects[1].target = 0x210000, steps[0].effects[1].amount = 0",
+      "set": {
+        "triggers[0].event": 946,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 26,
+        "triggers[0].filter_value": 20000,
+        "steps[0].effects[0].action": 88,
+        "steps[0].effects[0].amount": 4,
+        "steps[0].effects[0].duration": 1,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].action": 949,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].amount": 0
+      },
+      "text": "{AUTO}{{RC}}:Success 20000(When your rear-guard's {i:11} becomes 20000 or greater, this unit becomes successful until end of turn)",
+      "text_jp": "{AUTO}【{RC}】：達成20000（あなたのリアガードのパワーが20000以上になった時、そのターン中、このユニットを達成状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:31418#2",
+      "_note": "Super mod row G-TCB02/042#2 (their card 31418), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].filters = 1, steps[0].conditions[0].filter = 8, steps[0].conditions[0].filter_value = 203, steps[0].conditions[0].count = 1, steps[0].conditions[0].count_compare = 1",
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 8,
+        "steps[0].conditions[0].filter_value": 203,
+        "steps[0].conditions[0].count": 1,
+        "steps[0].conditions[0].count_compare": 1
+      },
+      "text": "{AUTO}{{RC}}{GB:1}:At the end of your turn, if this unit is successful, you may retire this unit. If you do, {CC:1}.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：あなたのターンの終了時、このユニットが達成状態なら、このユニットを退却させてよい。退却させたら、{CC:1}。",
+      "_hand": true
+    },
+    {
+      "from": "super:31418#3",
+      "_note": "Super mod row G-TCB02/042#3 (their card 31418), imported as is",
+      "text": "{ACT}{{RC}}:[{REST} this unit] Choose one of your other rear-guards, and it gets {POWER}2000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】：[このユニットを{REST}する]他のあなたのリアガードを１枚選び、そのターン中、{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 203,
+        "kind": 0
+      },
+      "_note": "successful (Success, G-TCB02) marker row: keyword 203",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "gtcb02_042",
+    "base_score": 209
+  }
+}

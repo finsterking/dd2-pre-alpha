@@ -1,0 +1,56 @@
+{
+  "code": "BT17/L06",
+  "id": 12876,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Companion Star Star-vader, Photon",
+  "name_jp": "伴星の星輝兵 フォトン",
+  "reading_jp": "伴星の星輝兵 フォトン",
+  "flavor": "",
+  "illustrator": "増田幹生",
+  "art": "../../art/printed/BT17_L06_en.png",
+  "art_jp": "../../art/printed/BT17_L06_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 28,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "entries": {
+        "steps[0].selects[0]": "D-SS04/001#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "D-SS04/001#1:steps[0].effects[0]",
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "DZ-BT06/088#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "steps[0].selects[0].zone": "0x3000e",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 0,
+        "flags": 0,
+        "steps[0].conditions[0].filter_value": 217,
+        "steps[0].conditions[1].count_compare": 0
+      },
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "_note": "BT04/013#0 frame (placed on RC), a Star-vader vanguard and kind 162 (your opponent has a locked card): one of your opponent's rear-guards locked",
+      "text": "{AUTO}:When this unit is placed on {RC}, if you have a vanguard with \"Star-vader\" in its card name and your opponent has a locked card, choose one of your opponent's rear-guards, and lock it. (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時、あなたのカード名に「星輝兵」を含むヴァンガードがいて、相手の呪縛カードがあるなら、相手のリアガードを１枚選び、呪縛する。（呪縛されたカードは、裏向きになり何もできない。持ち主のターンの終わりに表に戻る）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "TD17/005"
+}

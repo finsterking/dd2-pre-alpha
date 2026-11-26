@@ -1,0 +1,82 @@
+{
+  "code": "BT15/029",
+  "id": 17629,
+  "base": "BT01/016",
+  "ability_table": "BT09",
+  "name": "Lizard Soldier, Fargo",
+  "name_jp": "リザードソルジャー ファーゴ",
+  "reading_jp": "リザードソルジャー ファーゴ",
+  "flavor": "Flames burn and spread over a wide distance.",
+  "illustrator": "瞑丸イヌチヨ",
+  "art": "../../art/printed/BT15_029_en.png",
+  "art_jp": "../../art/printed/BT15_029_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 50,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT08/039#1",
+      "entries": {
+        "steps[0].effects[0]": "BT08/039#1:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "steps[0].selects[0].zone": "0x20001",
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 2,
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].effects[0].amount": 2
+      },
+      "_note": "BT08/039#1 (ACT RC [soul]: a unit gets a row until end of turn, action 88) choosing your vanguard with Overlord (part 2), granting hidden row #2",
+      "text": "{ACT}{{RC}}:[Put this unit into your soul] Choose your vanguard with \"Overlord\" in its card name, and until end of turn, that unit gets \"{AUTO}{{VC}};When this unit's attack hits, choose one of your opponent's rear-guards, and retire it.\".",
+      "text_jp": "{ACT}【{RC}】：[このユニットをソウルに置く]あなたのカード名に「オーバーロード」を含むヴァンガードを１枚選び、そのターン中、『{AUTO}【{VC}】：このユニットのアタックがヒットした時、相手のリアガードを１枚選び、退却させる。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/033#1",
+      "set": {
+        "kind": 0,
+        "steps[0].selects[0].zone": "0x3000e"
+      },
+      "_note": "hidden row #2 (granted by #1): BT01/033#1 (VC: when this unit's attack hits, event 24, choose a rear-guard and retire it) on an opponent's rear-guard",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dragonman"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT15_029EN",
+    "base_score": 203
+  }
+}

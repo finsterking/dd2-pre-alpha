@@ -1,0 +1,80 @@
+{
+  "code": "G-BT08/076",
+  "id": 22746,
+  "base": "BT07/019",
+  "ability_table": "BT09",
+  "name": "Dormouse of Nightmareland",
+  "name_jp": "悪夢の国のドアマウス",
+  "reading_jp": "悪夢の国のドアマウス",
+  "flavor": "",
+  "illustrator": "ねじ太",
+  "art": "../../art/printed/G-BT08_076_en.png",
+  "art_jp": "../../art/printed/G-BT08_076_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 65,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14528#0",
+      "_note": "Super mod row G-BT08/076#0 (their card 14528), imported as is; remapped steps[0].effects[0].cond_filter_value = 482, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].effects[0].action = 918, steps[0].effects[0].cond_kind = 0",
+      "set": {
+        "steps[0].effects[0].cond_filter_value": 482,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "{ACT}{{RC}}{GB:1}:[{REST} this unit] Choose one of your vanguards, and it gets {POWER}1000 for each card with \"Nightmareland\" in its card name in your soul until end of turn.",
+      "text_jp": "{ACT}【{RC}】{GB:1}：[このユニットを{REST}する]あなたのヴァンガードを１枚選び、そのターン中、ソウルの「悪夢の国」を含むカード１枚につき、{POWER}1000。",
+      "_hand": true
+    },
+    {
+      "from": "super:14528#1",
+      "set": {
+        "steps[1].selects[0].filter_value": 482,
+        "steps[1].conditions[0].kind": 1011,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 0,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].grade": 0,
+        "steps[1].conditions[0].grade_compare": 0,
+        "steps[1].conditions[0].subject_value": 0,
+        "steps[1].conditions[0].filters": 0,
+        "steps[1].conditions[0].filter": 0,
+        "steps[1].conditions[0].filter_value": 0
+      },
+      "_note": "Super row 14528#1 (put into the drop from RC: SC1; then if it is your turn (1011) one of your Nightmareland units +4000 EOT)",
+      "_close": "exact",
+      "text": "{AUTO}:When this unit is put into the drop zone from {RC}, {SC:1}. Then, if that is during your turn, choose one of your units with \"Nightmareland\" in its card name, and it gets {POWER}4000 until end of turn.",
+      "text_jp": "{AUTO}：このユニットが{RC}からドロップゾーンに置かれた時、{SC:1}。さらに、それがあなたのターン中なら、あなたの「悪夢の国」を含むユニットを１枚選び、そのターン中、{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT08_076EN",
+    "base_score": 207
+  }
+}

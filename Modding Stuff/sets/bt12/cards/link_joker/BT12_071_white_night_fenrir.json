@@ -1,0 +1,73 @@
+{
+  "code": "BT12/071",
+  "id": 14271,
+  "base": "BT09/074",
+  "ability_table": "BT09",
+  "name": "White Night Fenrir",
+  "name_jp": "ホワイトナイト・フェンリル",
+  "reading_jp": "ホワイトナイト・フェンリル",
+  "flavor": "",
+  "illustrator": "松島一夫",
+  "art": "../../art/printed/BT12_071_en.png",
+  "art_jp": "../../art/printed/BT12_071_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 26,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Fang_Dark"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT06/041#1",
+      "entries": {
+        "steps[0].costs[0]": "BT06/041#1:steps[0].costs[1]",
+        "steps[0].effects[0]": "BT09/012#1:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].costs[1]",
+        "steps[0].selects[0]"
+      ],
+      "set": {
+        "triggers[0].filters": 2,
+        "triggers[0].filter": 16,
+        "triggers[0].filter_value": 15,
+        "triggers[0].filter2": 8,
+        "triggers[0].filter2_value": 26,
+        "steps[0].effects[0].amount": 1
+      },
+      "_note": "same shape as our BT10/050 Primgal #1 (same text with <<Royal Paladin>>): BT06/041#1 (RC, event 30 an attack hits a vanguard in the battle this unit boosted X, \"you may pay the cost\") with [put this unit into your soul] and draw 1 (BT09/012#1), trigger filters clan 16 = 15 AND 8 = 26 (keyword 26 = LB4: the proven \"with {LB:4}\" pattern)",
+      "text": "{AUTO}{{RC}}:[Put this unit into your soul] When an attack hits a vanguard during the battle this unit boosted ({i:38}) a <<Link Joker>> with {LB:4}, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]このユニットが{LB:4}を持つ《リンクジョーカー》を{i:38}（ブースト）したバトル中、アタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、１枚引く。"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT12_071EN",
+    "base_score": 139
+  }
+}

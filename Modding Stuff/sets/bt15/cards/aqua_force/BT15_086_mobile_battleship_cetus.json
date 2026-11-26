@@ -1,0 +1,61 @@
+{
+  "code": "BT15/086",
+  "id": 17686,
+  "base": "BT09/026",
+  "ability_table": "BT09",
+  "name": "Mobile Battleship, Cetus",
+  "name_jp": "機動戦艦 ケートス",
+  "reading_jp": "機動戦艦 ケートス",
+  "flavor": "Overwhelming firepower and defensive capabilities. The battleship is the flagship of a fleet.",
+  "illustrator": "イシバシヨウスケ",
+  "art": "../../art/printed/BT15_086_en.png",
+  "art_jp": "../../art/printed/BT15_086_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT08/087#0",
+      "entries": {
+        "steps[0].costs[0]": "BT04/075#1:steps[0].costs[0]",
+        "steps[0].effects[0]": "BT04/010#0:steps[0].effects[0]"
+      },
+      "set": {
+        "triggers[0].event": 3,
+        "steps[0].conditions[0].filter_value": 22,
+        "steps[0].costs[0].filter_value": 22,
+        "steps[0].costs[0].cost": "0x10005",
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "BT08/087#0 (VC/RC, attack hits, <<clan>> vanguard, may pay [discard]) on event 3 (attacks) with the cost 'reveal a grade 3 <<clan>> from your hand' (BT04/075#1's grade-3 hand cost with type 5 = reveal, as D-BT13/008#0), +3000 until end of that battle",
+      "text": "{AUTO}{{VC}/{RC}}:[Choose a grade 3 <<Aqua Force>>from your hand, and reveal it] When this unit attacks, if you have an <<Aqua Force>> vanguard, you may pay the cost. If you do, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[あなたの手札からグレード３の《アクアフォース》を１枚選び、公開する]このユニットがアタックした時、あなたの《アクアフォース》のヴァンガードがいるなら、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT15_086EN",
+    "base_score": 209
+  }
+}

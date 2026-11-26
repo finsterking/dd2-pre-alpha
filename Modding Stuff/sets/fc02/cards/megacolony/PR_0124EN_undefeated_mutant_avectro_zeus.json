@@ -1,0 +1,113 @@
+{
+  "code": "PR/0124EN",
+  "id": 32038,
+  "base": "EB03/004",
+  "ability_table": "BT09",
+  "name": "Undefeated Mutant, Avectro Zeus",
+  "name_jp": "無敗怪人 アベェクトロゼウス",
+  "reading_jp": "無敗怪人 アベェクトロゼウス",
+  "flavor": "",
+  "illustrator": "DESIGN: 大橋慶太朗 ILLUST: NINNIN",
+  "art": "../../art/printed/PR_0124EN_en.png",
+  "art_jp": "../../art/printed/PR_0124EN_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 23,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 3,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/057#0",
+      "entries": {
+        "steps[0].selects[0]": "BT01/002#0:steps[0].selects[0]",
+        "steps[0].effects[1]": "BT04/016#1:steps[0].effects[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].costs[0].cost": "0x20001",
+        "steps[0].effects[0].amount": 10000,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].action": 146,
+        "steps[0].effects[1].amount": 0,
+        "steps[0].effects[1].duration": 4
+      },
+      "_note": "promo (EN): BT02/057#0's ACT frame (LB4, [CB2]): this unit +10000 EOT, one of your opponent's rear-guards cannot stand in their next stand phase (action 146, duration 4)",
+      "text": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:2}] Until end of turn, this unit gets {POWER}10000, choose one of your opponent's rear-guards, and that unit cannot {STAND} during your opponent's next stand phase.",
+      "text_jp": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:2}] Until end of turn, this unit gets {POWER}10000, choose one of your opponent's rear-guards, and that unit cannot {STAND} during your opponent's next stand phase.",
+      "_hand": true
+    },
+    {
+      "from": "BT04/013#0",
+      "steps": {
+        "1": "BT01/033#1:0"
+      },
+      "entries": {
+        "steps[0].selects[0]": "BT01/033#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT01/033#1:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "steps": 2,
+        "triggers[0].event": 1,
+        "steps[0].selects[0].zone": "0x30001",
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 19,
+        "steps[0].selects[0].filter_value": 1,
+        "steps[0].selects[0].number": 1,
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 15,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[1].selects[0].zone": "0x3000e",
+        "steps[1].selects[0].filters": 1,
+        "steps[1].selects[0].filter": 19,
+        "steps[1].selects[0].filter_value": 1,
+        "steps[1].selects[0].number": 1,
+        "steps[1].selects[0].chooser": 0
+      },
+      "_note": "promo (EN): BT04/013#0 frame on event 1 (placed on VC): all your grade 1 or less rear-guards (0x30001, filter 19, number 1 = all) retired, then all your opponent's (0x3000e) as BT11/004's select",
+      "text": "{AUTO}:When this unit is placed on {VC}, retire all grade 1 or less rear-guards of all fighters.",
+      "text_jp": "{AUTO}:When this unit is placed on {VC}, retire all grade 1 or less rear-guards of all fighters.",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Insect"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0124",
+    "base_score": 203
+  }
+}

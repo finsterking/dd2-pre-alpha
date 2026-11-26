@@ -1,0 +1,76 @@
+{
+  "code": "G-BT10/036",
+  "id": 25136,
+  "base": "BT05/013",
+  "ability_table": "BT09",
+  "name": "Loveholic Stealth Rogue, Tamanoi",
+  "name_jp": "狂恋の忍鬼 タマノイ",
+  "reading_jp": "狂恋の忍鬼 タマノイ",
+  "flavor": "",
+  "illustrator": "碧風羽",
+  "art": "../../art/printed/G-BT10_036_en.png",
+  "art_jp": "../../art/printed/G-BT10_036_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 42,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15698#0",
+      "_note": "Super mod row G-BT10/036#0 (their card 15698), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:15698#1",
+      "_note": "Super mod row G-BT10/036#1 (their card 15698), imported as is; remapped steps[2].conditions[0].filter = 8, steps[2].conditions[0].filter_value = 68",
+      "set": {
+        "steps[2].conditions[0].filter": 8,
+        "steps[2].conditions[0].filter_value": 68
+      },
+      "text": "{AUTO}:[{CB:1} & {SB:1}] When this unit is placed on {GC} from hand, you may pay the cost. If you do, call five cards from the top of your deck to {GC}, and if you called a unit with the shadowstitch ability, this unit gets {SHIELD}5000 until end of that battle.",
+      "text_jp": "{AUTO}：[{CB:1}，{SB:1}]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたの山札の上から５枚を{GC}にコールし、影縫能力を持つユニットをコールしたら、そのバトル中、このユニットの{SHIELD}5000。",
+      "_hand": true
+    },
+    {
+      "from": "super:15698#2",
+      "_note": "Super mod row G-BT10/036#2 (their card 15698), imported as is",
+      "text": "{CONT}{{GC}}:All of your other grade 3 or less guardians get \"{AUTO}:When this unit is retired from {GC}, you may put this card on the bottom of your deck.\".",
+      "text_jp": "{CONT}【{GC}】：他のあなたのグレード３以下のガーディアンすべてに『{AUTO}：このユニットが{GC}から退却した時、このカードを山札の下に置いてよい。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:15698#3",
+      "_note": "Super mod hidden row G-BT10/036#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT10_036EN",
+    "base_score": 203
+  }
+}

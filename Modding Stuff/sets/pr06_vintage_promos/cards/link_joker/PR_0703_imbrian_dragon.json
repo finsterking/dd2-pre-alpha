@@ -1,0 +1,57 @@
+{
+  "code": "PR/0703",
+  "id": 27441,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Imbrian Dragon",
+  "name_jp": "インブリウム・ドラゴン",
+  "reading_jp": "インブリウム・ドラゴン",
+  "flavor": "",
+  "illustrator": "ショースケ",
+  "art": "../../art/printed/PR_0703_en.png",
+  "art_jp": "../../art/printed/PR_0703_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 25,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:32250#0",
+      "set": {
+        "steps[0].conditions[0].kind": 1011,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[0].zone": 0
+      },
+      "_note": "Super 32250#0 (CONT RC GB1, no opponent rear-guards = kind 6 0x3000e) with their 369 -> 1011",
+      "_close": "exact",
+      "text": "{CONT}{{RC}}{GB:1}:During your turn, if your opponent has no rear-guards, this unit gets {POWER}10000.",
+      "text_jp": "{CONT}【{RC}】{GB:1}：あなたのターン中、相手のリアガードがいないなら、このユニットの{POWER}10000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Dragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0703",
+    "base_score": 139
+  }
+}

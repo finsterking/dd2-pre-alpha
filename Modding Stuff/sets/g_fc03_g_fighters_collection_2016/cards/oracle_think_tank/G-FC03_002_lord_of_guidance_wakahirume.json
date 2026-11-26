@@ -1,0 +1,64 @@
+{
+  "code": "G-FC03/002",
+  "id": 22543,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Lord of Guidance, Wakahirume",
+  "name_jp": "導きの天神 ワカヒルメ",
+  "reading_jp": "導きの天神 ワカヒルメ",
+  "flavor": "",
+  "illustrator": "まるえ",
+  "art": "../../art/printed/G-FC03_002_en.png",
+  "art_jp": "../../art/printed/G-FC03_002_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 52,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:31100#1",
+      "_note": "Super mod row G-FC03/002#1 (their card 31100), imported as is; remapped steps[0].costs[2].filter_value = 22543, keyword = 16, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "steps[0].costs[2].filter_value": 22543,
+        "keyword": 16,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{{VC}}{GB:2} Oracle (This ability is active when you have five or more cards in your hand):[{CB:1} & {SB:1} & Choose a face down card named \"Lord of Guidance, Wakahirume\" from your G zone, and turn it face up] When this unit attacks a vanguard, you may pay the cost. If you do, draw a card, choose a card from your hand, and put it on the top of your deck.",
+      "text_jp": "{AUTO}【{VC}】{GB:2}神託（手札が５枚以上で有効）：[{CB:1}，{SB:1}，Ｇゾーンから裏の「導きの天神 ワカヒルメ」を１枚選び、表にする]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、１枚引き、手札から１枚選び、山札の上に置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "gfc03_002",
+    "base_score": 209
+  }
+}

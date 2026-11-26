@@ -1,0 +1,132 @@
+{
+  "code": "BT12/S05",
+  "id": 14405,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Star-vader, Nebula Lord Dragon",
+  "name_jp": "星輝兵 ネビュラロード・ドラゴン",
+  "reading_jp": "星輝兵 ネビュラロード・ドラゴン",
+  "flavor": "",
+  "illustrator": "スズキゴロウ",
+  "art": "../../art/printed/BT12_S05_en.png",
+  "art_jp": "../../art/printed/BT12_S05_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 25,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "BlackRing"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT01/013#0",
+      "steps": {
+        "1": "DZ-BT01/013#0:0",
+        "2": "DZ-BT01/013#0:0",
+        "3": "DZ-BT01/013#0:0"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "steps": 4,
+        "steps[0].conditions[0].zone": "0x10065",
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 1,
+        "steps[0].effects[0].target": "0x10007",
+        "steps[0].effects[0].target_filter": 16,
+        "steps[0].effects[0].target_filter_value": 15,
+        "steps[0].effects[0].amount": 3000,
+        "steps[1].conditions[0].zone": "0x10065",
+        "steps[1].conditions[0].filters": 0,
+        "steps[1].conditions[0].filter": 0,
+        "steps[1].conditions[0].filter_value": 0,
+        "steps[1].conditions[0].count": 2,
+        "steps[1].effects[0].target": "0x10007",
+        "steps[1].effects[0].target_filter": 16,
+        "steps[1].effects[0].target_filter_value": 15,
+        "steps[1].effects[0].amount": 3000,
+        "steps[2].conditions[0].zone": "0x10065",
+        "steps[2].conditions[0].filters": 0,
+        "steps[2].conditions[0].filter": 0,
+        "steps[2].conditions[0].filter_value": 0,
+        "steps[2].conditions[0].count": 3,
+        "steps[2].effects[0].target": "0x10007",
+        "steps[2].effects[0].target_filter": 16,
+        "steps[2].effects[0].target_filter_value": 15,
+        "steps[2].effects[0].amount": 3000,
+        "steps[3].conditions[0].zone": "0x10065",
+        "steps[3].conditions[0].filters": 0,
+        "steps[3].conditions[0].filter": 0,
+        "steps[3].conditions[0].filter_value": 0,
+        "steps[3].conditions[0].count": 4,
+        "steps[3].effects[0].target": "0x10007",
+        "steps[3].effects[0].target_filter": 16,
+        "steps[3].effects[0].target_filter_value": 15,
+        "steps[3].effects[0].amount": 3000
+      },
+      "_note": "DZ-BT01/013#0 (CONT VC, during your turn, kind 7 count condition -> all units with X +N) with an LB4 header; one step per threshold: your opponent has 1 / 2 / 3 / 4 or more locked cards -> all your front row (0x10007, as the real CONT D-BT10/001#1) <<Link Joker>> (target filter 16 = 15) +3000 during your turn, so +3000 per locked card. zone 0x10065 = your opponent's locked cards (zone-low qualifier 0x65 in the exe: player = opponent, locked flag; 0x64 = your locked cards, 0x66 = any player's; real D-SS04/T01#3 \"unlock all of your opponent's locked cards\" checks 0x10065 / targets 0xc0065, DZ-BT06/FFR18 \"any player's locked cards\" selects 0x10066). A CONT applies only 4 steps: the \"5 or more\" step is the hidden row #3. Rechecked 2026-11-03: the contributor counted zone 0x10066 (any player's locked cards) in one 5-step row (the 5th step never applied)",
+      "text": "{CONT}{{VC}}{LB:4}(This ability is active if you have four or more damage):During your turn, all your front row <<Link Joker>> get {POWER}3000 for each of your opponent's locked cards.",
+      "text_jp": "{CONT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：あなたのターン中、相手の呪縛カード１枚につき、あなたの前列の《リンクジョーカー》すべての{POWER}3000。"
+    },
+    {
+      "from": "BT02/057#0",
+      "entries": {
+        "steps[0].selects[0]": "D-SS04/001#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "D-SS04/001#1:steps[0].effects[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].costs[0].cost": "0x20001",
+        "steps[0].selects[0].zone": "0x30010"
+      },
+      "_note": "BT02/057#0 (ACT) on VC, [CB2], lock an opponent's back row RG (0x30010)",
+      "text": "{ACT}{{VC}}:[{CB:2}] Choose one of your opponent's rear-guards in the back row, and lock it. (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "text_jp": "{ACT}【{VC}】：[{CB:2}]相手の後列のリアガードを１枚選び、呪縛する。（呪縛されたカードは、裏向きになり何もできない。持ち主のターンの終わりに表に戻る）",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    },
+    {
+      "from": "DZ-BT01/013#0",
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "steps": 1,
+        "steps[0].conditions[0].zone": "0x10065",
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 5,
+        "steps[0].effects[0].target": "0x10007",
+        "steps[0].effects[0].target_filter": 16,
+        "steps[0].effects[0].target_filter_value": 15,
+        "steps[0].effects[0].amount": 3000
+      },
+      "text": "",
+      "text_jp": "",
+      "_note": "hidden part of #0 (no text of its own; a CONT applies only 4 steps, as DZ-BT09/040 Follower Rabbits #2): LB4, during your turn, 5 or more opponent's locked cards -> all your front row <<Link Joker>> +3000 more",
+      "_hidden": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "BT12/005"
+}

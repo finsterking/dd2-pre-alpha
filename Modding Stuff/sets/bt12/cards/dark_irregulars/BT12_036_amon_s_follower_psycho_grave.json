@@ -1,0 +1,62 @@
+{
+  "code": "BT12/036",
+  "id": 14236,
+  "base": "BT07/018",
+  "ability_table": "BT09",
+  "name": "Amon's Follower, Psycho Grave",
+  "name_jp": "アモンの眷族 サイコ・グレイブ",
+  "reading_jp": "アモンの眷族 サイコ・グレイブ",
+  "flavor": "",
+  "illustrator": "Hirokorin",
+  "art": "../../art/printed/BT12_036_en.png",
+  "art_jp": "../../art/printed/BT12_036_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "BowArrow_Dark"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT07/048#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT03/006#1:steps[1].conditions[0]",
+        "steps[0].effects[0]": "BT05/076#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT09/007#0:steps[0].effects[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps[0].conditions[0].filter_value": 17,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[1].amount": 5000
+      },
+      "_note": "BT07/048#0 (placed on VC or RC, [CB1]) with DI in soul >= 6, Soul Charge 1, +5000 EOT",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {VC} or {RC}, if the number of <<Dark Irregulars>> in your soul is six or more, you may pay the cost. If you do, {SC:1}, and this unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{VC}か{RC}に登場した時、あなたのソウルの《ダークイレギュラーズ》が６枚以上なら、コストを払ってよい。払ったら、{SC:1}し、そのターン中、このユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT12_036EN",
+    "base_score": 207
+  }
+}

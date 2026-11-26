@@ -1,0 +1,1007 @@
+{
+ "BT12/015": {
+  "rows": {
+   "0": {
+    "from": "EB01/034#2",
+    "steps": {
+     "0": "PR/0067#2:0",
+     "1": "EB01/034#2:0"
+    },
+    "entries": {
+     "steps[0].effects[0]": "DZ-BT01/118#0:steps[0].effects[0]"
+    },
+    "clear": [
+     "steps[0].costs[0]",
+     "steps[1].effects[1]"
+    ],
+    "set": {
+     "keyword": 26,
+     "active_kind": 1,
+     "active_value": 4,
+     "triggers[0].filter_value": 17,
+     "steps[0].selects[0].zone": "0x30001",
+     "steps[0].selects[0].filter_value": 17,
+     "steps[0].selects[0].number": "0x30001",
+     "steps[0].effects[0].amount": 3,
+     "steps[1].effects[0].amount": 10000
+    },
+    "text": "{AUTO}{LB:4}(This ability is active if you have four or more damage):When a <<Dark Irregulars>> rides this unit, choose your vanguard, and until end of turn, that unit gets {POWER}10000, and choose up to three of your <<Dark Irregulars>> rear-guards, and until end of turn, those units get \"{CONT}{{RC}}:This unit gets {POWER}1000 for each <<Dark Irregulars>> in your soul.\".",
+    "text_jp": "{AUTO}{LB:4}（あなたのダメージが４枚以上で有効）：《ダークイレギュラーズ》がこのユニットにライドした時、あなたのヴァンガードを１枚選び、そのターン中、{POWER}10000し、あなたの《ダークイレギュラーズ》のリアガードを３枚まで選び、そのターン中、『{CONT}【{RC}】：あなたのソウルの《ダークイレギュラーズ》１枚につき、このユニットの{POWER}1000。』を与える。",
+    "_note": "the Break Ride template of TD08/001 (EB01/034#2 event 5 + trigger clan filter 17, no circle, LB4 header): step 0 = up to three (0x30001, chooser 256) <<Dark Irregulars>> rear-guards get hidden CONT row #3 until end of turn: action 18 (grants a CONT; real A Warrior's Rest DZ-BT01/118#0 effect on chosen units, duration 1; Agravain BT06/015#1 / Sephirot BT08/003#0 use 18 for granted CONTs). Recheck 2026-11-03: was action 88 (grants an AUTO/ACT only), so the rear-guards never got the power. Step 1 = choose your vanguard, +10000 until end of turn"
+   },
+   "3": {
+    "from": "BT03/002#0",
+    "set": {
+     "kind": 0,
+     "circle": 2,
+     "steps[0].effects[0].duration": 0
+    },
+    "text": "",
+    "text_jp": "",
+    "_note": "hidden kind-0 row #3 (no printed text), granted by #0 with action 18: BT03/002#0's 'this unit gets +1000 for each <<Dark Irregulars>> in your soul' (action 288) on {RC}; duration 0x80000 (during your turn) -> 0 because the granted text has no 'during your turn' (real granted per-X CONT BT06/015#2 has no duration either)",
+    "_hidden": true
+   }
+  }
+ },
+ "BT12/017": {
+  "rows": {
+   "1": {
+    "from": "BT03/011#1",
+    "text": "{AUTO}:[Choose a <<Dark Irregulars>> from your hand, and discard it] When this unit is placed on {GC}, you may pay the cost. If you do, choose one of your <<Dark Irregulars>> that is being attacked, and that unit cannot be hit until end of that battle.",
+    "text_jp": "{AUTO}：[あなたの手札から《ダークイレギュラーズ》を１枚選び、捨てる]このユニットが{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされている《ダークイレギュラーズ》を１枚選び、そのバトル中、そのユニットは、ヒットされない。",
+    "_note": "same text as BT03/011#1 (March Rabbit of Nightmareland, the game's Dark Irregulars perfect guard): rows copied as is (recheck 2026-11-03; before: BT09/016#1 with clan 17 = byte-identical)"
+   }
+  }
+ },
+ "BT12/075": {
+  "rows": {
+   "0": {
+    "from": "PR/0056#0",
+    "set": {
+     "triggers[0].filter_value": 17
+    },
+    "text": "{AUTO}{{VC}/{RC}}:When your other grade 3 <<Dark Irregulars>> is placed on {RC}, this unit gets {POWER}3000 until end of turn.",
+    "text_jp": "{AUTO}【{VC}/{RC}】：他のあなたのグレード３の《ダークイレギュラーズ》が{RC}に登場した時、そのターン中、このユニットの{POWER}3000。",
+    "_note": "same shape as PR/0056#0 Dreadcharge Dragon (same text with <<Narukami>>; also PR/0063, PR/0108): VC/RC, event 120 (another of your units placed on RC), trigger filters clan (0x10010) = 17 + grade = 3 (filter 22), +3000 until end of turn. Recheck 2026-11-03: was BT03/041#0's event 64 (VC-only real users) + grade >= 3 (filter 18)"
+   }
+  }
+ },
+ "BT12/077": {
+  "rows": {
+   "0": {
+    "from": "BT05/025#0",
+    "set": {
+     "steps[0].conditions[0].filters": 2,
+     "steps[0].conditions[0].filter": 16,
+     "steps[0].conditions[0].filter_value": 17,
+     "steps[0].conditions[0].filter2": 8,
+     "steps[0].conditions[0].filter2_value": 26,
+     "steps[0].conditions[0].count": 1
+    },
+    "text": "{AUTO}{{VC}/{RC}}:When this unit attacks, if you have a <<Dark Irregulars>> vanguard or rear-guard with {LB:4}, this unit gets {POWER}3000 until end of that battle.",
+    "text_jp": "{AUTO}【{VC}/{RC}】：このユニットがアタックした時、あなたの{LB:4}を持つ《ダークイレギュラーズ》の、ヴァンガードかリアガードがいるなら、そのバトル中、このユニットの{POWER}3000。",
+    "_note": "BT05/025#0 (VC/RC, event 3, condition zone 0x290001 = your vanguard + rear-guards, kind 7, +3000 until end of that battle) with count 1 and the filter pair clan 16 = 17 + keyword 8 = 26 (Limit Break): the same rows as BT10/045#0 Claudin (proven 'a <<Clan>> vanguard or rear-guard with {LB:4}' pattern). Recheck 2026-11-03: was BT08/040#2 with zone 0x10001 kind 5 (same meaning)"
+   }
+  }
+ },
+ "BT12/002": {
+  "rows": {
+   "0": {
+    "from": "BT09/096#0",
+    "steps": {
+     "1": "BT09/096#0:2",
+     "2": "BT09/096#0:1",
+     "3": "BT09/096#0:2"
+    },
+    "entries": {
+     "steps[0].effects[0]": "BT09/096#0:steps[1].effects[0]",
+     "steps[1].effects[1]": "BT09/096#0:steps[3].effects[0]",
+     "steps[2].conditions[0]": "DZ-BT01/109#0:steps[1].conditions[0]",
+     "steps[2].conditions[1]": "BT06/004#0:steps[1].conditions[0]",
+     "steps[3].conditions[0]": "D-BT10/024#0:steps[2].conditions[0]",
+     "steps[3].effects[1]": "BT09/096#0:steps[3].effects[0]"
+    },
+    "clear": [
+     "steps[0].costs[1]"
+    ],
+    "set": {
+     "keyword": 26,
+     "active_kind": 1,
+     "active_value": 4,
+     "circle": 1,
+     "steps": 4,
+     "steps[0].costs[0].cost": "0x30001",
+     "steps[0].costs[0].filters": 1,
+     "steps[0].costs[0].filter": 2,
+     "steps[0].costs[0].filter_value": 193,
+     "steps[2].conditions[0].count_compare": "0x10000",
+     "steps[3].effects_count": 3,
+     "steps[3].effects[2].target": "0x210000",
+     "steps[3].effects[2].action": 530,
+     "steps[3].effects[2].amount": 2
+    },
+    "text": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:3}-card with \"Liberator\" in its card name] Look at the top card of your deck, search for up to one <<Gold Paladin>> from among them, call it to an open {RC}, and put the rest on the bottom of your deck. If you called, and you have an open {RC}, repeat this effect without paying the cost.",
+    "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:3}-カード名に「解放者」を含むカード]あなたの山札の上から１枚見て、《ゴールドパラディン》を１枚まで探し、ユニットのいない{RC}にコールし、残りのカードを山札の下に置く。コールして、ユニットのいないあなたの{RC}があるなら、この効果をコストを払わないで繰り返す。",
+    "_note": "BT09/096#0 (Runebau: look at the top card, select a <<Gold Paladin>> from it (0x1a0000, filter 16 = 6, place 1 open RC, up to one) -> call, the rest to the bottom) on VC with the LB4 header; [CB3-card with \"Liberator\"] = CB3 with filter 2 = 193 on the cost entry (filtered CB: code-verified 2026-10-26, untested in game, as BT10/003). Steps: 0 = cost + look; 1 = call + rest to the bottom (this two-step layout = the real EB03/028#0); 2 = the repeat, only if you called (condition kind 45, real DZ-BT01/109#0 / D-BT05/048#0 right after a call step) AND you have four or less rear-guards = an open RC (kind 7 on 0x30001 count 4 compare 2, real BT06/004#0): look at the top card again; 3 = if a card is being looked at (kind 7 on 0x1a0000, D-BT10/024#0): call + rest to the bottom; step 3 ends with engine v10.6.44 action 530 (amount 2, target this unit so the effect always runs): if the card chosen by step 3's select was called (now on RC) the ability continues at step 2 again (its conditions: you called + an open RC), so the look/call repeats until nothing is called or no RC is open (at most 8 repeats)"
+   }
+  }
+ },
+ "BT12/012": {
+  "rows": {
+   "0": {
+    "from": "BT07/042#1",
+    "clear": [
+     "steps[0].costs[0]",
+     "steps[0].costs[1]"
+    ],
+    "set": {
+     "triggers[0].filters": 1,
+     "triggers[0].filter": 2,
+     "triggers[0].filter_value": 263,
+     "steps[1].selects[0].filter": 2,
+     "steps[1].selects[0].filter_value": 193
+    },
+    "text": "{AUTO}{{RC}}:When an attack hits a vanguard during the battle that this unit boosted ({i:38}) \"Blaster Blade Liberator\", look at up to three cards from the top of your deck, search for up to one card with \"Liberator\" in its card name from among them, call it to a {RC} as {REST}, and put the rest on the bottom of your deck in any order.",
+    "text_jp": "{AUTO}【{RC}】：このユニットが「ブラスター・ブレード・解放者」を{i:38}（ブースト）したバトル中、アタックがヴァンガードにヒットした時、あなたの山札の上から３枚まで見て、カード名に「解放者」を含むカードを１枚まで探し、{REST}で{RC}にコールし、残りのカードを山札の下に好きな順番で置く。",
+    "_note": "BT07/042#1 (Spring Breeze Messenger: event 30 attack hits a vanguard in the battle this unit boosted, look at up to three, up to one called to {RC} as {REST} (action 29, select mode 2, no place = any RC), the rest to the bottom in any order) without its cost; trigger filter 2 = 263 on the boosted unit (name part \"Blaster Blade Liberator\", event 30 trigger filter as BT10/026#1 / BT06/041#1; the part matches both printings BT10/S12 and TD08/006), search filter 2 = 193 (Liberator) instead of clan 6"
+   }
+  }
+ },
+ "BT12/052": {
+  "rows": {
+   "0": {
+    "from": "BT03/041#0",
+    "entries": {
+     "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]",
+     "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+    },
+    "set": {
+     "flags": 0,
+     "circle": 2,
+     "triggers[0].filter_value": 6,
+     "steps[0].conditions[0].filter_value": 193,
+     "steps[0].effects[0].amount": 3000,
+     "triggers[0].event": 256
+    },
+    "text": "{AUTO}{{RC}}:When your other <<Gold Paladin>> is placed on {RC} from your deck, if you have a vanguard with \"Liberator\" in its card name, this unit gets {POWER}3000 until end of turn.",
+    "text_jp": "{AUTO}【{RC}】：他のあなたの《ゴールドパラディン》が山札から{RC}に登場した時、あなたのカード名に「解放者」を含むヴァンガードがいるなら、そのターン中、このユニットの{POWER}3000。",
+    "_note": "BT03/041#0 header shape on RC with trigger event 256 (your other unit placed on {RC} from your deck, real D-BT12/082#0) + trigger filter 16 = 6 (event 256 shares the trigger dispatcher case 0x1402d5404 with event 64, whose clan filter is real on BT03/041#0); condition = vanguard with \"Liberator\" (BT05/014#0, filter 2 = 193); +3000 until end of turn (BT09/007#0 effect)"
+   }
+  }
+ },
+ "BT12/054": {
+  "rows": {
+   "0": {
+    "from": "BT03/041#0",
+    "entries": {
+     "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]",
+     "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+    },
+    "set": {
+     "flags": 0,
+     "circle": 2,
+     "triggers[0].filter_value": 6,
+     "steps[0].conditions[0].filter_value": 193,
+     "steps[0].effects[0].amount": 3000,
+     "triggers[0].event": 256
+    },
+    "text": "{AUTO}{{RC}}:When your other <<Gold Paladin>> is placed on {RC} from your deck, if you have a vanguard with \"Liberator\" in its card name, this unit gets {POWER}3000 until end of turn.",
+    "text_jp": "{AUTO}【{RC}】：他のあなたの《ゴールドパラディン》が山札から{RC}に登場した時、あなたのカード名に「解放者」を含むヴァンガードがいるなら、そのターン中、このユニットの{POWER}3000。",
+    "_note": "BT03/041#0 header shape on RC with trigger event 256 (your other unit placed on {RC} from your deck, real D-BT12/082#0) + trigger filter 16 = 6 (event 256 shares the trigger dispatcher case 0x1402d5404 with event 64, whose clan filter is real on BT03/041#0); condition = vanguard with \"Liberator\" (BT05/014#0, filter 2 = 193); +3000 until end of turn (BT09/007#0 effect)"
+   }
+  }
+ },
+ "BT12/056": {
+  "rows": {
+   "2": {
+    "from": "BT03/041#0",
+    "entries": {
+     "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]"
+    },
+    "set": {
+     "kind": 0,
+     "flags": 0,
+     "triggers[0].filter_value": 6,
+     "steps[0].effects[0].amount": 3000,
+     "triggers[0].event": 256
+    },
+    "text": "",
+    "text_jp": "",
+    "_note": "hidden row (no printed text) granted to the vanguard: VC, event 256 (your other unit placed on {RC} from your deck, real D-BT12/082#0) + trigger filter 16 = 6 (same dispatcher case as event 64, clan filter real on BT03/041#0), +3000 until end of turn",
+    "_hidden": true
+   }
+  }
+ },
+ "BT12/005": {
+  "rows": {
+   "0": {
+    "from": "DZ-BT01/013#0",
+    "steps": {
+     "1": "DZ-BT01/013#0:0",
+     "2": "DZ-BT01/013#0:0",
+     "3": "DZ-BT01/013#0:0"
+    },
+    "set": {
+     "keyword": 26,
+     "active_kind": 1,
+     "active_value": 4,
+     "steps": 4,
+     "steps[0].conditions[0].zone": "0x10065",
+     "steps[0].conditions[0].filters": 0,
+     "steps[0].conditions[0].filter": 0,
+     "steps[0].conditions[0].filter_value": 0,
+     "steps[0].conditions[0].count": 1,
+     "steps[0].effects[0].target": "0x10007",
+     "steps[0].effects[0].target_filter": 16,
+     "steps[0].effects[0].target_filter_value": 15,
+     "steps[0].effects[0].amount": 3000,
+     "steps[1].conditions[0].zone": "0x10065",
+     "steps[1].conditions[0].filters": 0,
+     "steps[1].conditions[0].filter": 0,
+     "steps[1].conditions[0].filter_value": 0,
+     "steps[1].conditions[0].count": 2,
+     "steps[1].effects[0].target": "0x10007",
+     "steps[1].effects[0].target_filter": 16,
+     "steps[1].effects[0].target_filter_value": 15,
+     "steps[1].effects[0].amount": 3000,
+     "steps[2].conditions[0].zone": "0x10065",
+     "steps[2].conditions[0].filters": 0,
+     "steps[2].conditions[0].filter": 0,
+     "steps[2].conditions[0].filter_value": 0,
+     "steps[2].conditions[0].count": 3,
+     "steps[2].effects[0].target": "0x10007",
+     "steps[2].effects[0].target_filter": 16,
+     "steps[2].effects[0].target_filter_value": 15,
+     "steps[2].effects[0].amount": 3000,
+     "steps[3].conditions[0].zone": "0x10065",
+     "steps[3].conditions[0].filters": 0,
+     "steps[3].conditions[0].filter": 0,
+     "steps[3].conditions[0].filter_value": 0,
+     "steps[3].conditions[0].count": 4,
+     "steps[3].effects[0].target": "0x10007",
+     "steps[3].effects[0].target_filter": 16,
+     "steps[3].effects[0].target_filter_value": 15,
+     "steps[3].effects[0].amount": 3000
+    },
+    "_note": "DZ-BT01/013#0 (CONT VC, during your turn, kind 7 count condition -> all units with X +N) with an LB4 header; one step per threshold: your opponent has 1 / 2 / 3 / 4 or more locked cards -> all your front row (0x10007, as the real CONT D-BT10/001#1) <<Link Joker>> (target filter 16 = 15) +3000 during your turn, so +3000 per locked card. zone 0x10065 = your opponent's locked cards (zone-low qualifier 0x65 in the exe: player = opponent, locked flag; 0x64 = your locked cards, 0x66 = any player's; real D-SS04/T01#3 \"unlock all of your opponent's locked cards\" checks 0x10065 / targets 0xc0065, DZ-BT06/FFR18 \"any player's locked cards\" selects 0x10066). A CONT applies only 4 steps: the \"5 or more\" step is the hidden row #3. Rechecked 2026-11-03: the contributor counted zone 0x10066 (any player's locked cards) in one 5-step row (the 5th step never applied)",
+    "text": "{CONT}{{VC}}{LB:4}(This ability is active if you have four or more damage):During your turn, all your front row <<Link Joker>> get {POWER}3000 for each of your opponent's locked cards.",
+    "text_jp": "{CONT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：あなたのターン中、相手の呪縛カード１枚につき、あなたの前列の《リンクジョーカー》すべての{POWER}3000。"
+   }
+  }
+ },
+ "BT12/033": {
+  "rows": {
+   "1": {
+    "from": "BT02/048#0",
+    "entries": {
+     "steps[0].costs[1]": "BT02/057#0:steps[0].costs[0]",
+     "steps[1].conditions[1]": "D-SS04/T01#3:steps[0].conditions[0]",
+     "steps[1].selects[0]": "D-SS04/001#1:steps[0].selects[0]",
+     "steps[1].effects[0]": "D-SS04/001#1:steps[0].effects[0]"
+    },
+    "set": {
+     "steps[1].conditions[0].filter_value": 15
+    },
+    "text": "{ACT}{{RC}}:[{CB:1} & Put this unit into your soul] If you have a <<Link Joker>> vanguard and your opponent has a locked card, choose one of your opponent's rear-guards, and lock it (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+    "text_jp": "{ACT}【{RC}】：[{CB:1}，このユニットをソウルに置く]あなたの《リンクジョーカー》のヴァンガードがいて、相手の呪縛カードがあるなら、相手のリアガードを１枚選び、呪縛する。（呪縛されたカードは、裏向きになり何もできない。持ち主のターンの終わりに表に戻る）",
+    "_note": "BT02/048#0 (ACT RC [put this unit into soul], condition in step 1) + [CB1] (BT02/057#0); step 1: <<Link Joker>> vanguard (filter 16 = 15) AND your opponent has a locked card (D-SS04/T01#3's condition: kind 5 on 0x10065) -> one of your opponent's rear-guards locked (D-SS04/001#1). zone 0x10065 = your opponent's locked cards (zone-low qualifier 0x65 in the exe: player = opponent, locked flag; 0x64 = your locked cards, 0x66 = any player's; real D-SS04/T01#3 \"unlock all of your opponent's locked cards\" checks 0x10065 / targets 0xc0065, DZ-BT06/FFR18 \"any player's locked cards\" selects 0x10066). Rechecked 2026-11-03: was kind 162 \"any player has a locked card\""
+   }
+  }
+ },
+ "BT12/063": {
+  "rows": {
+   "0": {
+    "from": "BT02/015#0",
+    "set": {
+     "triggers[0].event": 590,
+     "steps[0].conditions[0].filter_value": 15,
+     "steps[0].effects[0].amount": 2000
+    },
+    "text": "{AUTO}{{RC}}:When your opponent's rear-guard is locked due to an effect from one of your cards, if you have a <<Link Joker>> vanguard, this unit gets {POWER}2000 until end of turn.",
+    "text_jp": "{AUTO}【{RC}】：あなたのカードの効果で、相手のリアガードが呪縛された時、あなたの《リンクジョーカー》のヴァンガードがいるなら、そのターン中、このユニットの{POWER}2000。",
+    "_note": "BT02/015#0 (AUTO RC, kind 5 <<clan>> vanguard on 0x20001, this unit +N until end of turn) with engine v10.6.44 event 590 = \"your opponent's rear-guard is locked due to an effect from one of your cards\" (fired from the lock act per locked rear-guard, dispatched as the game's 328: source = your card, event card = opponent's), clan 15 Link Joker, +2000. One trigger per locked rear-guard, as printed."
+   }
+  }
+ },
+ "BT12/064": {
+  "rows": {
+   "0": {
+    "from": "PR/0006#0",
+    "entries": {
+     "steps[0].conditions[0]": "BT05/025#0:steps[0].conditions[0]"
+    },
+    "clear": [
+     "steps[0].costs[0]"
+    ],
+    "set": {
+     "flags": 0,
+     "steps[0].conditions[0].filters": 2,
+     "steps[0].conditions[0].filter": 16,
+     "steps[0].conditions[0].filter_value": 15,
+     "steps[0].conditions[0].filter2": 8,
+     "steps[0].conditions[0].filter2_value": 26,
+     "steps[0].conditions[0].count": 1,
+     "steps[0].effects[0].amount": 3000
+    },
+    "_note": "same shape as our BT10/045 Knight of Details, Claudin (same text with <<Royal Paladin>>): PR/0006#0 (VC/RC, event 3 attacks) without its cost, condition kind 7 count 1 on your VC+RC (zone 0x290001, BT05/025#0) with clan 15 AND filter 8 = 26 (keyword 26 = LB4: the proven \"with {LB:4}\" pattern), +3000 until end of that battle. Rechecked 2026-11-03: was zone 0x10001 kind 5",
+    "text": "{AUTO}{{VC}/{RC}}:When this unit attacks, if you have a <<Link Joker>> vanguard or rear-guard with {LB:4}, this unit gets {POWER}3000 until end of that battle.",
+    "text_jp": "{AUTO}【{VC}/{RC}】：このユニットがアタックした時、あなたの{LB:4}を持つ《リンクジョーカー》の、ヴァンガードかリアガードがいるなら、そのバトル中、このユニットの{POWER}3000。"
+   }
+  }
+ },
+ "BT12/065": {
+  "rows": {
+   "0": {
+    "from": "BT08/061#0",
+    "entries": {
+     "steps[0].selects[0]": "D-SS04/001#1:steps[0].selects[0]",
+     "steps[0].effects[0]": "D-SS04/001#1:steps[0].effects[0]",
+     "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+     "steps[0].conditions[1]": "D-SS04/T01#3:steps[0].conditions[0]"
+    },
+    "set": {
+     "circle": 2,
+     "steps[0].conditions[0].filter_value": 15
+    },
+    "text": "{AUTO}{{RC}}:When this unit's attack hits a vanguard, if you have a <<Link Joker>> vanguard and your opponent has a locked card, choose one of your opponent's rear-guards, and lock it (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+    "text_jp": "{AUTO}【{RC}】：このユニットのアタックがヴァンガードにヒットした時、あなたの《リンクジョーカー》のヴァンガードがいて、相手の呪縛（ロック）カードがあるなら、相手のリアガードを１枚選び、呪縛する。（呪縛されたカードは、裏向きになり何もできない。持ち主のターンの終わりに表に戻る）",
+    "_note": "BT08/061#0 (RC, event 14 this unit's attack hits a vanguard): <<Link Joker>> vanguard (BT04/010#0, clan 15) AND your opponent has a locked card (D-SS04/T01#3's condition: kind 5 on 0x10065) -> one of your opponent's rear-guards locked (D-SS04/001#1). zone 0x10065 = your opponent's locked cards (zone-low qualifier 0x65 in the exe: player = opponent, locked flag; 0x64 = your locked cards, 0x66 = any player's; real D-SS04/T01#3 \"unlock all of your opponent's locked cards\" checks 0x10065 / targets 0xc0065, DZ-BT06/FFR18 \"any player's locked cards\" selects 0x10066). Rechecked 2026-11-03: was kind 162 \"any player has a locked card\""
+   }
+  }
+ },
+ "BT12/067": {
+  "rows": {
+   "1": {
+    "from": "BT09/023#0",
+    "steps": {
+     "1": "BT03/062#1:1"
+    },
+    "entries": {
+     "steps[0].conditions[0]": "BT09/048#1:steps[0].conditions[0]",
+     "steps[0].conditions[1]": "D-BT03/022#0:steps[0].conditions[0]"
+    },
+    "set": {
+     "triggers[0].filters": 2,
+     "triggers[0].filter": "0x10003",
+     "triggers[0].filter_value": 14231,
+     "triggers[0].filter2": 16,
+     "triggers[0].filter2_value": 15,
+     "steps[0].conditions[0].filter_value": 14234,
+     "steps[0].conditions[1].grade": 2,
+     "steps[0].conditions[1].grade_compare": 5,
+     "steps[1].selects[0].filter_value": 14231
+    },
+    "_note": "same shape as our BT10/067 Bowstring of Heaven and Earth, Artemis (same text): trigger = BT09/023#1's (event 5 rode upon, filter 0x10003 not named Gravity Collapse Dragon 14231 AND clan 16 = 15); step 0: Micro-hole Dracokid (14234) in soul (BT09/048#1) AND your vanguard (= the rider) is grade 2 (D-BT03/022#0 zone 0x20009 grade 2 compare 5) + look at 7 (BT09/023#0); step 1 = BT03/062#1:1 (up to one looked card named 14231, action 132 ride); step 2 shuffle. Rechecked 2026-11-03: the contributor checked the grade in the trigger and left out the clan",
+    "text": "{AUTO}:When a grade 2 <<Link Joker>> not named \"Gravity Collapse Dragon\" rides this unit, if you have a card named \"Micro-hole Dracokid\" in your soul, look at up to seven cards from the top of your deck, search for up to one card named \"Gravity Collapse Dragon\" from among them, ride it, and shuffle your deck.",
+    "text_jp": "{AUTO}：「グラヴィティコラプス・ドラゴン」以外のグレード２の《リンクジョーカー》がこのユニットにライドした時、あなたのソウルに「マイクロホール・ドラコキッド」があるなら、あなたの山札の上から７枚まで見て、「グラヴィティコラプス・ドラゴン」を１枚まで探し、ライドし、その山札をシャッフルする。"
+   }
+  }
+ },
+ "BT12/068": {
+  "rows": {
+   "0": {
+    "from": "BT02/015#0",
+    "set": {
+     "triggers[0].event": 590,
+     "steps[0].conditions[0].filter_value": 15,
+     "steps[0].effects[0].amount": 2000
+    },
+    "text": "{AUTO}{{RC}}:When your opponent's rear-guard is locked due to an effect from one of your cards, if you have a <<Link Joker>> vanguard, this unit gets {POWER}2000 until end of turn.",
+    "text_jp": "{AUTO}【{RC}】：あなたのカードの効果で、相手のリアガードが呪縛された時、あなたの《リンクジョーカー》のヴァンガードがいるなら、そのターン中、このユニットの{POWER}2000。",
+    "_note": "BT02/015#0 (AUTO RC, kind 5 <<clan>> vanguard on 0x20001, this unit +N until end of turn) with engine v10.6.44 event 590 = \"your opponent's rear-guard is locked due to an effect from one of your cards\" (fired from the lock act per locked rear-guard, dispatched as the game's 328: source = your card, event card = opponent's), clan 15 Link Joker, +2000. One trigger per locked rear-guard, as printed."
+   }
+  }
+ },
+ "BT12/070": {
+  "rows": {
+   "0": {
+    "from": "BT09/058#0",
+    "entries": {
+     "steps[0].costs[0]": "BT06/041#1:steps[0].costs[0]"
+    },
+    "set": {
+     "triggers[0].filters": 2,
+     "triggers[0].filter": 16,
+     "triggers[0].filter_value": 15,
+     "triggers[0].filter2": 8,
+     "triggers[0].filter2_value": 26,
+     "steps[0].effects[0].amount": 3000
+    },
+    "_note": "same shape as our BT10/047 Rushhgal (same text with <<Royal Paladin>>): BT09/058#0 (RC, event 7 boosts, flags 0x10000, boosted unit 0x2b0000 +N until end of that battle) + [CB1] (BT06/041#1), trigger filters clan 16 = 15 AND 8 = 26 (keyword 26 = LB4: the proven \"with {LB:4}\" pattern), +3000",
+    "text": "{AUTO}{{RC}}:[{CB:1}] When this unit boosts ({i:38}) a <<Link Joker>> with {LB:4}, you may pay the cost. If you do, the boosted ({i:38}) unit gets {POWER}3000 until end of that battle.",
+    "text_jp": "{AUTO}【{RC}】：[{CB:1}]このユニットが{LB:4}を持つ《リンクジョーカー》を{i:38}（ブースト）した時、コストを払ってよい。払ったら、そのバトル中、{i:38}（ブースト）されたユニットの{POWER}3000。"
+   }
+  }
+ },
+ "BT12/071": {
+  "rows": {
+   "1": {
+    "from": "BT06/041#1",
+    "entries": {
+     "steps[0].costs[0]": "BT06/041#1:steps[0].costs[1]",
+     "steps[0].effects[0]": "BT09/012#1:steps[0].effects[0]"
+    },
+    "clear": [
+     "steps[0].costs[1]",
+     "steps[0].selects[0]"
+    ],
+    "set": {
+     "triggers[0].filters": 2,
+     "triggers[0].filter": 16,
+     "triggers[0].filter_value": 15,
+     "triggers[0].filter2": 8,
+     "triggers[0].filter2_value": 26,
+     "steps[0].effects[0].amount": 1
+    },
+    "_note": "same shape as our BT10/050 Primgal #1 (same text with <<Royal Paladin>>): BT06/041#1 (RC, event 30 an attack hits a vanguard in the battle this unit boosted X, \"you may pay the cost\") with [put this unit into your soul] and draw 1 (BT09/012#1), trigger filters clan 16 = 15 AND 8 = 26 (keyword 26 = LB4: the proven \"with {LB:4}\" pattern)",
+    "text": "{AUTO}{{RC}}:[Put this unit into your soul] When an attack hits a vanguard during the battle this unit boosted ({i:38}) a <<Link Joker>> with {LB:4}, you may pay the cost. If you do, draw a card.",
+    "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]このユニットが{LB:4}を持つ《リンクジョーカー》を{i:38}（ブースト）したバトル中、アタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、１枚引く。"
+   }
+  }
+ },
+ "BT12/003": {
+  "rows": {
+   "0": {
+    "from": "BT09/007#0",
+    "entries": {
+     "steps[0].costs[1]": "D-SS04/001#1:steps[0].costs[1]",
+     "steps[0].selects[0]": "BT03/002#1:steps[0].selects[0]",
+     "steps[0].effects[0]": "BT03/002#1:steps[0].effects[0]",
+     "steps[0].effects[1]": "BT09/007#0:steps[0].effects[0]"
+    },
+    "set": {
+     "steps[0].costs[1].filters": 1,
+     "steps[0].costs[1].filter": 2,
+     "steps[0].costs[1].filter_value": 194,
+     "steps[0].costs[1].cost": "0x20022",
+     "steps[0].selects[0].number": "0x20001"
+    },
+    "text": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:2} & Choose two of your rear-guards with \"Eradicator\" in its card name, and lock them] Your opponent chooses two of his or her rear-guards, retire them, and this unit gets {POWER}10000 until end of turn. (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+    "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:2}，あなたのカード名に「抹消者」を含むリアガードを２枚選び、呪縛する]相手は自分のリアガードを２枚選び、退却させ、そのターン中、このユニットの{POWER}10000。（呪縛されたカードは、裏向きになり何もできない。持ち主のターンの終わりに表に戻る）",
+    "_note": "BT09/007#0 header (ACT VC LB4) + [CB2 & lock two of your rear-guards with \"Eradicator\"] (CB2 of BT09/007#0; lock cost type 0x22 from D-SS04/001#1 with count 2, zone 0x30001 + name part 194); effects in printed order: BT03/002#1's 'your opponent chooses (chooser 1) his or her rear-guards' with number 2 -> retire, then this unit +10000 until end of turn (BT09/007#0 effects[0]). Opponent-chosen multi-card selects are real (D-BT08/034#0)"
+   },
+   "1": {
+    "from": "EB03/029#0",
+    "set": {
+     "steps[0].conditions[0].filter_value": 10401,
+     "steps[0].effects[0].amount": 2000
+    },
+    "text": "{CONT}{{VC}}:If you have a card named \"Eradicator, Vowing Sword Dragon\" in your soul, this unit gets {POWER}2000.",
+    "text_jp": "{CONT}【{VC}】：あなたのソウルに「抹消者 ボーイングソード・ドラゴン」があるなら、このユニットの{POWER}2000。",
+    "_note": "same shape as EB03/029#0 (CONT VC, a card named X in your soul -> +N): filter 1 = 10401 (TD09/001 \"Eradicator, Vowing Sword Dragon\", its only printing in the game/mod; filter 1 matches by name), +2000"
+   }
+  }
+ },
+ "BT12/004": {
+  "rows": {
+   "0": {
+    "from": "BT04/010#0",
+    "steps": {
+     "1": "D-BT12/061#0:0"
+    },
+    "entries": {
+     "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+     "steps[0].costs[1]": "D-BT12/095#0:steps[0].costs[0]",
+     "steps[0].selects[0]": "BT01/033#1:steps[0].selects[0]",
+     "steps[0].effects[0]": "BT01/033#1:steps[0].effects[0]"
+    },
+    "clear": [
+     "steps[0].conditions[0]"
+    ],
+    "set": {
+     "keyword": 26,
+     "active_kind": 1,
+     "active_value": 4,
+     "flags": "0x10000",
+     "circle": 1,
+     "steps": 2,
+     "steps[0].costs[0].cost": "0x20001",
+     "steps[0].costs[1].cost": "0x10009",
+     "steps[0].selects[0].zone": "0x3000f",
+     "steps[0].selects[0].number": "0x10001",
+     "steps[0].selects[0].chooser": 256,
+     "steps[1].effects[0].duration": 1,
+     "steps[1].effects[0].replace": 16,
+     "steps[1].effects[0].replace_value": 12,
+     "steps[0].costs[1].grade": 1
+    },
+    "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:2} & Bind one card face up from the top of your deck] When this unit attacks a vanguard, you may pay the cost. If you do, choose up to one of your opponent's rear-guards in the front row, retire it, and during your turn, this unit gets {POWER}2000 for each <<Narukami>> in your bind zone.",
+    "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:2}，あなたの山札の上から１枚を表でバインドする]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、相手の前列のリアガードを１枚まで選び、退却させ、そのターン中、あなたのバインドゾーンの《なるかみ》１枚につき、このユニットの{POWER}2000。",
+    "_note": "BT04/010#0 (event 12 attacks a vanguard) on VC, LB4 header, you may pay; cost [CB2 & bind the top card of your deck]: bind cost type 9 (0x10009) on the deck-top zone 0x190001 with grade = 1 card (the layout of every real deck-top cost, DZ-BT09/016#1 / BT02/003#0 / D-BT12/095#0 carry the count in grade); step 0: choose up to one opponent's front row rear-guard (0x3000f, chooser 256) and retire it; step 1: D-BT12/061#0's per-X power (action 257 = amount2 2000 for each card in your bind zone, per_x_amount 0x1402f6780 case 257 = query zone 0xA) with the count filter pair replace/replace_value = clan 16 / 12 (per_x_amount passes effect+0x74 to query_filter_pair for every action, as our BT10/003#0), until end of turn. The count is fixed when it resolves (CR 11.11.4), as printed",
+    "_close": "bind cost from the deck top (cost type 9 on zone 0x190001) is code-reasoned from the real deck-top costs, untested in game"
+   }
+  }
+ },
+ "BT12/026": {
+  "rows": {
+   "0": {
+    "from": "BT02/005#0",
+    "entries": {
+     "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+    },
+    "set": {
+     "circle_count": 1,
+     "circle": 2,
+     "triggers[0].event": 328,
+     "steps[0].conditions[0].filter_value": 194,
+     "steps[0].effects[0].amount": 5000
+    },
+    "text": "{AUTO}{{RC}}:When your opponent's rear-guard is put into the drop zone due to an effect from one of your cards, if you have a vanguard with \"Eradicator\" in its card name, this unit gets {POWER}5000 until end of turn.",
+    "text_jp": "{AUTO}【{RC}】：あなたのカードの効果で、相手のリアガードがドロップゾーンに置かれた時、あなたのカード名に「抹消者」を含むヴァンガードがいるなら、そのターン中、このユニットの{POWER}5000。",
+    "_note": "the recipe of our rechecked BT11/039#0 / BT10/035#0 (same text, +3000) with +5000: BT02/005#0 on RC, event 328 = 'your opponent's rear-guard is retired by your card's ability' (any turn, real DZ-BT02/086#1; 437 is the same check limited to your turn), condition 'a vanguard with \"Eradicator\"' (kind 5 zone 0x20001 filter 2 = 194)"
+   }
+  }
+ },
+ "BT12/029": {
+  "rows": {
+   "1": {
+    "from": "D-PR/102#0",
+    "entries": {
+     "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+     "steps[0].effects[0]": "BT08/008#2:steps[0].effects[0]"
+    },
+    "clear": [
+     "steps[0].costs[0]"
+    ],
+    "set": {
+     "triggers[0].filters": 1,
+     "triggers[0].filter": 2,
+     "triggers[0].filter_value": 251,
+     "triggers[1].filters": 1,
+     "triggers[1].filter": 2,
+     "triggers[1].filter_value": 251,
+     "steps[0].conditions[0].filter_value": 12,
+     "steps[0].effects[0].target_number": 1
+    },
+    "text": "{CONT}{{RC}}:If you have a <<Narukami>> vanguard, all your other units with \"Dungaree\" in its card name get \"{AUTO}:When this unit is placed on {VC} or {RC}, bind one card face up from the top of your deck.\".",
+    "text_jp": "{CONT}【{RC}】：あなたの《なるかみ》のヴァンガードがいるなら、他のあなたのカード名に「ダンガリー」を含むユニットすべてに『{AUTO}：このユニットが{VC}か{RC}に登場した時、あなたの山札の上から１枚を表でバインドする。』を与える。",
+    "_note": "on this unit instead of a CONT grant: D-PR/102#0 (RC: 'when your other units are placed on {VC} or {RC}' = event 119 your unit placed on VC OR event 120 your other unit placed on RC) with trigger filter name part 251 Dungaree on both (filters on 119/120 test the placed unit, real PR/0083#0 / PR/0056#0); no cost; condition <<Narukami>> vanguard (BT04/010#0's condition, clan 12); bind the top card of your deck = the real Dungaree row BT08/008#2 (target 0x190001, action 49) with 1 card",
+    "_close": "the bind is this unit's AUTO, not one granted to the Dungaree: if this unit leaves the field before it resolves, nothing is bound (printed: the Dungaree's own ability would still resolve)"
+   }
+  }
+ },
+ "BT12/059": {
+  "rows": {
+   "1": {
+    "from": "BT02/005#0",
+    "entries": {
+     "steps[0].costs[0]": "BT02/048#0:steps[0].costs[0]",
+     "steps[0].selects[0]": "EB01/034#2:steps[0].selects[0]",
+     "steps[0].effects[0]": "EB01/034#2:steps[0].effects[0]",
+     "steps[0].effects[1]": "EB01/034#2:steps[0].effects[1]"
+    },
+    "set": {
+     "flags": "0x10000",
+     "circle_count": 1,
+     "circle": 2,
+     "triggers[0].event": 328,
+     "triggers[0].filters": 1,
+     "triggers[0].filter": 2,
+     "triggers[0].filter_value": 194,
+     "steps[0].selects[0].filters": 1,
+     "steps[0].selects[0].filter": 2,
+     "steps[0].selects[0].filter_value": 253,
+     "steps[0].effects[0].amount": 3000
+    },
+    "text": "{AUTO}{{RC}}:[Put this unit into your soul] When your opponent's rear-guard is put into the drop zone due to an effect from one of your cards with \"Eradicator\" in its card name, choose your vanguard with \"Vowing\" in its card name, and that unit gets {POWER}3000/{CRIT}1 until end of turn.",
+    "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]あなたのカード名に「抹消者」を含むカードの効果で、相手のリアガードがドロップゾーンに置かれた時、コストを払ってよい。払ったら、あなたのカード名に「ボーイング」を含むヴァンガードを１枚選び、そのターン中、{POWER}3000/{CRIT}１。",
+    "_note": "BT02/005#0 on RC, you may pay [put this unit into your soul] (BT02/048#0); event 328 (opponent's rear-guard retired by your card's ability, any turn, as BT11/039) with trigger filter name part 194 \"Eradicator\": 328 is fired with fire_event_source(..., src = the card whose ability did it) at 0x140338dfa, the same src as events 435/437 beside it, and its handler 0x1402d7a30 runs trigger_filter_apply on that src list exactly like 435's 0x1402d79a0, whose real user DZ-BT07/030#1 filters the SOURCE ('by the ability of your vanguard with \"Triumph Dragon\"') the same way; then choose your vanguard with \"Vowing\" (name part 253) +3000/+1 crit until end of turn (EB01/034#2)",
+    "_close": "trigger filter on event 328's source card: code-verified 2026-11-03, untested in game"
+   }
+  }
+ },
+ "BT12/018": {
+  "rows": {
+   "3": {
+    "from": "BT03/003#0",
+    "clear": [
+     "steps[0].conditions[0]",
+     "steps[0].costs[1]"
+    ],
+    "set": {
+     "kind": 0,
+     "circle": 1,
+     "triggers[0].event": 3,
+     "steps[0].costs[0].zone": "0x30001",
+     "steps[0].costs[0].filters": 1,
+     "steps[0].costs[0].filter": 16,
+     "steps[0].costs[0].filter_value": 18,
+     "steps[0].costs[0].cost": "0x20004",
+     "steps[0].selects[0].zone": "0x80001",
+     "steps[0].selects[0].filters": 1,
+     "steps[0].selects[0].filter": 16,
+     "steps[0].selects[0].filter_value": 18,
+     "steps[0].selects[0].number": "0x20002",
+     "flags": "0x10000",
+     "steps[0].selects[0].chooser": 256
+    },
+    "text": "",
+    "text_jp": "",
+    "_note": "hidden kind-0 row #3 granted by #0 (action 88 amount 3, until end of turn): BT03/003#0 on VC, event 3 (this unit attacks), cost 'put two of your <<Pale Moon>> rear-guards into your soul' (zone 0x30001, clan 18, cost 0x20004); choose up to two <<Pale Moon>> from your soul (0x80001, number 0x20002, chooser 256 = up to, as real BT07/066#1 / BT09/021#1) and call them; flags 0x10000 = 'you may pay the cost' (as BT08/005#2, a vintage granted row with a cost, and our BT11/005#3)",
+    "_hidden": true
+   }
+  }
+ },
+ "BT12/019": {
+  "rows": {
+   "0": {
+    "from": "BT05/005#2",
+    "entries": {
+     "steps[0].selects[0]": "BT03/003#0:steps[0].selects[0]",
+     "steps[0].effects[0]": "BT03/003#0:steps[0].effects[0]"
+    },
+    "set": {
+     "keyword": 26,
+     "active_kind": 1,
+     "active_value": 4,
+     "triggers[0].event": 123,
+     "steps[0].selects[0].zone": "0x80001",
+     "steps[0].selects[0].filters": 1,
+     "steps[0].selects[0].filter": 16,
+     "steps[0].selects[0].filter_value": 18,
+     "steps[0].selects[0].number": "0x20002",
+     "steps[0].selects[0].chooser": 256
+    },
+    "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:2} & Choose a \"Nightmare Doll, Chelsea\" from your hand, and discard it] At the end of the battle that this unit attacked a vanguard, you may pay the cost. If you do, choose up to two <<Pale Moon>> from your soul, and call them to separate {RC}.",
+    "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:2}，あなたの手札から「ナイトメアドール ちぇるしー」を１枚選び、捨てる]このユニットがヴァンガードにアタックしたバトルの終了時、コストを払ってよい。払ったら、あなたのソウルから《ペイルムーン》を２枚まで選び、別々の{RC}にコールする。",
+    "_note": "as our rechecked BT11/018#0: BT05/005#2 ([CB2 & discard a card with the same name as this card from hand: zone 0x40055], you may) with LB4 on event 123 = 'at the end of the battle this unit attacked a vanguard' (BT09/024#0); choose up to two <<Pale Moon>> from your soul (0x80001 clan 18, number 0x20002, chooser 256 as BT07/066#1 / BT09/021#1) and call them"
+   }
+  }
+ },
+ "BT12/020": {
+  "rows": {
+   "1": {
+    "from": "BT03/016#1",
+    "text": "{AUTO}:[Choose a <<Pale Moon>> from your hand, and discard it] When this unit is placed on {GC}, you may pay the cost. If you do, choose one of your <<Pale Moon>> that is being attacked, and that unit cannot be hit until end of that battle.",
+    "text_jp": "{AUTO}：[あなたの手札から《ペイルムーン》を１枚選び、捨てる]このユニットが{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされている《ペイルムーン》を１枚選び、そのバトル中、そのユニットは、ヒットされない。",
+    "_note": "same text as BT03/016#1 (Hades Hypnotist, the game's Pale Moon perfect guard)"
+   }
+  }
+ },
+ "BT12/041": {
+  "rows": {
+   "0": {
+    "from": "BT03/003#0",
+    "entries": {
+     "steps[0].effects[1]": "BT07/016#0:steps[0].effects[1]"
+    },
+    "clear": [
+     "steps[0].costs[1]"
+    ],
+    "set": {
+     "flags": "0x10000",
+     "circle_count": 2,
+     "circle": "0x20001",
+     "triggers[0].event": 14,
+     "steps[0].conditions[0].filter_value": 18,
+     "steps[0].selects[0].zone": "0x80001",
+     "steps[0].selects[0].filters": 1,
+     "steps[0].selects[0].filter": 2,
+     "steps[0].selects[0].filter_value": 252,
+     "steps[0].selects[0].chooser": 256
+    },
+    "text": "{AUTO}{{VC}/{RC}}:[{CB:1}] When this unit's attack hits a vanguard, if you have a <<Pale Moon>> vanguard, you may pay the cost. If you do, choose up to one card from your soul with \"Silver Thorn\" in its card name, call it to {RC}, and at the end of that turn, put that unit into your soul.",
+    "text_jp": "{AUTO}【{VC}/{RC}】：[{CB:1}]このユニットのアタックがヴァンガードにヒットした時、あなたの《ペイルムーン》のヴァンガードがいるなら、コストを払ってよい。払ったら、あなたのソウルからカード名に「銀の茨」を含むカードを１枚まで選び、{RC}にコールし、そのターンの終了時、そのユニットをソウルに置く。",
+    "_note": "BT03/003#0 ([CB1], <<Pale Moon>> vanguard condition, call from soul) on VC/RC, event 14 (this unit's attack hits a vanguard), you may pay; choose up to one card with \"Silver Thorn\" (name part 252) from your soul (number 0x10002 + chooser 256 = up to one) and call it; BT07/016#0's effect 65 on this card (0x230000) schedules hidden row #1 at the end of that turn"
+   },
+   "1": {
+    "from": "DZ-BT04/005#2",
+    "text": "",
+    "text_jp": "",
+    "_note": "hidden kind-0 row #1 scheduled by #0's effect 65: the real DZ-BT04/005#2 (= DZ-BT02/119#2) as is: event 35 (end of that turn), the unit this ability called (0x6b0000) into the soul (action 22)",
+    "_hidden": true
+   }
+  }
+ },
+ "BT12/089": {
+  "rows": {
+   "0": {
+    "from": "PR/0056#0",
+    "set": {
+     "triggers[0].filter_value": 18
+    },
+    "text": "{AUTO}{{VC}/{RC}}:When your other grade 3 <<Pale Moon>> is placed on {RC}, this unit gets {POWER}3000 until end of turn.",
+    "text_jp": "{AUTO}【{VC}/{RC}】：他のあなたのグレード３の《ペイルムーン》が{RC}に登場した時、そのターン中、このユニットの{POWER}3000。",
+    "_note": "same shape as PR/0056#0 Dreadcharge Dragon (same text for <<Narukami>>; also PR/0063#0, PR/0108#0): VC/RC, event 120 (another of your units placed on RC) + trigger filters clan (0x10010) and grade = 3 (filter 22); <<Narukami>> 12 -> <<Pale Moon>> 18"
+   }
+  }
+ },
+ "BT12/091": {
+  "rows": {
+   "0": {
+    "from": "BT08/040#2",
+    "entries": {
+     "steps[0].conditions[0]": "BT05/025#0:steps[0].conditions[0]"
+    },
+    "set": {
+     "steps[0].conditions[0].filters": 2,
+     "steps[0].conditions[0].filter": 16,
+     "steps[0].conditions[0].filter_value": 18,
+     "steps[0].conditions[0].filter2": 8,
+     "steps[0].conditions[0].filter2_value": 26,
+     "steps[0].conditions[0].count": 1,
+     "steps[0].effects[0].amount": 3000
+    },
+    "text": "{AUTO}{{VC}/{RC}}:When this unit attacks, if you have a <<Pale Moon>> vanguard or rear-guard with {LB:4}, this unit gets {POWER}3000 until end of that battle.",
+    "text_jp": "{AUTO}【{VC}/{RC}】：このユニットがアタックした時、あなたの{LB:4}を持つ《ペイルムーン》の、ヴァンガードかリアガードがいるなら、そのバトル中、このユニットの{POWER}3000。",
+    "_note": "as our rechecked BT11/063#0 / BT10/045#0 (same text for other clans): BT08/040#2 (VC/RC attacks -> this unit +N until end of that battle) with BT05/025#0's condition (kind 7 on your VC+RC 0x290001, one or more) = clan 16 = 18 AND keyword filter 8 = 26 (the proven 'with {LB:4}' check), +3000"
+   }
+  }
+ },
+ "BT12/093": {
+  "rows": {
+   "0": {
+    "from": "BT03/003#0",
+    "entries": {
+     "steps[0].effects[1]": "BT07/016#0:steps[0].effects[1]"
+    },
+    "clear": [
+     "steps[0].conditions[0]",
+     "steps[0].costs[1]"
+    ],
+    "set": {
+     "flags": "0x10000",
+     "circle_count": 1,
+     "circle": 2,
+     "triggers[0].event": 30,
+     "triggers[0].filters": 1,
+     "triggers[0].filter": 16,
+     "triggers[0].filter_value": 18,
+     "steps[0].selects[0].zone": "0x80001",
+     "steps[0].selects[0].filters": 1,
+     "steps[0].selects[0].filter": 2,
+     "steps[0].selects[0].filter_value": 252,
+     "steps[0].selects[0].chooser": 256
+    },
+    "text": "{AUTO}{{RC}}:[{CB:1}] When an attack hits a vanguard during the battle that this unit boosted ({i:38}) a <<Pale Moon>>, you may pay the cost. If you do, choose up to one card from your soul with \"Silver Thorn\" in its card name, call it to {RC}, and at the end of that turn, put that unit into your soul.",
+    "text_jp": "{AUTO}【{RC}】：[{CB:1}]このユニットが《ペイルムーン》を{i:38}（ブースト）したバトル中、アタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、あなたのソウルからカード名に「銀の茨」を含むカードを１枚まで選び、{RC}にコールし、そのターンの終了時、そのユニットをソウルに置く。",
+    "_note": "BT03/003#0 ([CB1], call from soul) on RC, event 30 (an attack hits a vanguard during the battle this unit boosted) with trigger clan filter 18 on the boosted unit (as BT10/050#1), you may pay; BT03/003#0's <<Pale Moon>> vanguard condition removed (not printed); choose up to one card with \"Silver Thorn\" (name part 252) from your soul (chooser 256) and call it; BT07/016#0's effect 65 on this card schedules hidden row #1"
+   },
+   "1": {
+    "from": "DZ-BT04/005#2",
+    "text": "",
+    "text_jp": "",
+    "_note": "hidden kind-0 row #1 scheduled by #0's effect 65: the real DZ-BT04/005#2 (= DZ-BT02/119#2) as is: event 35 (end of that turn), the unit this ability called (0x6b0000) into the soul (action 22)",
+    "_hidden": true
+   }
+  }
+ },
+ "BT12/097": {
+  "rows": {
+   "1": {
+    "from": "BT05/031#0",
+    "clear": [
+     "steps[0].conditions[0]"
+    ],
+    "set": {
+     "circle_count": 1,
+     "circle": 10,
+     "triggers[0].event": 30,
+     "triggers[0].filters": 1,
+     "triggers[0].filter": 2,
+     "triggers[0].filter_value": 252,
+     "steps[0].effects[0].target_number": 2,
+     "steps[1].selects[0].filter": 2,
+     "steps[1].selects[0].filter_value": 252,
+     "steps[1].effects[0].action": 22
+    },
+    "text": "{AUTO}{{RC}}:When an attack hits a vanguard during the battle that this unit boosted ({i:38}) a vanguard with \"Silver Thorn\" in its card name, look at up to two cards from the top of your deck, search for up to one card with \"Silver Thorn\" in its card name from among them, put it into your soul, and put the rest on the bottom of your deck in any order.",
+    "text_jp": "{AUTO}【{RC}】：このユニットがカード名に「銀の茨」を含むヴァンガードを{i:38}（ブースト）したバトル中、アタックがヴァンガードにヒットした時、あなたの山札の上から２枚まで見て、カード名に「銀の茨」を含むカードを１枚まで探し、ソウルに置き、残りのカードを山札の下に好きな順番で置く。",
+    "_note": "as BT12/092 (BT05/031#0 look at 2, up to one \"Silver Thorn\" into the soul (action 22), the rest to the bottom) on event 30 (an attack hits a vanguard during the battle this unit boosted) with trigger filter name part 252 on the boosted unit; header circle 10 = back-centre RC (real D-BT06/009#0): a unit boosts the unit in front of it, so the boosted unit is the vanguard exactly when this unit is on the back-centre RC"
+   }
+  }
+ },
+ "BT12/001": {
+  "rows": {
+   "0": {
+    "from": "PR/0092#5",
+    "steps": {
+     "1": "EB01/034#2:0"
+    },
+    "entries": {
+     "steps[0].costs[0]": "BT09/007#0:steps[0].costs[1]"
+    },
+    "clear": [
+     "steps[0].effects[1]",
+     "steps[1].effects[1]"
+    ],
+    "set": {
+     "keyword": 26,
+     "active_kind": 1,
+     "active_value": 4,
+     "flags": "0x10000",
+     "steps[0].costs[0].filter": 2,
+     "steps[0].costs[0].filter_value": 218,
+     "steps[0].costs[0].cost": "0x30007",
+     "steps[0].selects[0].zone": "0x40055",
+     "steps[0].selects[0].filters": 0,
+     "steps[0].selects[0].filter": 0,
+     "steps[0].selects[0].filter_value": 0,
+     "steps[0].selects[0].number": "0x1000c",
+     "steps[0].effects[0].action": 132,
+     "steps[1].effects[0].amount": 10000,
+     "steps[0].selects[0].chooser": 256
+    },
+    "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[Choose three of your rear-guards with \"Revenger\" in its card name, and retire them] At the end of the battle that this unit attacked, you may pay the cost. If you do, choose up to one \"Revenger, Raging Form Dragon\" from your hand, ride it as {STAND}, and choose your vanguard, and that unit gets {POWER}10000 until end of turn.",
+    "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[あなたのカード名に「撃退者」を含むリアガードを３枚選び、退却させる]このユニットがアタックしたバトルの終了時、コストを払ってよい。払ったら、あなたの手札から「撃退者 レイジングフォーム・ドラゴン」を１枚まで選び、{STAND}でライドし、あなたのヴァンガードを１枚選び、そのターン中、{POWER}10000。",
+    "_note": "PR/0092#5 (event 11, end of the battle this unit attacked, VC) + LB4 header; cost [retire three Revenger RGs] = BT09/007#0 retire cost (zone 0x30001, type 7) with count 3 and filter 2 = 218 (name-part filtered retire cost: real BT08/004#1 'Musketeer'; Phantom Blaster Dragon BT04/001#1 = the same cost with clan 5); select = hand + same name as this card (0x40055), number mode 0xC + chooser 256 (up to one) -> ride as {STAND} (action 132), exactly the real DZ-LBT01/008#0 / D-BT06/010#0 ride-from-hand select; step 1 = choose your vanguard, +10000 until end of turn (EB01/034#2 step 0)"
+   }
+  }
+ },
+ "BT12/009": {
+  "rows": {
+   "0": {
+    "from": "BT09/009#0",
+    "entries": {
+     "steps[0].costs[1]": "BT09/007#0:steps[0].costs[1]",
+     "steps[0].selects[0]": "BT01/033#1:steps[0].selects[0]",
+     "steps[0].effects[0]": "BT01/033#1:steps[0].effects[0]"
+    },
+    "set": {
+     "flags": "0x10000",
+     "steps[0].costs[0].cost": "0x20001",
+     "steps[0].costs[1].filter_value": 5,
+     "steps[0].selects[0].zone": "0x3000e",
+     "steps[0].selects[0].filters": 1,
+     "steps[0].selects[0].filter": 130,
+     "steps[0].selects[0].filter_value": 1
+    },
+    "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:2} & Choose two of your <<Shadow Paladin>> rear-guards, and retire them] At the beginning of the guard step of the battle that this unit was attacked, you may pay the cost. If you do, choose an opponent's rear-guard not attacking or boosting ({i:38}), and retire it.",
+    "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:2}，あなたの《シャドウパラディン》のリアガードを２枚選び、退却させる]このユニットがアタックされたバトルのガードステップ開始時、コストを払ってよい。払ったら、アタックか{i:38}（ブースト）しているユニット以外の相手のリアガードを１枚選び、退却させる。",
+    "_note": "BT09/009#0 (event 345 beginning of the guard step of the battle this unit was attacked, VC, LB4) with flag 'you may pay', [CB2 & choose two <<Shadow Paladin>> RGs, retire them] (BT09/007#0 retire cost, clan 5), choose one of your opponent's rear-guards (0x3000e) and retire it (BT01/033#1); the select has engine v10.6.44 filter 130 = 1 \"not the attacking unit and not its booster\""
+   }
+  }
+ },
+ "BT12/011": {
+  "rows": {
+   "1": {
+    "from": "BT04/011#1",
+    "text": "{AUTO}:[Choose a <<Shadow Paladin>> from your hand, and discard it] When this unit is placed on {GC}, you may pay the cost. If you do, choose one of your <<Shadow Paladin>> that is being attacked, and that unit cannot be hit until end of that battle.",
+    "text_jp": "{AUTO}：[あなたの手札から《シャドウパラディン》を１枚選び、捨てる]このユニットが{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされている《シャドウパラディン》を１枚選び、そのバトル中、そのユニットは、ヒットされない。",
+    "_note": "same text as BT04/011#1 (Dark Shield, Mac Lir: the <<Shadow Paladin>> perfect guard; was BT09/016#1 with clan 5, same bytes)"
+   }
+  }
+ },
+ "BT12/021": {
+  "rows": {
+   "0": {
+    "from": "DZ-BT02/052#0",
+    "entries": {
+     "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]",
+     "steps[0].selects[0]": "BT01/028#0:steps[1].selects[0]",
+     "steps[0].effects[0]": "BT01/028#0:steps[1].effects[0]"
+    },
+    "set": {
+     "circle": 2,
+     "triggers[0].filter": 2,
+     "triggers[0].filter_value": 264,
+     "steps[0].conditions[0].filter_value": 218,
+     "triggers[0].join": 2,
+     "triggers[1].join": 2,
+     "triggers[1].event": 591,
+     "triggers[1].filters": 1,
+     "triggers[1].filter": 2,
+     "triggers[1].filter_value": 264
+    },
+    "text": "{AUTO}{{RC}}:When your \"Blaster Dark Revenger\" is placed on {VC} or {RC} in the same column as this unit, if you have a vanguard with \"Revenger\" in its card name, choose a card from your damage zone, and turn it face up.",
+    "text_jp": "{AUTO}【{RC}】：あなたの「ブラスター・ダーク・撃退者」がこのユニットと同じ縦列の、{VC}か{RC}に登場した時、あなたのカード名に「撃退者」を含むヴァンガードがいるなら、あなたのダメージゾーンから１枚選び、表にする。",
+    "_note": "DZ-BT02/052#0 (event 295: your unit placed on another RC in this unit's column; trigger filter on the placed card) with trigger filter 2 = 264 (name part \"Blaster Dark Revenger\": TD10/006 + BT12/S12), circle RC; condition = vanguard with \"Revenger\" (kind 5 0x20001 filter 2 = 218); choose a face-down damage card (0x70003) and turn it face up (action 128, BT01/028#0 step 1); second trigger OR-joined (join 2, as PR/0049): engine v10.6.44 event 591 = \"your other unit is placed on VC in this unit's column\" (event 119 + the game's column test: only from the back-centre RC) with the same filter 2 = 264"
+   }
+  }
+ },
+ "BT12/022": {
+  "rows": {
+   "0": {
+    "from": "BT04/002#0",
+    "set": {
+     "steps[0].costs[0].cost": "0x10001",
+     "steps[0].selects[0].filter": 2,
+     "steps[0].selects[0].filter_value": 218,
+     "steps[0].selects[0].grade": 0,
+     "steps[0].selects[0].place": 0,
+     "steps[0].effects[0].action": 29
+    },
+    "text": "{AUTO}:[{CB:1}] When this unit is placed on {VC} or {RC}, if you have a <<Shadow Paladin>> vanguard, you may pay the cost. If you do, search your deck for up to one grade 0 or less card with \"Revenger\" in its card name, call it to {RC} as {REST}, and shuffle your deck.",
+    "text_jp": "{AUTO}：[{CB:1}]このユニットが{VC}か{RC}に登場した時、あなたの《シャドウパラディン》のヴァンガードがいるなら、コストを払ってよい。払ったら、あなたの山札からカード名に「撃退者」を含むグレード０以下のカードを１枚まで探し、{RC}に{REST}でコールし、その山札をシャッフルする。",
+    "_note": "BT04/002#0 ([CB2] placed on VC or RC, <<Shadow Paladin>> vanguard, deck search, shuffle) with [CB1], a grade 0 or less card with filter 2 = 218 (Revenger), called to {RC} as {REST} (action 29, select mode 2, no place = any RC, as the real BT05/041#0 deck search 'call it to {RC} as {REST}')"
+   }
+  }
+ },
+ "BT12/023": {
+  "rows": {
+   "1": {
+    "from": "BT02/030#0",
+    "entries": {
+     "steps[1].selects[0]": "BT08/074#0:steps[0].selects[0]",
+     "steps[1].effects[0]": "BT08/074#0:steps[0].effects[0]"
+    },
+    "set": {
+     "steps[1].conditions[0].zone": "0x20009",
+     "steps[1].conditions[0].filter_value": 5,
+     "steps[1].conditions[0].grade": 3,
+     "steps[1].conditions[0].grade_compare": 1,
+     "steps[1].selects[0].filter": 2,
+     "steps[1].selects[0].filter_value": 264
+    },
+    "text": "{ACT}{{RC}}:[{CB:1} & Put this unit into your soul] If you have a grade 3 or greater <<Shadow Paladin>> vanguard, search your deck for up to one card named \"Blaster Dark Revenger\", call it to {RC}, and shuffle your deck.",
+    "text_jp": "{ACT}【{RC}】：[{CB:1}，このユニットをソウルに置く]あなたのグレード３以上の《シャドウパラディン》のヴァンガードがいるなら、あなたの山札から「ブラスター・ダーク・撃退者」を１枚まで探し、{RC}にコールし、その山札をシャッフルする。",
+    "_note": "BT02/030#0 (Pongal: ACT RC [CB1 & put this unit into soul], step 1 'if you have a <<clan>> vanguard' + deck search) with the vanguard condition grade 3 or greater (zone 0x20009 grade 3 compare 1) and clan 5; search = BT08/074#0 'search for up to one card named X, call it to {RC}' (mode 2 + chooser 256, action 4) with filter 2 = 264 (name part \"Blaster Dark Revenger\": matches both printings TD10/006 and BT12/S12); shuffle kept"
+   }
+  }
+ },
+ "BT12/044": {
+  "rows": {
+   "0": {
+    "from": "PR/0006#0",
+    "entries": {
+     "steps[0].conditions[0]": "BT05/025#0:steps[0].conditions[0]"
+    },
+    "clear": [
+     "steps[0].costs[0]"
+    ],
+    "set": {
+     "flags": 0,
+     "steps[0].conditions[0].filters": 2,
+     "steps[0].conditions[0].filter": 16,
+     "steps[0].conditions[0].filter_value": 5,
+     "steps[0].conditions[0].filter2": 8,
+     "steps[0].conditions[0].filter2_value": 26,
+     "steps[0].conditions[0].count": 1,
+     "steps[0].effects[0].amount": 3000
+    },
+    "text": "{AUTO}{{VC}/{RC}}:When this unit attacks, if you have a <<Shadow Paladin>> vanguard or rear-guard with {LB:4}, this unit gets {POWER}3000 until end of that battle.",
+    "text_jp": "{AUTO}【{VC}/{RC}】：このユニットがアタックした時、あなたの{LB:4}を持つ《シャドウパラディン》の、ヴァンガードかリアガードがいるなら、そのバトル中、このユニットの{POWER}3000。",
+    "_note": "our proven 'a <<Clan>> vanguard or rear-guard with {LB:4}' encoding (BT10/045 Claudin, BT11/063 ...): PR/0006#0 (VC/RC attacks, +N until end of that battle) without cost; condition = kind 7 count 1+ on VC+RC (0x290001, BT05/025#0) with filter 16 = 5 and filter 8 = 26 (keyword 26 = Limit Break)"
+   }
+  }
+ },
+ "BT12/047": {
+  "rows": {
+   "0": {
+    "from": "TD06/012#0",
+    "set": {
+     "triggers[0].filters": 2,
+     "triggers[0].filter": 16,
+     "triggers[0].filter_value": 5,
+     "triggers[0].filter2": 8,
+     "triggers[0].filter2_value": 26,
+     "steps[0].costs[0].cost": "0x10001",
+     "steps[0].effects[0].amount": 3000
+    },
+    "text": "{AUTO}{{RC}}:[{CB:1}] When this unit boosts ({i:38}) a <<Shadow Paladin>> with {LB:4}, you may pay the cost. If you do, the boosted ({i:38}) unit gets {POWER}3000 until end of that battle.",
+    "text_jp": "{AUTO}【{RC}】：[{CB:1}]このユニットが{LB:4}を持つ《シャドウパラディン》を{i:38}（ブースト）した時、コストを払ってよい。払ったら、そのバトル中、{i:38}（ブースト）されたユニットの{POWER}3000。",
+    "_note": "TD06/012#0 (boosts -> boosted 0x2b0000 +N until end of that battle) with [CB1], +3000 and trigger filters 16 = 5 + 8 = 26 ('a <<Shadow Paladin>> with {LB:4}', keyword 26 = Limit Break): the proven pattern of BT10/047 Rushhgal / BT10/056"
+   }
+  }
+ },
+ "BT12/048": {
+  "rows": {
+   "1": {
+    "from": "BT08/091#0",
+    "entries": {
+     "steps[0].costs[0]": "BT02/048#0:steps[0].costs[0]",
+     "steps[0].effects[0]": "BT09/012#1:steps[0].effects[0]"
+    },
+    "set": {
+     "triggers[0].filters": 2,
+     "triggers[0].filter": 16,
+     "triggers[0].filter_value": 5,
+     "triggers[0].filter2": 8,
+     "triggers[0].filter2_value": 26,
+     "steps[0].effects[0].amount": 1
+    },
+    "text": "{AUTO}{{RC}}:[Put this unit into your soul] When an attack hits a vanguard during the battle this unit boosted ({i:38}) a <<Shadow Paladin>> with {LB:4}, you may pay the cost. If you do, draw a card.",
+    "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]このユニットが{LB:4}を持つ《シャドウパラディン》を{i:38}（ブースト）したバトル中、アタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、１枚引く。",
+    "_note": "BT08/091#0 (event 30 attack hits a vanguard in the battle this unit boosted, you may) with cost [put this unit into soul] (BT02/048#0) and draw 1 (BT09/012#1); trigger filters 16 = 5 + 8 = 26 ('a <<Shadow Paladin>> with {LB:4}'): the proven pattern of BT10/050 Primgal / BT10/058 Enide"
+   }
+  }
+ },
+ "BT12/027": {
+  "fields": {
+   "names": {
+    "zh-hans": "升旋凤凰",
+    "zh-hant": "升旋鳳凰"
+   }
+  }
+ }
+}

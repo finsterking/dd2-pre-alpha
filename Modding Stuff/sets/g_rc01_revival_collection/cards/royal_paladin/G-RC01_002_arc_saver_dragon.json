@@ -1,0 +1,73 @@
+{
+  "code": "G-RC01/002",
+  "id": 24002,
+  "base": "BT01/001",
+  "ability_table": "BT09",
+  "name": "Arc Saver Dragon",
+  "name_jp": "アークセイバー・ドラゴン",
+  "reading_jp": "アークセイバー・ドラゴン",
+  "flavor": "",
+  "illustrator": "伊藤彰",
+  "art": "../../art/printed/G-RC01_002_en.png",
+  "art_jp": "../../art/printed/G-RC01_002_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 4,
+    "power": 13000,
+    "shield": 0,
+    "race": 22,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only: Super row 15332#0 flagged",
+      "_close": "INEXACT: text only (action 905 amount 1 / -7: no mapping)",
+      "_source": "PR/0480 #0 (pr06_vintage_promos)",
+      "text": "{AUTO}{{VC}}:[{CB:3} & {SB:3}] At the beginning of your main phase, you may pay the cost. If you do, choose up to one card each from your deck, soul, drop zone, and damage zone, up to a total of three cards, call them to separate {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:3}，{SB:3}]あなたのメインフェイズ開始時、コストを払ってよい。払ったら、あなたの、山札かソウルかドロップゾーンかダメージゾーンからそれぞれ１枚まで、合計３枚まで選び、別々の{RC}にコールし、山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "DZ-BT06/044#0",
+      "set": {
+        "steps": 1
+      },
+      "clear": [
+        "steps[1].conditions[0]",
+        "steps[1].effects[0]",
+        "steps[1].effects[1]"
+      ],
+      "_note": "DZ-BT06/044#0 step 0 only: action 389 on this card (status 215); its step 1 (token Momokke) cleared",
+      "_close": "INEXACT: action 389 (status 215) stops the normal call only; a call by another card's effect (superior call) is not stopped (vgsim's exe reading, Game.can_call)",
+      "text": "{CONT}:This card cannot be called to {RC}. (It cannot be superior called as well)",
+      "text_jp": "{CONT}：このカードは{RC}にコールできない。（スペリオルコールもできない）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cosmo Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GRC01_002EN",
+    "base_score": 999
+  },
+  "_source": "pr06_vintage_promos PR/0480"
+}

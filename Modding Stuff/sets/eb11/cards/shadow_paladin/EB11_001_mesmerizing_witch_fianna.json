@@ -1,0 +1,174 @@
+{
+  "code": "EB11/001",
+  "id": 9501,
+  "base": "BT05/004",
+  "ability_table": "BT09",
+  "name": "Mesmerizing Witch, Fianna",
+  "name_jp": "幻惑の魔女 フィアナ",
+  "reading_jp": "幻惑の魔女 フィアナ",
+  "flavor": "",
+  "illustrator": "りりんら",
+  "art": "../../art/printed/EB11_001_en.png",
+  "art_jp": "../../art/printed/EB11_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 7,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/007#0",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT04/002#1:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].conditions[2]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "BT09/047#0:steps[0].costs[1]",
+        "steps[0].selects[0]": "BT04/075#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT04/002#0:steps[0].effects[0]",
+        "steps[0].effects[2]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "keyword": 0,
+        "active_kind": 0,
+        "active_value": 0,
+        "flags": 0,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].kind": 1007,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].conditions[2].zone": "0x60001",
+        "steps[0].conditions[2].filters": 0,
+        "steps[0].conditions[2].filter": 0,
+        "steps[0].conditions[2].filter_value": 0,
+        "steps[0].conditions[2].count": 4,
+        "steps[0].conditions[2].count_compare": 1,
+        "steps[0].costs[0].zone": "0x60001",
+        "steps[0].costs[0].cost": "0x4000b",
+        "steps[0].selects[0].filter_value": 9511,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 442,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].action": 441
+      },
+      "_note": "Legion (TD14's legion_act: DZ-BT09/008#0's shape on BT09/007#0's ACT VC frame, no LB): opponent's vanguard grade 3+, 1007, four or more drop cards; four drop cards to the deck bottom; up to one Witch of Reality, Femme (id 9511) from the deck: 442, 441, shuffle",
+      "text": "{ACT}{{VC}}:{i:55} \"Witch of Reality, Femme\" (If your opponent's vanguard is grade 3 or greater, this unit may return four cards from your drop zone into your deck once, search your deck for the specified card, and Legion)",
+      "text_jp": "{ACT}【{VC}】：{i:55} 「現の魔女 ファム」",
+      "_hand": true
+    },
+    {
+      "from": "BT02/057#0",
+      "steps": {
+        "1": "D-BT02/045#0:1",
+        "2": "D-BT02/045#0:2"
+      },
+      "entries": {
+        "steps[0].selects[0]": "BT01/002#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT01/033#1:steps[0].effects[0]",
+        "steps[3].effects[0]": "D-BT02/045#0:steps[2].effects[1]",
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "clear": [
+        "steps[1].costs[0]",
+        "steps[1].costs[1]",
+        "steps[2].conditions[0]",
+        "steps[2].effects[1]"
+      ],
+      "set": {
+        "steps": 4,
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].selects[0].number": "0x20001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[1].effects[0].target": "0x19000e",
+        "steps[1].effects[0].target_number": 10,
+        "steps[2].selects[0].grade": 0,
+        "steps[2].selects[0].grade_compare": 2,
+        "steps[2].selects[0].number": "0x20002",
+        "steps[2].selects[0].chooser": 257,
+        "steps[3].effects[0].target": 14,
+        "steps[0].costs[0].cost": "0x20001",
+        "steps[0].conditions[0].kind": 1006,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "_note": "BT02/057#0's ACT VC frame: up to 2 of your opponent's rear-guards chosen and retired (the RC they held is where the call lands), then D-BT02/045#0's steps as FC02/010: your opponent looks at the top 10 (action 9 on 0x19000e), chooses up to 2 grade 0 cards (chooser 257), calls them, their deck is shuffled (action 12, target 14)",
+      "_close": "APPROX: the chosen rear-guard is retired first and the opponent picks the RC for the grade 0 (the text calls over that RC: the same board unless the opponent picks another circle)",
+      "text": "{ACT}{{VC}}:[{CB:2}] If this unit is Legion, choose up to two of your opponent's {RC} with a rear-guard, your opponent reveals ten cards from the top of his or her deck, chooses grade 0 cards equal to the number of {RC} chosen from among them, calls those cards to those separate {RC}, and shuffles his or her deck.",
+      "text_jp": "{ACT}【{VC}】：双闘しているなら、【コスト】[{CB:2}]することで、相手のリアガードがいる{RC}を２つまで選ぶ。相手は自分の山札の上から10枚公開し、その中からグレード０を、選ばれた{RC}と同じ枚数選び、選ばれた{RC}に別々にコールし、山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "BT02/057#0",
+      "entries": {
+        "steps[0].costs[0]": "BT04/001#1:steps[0].costs[1]",
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].effects[0]": "BT09/012#1:steps[0].effects[0]"
+      },
+      "set": {
+        "flags": 1,
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].costs[0].zone": "0x3002e",
+        "steps[0].costs[0].filters": 0,
+        "steps[0].costs[0].filter": 0,
+        "steps[0].costs[0].filter_value": 0,
+        "steps[0].costs[0].cost": "0x10007",
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x3000e",
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 2,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 2,
+        "steps[0].effects[0].amount": 2
+      },
+      "_note": "BT02/057#0's ACT VC frame: [retire one of your rear-guards with the same name as your vanguard (zone low 0x2E, exe 'the same name as your vanguard')], your opponent has two or more grade 0 rear-guards: draw two; once per turn",
+      "_close": "exe-checked 2026-11-09 (notes/vgsim/guess_audit_20261109.md): zone low 0x2E (same name as your vanguard) is a selector qualifier and every cost type takes its candidates from the cost selector (cost_req_candidates 0x1402dcd80); the exe selector check reads the row as written",
+      "text": "{ACT}{{VC}}:[Choose a rear-guard with the same card name as a unit on your {VC}, and retire it] If the number of grade 0 rear-guards your opponent has is two or more, draw two cards. This ability cannot be used for the rest of that turn.",
+      "text_jp": "{ACT}【{VC}】：【コスト】[あなたの{VC}にいるユニットと同名のあなたのリアガードを１枚選び、退却させる]グレード０の相手のリアガードが２枚以上なら、２枚引く。そのターン中、この能力は使えなくなる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "EB11_001EN",
+    "base_score": 203
+  }
+}

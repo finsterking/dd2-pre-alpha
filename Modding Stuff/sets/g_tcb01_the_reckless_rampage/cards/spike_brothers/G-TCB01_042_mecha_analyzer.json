@@ -1,0 +1,69 @@
+{
+  "code": "G-TCB01/042",
+  "id": 22252,
+  "base": "BT01/076",
+  "ability_table": "BT09",
+  "name": "Mecha Analyzer",
+  "name_jp": "メカ・アナライザー",
+  "reading_jp": "メカ・アナライザー",
+  "flavor": "",
+  "illustrator": "funbolt",
+  "art": "../../art/printed/G-TCB01_042_en.png",
+  "art_jp": "../../art/printed/G-TCB01_042_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 64,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26105#0",
+      "_note": "Super mod row G-TCB01/042#0 (their card 26105), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:26105#1",
+      "set": {
+        "triggers[0].grade": 0,
+        "triggers[0].event": 16974737,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[1].selects[0].zone": "0x4b0001",
+        "steps[1].selects[0].filters": 0,
+        "steps[1].selects[0].filter": 0,
+        "steps[1].selects[0].filter_value": 0
+      },
+      "_note": "Super row 26105#1 (sub 23 = 913 + 0x103): the bound card called back = zone 0x4B0001",
+      "_close": "exact",
+      "text": "{AUTO}{{RC}}{GB:1}:[Put this unit into your soul] When your other rear-guard is put into your deck, you may pay the cost. If you do, choose up to one of your other rear-guards, bind it face up, call that card from the bind zone to an open {RC}, and that unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[このユニットをソウルに置く]他のあなたのリアガードが山札に置かれた時、コストを払ってよい。払ったら、他のあなたのリアガードを１枚まで選び、表でバインドし、バインドゾーンからそのカードをユニットのいない{RC}にコールし、そのターン中、そのユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Workeroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "gtcb01_042",
+    "base_score": 203
+  }
+}

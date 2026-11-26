@@ -1,0 +1,83 @@
+{
+  "code": "BT12/016",
+  "id": 14216,
+  "base": "BT07/017",
+  "ability_table": "BT09",
+  "name": "Master of Fifth Element",
+  "name_jp": "五大元素の支配者",
+  "reading_jp": "五大元素の支配者",
+  "flavor": "",
+  "illustrator": "えびら",
+  "art": "../../art/printed/BT12_016_en.png",
+  "art_jp": "../../art/printed/BT12_016_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 4,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "DarkMagic"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT01/013#0",
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "steps": 1,
+        "steps[0].conditions[0].zone": "0x80001",
+        "steps[0].conditions[0].filter": 16,
+        "steps[0].conditions[0].filter_value": 17,
+        "steps[0].conditions[0].count": 10,
+        "steps[0].effects[0].target_filter": 16,
+        "steps[0].effects[0].target_filter_value": 17,
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "DZ-BT01/013#0 (CONT VC your turn, all your units of a filter +N if a count holds): DI in soul >= 10, all your DI +3000",
+      "text": "{CONT}{{VC}}{LB:4}(This ability is active if you have four or more damage):During your turn, if the number of <<Dark Irregulars>> in your soul is ten or more, all your <<Dark Irregulars>> get {POWER}3000.",
+      "text_jp": "{CONT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：あなたのターン中、あなたのソウルの《ダークイレギュラーズ》が10枚以上なら、あなたの《ダークイレギュラーズ》すべての{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "BT08/061#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "BT05/076#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].selects[0]"
+      ],
+      "set": {
+        "flags": "0x10000",
+        "circle": 1,
+        "steps[0].effects[0].amount": 3
+      },
+      "_note": "BT08/061#0 (attack hits a vanguard) on VC, [CB1], Soul Charge 3",
+      "text": "{AUTO}{{VC}}:[{CB:1}] When this unit's attack hits a vanguard, you may pay the cost. If you do, {SC:3}.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、{SC:3}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Vampire"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "BT12_016EN",
+    "base_score": 207
+  }
+}

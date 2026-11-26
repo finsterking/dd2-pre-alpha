@@ -1,0 +1,115 @@
+{
+  "code": "G-CHB01/030",
+  "id": 24130,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Steam Maiden, Ishuiil",
+  "name_jp": "スチームメイデン イシュイール",
+  "reading_jp": "スチームメイデン イシュイール",
+  "flavor": "",
+  "illustrator": "六",
+  "art": "../../art/printed/G-CHB01_030_en.png",
+  "art_jp": "../../art/printed/G-CHB01_030_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 14,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14919#0",
+      "_note": "Super row 14919#0: [SB1] placed on VC / RC: another grade 2+ rear-guard gets row #1 (Time Leap at hit) EOT, may be grade -2 EOT",
+      "_close": "exact (time_leap.py grant, as G-BT05/041)",
+      "set": {},
+      "text": "{AUTO}:[{SB:1}] When this unit is placed on {VC} or {RC}, you may pay the cost. If you do, choose up to one of your other grade 2 or greater rear-guards, and until end of turn, it gets \"Time Leap-{AUTO}{{RC}}:{CB:1} When this unit's attack hits a vanguard, you may pay the cost. If you do, time leap this unit.\". You may give the card chosen by this effect grade -2 until end of turn.",
+      "text_jp": "{AUTO}：[{SB:1}]このユニットが{VC}か{RC}に登場した時、コストを払ってよい。払ったら、他のあなたのグレード２以上のリアガードを１枚まで選び、そのターン中、『時翔-{AUTO}【{RC}】：[{CB:1}]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、このユニットをタイムリープさせる。』を与える。そのターン中、この効果で選んだユニットのグレード－２してよい。",
+      "_hand": true
+    },
+    {
+      "from": "super:14919#1",
+      "steps": {
+        "1": "D-PR/676#0:1"
+      },
+      "set": {
+        "steps": 2,
+        "steps[0].effects[0].action": 49,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].amount2": 0,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].action": 914,
+        "steps[1].effects[1].action": 12,
+        "steps[1].effects[1].target": 1,
+        "steps[1].effects[1].duration": 0,
+        "steps[1].effects[2].action": 88,
+        "steps[1].effects[2].target": "0x6b0000",
+        "steps[1].effects[2].amount": 2,
+        "steps[0].selects_count": 1,
+        "steps[0].selects[0].zone": "0x210000",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[1].effects[2].duration": 1
+      },
+      "_note": "Time Leap (tools/mod_pipeline/time_leap.py): Super row 14919#1 with their 904 -> bind (49), step 1 = D-PR/676 #0 step 1 (grade +1 from the deck, call, shuffle) + schedule row #2 (zone 0x210000 selected first) (granted to the called unit: #2 is its own end-of-turn row)",
+      "_close": "exact (time_leap.py grant, as G-BT05/041)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:31435#2",
+      "steps": {
+        "1": "D-PR/676#0:1"
+      },
+      "clear": [
+        "steps[1].effects[1]",
+        "steps[1].effects[2]"
+      ],
+      "set": {
+        "steps": 2,
+        "steps[0].effects[0].action": 41,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[1].selects[0].zone": "0x90002",
+        "steps[1].selects[0].filter": 905,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[1].selects[0].grade_compare": 0,
+        "steps[1].effects_count": 1,
+        "kind": 0,
+        "triggers[0].event": 70,
+        "triggers[0].scope": 2,
+        "circle_count": 1,
+        "circle": 2
+      },
+      "_note": "Time Leap end of turn, given to the called unit (time_leap.py grant): event 70 on RC, this unit to the deck bottom, then the time-leaped bound card (filter 905) called",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gearoid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCHB01_030EN",
+    "base_score": 139
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "code": "G-TD10/001",
+  "id": 22961,
+  "base": "BT05/004",
+  "ability_table": "BT09",
+  "name": "Dark Dragon, Carnivore Dragon",
+  "name_jp": "暗黒竜 カーニバル・ドラゴン",
+  "reading_jp": "暗黒竜 カーニバル・ドラゴン",
+  "flavor": "",
+  "illustrator": "増田幹生",
+  "art": "../../art/printed/G-TD10_001_en.png",
+  "art_jp": "../../art/printed/G-TD10_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "(This card cannot be in your main deck)",
+      "text_jp": "（Ｇユニットはメインデッキに入れることができない）",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_note": "the Stride rule's text; its row (kind 8, cost 0x3001b, DZ-BT06/005#0) is on paragraph #0, as on retail DZ-BT06/005",
+      "_close": "exact: Stride works from the #0 row (engine gunits.c, user-confirmed 2026-10-30 on G-TD01/001)",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down. (When this card strides, it gains the power and card name of one heart. At the end of the turn, return it face up)",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。（超越した時、ハーツ１枚のパワーとカード名を得る。このユニットはターンの終わりに表で戻る）",
+      "_hand": true
+    },
+    {
+      "from": "super:14870#2",
+      "set": {
+        "steps[1].conditions[0].kind": 7,
+        "steps[1].conditions[0].zone": "0x1b0000",
+        "steps[1].conditions[0].subject_value": 0,
+        "steps[1].conditions[0].count": 1,
+        "steps[1].conditions[0].count_compare": 2
+      },
+      "_note": "Super row 14870#2 (ACT VC 1/turn, retire one of yours: opponent chooses two RGs, retires them; fewer than two chosen (kind 7 on 0x1b0000 <= 1) -> up to three front-row units +4000 EOT)",
+      "_close": "exact (a chosen unit that cannot be retired would still count)",
+      "text": "{ACT}{{VC}}{1/TURN}:[Choose one of your rear-guards, and retire it] Your opponent chooses two of his or her rear-guards, and retires them. If he or she could not retire two cards, choose up to three units in your front row, and they get {POWER}4000 until end of turn.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[あなたのリアガードを１枚選び、退却させる]相手は自分のリアガードを２枚選び、退却させる。相手が２枚退却させられなかったなら、あなたの前列のユニットを３枚まで選び、そのターン中、{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD10_001EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "code": "G-CHB02/007",
+  "id": 24257,
+  "base": "BT08/001",
+  "ability_table": "BT09",
+  "name": "Bravest Rush, Grandgallop",
+  "name_jp": "駆け抜ける英機 グランギャロップ",
+  "reading_jp": "駆け抜ける英機 グランギャロップ",
+  "flavor": "",
+  "illustrator": "安達洋介",
+  "art": "../../art/printed/G-CHB02_007_en.png",
+  "art_jp": "../../art/printed/G-CHB02_007_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15378#0",
+      "_note": "Super mod row G-CHB02/007#0 (their card 15378), imported as is; remapped keyword = 31, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[1].conditions[0].kind = 7, steps[1].conditions[0].zone = 0x470002",
+      "set": {
+        "keyword": 31,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[1].conditions[0].kind": 7,
+        "steps[1].conditions[0].zone": "0x470002"
+      },
+      "text": "Burst-{AUTO}{{RC}}{GB:3}:When your vanguard attacks, if your vanguard's {i:11} is 30000 or greater, until end of turn, this unit gets {POWER}4000, and if your vanguard's {i:11} is 60000 or greater, this unit gets {CRIT}1.",
+      "text_jp": "超爆-{AUTO}【{RC}】{GB:3}：あなたのヴァンガードがアタックした時、あなたのヴァンガードのパワーが30000以上なら、そのターン中、このユニットの{POWER}4000し、あなたのヴァンガードのパワーが60000以上なら、このユニットの{CRIT}１。",
+      "_hand": true
+    },
+    {
+      "from": "super:15378#1",
+      "_note": "Super mod row G-CHB02/007#1 (their card 15378), imported as is",
+      "text": "{AUTO}{{VC}}:At the beginning of your ride phase, if the number of cards in your hand is two or less, until end of turn, you may {i:30} without paying the cost the next time you {i:30}.",
+      "text_jp": "{AUTO}【{VC}】：あなたのライドフェイズ開始時、あなたの手札が２枚以下なら、そのターン中、あなたは次の{i:30}のコストを払わずに{i:30}できる。",
+      "_hand": true
+    },
+    {
+      "from": "super:15378#2",
+      "_note": "Super mod row G-CHB02/007#2 (their card 15378), imported as is; remapped steps[1].conditions[0].filter = 8, steps[1].conditions[0].filter_value = 58",
+      "set": {
+        "steps[1].conditions[0].filter": 8,
+        "steps[1].conditions[0].filter_value": 58
+      },
+      "text": "{AUTO}{{VC}}:[{CB:1}] When your G unit {i:30} during your turn, choose one of your vanguards, and it gets {POWER}4000 until end of turn. If that unit has the burst ability, you may pay the cost. If you do, that unit gets {POWER}4000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]あなたのターン中、あなたのＧユニットが{i:30}した時、あなたのヴァンガードを１枚選び、そのターン中、{POWER}4000。そのユニットが超爆能力を持つなら、コストを払ってよい。払ったら、そのターン中、そのユニットの{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 58
+      },
+      "_close": "exact",
+      "_note": "Burst marker row: keyword 58 (filter 8 = 58 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GCHB02_007EN",
+    "base_score": 208
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "code": "EB06/001",
+  "id": 17461,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Eternal Idol, Pacifica",
+  "name_jp": "エターナルアイドル パシフィカ",
+  "reading_jp": "エターナルアイドル パシフィカ",
+  "flavor": "",
+  "illustrator": "藤真拓哉",
+  "art": "../../art/printed/EB06_001_en.png",
+  "art_jp": "../../art/printed/EB06_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB03/001#0",
+      "steps": {
+        "1": "EB03/001#0:0"
+      },
+      "entries": {
+        "steps[0].selects[0]": "EB02/005#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "EB02/005#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].effects[1]",
+        "steps[0].costs[1]",
+        "steps[1].costs[0]",
+        "steps[1].costs[1]"
+      ],
+      "set": {
+        "steps": 2,
+        "steps[0].costs[0].cost": "0x30001",
+        "steps[0].selects[0].filter_value": 21,
+        "steps[0].selects[0].number": "0x20001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[1].selects[0].filter_value": 21,
+        "steps[1].selects[0].number": "0x10002",
+        "steps[1].selects[0].place": 1
+      },
+      "_note": "EB03/001#0 (LB4 attacks a vanguard, may pay) with [CB3]: step 0 up to two of your other Bermuda rear-guards back to the hand (EB02/005#0's select / action 28), step 1 EB03/001#0's deck search, up to one, to RC, shuffle",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:3}] When this unit attacks a vanguard, you may pay the cost. If you do, choose up to two of your <<Bermuda Triangle>> rear-guards, return them to your hand, search your deck for up to one <<Bermuda Triangle>>, call it to {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:3}]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、あなたの《バミューダ△》のリアガードを２枚まで選び、手札に戻し、あなたの山札から《バミューダ△》を１枚まで探し、{RC}にコールし、その山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "BT04/001#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 19100,
+        "steps[0].effects[0].amount": 2000
+      },
+      "_note": "BT04/001#0 (CONT VC: card named X in your soul -> +N) with card 19100, +2000",
+      "text": "{CONT}{{VC}}:If you have a card named \"Top Idol, Pacifica\" in your soul, this unit gets {POWER}2000.",
+      "text_jp": "{CONT}【{VC}】：あなたのソウルに「トップアイドル パシフィカ」があるなら、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "_note": "Lord (BT09/002#2)",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "EB06_001EN",
+    "base_score": 183
+  }
+}

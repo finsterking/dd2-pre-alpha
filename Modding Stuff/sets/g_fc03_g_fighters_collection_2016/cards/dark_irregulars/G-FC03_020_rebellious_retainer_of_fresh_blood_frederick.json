@@ -1,0 +1,90 @@
+{
+  "code": "G-FC03/020",
+  "id": 22561,
+  "base": "BT07/005",
+  "ability_table": "BT09",
+  "name": "Rebellious Retainer of Fresh Blood, Frederick",
+  "name_jp": "鮮血の叛臣 フレデリック",
+  "reading_jp": "鮮血の叛臣 フレデリック",
+  "flavor": "",
+  "illustrator": "白井秀実",
+  "art": "../../art/printed/G-FC03_020_en.png",
+  "art_jp": "../../art/printed/G-FC03_020_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:31117#1",
+      "set": {
+        "steps[0].effects[0].action": 947,
+        "steps[0].effects[0].cond_kind": 0,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0,
+        "steps[0].conditions[0].subject_value": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].kind": 1083,
+        "steps[0].conditions[0].count": 10000,
+        "steps[0].conditions[0].count_compare": 4,
+        "steps[0].effects[0].cond_zone": 0,
+        "steps[0].effects[0].cond_grade": 0,
+        "steps[0].effects[0].cond_count": 0,
+        "steps[0].effects[0].replace_value": 0,
+        "steps[0].effects[0].amount2": 0,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].amount": 1000,
+        "steps[0].effects[0].duration": 1,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].grade": 0,
+        "steps[1].conditions[0].grade_compare": 0,
+        "steps[1].conditions[0].subject_value": 0,
+        "steps[1].conditions[0].filters": 0,
+        "steps[1].conditions[0].filter": 0,
+        "steps[1].conditions[0].filter_value": 0,
+        "steps[1].conditions[0].kind": 1083,
+        "steps[1].conditions[0].count": 10000,
+        "steps[1].conditions[0].count_compare": 1
+      },
+      "_note": "Super row 31117#1 (ACT VC, hand card to soul: +1000 per soul card EOT via action 947; sum >= 10000 (1083) -> front row RGs +5000 EOT; usable only while the sum < 10000)",
+      "_close": "exact (947 / 1083, G test engine)",
+      "text": "{ACT}{{VC}}:[Choose a card from your hand, and put it into your soul] This unit gets {POWER}1000 for each card in your soul until end of turn. If the total {i:11} increased with this effect during this turn is 10000 or greater, all of the rear-guards in your front row get {POWER}5000 until end of turn, and this ability cannot be used for the rest of that turn.",
+      "text_jp": "{ACT}【{VC}】：[手札から１枚選び、ソウルに置く]そのターン中、ソウル１枚につき、このユニットの{POWER}1000。そのターンにこの効果で増やしたパワーの合計が10000以上なら、そのターン中、あなたの前列のリアガードすべての{POWER}5000し、この能力は起動できなくなる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "gfc03_020",
+    "base_score": 207
+  }
+}

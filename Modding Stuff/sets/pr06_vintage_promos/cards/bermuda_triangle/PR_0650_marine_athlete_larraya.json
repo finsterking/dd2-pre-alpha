@@ -1,0 +1,62 @@
+{
+  "code": "PR/0650",
+  "id": 27416,
+  "base": "EB02/005",
+  "ability_table": "BT09",
+  "name": "Marine Athlete, Larraya",
+  "name_jp": "マリンアスリート ララージャ",
+  "reading_jp": "マリンアスリート ララージャ",
+  "flavor": "",
+  "illustrator": "mado*pen",
+  "art": "../../art/printed/PR_0650_en.png",
+  "art_jp": "../../art/printed/PR_0650_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17395#0",
+      "_note": "Super mod row PR/0650#0 (their card 17395), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002",
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002"
+      },
+      "text": "{AUTO}{{RC}}{GB:1}:When this unit attacks a vanguard, this unit gets {POWER}2000 until end of turn, and at the end of that turn, return this unit to your hand.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：このユニットがヴァンガードにアタックした時、そのターン中、このユニットの{POWER}2000し、そのターンの終了時、このユニットを手札に戻す。",
+      "_hand": true
+    },
+    {
+      "from": "super:17395#1",
+      "_note": "Super mod hidden row PR/0650#1 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0651",
+    "base_score": 203
+  }
+}

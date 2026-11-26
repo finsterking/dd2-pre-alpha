@@ -1,0 +1,74 @@
+{
+  "code": "PR/0686",
+  "id": 27440,
+  "base": "BT06/013",
+  "ability_table": "BT09",
+  "name": "Pirate King of the Roseate Twilight, Nightrose",
+  "name_jp": "夜薔薇の海賊王 ナイトローゼ",
+  "reading_jp": "夜薔薇の海賊王 ナイトローゼ",
+  "flavor": "",
+  "illustrator": "touge369",
+  "art": "../../art/printed/PR_0686_en.png",
+  "art_jp": "../../art/printed/PR_0686_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 20,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 4,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only: Super row 17425#1 flagged",
+      "_close": "INEXACT: text only (cond 808 subject_value 4 count 3 cmp 1: no mapping; numbers our cards never use: action 1317)",
+      "text": "{ACT}{{VC}}{1/TURN}:[{CB:1} & Choose a face down card with the same card name as this unit from your G Zone, and turn it face up] Choose up to the number of face up cards in your G Zone +1 cards from your drop zone, call them to separate {RC} as hollowed, and if you called three or more cards, this unit gets {CRIT}1.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{CB:1}，あなたのＧゾーンからこのユニットと同名の裏のカードを１枚選び、表にする]あなたの、ドロップゾーンからＧゾーンの表のカードの枚数＋１枚まで選び、亡霊状態で別々の{RC}にコールし、３枚以上コールしたら、このユニットの{CRIT}１。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only: Super row 17425#2 flagged",
+      "_close": "INEXACT: text only (numbers our cards never use: action 1327)",
+      "text": "{AUTO}{{VC}}:At the beginning of your battle phase, choose one of your units for each card with \"Nightrose\" in its card name in your drop zone, and they get {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】：あなたのバトルフェイズ開始時、あなたのドロップゾーンの「ナイトローゼ」を含むカード１枚につき、あなたのユニットを１枚選び、そのターン中、{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Vampire"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0686",
+    "base_score": 203
+  }
+}

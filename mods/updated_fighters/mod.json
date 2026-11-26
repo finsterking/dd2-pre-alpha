@@ -1,0 +1,30 @@
+{
+    "schema": "dd2-set-mod/v1",
+    "id": "updated_fighters",
+    "name": "Updated_Fighters",
+    "version": "1.0.0",
+    "enabled": true,
+    "priority": 45,
+    "requires": [
+        "shared"
+    ],
+    "overlay_mode": "additive",
+    "target_exe_sha256": "e5a4d4bbecd8d403235b90e549beacaa0b1319f716b7398211070985bcf226e1",
+    "description": "Second versions of CPU fighters with overhauled decks and their own AI, and linked fighters (Kai / Reverse Kai): F7, L1 / R1 or the VERSION button on the CPU FIGHT list switches versions. Off = the game's list, decks and AI.",
+    "content_counts": {
+        "cards": 0,
+        "abilities": 0,
+        "packs": 0,
+        "cpu_decks": 5
+    },
+    "resource_overrides": {
+        "lua/fight_ai/fight_ai_5032.bla": "resources/lua/fight_ai/fight_ai_5032.bla",
+        "lua/fight_ai/fight_ai_9100.bla": "resources/lua/fight_ai/fight_ai_9100.bla",
+        "lua/fight_ai/fight_ai_9101.bla": "resources/lua/fight_ai/fight_ai_9101.bla",
+        "lua/fight_ai/fight_ai_9102.bla": "resources/lua/fight_ai/fight_ai_9102.bla",
+        "lua/fight_ai/fight_ai_var_5032.bla": "resources/lua/fight_ai/fight_ai_var_5032.bla",
+        "lua/fight_ai/fight_ai_var_9100.bla": "resources/lua/fight_ai/fight_ai_var_9100.bla",
+        "lua/fight_ai/fight_ai_var_9101.bla": "resources/lua/fight_ai/fight_ai_var_9101.bla",
+        "lua/fight_ai/fight_ai_var_9102.bla": "resources/lua/fight_ai/fight_ai_var_9102.bla"
+    }
+}

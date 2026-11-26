@@ -1,0 +1,111 @@
+{
+  "code": "G-BT07/043",
+  "id": 23043,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Interdimensional Beast, Float-gear Hippogriff",
+  "name_jp": "時空獣 フロートギア・ヒポグリフ",
+  "reading_jp": "時空獣 フロートギア・ヒポグリフ",
+  "flavor": "",
+  "illustrator": "木下勇樹",
+  "art": "../../art/printed/G-BT07_043_en.png",
+  "art_jp": "../../art/printed/G-BT07_043_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 13,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:31186#1",
+      "steps": {
+        "2": "D-PR/676#0:1"
+      },
+      "set": {
+        "steps": 3,
+        "steps[1].effects[0].action": 49,
+        "steps[1].effects[0].amount": 0,
+        "steps[1].effects[0].amount2": 0,
+        "steps[1].effects_count": 2,
+        "steps[1].effects[1].index": 1,
+        "steps[1].effects[1].action": 914,
+        "steps[2].effects[1].action": 12,
+        "steps[2].effects[1].target": 1,
+        "steps[2].effects[1].duration": 0,
+        "steps[2].effects[2].action": 88,
+        "steps[2].effects[2].target": "0x6b0000",
+        "steps[2].effects[2].amount": 2,
+        "steps[2].effects[2].duration": 1,
+        "steps[1].selects_count": 1,
+        "steps[1].selects[0].zone": "0x30001",
+        "steps[1].selects[0].chooser": 256,
+        "steps[1].effects[0].cond_kind": 0
+      },
+      "_note": "Time Leap (tools/mod_pipeline/time_leap.py): Super row 31186#1 with their 904 -> bind (49), step 2 = D-PR/676 #0 step 1 (grade +1 from the deck, call, shuffle) + schedule row #2 (granted to the called unit: #2 is its own end-of-turn row)",
+      "_close": "exact (time_leap.py, test engine 914 / 905)",
+      "text": "Time Leap-{AUTO}{{VC}}:When your drive check reveals a grade 3 card, this unit gets {POWER}5000 until end of that battle. Then, choose one of your rear-guards, and you may time leap it. (Bind it, call a grade +1 card from your deck, and shuffle your deck. At the end of the turn, put the called unit on the bottom of your deck, and call the bound card)",
+      "text_jp": "時翔-{AUTO}【{VC}】：あなたのドライブチェックでグレード３のカードがでた時、そのバトル中、このユニットの{POWER}5000。さらに、あなたのリアガードを１枚選び、タイムリープさせてよい。（バインドし、山札からグレード＋１をコールし、シャッフル。ターン終了時、コールされたユニットを山札の下に置き、バインドしたカードをコール）",
+      "_hand": true
+    },
+    {
+      "from": "super:31435#2",
+      "steps": {
+        "1": "D-PR/676#0:1"
+      },
+      "clear": [
+        "steps[1].effects[1]",
+        "steps[1].effects[2]"
+      ],
+      "set": {
+        "steps": 2,
+        "steps[0].effects[0].action": 41,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[1].selects[0].zone": "0x90002",
+        "steps[1].selects[0].filter": 905,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[1].selects[0].grade_compare": 0,
+        "steps[1].effects_count": 1,
+        "kind": 0,
+        "triggers[0].event": 70,
+        "triggers[0].scope": 2,
+        "circle_count": 1,
+        "circle": 2
+      },
+      "_note": "Time Leap end of turn, given to the called unit (time_leap.py grant): event 70 on RC, this unit to the deck bottom, then the time-leaped bound card (filter 905) called",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Beast"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT07_043EN",
+    "base_score": 139
+  }
+}

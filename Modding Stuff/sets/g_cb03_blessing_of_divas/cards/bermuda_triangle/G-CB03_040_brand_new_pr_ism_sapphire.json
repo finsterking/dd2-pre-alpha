@@ -1,0 +1,67 @@
+{
+  "code": "G-CB03/040",
+  "id": 22640,
+  "base": "EB02/014",
+  "ability_table": "BT09",
+  "name": "Brand-New-PR♥ISM, Sapphire",
+  "name_jp": "BN-PR♥ISM サファイア",
+  "reading_jp": "BN-PR♥ISM サファイア",
+  "flavor": "",
+  "illustrator": "GAN",
+  "art": "../../art/printed/G-CB03_040_en.png",
+  "art_jp": "../../art/printed/G-CB03_040_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31326#0",
+      "_note": "Super mod row G-CB03/040#0 (their card 31326), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:31326#1",
+      "set": {
+        "triggers[0].filter": "0x10002",
+        "triggers[0].filter_value": 101,
+        "triggers[0].event": 42,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 2,
+        "triggers[0].filter2": 18,
+        "triggers[0].filter2_value": 3
+      },
+      "_note": "Super row 31326#1: event 42 (your vanguard is placed; it ignores the grade half) + filters PR♥ISM AND grade >= 3 (filter 18), may return one of your other PR♥ISM RGs to hand",
+      "_close": "INEXACT: the CURRENT name is read (a G unit striding over a PR♥ISM heart also counts)",
+      "text": "{AUTO}{{RC}}:When your grade 3 or greater unit with \"PR♥ISM\" in its original card name is placed on {VC}, choose one of your other rear-guards with \"PR♥ISM\" in its card name, and you may return it to your hand.",
+      "text_jp": "{AUTO}【{RC}】：あなたの「PR♥ISM」を元々含むグレード３以上のユニットが{VC}に登場した時、他のあなたの「PR♥ISM」を含むリアガードを１枚選び、手札に戻してよい。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCB03_040EN",
+    "base_score": 203
+  }
+}

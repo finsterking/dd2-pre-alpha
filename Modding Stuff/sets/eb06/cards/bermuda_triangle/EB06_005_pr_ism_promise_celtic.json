@@ -1,0 +1,55 @@
+{
+  "code": "EB06/005",
+  "id": 17465,
+  "base": "EB02/005",
+  "ability_table": "BT09",
+  "name": "PR♥ISM-Promise, Celtic",
+  "name_jp": "PR♥ISM-P ケルト",
+  "reading_jp": "PR♥ISM-P ケルト",
+  "flavor": "",
+  "illustrator": "ワダアルコ",
+  "art": "../../art/printed/EB06_005_en.png",
+  "art_jp": "../../art/printed/EB06_005_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "set": {
+        "triggers[0].event": 288,
+        "steps[0].costs[0].cost": "0x10002",
+        "steps[0].selects[0].filter_value": 21
+      },
+      "_note": "BT04/013#0 (placed on RC: [CB2] another <<clan>> +4000 EOT) on event 288 (this unit returned to your hand from RC, EB02/006#0) with [SB1]",
+      "text": "{AUTO}:[{SB:1}] When this unit is returned to your hand from {RC}, you may pay the cost. If you do, choose another of your <<Bermuda Triangle>>, and that unit gets {POWER}4000 until end of turn.",
+      "text_jp": "{AUTO}：[{SB:1}]このユニットが{RC}から手札に戻された時、コストを払ってよい。払ったら、他のあなたの《バミューダ△》を１枚選び、そのターン中、{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "EB06_005EN",
+    "base_score": 203
+  }
+}

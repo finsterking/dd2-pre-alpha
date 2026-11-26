@@ -1,0 +1,44 @@
+﻿{
+    "schema":  "dd2-set-mod/v1",
+    "id":  "vintage_bt10",
+    "name":  "Vintage BT10",
+    "version":  "1.1.5",
+    "enabled":  true,
+    "priority":  10,
+    "overlay_mode":  "additive",
+    "target_exe_sha256":  "e5a4d4bbecd8d403235b90e549beacaa0b1319f716b7398211070985bcf226e1",
+    "content_counts":  {
+                           "cards":  114,
+                           "abilities":  168,
+                           "packs":  0
+                       },
+    "asset_root":  "assets",
+    "requires":  [
+                     "shared"
+                 ],
+    "set_id":  "BT10",
+    "card_id_range":  [
+                          10001,
+                          10212
+                      ],
+    "fragments":  {
+                      "cards":  "data/cards.json",
+                      "abilities":  "data/abilities.json"
+                  },
+    "precompiled_card_rows":  {
+                                  "file":  "compiled/card_rows.bin",
+                                  "row_size":  172,
+                                  "sha256":  "57c2bbcb04b963ea17a63f05de21b2a37ba149ae4d83337d000a792af32cc912"
+                              },
+    "precompiled_ability_rows":  {
+                                     "file":  "compiled/ability_rows.bin",
+                                     "row_size":  7144,
+                                     "sha256":  "2f9d81b5957215917d29bec2f8c823e88d278be4036e75364b534343cb92c8c0"
+                                 },
+    "notes":  [
+                  "1.1.1: patch_rows 10092#1 triggers[0].event=401 (Riot Horn: event 401 = your unit in this column stands in your battle phase (DZ-BT05/023#1); 95 was a Plant token standing)",
+                  "1.1.2: patch_rows 10092#1 steps[0].conditions_count=1 steps[0].conditions[0].zone=0x2e000b steps[0].conditions[0].kind=5 (Riot Horn: the stood unit is your OTHER unit in this column (JP text 他の), so its own stand does not re-trigger it)",
+                  "1.1.4 (2026-11-07): attack animations of 109 cards as donor DZ-LBT02.0.0 (card row +0x58)",
+                  "1.1.5: ability rows of BT10/092 replaced (donor DZ-LBT02.2.1 fix (2026-11-12))"
+              ]
+}

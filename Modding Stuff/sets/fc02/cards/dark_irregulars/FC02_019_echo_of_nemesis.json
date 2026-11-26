@@ -1,0 +1,91 @@
+{
+  "code": "FC02/019",
+  "id": 32019,
+  "base": "BT07/005",
+  "ability_table": "BT09",
+  "name": "Echo of Nemesis",
+  "name_jp": "エコー・オブ・ネメシス",
+  "reading_jp": "エコー・オブ・ネメシス",
+  "flavor": "",
+  "illustrator": "田口美穂",
+  "art": "../../art/printed/FC02_019_en.png",
+  "art_jp": "../../art/printed/FC02_019_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 42,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/002#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "triggers[0].event": 3,
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x80001",
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 10,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps[0].effects[0].amount": 10000
+      },
+      "_note": "BT09/002#0 (attacks: +N EOB and your opponent cannot call grade 1+ from hand to GC, action 74) with LB4, event 3, ten or more cards in your soul, no cost, +10000",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):When this unit attacks, if the number of cards in your soul is ten or more, until end of that battle, this unit gets {POWER}10000, and your opponent cannot call grade 1 or greater units from hand to {GC}.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：このユニットがアタックした時、あなたのソウルが10枚以上あるなら、そのバトル中、このユニットの{POWER}10000し、相手はグレード１以上のユニットを手札から{GC}にコールできない。",
+      "_hand": true
+    },
+    {
+      "from": "BT02/057#0",
+      "entries": {
+        "steps[0].costs[0]": "PR/0005#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "BT03/055#0:steps[0].effects[0]"
+      },
+      "set": {
+        "flags": 1,
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].costs[0].zone": "0x80009",
+        "steps[0].costs[0].cost": "0x10002",
+        "steps[0].costs[0].grade": 0,
+        "steps[0].costs[0].grade_compare": 5,
+        "steps[0].effects[0].amount": 2
+      },
+      "_note": "BT02/057#0's ACT frame on VC, once per turn, [SB1 of a grade 0 card (soul 0x80009, grade = 0)]: SC2",
+      "text": "{ACT}{{VC}}:[{SB:1}-grade 0 card] {SC:2}. This ability cannot be used for the rest of that turn.",
+      "text_jp": "{ACT}【{VC}】：[{SB:1}-グレード０のカード]{SC:2}。そのターン中、この能力は使えなくなる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "-",
+    "img": "FC02_019EN",
+    "base_score": 207
+  }
+}

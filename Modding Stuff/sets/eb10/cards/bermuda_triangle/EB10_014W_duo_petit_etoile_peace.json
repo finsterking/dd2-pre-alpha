@@ -1,0 +1,61 @@
+{
+  "code": "EB10/014W",
+  "id": 16914,
+  "base": "BT02/075",
+  "ability_table": "BT09",
+  "name": "Duo Petit Etoile, Peace",
+  "name_jp": "Duo 可憐な星 ピース",
+  "reading_jp": "Duo 可憐な星 ピース",
+  "flavor": "",
+  "illustrator": "るび様",
+  "art": "../../art/printed/EB10_014W_en.png",
+  "art_jp": "../../art/printed/EB10_014W_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/037#0",
+      "steps": {
+        "1": "BT02/048#0:1"
+      },
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps": 2,
+        "triggers[0].event": 288,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].conditions[0].filter_value": 407,
+        "steps[1].conditions[0].kind": 7,
+        "steps[1].conditions[0].zone": "0x40001",
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].filter": 1,
+        "steps[1].conditions[0].filter_value": 16814,
+        "steps[1].conditions[0].count": 3,
+        "steps[1].conditions[0].count_compare": 1,
+        "steps[1].selects[0].chooser": 0
+      },
+      "_note": "BT02/037#0 frame on event 288 (this unit returned to your hand from RC, EB02/006#0), vanguard with Duo (part 407), [CB1] (may pay): draw; step 1 (BT02/048#0's face-up step): if three or more cards named Duo Petit Etoile, Peace are in your hand (kind 7 on the hand, filter 1 = by name, the returned card counts), a face down damage card face up",
+      "_close": "hand: 'you may reveal up to three, if three' = the face-up happens whenever three are in the hand (revealing is never a loss); the reveal itself is not shown",
+      "text": "{AUTO}:[{CB:1}] When this unit is returned to your hand from {RC}, if you have a vanguard with \"Duo\" in its card name, you may pay the cost. If you do, draw a card, you may choose up to three cards named \"Duo Petit Etoile, Peace\" from your hand, and reveal them. If you reveal three cards, choose a card from your damage zone, and turn it face up.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{RC}から手札に戻された時、あなたのカード名に「Duo」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、１枚引き、あなたの手札から「Duo 可憐な星 ピース」を３枚まで選び、公開してよい。３枚公開したら、あなたのダメージゾーンから１枚選び、表にする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "EB10/014B"
+}

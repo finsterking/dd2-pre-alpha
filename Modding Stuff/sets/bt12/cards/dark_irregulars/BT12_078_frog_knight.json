@@ -1,0 +1,60 @@
+{
+  "code": "BT12/078",
+  "id": 14278,
+  "base": "BT07/034",
+  "ability_table": "BT09",
+  "name": "Frog Knight",
+  "name_jp": "フロッグ・ナイト",
+  "reading_jp": "フロッグ・ナイト",
+  "flavor": "",
+  "illustrator": "木下勇樹",
+  "art": "../../art/printed/BT12_078_en.png",
+  "art_jp": "../../art/printed/BT12_078_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "DarkSpike"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0005#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 17,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 16,
+        "steps[0].costs[0].filter_value": 17,
+        "steps[0].effects[0].amount": 4000
+      },
+      "_note": "PR/0005#0 with clan 17, [CB1] filtered to the clan, +4000",
+      "_close": "exe-checked 2026-11-07 (notes/vgsim/vgsim_exe_verify_20261107.md): a cost filter limits a Counter Blast too (cost_req_candidates 0x1402dcd80)",
+      "text": "{AUTO}{{VC}/{RC}}:[{CB:1}-<<Dark Irregulars>>] When this unit attacks, if you have a <<Dark Irregulars>> vanguard, you may pay the cost. If you do, this unit gets {POWER}4000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[{CB:1}-《ダークイレギュラーズ》]このユニットがアタックした時、あなたの《ダークイレギュラーズ》のヴァンガードがいるなら、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT12_078EN",
+    "base_score": 207
+  }
+}

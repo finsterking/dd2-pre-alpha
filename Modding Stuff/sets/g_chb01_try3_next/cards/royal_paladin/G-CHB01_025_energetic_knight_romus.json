@@ -1,0 +1,60 @@
+{
+  "code": "G-CHB01/025",
+  "id": 24125,
+  "base": "BT01/002",
+  "ability_table": "BT09",
+  "name": "Energetic Knight, Romus",
+  "name_jp": "気鋭の騎士 ロムス",
+  "reading_jp": "気鋭の騎士 ロムス",
+  "flavor": "",
+  "illustrator": "田島 幸枝",
+  "art": "../../art/printed/G-CHB01_025_en.png",
+  "art_jp": "../../art/printed/G-CHB01_025_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14914#0",
+      "_note": "Super mod row G-CHB01/025#0 (their card 14914), imported as is",
+      "text": "{AUTO}{GB:1}:When this unit is placed on {RC} from your deck, if you have a vanguard with \"Alfred\" in its card name, this unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}{GB:1}：このユニットが山札から{RC}に登場した時、あなたの「アルフレッド」を含むヴァンガードがいるなら、そのターン中、このユニットの{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "super:14914#1",
+      "_note": "Super mod row G-CHB01/025#1 (their card 14914), imported as is; remapped steps[0].conditions[0].filter_value = 24127",
+      "set": {
+        "steps[0].conditions[0].filter_value": 24127
+      },
+      "text": "{AUTO}{{RC}}:When this unit attacks a vanguard, if you have an \"Acute Knight, Paris\" on your {RC}, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがヴァンガードにアタックした時、あなたの{RC}に「尖鋭の騎士 パリス」がいるなら、そのバトル中、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCHB01_025EN",
+    "base_score": 203
+  }
+}

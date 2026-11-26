@@ -1,0 +1,63 @@
+{
+  "code": "EB12/026",
+  "id": 9726,
+  "base": "BT09/066",
+  "ability_table": "BT09",
+  "name": "Regalia of Well-wishes, Preach Angel",
+  "name_jp": "寿ぎの神器 プリーチ・エンジェル",
+  "reading_jp": "寿ぎの神器 プリーチ・エンジェル",
+  "flavor": "",
+  "illustrator": "Hirokorin",
+  "art": "../../art/printed/EB12_026_en.png",
+  "art_jp": "../../art/printed/EB12_026_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 9,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT05/056#0",
+      "set": {
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].conditions[0].kind": 1093,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].amount": 4000
+      },
+      "_note": "BT05/056#0 (RC: boosts a vanguard, event 41, the boosted unit +N EOB) for any vanguard with condition 1013 (your vanguard is Legion), +4000 (TD14/012)",
+      "text": "{AUTO}{{RC}}:When this unit boosts ({i:38}) a vanguard, if your vanguard is Legion, the boosted ({i:38}) unit gets {POWER}4000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがヴァンガードを{i:38}（ブースト）した時、あなたのヴァンガードが双闘しているなら、そのバトル中、{i:38}（ブースト）されたユニットの{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "EB12_026EN",
+    "base_score": 139
+  }
+}

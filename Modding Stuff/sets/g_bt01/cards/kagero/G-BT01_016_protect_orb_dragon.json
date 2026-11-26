@@ -1,0 +1,64 @@
+{
+  "code": "G-BT01/016",
+  "id": 31116,
+  "base": "BT01/015",
+  "ability_table": "BT09",
+  "name": "Protect Orb Dragon",
+  "name_jp": "プロテクトオーブ・ドラゴン",
+  "reading_jp": "プロテクトオーブ・ドラゴン",
+  "flavor": "",
+  "illustrator": "DaisukeIzuka",
+  "art": "../../art/printed/G-BT01_016_en.png",
+  "art_jp": "../../art/printed/G-BT01_016_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 60,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:4527#0",
+      "_note": "Super mod row G-BT01/016#0 (their card 4527), imported as is",
+      "text": "{CONT}:Sentinel(You may only have up to four cards with \"{CONT}:Sentinel\" in a deck.)",
+      "text_jp": "{CONT}：守護者（守護者はデッキに４枚までしか入れることができない）",
+      "_hand": true
+    },
+    {
+      "from": "super:4527#1",
+      "set": {
+        "steps[0].selects[0].zone": "0x25002e",
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[1].conditions[0].filter_value": 31116
+      },
+      "_note": "Super row 4527#1 (G sentinel: [discard a card] placed on GC from hand: your vanguard being attacked cannot be hit; then a card named this in your drop -> one damage face up) with select 0x25002e (their filter 9 0x2000002 is not a card id in our game)",
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose one of your vanguards that is being attacked, and that unit cannot be hit until end of that battle. Then, if there is a card named \"Protect Orb Dragon\" in your drop zone, choose a card from your damage zone, and turn it face up.",
+      "text_jp": "{AUTO}：[あなたの手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされているヴァンガードを１枚選び、そのバトル中、そのユニットは、ヒットされない。さらに、あなたのドロップゾーンに「プロテクトオーブ・ドラゴン」があるなら、あなたのダメージゾーンから１枚選び、表にする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Flame Dragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT01_016EN",
+    "base_score": 203
+  }
+}

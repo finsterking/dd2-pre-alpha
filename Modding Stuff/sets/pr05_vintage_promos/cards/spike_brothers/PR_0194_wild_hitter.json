@@ -1,0 +1,62 @@
+{
+  "code": "PR/0194",
+  "id": 27203,
+  "base": "EB03/003",
+  "ability_table": "BT09",
+  "name": "Wild Hitter",
+  "name_jp": "ワイルド・ヒッター",
+  "reading_jp": "ワイルド・ヒッター",
+  "flavor": "",
+  "illustrator": "KouTakano",
+  "art": "../../art/printed/PR_0194_en.png",
+  "art_jp": "../../art/printed/PR_0194_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 10,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:4237#0",
+      "_note": "Super mod row PR/0194#0 (their card 4237), imported as is",
+      "text": "{AUTO}{{RC}}:[{CB:1} & Put this unit into your soul] When the drive check of the vanguard this unit boosted ({i:38}) reveals a grade 3 card, at the end of that battle, you may pay the cost. If you do, search your deck for one card, call it to an open {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}，このユニットをソウルに置く]このユニットが{i:38}（ブースト）したヴァンガードのドライブチェックでグレード３のカードがでた時、そのバトルの終了時、コストを払ってよい。払ったら、あなたの山札からカードを１枚探し、ユニットのいない{RC}にコールし、その山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "super:4237#1",
+      "set": {
+        "steps[0].selects[0].chooser": 256,
+        "flags": "0x10000"
+      },
+      "_note": "Super 4237#1 (granted by #0 on event 419 grade 3 until end of battle) with retail chooser 256",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Ogre"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0194",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "code": "BT13/008",
+  "id": 14838,
+  "base": "BT09/002",
+  "ability_table": "BT09",
+  "name": "Blue Wave Dragon, Tetra-drive Dragon",
+  "name_jp": "蒼波竜 テトラドライブ・ドラゴン",
+  "reading_jp": "蒼波竜 テトラドライブ・ドラゴン",
+  "flavor": "",
+  "illustrator": "竜徹",
+  "art": "../../art/printed/BT13_008_en.png",
+  "art_jp": "../../art/printed/BT13_008_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 40,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/024#0",
+      "entries": {
+        "steps[0].conditions[0]": "TD07/002#0:steps[0].conditions[0]",
+        "steps[0].effects[0]": "BT04/012#1:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].costs[0]",
+        "steps[0].selects[0]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "circle": 1,
+        "steps[0].conditions[0].count": 2,
+        "steps[0].conditions[0].count_compare": 5,
+        "steps[0].effects[0].duration": 1,
+        "steps[0].effects[0].amount": 3
+      },
+      "_note": "BT09/024#0 (event 123) on VC, LB4, exactly the second battle: grants hidden row #3 until end of turn",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):At the end of the battle that this unit attacked a vanguard, if it is the second battle of that turn, until end of turn, this unit gets \"{AUTO}{{VC}}:[{CB:2} & Choose two <<Aqua Force>> from your hand, and discard them] At the end of the battle that your rear-guard attacks a vanguard, if it is the fourth battle of that turn, you may pay the cost. If you do, {STAND} this unit.\"",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：このユニットがヴァンガードにアタックしたバトルの終了時、そのターンで２回目のバトル中なら、そのターン中、このユニットは『{AUTO}【{VC}】：[{CB:2}，あなたの手札から《アクアフォース》を２枚選び、捨てる]あなたのリアガードがヴァンガードにアタックしたバトルの終了時、そのターンで４回目のバトル中なら、コストを払ってよい。払ったら、このユニットを{STAND}する。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "BT02/057#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].effects[0].amount": 2000
+      },
+      "_note": "BT02/057#0 on VC, +2000",
+      "text": "{ACT}{{VC}}:[{CB:1}] This unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{ACT}【{VC}】：[{CB:1}]そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    },
+    {
+      "from": "D-BT07/090#0",
+      "entries": {
+        "steps[0].conditions[1]": "BT08/007#0:steps[0].conditions[0]",
+        "steps[0].effects[0]": "DZ-BT06/031#0:steps[0].effects[1]"
+      },
+      "set": {
+        "kind": 0,
+        "circle": 1,
+        "steps[0].conditions[0].count": 4,
+        "steps[0].conditions[0].count_compare": 5,
+        "steps[0].conditions[1].zone": "0x20093",
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].effects[0].amount": 4
+      },
+      "_note": "hidden row #3: event 176 on VC, exactly the fourth battle, the opponent's vanguard is attacked: schedule row #4 at the end of the battle (action 25, event 16)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "DZ-BT06/031#2",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].costs[1]": "BT08/087#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "PR/0079#0:steps[0].effects[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x20001",
+        "steps[0].costs[1].filters": 1,
+        "steps[0].costs[1].filter": 16,
+        "steps[0].costs[1].filter_value": 22,
+        "steps[0].costs[1].cost": "0x20003"
+      },
+      "_note": "hidden row #4: [CB2 & discard two Aqua Force] stand this unit",
+      "_close": "exe-checked 2026-11-09 (notes/vgsim/guess_audit_20261109.md): retail scheduled rows carry costs too (D-BT07/015#1, D-BT09/014#2)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Tear Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "BT13_008EN",
+    "base_score": 209
+  }
+}

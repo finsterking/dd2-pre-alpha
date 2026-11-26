@@ -1,0 +1,38 @@
+; sub_140114e30  0x140114e30-0x140114e48  (109 bytes, in 4 pieces: 0x140114e48-0x140114e8a, 0x140114e8a-0x140114e96, 0x140114e96-0x140114e9d)
+  140114e30  sub rsp, 0x28
+  140114e34  cmp qword ptr [rdx + 0xd0], 0
+  140114e3c  je loc_140114e96
+  140114e3e  movzx eax, word ptr [rdx + 6]
+  140114e42  cmp word ptr [rcx + 0xc], ax
+  140114e46  je loc_140114e96
+; ---- piece 2 of 4: 0x140114e48-0x140114e8a (same function, placed apart by the compiler)
+  140114e48  mov qword ptr [rsp + 0x20], rbx
+  140114e4d  mov r9b, 1
+  140114e50  lea rbx, [rcx + 0x68]
+  140114e54  xor r8d, r8d
+  140114e57  mov rcx, rbx
+  140114e5a  mov edx, 0xdb
+  140114e5f  call 0x140112a30                                     ; sub_140112a30
+  140114e64  test al, al
+  140114e66  jne loc_140114e8a
+  140114e68  mov r9b, 1
+  140114e6b  xor r8d, r8d
+  140114e6e  mov edx, 0xe5
+  140114e73  mov rcx, rbx
+  140114e76  call 0x140112a30                                     ; sub_140112a30
+  140114e7b  mov rbx, qword ptr [rsp + 0x20]
+  140114e80  test al, al
+  140114e82  sete al
+  140114e85  add rsp, 0x28
+  140114e89  ret
+; ---- piece 3 of 4: 0x140114e8a-0x140114e96 (same function, placed apart by the compiler)
+loc_140114e8a:
+  140114e8a  mov rbx, qword ptr [rsp + 0x20]
+  140114e8f  xor al, al
+  140114e91  add rsp, 0x28
+  140114e95  ret
+; ---- piece 4 of 4: 0x140114e96-0x140114e9d (same function, placed apart by the compiler)
+loc_140114e96:
+  140114e96  mov al, 1
+  140114e98  add rsp, 0x28
+  140114e9c  ret

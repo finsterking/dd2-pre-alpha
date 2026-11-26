@@ -1,0 +1,54 @@
+{
+  "code": "TD11/012",
+  "id": 13612,
+  "base": "BT09/073",
+  "ability_table": "BT09",
+  "name": "Star-vader, Aurora Eagle",
+  "name_jp": "星輝兵 オーロライーグル",
+  "reading_jp": "星輝兵 オーロライーグル",
+  "flavor": "",
+  "illustrator": "古賀あずさ",
+  "art": "../../art/printed/TD11_012_en.png",
+  "art_jp": "../../art/printed/TD11_012_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 26,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Beam_Red"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/084#0",
+      "set": {
+        "triggers[0].filter_value": 15
+      },
+      "text": "{AUTO}{{RC}}:When this unit boosts ({i:38}) a <<Link Joker>> vanguard, if the number of rear-guards you have is more than your opponent's, the boosted ({i:38}) unit gets {POWER}4000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットが《リンクジョーカー》のヴァンガードを{i:38}（ブースト）した時、あなたのリアガードが相手のリアガードより多いなら、そのバトル中、{i:38}（ブースト）されたユニットの{POWER}4000。",
+      "_todo": true,
+      "_auto": "same shape as BT06/084#0: 《Gold Paladin》-><<Link Joker>> at triggers[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "TD11_012EN",
+    "base_score": 139
+  }
+}

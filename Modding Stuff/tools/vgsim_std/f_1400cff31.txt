@@ -1,0 +1,601 @@
+; sub_1400cf670  0x1400cf670-0x1400cffcc  (2396 bytes)
+; vtable slot of: fight::FightBtlAttackStep[38]
+  1400cf670  push rbp
+  1400cf672  push rsi
+  1400cf673  sub rsp, 0xbd8
+  1400cf67a  xor ebp, ebp
+  1400cf67c  mov rsi, rcx
+  1400cf67f  cmp byte ptr [rcx + 0x11c], bpl
+  1400cf686  je loc_1400cf6b1
+  1400cf688  mov eax, dword ptr [rcx + 0x110]
+  1400cf68e  mov edx, ebp
+  1400cf690  mov dword ptr [rcx + 0x118], eax
+  1400cf696  mov eax, dword ptr [rcx + 0x114]
+  1400cf69c  mov dword ptr [rcx + 0x110], eax
+  1400cf6a2  mov dword ptr [rcx + 0x120], ebp
+  1400cf6a8  mov byte ptr [rcx + 0x11c], bpl
+  1400cf6af  jmp loc_1400cf6bf
+loc_1400cf6b1:
+  1400cf6b1  mov edx, dword ptr [rcx + 0x120]
+  1400cf6b7  inc edx
+  1400cf6b9  mov dword ptr [rcx + 0x120], edx
+loc_1400cf6bf:
+  1400cf6bf  movsxd rax, dword ptr [rcx + 0x110]
+  1400cf6c6  mov qword ptr [rsp + 0xbf8], rbx
+  1400cf6ce  mov qword ptr [rsp + 0xc00], rdi
+  1400cf6d6  mov qword ptr [rsp + 0xbd0], r12
+  1400cf6de  mov qword ptr [rsp + 0xbc8], r14
+  1400cf6e6  mov qword ptr [rsp + 0xbc0], r15
+  1400cf6ee  cmp eax, 0xf
+  1400cf6f1  ja loc_1400cff4b
+  1400cf6f7  lea r8, [rip - 0xcf6fe]                              ; 0x140000000 __ImageBase (switch tables are relative to it)
+  1400cf6fe  mov ecx, dword ptr [r8 + rax*4 + 0xcff8c]
+  1400cf706  add rcx, r8
+  1400cf709  jmp rcx
+loc_1400cf70b:
+    ; case 0  (switch at 0x1400cf709)
+  1400cf70b  mov edx, 1
+  1400cf710  jmp loc_1400cff4d
+loc_1400cf715:
+    ; case 1  (switch at 0x1400cf709)
+  1400cf715  xor edx, edx
+  1400cf717  lea rcx, [rsp + 0x20]
+  1400cf71c  call 0x140119920                                     ; card_ref_init
+  1400cf721  movzx ecx, word ptr [rsi + 0x194]
+  1400cf728  lea r8, [rsp + 0x20]
+  1400cf72d  mov edx, 0x10a
+  1400cf732  call 0x140313080                                     ; fire_event
+  1400cf737  mov edx, 2
+  1400cf73c  jmp loc_1400cff4d
+loc_1400cf741:
+    ; case 2  (switch at 0x1400cf709)
+  1400cf741  test edx, edx
+  1400cf743  jne loc_1400cf77d
+  1400cf745  call 0x1400c14b0                                     ; sub_1400c14b0
+  1400cf74a  lea r8, [rip + 0x61f307]                             ; 0x1406eea58 "FightActPhaseCheckTiming"
+  1400cf751  mov rdx, rax
+  1400cf754  lea rcx, [rsp + 0xbf0]
+  1400cf75c  call 0x1400cd900                                     ; sub_1400cd900
+  1400cf761  mov rcx, qword ptr [rax + 0xa8]
+  1400cf768  mov qword ptr [rsi + 0x128], rcx
+  1400cf76f  movups xmm0, xmmword ptr [rax + 0xb0]
+  1400cf776  movups xmmword ptr [rsi + 0x130], xmm0
+loc_1400cf77d:
+  1400cf77d  mov rcx, qword ptr [rsi + 0x128]
+  1400cf784  test rcx, rcx
+  1400cf787  je loc_1400cf796
+  1400cf789  call 0x1404ea640                                     ; sub_1404ea640
+  1400cf78e  mov rcx, rax
+  1400cf791  test rax, rax
+  1400cf794  jne loc_1400cf7c5
+loc_1400cf796:
+  1400cf796  lea rcx, [rsi + 0x130]
+  1400cf79d  cmp qword ptr [rcx], rbp
+  1400cf7a0  je loc_1400cf7d2
+  1400cf7a2  cmp qword ptr [rcx + 8], rbp
+  1400cf7a6  je loc_1400cf7d2
+  1400cf7a8  mov dl, 1
+  1400cf7aa  call 0x1404ea650                                     ; sub_1404ea650
+  1400cf7af  mov rcx, rax
+  1400cf7b2  test rax, rax
+  1400cf7b5  je loc_1400cf7d2
+  1400cf7b7  mov rax, qword ptr [rax + 0xa8]
+  1400cf7be  mov qword ptr [rsi + 0x128], rax
+loc_1400cf7c5:
+  1400cf7c5  cmp byte ptr [rcx + 0xcb], bpl
+  1400cf7cc  je loc_1400cff59
+loc_1400cf7d2:
+  1400cf7d2  mov edx, 3
+  1400cf7d7  jmp loc_1400cff4d
+loc_1400cf7dc:
+    ; case 3  (switch at 0x1400cf709)
+  1400cf7dc  test edx, edx
+  1400cf7de  jne loc_1400cf837
+  1400cf7e0  mov rbx, qword ptr [rip + 0xb2dc09]                  ; 0x140bfd3f0 g_game
+  1400cf7e7  movzx edi, word ptr [rsi + 0x194]
+  1400cf7ee  call 0x1400c14b0                                     ; sub_1400c14b0
+  1400cf7f3  lea rcx, [rbx + 0x528]
+  1400cf7fa  test rbx, rbx
+  1400cf7fd  mov r9d, 0xe
+  1400cf803  movzx r8d, di
+  1400cf807  cmovne rbp, rcx
+  1400cf80b  mov rdx, rax
+  1400cf80e  mov rcx, rbp
+  1400cf811  call 0x140158a80                                     ; sub_140158a80
+  1400cf816  test rax, rax
+  1400cf819  je loc_1400cf837
+  1400cf81b  mov rcx, qword ptr [rax + 0xa8]
+  1400cf822  mov qword ptr [rsi + 0x128], rcx
+  1400cf829  movups xmm0, xmmword ptr [rax + 0xb0]
+  1400cf830  movups xmmword ptr [rsi + 0x130], xmm0
+loc_1400cf837:
+  1400cf837  mov rcx, qword ptr [rsi + 0x128]
+  1400cf83e  test rcx, rcx
+  1400cf841  je loc_1400cf850
+  1400cf843  call 0x1404ea640                                     ; sub_1404ea640
+  1400cf848  mov rcx, rax
+  1400cf84b  test rax, rax
+  1400cf84e  jne loc_1400cf881
+loc_1400cf850:
+  1400cf850  lea rcx, [rsi + 0x130]
+  1400cf857  cmp qword ptr [rcx], 0
+  1400cf85b  je loc_1400cf88e
+  1400cf85d  cmp qword ptr [rcx + 8], 0
+  1400cf862  je loc_1400cf88e
+  1400cf864  mov dl, 1
+  1400cf866  call 0x1404ea650                                     ; sub_1404ea650
+  1400cf86b  mov rcx, rax
+  1400cf86e  test rax, rax
+  1400cf871  je loc_1400cf88e
+  1400cf873  mov rax, qword ptr [rax + 0xa8]
+  1400cf87a  mov qword ptr [rsi + 0x128], rax
+loc_1400cf881:
+  1400cf881  cmp byte ptr [rcx + 0xcb], 0
+  1400cf888  je loc_1400cff59
+loc_1400cf88e:
+  1400cf88e  mov edx, 4
+  1400cf893  jmp loc_1400cff4d
+loc_1400cf898:
+    ; case 4  (switch at 0x1400cf709)
+  1400cf898  mov rcx, rsi
+  1400cf89b  call 0x1400cf2b0                                     ; sub_1400cf2b0
+  1400cf8a0  jmp loc_1400cff59
+loc_1400cf8a5:
+    ; case 5  (switch at 0x1400cf709)
+  1400cf8a5  mov rcx, rsi
+  1400cf8a8  call 0x1400ce860                                     ; sub_1400ce860
+  1400cf8ad  jmp loc_1400cff59
+loc_1400cf8b2:
+    ; case 6  (switch at 0x1400cf709)
+  1400cf8b2  mov rcx, rsi
+  1400cf8b5  call 0x1400cea80                                     ; sub_1400cea80
+  1400cf8ba  jmp loc_1400cff59
+loc_1400cf8bf:
+    ; case 7  (switch at 0x1400cf709)
+  1400cf8bf  test edx, edx
+  1400cf8c1  jne loc_1400cf9b0
+  1400cf8c7  mov rcx, qword ptr [rip + 0xb2db22]                  ; 0x140bfd3f0 g_game
+  1400cf8ce  mov rdx, rbp
+  1400cf8d1  movzx edi, word ptr [rsi + 0x194]
+  1400cf8d8  test rcx, rcx
+  1400cf8db  lea rax, [rcx + 0x6b0]
+  1400cf8e2  mov rcx, rbp
+  1400cf8e5  cmovne rdx, rax
+  1400cf8e9  test rdx, rdx
+  1400cf8ec  je loc_1400cf8f2
+  1400cf8ee  lea rcx, [rdx + 0x60]
+loc_1400cf8f2:
+  1400cf8f2  mov dl, 1
+  1400cf8f4  call 0x14014df00                                     ; battle_attacker
+  1400cf8f9  mov r12, rax
+  1400cf8fc  call 0x1400c14b0                                     ; sub_1400c14b0
+  1400cf901  lea r8, [rip + 0x61f180]                             ; 0x1406eea88 "FightActUnique_DZ_LBT01_001"
+  1400cf908  mov rdx, rax
+  1400cf90b  lea rcx, [rsp + 0xbf0]
+  1400cf913  call 0x1400c23d0                                     ; sub_1400c23d0
+  1400cf918  mov r14, rax
+  1400cf91b  call 0x1403a41f0                                     ; game_alloc
+  1400cf920  lea r8, [rsp + 0xbf0]
+  1400cf928  mov edx, 0x1a8
+  1400cf92d  mov r15, rax
+  1400cf930  mov rcx, qword ptr [rax]
+  1400cf933  mov r9, qword ptr [rcx + 8]
+  1400cf937  mov rcx, rax
+  1400cf93a  call r9
+  1400cf93d  mov rbx, rax
+  1400cf940  test rax, rax
+  1400cf943  je loc_1400cf970
+  1400cf945  lea r8, [rsi + 0x1a8]
+  1400cf94c  mov r9d, 0x280
+  1400cf952  movzx edx, di
+  1400cf955  mov rcx, rax
+  1400cf958  call 0x1400c6240                                     ; sub_1400c6240
+  1400cf95d  lea rax, [rip + 0x6201e4]                            ; 0x1406efb48 vtable fight::FightActUnique_DZ_LBT01_001
+  1400cf964  mov qword ptr [rbx + 0x1a0], r12
+  1400cf96b  mov qword ptr [rbx], rax
+  1400cf96e  jmp loc_1400cf973
+loc_1400cf970:
+  1400cf970  mov rbx, rbp
+loc_1400cf973:
+  1400cf973  mov r9, r15
+  1400cf976  lea r8, [rsp + 0xbf0]
+  1400cf97e  mov rdx, rbx
+  1400cf981  mov rcx, r14
+  1400cf984  call 0x1404eee80                                     ; sub_1404eee80
+  1400cf989  mov rdx, rbx
+  1400cf98c  mov rcx, r14
+  1400cf98f  call 0x1404ef0f0                                     ; sub_1404ef0f0
+  1400cf994  mov rax, qword ptr [rbx + 0xa8]
+  1400cf99b  mov qword ptr [rsi + 0x128], rax
+  1400cf9a2  movups xmm0, xmmword ptr [rbx + 0xb0]
+  1400cf9a9  movups xmmword ptr [rsi + 0x130], xmm0
+loc_1400cf9b0:
+  1400cf9b0  mov rcx, qword ptr [rsi + 0x128]
+  1400cf9b7  test rcx, rcx
+  1400cf9ba  je loc_1400cf9c9
+  1400cf9bc  call 0x1404ea640                                     ; sub_1404ea640
+  1400cf9c1  mov rcx, rax
+  1400cf9c4  test rax, rax
+  1400cf9c7  jne loc_1400cf9f8
+loc_1400cf9c9:
+  1400cf9c9  lea rcx, [rsi + 0x130]
+  1400cf9d0  cmp qword ptr [rcx], rbp
+  1400cf9d3  je loc_1400cfa05
+  1400cf9d5  cmp qword ptr [rcx + 8], rbp
+  1400cf9d9  je loc_1400cfa05
+  1400cf9db  mov dl, 1
+  1400cf9dd  call 0x1404ea650                                     ; sub_1404ea650
+  1400cf9e2  mov rcx, rax
+  1400cf9e5  test rax, rax
+  1400cf9e8  je loc_1400cfa05
+  1400cf9ea  mov rax, qword ptr [rax + 0xa8]
+  1400cf9f1  mov qword ptr [rsi + 0x128], rax
+loc_1400cf9f8:
+  1400cf9f8  cmp byte ptr [rcx + 0xcb], bpl
+  1400cf9ff  je loc_1400cff59
+loc_1400cfa05:
+  1400cfa05  mov edx, 8
+  1400cfa0a  jmp loc_1400cff4d
+loc_1400cfa0f:
+    ; case 8  (switch at 0x1400cf709)
+  1400cfa0f  test edx, edx
+  1400cfa11  jne loc_1400cfb1b
+  1400cfa17  mov rcx, qword ptr [rip + 0xb2d9d2]                  ; 0x140bfd3f0 g_game
+  1400cfa1e  mov rdx, rbp
+  1400cfa21  test rcx, rcx
+  1400cfa24  lea rax, [rcx + 0x6b0]
+  1400cfa2b  mov rcx, rbp
+  1400cfa2e  cmovne rdx, rax
+  1400cfa32  test rdx, rdx
+  1400cfa35  je loc_1400cfa3b
+  1400cfa37  lea rcx, [rdx + 0x60]
+loc_1400cfa3b:
+  1400cfa3b  mov dl, 1
+  1400cfa3d  call 0x14014df00                                     ; battle_attacker
+  1400cfa42  mov r15, rax
+  1400cfa45  cmp qword ptr [rsi + 0x1a0], rbp
+  1400cfa4c  je loc_1400cfb1b
+  1400cfa52  movzx r12d, word ptr [rsi + 0x194]
+  1400cfa5a  call 0x1400c14b0                                     ; sub_1400c14b0
+  1400cfa5f  lea r8, [rip + 0x61f042]                             ; 0x1406eeaa8 "FightActBoost"
+  1400cfa66  mov rdx, rax
+  1400cfa69  lea rcx, [rsp + 0xbf0]
+  1400cfa71  call 0x1400c23d0                                     ; sub_1400c23d0
+  1400cfa76  mov rdi, rax
+  1400cfa79  call 0x1403a41f0                                     ; game_alloc
+  1400cfa7e  lea r8, [rsp + 0xbf0]
+  1400cfa86  mov edx, 0x1a8
+  1400cfa8b  mov r14, rax
+  1400cfa8e  mov rcx, qword ptr [rax]
+  1400cfa91  mov r9, qword ptr [rcx + 8]
+  1400cfa95  mov rcx, rax
+  1400cfa98  call r9
+  1400cfa9b  mov rbx, rax
+  1400cfa9e  test rax, rax
+  1400cfaa1  je loc_1400cfadb
+  1400cfaa3  mov rdx, qword ptr [rsi + 0x1a0]
+  1400cfaaa  lea rcx, [rsp + 0x20]
+  1400cfaaf  call 0x140119920                                     ; card_ref_init
+  1400cfab4  xor r9d, r9d
+  1400cfab7  lea r8, [rsp + 0x20]
+  1400cfabc  movzx edx, r12w
+  1400cfac0  mov rcx, rbx
+  1400cfac3  call 0x1400c68a0                                     ; sub_1400c68a0
+  1400cfac8  lea rax, [rip + 0x61ff29]                            ; 0x1406ef9f8 vtable fight::FightActBoost
+  1400cfacf  mov qword ptr [rbx + 0x1a0], r15
+  1400cfad6  mov qword ptr [rbx], rax
+  1400cfad9  jmp loc_1400cfade
+loc_1400cfadb:
+  1400cfadb  mov rbx, rbp
+loc_1400cfade:
+  1400cfade  mov r9, r14
+  1400cfae1  lea r8, [rsp + 0xbf0]
+  1400cfae9  mov rdx, rbx
+  1400cfaec  mov rcx, rdi
+  1400cfaef  call 0x1404eee80                                     ; sub_1404eee80
+  1400cfaf4  mov rdx, rbx
+  1400cfaf7  mov rcx, rdi
+  1400cfafa  call 0x1404ef0f0                                     ; sub_1404ef0f0
+  1400cfaff  mov rax, qword ptr [rbx + 0xa8]
+  1400cfb06  mov qword ptr [rsi + 0x128], rax
+  1400cfb0d  movups xmm0, xmmword ptr [rbx + 0xb0]
+  1400cfb14  movups xmmword ptr [rsi + 0x130], xmm0
+loc_1400cfb1b:
+  1400cfb1b  mov rcx, qword ptr [rsi + 0x128]
+  1400cfb22  test rcx, rcx
+  1400cfb25  je loc_1400cfb34
+  1400cfb27  call 0x1404ea640                                     ; sub_1404ea640
+  1400cfb2c  mov rcx, rax
+  1400cfb2f  test rax, rax
+  1400cfb32  jne loc_1400cfb63
+loc_1400cfb34:
+  1400cfb34  lea rcx, [rsi + 0x130]
+  1400cfb3b  cmp qword ptr [rcx], rbp
+  1400cfb3e  je loc_1400cfb70
+  1400cfb40  cmp qword ptr [rcx + 8], rbp
+  1400cfb44  je loc_1400cfb70
+  1400cfb46  mov dl, 1
+  1400cfb48  call 0x1404ea650                                     ; sub_1404ea650
+  1400cfb4d  mov rcx, rax
+  1400cfb50  test rax, rax
+  1400cfb53  je loc_1400cfb70
+  1400cfb55  mov rax, qword ptr [rax + 0xa8]
+  1400cfb5c  mov qword ptr [rsi + 0x128], rax
+loc_1400cfb63:
+  1400cfb63  cmp byte ptr [rcx + 0xcb], bpl
+  1400cfb6a  je loc_1400cff59
+loc_1400cfb70:
+  1400cfb70  call 0x1400cab80                                     ; fight_ui_get
+  1400cfb75  mov rcx, rax
+  1400cfb78  call 0x1401ac8a0                                     ; sub_1401ac8a0
+  1400cfb7d  mov edx, 9
+  1400cfb82  mov byte ptr [rax + 0x1f9], bpl
+  1400cfb89  jmp loc_1400cff4d
+loc_1400cfb8e:
+    ; case 9  (switch at 0x1400cf709)
+  1400cfb8e  test edx, edx
+  1400cfb90  jne loc_1400cfc77
+  1400cfb96  mov rdx, qword ptr [rip + 0xb2d853]                  ; 0x140bfd3f0 g_game
+  1400cfb9d  mov rcx, rbp
+  1400cfba0  test rdx, rdx
+  1400cfba3  lea rax, [rdx + 0x500]
+  1400cfbaa  cmovne rcx, rax
+  1400cfbae  call 0x1401215a0                                     ; sub_1401215a0
+  1400cfbb3  test al, al
+  1400cfbb5  je loc_1400cfc77
+  1400cfbbb  movzx r15d, word ptr [rsi + 0x194]
+  1400cfbc3  call 0x1400c14b0                                     ; sub_1400c14b0
+  1400cfbc8  lea r8, [rip + 0x61eee9]                             ; 0x1406eeab8 "FightActDSkill"
+  1400cfbcf  mov rdx, rax
+  1400cfbd2  lea rcx, [rsp + 0xbf0]
+  1400cfbda  call 0x1400c23d0                                     ; sub_1400c23d0
+  1400cfbdf  mov r14, rax
+  1400cfbe2  call 0x1403a41f0                                     ; game_alloc
+  1400cfbe7  lea r8, [rsp + 0xbf0]
+  1400cfbef  mov edx, 0x1a8
+  1400cfbf4  mov rdi, rax
+  1400cfbf7  mov rcx, qword ptr [rax]
+  1400cfbfa  mov r9, qword ptr [rcx + 8]
+  1400cfbfe  mov rcx, rax
+  1400cfc01  call r9
+  1400cfc04  mov rbx, rax
+  1400cfc07  test rax, rax
+  1400cfc0a  je loc_1400cfc37
+  1400cfc0c  xor r8d, r8d
+  1400cfc0f  movzx edx, r15w
+  1400cfc13  mov rcx, rax
+  1400cfc16  call 0x1400c6a00                                     ; sub_1400c6a00
+  1400cfc1b  lea rax, [rip + 0x61d146]                            ; 0x1406ecd68 vtable fight::FightActDSkill
+  1400cfc22  mov dword ptr [rbx + 0x1a0], ebp
+  1400cfc28  mov qword ptr [rbx], rax
+  1400cfc2b  mov dword ptr [rbx + 0x1a4], 0xb
+  1400cfc35  jmp loc_1400cfc3a
+loc_1400cfc37:
+  1400cfc37  mov rbx, rbp
+loc_1400cfc3a:
+  1400cfc3a  mov r9, rdi
+  1400cfc3d  lea r8, [rsp + 0xbf0]
+  1400cfc45  mov rdx, rbx
+  1400cfc48  mov rcx, r14
+  1400cfc4b  call 0x1404eee80                                     ; sub_1404eee80
+  1400cfc50  mov rdx, rbx
+  1400cfc53  mov rcx, r14
+  1400cfc56  call 0x1404ef0f0                                     ; sub_1404ef0f0
+  1400cfc5b  mov rax, qword ptr [rbx + 0xa8]
+  1400cfc62  mov qword ptr [rsi + 0x128], rax
+  1400cfc69  movups xmm0, xmmword ptr [rbx + 0xb0]
+  1400cfc70  movups xmmword ptr [rsi + 0x130], xmm0
+loc_1400cfc77:
+  1400cfc77  mov rcx, qword ptr [rsi + 0x128]
+  1400cfc7e  test rcx, rcx
+  1400cfc81  je loc_1400cfc90
+  1400cfc83  call 0x1404ea640                                     ; sub_1404ea640
+  1400cfc88  mov rcx, rax
+  1400cfc8b  test rax, rax
+  1400cfc8e  jne loc_1400cfcbf
+loc_1400cfc90:
+  1400cfc90  lea rcx, [rsi + 0x130]
+  1400cfc97  cmp qword ptr [rcx], rbp
+  1400cfc9a  je loc_1400cfccc
+  1400cfc9c  cmp qword ptr [rcx + 8], rbp
+  1400cfca0  je loc_1400cfccc
+  1400cfca2  mov dl, 1
+  1400cfca4  call 0x1404ea650                                     ; sub_1404ea650
+  1400cfca9  mov rcx, rax
+  1400cfcac  test rax, rax
+  1400cfcaf  je loc_1400cfccc
+  1400cfcb1  mov rax, qword ptr [rax + 0xa8]
+  1400cfcb8  mov qword ptr [rsi + 0x128], rax
+loc_1400cfcbf:
+  1400cfcbf  cmp byte ptr [rcx + 0xcb], bpl
+  1400cfcc6  je loc_1400cff59
+loc_1400cfccc:
+  1400cfccc  mov edx, 0xa
+  1400cfcd1  jmp loc_1400cff4d
+loc_1400cfcd6:
+    ; case 10  (switch at 0x1400cf709)
+  1400cfcd6  mov rcx, rsi
+  1400cfcd9  call 0x1400cdad0                                     ; attack_declared_events
+  1400cfcde  jmp loc_1400cff59
+loc_1400cfce3:
+    ; case 11  (switch at 0x1400cf709)
+  1400cfce3  mov rcx, rsi
+  1400cfce6  call 0x1400cf0a0                                     ; sub_1400cf0a0
+  1400cfceb  jmp loc_1400cff59
+loc_1400cfcf0:
+    ; case 12  (switch at 0x1400cf709)
+  1400cfcf0  test edx, edx
+  1400cfcf2  jne loc_1400cfd4b
+  1400cfcf4  mov rbx, qword ptr [rip + 0xb2d6f5]                  ; 0x140bfd3f0 g_game
+  1400cfcfb  movzx edi, word ptr [rsi + 0x194]
+  1400cfd02  call 0x1400c14b0                                     ; sub_1400c14b0
+  1400cfd07  lea rcx, [rbx + 0x528]
+  1400cfd0e  test rbx, rbx
+  1400cfd11  mov r9d, 0xf
+  1400cfd17  movzx r8d, di
+  1400cfd1b  cmovne rbp, rcx
+  1400cfd1f  mov rdx, rax
+  1400cfd22  mov rcx, rbp
+  1400cfd25  call 0x140158a80                                     ; sub_140158a80
+  1400cfd2a  test rax, rax
+  1400cfd2d  je loc_1400cfd4b
+  1400cfd2f  mov rcx, qword ptr [rax + 0xa8]
+  1400cfd36  mov qword ptr [rsi + 0x128], rcx
+  1400cfd3d  movups xmm0, xmmword ptr [rax + 0xb0]
+  1400cfd44  movups xmmword ptr [rsi + 0x130], xmm0
+loc_1400cfd4b:
+  1400cfd4b  mov rcx, qword ptr [rsi + 0x128]
+  1400cfd52  test rcx, rcx
+  1400cfd55  je loc_1400cfd64
+  1400cfd57  call 0x1404ea640                                     ; sub_1404ea640
+  1400cfd5c  mov rcx, rax
+  1400cfd5f  test rax, rax
+  1400cfd62  jne loc_1400cfd95
+loc_1400cfd64:
+  1400cfd64  lea rcx, [rsi + 0x130]
+  1400cfd6b  cmp qword ptr [rcx], 0
+  1400cfd6f  je loc_1400cfda2
+  1400cfd71  cmp qword ptr [rcx + 8], 0
+  1400cfd76  je loc_1400cfda2
+  1400cfd78  mov dl, 1
+  1400cfd7a  call 0x1404ea650                                     ; sub_1404ea650
+  1400cfd7f  mov rcx, rax
+  1400cfd82  test rax, rax
+  1400cfd85  je loc_1400cfda2
+  1400cfd87  mov rax, qword ptr [rax + 0xa8]
+  1400cfd8e  mov qword ptr [rsi + 0x128], rax
+loc_1400cfd95:
+  1400cfd95  cmp byte ptr [rcx + 0xcb], 0
+  1400cfd9c  je loc_1400cff59
+loc_1400cfda2:
+  1400cfda2  mov edx, 0xf
+  1400cfda7  jmp loc_1400cff4d
+loc_1400cfdac:
+    ; case 13  (switch at 0x1400cf709)
+  1400cfdac  test edx, edx
+  1400cfdae  jne loc_1400cfea9
+  1400cfdb4  mov rcx, qword ptr [rip + 0xb2d635]                  ; 0x140bfd3f0 g_game
+  1400cfdbb  mov rdx, rbp
+  1400cfdbe  test rcx, rcx
+  1400cfdc1  lea rax, [rcx + 0x6b0]
+  1400cfdc8  mov rcx, rbp
+  1400cfdcb  cmovne rdx, rax
+  1400cfdcf  test rdx, rdx
+  1400cfdd2  je loc_1400cfdd8
+  1400cfdd4  lea rcx, [rdx + 0x60]
+loc_1400cfdd8:
+  1400cfdd8  mov dl, 1
+  1400cfdda  call 0x14014df00                                     ; battle_attacker
+  1400cfddf  mov rdi, rax
+  1400cfde2  test rax, rax
+  1400cfde5  je loc_1400cfea9
+  1400cfdeb  movzx r12d, word ptr [rsi + 0x194]
+  1400cfdf3  call 0x1400c14b0                                     ; sub_1400c14b0
+  1400cfdf8  lea r8, [rip + 0x61ece9]                             ; 0x1406eeae8 "FightActRest"
+  1400cfdff  mov rdx, rax
+  1400cfe02  lea rcx, [rsp + 0xbf0]
+  1400cfe0a  call 0x1400c23d0                                     ; sub_1400c23d0
+  1400cfe0f  mov r15, rax
+  1400cfe12  call 0x1403a41f0                                     ; game_alloc
+  1400cfe17  lea r8, [rsp + 0xbf0]
+  1400cfe1f  mov edx, 0x1a0
+  1400cfe24  mov r14, rax
+  1400cfe27  mov rcx, qword ptr [rax]
+  1400cfe2a  mov r9, qword ptr [rcx + 8]
+  1400cfe2e  mov rcx, rax
+  1400cfe31  call r9
+  1400cfe34  mov rbx, rax
+  1400cfe37  test rax, rax
+  1400cfe3a  je loc_1400cfe69
+  1400cfe3c  mov rdx, rdi
+  1400cfe3f  lea rcx, [rsp + 0x20]
+  1400cfe44  call 0x140119920                                     ; card_ref_init
+  1400cfe49  xor r9d, r9d
+  1400cfe4c  lea r8, [rsp + 0x20]
+  1400cfe51  movzx edx, r12w
+  1400cfe55  mov rcx, rbx
+  1400cfe58  call 0x1400c68a0                                     ; sub_1400c68a0
+  1400cfe5d  lea rax, [rip + 0x61fa44]                            ; 0x1406ef8a8 vtable fight::FightActRest
+  1400cfe64  mov qword ptr [rbx], rax
+  1400cfe67  jmp loc_1400cfe6c
+loc_1400cfe69:
+  1400cfe69  mov rbx, rbp
+loc_1400cfe6c:
+  1400cfe6c  mov r9, r14
+  1400cfe6f  lea r8, [rsp + 0xbf0]
+  1400cfe77  mov rdx, rbx
+  1400cfe7a  mov rcx, r15
+  1400cfe7d  call 0x1404eee80                                     ; sub_1404eee80
+  1400cfe82  mov rdx, rbx
+  1400cfe85  mov rcx, r15
+  1400cfe88  call 0x1404ef0f0                                     ; sub_1404ef0f0
+  1400cfe8d  mov rax, qword ptr [rbx + 0xa8]
+  1400cfe94  mov qword ptr [rsi + 0x128], rax
+  1400cfe9b  movups xmm0, xmmword ptr [rbx + 0xb0]
+  1400cfea2  movups xmmword ptr [rsi + 0x130], xmm0
+loc_1400cfea9:
+  1400cfea9  mov rcx, qword ptr [rsi + 0x128]
+  1400cfeb0  test rcx, rcx
+  1400cfeb3  je loc_1400cfec2
+  1400cfeb5  call 0x1404ea640                                     ; sub_1404ea640
+  1400cfeba  mov rcx, rax
+  1400cfebd  test rax, rax
+  1400cfec0  jne loc_1400cfefd
+loc_1400cfec2:
+  1400cfec2  lea rcx, [rsi + 0x130]
+  1400cfec9  cmp qword ptr [rcx], rbp
+  1400cfecc  je loc_1400cfda2
+  1400cfed2  cmp qword ptr [rcx + 8], rbp
+  1400cfed6  je loc_1400cfda2
+  1400cfedc  mov dl, 1
+  1400cfede  call 0x1404ea650                                     ; sub_1404ea650
+  1400cfee3  mov rcx, rax
+  1400cfee6  test rax, rax
+  1400cfee9  je loc_1400cfda2
+  1400cfeef  mov rax, qword ptr [rax + 0xa8]
+  1400cfef6  mov qword ptr [rsi + 0x128], rax
+loc_1400cfefd:
+  1400cfefd  cmp byte ptr [rcx + 0xcb], bpl
+  1400cff04  je loc_1400cff59
+  1400cff06  mov edx, 0xf
+  1400cff0b  jmp loc_1400cff4d
+loc_1400cff0d:
+    ; case 14  (switch at 0x1400cf709)
+  1400cff0d  mov rcx, qword ptr [rip + 0xb2d4dc]                  ; 0x140bfd3f0 g_game
+  1400cff14  mov rdx, rbp
+  1400cff17  test rcx, rcx
+  1400cff1a  lea rax, [rcx + 0x6b0]
+  1400cff21  cmovne rdx, rax
+  1400cff25  test rdx, rdx
+  1400cff28  je loc_1400cff2e
+  1400cff2a  lea rbp, [rdx + 0x60]
+loc_1400cff2e:
+  1400cff2e  mov rcx, rbp
+  1400cff31  call 0x14014d900                                     ; sub_14014d900
+  1400cff36  mov edx, 0xf
+  1400cff3b  jmp loc_1400cff4d
+loc_1400cff3d:
+    ; case 15  (switch at 0x1400cf709)
+  1400cff3d  mov rax, qword ptr [rsi]
+  1400cff40  mov rcx, rsi
+  1400cff43  call qword ptr [rax + 0x120]
+  1400cff49  jmp loc_1400cff59
+loc_1400cff4b:
+    ; default  (switch at 0x1400cf709)
+  1400cff4b  xor edx, edx
+loc_1400cff4d:
+  1400cff4d  mov rax, qword ptr [rsi]
+  1400cff50  mov rcx, rsi
+  1400cff53  call qword ptr [rax + 0x128]
+loc_1400cff59:
+  1400cff59  mov r15, qword ptr [rsp + 0xbc0]
+  1400cff61  mov r14, qword ptr [rsp + 0xbc8]
+  1400cff69  mov r12, qword ptr [rsp + 0xbd0]
+  1400cff71  mov rdi, qword ptr [rsp + 0xc00]
+  1400cff79  mov rbx, qword ptr [rsp + 0xbf8]
+  1400cff81  add rsp, 0xbd8
+  1400cff88  pop rsi
+  1400cff89  pop rbp
+  1400cff8a  ret
+  1400cff8b  nop
+; jump table: 64 bytes at 0x1400cff8c

@@ -1,0 +1,42 @@
+; sub_1402d8500  0x1402d8500-0x1402d8582  (130 bytes)
+  1402d8500  mov qword ptr [rsp + 8], rbx
+  1402d8505  mov qword ptr [rsp + 0x10], rsi
+  1402d850a  push rdi
+  1402d850b  sub rsp, 0x20
+  1402d850f  mov rbx, qword ptr [rdx + 0xd0]
+  1402d8516  mov rdi, rdx
+  1402d8519  mov rsi, rcx
+  1402d851c  test rbx, rbx
+  1402d851f  je loc_1402d8570
+  1402d8521  mov rcx, rbx
+  1402d8524  call 0x140116890                                     ; sub_140116890
+  1402d8529  movzx edx, ax
+  1402d852c  xor r8d, r8d
+  1402d852f  mov rcx, rbx
+  1402d8532  call 0x1401181e0                                     ; sub_1401181e0
+  1402d8537  test al, al
+  1402d8539  jne loc_1402d8555
+  1402d853b  mov rcx, rbx
+  1402d853e  call 0x140117490                                     ; sub_140117490
+  1402d8543  movzx edx, ax
+  1402d8546  xor r8d, r8d
+  1402d8549  mov rcx, rbx
+  1402d854c  call 0x1401181e0                                     ; sub_1401181e0
+  1402d8551  test al, al
+  1402d8553  je loc_1402d8570
+loc_1402d8555:
+  1402d8555  movzx eax, word ptr [rdi + 4]
+  1402d8559  cmp word ptr [rsi + 4], ax
+  1402d855d  setne al
+  1402d8560  mov rbx, qword ptr [rsp + 0x30]
+  1402d8565  mov rsi, qword ptr [rsp + 0x38]
+  1402d856a  add rsp, 0x20
+  1402d856e  pop rdi
+  1402d856f  ret
+loc_1402d8570:
+  1402d8570  mov rbx, qword ptr [rsp + 0x30]
+  1402d8575  xor al, al
+  1402d8577  mov rsi, qword ptr [rsp + 0x38]
+  1402d857c  add rsp, 0x20
+  1402d8580  pop rdi
+  1402d8581  ret

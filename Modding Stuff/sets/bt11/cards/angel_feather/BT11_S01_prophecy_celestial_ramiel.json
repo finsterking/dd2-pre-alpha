@@ -1,0 +1,71 @@
+{
+  "code": "BT11/S01",
+  "id": 13401,
+  "base": "BT09/005",
+  "ability_table": "BT09",
+  "name": "Prophecy Celestial, Ramiel",
+  "name_jp": "神託の守護天使 レミエル",
+  "reading_jp": "神託の守護天使 レミエル",
+  "flavor": "",
+  "illustrator": "三好載克",
+  "art": "../../art/printed/BT11_S01_en.png",
+  "art_jp": "../../art/printed/BT11_S01_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 4,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 9,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Whip"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB01/034#2",
+      "steps": {
+        "1": "EB01/034#2:0"
+      },
+      "entries": {
+        "steps[0].selects[0]": "BT06/011#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT06/011#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT07/048#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "triggers[0].filter_value": 4,
+        "steps[1].effects[0].amount": 10000
+      },
+      "text": "{AUTO}{LB:4}(This ability is active if you have four or more damage):When an <<Angel Feather>> rides this unit, choose a card from your damage zone, put it into your hand, and put the top card of your deck into your damage zone, and choose your vanguard, and that unit gets {POWER}10000 until end of turn.",
+      "text_jp": "{AUTO}{LB:4}（あなたのダメージが４枚以上で有効）：《エンジェルフェザー》がこのユニットにライドした時、あなたのダメージゾーンから１枚選び、手札に加え、あなたの山札の上から１枚をダメージゾーンに置き、あなたのヴァンガードを１枚選び、そのターン中、{POWER}10000。",
+      "_hand": true
+    },
+    {
+      "from": "BT04/018#1",
+      "text": "{AUTO}{{VC}}:When this unit attacks a vanguard, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}2000。",
+      "_todo": true,
+      "_preview": "same text as BT04/018#1"
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "BT11/001"
+}

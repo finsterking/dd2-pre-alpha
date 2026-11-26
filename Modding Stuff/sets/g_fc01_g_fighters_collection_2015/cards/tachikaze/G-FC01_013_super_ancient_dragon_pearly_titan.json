@@ -1,0 +1,75 @@
+{
+  "code": "G-FC01/013",
+  "id": 31483,
+  "base": "BT08/016",
+  "ability_table": "BT09",
+  "name": "Super Ancient Dragon, Pearly Titan",
+  "name_jp": "超古代竜 パーリータイタン",
+  "reading_jp": "超古代竜 パーリータイタン",
+  "flavor": "",
+  "illustrator": "瞑丸イヌチヨ",
+  "art": "../../art/printed/G-FC01_013_en.png",
+  "art_jp": "../../art/printed/G-FC01_013_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 10,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 41,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように1枚以上選び、捨てる]裏のこのカードを {VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:5383#1",
+      "set": {
+        "steps[0].conditions[0].filter_value": 219,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x360006",
+        "steps[0].effects[2].action": 381,
+        "steps[0].effects[2].amount": 0,
+        "steps[0].effects[2].amount2": 0,
+        "steps": 2,
+        "steps[1].conditions_count": 1,
+        "steps[1].conditions[0].kind": 124,
+        "steps[1].conditions[0].count": 20000,
+        "steps[1].conditions[0].count_compare": 1,
+        "steps[1].effects_count": 1,
+        "steps[1].effects[0].target": "0x210000",
+        "steps[1].effects[0].action": 3,
+        "steps[1].effects[0].amount": 1,
+        "steps[1].effects[0].duration": 1
+      },
+      "_note": "Super row 5383#1 (placed on VC, Ancient Dragon heart: one rear-guard of each player retired, this unit + the original power of the retired units): their action 986 -> 381 (status Power + the original power of the cards this ability retired, exe per_x 0x1402f8a0c); step 1: condition 124 (that increase >= 20000) -> critical +1",
+      "text": "{AUTO}:When this unit is placed on {VC}, if you have a heart card with \"Ancient Dragon\" in its card name, choose one of each player's rear-guards, retire them, and increase this unit's {i:11} by the sum of the original {i:11} of the units retired with this effect. Then, if the {i:11} increased with this effect is 20000 or greater, this unit gets {CRIT}1 until end of turn.",
+      "text_jp": "{AUTO}：このユニットが {VC}に登場した時、あなたのカード名に「古代竜」を含むハーツカードがあるなら、すべてのファイターのリアガードを１枚ずつ選び、退却させ、そのターン中、このユニットのパワーを増やす。増やす数値は、この効果で退却させたユニットの元々のパワーの合計である。さらに、この効果で増やしたパワーが20000以上なら、そのターン中、このユニットの{CRIT}１。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dinodragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "gfc01_013",
+    "base_score": 188
+  }
+}

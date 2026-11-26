@@ -1,0 +1,70 @@
+{
+  "code": "G-FC02/023",
+  "id": 22173,
+  "base": "BT09/013",
+  "ability_table": "BT09",
+  "name": "Omniscience Dragon, Cath Palug",
+  "name_jp": "全智竜 キャスパリーグ",
+  "reading_jp": "全智竜 キャスパリーグ",
+  "flavor": "",
+  "illustrator": "山﨑奈苗",
+  "art": "../../art/printed/G-FC02_023_en.png",
+  "art_jp": "../../art/printed/G-FC02_023_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 66,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:25947#1",
+      "_note": "Super mod row G-FC02/023#1 (their card 25947), imported as is; remapped steps[0].conditions[0].filter_value = 467, steps[0].conditions[0].kind = 5, steps[0].conditions[0].zone = 0x360006",
+      "set": {
+        "steps[0].conditions[0].filter_value": 467,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x360006"
+      },
+      "text": "{AUTO}{{VC}}:[{CB:1}] When your rear-guard attacks a vanguard, if you have a heart card with \"Honorary Professor\" in its card name, you may pay the cost. If you do, choose up to one of your rear-guards, it gets {POWER}4000 until end of turn, and at the end of that turn, draw a card, and retire that unit.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]あなたのリアガードがヴァンガードにアタックした時、あなたの「特別名誉博士」を含むハーツカードがあるなら、コストを払ってよい。払ったら、あなたのリアガードを１枚まで選び、そのターン中、{POWER}4000し、そのターンの終了時、１枚引き、そのユニットを退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "super:25947#2",
+      "_note": "Super mod hidden row G-FC02/023#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Wild Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "gfc02_023",
+    "base_score": 189
+  }
+}

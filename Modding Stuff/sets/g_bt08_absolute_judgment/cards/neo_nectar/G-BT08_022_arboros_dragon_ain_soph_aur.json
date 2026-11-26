@@ -1,0 +1,85 @@
+{
+  "code": "G-BT08/022",
+  "id": 22692,
+  "base": "BT05/009",
+  "ability_table": "BT09",
+  "name": "Arboros Dragon, Ain Soph Aur",
+  "name_jp": "アルボロス・ドラゴン “創聖樹”",
+  "reading_jp": "アルボロス・ドラゴン “創聖樹”",
+  "flavor": "",
+  "illustrator": "三好載克",
+  "art": "../../art/printed/G-BT08_022_en.png",
+  "art_jp": "../../art/printed/G-BT08_022_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 59,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:14475#1",
+      "_note": "Super mod row G-BT08/022#1 (their card 14475), imported as is; remapped steps[1].conditions[0].filter_value = 481, steps[1].conditions[0].kind = 5, steps[1].conditions[0].zone = 0x360006",
+      "set": {
+        "steps[1].conditions[0].filter_value": 481,
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[0].zone": "0x360006"
+      },
+      "text": "{ACT}{{VC}}{1/TURN}:[{SB:1}] If you have a heart card with \"Arboros\" in its card name, until end of turn, this unit gets \"{AUTO}{{VC}}:When this unit attacks, choose one of your rear-guards, search your deck for up to one card with the same card name as that unit, call it to {RC}, and shuffle your deck.\" and \"{CONT}{{VC}}{GB:2}:All of the units in your front row with \"Arboros\" in its card name get {POWER}5000.\".",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{SB:1}]あなたの「アルボロス」を含むハーツカードがあるなら、そのターン中、このユニットは『{AUTO}【{VC}】：このユニットがアタックした時、あなたのリアガードを１枚選び、山札からそのユニットと同名のカードを１枚まで探し、{RC}にコールし、山札をシャッフルする。』と『{CONT}【{VC}】{GB:2}：あなたの前列の「アルボロス」を含むユニットすべての{POWER}5000。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:14475#2",
+      "_note": "Super mod hidden row G-BT08/022#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:14475#3",
+      "_note": "Super mod hidden row G-BT08/022#3 (granted)",
+      "set": {
+        "steps[0].effects[0].target_filter_value": 481,
+        "keyword": 16,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Forest Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT08_022EN",
+    "base_score": 203
+  }
+}

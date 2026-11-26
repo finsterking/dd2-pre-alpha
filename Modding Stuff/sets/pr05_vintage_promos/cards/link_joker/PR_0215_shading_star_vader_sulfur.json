@@ -1,0 +1,79 @@
+{
+  "code": "PR/0215",
+  "id": 27217,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Shading Star-vader, Sulfur",
+  "name_jp": "遮光の星輝兵 サルファー",
+  "reading_jp": "遮光の星輝兵 サルファー",
+  "flavor": "",
+  "illustrator": "Hirokorin",
+  "art": "../../art/printed/PR_0215_en.png",
+  "art_jp": "../../art/printed/PR_0215_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 28,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "_note": "BT13/081#0 ([CB1 & soul] an opponent's locked card is unlocked in their end phase: lock it again) without the clan-vanguard condition",
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].costs[1]": "BT02/048#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "D-SS09/001#0:steps[0].effects[0]",
+        "steps[1].selects[0]": "DZ-BT03/035#1:steps[1].selects[0]",
+        "steps[1].effects[0]": "D-SS04/001#1:steps[0].effects[0]"
+      },
+      "set": {
+        "steps[0].conditions[0].kind": 1062,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 15,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "flags": "0x10000",
+        "steps": 2,
+        "triggers[0].event": "0x10100f2",
+        "steps[0].effects[0].target": "0x2e0000",
+        "steps[1].selects[0].chooser": 0
+      },
+      "from": "BT04/010#0",
+      "steps": {
+        "1": "BT04/010#0:0"
+      },
+      "clear": [
+        "steps[1].conditions[0]"
+      ],
+      "_close": "exact (same row as BT17/129)",
+      "text": "{AUTO}{{RC}}:[{CB:1} & Put this unit into your soul] When your opponent's locked card is unlocked during your opponent's end phase, you may pay the cost. If you do, lock that unit.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}，このユニットをソウルに置く]相手のエンドフェイズ中、相手の呪縛カードが解呪された時、コストを払ってよい。払ったら、そのユニットを呪縛する。（呪縛されたカードは、裏向きになり何もできない。持ち主の次のターンの終わりに表に戻る）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyberoid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0215",
+    "base_score": 139
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "code": "G-BT07/069",
+  "id": 23069,
+  "base": "BT01/049",
+  "ability_table": "BT09",
+  "name": "Seal Dragon, Doskin",
+  "name_jp": "封竜 ドスキン",
+  "reading_jp": "封竜 ドスキン",
+  "flavor": "",
+  "illustrator": "ショースケ",
+  "art": "../../art/printed/G-BT07_069_en.png",
+  "art_jp": "../../art/printed/G-BT07_069_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 60,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31212#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 215,
+        "steps[1].effects[0].action": 918,
+        "steps[1].effects[0].cond_kind": 0,
+        "triggers[0].event": 74,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 2,
+        "triggers[0].filter": 18,
+        "triggers[0].filter_value": 2,
+        "triggers[0].filter2": 19,
+        "triggers[0].filter2_value": 2,
+        "steps[0].selects_count": 1,
+        "steps[0].selects[0].zone": "0x70003",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].amount": 0
+      },
+      "_note": "Super row 31212#0 on event 74 (opponent's unit placed on RC) + grade == 2 (filters 18 / 19), Seal Dragon VG: CC1, another RG +2000 per opponent's grade 2 unit (918) EOT; CC1 in the retail shape (select 0x70003 + action 6 on 0x1b, step 0)",
+      "_close": "exact (retail event 74; any call source: check in vgsim)",
+      "text": "{AUTO}{{RC}}:When your opponent's grade 2 unit is placed on {RC}, if you have a vanguard with \"Seal Dragon\" in its card name, {CC:1}. Then, choose one of your other rear-guards, and it gets {POWER}2000 for each of your opponent's grade 2 units until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：相手の、グレード２のユニットが{RC}に登場した時、あなたの「封竜」を含むヴァンガードがいるなら、あなたは{CC:1}。さらに、他のあなたのリアガードを１枚選び、そのターン中、相手のグレード２のユニット１枚につき、{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Flame Dragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT07_069EN",
+    "base_score": 203
+  }
+}

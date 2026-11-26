@@ -1,0 +1,62 @@
+{
+  "code": "MB/068",
+  "id": 27330,
+  "base": "BT09/042",
+  "ability_table": "BT09",
+  "name": "Slapstick Worker",
+  "name_jp": "ハリセン・ワーカー",
+  "reading_jp": "ハリセン・ワーカー",
+  "flavor": "",
+  "illustrator": "デザイン/大塚英和 イラスト/石田バル",
+  "art": "../../art/printed/MB_068_en.png",
+  "art_jp": "../../art/printed/MB_068_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 14,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only: Super row 17270#0 flagged",
+      "_close": "INEXACT: text only (action 905 amount 1 / 1: no mapping; action 905 amount 2 / 1: no mapping; action 905 amount 3 / 1: no mapping)",
+      "text": "{ACT}{{RC}}{GB:1}:[{REST} this unit] Choose this unit and all of your other units in the same column or row, and they get {POWER}2000 until end of turn. This unit cannot {STAND} during your next stand phase.",
+      "text_jp": "{ACT}【{RC}】{GB:1}：[このユニットを{REST}する]このユニットと同じ、横列と縦列にいる他のあなたのユニットをすべて選び、そのターン中、{POWER}2000。このユニットは次のあなたのスタンドフェイズに{STAND}しない。",
+      "_hand": true
+    },
+    {
+      "from": "super:17270#1",
+      "_note": "Super mod row MB/068#1 (their card 17270), imported as is",
+      "text": "{ACT}{{RC}}:[Choose two of your other rear-guards, and {REST} them] {STAND} this unit.",
+      "text_jp": "{ACT}【{RC}】：[他のあなたのリアガードを２枚選び、{REST}する]このユニットを{STAND}する。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gearoid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "mb_068",
+    "base_score": 139
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "code": "G-FC03/034",
+  "id": 22575,
+  "base": "BT09/009",
+  "ability_table": "BT09",
+  "name": "Ambush Demon Stealth Fiend, Hougen Wing",
+  "name_jp": "伏魔忍妖 ホウゲンウイング",
+  "reading_jp": "伏魔忍妖 ホウゲンウイング",
+  "flavor": "",
+  "illustrator": "touge369",
+  "art": "../../art/printed/G-FC03_034_en.png",
+  "art_jp": "../../art/printed/G-FC03_034_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 52,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31129#0",
+      "_note": "Super mod row G-FC03/034#0 (their card 31129), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "{i:60}(Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "{i:60}（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンの表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:31129#1",
+      "set": {
+        "steps[1].effects[1].cond_kind": 0,
+        "steps[1].effects[1].cond_zone": 0,
+        "steps[1].effects[1].cond_grade": 0,
+        "steps[1].effects[1].cond_count": 0,
+        "steps[1].effects[1].replace_value": 0,
+        "steps[1].effects[1].amount2": 0,
+        "steps[1].effects[1].target": "0x1f0000",
+        "steps[1].effects[1].action": 88,
+        "steps[1].effects[1].amount": 2,
+        "steps[1].effects[1].duration": 2,
+        "steps[1].effects[2].cond_kind": 0,
+        "steps[1].effects[2].cond_zone": 0,
+        "steps[1].effects[2].cond_grade": 0,
+        "steps[1].effects[2].cond_count": 0,
+        "steps[1].effects[2].replace_value": 0,
+        "steps[1].effects[2].amount2": 0,
+        "steps[1].effects[2].target": 1,
+        "steps[1].effects[2].action": 12,
+        "steps[1].effects[2].amount": 0,
+        "steps[1].effects[2].duration": 0
+      },
+      "_note": "Super row 31129#1 (placed on GC: one of your grade >= 1 RGs; deck card with its name (0x5001f) called to GC (136), row 2 on it until end of that battle, shuffle: their grant/shuffle order swapped)",
+      "_close": "exact",
+      "text": "{AUTO}:When this unit is placed on {GC}, choose one of your grade 1 or greater rear-guards. Search your deck for up to one card with the same card name as the chosen unit, call it to {GC}, shuffle your deck, and until end of that battle, that unit gets \"{AUTO}:When this unit is put into the drop zone from {GC}, put this card on the bottom of your deck.\".",
+      "text_jp": "{AUTO}：このユニットが{GC}に登場した時、あなたのグレード１以上のリアガードを１枚選ぶ。山札から選んだユニットと同名のカードを１枚まで探し、{GC}にコールし、山札をシャッフルし、そのバトル中、そのユニットに『{AUTO}：このユニットが{GC}からドロップゾーンに置かれた時、このカードを山札の下に置く。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:31129#2",
+      "_note": "Super mod hidden row G-FC03/034#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "RR",
+    "img": "gfc03_034",
+    "base_score": 189
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "code": "BT16/114",
+  "id": 17914,
+  "base": "BT09/031",
+  "ability_table": "BT09",
+  "name": "Diverging Deletor, Newark",
+  "name_jp": "分岐する根絶者 ヌヲーク",
+  "reading_jp": "分岐する根絶者 ヌヲーク",
+  "flavor": "",
+  "illustrator": "ToMo",
+  "art": "../../art/printed/BT16_114_en.png",
+  "art_jp": "../../art/printed/BT16_114_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 6,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "triggers[0].event": 14,
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "BT04/013#0 (another of your units +N EOT) on RC, event 14 (this unit's attack hits a vanguard), +3000",
+      "text": "{AUTO}{{RC}}:When this unit's attack hits a vanguard, choose another of your units, and that unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：このユニットのアタックがヴァンガードにヒットした時、他のあなたのユニットを１枚選び、そのターン中、{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Alien"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT16_114EN",
+    "base_score": 139
+  }
+}

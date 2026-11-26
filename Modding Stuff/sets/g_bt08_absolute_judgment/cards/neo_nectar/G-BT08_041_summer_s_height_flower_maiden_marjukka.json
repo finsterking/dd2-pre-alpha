@@ -1,0 +1,96 @@
+{
+  "code": "G-BT08/041",
+  "id": 22711,
+  "base": "BT05/009",
+  "ability_table": "BT09",
+  "name": "Summer's Height Flower Maiden, Marjukka",
+  "name_jp": "盛暑の花乙女 マルユッカ",
+  "reading_jp": "盛暑の花乙女 マルユッカ",
+  "flavor": "",
+  "illustrator": "wild boad 33",
+  "art": "../../art/printed/G-BT08_041_en.png",
+  "art_jp": "../../art/printed/G-BT08_041_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 54,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14494#0",
+      "set": {
+        "keyword": 15,
+        "triggers[0].event": 962,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 2,
+        "triggers[0].filter": 8,
+        "triggers[0].filter_value": 52,
+        "triggers[0].filter2": 907,
+        "triggers[0].filter2_value": "0x7c",
+        "steps[0].conditions_count": 0,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0,
+        "steps[0].conditions[0].subject_value": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "_note": "Super row 14494#0 on test event 962: your bloom rear-guard chosen by the opponent's card effect -> SB1, draw 1",
+      "_close": "exact (event 962, gc1.c gfix round 2; INFERRED by gfix-engine-2: fires on effect selects, not costs)",
+      "text": "{AUTO}{{VC}}{1/TURN}{GB:1}:{SB:1} When your rear-guard with the bloom ability is chosen by your opponent's card effect, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}【{VC}】{1/TURN}{GB:1}：[{SB:1}]相手のカードの効果で、あなたの開花能力を持つリアガードが選ばれた時、コストを払ってよい。払ったら、１枚引く。",
+      "_hand": true
+    },
+    {
+      "from": "super:14494#1",
+      "_note": "Super mod row G-BT08/041#1 (their card 14494), imported as is; remapped triggers[0].event = 64, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 1, triggers[0].filter2 = 0, triggers[0].filter2_value = 0, triggers[0].filter_value = 22711, steps[0].effects[1].cond_filter_value = 22713",
+      "set": {
+        "triggers[0].event": 64,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[0].filter_value": 22711,
+        "steps[0].effects[1].cond_filter_value": 22713
+      },
+      "text": "Bloom-{AUTO}{{VC}/{RC}}:When your other \"Summer's Height Flower Maiden, Marjukka\" is placed on {RC}, choose one of your other units, until end of turn, it gets {POWER}3000, and if that unit is named \"Sunwheel Maiden, Rauni\", it gets \"{AUTO}{{RC}}:When this unit's attack hits a vanguard, draw a card, and {SC:1}.\".",
+      "text_jp": "開花-{AUTO}【{VC}/{RC}】：他のあなたの「盛暑の花乙女 マルユッカ」が{RC}に登場した時、このユニット以外のあなたのユニットを１枚選び、そのターン中、{POWER}3000し、そのユニットが「日車の乙女 ラウニ」なら、『{AUTO}【{RC}】：このユニットのアタックがヴァンガードにヒットした時、１枚引き、{SC:1}。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:14494#2",
+      "_note": "Super mod hidden row G-BT08/041#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT08_041EN",
+    "base_score": 203
+  }
+}

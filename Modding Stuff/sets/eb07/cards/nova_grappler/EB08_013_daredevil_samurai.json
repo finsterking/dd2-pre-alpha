@@ -1,0 +1,64 @@
+{
+  "code": "EB08/013",
+  "id": 14763,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Daredevil Samurai",
+  "name_jp": "デアデビル・サムラーイ",
+  "reading_jp": "デアデビル・サムラーイ",
+  "flavor": "",
+  "illustrator": "ひがし",
+  "art": "../../art/printed/EB08_013_en.png",
+  "art_jp": "../../art/printed/EB08_013_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Hammer"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/074#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "triggers[0].event": 369,
+        "triggers[0].scope": 1,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 16,
+        "triggers[0].filter_value": 13,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].filter_value": 262
+      },
+      "_note": "BT04/074#0 (+3000 when this unit stands in the battle phase) with event 369 (your unit), clan 13, vanguard with Asura",
+      "_close": "exe-checked 2026-11-07 (notes/vgsim_exe_verify_20261107.md): event 369 = your unit stands in your battle phase (turn + phase checks); the clan is a trigger filter on that unit (record_filter_pairs)",
+      "text": "{AUTO}{{RC}}:During your battle phase, when your <<Nova Grappler>> becomes {STAND}, if you have a vanguard with \"Asura\" in its card name, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：あなたのバトルフェイズ中、あなたの《ノヴァグラップラー》が{STAND}した時、あなたのカード名に「アシュラ」を含むヴァンガードがいるなら、そのターン中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "EB08_013EN",
+    "base_score": 209
+  }
+}

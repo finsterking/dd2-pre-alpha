@@ -1,0 +1,84 @@
+{
+  "code": "G-TCB02/010",
+  "id": 23310,
+  "base": "BT09/009",
+  "ability_table": "BT09",
+  "name": "Ambush Demon Stealth Rogue, Shishiyuzuki",
+  "name_jp": "伏魔忍鬼 シシユヅキ",
+  "reading_jp": "伏魔忍鬼 シシユヅキ",
+  "flavor": "",
+  "illustrator": "白井秀実",
+  "art": "../../art/printed/G-TCB02_010_en.png",
+  "art_jp": "../../art/printed/G-TCB02_010_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 42,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31388#0",
+      "_note": "Super mod row G-TCB02/010#0 (their card 31388), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "{i:60}(Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "{i:60}（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンの表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:31388#1",
+      "set": {
+        "steps[0].conditions[1].kind": 254,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].effects_count": 2,
+        "steps[1].selects[0].zone": "0x5001f"
+      },
+      "_note": "Super row 31388#1: placed on GC in a battle your VC is attacked by the opponent's vanguard (254); up to one RG -> GC, shield +5000 EOB; deck card with its name (0x5001f) -> GC, shuffle",
+      "_close": "exact",
+      "text": "{AUTO}:When this unit is placed on {GC} during the battle that your vanguard was attacked by your opponent's vanguard, choose up to one of your rear-guards, move it to {GC}, and that unit gets {SHIELD}5000 until end of that battle. Search your deck for up to one card with the same card name as that unit, call it to {GC}, and shuffle your deck.",
+      "text_jp": "{AUTO}：あなたのヴァンガードが相手のヴァンガードにアタックされたバトル中、このユニットが{GC}に登場した時、あなたのリアガードを１枚まで選び、{GC}に移動させ、そのバトル中、そのユニットの{SHIELD}5000。山札からそのユニットと同名のカードを１枚まで探し、{GC}にコールし、山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "RR",
+    "img": "gtcb02_010",
+    "base_score": 189
+  }
+}

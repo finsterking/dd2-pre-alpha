@@ -1,0 +1,78 @@
+{
+  "code": "G-BT05/S06",
+  "id": 22126,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Jester Demonic Dragon, Lunatec Dragon",
+  "name_jp": "道化魔竜 ルナテック・ドラゴン",
+  "reading_jp": "道化魔竜 ルナテック・ドラゴン",
+  "flavor": "",
+  "illustrator": "前河悠一",
+  "art": "../../art/printed/G-BT05_S06_en.png",
+  "art_jp": "../../art/printed/G-BT05_S06_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:7540#1",
+      "_note": "Super mod row G-BT05/008#1 (their card 7540), imported as is; remapped steps[0].costs[0].filter_value = 22008",
+      "set": {
+        "steps[0].costs[0].filter_value": 22008
+      },
+      "text": "{AUTO}:[Choose a face down card named \"Jester Demonic Dragon, Lunatec Dragon\" from your G zone, and turn it face up] When this unit is placed on {VC}, you may pay the cost. If you do, until end of turn, this unit gets \"{AUTO}{{VC}}:When your unit is placed on {RC} from your soul, that unit gets {POWER}2000 until end of turn.\" and \"{CONT}{{VC}}{GB:3}:During your turn, this unit gets {CRIT}1\".",
+      "text_jp": "{AUTO}：[Ｇゾーンから裏の「道化魔竜 ルナテック・ドラゴン」を１枚選び、表にする]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、そのターン中、このユニットは『{AUTO}【{VC}】：あなたのユニットがソウルから{RC}に登場した時、そのターン中、そのユニットの{POWER}2000。』『{CONT}【{VC}】{GB:3}：あなたのターン中、このユニットの{CRIT}１。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:7540#2",
+      "_note": "Super mod hidden row G-BT05/008#2 (granted)",
+      "set": {
+        "triggers[0].grade": 0,
+        "triggers[0].event": 443,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:7540#3",
+      "_note": "Super mod hidden row G-BT05/008#3 (granted)",
+      "set": {
+        "keyword": 31,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT05/008"
+}

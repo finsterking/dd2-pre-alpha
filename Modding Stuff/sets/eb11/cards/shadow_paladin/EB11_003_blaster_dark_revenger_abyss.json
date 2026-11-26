@@ -1,0 +1,61 @@
+{
+  "code": "EB11/003",
+  "id": 9503,
+  "base": "BT04/024",
+  "ability_table": "BT09",
+  "name": "Blaster Dark Revenger \"Abyss\"",
+  "name_jp": "ブラスター・ダーク・撃退者 “Abyss”",
+  "reading_jp": "ブラスター・ダーク・撃退者 “Abyss”",
+  "flavor": "",
+  "illustrator": "碧風羽",
+  "art": "../../art/printed/EB11_003_en.png",
+  "art_jp": "../../art/printed/EB11_003_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0047#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "triggers[0].event": 2,
+        "triggers[1].join": 0,
+        "triggers[1].event": 0,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].conditions[0].filter_value": 218
+      },
+      "_note": "PR/0047#0 (placed: [CB2] clan vanguard, retire an opponent's grade 1 or less rear-guard) on RC only (event 2) with [CB1] (may pay) and a vanguard with Revenger (part 218)",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {RC}, if you have a vanguard with \"Revenger\" in its card name, you may pay the cost. If you do, choose one of your opponent's grade 1 or less rear-guards, and retire it.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{RC}に登場した時、あなたのカード名に「撃退者」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、相手のグレード１以下のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "EB11_003EN",
+    "base_score": 203
+  }
+}

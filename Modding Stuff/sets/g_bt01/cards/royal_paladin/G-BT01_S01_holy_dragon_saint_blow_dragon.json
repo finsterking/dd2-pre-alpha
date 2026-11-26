@@ -1,0 +1,49 @@
+{
+  "code": "G-BT01/S01",
+  "id": 31221,
+  "base": "BT03/018",
+  "ability_table": "BT09",
+  "name": "Holy Dragon, Saint Blow Dragon",
+  "name_jp": "神聖竜 セイントブロー・ドラゴン",
+  "reading_jp": "神聖竜 セイントブロー・ドラゴン",
+  "flavor": "",
+  "illustrator": "百瀬寿",
+  "art": "../../art/printed/G-BT01_S01_en.png",
+  "art_jp": "../../art/printed/G-BT01_S01_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 22,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on the Stride paragraph",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:4513#1",
+      "_note": "Super mod row G-BT01/002#1 (their card 4513), imported as is; remapped steps[0].costs[0].filter_value = 31102",
+      "set": {
+        "steps[0].costs[0].filter_value": 31102
+      },
+      "text": "{ACT}{{VC}}:[Choose a face down card named \"Holy Dragon, Saint Blow Dragon\" from your G zone, and turn it face up] This unit gets {POWER}3000 for each of your rear-guards until end of turn. Ｉf the number of face up cards in your G zone is two or more, and the number of rear-guards you have is two or more, this unit gets {CRIT}1 until end of turn. This ability cannot be used for the rest of that turn.",
+      "text_jp": "{ACT}【{VC}】：[あなたのＧゾーンから裏の「神聖竜 セイントブロー・ドラゴン」を１枚選び、表にする]そのターン中、あなたのリアガード１枚につき、このユニットの{POWER}3000。あなたのＧゾーンの表のカードが２枚以上で、あなたのリアガードが２枚以上なら、そのターン中、このユニットの{CRIT}１。そのターン中、この能力は使えなくなる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT01/002"
+}

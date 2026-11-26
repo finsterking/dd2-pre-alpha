@@ -1,0 +1,76 @@
+{
+  "code": "G-TD12/006",
+  "id": 25026,
+  "base": "BT08/011",
+  "ability_table": "BT09",
+  "name": "Osmanthus Maiden, Anelma",
+  "name_jp": "佳花の乙女 アネルマ",
+  "reading_jp": "佳花の乙女 アネルマ",
+  "flavor": "",
+  "illustrator": "樹人",
+  "art": "../../art/printed/G-TD12_006_en.png",
+  "art_jp": "../../art/printed/G-TD12_006_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15100#0",
+      "_note": "Super mod row G-TD12/006#0 (their card 15100), imported as is; remapped triggers[0].event = 64, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 1, triggers[0].filter2 = 0, triggers[0].filter2_value = 0, triggers[0].filter_value = 25026, steps[0].effects[1].cond_filter_value = 426, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "triggers[0].event": 64,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[0].filter_value": 25026,
+        "steps[0].effects[1].cond_filter_value": 426,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "Bloom-{AUTO}{{RC}}{GB:1}(Active if you have one or more face up G units in total on your {VC} or G zone):When your other unit with the same card name as this unit is placed on {RC}, choose up to three of your units, they get {POWER}2000 until end of turn, and if you have a vanguard with \"Ranunculus\" in its card name, this unit gets \"Boost ({i:38})\" until end of turn.",
+      "text_jp": "開花-{AUTO}【{RC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットがあるなら有効）：このユニットと同名の他のあなたのユニットが{RC}に登場した時、あなたのユニットを３枚まで選び、そのターン中、{POWER}2000し、あなたの「ラナンキュラス」を含むヴァンガードがいるなら、そのターン中、このユニットは『ブースト』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 52
+      },
+      "_close": "exact",
+      "_note": "Bloom marker row: keyword 52 (filter 8 = 52 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD12_006EN",
+    "base_score": 208
+  }
+}

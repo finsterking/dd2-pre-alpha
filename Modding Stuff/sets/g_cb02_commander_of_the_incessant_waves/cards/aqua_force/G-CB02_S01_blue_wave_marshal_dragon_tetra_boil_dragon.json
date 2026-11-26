@@ -1,0 +1,70 @@
+{
+  "code": "G-CB02/S01",
+  "id": 21151,
+  "base": "BT09/002",
+  "ability_table": "BT09",
+  "name": "Blue Wave Marshal Dragon, Tetra-boil Dragon",
+  "name_jp": "蒼波帥竜 テトラボイル・ドラゴン",
+  "reading_jp": "蒼波帥竜 テトラボイル・ドラゴン",
+  "flavor": "",
+  "illustrator": "村上ヒサシ",
+  "art": "../../art/printed/G-CB02_S01_en.png",
+  "art_jp": "../../art/printed/G-CB02_S01_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 40,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを {VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:7254#1",
+      "set": {
+        "steps[0].conditions[0].filter_value": 450,
+        "steps[0].costs[1].filter_value": 21102,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x360006"
+      },
+      "_note": "Super row 7254#1: drive -1 and the granted row #2 (event 37 + filter 907) until end of turn",
+      "text": "{AUTO}{{VC}}{GB:2}:[{CB:1} & Choose a face down card named \"Blue Wave Marshal Dragon, Tetra-boil Dragon\" from your G zone, and turn it face up] When this unit attacks a vanguard, if you have a heart card with \"Blue Wave\" in its card name, you may pay the cost. If you do, until end of turn, this unit gets drive -1, and \"{AUTO}{{VC}}Wave-4th time only (This ability is active during the specified battles of each turn):[Choose a card from your hand, and discard it] At the end of the battle that your rear-guard attacked a vanguard, you may pay the cost. If you do, {STAND} this unit.\".",
+      "text_jp": "{AUTO}【{VC}】{GB:2}：[{CB:1}，あなたのＧゾーンから裏の「蒼波帥竜 テトラボイル・ドラゴン」を１枚選び、表にする]このユニットがヴァンガードにアタックした時、あなたのカード名に「蒼波」を含むハーツカードがあるなら、コストを払ってよい。払ったら、そのターン中、このユニットのドライブ－１し、『{AUTO}【{VC}】連波-４回目のみ（各ターンの指定されたバトルで有効）：[あなたの手札から１枚選び、捨てる]あなたのリアガードがヴァンガードにアタックしたバトルの終了時、コストを払ってよい。払ったら、このユニットを{STAND}する。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:7254#2",
+      "clear": [
+        "steps[0].conditions[1]"
+      ],
+      "set": {
+        "triggers[0].event": 37,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 907,
+        "triggers[0].filter_value": "0x7c",
+        "steps[0].conditions_count": 1
+      },
+      "_note": "granted by #1: Wave-4th time only (53 == 4), [discard], end of the battle your RG attacked a vanguard (37 + 907): stand",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-CB02/002"
+}

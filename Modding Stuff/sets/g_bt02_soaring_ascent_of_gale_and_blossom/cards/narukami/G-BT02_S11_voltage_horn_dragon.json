@@ -1,0 +1,42 @@
+{
+  "code": "G-BT02/S11",
+  "id": 31431,
+  "base": "BT09/039",
+  "ability_table": "BT09",
+  "name": "Voltage Horn Dragon",
+  "name_jp": "ボルテージホーン・ドラゴン",
+  "reading_jp": "ボルテージホーン・ドラゴン",
+  "flavor": "",
+  "illustrator": "近藤途轍",
+  "art": "../../art/printed/G-BT02_S11_en.png",
+  "art_jp": "../../art/printed/G-BT02_S11_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 31,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:4869#0",
+      "_note": "Super mod row G-BT02/013#0 (their card 4869), imported as is; remapped steps[0].effects[1].target = 0x1b0000",
+      "set": {
+        "steps[0].effects[1].target": "0x1b0000"
+      },
+      "text": "{AUTO}{{RC}}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):[{CB:1}] When this unit attacks a vanguard, if this unit is boosted ({i:38}), you may pay the cost. If you do, your opponent chooses one of his or her rear-guards, retires it, and binds that card face up.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）：[{CB:1}]このユニットがヴァンガードにアタックした時、このユニットが{i:38}（ブースト）されているなら、コストを払ってよい。払ったら、相手は自分のリアガードを１枚選び、退却させ、そのカードを表でバインドする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT02/013"
+}

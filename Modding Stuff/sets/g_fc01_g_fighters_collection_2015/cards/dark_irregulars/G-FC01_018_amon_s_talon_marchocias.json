@@ -1,0 +1,63 @@
+{
+  "code": "G-FC01/018",
+  "id": 31488,
+  "base": "BT07/005",
+  "ability_table": "BT09",
+  "name": "Amon's Talon, Marchocias",
+  "name_jp": "アモンの鉤爪 マルコキアス",
+  "reading_jp": "アモンの鉤爪 マルコキアス",
+  "flavor": "",
+  "illustrator": "山﨑奈苗",
+  "art": "../../art/printed/G-FC01_018_en.png",
+  "art_jp": "../../art/printed/G-FC01_018_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 42,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを {VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:5388#1",
+      "_note": "Super mod row G-FC01/018#1 (their card 5388), imported as is; remapped steps[0].conditions[0].filter_value = 250, steps[0].selects[0].filter_value = 250, steps[0].conditions[0].kind = 5, steps[0].conditions[0].zone = 0x360006",
+      "set": {
+        "steps[0].conditions[0].filter_value": 250,
+        "steps[0].selects[0].filter_value": 250,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x360006"
+      },
+      "text": "{ACT}{{VC}}{1/TURN}:[{CB:1}] If you have a heart card with \"Amon\" in its card name, choose two of your rear-guards with \"Amon\" in its card name, and those units and this unit get {POWER}3000 for every five cards in your soul until end of turn.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{CB:1}]あなたのカード名に「アモン」を含むハーツカードがあるなら、あなたのカード名に「アモン」を含むリアガードを２枚選び、そのターン中、あなたのソウル５枚につき、そのユニットとこのユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "gfc01_018",
+    "base_score": 207
+  }
+}

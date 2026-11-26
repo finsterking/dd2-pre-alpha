@@ -1,0 +1,97 @@
+{
+  "code": "FC02/012",
+  "id": 32012,
+  "base": "BT01/035",
+  "ability_table": "BT09",
+  "name": "Shura Stealth Dragon, Yozakuracongo",
+  "name_jp": "修羅忍竜 ヨザクラコンゴウ",
+  "reading_jp": "修羅忍竜 ヨザクラコンゴウ",
+  "flavor": "",
+  "illustrator": "瞑丸イヌチヨ",
+  "art": "../../art/printed/FC02_012_en.png",
+  "art_jp": "../../art/printed/FC02_012_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/057#0",
+      "steps": {
+        "1": "BT05/019#0:0"
+      },
+      "entries": {
+        "steps[0].costs[1]": "BT08/087#0:steps[0].costs[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": 1,
+        "steps": 2,
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].costs[1].cost": "0x20003",
+        "steps[0].effects[0].amount": 10000,
+        "steps[1].conditions[0].kind": 7,
+        "steps[1].conditions[0].zone": "0x4000e",
+        "steps[1].conditions[0].filters": 0,
+        "steps[1].conditions[0].filter": 0,
+        "steps[1].conditions[0].filter_value": 0,
+        "steps[1].conditions[0].count": 4,
+        "steps[1].conditions[0].count_compare": 1,
+        "steps[1].selects[0].number": "0x20029",
+        "steps[1].effects[1].amount": 2
+      },
+      "_note": "BT02/057#0's ACT frame (LB4, once per turn) with [CB1 & discard two]: +10000 EOT; then BT05/019#0's step: your opponent has four or more cards in hand: two at random (mode 0x29) bound face down (243), hidden row #2 (its BT05/019#1) gives them back at the end of the turn",
+      "text": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:1} & Choose two cards from your hand, and discard them] This unit gets {POWER}10000 until end of turn, if the number of cards in your opponent's hand is four or more, choose two cards at random from your opponent's hand, bind them face down, and at the end of that turn, your opponent puts those card bound by this effect into his or her hand. This ability cannot be used for the rest of that turn.",
+      "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:1}，あなたの手札から２枚選び、捨てる]そのターン中、このユニットの{POWER}10000し、相手の手札が４枚以上なら、相手の手札からランダムに２枚選び、裏でバインドし、そのターンの終了時、相手はこの効果でバインドしたカードを手札に加える。そのターン中、この能力は使えなくなる。",
+      "_hand": true
+    },
+    {
+      "from": "BT06/079#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].conditions[0].zone": "0x40001",
+        "steps[0].effects[0].amount": 2000
+      },
+      "_note": "BT06/079#0 (attacks, kind 43: more than your opponent) on VC with the hand (0x40001), +2000 EOB",
+      "text": "{AUTO}{{VC}}:When this unit attacks, if the number of cards in your hand is more than your opponent's, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットがアタックした時、あなたの手札が相手の手札より多いなら、そのバトル中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "BT05/019#1",
+      "_note": "hidden row #2 (scheduled by #0, BT05/019#0's own schedule): the bound cards back to your opponent's hand at the end of the turn",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "-",
+    "img": "FC02_012EN",
+    "base_score": 183
+  }
+}

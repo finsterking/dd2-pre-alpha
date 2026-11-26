@@ -1,0 +1,62 @@
+{
+  "code": "G-FC02/025",
+  "id": 22175,
+  "base": "BT01/043",
+  "ability_table": "BT09",
+  "name": "Calling Jewel Knight, Christine",
+  "name_jp": "呼声の宝石騎士 クリスティーン",
+  "reading_jp": "呼声の宝石騎士 クリスティーン",
+  "flavor": "",
+  "illustrator": "田所哲平",
+  "art": "../../art/printed/G-FC02_025_en.png",
+  "art_jp": "../../art/printed/G-FC02_025_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:25949#0",
+      "_note": "Super mod row G-FC02/025#0 (their card 25949), imported as is; remapped steps[0].conditions[0].filter_value = 192, steps[0].selects[0].filter_value = 192",
+      "set": {
+        "steps[0].conditions[0].filter_value": 192,
+        "steps[0].selects[0].filter_value": 192
+      },
+      "text": "{AUTO}:[{CB:1} & Choose a grade 3 card from your hand, and reveal it] When this unit is placed on {RC}, if you have three or more other rear-guards with \"Jewel Knight\" in its card name, you may pay the cost. If you do, search your deck for up to one grade 3 card with \"Jewel Knight\" in its card name, call it to {RC}, shuffle your deck, and at the end of that turn, put the card called with this effect into your hand, choose a card from your hand, and discard it.",
+      "text_jp": "{AUTO}：[{CB:1}，手札からグレード３のカードを１枚選び、公開する]このユニットが{RC}に登場した時、他のあなたの「宝石騎士」を含むリアガードが３枚以上なら、コストを払ってよい。払ったら、山札から「宝石騎士」を含むグレード３のカードを１枚まで探し、{RC}にコールし、その山札をシャッフルし、そのターンの終了時、この効果でコールしたユニットを手札に加え、手札から１枚選び、捨てる。",
+      "_hand": true
+    },
+    {
+      "from": "super:25949#1",
+      "_note": "Super mod hidden row G-FC02/025#1 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "gfc02_025",
+    "base_score": 203
+  }
+}

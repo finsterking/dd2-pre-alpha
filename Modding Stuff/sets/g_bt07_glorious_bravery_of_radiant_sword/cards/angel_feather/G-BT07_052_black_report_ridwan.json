@@ -1,0 +1,76 @@
+{
+  "code": "G-BT07/052",
+  "id": 23052,
+  "base": "BT09/081",
+  "ability_table": "BT09",
+  "name": "Black Report, Ridwan",
+  "name_jp": "黒衣の通牒 リドワン",
+  "reading_jp": "黒衣の通牒 リドワン",
+  "flavor": "",
+  "illustrator": "ふーみ",
+  "art": "../../art/printed/G-BT07_052_en.png",
+  "art_jp": "../../art/printed/G-BT07_052_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 4,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 9,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "_note": "Forerunner (BT09/028#0, event 330)",
+      "_close": "exact",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:31195#1",
+      "set": {
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 0,
+        "triggers[0].event": 944,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[1].conditions[0].zone": "0x2e0000",
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].filter": 914,
+        "steps[1].conditions[0].filter_value": 0,
+        "steps[1].selects[0].filters": 0,
+        "steps[1].selects[0].filter": 0,
+        "steps[1].selects[0].filter_value": 0
+      },
+      "_note": "Super row 31195#1 on event 944: soul this, up to one RG +4000; the event card put there by a Rescue row (filter 914) -> you may call it (0x2e0000)",
+      "_close": "exact (test engine event 944 + filter 914)",
+      "text": "{AUTO}{{RC}}{GB:1}:[Put this unit into your soul] When your card is put into the drop zone from your damage zone, you may pay the cost. If you do, choose up to one of your rear-guards, and it gets {POWER}4000 until end of turn. If the card put into the drop zone was put due to the effect of a rescue ability this turn, you may call that card to {RC}.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[このユニットをソウルに置く]あなたのカードがダメージゾーンからドロップゾーンに置かれた時、コストを払ってよい。払ったら、あなたのリアガードを１枚まで選び、そのターン中、{POWER}4000。ダメージゾーンからドロップゾーンに置かれたカードがこのターンに救援能力の効果で置かれていたなら、そのカードを{RC}にコールしてよい。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT07_052EN",
+    "base_score": 209
+  }
+}

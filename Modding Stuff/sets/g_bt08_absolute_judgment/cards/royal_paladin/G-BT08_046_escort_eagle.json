@@ -1,0 +1,75 @@
+{
+  "code": "G-BT08/046",
+  "id": 22716,
+  "base": "BT01/002",
+  "ability_table": "BT09",
+  "name": "Escort Eagle",
+  "name_jp": "エスコート・イーグル",
+  "reading_jp": "エスコート・イーグル",
+  "flavor": "",
+  "illustrator": "touge369",
+  "art": "../../art/printed/G-BT08_046_en.png",
+  "art_jp": "../../art/printed/G-BT08_046_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14499#0",
+      "_note": "Super mod row G-BT08/046#0 (their card 14499), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{CONT}{{GC}}{GB:1} Brave (This ability is active when you have three or less cards in your hand):This unit gets {SHIELD}5000.",
+      "text_jp": "{CONT}【{GC}】{GB:1}勇敢（手札が３枚以下で有効）：このユニットの{SHIELD}5000。",
+      "_hand": true
+    },
+    {
+      "from": "super:14499#1",
+      "_note": "Super mod row G-BT08/046#1 (their card 14499), imported as is",
+      "text": "{CONT}{{VC}/{RC}}/{GC}:Resist (This unit cannot be chosen by the effects of your opponent's cards)",
+      "text_jp": "{CONT}【{VC}/{RC}/{GC}】：抵抗（相手のカードの効果で選ばれない）",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 57
+      },
+      "_close": "exact",
+      "_note": "Brave marker row: keyword 57 (filter 8 = 57 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT08_046EN",
+    "base_score": 203
+  }
+}

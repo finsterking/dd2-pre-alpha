@@ -1,0 +1,65 @@
+{
+  "code": "BT17/091",
+  "id": 12791,
+  "base": "BT09/070",
+  "ability_table": "BT09",
+  "name": "Rapidraizer",
+  "name_jp": "ラピッドライザー",
+  "reading_jp": "ラピッドライザー",
+  "flavor": "",
+  "illustrator": "谷裕司",
+  "art": "../../art/printed/BT17_091_en.png",
+  "art_jp": "../../art/printed/BT17_091_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/018#1",
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle": 2,
+        "triggers[0].event": 3,
+        "steps[0].conditions[0].kind": 1093,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].amount": 4000
+      },
+      "_note": "BT04/018#1 on RC, event 3 (attacks) with condition 1013 (your vanguard is Legion), +4000 EOB (TD14/007)",
+      "text": "{AUTO}{{RC}}:When this unit attacks, if your vanguard is Legion, this unit gets {POWER}4000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがアタックした時、あなたのヴァンガードが双闘しているなら、そのバトル中、このユニットの{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT17_091EN",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,46 @@
+; sub_1402f6710  0x1402f6710-0x1402f6780  (112 bytes, bounds guessed: no .pdata entry)
+  1402f6710  movsx rax, word ptr [rcx + 0x7c]
+  1402f6715  cmp eax, 7
+  1402f6718  ja loc_1402f6757
+  1402f671a  lea rdx, [rip - 0x2f6721]                            ; 0x140000000 __ImageBase (switch tables are relative to it)
+  1402f6721  mov ecx, dword ptr [rdx + rax*4 + 0x2f675c]
+  1402f6728  add rcx, rdx
+  1402f672b  jmp rcx
+loc_1402f672d:
+    ; case 2  (switch at 0x1402f672b)
+  1402f672d  mov eax, 3
+  1402f6732  ret
+loc_1402f6733:
+    ; case 1  (switch at 0x1402f672b)
+  1402f6733  mov eax, 4
+  1402f6738  ret
+loc_1402f6739:
+    ; case 4  (switch at 0x1402f672b)
+  1402f6739  mov eax, 8
+  1402f673e  ret
+loc_1402f673f:
+    ; case 3  (switch at 0x1402f672b)
+  1402f673f  mov eax, 9
+  1402f6744  ret
+loc_1402f6745:
+    ; case 5  (switch at 0x1402f672b)
+  1402f6745  mov eax, 7
+  1402f674a  ret
+loc_1402f674b:
+    ; case 6  (switch at 0x1402f672b)
+  1402f674b  mov eax, 0xa
+  1402f6750  ret
+loc_1402f6751:
+    ; case 7  (switch at 0x1402f672b)
+  1402f6751  mov eax, 0xb
+  1402f6756  ret
+loc_1402f6757:
+    ; default  (switch at 0x1402f672b)
+  1402f6757  xor eax, eax
+  1402f6759  ret
+  1402f675a  nop
+; jump table: 32 bytes at 0x1402f675c
+  1402f677c  int3
+  1402f677d  int3
+  1402f677e  int3
+  1402f677f  int3

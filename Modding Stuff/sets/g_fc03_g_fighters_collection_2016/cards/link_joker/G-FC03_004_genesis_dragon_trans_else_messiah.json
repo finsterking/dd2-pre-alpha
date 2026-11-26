@@ -1,0 +1,62 @@
+{
+  "code": "G-FC03/004",
+  "id": 22545,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Genesis Dragon, Trans-else Messiah",
+  "name_jp": "創世竜 トランスエルス・メサイア",
+  "reading_jp": "創世竜 トランスエルス・メサイア",
+  "flavor": "",
+  "illustrator": "増田幹生",
+  "art": "../../art/printed/G-FC03_004_en.png",
+  "art_jp": "../../art/printed/G-FC03_004_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 62,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:31102#1",
+      "_note": "Super mod row G-FC03/004#1 (their card 31102), imported as is; remapped steps[0].costs[1].filter_value = 22545, steps[0].conditions[0].kind = 5, steps[0].conditions[0].zone = 0x360006",
+      "set": {
+        "steps[0].costs[1].filter_value": 22545,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x360006"
+      },
+      "text": "{AUTO}{GB:2}:[{CB:1} & Choose a face down card named \"Genesis Dragon, Trans-else Messiah\" from your G zone, and turn it face up] When this unit is placed on {VC}, if you have a heart card with \"Messiah\" in its card name, you may pay the cost. If you do, lock all rear-guards of all fighters, and unlock all locked cards other than those locked by this effect.",
+      "text_jp": "{AUTO}{GB:2}：[{CB:1}，Ｇゾーンから裏の「創世竜 トランスエルス・メサイア」を１枚選び、表にする]このユニットが{VC}に登場した時、あなたの「メサイア」を含むハーツカードがあるなら、コストを払ってよい。払ったら、すべてのファイターのリアガードすべてを呪縛し、この効果で呪縛されたカード以外の呪縛カードすべてを解呪する。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Messiah"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "gfc03_004",
+    "base_score": 139
+  }
+}

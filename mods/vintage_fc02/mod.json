@@ -1,0 +1,83 @@
+{
+  "schema": "dd2-set-mod/v1",
+  "id": "vintage_fc02",
+  "name": "Vintage FC02",
+  "version": "0.3.25",
+  "enabled": true,
+  "priority": 19,
+  "overlay_mode": "additive",
+  "target_exe_sha256": "e5a4d4bbecd8d403235b90e549beacaa0b1319f716b7398211070985bcf226e1",
+  "content_counts": {
+    "cards": 90,
+    "abilities": 211,
+    "packs": 0
+  },
+  "asset_root": "assets",
+  "requires": [
+    "shared"
+  ],
+  "set_id": "FC02",
+  "card_id_range": [
+    30001,
+    30100
+  ],
+  "fragments": {
+    "cards": "data/cards.json",
+    "abilities": "data/abilities.json"
+  },
+  "precompiled_card_rows": {
+    "file": "compiled/card_rows.bin",
+    "row_size": 172,
+    "sha256": "b92231706f9b9d3cfbf199c8edde394f1a26970527bc2a1d48b938de00626eba"
+  },
+  "precompiled_ability_rows": {
+    "file": "compiled/ability_rows.bin",
+    "row_size": 7144,
+    "sha256": "11488276d62114df9846d9329ca35c3b8ccd13eef1f3fb6b98f9714ed3e296b7"
+  },
+  "name_parts": {
+    "407": {
+      "en": "Duo",
+      "jp": "Duo"
+    },
+    "408": {
+      "en": "Beast Tamer",
+      "jp": "ビーストテイマー"
+    },
+    "409": {
+      "en": "Super Dimensional Robo, Daikaiser",
+      "jp": "超次元ロボ ダイカイザー"
+    },
+    "404": {
+      "en": "Seeker",
+      "jp": "探索者"
+    },
+    "260": {
+      "en": "Blau",
+      "jp": "ブラウ"
+    },
+    "219": {
+      "en": "Ancient Dragon",
+      "jp": "古代竜"
+    },
+    "218": {
+      "en": "Revenger",
+      "jp": "撃退者"
+    },
+    "273": {
+      "en": "Я",
+      "jp": "Я"
+    },
+    "405": {
+      "en": "Bluish Flame",
+      "jp": "青き炎"
+    },
+    "406": {
+      "en": "Deletor",
+      "jp": "根絶者"
+    }
+  },
+  "notes": [
+    "0.3.25: checklist in Modding Stuff/sets/fc02/_data/coverage.md. Name parts 400+ are this project's. Declares 405 / 406 (BT16's Bluish Flame / Deletor) too so no empty slot sits before 407. Installed 2026-11-08."
+  ]
+}

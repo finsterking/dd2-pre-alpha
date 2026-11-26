@@ -1,0 +1,79 @@
+{
+  "code": "G-BT08/042",
+  "id": 22712,
+  "base": "BT08/011",
+  "ability_table": "BT09",
+  "name": "Warden of Arboros, Airi",
+  "name_jp": "アルボロスの親衛 アイリ",
+  "reading_jp": "アルボロスの親衛 アイリ",
+  "flavor": "",
+  "illustrator": "魔界の住民",
+  "art": "../../art/printed/G-BT08_042_en.png",
+  "art_jp": "../../art/printed/G-BT08_042_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14495#0",
+      "set": {
+        "steps": 2,
+        "steps[0].selects_count": 2,
+        "steps[0].selects[0].zone": "0x210000",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].selects[1].zone": "0x30006",
+        "steps[0].selects[1].number": "0x10001",
+        "steps[0].selects[1].chooser": 0,
+        "steps[0].effects_count": 1,
+        "steps[0].effects[0].target": "0x1c0000",
+        "steps[0].effects[0].action": 915,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 1,
+        "steps[1].conditions[0].filter_value": 481,
+        "steps[1].selects_count": 0,
+        "steps[1].effects_count": 1
+      },
+      "_note": "Super row 14495#0 rebuilt: one of your other rear-guards also regarded as this unit's name EOT (gc1.c 915 on select 1, select 0 = this unit); +2000 with a grade 3+ Arboros vanguard",
+      "_close": "exact (gc1.c 915, G test engine)",
+      "text": "{ACT}{{RC}}{1/TURN}:[{CB:1}] If you have grade 3 or greater vanguard with \"Arboros\" in its card name, this unit gets {POWER}2000 until end of turn. Then, choose one of your other rear-guards, and that unit will also be regarded as a unit with the same card name as this unit until end of turn.",
+      "text_jp": "{ACT}【{RC}】{1/TURN}：[{CB:1}]あなたの「アルボロス」を含むグレード３以上のヴァンガードがいるなら、そのターン中、このユニットの{POWER}2000。さらに、他のあなたのリアガードを１枚選び、そのターン中、そのユニットをこのユニットの同名のカードとしても扱う。",
+      "_hand": true
+    },
+    {
+      "from": "super:14495#1",
+      "_note": "Super mod row G-BT08/042#1 (their card 14495), imported as is; remapped steps[1].selects[0].filter_value = 481",
+      "set": {
+        "steps[1].selects[0].filter_value": 481
+      },
+      "text": "{AUTO}{{RC}}:[Choose a card from your drop zone, and put it on the bottom of your deck] When this unit's attack hits a vanguard, you may pay the cost. If you do, look at five cards from the top of your deck, search for up to one card with \"Arboros\" in its card name from among them, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}【{RC}】：[ドロップゾーンから１枚選び、山札の下に置く]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、山札の上から５枚見て、「アルボロス」を含むカードを１枚まで探し、相手に見せ、手札に加え、山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT08_042EN",
+    "base_score": 208
+  }
+}

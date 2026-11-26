@@ -1,0 +1,70 @@
+{
+  "code": "G-FC02/013",
+  "id": 22163,
+  "base": "BT01/035",
+  "ability_table": "BT09",
+  "name": "Steel Blade Shura Stealth Dragon, Hayakujirakan",
+  "name_jp": "剛刃修羅忍竜 ハヤクジラカン",
+  "reading_jp": "剛刃修羅忍竜 ハヤクジラカン",
+  "flavor": "",
+  "illustrator": "椿春雨",
+  "art": "../../art/printed/G-FC02_013_en.png",
+  "art_jp": "../../art/printed/G-FC02_013_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:25937#1",
+      "_note": "Super mod row G-FC02/013#1 (their card 25937), imported as is; remapped steps[0].conditions[0].filter_value = 429, steps[0].conditions[0].kind = 5, steps[0].conditions[0].zone = 0x360006",
+      "set": {
+        "steps[0].conditions[0].filter_value": 429,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x360006"
+      },
+      "text": "{ACT}{{VC}}{1/TURN}{GB:2}:[{CB:1}] If you have a heart card with \"Shura Stealth Dragon\" in its card name, choose a card at random from your opponent's hand, and bind it face down. Then, if the number of cards in your opponent's hand is three or less, bind all of your opponent's rear-guards face up. At the end of that turn, your opponent puts the cards bound with this effect into his or her hand.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}{GB:2}：[{CB:1}]あなたの「修羅忍竜」を含むハーツカードがあるなら、相手の手札からランダムに１枚選び、裏でバインドする。さらに、相手の手札が３枚以下なら、相手のリアガードをすべて表でバインドする。そのターンの終了時、相手はこの効果でバインドしたカードを自分の手札に加える。",
+      "_hand": true
+    },
+    {
+      "from": "super:25937#2",
+      "_note": "Super mod hidden row G-FC02/013#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "gfc02_013",
+    "base_score": 183
+  }
+}

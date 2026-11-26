@@ -1,0 +1,61 @@
+{
+  "code": "BT14/045",
+  "id": 17345,
+  "base": "BT01/041",
+  "ability_table": "BT09",
+  "name": "Jewel Knight, Tranmy",
+  "name_jp": "宝石騎士 とらんみー",
+  "reading_jp": "宝石騎士 とらんみー",
+  "flavor": "",
+  "illustrator": "KouTakano",
+  "art": "../../art/printed/BT14_045_en.png",
+  "art_jp": "../../art/printed/BT14_045_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/046#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 2
+      },
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {VC} or {RC}, if you have a <<Royal Paladin>> vanguard, you may pay the cost. If you do, put the top card of your deck into your damage zone, and at the end of that turn, choose a card from your damage zone, return it to your deck, and shuffle your deck.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{VC}か{RC}に登場した時、あなたの《ロイヤルパラディン》のヴァンガードがいるなら、コストを払ってよい。払ったら、あなたの山札の上から１枚をダメージゾーンに置き、そのターンの終了時、あなたのダメージゾーンから１枚選び、山札に戻し、その山札をシャッフルする。",
+      "_todo": true,
+      "_auto": "same shape as BT09/046#0: <<Murakumo>>-><<Royal Paladin>> at steps[0].conditions[0].filter_value"
+    },
+    {
+      "from": "BT09/046#1",
+      "_note": "hidden row #1: a damage card back to the deck, shuffle (BT09/046#0's)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT14_045EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,41 @@
+﻿{
+    "schema":  "dd2-set-mod/v1",
+    "id":  "vintage_eb06_eb09",
+    "name":  "Vintage EB06 + EB09",
+    "version":  "1.0.0",
+    "enabled":  true,
+    "priority":  17,
+    "overlay_mode":  "additive",
+    "target_exe_sha256":  "e5a4d4bbecd8d403235b90e549beacaa0b1319f716b7398211070985bcf226e1",
+    "content_counts":  {
+                           "cards":  80,
+                           "abilities":  126,
+                           "packs":  0
+                       },
+    "asset_root":  "assets",
+    "requires":  [
+                     "shared"
+                 ],
+    "set_id":  "EB06",
+    "card_id_range":  [
+                          17461,
+                          17564
+                      ],
+    "fragments":  {
+                      "cards":  "data/cards.json",
+                      "abilities":  "data/abilities.json"
+                  },
+    "precompiled_card_rows":  {
+                                  "file":  "compiled/card_rows.bin",
+                                  "row_size":  172,
+                                  "sha256":  "af98dd20cd1262d433106495dec38d4cad3f8c32dc1234381e9f1239b3cab4fc"
+                              },
+    "precompiled_ability_rows":  {
+                                     "file":  "compiled/ability_rows.bin",
+                                     "row_size":  7144,
+                                     "sha256":  "7254775b392a39e641529c4b1327ec43c01809ce4fbf2cbaf57a9ecdfbbc9ff6"
+                                 },
+    "notes":  [
+                  "1.0.0 (2026-11-13): the author\u0027s reviewed specs (donor DZ-LBT02.3.0) + our BT15 / Halcion hidden rows on 8 BT14 cards (sets/author_vintage); shop tiles ours"
+              ]
+}

@@ -1,0 +1,62 @@
+{
+  "code": "MB/080",
+  "id": 27342,
+  "base": "BT09/011",
+  "ability_table": "BT09",
+  "name": "Freestyle Rider",
+  "name_jp": "フリースタイル・ライダー",
+  "reading_jp": "フリースタイル・ライダー",
+  "flavor": "",
+  "illustrator": "六",
+  "art": "../../art/printed/MB_080_en.png",
+  "art_jp": "../../art/printed/MB_080_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 1,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17282#0",
+      "_note": "Super mod row MB/080#0 (their card 17282), imported as is",
+      "text": "{CONT}{{VC}/{RC}}:Resist (This unit cannot be chosen by the effects of your opponent's cards.)",
+      "text_jp": "{CONT}【{VC}/{RC}】：抵抗（相手のカードの効果で選ばれない）",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only: Super row 17282#1 flagged",
+      "_close": "INEXACT: text only (filter 9 value 0x37000000 is not a card id (a Super-only meaning: G sentinels' 0x2000002); numbers our cards never use: cond 369)",
+      "text": "{CONT}{{VC}/{RC}}:During your turn, this unit gets {POWER}2000 for each of your other units with a Wave ability or Resist.",
+      "text_jp": "{CONT}【{VC}/{RC}】：あなたのターン中、あなたの他の、連波能力か『抵抗』を持つユニット１枚につき、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Aquaroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "mb_080",
+    "base_score": 209
+  }
+}

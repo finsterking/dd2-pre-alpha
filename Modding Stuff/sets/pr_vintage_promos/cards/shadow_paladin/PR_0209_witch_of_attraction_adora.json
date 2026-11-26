@@ -1,0 +1,60 @@
+{
+  "code": "PR/0209",
+  "id": 27007,
+  "base": "BT04/024",
+  "ability_table": "BT09",
+  "name": "Witch of Attraction, Adora",
+  "name_jp": "誘致の魔女 アルドラ",
+  "reading_jp": "誘致の魔女 アルドラ",
+  "flavor": "",
+  "illustrator": "ともひと",
+  "art": "../../art/printed/PR_0209_en.png",
+  "art_jp": "../../art/printed/PR_0209_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:4251#0",
+      "set": {
+        "steps[0].costs[0].filter_value": 410,
+        "flags": "0x10000",
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].action": 174,
+        "steps[0].effects[1].amount": 0,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[1].selects[0].place": 20
+      },
+      "_note": "Super 4251#0 (hits a VG, CB1 Witch): the opponent reveals 5, chooses a grade 0, calls it to the chosen RC (Dehtail G-FC02/028: action 174 + place 20), shuffles",
+      "_close": "exact (place 20 + action 174, as G-FC02/028)",
+      "text": "{AUTO}{{VC}/{RC}}:[{CB:1}-card with \"Witch\" in its card name] When this unit's attack hits a vanguard, you may pay the cost. If you do, choose one of your opponent's {RC} with a rear-guard on it, your opponent reveals five cards from the top of his or her deck, chooses a grade 0 card from among them, calls it to that {RC}, and shuffles that deck.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[{CB:1}-カード名に「魔女」を含むカード]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、相手のリアガードがいる{RC}を１つ選び、相手は自分の山札の上から５枚公開し、その中からグレード０のカードを１枚選び、その{RC}にコールし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0209",
+    "base_score": 203
+  }
+}

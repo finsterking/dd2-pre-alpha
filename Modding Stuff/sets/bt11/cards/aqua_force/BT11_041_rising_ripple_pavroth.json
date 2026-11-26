@@ -1,0 +1,71 @@
+{
+  "code": "BT11/041",
+  "id": 13241,
+  "base": "BT09/025",
+  "ability_table": "BT09",
+  "name": "Rising Ripple, Pavroth",
+  "name_jp": "高まる波紋 パヴロス",
+  "reading_jp": "高まる波紋 パヴロス",
+  "flavor": "",
+  "illustrator": "伊藤未生",
+  "art": "../../art/printed/BT11_041_en.png",
+  "art_jp": "../../art/printed/BT11_041_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 1,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "CrossSlash_Water"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/001#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 13295
+      },
+      "text": "{CONT}{{VC}}:If you have a card named \"Silent Ripple, Sotirio\" in your soul, this unit gets {POWER}1000.",
+      "text_jp": "{CONT}【{VC}】：あなたのソウルに「静かなる波紋 ソティリオ」があるなら、このユニットの{POWER}1000。",
+      "_todo": true,
+      "_auto": "same shape as BT04/001#0: \"Blaster Dark\"->\"Silent Ripple, Sotirio\" at steps[0].conditions[0].filter_value"
+    },
+    {
+      "from": "BT08/061#0",
+      "entries": {
+        "steps[0].conditions[0]": "EB03/029#0:steps[0].conditions[0]",
+        "steps[0].effects[1]": "BT06/008#1:steps[0].effects[0]"
+      },
+      "set": {
+        "circle": 1,
+        "steps[0].conditions[0].filter_value": 13295,
+        "steps[0].selects[0].zone": "0x30001",
+        "steps[0].selects[0].filter_value": 22
+      },
+      "_note": "BT08/061#0 (hits a VG -> choose one of your <<clan>>, +3000 EOT) on VC, choice = your <<Aqua Force>> rear-guards, + stand it (BT06/008#1 action 17); condition Sotirio in soul (EB03/029#0)",
+      "text": "{AUTO}{{VC}}:When this unit's attack hits a vanguard, if you have a card named \"Silent Ripple, Sotirio\" in your soul, choose one of your <<Aqua Force>> rear-guards, {STAND} it, and that unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】：このユニットのアタックがヴァンガードにヒットした時、あなたのソウルに「静かなる波紋 ソティリオ」があるなら、あなたの《アクアフォース》のリアガードを１枚選び、{STAND}し、そのターン中、{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Aquaroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT11_041EN",
+    "base_score": 209
+  }
+}

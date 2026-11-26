@@ -1,0 +1,60 @@
+{
+  "code": "G-TD11/004",
+  "id": 25004,
+  "base": "BT01/001",
+  "ability_table": "BT09",
+  "name": "Devout Falx Dragon",
+  "name_jp": "ディバウトファルクス・ドラゴン",
+  "reading_jp": "ディバウトファルクス・ドラゴン",
+  "flavor": "",
+  "illustrator": "HMK84",
+  "art": "../../art/printed/G-TD11_004_en.png",
+  "art_jp": "../../art/printed/G-TD11_004_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 22,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14995#0",
+      "set": {
+        "circle_count": 2,
+        "circle": "0x20001",
+        "triggers[0].event": 64,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 18,
+        "triggers[0].filter_value": 2,
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "event 64 + trigger filter 18 (grade >= 2), GB1 keyword 15, this unit +3000 until end of turn",
+      "_close": "exact (event 64 = your other unit placed on RC; filter 18 grade >= 2)",
+      "text": "{AUTO}{{VC}/{RC}}{GB:1}(Active if you have one or more face up G units in total on your {VC} or G zone):When your other grade 2 or greater unit is placed on {RC}, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}/{RC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットがあるなら有効）：他のあなたのグレード２以上のユニットが{RC}に登場した時、そのターン中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cosmo Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD11_004EN",
+    "base_score": 203
+  }
+}

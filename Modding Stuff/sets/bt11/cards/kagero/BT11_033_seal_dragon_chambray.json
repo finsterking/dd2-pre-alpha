@@ -1,0 +1,54 @@
+{
+  "code": "BT11/033",
+  "id": 13233,
+  "base": "BT05/038",
+  "ability_table": "BT09",
+  "name": "Seal Dragon, Chambray",
+  "name_jp": "封竜 シャンブレー",
+  "reading_jp": "封竜 シャンブレー",
+  "flavor": "",
+  "illustrator": "チェロキー",
+  "art": "../../art/printed/BT11_033_en.png",
+  "art_jp": "../../art/printed/BT11_033_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 1,
+    "power": 4000,
+    "shield": 5000,
+    "race": 60,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "FireBall"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT05/036#0",
+      "set": {
+        "triggers[0].filter_value": 216
+      },
+      "text": "{AUTO}{{RC}}:[{SB:1}] When this unit boosts ({i:38}) a unit with \"Blockade\" in its card name, you may pay the cost. If you do, the boosted ({i:38}) unit gets {POWER}6000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：[{SB:1}]このユニットがカード名に「ブロケード」を含むユニットを{i:38}（ブースト）した時、コストを払ってよい。払ったら、そのバトル中、{i:38}（ブースト）されたユニットの{POWER}6000。",
+      "_todo": true,
+      "_auto": "same shape as BT05/036#0: \"Blaster\"->\"Blockade\" at triggers[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Flame Dragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT11_033EN",
+    "base_score": 203
+  }
+}

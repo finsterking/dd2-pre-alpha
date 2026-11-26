@@ -1,0 +1,66 @@
+{
+  "code": "BT12/033",
+  "id": 14233,
+  "base": "BT08/026",
+  "ability_table": "BT09",
+  "name": "Star-vader, Dust Tail Unicorn",
+  "name_jp": "星輝兵 ダストテイル・ユニコーン",
+  "reading_jp": "星輝兵 ダストテイル・ユニコーン",
+  "flavor": "",
+  "illustrator": "morie",
+  "art": "../../art/printed/BT12_033_en.png",
+  "art_jp": "../../art/printed/BT12_033_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 26,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "BlackSpear"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT02/048#0",
+      "entries": {
+        "steps[0].costs[1]": "BT02/057#0:steps[0].costs[0]",
+        "steps[1].conditions[1]": "D-SS04/T01#3:steps[0].conditions[0]",
+        "steps[1].selects[0]": "D-SS04/001#1:steps[0].selects[0]",
+        "steps[1].effects[0]": "D-SS04/001#1:steps[0].effects[0]"
+      },
+      "set": {
+        "steps[1].conditions[0].filter_value": 15
+      },
+      "text": "{ACT}{{RC}}:[{CB:1} & Put this unit into your soul] If you have a <<Link Joker>> vanguard and your opponent has a locked card, choose one of your opponent's rear-guards, and lock it (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "text_jp": "{ACT}【{RC}】：[{CB:1}，このユニットをソウルに置く]あなたの《リンクジョーカー》のヴァンガードがいて、相手の呪縛カードがあるなら、相手のリアガードを１枚選び、呪縛する。（呪縛されたカードは、裏向きになり何もできない。持ち主のターンの終わりに表に戻る）",
+      "_note": "BT02/048#0 (ACT RC [put this unit into soul], condition in step 1) + [CB1] (BT02/057#0); step 1: <<Link Joker>> vanguard (filter 16 = 15) AND your opponent has a locked card (D-SS04/T01#3's condition: kind 5 on 0x10065) -> one of your opponent's rear-guards locked (D-SS04/001#1). zone 0x10065 = your opponent's locked cards (zone-low qualifier 0x65 in the exe: player = opponent, locked flag; 0x64 = your locked cards, 0x66 = any player's; real D-SS04/T01#3 \"unlock all of your opponent's locked cards\" checks 0x10065 / targets 0xc0065, DZ-BT06/FFR18 \"any player's locked cards\" selects 0x10066). Rechecked 2026-11-03: was kind 162 \"any player has a locked card\""
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT12_033EN",
+    "base_score": 138
+  }
+}

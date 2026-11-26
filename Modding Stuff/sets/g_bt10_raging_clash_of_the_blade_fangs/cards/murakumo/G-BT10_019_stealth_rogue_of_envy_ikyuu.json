@@ -1,0 +1,80 @@
+{
+  "code": "G-BT10/019",
+  "id": 25119,
+  "base": "BT09/021",
+  "ability_table": "BT09",
+  "name": "Stealth Rogue of Envy, Ikyuu",
+  "name_jp": "羨慕の忍鬼 イキュウ",
+  "reading_jp": "羨慕の忍鬼 イキュウ",
+  "flavor": "",
+  "illustrator": "叶之明",
+  "art": "../../art/printed/G-BT10_019_en.png",
+  "art_jp": "../../art/printed/G-BT10_019_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 42,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15589#0",
+      "_note": "Super mod row G-BT10/019#0 (their card 15589), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[1].kind = 1077, steps[0].conditions[1].zone = 0, steps[0].conditions[1].count = 0, steps[0].conditions[1].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 1077,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0
+      },
+      "text": "Shadowstitch-{AUTO}{{RC}}{GB:1}:At the end of the battle that this unit attacked a vanguard, if the attack did not hit, choose one of your units, until end of turn, it gets {POWER}2000, and \"{CONT}{{RC}}:This unit can attack from the back row.\".",
+      "text_jp": "影縫-{AUTO}【{RC}】{GB:1}：このユニットがヴァンガードにアタックしたバトルの終了時、アタックがヒットしていなかったら、あなたのユニットを１枚選び、そのターン中、{POWER}2000し、『{CONT}【{RC}】：このユニットは後列からアタックできる。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:15589#1",
+      "_note": "Super mod row G-BT10/019#1 (their card 15589), imported as is; remapped steps[0].effects[0].cond_filter_value = 442, steps[0].effects[0].action = 918, steps[0].effects[0].cond_kind = 0",
+      "set": {
+        "steps[0].effects[0].cond_filter_value": 442,
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "{AUTO}:When this unit is placed on {RC}, until end of turn, this unit gets {POWER}2000 for each of your units with \"Yasuie\" in its card name.",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時、あなたの「ヤスイエ」を含むユニット１枚につき、そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:15589#2",
+      "_note": "Super mod hidden row G-BT10/019#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT10_019EN",
+    "base_score": 209
+  }
+}

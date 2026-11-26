@@ -1,0 +1,78 @@
+{
+  "code": "BT16/126",
+  "id": 17926,
+  "base": "BT09/074",
+  "ability_table": "BT09",
+  "name": "Natatorial Deletor, Nie",
+  "name_jp": "遊泳する根絶者 ニヱ",
+  "reading_jp": "遊泳する根絶者 ニヱ",
+  "flavor": "",
+  "illustrator": "瞑丸イヌチヨ",
+  "art": "../../art/printed/BT16_126_en.png",
+  "art_jp": "../../art/printed/BT16_126_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 6,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT02/048#0",
+      "steps": {
+        "1": "EB02/015#0:0",
+        "2": "EB02/015#0:1",
+        "3": "EB02/015#0:2"
+      },
+      "entries": {
+        "steps[0].costs[1]": "BT02/057#0:steps[0].costs[0]"
+      },
+      "set": {
+        "steps": 4,
+        "steps[0].costs[1].cost": "0x10001",
+        "steps[1].effects[0].target_number": 5,
+        "steps[2].selects[0].filters": 0,
+        "steps[2].selects[0].filter": 0,
+        "steps[2].selects[0].filter_value": 0,
+        "steps[2].selects[0].filter2": 0,
+        "steps[2].selects[0].filter2_value": 0,
+        "steps[2].selects[0].grade": 3,
+        "steps[2].selects[0].grade_compare": 1,
+        "steps[2].selects[0].zone": "0x1a0009"
+      },
+      "_note": "BT02/048#0 (ACT RC [put this unit into your soul]) with CB1 and EB02/015#0's steps: look at five, up to one grade 3 or greater revealed into the hand, shuffle",
+      "text": "{ACT}{{RC}}:[{CB:1} & Put this unit into your soul] Look at up to five cards from the top of your deck, search for up to one grade 3 or greater card from among them, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{ACT}【{RC}】：[{CB:1}，このユニットをソウルに置く]あなたの山札の上から５枚まで見て、グレード３以上のカードを１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Alien"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT16_126EN",
+    "base_score": 139
+  }
+}

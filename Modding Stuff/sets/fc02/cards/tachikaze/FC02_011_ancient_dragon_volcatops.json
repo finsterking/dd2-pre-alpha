@@ -1,0 +1,97 @@
+{
+  "code": "FC02/011",
+  "id": 32011,
+  "base": "BT08/016",
+  "ability_table": "BT09",
+  "name": "Ancient Dragon, Volcatops",
+  "name_jp": "古代竜 ヴォルカトプス",
+  "reading_jp": "古代竜 ヴォルカトプス",
+  "flavor": "",
+  "illustrator": "KouTakano",
+  "art": "../../art/printed/FC02_011_en.png",
+  "art_jp": "../../art/printed/FC02_011_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 10,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 41,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/057#0",
+      "entries": {
+        "steps[0].costs[1]": "BT04/001#1:steps[0].costs[1]",
+        "steps[0].selects[0]": "BT04/013#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/092#0:steps[0].effects[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": 1,
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].costs[1].cost": "0x10007",
+        "steps[0].costs[1].filters": 1,
+        "steps[0].costs[1].filter": 2,
+        "steps[0].costs[1].filter_value": 219,
+        "steps[0].selects[0].zone": "0x30001",
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 219,
+        "steps[0].selects[0].number": "0x20001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].amount": 5000,
+        "steps[0].effects[0].duration": 1
+      },
+      "_note": "BT02/057#0's ACT frame (LB4, once per turn) with [CB1 & retire one of your Ancient Dragon rear-guards (part 219)]: up to two of your Ancient Dragon rear-guards +5000 EOT",
+      "text": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:1} & Choose one of your rear-guards with \"Ancient Dragon\" in its card name, and retire it] Choose up to two of your rear-guards with \"Ancient Dragon\" in its card name, and those units get {POWER}5000 until end of turn. This ability cannot be used for the rest of that turn.",
+      "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:1}，あなたのカード名に「古代竜」を含むリアガードを１枚選び、退却させる]あなたのカード名に「古代竜」を含むリアガードを２枚まで選び、そのターン中、{POWER}5000。そのターン中、この能力は使えなくなる。",
+      "_hand": true
+    },
+    {
+      "from": "EB02/008#0",
+      "entries": {
+        "steps[0].costs[0]": "BT04/001#1:steps[0].costs[1]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "circle_count": 1,
+        "circle": 1,
+        "triggers[0].event": 12,
+        "steps[0].costs[0].cost": "0x10007",
+        "steps[0].costs[0].filters": 0,
+        "steps[0].costs[0].filter": 0,
+        "steps[0].costs[0].filter_value": 0,
+        "steps[0].effects[0].amount": 5000
+      },
+      "_note": "EB02/008#0 on VC, event 12, [retire one of your rear-guards] (may pay): +5000 EOB",
+      "text": "{AUTO}{{VC}}:[Choose one of your rear-guards, and retire it] When this unit attacks a vanguard, you may pay the cost. If you do, this unit gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：[あなたのリアガードを１枚選び、退却させる]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dinodragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "-",
+    "img": "FC02_011EN",
+    "base_score": 188
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "code": "G-TD04/001",
+  "id": 31061,
+  "base": "BT09/002",
+  "ability_table": "BT09",
+  "name": "Marine General of the Heavenly Scales, Tidal Bore Dragon",
+  "name_jp": "天鱗水将 タイダルボアー・ドラゴン",
+  "reading_jp": "天鱗水将 タイダルボアー・ドラゴン",
+  "flavor": "",
+  "illustrator": "touge369",
+  "art": "../../art/printed/G-TD04_001_en.png",
+  "art_jp": "../../art/printed/G-TD04_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 40,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "(This card cannot be in your main deck)",
+      "text_jp": "（Ｇユニットはメインデッキに入れることができない）",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_note": "the Stride rule's text; its row (kind 8, cost 0x3001b, DZ-BT06/005#0) is on paragraph #0, as on retail DZ-BT06/005",
+      "_close": "exact: Stride works from the #0 row (engine gunits.c, user-confirmed 2026-10-30 on G-TD01/001)",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down. (When this card strides, it gains the power and card name of one heart. At the end of the turn, return it face up)",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように1枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。（超越した時、ハーツ１枚のパワーとカード名を得る。このユニットは、ターンの終わりに表で戻る）",
+      "_hand": true
+    },
+    {
+      "from": "super:4838#3",
+      "_note": "Super mod row G-TD04/001#3 (their card 4838), imported as is",
+      "text": "{AUTO}{{VC}}:When this unit's attack hits a vanguard, if it is the third battle of this turn or more, draw a card, choose up to one card from your hand, and call it to {RC}.",
+      "text_jp": "{AUTO}【{VC}】：このユニットのアタックがヴァンガードにヒットした時、このターン３回目以降のバトルなら、１枚引き、あなたの手札から１枚まで選び、{RC}にコールする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Tear Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD04_001EN",
+    "base_score": 209
+  }
+}

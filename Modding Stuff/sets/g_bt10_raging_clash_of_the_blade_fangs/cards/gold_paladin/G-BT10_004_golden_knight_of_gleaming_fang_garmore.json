@@ -1,0 +1,84 @@
+{
+  "code": "G-BT10/004",
+  "id": 25104,
+  "base": "BT09/006",
+  "ability_table": "BT09",
+  "name": "Golden Knight of Gleaming Fang, Garmore",
+  "name_jp": "煌牙の黄金騎士 ガルモール",
+  "reading_jp": "煌牙の黄金騎士 ガルモール",
+  "flavor": "",
+  "illustrator": "DaisukeIzuka",
+  "art": "../../art/printed/G-BT10_004_en.png",
+  "art_jp": "../../art/printed/G-BT10_004_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only: Super row 15574#1 flagged",
+      "_close": "INEXACT: text only (action 905 amount 2 / 1: no mapping)",
+      "text": "{ACT}{{VC}}{1/TURN}{GB:2}:[Choose a card from your drop zone, and put it on the bottom of your deck] Reveal six cards from the top of your deck, choose the same number of your units as the number of <<High Beast>> revealed, until end of turn, they get {POWER}4000, and if four or more cards were chosen, this unit gets {CRIT}1. Shuffle your deck.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}{GB:2}：[あなたのドロップゾーンから１枚選び、山札の下に置く]あなたの山札の上から６枚公開し、あなたのユニットを公開された〈ハイビースト〉と同じ枚数選び、そのターン中、{POWER}4000し、４枚以上選んだら、このユニットの{CRIT}１。山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "super:15574#2",
+      "_note": "Super mod row G-BT10/004#2 (their card 15574), imported as is; remapped steps[1].conditions[0].filter_value = 502, steps[2].conditions[0].filter_value = 502, steps[1].conditions[0].kind = 5, steps[1].conditions[0].zone = 0x360006, steps[2].conditions[0].kind = 5, steps[2].conditions[0].zone = 0x360006",
+      "set": {
+        "steps[1].conditions[0].filter_value": 502,
+        "steps[2].conditions[0].filter_value": 502,
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[0].zone": "0x360006",
+        "steps[2].conditions[0].kind": 5,
+        "steps[2].conditions[0].zone": "0x360006"
+      },
+      "text": "{ACT}{{VC}}:[{CB:1} & {SB:1}] If you have a heart card with \"Garmore\" in its card name, look at three cards from the top of your deck, call a card from among them to {RC}, and shuffle your deck.",
+      "text_jp": "{ACT}【{VC}】：[{CB:1}，{SB:1}]あなたの「ガルモール」を含むハーツカードがあるなら、山札の上から３枚見て、１枚を{RC}にコールし、山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "super:15574#3",
+      "_note": "Super mod row G-BT10/004#3 (their card 15574), imported as is",
+      "text": "{CONT}:This card is also a <<Royal Paladin>>.",
+      "text_jp": "{CONT}：このカードは《ロイヤルパラディン》にも属する。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GBT10_004EN",
+    "base_score": 209
+  }
+}

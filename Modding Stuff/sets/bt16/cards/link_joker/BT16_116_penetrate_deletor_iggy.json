@@ -1,0 +1,68 @@
+{
+  "code": "BT16/116",
+  "id": 17916,
+  "base": "BT09/031",
+  "ability_table": "BT09",
+  "name": "Penetrate Deletor, Iggy",
+  "name_jp": "突貫する根絶者 ヰギー",
+  "reading_jp": "突貫する根絶者 ヰギー",
+  "flavor": "",
+  "illustrator": "百瀬寿",
+  "art": "../../art/printed/BT16_116_en.png",
+  "art_jp": "../../art/printed/BT16_116_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 6,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/007#0",
+      "set": {
+        "triggers[0].join": 1,
+        "triggers[0].event": 14,
+        "triggers[1].join": 0,
+        "triggers[1].event": 0,
+        "steps[0].conditions[0].kind": 1065,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].selects[0].zone": "0x3000f",
+        "steps[0].effects[0].action": 242,
+        "steps[0].effects[0].duration": 0,
+        "circle_count": 1,
+        "circle": 2
+      },
+      "_note": "BT06/007#0 (placed: choose an opponent's rear-guard, action) on event 14 with condition 1065 (your opponent has a deleted vanguard, engine delete.c): one of their front row rear-guards (0x3000f) locked (242)",
+      "text": "{AUTO}{{RC}}:When this unit's attack hits a vanguard, if your opponent has a deleted vanguard, choose a rear-guard in your opponent's front row, and lock it. (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "text_jp": "{AUTO}【{RC}】：このユニットのアタックがヴァンガードにヒットした時、相手のヴァンガードがデリートされているなら、相手の前列のリアガードを１枚選び、呪縛する。（呪縛されたカードは裏向きになり何もできない。持ち主のターンの終わりに表に戻る）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Alien"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT16_116EN",
+    "base_score": 139
+  }
+}

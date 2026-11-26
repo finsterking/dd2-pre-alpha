@@ -1,0 +1,63 @@
+{
+  "code": "G-BT01/080",
+  "id": 31180,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Extreme Leader Mu-sashi",
+  "name_jp": "メッチャリーダー ム・サーシ",
+  "reading_jp": "メッチャリーダー ム・サーシ",
+  "flavor": "",
+  "illustrator": "天神英貴",
+  "art": "../../art/printed/G-BT01_080_en.png",
+  "art_jp": "../../art/printed/G-BT01_080_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:4591#0",
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "steps[1].selects[0].filter": 903
+      },
+      "_note": "Super row 4591#0 (ACT VC GB1 [CB2]: one of your rear-guards +2000 EOT; an opponent's rear-guard retired): their action 975 dropped (the +2000 effect already targets the chosen unit), their filter 27 -> 903",
+      "text": "{ACT}{{VC}}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):[{CB:2}] Choose one of your rear-guards, it gets {POWER}2000 until end of turn, choose one of your opponent's rear-guards with {i:11} less than or equal to that unit's {i:11} , and retire it.",
+      "text_jp": "{ACT}【{VC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）：[{CB:2}]あなたのリアガードを１枚選び、そのターン中、{POWER}2000し、そのユニットのパワー以下のパワーの相手のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "super:4591#1",
+      "_note": "Super mod row G-BT01/080#1 (their card 4591), imported as is",
+      "text": "{AUTO}:[{SB:1}] When this unit is placed on {VC}, you may pay the cost. If you do, choose up to one card from your hand, call it to {RC}, choose one of your units, and it gets {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}：[{SB:1}]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、あなたの手札から１枚まで選び、{RC}にコールし、あなたのユニットを１枚選び、そのターン中、{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT01_080EN",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "code": "BT16/082",
+  "id": 17882,
+  "base": "BT09/093",
+  "ability_table": "BT09",
+  "name": "Liberator, Dulcet Archer",
+  "name_jp": "解放者 ダルシット・アーチャー",
+  "reading_jp": "解放者 ダルシット・アーチャー",
+  "flavor": "",
+  "illustrator": "碧風羽",
+  "art": "../../art/printed/BT16_082_en.png",
+  "art_jp": "../../art/printed/BT16_082_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT03/041#0",
+      "entries": {
+        "steps[0].costs[0]": "BT08/087#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "BT09/012#1:steps[0].effects[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "flags": "0x10001",
+        "triggers[0].event": 256,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 193,
+        "steps[0].effects[0].amount": 1
+      },
+      "_note": "BT03/041#0 (your unit placed on RC + trigger filter) on RC, event 256 (your other unit placed on RC from your deck) with Liberator (part 193), [discard] (may pay): draw; once per turn (flag 1)",
+      "text": "{AUTO}{{RC}}:[Choose a card from your hand, and discard it] When your other unit with \"Liberator\" in its card name is placed on {RC} from your deck, you may pay the cost. If you do, draw a card. This ability cannot be used for the rest of that turn. (Even if you do not pay the cost, this ability cannot be used for the rest of that turn.)",
+      "text_jp": "{AUTO}【{RC}】：[あなたの手札から１枚選び、捨てる]他のあなたのカード名に「解放者」を含むユニットが山札から{RC}に登場した時、コストを払ってよい。払ったら、１枚引く。そのターン中、この能力は使えなくなる。（コストを払わなくても、この能力は使えなくなる）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT16_082EN",
+    "base_score": 209
+  }
+}

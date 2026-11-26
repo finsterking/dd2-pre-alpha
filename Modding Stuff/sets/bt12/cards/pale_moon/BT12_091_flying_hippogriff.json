@@ -1,0 +1,62 @@
+{
+  "code": "BT12/091",
+  "id": 14291,
+  "base": "BT07/015",
+  "ability_table": "BT09",
+  "name": "Flying Hippogriff",
+  "name_jp": "フライング・ヒポグリフ",
+  "reading_jp": "フライング・ヒポグリフ",
+  "flavor": "",
+  "illustrator": "二見敬之",
+  "art": "../../art/printed/BT12_091_en.png",
+  "art_jp": "../../art/printed/BT12_091_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 16,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Claw_Wind"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT08/040#2",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/025#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "steps[0].conditions[0].filters": 2,
+        "steps[0].conditions[0].filter": 16,
+        "steps[0].conditions[0].filter_value": 18,
+        "steps[0].conditions[0].filter2": 8,
+        "steps[0].conditions[0].filter2_value": 26,
+        "steps[0].conditions[0].count": 1,
+        "steps[0].effects[0].amount": 3000
+      },
+      "text": "{AUTO}{{VC}/{RC}}:When this unit attacks, if you have a <<Pale Moon>> vanguard or rear-guard with {LB:4}, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：このユニットがアタックした時、あなたの{LB:4}を持つ《ペイルムーン》の、ヴァンガードかリアガードがいるなら、そのバトル中、このユニットの{POWER}3000。",
+      "_note": "as our rechecked BT11/063#0 / BT10/045#0 (same text for other clans): BT08/040#2 (VC/RC attacks -> this unit +N until end of that battle) with BT05/025#0's condition (kind 7 on your VC+RC 0x290001, one or more) = clan 16 = 18 AND keyword filter 8 = 26 (the proven 'with {LB:4}' check), +3000"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Chimera"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT12_091EN",
+    "base_score": 207
+  }
+}

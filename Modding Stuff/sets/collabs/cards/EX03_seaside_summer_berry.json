@@ -1,0 +1,186 @@
+{
+  "code": "DZ-BT05/EX03",
+  "id": 18103,
+  "base": "DZ-BT05/096",
+  "name": "Seaside Summer, Berry",
+  "name_jp": "シーサイド・サマー　ベリー",
+  "reading_jp": "シーサイド・サマー　ベリー",
+  "flavor": "",
+  "flavor_jp": "",
+  "illustrator": "©SEGA",
+  "art": "art/DZ-BT05_EX03_jp.png",
+  "art_jp": "art/DZ-BT05_EX03_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Keter Sanctuary",
+    "grade": 2,
+    "power": 10000,
+    "shield": 5000,
+    "race": 83,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "persona": 0,
+    "attack": "StarMeteorite"
+  },
+  "copies": 4,
+  "_collab": "loveberry",
+  "_card_kind": "Normal Unit",
+  "_written": {
+    "hair_makeup": {
+      "code": "DZ-BT05/EX18",
+      "id": 18118,
+      "name": "Marine Hair"
+    },
+    "dress_up": {
+      "code": "DZ-BT05/EX22",
+      "id": 18122,
+      "name": "Dolphin Queen"
+    },
+    "footwear": {
+      "code": "DZ-BT05/EX27",
+      "id": 18127,
+      "name": "Lace-Up Boots"
+    }
+  },
+  "abilities": [
+    {
+      "from": "DZ-BT08/007#0",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT05/031#0:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "DZ-BT05/031#0:steps[0].conditions[1]"
+      },
+      "set": {
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].filters": 2,
+        "steps[0].conditions[0].filter": 7,
+        "steps[0].conditions[0].filter_value": 83,
+        "steps[0].conditions[0].filter2": 2,
+        "steps[0].conditions[0].filter2_value": 300,
+        "steps[0].conditions[0].filter3": 0,
+        "steps[0].conditions[0].filter3_value": 0,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].zone": "0x490001",
+        "steps[0].conditions[1].filters": 3,
+        "steps[0].conditions[1].filter": "0x20001",
+        "steps[0].conditions[1].filter_value": 18118,
+        "steps[0].conditions[1].filter2": "0x20001",
+        "steps[0].conditions[1].filter2_value": 18122,
+        "steps[0].conditions[1].filter3": 1,
+        "steps[0].conditions[1].filter3_value": 18127,
+        "steps[0].conditions[1].grade": 0,
+        "steps[0].conditions[1].grade_compare": 0,
+        "steps[0].conditions[1].kind": 72,
+        "steps[0].conditions[1].count": 2,
+        "steps[0].conditions[1].count_compare": 1,
+        "steps[0].effects[0].duration": "0x80000",
+        "circle_count": 2,
+        "circle": "0x20001"
+      },
+      "text": "{CONT}:If your vanguard is a <Fashionable Witch> with \"Berry\" in its card name, this card gets all of the following based on how many different Fashion Magic Cards in your order zone match this card.\n･One or more different cards - {CONT}{{GC}}:This unit gets {SHIELD}5000.\n･Two or more different cards - {CONT}{{VC}/{RC}}:During your turn, this unit gets {POWER}5000.\n･Three or more different cards - {AUTO}{{VC}/{RC}}:When this unit attacks, {COST}[{SB:1}], and until end of that battle, when your opponent would call cards from hand to {GC}, they must call two or more at the same time.",
+      "text_jp": "{CONT}：あなたのヴァンガードが「ベリー」を含む〈オシャレ魔女〉なら、あなたのオーダーゾーンにある、このカードに書かれているオシャレまほうカードと同名のカードの種類により、このカードは以下すべてを得る。\n・１種類以上‐{CONT}【{GC}】：このユニットの{SHIELD}5000。\n・２種類以上‐{CONT}【{VC}/{RC}】：あなたのターン中、このユニットの{POWER}5000。\n・３種類以上‐{AUTO}【{VC}/{RC}】：このユニットがアタックした時、{COST}[{SB:1}]することで、そのバトル中、相手は手札から{GC}にコールする際、２枚以上同時にコールしない限りコールできない。",
+      "_note": "Printed as ONE bulleted {CONT} (\"this card gets all of the following\"): row #0 carries the whole text and is itself one of the bullets, row #1 is the text-only list of the written cards, the other bullets are text-less rows after it. Every bullet is an innate row with the printed condition in its own step 0 (a false step-0 condition = the card does not have that ability: an AUTO does not trigger, a CONT step does not apply), the layout the real Nilberis DZ-BT02/011#1 uses and that needs no grant status. #0 itself = the second bullet ({CONT}{VC}/{RC}: during your turn {POWER}+5000). Step 0 conditions: your vanguard is a <Fashionable Witch> (filter 7 = 83) with \"Berry\" (filter 2 = 300) AND the tier. Tier condition = the game's \"N or more cards with different card names\" count (kind 72, as \"your order zone has three or more different set orders\" DZ-BT05/031#0) on your order zone (0x490001) with the three written cards as name filters joined with OR (filter 1 | 0x20000, as D-BT02/065#0): Marine Hair 18118, Dolphin Queen 18122, Lace-Up Boots 18127."
+    },
+    {
+      "from": "DZ-BT07/081#1",
+      "_note": "text-only row: the three Fashion Magic Cards written on this card (printed as banners in the picture; JP list head / EN list tail). Ids in \"_written\" and registry.json \"fashion_magic_written\".",
+      "text": "Hair & Makeup Card: Marine Hair\nDress Up Card: Dolphin Queen\nFootwear Card: Lace-Up Boots",
+      "text_jp": "ヘア＆メイクアップカード：マリンヘア\nドレスアップカード：ドルフィンクイーン\nフットウェアカード：あみあげブーツ"
+    },
+    {
+      "from": "DZ-BT08/007#0",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT05/031#0:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "DZ-BT05/031#0:steps[0].conditions[1]"
+      },
+      "set": {
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].filters": 2,
+        "steps[0].conditions[0].filter": 7,
+        "steps[0].conditions[0].filter_value": 83,
+        "steps[0].conditions[0].filter2": 2,
+        "steps[0].conditions[0].filter2_value": 300,
+        "steps[0].conditions[0].filter3": 0,
+        "steps[0].conditions[0].filter3_value": 0,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].zone": "0x490001",
+        "steps[0].conditions[1].filters": 3,
+        "steps[0].conditions[1].filter": "0x20001",
+        "steps[0].conditions[1].filter_value": 18118,
+        "steps[0].conditions[1].filter2": "0x20001",
+        "steps[0].conditions[1].filter2_value": 18122,
+        "steps[0].conditions[1].filter3": 1,
+        "steps[0].conditions[1].filter3_value": 18127,
+        "steps[0].conditions[1].grade": 0,
+        "steps[0].conditions[1].grade_compare": 0,
+        "steps[0].conditions[1].kind": 72,
+        "steps[0].conditions[1].count": 1,
+        "steps[0].conditions[1].count_compare": 1,
+        "circle_count": 1,
+        "circle": 3,
+        "steps[0].effects[0].action": 2,
+        "steps[0].effects[0].duration": 0
+      },
+      "_note": "first bullet, text-less innate {CONT}{GC} (circle 3): {SHIELD}+5000 (action 2) while on (GC)."
+    },
+    {
+      "from": "DZ-BT01/012#1",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT05/031#0:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "DZ-BT05/031#0:steps[0].conditions[1]",
+        "steps[0].effects[0]": "DZ-BT03/021#0:steps[1].effects[0]"
+      },
+      "set": {
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].filters": 2,
+        "steps[0].conditions[0].filter": 7,
+        "steps[0].conditions[0].filter_value": 83,
+        "steps[0].conditions[0].filter2": 2,
+        "steps[0].conditions[0].filter2_value": 300,
+        "steps[0].conditions[0].filter3": 0,
+        "steps[0].conditions[0].filter3_value": 0,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].zone": "0x490001",
+        "steps[0].conditions[1].filters": 3,
+        "steps[0].conditions[1].filter": "0x20001",
+        "steps[0].conditions[1].filter_value": 18118,
+        "steps[0].conditions[1].filter2": "0x20001",
+        "steps[0].conditions[1].filter2_value": 18122,
+        "steps[0].conditions[1].filter3": 1,
+        "steps[0].conditions[1].filter3_value": 18127,
+        "steps[0].conditions[1].grade": 0,
+        "steps[0].conditions[1].grade_compare": 0,
+        "steps[0].conditions[1].kind": 72,
+        "steps[0].conditions[1].count": 3,
+        "steps[0].conditions[1].count_compare": 1,
+        "circle_count": 2,
+        "circle": "0x20001",
+        "triggers[0].event": 3,
+        "triggers[0].grade": 0,
+        "flags": 0
+      },
+      "_note": "third bullet, text-less innate {AUTO}{VC}/{RC} (Nobia DZ-BT01/012#1 frame with event 3 \"when this unit attacks\"): COST SB1, and until end of that battle your opponent must call two or more cards at the same time from hand to (GC) = Ravaging Dragon DZ-BT03/021#0's effect (opponent player 0x26000E, action 46 amount 2, duration 2)."
+    }
+  ],
+  "name_parts": {
+    "300": {
+      "en": "Berry",
+      "jp": "ベリー"
+    }
+  },
+  "_status": "exact",
+  "_engine": "none (plain game data)",
+  "_test": "Only with a \"Berry\" <Fashionable Witch> vanguard (not with a Love vanguard). 1 different written card -> as a guardian its shield is 10000; 2 -> +5000 during your turn on VC / RC; 3 -> when it attacks, SB1: the opponent cannot guard that battle with a single card from hand (two or more at once, intercepts and blitz orders are not affected)."
+}

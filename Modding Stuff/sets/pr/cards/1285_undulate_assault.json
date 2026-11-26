@@ -1,0 +1,69 @@
+{
+  "code": "D-PR/1285",
+  "id": 13655,
+  "base": "DZ-BT08/015",
+  "name": "Undulate Assault",
+  "name_jp": "アンジャレイト・アサルト",
+  "reading_jp": "アンジャレイト・アサルト",
+  "flavor": "",
+  "flavor_jp": "古より、蒼き嵐へ挑む者には相応の覚悟が求められる。",
+  "illustrator": "ウラシマ",
+  "art": "art/D-PR_923EN.png",
+  "art_jp": "art/D-PR_1285_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Stoicheia",
+    "grade": 1,
+    "power": 8000,
+    "shield": 5000,
+    "rarity": 17,
+    "race": 1,
+    "race2": 0,
+    "skill": 1,
+    "persona": 0,
+    "attack": "Slash_Water"
+  },
+  "copies": 4,
+  "_worker": "D_ks_st_lm",
+  "_printings": [
+    "D-PR/1286"
+  ],
+  "abilities": [
+    {
+      "from": "DZ-BT06/039#0",
+      "text": "{CONT}:If you have a vanguard with only 《Aqua Force》 for its clan, this card is only from 《Aqua Force》.",
+      "text_jp": "{CONT}：あなたのヴァンガードのクランが《アクアフォース》のみなら、このカードは《アクアフォース》のみに属する。",
+      "_note": "Tear Knight, Eilikrinis DZ-BT06/039#0 unchanged (identical ability, clan 22 Aqua Force). EN: the game writes the clan as 《Aqua Force》 (converter had <>)."
+    },
+    {
+      "from": "D-PR/765#1",
+      "text": "{AUTO}{Drop}:When your Blue Storm Armada is played from hand and put in the order zone, {COST}[{EB:3}], and call this card to {RC}.",
+      "text_jp": "{AUTO}【ドロップ】：あなたの蒼嵐艦隊が手札からプレイされてオーダーゾーンに置かれた時、{COST}[{EB:3}]することで、このカードを{RC}にコールする。",
+      "set": {
+        "triggers[0].filter_value": 15
+      },
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "_note": "D-PR/765#1 ({AUTO}{Drop}: event 143 your order played from hand and put into the order zone, trigger filter 6 = order category; COST [EB3]; call this card (select 0x230000 mode 2)) with category 15 = Blue Storm Armada (as D-BT08/091 / DZ-BT03/040) and without its +2000."
+    },
+    {
+      "from": "DZ-BT07/073#1",
+      "text": "{AUTO}{{RC}}:When this unit boosts a grade 3 or greater vanguard with \"Maelstrom\" in its card name, this unit gets {POWER}2000 until end of that battle. {COST}[{SB:1}], choose two of your other rear-guards, and swap their positions.",
+      "text_jp": "{AUTO}【{RC}】：このユニットが「メイルストローム」を含むグレード３以上のヴァンガードをブーストした時、そのバトル中、このユニットの{POWER}2000。{COST}[{SB:1}]することで、あなたの他のリアガードを２枚選び、それらの位置を入れ替える。",
+      "set": {
+        "triggers[0].filter_value": 60,
+        "steps[1].selects[0].zone": "0x30006"
+      },
+      "steps": {
+        "1": "D-BT08/031#0:0"
+      },
+      "clear": [
+        "steps[0].effects[1]",
+        "steps[1].conditions[0]"
+      ],
+      "_note": "Zimry DZ-BT07/073#1 (event 164|0x10000 + grade 3: boosts a grade 3 or greater vanguard with part X = 60 Maelstrom; this unit +2000 until end of that battle; its end-of-battle helper call removed) + step 1 = Wheel Assault D-BT08/031#0:0 (COST [SB1], choose two rear-guards, action 138 swap their positions) without its condition, choosing your OTHER rear-guards (zone 0x30006)."
+    }
+  ],
+  "_status": "exact"
+}

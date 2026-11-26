@@ -1,0 +1,98 @@
+{
+  "code": "BT12/006",
+  "id": 14206,
+  "base": "BT09/031",
+  "ability_table": "BT09",
+  "name": "Schwarzschild Dragon",
+  "name_jp": "シュヴァルツシルト・ドラゴン",
+  "reading_jp": "シュヴァルツシルト・ドラゴン",
+  "flavor": "",
+  "illustrator": "村山竜大",
+  "art": "../../art/printed/BT12_006_en.png",
+  "art_jp": "../../art/printed/BT12_006_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 25,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "BlackThunder"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/007#0",
+      "entries": {
+        "steps[0].selects[0]": "D-SS04/001#1:steps[0].selects[0]",
+        "steps[0].effects[2]": "D-SS04/001#1:steps[0].effects[0]"
+      },
+      "set": {
+        "steps[0].costs[0].cost": "0x30001",
+        "steps[0].costs[1].zone": "0x40055",
+        "steps[0].costs[1].filters": 0,
+        "steps[0].costs[1].filter": 0,
+        "steps[0].costs[1].filter_value": 0,
+        "steps[0].costs[1].cost": "0x10003",
+        "steps[0].selects[0].number": "0x30001",
+        "steps[0].selects[0].chooser": 256
+      },
+      "_note": "BT09/007#0 (ACT VC LB4 +10000/+1 crit) with [CB3 & discard a card of this name] and up to three of the opponent's RGs locked",
+      "text": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:3} & Choose a card named \"Schwarzschild Dragon\" from your hand, and discard it] Choose up to three of your opponent's rear-guards, lock them, and this unit gets {POWER}10000/{CRIT}1 until end of turn. (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:3}，あなたの手札から「シュヴァルツシルト・ドラゴン」を１枚選び、捨てる]相手のリアガードを３枚まで選び、呪縛し、そのターン中、このユニットの{POWER}10000/{CRIT}１。（呪縛されたカードは、裏向きになり何もできない。持ち主のターンの終わりに表に戻る）",
+      "_hand": true
+    },
+    {
+      "from": "EB03/015#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "triggers[0].event": 1,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].effects[0].target_number": 5,
+        "steps[1].selects[0].filters": 1,
+        "steps[1].selects[0].filter": 1,
+        "steps[1].selects[0].filter_value": 14206,
+        "steps[1].selects[0].filter2": 0,
+        "steps[1].selects[0].filter2_value": 0
+      },
+      "_note": "EB03/015#0 (look at N, search a named card, reveal, hand, shuffle) on event 1 (placed on VC), [CB1]",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {VC}, you may pay the cost. If you do, look at up to five cards from the top of your deck, search for up to one \"Schwarzschild Dragon\" from among them, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、あなたの山札の上から５枚まで見て、「シュヴァルツシルト・ドラゴン」を１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "BT04/001#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 14231
+      },
+      "text": "{CONT}{{VC}}:If you have a card named \"Gravity Collapse Dragon\" in your soul, this unit gets {POWER}1000.",
+      "text_jp": "{CONT}【{VC}】：あなたのソウルに「グラヴィティコラプス・ドラゴン」があるなら、このユニットの{POWER}1000。",
+      "_todo": true,
+      "_auto": "same shape as BT04/001#0: \"Blaster Dark\"->\"Gravity Collapse Dragon\" at steps[0].conditions[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "BT12_006EN",
+    "base_score": 139
+  }
+}

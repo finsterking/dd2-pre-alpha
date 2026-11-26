@@ -1,0 +1,69 @@
+{
+  "code": "BT15/039",
+  "id": 17639,
+  "base": "BT09/027",
+  "ability_table": "BT09",
+  "name": "Blue Storm Battle Princess, Crysta Elizabeth",
+  "name_jp": "蒼嵐戦姫 クリスタ・エリザベス",
+  "reading_jp": "蒼嵐戦姫 クリスタ・エリザベス",
+  "flavor": "Divas of the battlefield. They are part of the Blue Storm too.",
+  "illustrator": "弘司",
+  "art": "../../art/printed/BT15_039_en.png",
+  "art_jp": "../../art/printed/BT15_039_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB03/026#1",
+      "entries": {
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+        "steps[0].selects[0]": "BT07/009#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT04/002#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 401,
+        "steps[0].conditions[0].filter_value": 22,
+        "steps[0].selects[0].filter_value": 22
+      },
+      "_note": "EB03/026#1 (RC, event 30: attack hits a vanguard in the battle this boosted, may pay) without its trigger filter and soul cost, with [CB1 of a Blue Storm card] (filtered CB on zone 0), an Aqua Force vanguard, and BT07/009#1's 'choose up to one <<clan>> from your hand, and call it to {RC}' select (zone 0x40001, clan, 0x10002, chooser 256, no place) with clan 22. recheck 2026-11-15: the select was D-LBT04/007#1's with place 1 (OPEN RC only); vintage 'call it to {RC}' may call over a rear-guard (real BT02/001#1, BT07/009#1, EB03/020#1 have no place)",
+      "text": "{AUTO}{{RC}}:[{CB:1}-card with \"Blue Storm\" in its card name] When an attack hits a vanguard during the battle this unit boosted ({i:38}), if you have an <<Aqua Force>> vanguard, you may pay the cost. If you do, choose up to one <<Aqua Force>> from your hand, and call it to {RC}.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}-カード名に「蒼嵐」を含むカード]このユニットが{i:38}（ブースト）したバトル中、アタックがヴァンガードにヒットした時、あなたの《アクアフォース》のヴァンガードがいるなら、コストを払ってよい。払ったら、あなたの手札から《アクアフォース》を１枚まで選び、{RC}にコールする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT15_039EN",
+    "base_score": 209
+  }
+}

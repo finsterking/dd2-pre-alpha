@@ -1,0 +1,74 @@
+{
+  "code": "G-BT07/S30",
+  "id": 23230,
+  "base": "BT07/005",
+  "ability_table": "BT09",
+  "name": "Nighttime Gentleman, Saint-Germain",
+  "name_jp": "夜陰の紳士 サン・ジェルマン",
+  "reading_jp": "夜陰の紳士 サン・ジェルマン",
+  "flavor": "",
+  "illustrator": "伊藤未生",
+  "art": "../../art/printed/G-BT07_S30_en.png",
+  "art_jp": "../../art/printed/G-BT07_S30_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 4,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31166#0",
+      "_note": "Super mod row G-BT07/020#0 (their card 31166), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "{i:60}(Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "{i:60}（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンの表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:31166#1",
+      "_note": "Super mod row G-BT07/020#1 (their card 31166), imported as is",
+      "text": "{AUTO}:When this unit is placed on {GC}, if the number of cards in your soul is ten or more, this unit gets {SHIELD}10000 until end of that battle, and if the number of cards in your soul is fifteen or more, choose any number of your units, and until end of turn, they get \"{CONT}{{VC}/{RC}}/{GC}:Resist\".",
+      "text_jp": "{AUTO}：このユニットが{GC}に登場した時、あなたのソウルが10枚以上なら、そのバトル中、このユニットの{SHIELD}10000し、あなたのソウルが15枚以上なら、あなたのユニットを好きな枚数選び、そのターン中、『{CONT}【{VC}/{RC}/{GC}】：抵抗』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:31166#2",
+      "_note": "Super mod hidden row G-BT07/020#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT07/020"
+}

@@ -1,0 +1,62 @@
+{
+  "code": "G-BT08/053",
+  "id": 22723,
+  "base": "BT09/036",
+  "ability_table": "BT09",
+  "name": "Knight of Autumn Light, Regan",
+  "name_jp": "秋光の騎士 レガン",
+  "reading_jp": "秋光の騎士 レガン",
+  "flavor": "",
+  "illustrator": "霜月友",
+  "art": "../../art/printed/G-BT08_053_en.png",
+  "art_jp": "../../art/printed/G-BT08_053_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14505#0",
+      "_note": "Super mod row G-BT08/053#0 (their card 14505), imported as is; remapped steps[0].conditions[0].kind = 1000, steps[0].conditions[0].zone = 0, steps[0].conditions[0].subject = 50",
+      "set": {
+        "steps[0].conditions[0].kind": 1000,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].subject": 50
+      },
+      "text": "{CONT}{{RC}}Unite (This ability is active if you have called two or more cards to {RC} or {GC} during this turn):If you have a grade 4 or greater vanguard, this unit gets {POWER}3000.",
+      "text_jp": "{CONT}【{RC}】結束（このターン中、あなたが{RC}か{GC}に２枚以上コールしていれば有効）：あなたのグレード４以上のヴァンガードがいるなら、このユニットの{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "super:14505#1",
+      "_note": "Super mod row G-BT08/053#1 (their card 14505), imported as is",
+      "text": "{CONT}{{VC}/{RC}}/{GC}:Resist (This unit cannot be chosen by the effects of your opponent's cards)",
+      "text_jp": "{CONT}【{VC}/{RC}/{GC}】：抵抗（相手のカードの効果で選ばれない）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT08_053EN",
+    "base_score": 209
+  }
+}

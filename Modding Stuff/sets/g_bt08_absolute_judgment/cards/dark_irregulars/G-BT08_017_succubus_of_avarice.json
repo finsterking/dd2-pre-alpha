@@ -1,0 +1,85 @@
+{
+  "code": "G-BT08/017",
+  "id": 22687,
+  "base": "BT03/011",
+  "ability_table": "BT09",
+  "name": "Succubus of Avarice",
+  "name_jp": "貪欲のサキュバス",
+  "reading_jp": "貪欲のサキュバス",
+  "flavor": "",
+  "illustrator": "海鵜げそ",
+  "art": "../../art/printed/G-BT08_017_en.png",
+  "art_jp": "../../art/printed/G-BT08_017_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 29,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14470#0",
+      "_note": "Super mod row G-BT08/017#0 (their card 14470), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:14470#1",
+      "_note": "Super mod row G-BT08/017#1 (their card 14470), imported as is",
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose one of your vanguards that is being attacked, and that unit cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}：[手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされているヴァンガードを１枚選び、そのバトル中、そのユニットは、ヒットされない。",
+      "_hand": true
+    },
+    {
+      "from": "super:14470#2",
+      "_note": "Super mod row G-BT08/017#2 (their card 14470), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[1].kind = 1000, steps[0].conditions[1].zone = 0, steps[0].conditions[1].subject = 70",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 1000,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].subject": 70
+      },
+      "text": "{ACT}(Soul){GB:1} Darkness (This ability is active if cards have been put into your soul during this turn):[Choose one of your grade 1 or less rear-guards, and retire it] Return this card to your hand.",
+      "text_jp": "{ACT}【ソウル】{GB:1}深闇（このターン中、あなたのソウルにカードが置かれているなら有効）：[あなたのグレード１以下のリアガードを１枚選び、退却させる]このカードを手札に加える。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 55
+      },
+      "_close": "exact",
+      "_note": "Darkness marker row: keyword 55 (filter 8 = 55 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Succubus"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT08_017EN",
+    "base_score": 203
+  }
+}

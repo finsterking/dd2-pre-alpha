@@ -1,0 +1,53 @@
+{
+  "code": "G-CB01/S08B",
+  "id": 31734,
+  "base": "EB02/005",
+  "ability_table": "BT09",
+  "name": "Duo Fantasia, Lamry",
+  "name_jp": "Duo 幻想の瞳 ラムリ",
+  "reading_jp": "Duo 幻想の瞳 ラムリ",
+  "flavor": "",
+  "illustrator": "KEI",
+  "art": "../../art/printed/G-CB01_S08B_en.png",
+  "art_jp": "../../art/printed/G-CB01_S08B_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:5725#0",
+      "_note": "Super mod row G-CB01/008B#0 (their card 5725), imported as is; remapped steps[0].conditions[0].filter_value = 452",
+      "set": {
+        "steps[0].conditions[0].filter_value": 452
+      },
+      "text": "{AUTO}{{RC}}:When this unit attacks, if you have a vanguard with \"Reit\" in its card name, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがアタックした時、あなたのカード名に「リィト」を含むヴァンガードがいるなら、そのバトル中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:5725#1",
+      "_note": "Super mod row G-CB01/008B#1 (their card 5725), imported as is; remapped steps[0].conditions[0].filter_value = 452, steps[0].selects[0].filter_value = 31688",
+      "set": {
+        "steps[0].conditions[0].filter_value": 452,
+        "steps[0].selects[0].filter_value": 31688
+      },
+      "text": "{AUTO}:When this unit is returned to your hand from {RC}, if you have a vanguard with \"Reit\" in its card name, search your deck for up to one card named \"Duo Fantasia, Lamry\", reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}：このユニットが{RC}から手札に戻された時、あなたのカード名に「リィト」を含むヴァンガードがいるなら、あなたの山札から「Duo 幻想の瞳 ラムリ」を１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-CB01/008B"
+}

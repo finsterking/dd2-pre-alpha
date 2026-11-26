@@ -1,0 +1,79 @@
+{
+  "code": "G-BT07/S03",
+  "id": 23203,
+  "base": "BT01/004",
+  "ability_table": "BT09",
+  "name": "Supreme Heavenly Emperor Dragon, Dragonic Blademaster \"Taiten\"",
+  "name_jp": "覇天皇竜 ドラゴニック・ブレードマスター “戴天”",
+  "reading_jp": "覇天皇竜 ドラゴニック・ブレードマスター “戴天”",
+  "flavor": "",
+  "illustrator": "NINNIN",
+  "art": "../../art/printed/G-BT07_S03_en.png",
+  "art_jp": "../../art/printed/G-BT07_S03_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 60,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:31151#1",
+      "_note": "Super mod row G-BT07/005#1 (their card 31151), imported as is",
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "text": "{AUTO}{{VC}/{RC}}:Blaze (At the beginning of each of your attacks, if you have more rear-guards than your opponent, your vanguard becomes blazing until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：竜炎（あなたの各アタックの開始時、リアガードが相手より多いなら、そのターン中、あなたのヴァンガードを竜炎状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:31151#2",
+      "set": {
+        "steps[0].effects[0].target_filter_value": 23005,
+        "steps[0].effects_count": 0,
+        "steps[1].selects[0].number": "0x3b70001",
+        "steps[1].selects[0].chooser": 256
+      },
+      "_note": "Super row 31151#2: CB1 + flip a Taiten; retire up to N opponent's rear-guards, N = number 951 (face-up Taiten in your G zone); grants row 4 (crit +1 while blazing) EOT",
+      "_close": "exact (test engine number 951)",
+      "text": "{ACT}{{VC}}{1/TURN}{GB:2}:[{CB:1} & Choose a face down card from your G zone, and turn it face up] Choose up to the same number of your opponent's rear-guards as the number of face up cards named \"Supreme Heavenly Emperor Dragon, Dragonic Blademaster \"Taiten\"\" in your G zone, retire them, and until end of turn, this unit gets \"{CONT}{{VC}}:If this unit is blazing, this unit gets {CRIT}1.\".",
+      "text_jp": "{ACT}【{VC}】{1/TURN}{GB:2}：[{CB:1}，Ｇゾーンから裏のカードを１枚選び、表にする]相手のリアガードをあなたのＧゾーンの表の「覇天皇竜 ドラゴニック・ブレードマスター “戴天”」と同じ枚数まで選び、退却させ、そのターン中、このユニットは『{CONT}【{VC}】：このユニットが竜炎状態なら、このユニットの{CRIT}１。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:31151#3",
+      "_note": "Super mod hidden row G-BT07/005#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:31151#4",
+      "_note": "Super mod hidden row G-BT07/005#4 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT07/005"
+}

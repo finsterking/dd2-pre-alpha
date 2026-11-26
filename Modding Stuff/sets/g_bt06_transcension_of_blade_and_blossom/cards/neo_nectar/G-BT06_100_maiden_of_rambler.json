@@ -1,0 +1,70 @@
+{
+  "code": "G-BT06/100",
+  "id": 22420,
+  "base": "BT08/014",
+  "ability_table": "BT09",
+  "name": "Maiden of Rambler",
+  "name_jp": "メイデン・オブ・ランブラー",
+  "reading_jp": "メイデン・オブ・ランブラー",
+  "flavor": "",
+  "illustrator": "齋藤タヶオ",
+  "art": "../../art/printed/G-BT06_100_en.png",
+  "art_jp": "../../art/printed/G-BT06_100_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 51,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-SS02/009#0",
+      "_note": "retail DZ-SS02/009#0 (action 206) at amount 2 (a grade 1 counts as grade 2 = grade +1) + condition: a vanguard with 'Maiden of' (part 468)",
+      "_close": "exact in the game (the CONT's condition gates the status); vgsim's stride_grade ignores CONT conditions (noted in the team plan)",
+      "set": {
+        "steps[0].effects[0].amount": 2,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 2,
+        "steps[0].conditions[0].filter_value": 468
+      },
+      "text": "{CONT}{Hand}:While you are paying the cost for {i:30}, if you have a vanguard with \"Maiden of\" in its card name, this card gets grade +1.",
+      "text_jp": "{CONT}【手札】：あなたが{i:30}のコストを払う際、あなたの「メイデン」を含むヴァンガードがいるなら、このカードのグレード＋１。",
+      "_hand": true
+    },
+    {
+      "from": "super:26398#1",
+      "_note": "Super mod row G-BT06/100#1 (their card 26398), imported as is; remapped steps[0].conditions[0].filter_value = 468",
+      "set": {
+        "steps[0].conditions[0].filter_value": 468
+      },
+      "text": "{AUTO}:When this unit is put into the drop zone from hand for the cost of {i:30}, if you have a vanguard with \"Maiden of\" in its card name, call this card to {RC}, and draw a card.",
+      "text_jp": "{AUTO}：{i:30}のコストで、このカードが手札からドロップゾーンに置かれた時、あなたの「メイデン」を含むヴァンガードがいるなら、このカードを{RC}にコールし、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dryad"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT06_100EN",
+    "base_score": 208
+  }
+}

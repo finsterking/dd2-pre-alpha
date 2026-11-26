@@ -1,0 +1,95 @@
+{
+  "code": "PR/0128EN",
+  "id": 32051,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Setting Sun Star-vader, Darmstadtium",
+  "name_jp": "落日の星輝兵 ダームスタチウム",
+  "reading_jp": "落日の星輝兵 ダームスタチウム",
+  "flavor": "",
+  "illustrator": "椿春雨",
+  "art": "../../art/printed/PR_0128EN_en.png",
+  "art_jp": "../../art/printed/PR_0128EN_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 28,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "entries": {
+        "steps[0].costs[0]": "BT04/075#1:steps[0].costs[0]",
+        "steps[0].selects[0]": "BT01/002#0:steps[0].selects[0]",
+        "steps[0].selects[1]": "BT04/013#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "D-SS04/001#1:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT09/092#0:steps[0].effects[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": "0x10000",
+        "triggers[0].event": 5,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 16,
+        "triggers[0].filter_value": 15,
+        "steps[0].costs[0].cost": "0x10003",
+        "steps[0].costs[0].zone": "0x40009",
+        "steps[0].costs[0].filters": 0,
+        "steps[0].costs[0].filter": 0,
+        "steps[0].costs[0].filter_value": 0,
+        "steps[0].costs[0].grade": 3,
+        "steps[0].costs[0].grade_compare": 1,
+        "steps[0].selects[0].number": "0x30001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].selects[1].zone": "0x20001",
+        "steps[0].selects[1].filters": 0,
+        "steps[0].selects[1].filter": 0,
+        "steps[0].selects[1].filter_value": 0,
+        "steps[0].selects[1].number": "0x10001",
+        "steps[0].selects[1].chooser": 0,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 242,
+        "steps[0].effects[1].target": "0x1c0000",
+        "steps[0].effects[1].action": 1,
+        "steps[0].effects[1].amount": 10000,
+        "steps[0].effects[1].duration": 1
+      },
+      "_note": "promo (EN): FC02/024's frame (event 5 + clan filter, LB4): [discard a grade 3 or greater card] (may pay): up to three of your opponent's rear-guards locked, your vanguard +10000 EOT",
+      "text": "{AUTO}{LB:4}(This ability is active if you have four or more damage):[Choose a grade 3 or greater card from your hand, and discard it] When a <<Link Joker>> rides this unit, you may pay the cost. If you do, choose up to three of your opponent's rear-guards, lock them, choose your vanguard, and that unit gets {POWER}10000 until end of turn. (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "text_jp": "{AUTO}{LB:4}(This ability is active if you have four or more damage):[Choose a grade 3 or greater card from your hand, and discard it] When a <<Link Joker>> rides this unit, you may pay the cost. If you do, choose up to three of your opponent's rear-guards, lock them, choose your vanguard, and that unit gets {POWER}10000 until end of turn. (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "_hand": true
+    },
+    {
+      "from": "BT04/018#1",
+      "text": "{AUTO}{{VC}}:When this unit attacks a vanguard, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}{{VC}}:When this unit attacks a vanguard, this unit gets {POWER}2000 until end of that battle.",
+      "_todo": true,
+      "_preview": "same text as BT04/018#1"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyberoid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0128",
+    "base_score": 139
+  }
+}

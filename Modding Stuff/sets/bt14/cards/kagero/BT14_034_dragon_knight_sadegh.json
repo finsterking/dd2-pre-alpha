@@ -1,0 +1,70 @@
+{
+  "code": "BT14/034",
+  "id": 17334,
+  "base": "BT01/016",
+  "ability_table": "BT09",
+  "name": "Dragon Knight, Sadegh",
+  "name_jp": "ドラゴンナイト サーデグ",
+  "reading_jp": "ドラゴンナイト サーデグ",
+  "flavor": "",
+  "illustrator": "HMK84",
+  "art": "../../art/printed/BT14_034_en.png",
+  "art_jp": "../../art/printed/BT14_034_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT02/005#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "BT02/048#0:steps[0].costs[0]",
+        "steps[0].selects[0]": "BT03/002#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT01/033#1:steps[0].effects[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "circle_count": 1,
+        "circle": 2,
+        "triggers[0].event": 328,
+        "steps[0].conditions[0].filter_value": 8
+      },
+      "_note": "BT02/005#0 on RC, event 328 (the author's 'put into the drop by your card'), Kagero vanguard, [soul]: your opponent chooses a rear-guard and retires it",
+      "text": "{AUTO}{{RC}}:[Put this unit into your soul] When your opponent's rear-guard is put into the drop zone due to an effect from one of your cards, if you have a <<Kagero>> vanguard, you may pay the cost. If you do, your opponent chooses one of his or her rear-guards, and retires it.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]あなたのカードの効果で、相手のリアガードがドロップゾーンに置かれた時、あなたの《かげろう》のヴァンガードがいるなら、コストを払ってよい。払ったら、相手は自分のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT14_034EN",
+    "base_score": 203
+  }
+}

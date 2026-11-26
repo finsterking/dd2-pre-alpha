@@ -1,0 +1,68 @@
+{
+  "code": "G-CMB01/S06",
+  "id": 31956,
+  "base": "BT02/019",
+  "ability_table": "BT09",
+  "name": "Instill Deletor, Ender",
+  "name_jp": "染み渡る根絶者 ヱンダー",
+  "reading_jp": "染み渡る根絶者 ヱンダー",
+  "flavor": "",
+  "illustrator": "いけだ",
+  "art": "../../art/printed/G-CMB01_S06_en.png",
+  "art_jp": "../../art/printed/G-CMB01_S06_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 6,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:7216#0",
+      "_note": "Super mod row G-CMB01/012#0 (their card 7216), imported as is",
+      "text": "{CONT}:Sentinel(You may only have up to four cards with \"{CONT}:Sentinel\" in a deck.)",
+      "text_jp": "{CONT}：守護者（守護者はデッキに４枚までしか入れることができない）",
+      "_hand": true
+    },
+    {
+      "from": "super:7216#1",
+      "_note": "Super mod row G-CMB01/012#1 (their card 7216), imported as is; remapped steps[1].conditions[0].filter_value = 31912, steps[1].conditions[1].kind = 1065",
+      "set": {
+        "steps[1].conditions[0].filter_value": 31912,
+        "steps[1].conditions[1].kind": 1065
+      },
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose up to one of your vanguards that is being attacked, and that unit cannot be hit until end of that battle. Then, if there is a card named \"Instill Deletor, Ender\" in your drop zone, and your opponent has a deleted vanguard, at the end of that turn, delete all of your opponent's vanguards. (The deleted unit is turned face down, its power becomes 0 and it loses all text. It turns face up at end of the owner's next turn)",
+      "text_jp": "{AUTO}：[あなたの手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされているヴァンガードを１枚まで選び、そのバトル中、そのユニットは、ヒットされない。さらに、あなたのドロップゾーンに「染み渡る根絶者 ヱンダー」があり、相手のヴァンガードがデリートされているなら、そのターンの終了時、相手のヴァンガードをすべてデリートする。（デリートされたユニットは裏向きになり、パワーが０でテキストを失う。持ち主の次のターンの終わりに表に戻る）",
+      "_hand": true
+    },
+    {
+      "from": "super:7216#2",
+      "_note": "Super mod hidden row G-CMB01/012#2 (granted)",
+      "clear": [
+        "steps[0].effects[1]",
+        "steps[0].effects[2]"
+      ],
+      "set": {
+        "steps[0].effects[0].action": 905,
+        "steps[0].effects[0].duration": 4,
+        "steps[0].effects[0].target": "0x2000e",
+        "steps[0].effects[0].amount": 0
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-CMB01/012"
+}

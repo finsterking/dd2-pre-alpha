@@ -1,0 +1,66 @@
+{
+  "code": "PR/0649",
+  "id": 27415,
+  "base": "BT07/019",
+  "ability_table": "BT09",
+  "name": "Sweetie Thirteen",
+  "name_jp": "スイーティ・サーティーン",
+  "reading_jp": "スイーティ・サーティーン",
+  "flavor": "",
+  "illustrator": "COGA",
+  "art": "../../art/printed/PR_0649_en.png",
+  "art_jp": "../../art/printed/PR_0649_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 1,
+    "power": 3000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17394#0",
+      "_note": "Super mod row PR/0649#0 (their card 17394), imported as is; remapped steps[0].conditions[0].kind = 1000, steps[0].conditions[0].zone = 0, steps[0].conditions[0].subject = 70, steps[0].effects[0].action = 918, steps[0].effects[0].amount = 1, steps[0].effects[0].while_value = 0, steps[0].effects[0].cond_kind = 0",
+      "set": {
+        "steps[0].conditions[0].kind": 1000,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].subject": 70,
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].while_value": 0,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "{CONT}{{VC}/{RC}}Darkness (Active if cards have been put into your soul during this turn):During your turn, this unit gets {POWER}1000 for each card in your soul.",
+      "text_jp": "{CONT}【{VC}/{RC}】深闇（このターン中、あなたのソウルにカードが置かれているなら有効）：あなたのターン中、あなたのソウル１枚につき、このユニットの{POWER}1000。",
+      "_hand": true
+    },
+    {
+      "from": "super:17394#1",
+      "_note": "Super mod row PR/0649#1 (their card 17394), imported as is",
+      "text": "{AUTO}{{RC}}:At the end of your turn, if the number of cards in your soul is thirteen or more, retire this unit.",
+      "text_jp": "{AUTO}【{RC}】：あなたのターンの終了時、あなたのソウルが13枚以上なら、このユニットを退却させる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0650",
+    "base_score": 187
+  }
+}

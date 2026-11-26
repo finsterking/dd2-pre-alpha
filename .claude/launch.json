@@ -1,0 +1,41 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "fight-viewer",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "8765", "--bind", "127.0.0.1", "--directory", "I:\\Dear Days 2 Modded\\Modding Stuff\\output\\my_vintage_fights"],
+      "port": 8765
+    },
+    {
+      "name": "vgsim-studio",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-E", "-X", "utf8", "I:\\Dear Days 2 Modded\\Modding Stuff\\tools\\vgsim_studio\\studio_server.py", "--port", "8791"],
+      "port": 8791
+    },
+    {
+      "name": "tristen-showcase",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "8766", "--bind", "127.0.0.1", "--directory", "I:\\Dear Days 2 Modded\\Modding Stuff\\output\\tristen_showcase"],
+      "port": 8766
+    },
+    {
+      "name": "super-decks",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "8767", "--bind", "127.0.0.1", "--directory", "F:\\DD2 Super Mod Data\\features\\decks\\readable"],
+      "port": 8767
+    },
+    {
+      "name": "voice-preview",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "8768", "--bind", "127.0.0.1", "--directory", "I:\\Dear Days 2 Modded\\Modding Stuff\\output\\voice_preview_tetsu"],
+      "port": 8768
+    },
+    {
+      "name": "cpu-plan",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "8769", "--bind", "127.0.0.1", "--directory", "I:\\Dear Days 2 Modded\\Modding Stuff\\output\\cpu_plan"],
+      "port": 8769
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "code": "G-CB03/S10",
+  "id": 22660,
+  "base": "EB02/005",
+  "ability_table": "BT09",
+  "name": "Magical Charge, Vita",
+  "name_jp": "元気の魔法 ウィータ",
+  "reading_jp": "元気の魔法 ウィータ",
+  "flavor": "",
+  "illustrator": "伊東ライフ",
+  "art": "../../art/printed/G-CB03_S10_en.png",
+  "art_jp": "../../art/printed/G-CB03_S10_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31292#0",
+      "_note": "Super mod row G-CB03/010#0 (their card 31292), imported as is; remapped triggers[0].event = 159, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0, steps = 1",
+      "clear": [
+        "steps[1].effects[0]",
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "triggers[0].event": 159,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps": 1
+      },
+      "text": "{AUTO}{{VC}/{RC}}:Harmony (When your other unit is placed in the same column as this unit, both units become in harmony until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：♪♪（他のあなたのユニットが同じ縦列に登場した時、そのターン中、双方を♪♪状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:31292#1",
+      "set": {
+        "triggers[1].event": 919,
+        "triggers[1].grade": 0,
+        "triggers[1].filters": 0,
+        "triggers[1].filter": 0,
+        "triggers[1].filter_value": 0,
+        "steps[1].selects_count": 1,
+        "steps[1].selects[0].zone": "0x70003",
+        "steps[1].selects[0].number": "0x10001",
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].amount": 0
+      },
+      "_note": "Super row 31292#1: event 58 (your main phase) OR 919 (your opponent's, gc1.c test engine); CC1 in the retail shape (select 0x70003 + action 6 on 0x1b, step 1)",
+      "_close": "exact (event 919, G test engine)",
+      "text": "{AUTO}{{RC}}{GB:1}:[{SB:1} & Return this unit to your hand] At the beginning of each turn's main phase, you may pay the cost. If you do, choose up to one grade 1 or less card from your hand, call it to an open {RC}, and if you have a grade 4 or greater vanguard, {CC:1}.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[{SB:1}，このユニットを手札に戻す]各ターンのメインフェイズ開始時、コストを払ってよい。払ったら、手札からグレード１以下のカードを１枚まで選び、ユニットのいない{RC}にコールし、あなたのグレード４以上のヴァンガードがいるなら、{CC:1}。",
+      "_hand": true
+    },
+    {
+      "from": "super:31292#2",
+      "_note": "Super mod hidden row G-CB03/010#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-CB03/010"
+}

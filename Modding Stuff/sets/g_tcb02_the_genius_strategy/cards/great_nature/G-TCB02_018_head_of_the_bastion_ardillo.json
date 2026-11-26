@@ -1,0 +1,83 @@
+{
+  "code": "G-TCB02/018",
+  "id": 23318,
+  "base": "BT09/013",
+  "ability_table": "BT09",
+  "name": "Head of the Bastion, Ardillo",
+  "name_jp": "金城の首席 アルジロー",
+  "reading_jp": "金城の首席 アルジロー",
+  "flavor": "",
+  "illustrator": "獣道",
+  "art": "../../art/printed/G-TCB02_018_en.png",
+  "art_jp": "../../art/printed/G-TCB02_018_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31395#0",
+      "_note": "Super mod row G-TCB02/018#0 (their card 31395), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "{i:60}(Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "{i:60}（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンの表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:31395#1",
+      "set": {
+        "steps[1].conditions[0].kind": 94,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].grade": 0,
+        "steps[1].conditions[0].count": 3,
+        "steps[1].conditions[0].count_compare": 1
+      },
+      "_note": "Super row 31395#1 (GC: retire any number of your RGs; open RC >= 3 (94) -> shield +10000 EOB)",
+      "_close": "exact",
+      "text": "{AUTO}:When this unit is placed on {GC}, choose any number of your rear-guards, retire them, and if the number of your open {RC} is three or more, this unit gets {SHIELD}10000 until end of that battle.",
+      "text_jp": "{AUTO}：このユニットが{GC}に登場した時、あなたのリアガードを好きな枚数選び、退却させ、あなたの、ユニットのいない{RC}が３つ以上あるなら、そのバトル中、このユニットの{SHIELD}10000。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "RR",
+    "img": "gtcb02_018",
+    "base_score": 169
+  }
+}

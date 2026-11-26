@@ -1,0 +1,77 @@
+{
+  "code": "G-BT06/S01",
+  "id": 22441,
+  "base": "BT01/002",
+  "ability_table": "BT09",
+  "name": "Counteroffensive Knight, Suleiman",
+  "name_jp": "反攻の騎士 スレイマン",
+  "reading_jp": "反攻の騎士 スレイマン",
+  "flavor": "",
+  "illustrator": "山﨑奈苗",
+  "art": "../../art/printed/G-BT06_S01_en.png",
+  "art_jp": "../../art/printed/G-BT06_S01_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26152#0",
+      "_note": "Super mod row G-BT06/003#0 (their card 26152), imported as is; remapped steps[0].conditions[2].filter_value = 416, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "steps[0].conditions[2].filter_value": 416,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{CONT}{{RC}}{GB:1} Brave (This ability is active when you have three or less cards in your hand):If you have a vanguard with \"Altmile\" in its card name, this unit gets {POWER}3000.",
+      "text_jp": "{CONT}【{RC}】{GB:1}勇敢（手札が３枚以下で有効）：あなたの「アルトマイル」を含むヴァンガードがいるなら、このユニットの{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "super:26152#1",
+      "_note": "Super mod row G-BT06/003#1 (their card 26152), imported as is; remapped steps[0].conditions[0].filter_value = 416, steps[0].selects[0].filter2_value = 22323, steps[0].effects[1].amount = 2000, steps[0].effects[2].amount = 0, steps[0].effects[1].duration = 1, steps[0].effects[2].duration = 0, steps[0].effects[1].action = 1, steps[0].effects[2].action = 12, steps[0].effects[1].target = 0x1f0000, steps[0].effects[2].target = 1",
+      "set": {
+        "steps[0].conditions[0].filter_value": 416,
+        "steps[0].selects[0].filter2_value": 22323,
+        "steps[0].effects[1].amount": 2000,
+        "steps[0].effects[2].amount": 0,
+        "steps[0].effects[1].duration": 1,
+        "steps[0].effects[2].duration": 0,
+        "steps[0].effects[1].action": 1,
+        "steps[0].effects[2].action": 12,
+        "steps[0].effects[1].target": "0x1f0000",
+        "steps[0].effects[2].target": 1
+      },
+      "text": "{AUTO}{{RC}}{GB:1}:[{CB:1} & Choose a card from your hand, and discard it] When this unit attacks a vanguard, if you have a vanguard with \"Altmile\" in its card name, you may pay the cost. If you do, search your deck for up to one grade 2 card not named \"Counteroffensive Knight, Suleiman\", call it to {RC}, shuffle your deck, and that unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[{CB:1}，手札から１枚選び、捨てる]このユニットがヴァンガードにアタックした時、あなたの「アルトマイル」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、山札から「反攻の騎士 スレイマン」以外のグレード２のカードを１枚まで探し、{RC}にコールし、その山札をシャッフルし、そのターン中、そのユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 57
+      },
+      "_close": "exact",
+      "_note": "Brave marker row: keyword 57 (filter 8 = 57 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT06/003"
+}

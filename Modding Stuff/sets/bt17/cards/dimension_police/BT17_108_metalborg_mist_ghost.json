@@ -1,0 +1,64 @@
+{
+  "code": "BT17/108",
+  "id": 12808,
+  "base": "BT08/047",
+  "ability_table": "BT09",
+  "name": "Metalborg, Mist Ghost",
+  "name_jp": "鋼闘機 ミストゴースト",
+  "reading_jp": "鋼闘機 ミストゴースト",
+  "flavor": "",
+  "illustrator": "イーベル",
+  "art": "../../art/printed/BT17_108_en.png",
+  "art_jp": "../../art/printed/BT17_108_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "entries": {
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]",
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]"
+      },
+      "set": {
+        "steps[0].effects[0].target": "0x20001",
+        "steps[0].effects[0].amount": 4000,
+        "steps[0].effects[0].duration": 1,
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x10001"
+      },
+      "clear": [
+        "steps[0].selects[0]"
+      ],
+      "_note": "BT04/013#0 (placed on RC [CB], may pay) with [CB1]: 'units on your VC' = effect on zone 0x20001 (all of your vanguards, the mate included) +4000 EOT",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {RC}, you may pay the cost. If you do, choose up to two units on your {VC}, and those units get {POWER}4000 until end of turn.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{RC}に登場した時、コストを払ってよい。払ったら、あなたの{VC}にいるユニットを２枚まで選び、そのターン中、{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT17_108EN",
+    "base_score": 208
+  }
+}

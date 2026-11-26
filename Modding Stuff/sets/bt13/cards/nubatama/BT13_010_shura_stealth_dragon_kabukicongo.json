@@ -1,0 +1,105 @@
+{
+  "code": "BT13/010",
+  "id": 14840,
+  "base": "BT01/035",
+  "ability_table": "BT09",
+  "name": "Shura Stealth Dragon, Kabukicongo",
+  "name_jp": "修羅忍竜 カブキコンゴウ",
+  "reading_jp": "修羅忍竜 カブキコンゴウ",
+  "flavor": "",
+  "illustrator": "Eel",
+  "art": "../../art/printed/BT13_010_en.png",
+  "art_jp": "../../art/printed/BT13_010_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/013#0",
+      "steps": {
+        "1": "BT09/013#1:0",
+        "2": "BT02/039#0:0"
+      },
+      "entries": {
+        "steps[0].effects[0]": "EB03/007#0:steps[0].effects[0]",
+        "steps[1].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[1].effects[0]": "BT04/010#0:steps[0].effects[0]",
+        "steps[2].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[2].effects[0]": "BT02/039#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].selects[0]",
+        "steps[0].effects[1]",
+        "steps[0].effects[2]",
+        "steps[2].costs[0]",
+        "steps[2].selects[0]",
+        "steps[2].effects[1]"
+      ],
+      "set": {
+        "flags": "0x10000",
+        "steps": 3,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[1].conditions[0].zone": "0x9000e",
+        "steps[1].effects[0].amount": 10000,
+        "steps[2].conditions[0].zone": "0x9000e",
+        "steps[2].effects[0].amount": 3
+      },
+      "_note": "BT09/013#0 (VC LB4, attacks a vanguard, cost) with [CB1]: bind all opponent's RGs (EB03/007#0); opponent's bind zone >= 3 -> +10000 EOB; hidden row #3 returns them at the end of the turn (Q485, corrected 2024-09-05: only with >= 3 bound, so step 2 repeats the count condition)",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:1}] When this unit attacks a vanguard, you may pay the cost. If you do, bind all of your opponent's rear-guards face up, and if the number of cards in your opponent's bind zone is three or more, this unit gets {POWER}10000 until end of that battle, and at the end of that turn, your opponent puts those cards bound by this effect into his or her hand.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:1}]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、相手のリアガードを表ですべてバインドし、相手のバインドゾーンが３枚以上なら、そのバトル中、このユニットの{POWER}10000し、そのターンの終了時、相手はこの効果でバインドしたカードを手札に加える。",
+      "_hand": true
+    },
+    {
+      "from": "BT02/057#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].effects[0].amount": 2000
+      },
+      "_note": "BT02/057#0 on VC, +2000",
+      "text": "{ACT}{{VC}}:[{CB:1}] This unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{ACT}【{VC}】：[{CB:1}]そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    },
+    {
+      "from": "D-BT08/001#2",
+      "_note": "hidden row #3: the bound cards back to the opponent's hand",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "BT13_010EN",
+    "base_score": 183
+  }
+}

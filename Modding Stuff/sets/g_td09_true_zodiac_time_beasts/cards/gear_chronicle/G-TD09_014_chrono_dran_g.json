@@ -1,0 +1,79 @@
+{
+  "code": "G-TD09/014",
+  "id": 23574,
+  "base": "BT09/102",
+  "ability_table": "BT09",
+  "name": "Chrono Dran G",
+  "name_jp": "クロノ・ドラン・G",
+  "reading_jp": "クロノ・ドラン・G",
+  "flavor": "",
+  "illustrator": "DESIGN: 伊藤彰 ILLUST: 椿春雨",
+  "art": "../../art/printed/G-TD09_014_en.png",
+  "art_jp": "../../art/printed/G-TD09_014_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 12,
+    "race2": 34,
+    "rarity": 7,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14604#0",
+      "_note": "Super mod row G-TD09/014#0 (their card 14604), imported as is",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_hand": true
+    },
+    {
+      "from": "super:14604#1",
+      "steps": {
+        "1": "super:14604#2:0"
+      },
+      "set": {
+        "triggers[0].filter": 908,
+        "triggers[0].filter_value": 4294966782,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "triggers[0].event": "0x103008b",
+        "triggers[0].filters": 1,
+        "steps": 2,
+        "steps[0].effects_count": 0,
+        "steps[1].selects[0].zone": "0x500e7",
+        "steps[1].selects[0].grade": 0,
+        "steps[1].selects[0].grade_compare": 5
+      },
+      "_note": "Super row 14604#1 (GB1, your other unit placed on RC not from hand, soul this) + row 2's search as step 1: a Zodiac Time Beast with the placed unit's grade (0x500e7) -> call, shuffle",
+      "_close": "exact (event 139 + 0x103 + trigger filter 908 = previous position any but the hand (bit 9), gfix-engine ANS 2026-11-21; search 0xE7, G test engine)",
+      "text": "{AUTO}{{RC}}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):[Put this unit into your soul] When your other unit is placed on {RC} other than from your hand, you may pay the cost. If you do, search your deck for up to one <<Zodiac Time Beast>> with the same grade as that unit, call it to {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）：[このユニットをソウルに置く]他のあなたのユニットが手札以外から{RC}に登場した時、コストを払ってよい。払ったら、山札からそのユニットと同じグレードの〈十二支刻獣〉を１枚まで探し、{RC}にコールし、山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Dragon",
+      "Zodiac Time Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD09_014EN",
+    "base_score": 139
+  }
+}

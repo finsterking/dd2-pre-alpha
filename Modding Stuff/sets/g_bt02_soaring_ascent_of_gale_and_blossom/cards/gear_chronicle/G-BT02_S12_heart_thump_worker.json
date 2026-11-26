@@ -1,0 +1,48 @@
+{
+  "code": "G-BT02/S12",
+  "id": 31432,
+  "base": "BT07/079",
+  "ability_table": "BT09",
+  "name": "Heart Thump Worker",
+  "name_jp": "ドキドキ・ワーカー",
+  "reading_jp": "ドキドキ・ワーカー",
+  "flavor": "",
+  "illustrator": "古賀あずさ",
+  "art": "../../art/printed/G-BT02_S12_en.png",
+  "art_jp": "../../art/printed/G-BT02_S12_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 64,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 1,
+    "type": 2,
+    "trigger": 1
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:4872#0",
+      "set": {
+        "triggers[0].event": 25,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 2,
+        "triggers[0].filter": "0x10002",
+        "triggers[0].filter2": 18,
+        "triggers[0].filter2_value": 3,
+        "triggers[0].filter_value": 53
+      },
+      "_note": "Super row 4872#0 (the printed RC AUTO, Chronojet): their event 25 high half 1 (grade 3+; the exe ignores the high half of event 25) -> trigger filters name part 53 AND filter 18 grade >= 3, as retail DZ-BT01/043",
+      "text": "{AUTO}{{RC}}:[Put this unit into your soul] When your vanguard attacks, if you have a grade 3 or greater vanguard with \"Chronojet\" in its card name, you may pay the cost. If you do, draw a card, choose one of your vanguards, and it gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]あなたのヴァンガードがアタックした時、「クロノジェット」を含むグレード３以上のあなたのヴァンガードがいるなら、コストを払ってよい。払ったら、１枚引き、あなたのヴァンガードを１枚選び、そのバトル中、{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT02/016"
+}

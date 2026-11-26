@@ -1,0 +1,76 @@
+{
+  "code": "G-RC01/046",
+  "id": 24046,
+  "base": "EB02/004",
+  "ability_table": "BT09",
+  "name": "Mini Recital, Nakuru",
+  "name_jp": "プチットリサイタル ナクル",
+  "reading_jp": "プチットリサイタル ナクル",
+  "flavor": "",
+  "illustrator": "樹人",
+  "art": "../../art/printed/G-RC01_046_en.png",
+  "art_jp": "../../art/printed/G-RC01_046_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17288#0",
+      "clear": [
+        "steps[1]"
+      ],
+      "set": {
+        "steps": 1
+      },
+      "_note": "Super 17288#0 Harmony (event 159, grant marker row #2 to this unit + the event card) without step 1",
+      "_close": "ok (Harmony pieces as G-CB01; their action-1065 step dropped)",
+      "_source": "PR/0443 #0 (pr06_vintage_promos)",
+      "text": "{AUTO}{{VC}/{RC}}:Harmony (When your other unit is placed in the same column as this unit, both units become in harmony until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：♪♪（他のあなたのユニットが同じ縦列に登場した時、そのターン中、双方を♪♪状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:17288#1",
+      "_note": "Super mod row PR/0443#1 (their card 17288), imported as is",
+      "_source": "PR/0443 #1 (pr06_vintage_promos)",
+      "text": "{ACT}{{VC}/{RC}}:[{CB:1}] If this unit is in harmony, this unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{ACT}【{VC}/{RC}】：[{CB:1}]このユニットが♪♪状態なら、そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:17288#2",
+      "_note": "Super mod hidden row PR/0443#2 (granted)",
+      "_source": "PR/0443 hidden (pr06_vintage_promos)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GRC01_046EN",
+    "base_score": 999
+  },
+  "_source": "pr06_vintage_promos PR/0443"
+}

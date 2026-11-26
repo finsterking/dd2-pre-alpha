@@ -1,0 +1,91 @@
+{
+  "code": "G-CHB02/002",
+  "id": 24252,
+  "base": "BT08/001",
+  "ability_table": "BT09",
+  "name": "Great Galactic Governor, Commander Laurel D",
+  "name_jp": "大銀河総督 コマンダーローレルD",
+  "reading_jp": "大銀河総督 コマンダーローレルD",
+  "flavor": "",
+  "illustrator": "前河悠一",
+  "art": "../../art/printed/G-CHB02_002_en.png",
+  "art_jp": "../../art/printed/G-CHB02_002_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 4,
+    "power": 4294963295,
+    "shield": 0,
+    "race": 6,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:15371#1",
+      "_note": "Super mod row G-CHB02/002#1 (their card 15371), imported as is",
+      "text": "Burst-{ACT}{{VC}}:[Choose four of your rear-guards, and {REST} them] If this unit's {i:11} is 20000 or greater, until end of turn, it gets \"{AUTO}{{VC}}{1/TURN}:When this unit's attack hits a vanguard, {STAND} this unit.\", then, if its {i:11} is 25000 or greater, it gets \"{AUTO}{{VC}}{1/TURN}:At the end of the battle that this unit attacked, if the attack did not hit, choose up to four of your rear-guards, and {STAND} them.\".",
+      "text_jp": "超爆-{ACT}【{VC}】：[あなたのリアガードを４枚選び、{REST}する]このユニットのパワーが20000以上なら、そのターン中、『{AUTO}【{VC}】{1/TURN}：このユニットのアタックがヴァンガードにヒットした時、このユニットを{STAND}する。』を得て、さらに、パワーが25000以上なら、『{AUTO}【{VC}】{1/TURN}：このユニットがアタックしたバトルの終了時、アタックがヒットしていなかったら、あなたのリアガードを４枚まで選び、{STAND}する。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:15371#2",
+      "_note": "Super mod hidden row G-CHB02/002#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:15371#3",
+      "_note": "Super mod hidden row G-CHB02/002#3 (granted)",
+      "set": {
+        "steps[0].conditions[0].kind": 1077,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 58
+      },
+      "_close": "exact",
+      "_note": "Burst marker row: keyword 58 (filter 8 = 58 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Alien"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "GCHB02_002EN",
+    "base_score": 208
+  }
+}

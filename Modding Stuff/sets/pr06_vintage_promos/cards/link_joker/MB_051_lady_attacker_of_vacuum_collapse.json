@@ -1,0 +1,62 @@
+{
+  "code": "MB/051",
+  "id": 27318,
+  "base": "BT09/031",
+  "ability_table": "BT09",
+  "name": "Lady Attacker of Vacuum Collapse",
+  "name_jp": "真空崩壊のレディアタッカー",
+  "reading_jp": "真空崩壊のレディアタッカー",
+  "flavor": "",
+  "illustrator": "碧風羽",
+  "art": "../../art/printed/MB_051_en.png",
+  "art_jp": "../../art/printed/MB_051_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 28,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15126#0",
+      "_note": "Super mod row MB/051#0 (their card 15126), imported as is",
+      "text": "{AUTO}{{VC}/{RC}}{GB:1}:When this unit attacks a vanguard, this unit gets {POWER}4000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】{GB:1}：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only: Super row 15126#1 flagged",
+      "_close": "INEXACT: text only (numbers our cards never use: action 935)",
+      "text": "{CONT}{{RC}}:This unit cannot be locked by card effects.",
+      "text_jp": "{CONT}【{RC}】：カードの効果で、このユニットは呪縛されない。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyberoid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "mb_051",
+    "base_score": 139
+  }
+}

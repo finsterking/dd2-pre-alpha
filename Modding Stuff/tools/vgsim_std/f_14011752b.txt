@@ -1,0 +1,47 @@
+; sub_140117500  0x140117500-0x14011751b  (134 bytes, in 3 pieces: 0x14011751b-0x140117563, 0x140117563-0x140117586)
+  140117500  push rbx
+  140117502  sub rsp, 0x20
+  140117506  mov eax, dword ptr [rcx + 0x5c]
+  140117509  mov rbx, rcx
+  14011750c  shr eax, 0xa
+  14011750f  test al, 1
+  140117511  je loc_14011751b
+  140117513  xor eax, eax
+  140117515  add rsp, 0x20
+  140117519  pop rbx
+  14011751a  ret
+; ---- piece 2 of 3: 0x14011751b-0x140117563 (same function, placed apart by the compiler)
+loc_14011751b:
+  14011751b  mov qword ptr [rsp + 0x30], rsi
+  140117520  mov r9b, 1
+  140117523  xor r8d, r8d
+  140117526  mov qword ptr [rsp + 0x38], rdi
+  14011752b  mov edx, 0x5e
+  140117530  add rcx, 0x68
+  140117534  call 0x140112a30                                     ; sub_140112a30
+  140117539  lea rcx, [rbx + 0x18]
+  14011753d  call 0x140277440                                     ; sub_140277440
+  140117542  mov ecx, dword ptr [rbx + 0x5c]
+  140117545  mov esi, eax
+  140117547  shr ecx, 0xa
+  14011754a  test cl, 1
+  14011754d  je loc_140117563
+  14011754f  mov rdi, qword ptr [rsp + 0x38]
+  140117554  xor eax, eax
+  140117556  add eax, esi
+  140117558  mov rsi, qword ptr [rsp + 0x30]
+  14011755d  add rsp, 0x20
+  140117561  pop rbx
+  140117562  ret
+; ---- piece 3 of 3: 0x140117563-0x140117586 (same function, placed apart by the compiler)
+loc_140117563:
+  140117563  xor r8d, r8d
+  140117566  lea rcx, [rbx + 0x68]
+  14011756a  mov edx, 5
+  14011756f  call 0x1401128a0                                     ; status_sum
+  140117574  mov rdi, qword ptr [rsp + 0x38]
+  140117579  add eax, esi
+  14011757b  mov rsi, qword ptr [rsp + 0x30]
+  140117580  add rsp, 0x20
+  140117584  pop rbx
+  140117585  ret

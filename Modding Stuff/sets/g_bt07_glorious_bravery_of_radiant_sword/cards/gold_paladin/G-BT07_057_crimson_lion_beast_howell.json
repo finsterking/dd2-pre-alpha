@@ -1,0 +1,67 @@
+{
+  "code": "G-BT07/057",
+  "id": 23057,
+  "base": "BT09/037",
+  "ability_table": "BT09",
+  "name": "Crimson Lion Beast, Howell",
+  "name_jp": "紅の獅子獣 ハウエル",
+  "reading_jp": "紅の獅子獣 ハウエル",
+  "flavor": "",
+  "illustrator": "DESIGN: 伊藤彰 ILLUST: 沖路",
+  "art": "../../art/printed/G-BT07_057_en.png",
+  "art_jp": "../../art/printed/G-BT07_057_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31200#0",
+      "_note": "Super mod row G-BT07/057#0 (their card 31200), imported as is; CC1 moved to its own step 1 (retail DZ-BT04/041 #1 step 1)",
+      "steps": {
+        "1": "DZ-BT04/041#1:1"
+      },
+      "set": {
+        "steps": 2,
+        "steps[0].effects_count": 1,
+        "steps[1].conditions_count": 1,
+        "steps[0].effects[0].action": 7,
+        "steps[0].effects[0].target": 1,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].duration": 0,
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[0].zone": "0x20001",
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].filter": 2,
+        "steps[1].conditions[0].filter_value": 90
+      },
+      "text": "{AUTO}:When this unit is placed on {RC}, if you have a vanguard with \"Ezel\" in its card name, {CC:1}/{SC:1}.",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時、あなたの「エイゼル」を含むヴァンガードがいるなら、{CC:1}/{SC:1}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT07_057EN",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "code": "BT14/017",
+  "id": 17317,
+  "base": "BT09/039",
+  "ability_table": "BT09",
+  "name": "Eradicator, Lorentz Force Dragon",
+  "name_jp": "抹消者 ローレンツフォース・ドラゴン",
+  "reading_jp": "抹消者 ローレンツフォース・ドラゴン",
+  "flavor": "",
+  "illustrator": "山宗",
+  "art": "../../art/printed/BT14_017_en.png",
+  "art_jp": "../../art/printed/BT14_017_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 31,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0083#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].selects[0]": "BT03/002#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT01/033#1:steps[0].effects[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "triggers[0].filters": 2,
+        "triggers[0].filter": "0x10002",
+        "triggers[0].filter_value": 194,
+        "triggers[0].filter2": 22,
+        "triggers[0].filter2_value": 3,
+        "steps[0].costs[0].cost": "0x10001"
+      },
+      "_note": "PR/0083#0's trigger with part Eradicator AND grade 3, [CB1]: your opponent retires one of his or her rear-guards",
+      "text": "{AUTO}{{RC}}:[{CB:1}] When your grade 3 unit with \"Eradicator\" in its card name is placed on {VC}, you may pay the cost. If you do, your opponent chooses one of his or her rear-guards, and retires it.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}]あなたのカード名に「抹消者」を含むグレード３のユニットが{VC}に登場した時、コストを払ってよい。払ったら、相手は自分のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Thunder Dragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "BT14_017EN",
+    "base_score": 209
+  }
+}

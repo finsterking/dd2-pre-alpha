@@ -1,0 +1,61 @@
+{
+  "code": "G-BT10/093",
+  "id": 25193,
+  "base": "BT09/034",
+  "ability_table": "BT09",
+  "name": "Neptune Blaukluger",
+  "name_jp": "ネプトゥーン・ブラウクリューガー",
+  "reading_jp": "ネプトゥーン・ブラウクリューガー",
+  "flavor": "",
+  "illustrator": "full_atsushi",
+  "art": "../../art/printed/G-BT10_093_en.png",
+  "art_jp": "../../art/printed/G-BT10_093_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-SS02/009#0",
+      "_note": "retail Masquerade Bunny's CONT hand row (action 206 amount 3): grade +2 while paying for Stride (their action 833)",
+      "_close": "exact: grade 1 + 2 = the retail row's 'as a grade 3'",
+      "text": "{CONT}(Hand):If you have a grade 3 card with \"Blau\" in its card name in your soul, while you are paying the cost for {i:30}, this card gets grade +2.",
+      "text_jp": "{CONT}【手札】：あなたのソウルに「ブラウ」を含むグレード３のカードがあるなら、あなたが{i:30}のコストを払う際、このカードのグレード＋２。",
+      "_hand": true
+    },
+    {
+      "from": "super:15754#1",
+      "_note": "Super mod row G-BT10/093#1 (their card 15754), imported as is; remapped steps[0].conditions[0].filter_value = 260",
+      "set": {
+        "steps[0].conditions[0].filter_value": 260
+      },
+      "text": "{AUTO}:When this card is discarded from hand for the cost of {i:30}, if you have a grade 3 card with \"Blau\" in its card name in your soul, you may call this card to {RC}.",
+      "text_jp": "{AUTO}：{i:30}のコストで、このカードを手札から捨てた時、あなたのソウルに「ブラウ」を含むグレード３のカードがあるなら、このカードを{RC}にコールしてよい。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT10_093EN",
+    "base_score": 209
+  }
+}

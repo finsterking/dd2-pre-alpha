@@ -1,0 +1,76 @@
+{
+  "code": "BT17/055",
+  "id": 12755,
+  "base": "BT08/011",
+  "ability_table": "BT09",
+  "name": "Lycoris Musketeer, Saul",
+  "name_jp": "リコリスの銃士 サウル",
+  "reading_jp": "リコリスの銃士 サウル",
+  "flavor": "",
+  "illustrator": "chibi",
+  "art": "../../art/printed/BT17_055_en.png",
+  "art_jp": "../../art/printed/BT17_055_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/018#1",
+      "entries": {
+        "steps[0].effects[0]": "BT09/012#1:steps[0].effects[0]",
+        "steps[0].costs[0]": "BT07/007#0:steps[0].costs[0]",
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "steps[0].effects[0].amount": 1,
+        "circle_count": 1,
+        "circle": 2,
+        "flags": "0x10000",
+        "steps[0].costs[0].zone": "0x60001",
+        "steps[0].costs[0].filters": 2,
+        "steps[0].costs[0].filter": "0x10002",
+        "steps[0].costs[0].filter_value": 167,
+        "steps[0].costs[0].filter2": 4,
+        "steps[0].costs[0].filter2_value": 1,
+        "steps[0].costs[0].cost": "0x3000b",
+        "steps[0].conditions[0].kind": 1066,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "clear": [],
+      "_note": "BT04/018#1 on RC [three Musketeer normal units from your drop zone to the deck bottom] (may pay), 1066 (your vanguard performed Legion this turn): draw",
+      "text": "{AUTO}{{RC}}:[Choose three normal units with \"Musketeer\" in its card name from your drop zone, and put them on the bottom of your deck in any order] During the turn that your vanguard Legion, when this unit attacks a vanguard, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}【{RC}】：[あなたのドロップゾーンからカード名に「銃士」を含むノーマルユニットを３枚選び、山札の下に好きな順番で置く]あなたのヴァンガードが双闘したターン中、このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT17_055EN",
+    "base_score": 208
+  }
+}

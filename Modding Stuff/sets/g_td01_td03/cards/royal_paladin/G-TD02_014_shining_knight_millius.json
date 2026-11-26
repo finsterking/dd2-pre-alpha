@@ -1,0 +1,75 @@
+{
+  "code": "G-TD02/014",
+  "id": 31034,
+  "base": "BT03/036",
+  "ability_table": "BT09",
+  "name": "Shining Knight, Millius",
+  "name_jp": "閃きの騎士 ミーリウス",
+  "reading_jp": "閃きの騎士 ミーリウス",
+  "flavor": "",
+  "illustrator": "増田幹生",
+  "art": "../../art/printed/G-TD02_014_en.png",
+  "art_jp": "../../art/printed/G-TD02_014_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "_note": "Forerunner (BT09/028#0, event 330)",
+      "text": "{AUTO}:Forerunner(When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_hand": true
+    },
+    {
+      "from": "BT02/030#0",
+      "clear": [
+        "steps[1].conditions[0]"
+      ],
+      "entries": {
+        "steps[1].selects[0]": "BT04/002#0:steps[0].selects[0]",
+        "steps[1].effects[0]": "BT04/002#0:steps[0].effects[0]"
+      },
+      "set": {
+        "steps[1].selects[0].filters": 0,
+        "steps[1].selects[0].filter": 0,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[1].selects[0].grade": 2,
+        "steps[1].selects[0].grade_compare": 5,
+        "steps[1].selects[0].place": 0,
+        "steps[1].selects[0].number": "0x10002",
+        "steps[1].selects[0].chooser": 256,
+        "keyword": 15
+      },
+      "_note": "BT02/030#0 (ACT RC [CB1 & this into soul], deck search, shuffle) with BT04/002#0's grade select: up to one grade 2 card, called to RC (action 4); Generation Break 1 = keyword 15",
+      "text": "{ACT}{{RC}}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):[{CB:1} & Put this unit into your soul] Search your deck for up to one grade 2 card, call it to {RC}, and shuffle your deck.",
+      "text_jp": "{ACT}【{RC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）：[{CB:1}，このユニットをソウルに置く]あなたの山札からグレード２のカードを１枚まで探し、{RC}にコールし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD02_014EN",
+    "base_score": 203
+  }
+}

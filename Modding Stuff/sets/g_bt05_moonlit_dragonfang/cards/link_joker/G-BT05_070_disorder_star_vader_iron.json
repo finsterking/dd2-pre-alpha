@@ -1,0 +1,63 @@
+{
+  "code": "G-BT05/070",
+  "id": 22070,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Disorder Star-vader, Iron",
+  "name_jp": "混濁の星輝兵 アイアン",
+  "reading_jp": "混濁の星輝兵 アイアン",
+  "flavor": "",
+  "illustrator": "高坂巧",
+  "art": "../../art/printed/G-BT05_070_en.png",
+  "art_jp": "../../art/printed/G-BT05_070_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 28,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:8119#0",
+      "_note": "Super mod row G-BT05/070#0 (their card 8119), imported as is; remapped steps[0].conditions[0].filter_value = 454",
+      "set": {
+        "steps[0].conditions[0].filter_value": 454
+      },
+      "text": "{AUTO}{{RC}}:When this unit attacks, if you have a vanguard with \"Chaos\" in its card name, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがアタックした時、あなたの「カオス」を含むヴァンガードがいるなら、そのバトル中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:8119#1",
+      "_note": "Super mod row G-BT05/070#1 (their card 8119), imported as is; remapped steps[0].conditions[0].filter_value = 454",
+      "set": {
+        "steps[0].conditions[0].filter_value": 454
+      },
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {RC}, if you have a vanguard with \"Chaos\" in its card name, and your opponent has a locked card, you may pay the cost. If you do, choose up to one of your opponent's rear-guards, and lock it.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{RC}に登場した時、あなたの「カオス」を含むヴァンガードがいて、相手の呪縛カードがあるなら、コストを払ってよい。払ったら、相手のリアガードを１枚まで選び、呪縛する。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyberoid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT05_070EN",
+    "base_score": 139
+  }
+}

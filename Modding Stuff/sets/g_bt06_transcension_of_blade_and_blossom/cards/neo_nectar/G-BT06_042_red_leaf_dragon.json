@@ -1,0 +1,72 @@
+{
+  "code": "G-BT06/042",
+  "id": 22362,
+  "base": "BT05/009",
+  "ability_table": "BT09",
+  "name": "Red-leaf Dragon",
+  "name_jp": "レッドリーフ・ドラゴン",
+  "reading_jp": "レッドリーフ・ドラゴン",
+  "flavor": "",
+  "illustrator": "椿春雨",
+  "art": "../../art/printed/G-BT06_042_en.png",
+  "art_jp": "../../art/printed/G-BT06_042_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 59,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "deck_limit": 16
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-BT03/094#1",
+      "_note": "the 16-copies text row (kind 1, no effect); limit = stat deck_limit 16",
+      "_close": "exact: deck_limit 16",
+      "text": "{CONT}:You may have up to sixteen cards named \"Red-leaf Dragon\" in your deck.",
+      "text_jp": "{CONT}：「レッドリーフ・ドラゴン」はデッキに16枚まで入れることができる。",
+      "_hand": true
+    },
+    {
+      "from": "super:26340#1",
+      "_note": "Super row 26340#1 as is (grants hidden row 2)",
+      "_close": "exact",
+      "set": {
+        "steps[0].selects[0].filter_value": 22362
+      },
+      "text": "{AUTO}{{VC}/{RC}}{GB:1}:{CB:1} At the beginning of your main phase, you may pay the cost. If you do, search your deck for up to one card named \"Red-leaf Dragon\", call it to {RC}, shuffle your deck, and until end of turn, this unit gets \"{CONT}{{VC}/{RC}}:This unit gets {POWER}1000 for each of your other \"Red-leaf Dragon\" on {VC} or {RC}.\".",
+      "text_jp": "{AUTO}【{VC}/{RC}】{GB:1}：[{CB:1}]あなたのメインフェイズ開始時、コストを払ってよい。払ったら、山札から「レッドリーフ・ドラゴン」を１枚まで探し、{RC}にコールし、その山札をシャッフルし、そのターン中、このユニットは『{CONT}【{VC}/{RC}】：{VC}か{RC}の、他の「レッドリーフ・ドラゴン」１枚につき、このユニットの{POWER}1000。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:26340#2",
+      "_note": "Super row 26340#2: +1000 per other same-name unit (retail action 315, as BT04/079)",
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Forest Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT06_042EN",
+    "base_score": 203
+  }
+}

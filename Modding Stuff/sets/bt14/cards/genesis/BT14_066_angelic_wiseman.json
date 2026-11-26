@@ -1,0 +1,55 @@
+{
+  "code": "BT14/066",
+  "id": 17366,
+  "base": "BT09/005",
+  "ability_table": "BT09",
+  "name": "Angelic Wiseman",
+  "name_jp": "エンジェリック・ワイズマン",
+  "reading_jp": "エンジェリック・ワイズマン",
+  "flavor": "",
+  "illustrator": "えびら",
+  "art": "../../art/printed/BT14_066_en.png",
+  "art_jp": "../../art/printed/BT14_066_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 9,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/043#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 7,
+        "steps[0].costs[0].cost": 196610,
+        "steps[0].effects[0].amount": 4000
+      },
+      "text": "{AUTO}{{VC}/{RC}}:[{SB:3}] When this unit attacks, if you have a <<Genesis>> vanguard, you may pay the cost. If you do, this unit gets {POWER}4000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[{SB:3}]このユニットがアタックした時、あなたの《ジェネシス》のヴァンガードがいるなら、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}4000。",
+      "_todo": true,
+      "_auto": "same shape as BT02/043#0: <<Spike Brothers>>-><<Genesis>> at steps[0].conditions[0].filter_value; {SB:1}->{SB:3} at steps[0].costs[0].cost; 3000->4000 at steps[0].effects[0].amount"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT14_066EN",
+    "base_score": 139
+  }
+}

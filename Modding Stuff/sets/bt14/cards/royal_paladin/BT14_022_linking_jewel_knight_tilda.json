@@ -1,0 +1,67 @@
+{
+  "code": "BT14/022",
+  "id": 17322,
+  "base": "BT01/002",
+  "ability_table": "BT09",
+  "name": "Linking Jewel Knight, Tilda",
+  "name_jp": "連携の宝石騎士 ティルダ",
+  "reading_jp": "連携の宝石騎士 ティルダ",
+  "flavor": "",
+  "illustrator": "村枝賢一",
+  "art": "../../art/printed/BT14_022_en.png",
+  "art_jp": "../../art/printed/BT14_022_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0083#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].selects[0]": "BT04/002#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT04/002#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "triggers[0].filters": 2,
+        "triggers[0].filter": "0x10002",
+        "triggers[0].filter_value": 192,
+        "triggers[0].filter2": 22,
+        "triggers[0].filter2_value": 3,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].selects[0].filter_value": 2,
+        "steps[0].selects[0].place": 0
+      },
+      "_note": "PR/0083#0's trigger with Jewel Knight AND grade 3, [CB1]: a grade 1 or less Royal Paladin from the deck to RC, shuffle (BT04/002#0)",
+      "text": "{AUTO}{{RC}}:[{CB:1}] When your grade 3 unit with \"Jewel Knight\" in its card name is placed on {VC}, you may pay the cost. If you do, search your deck for up to one grade 1 or less <<Royal Paladin>>, call it to {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}]あなたのカード名に「宝石騎士」を含むグレード３のユニットが{VC}に登場した時、コストを払ってよい。払ったら、あなたの山札からグレード１以下の《ロイヤルパラディン》を１枚まで探し、{RC}にコールし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT14_022EN",
+    "base_score": 203
+  }
+}

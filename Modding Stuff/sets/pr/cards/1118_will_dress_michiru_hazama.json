@@ -1,0 +1,55 @@
+{
+  "code": "D-PR/1118",
+  "id": 13638,
+  "base": "D-BT02/035",
+  "texture_base": "DZ-SD02/016",
+  "_base": "base = the card it is also regarded as (D-BT02/035 Diabolos Girls, Natalia: Dark States front trigger, power 4000, shield 15000, the same printed ability, its attack animation); stats as printed (no race); texture_base = DZ-SD02/016 (a trigger of the same nation and type with 2NBF faces) because the base has DD1 LTXF faces",
+  "name": "will+Dress, Michiru Hazama",
+  "name_jp": "will+Dress 廻間ミチル",
+  "reading_jp": "ウィルドレス ハザマミチル",
+  "flavor": "",
+  "flavor_jp": "",
+  "illustrator": "©VANGUARD will+Dress　Character Design ©2021-2023　CLAMP・ST illust:Kinema citrus",
+  "art": "art/D-PR_801EN.png",
+  "art_jp": "art/D-PR_1118_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Dark States",
+    "grade": 0,
+    "power": 4000,
+    "shield": 15000,
+    "rarity": 17,
+    "race": 0,
+    "race2": 0,
+    "skill": 1,
+    "persona": 0,
+    "trigger": 3,
+    "attack": "DarkMagic"
+  },
+  "copies": 4,
+  "_worker": "B_triggers",
+  "_printings": [
+    "D-PR/1119"
+  ],
+  "abilities": [
+    {
+      "from": "D-SS05/032#0",
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "steps[0].effects[0].amount": 1334
+      },
+      "text": "{CONT}:This card is also regarded as \"Diabolos Girls, Natalia\".",
+      "text_jp": "{CONT}：このカードは「ディアブロスガールズ ナタリア」としても扱う。",
+      "_note": "Crossing Illumirays D-SS05/032#0 (\"{CONT}: During this fight, this card is also regarded as \"Truehearted Ruby\" and \"Everlasting Sapphire\"\": the only real circle-less \"also regarded as\", this card 0x230000, action 236, amount = card id) with its second name cleared and amount = 1334 = Diabolos Girls, Natalia (D-BT02/035). Circle-less = everywhere, as printed (the unit versions D-BT10/011#0, DZ-BT03/001#0 are {VC} only). EN: the converter dropped everything but the quoted name (\"Diabolos Girls, Natalia\"); written like the official D-PR/1114 text."
+    },
+    {
+      "from": "D-BT02/035#0",
+      "text": "{CONT}{{GC}}:If your opponent's vanguard is grade 3 or greater, this unit gets {SHIELD}5000.",
+      "text_jp": "{CONT}【{GC}】：相手のヴァンガードがグレード３以上なら、このユニットの{SHIELD}5000。",
+      "_note": "Diabolos Girls, Natalia's own row D-BT02/035#0 unchanged (the same printed ability): CONT {GC}, condition kind 5 opponent's vanguard 0x20011 grade 3 or greater, this unit 0x210000 shield +5000."
+    }
+  ],
+  "_status": "exact"
+}

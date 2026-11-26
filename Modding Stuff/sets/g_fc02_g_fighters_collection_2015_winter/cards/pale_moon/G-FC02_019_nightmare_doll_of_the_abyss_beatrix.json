@@ -1,0 +1,62 @@
+{
+  "code": "G-FC02/019",
+  "id": 22169,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Nightmare Doll of the Abyss, Beatrix",
+  "name_jp": "深淵のナイトメアドール べあとりくす",
+  "reading_jp": "深淵のナイトメアドール べあとりくす",
+  "flavor": "",
+  "illustrator": "齋藤タヶオ",
+  "art": "../../art/printed/G-FC02_019_en.png",
+  "art_jp": "../../art/printed/G-FC02_019_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 64,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:25943#1",
+      "_note": "Super mod row G-FC02/019#1 (their card 25943), imported as is; remapped steps[0].conditions[0].filter_value = 463, steps[0].conditions[0].kind = 5, steps[0].conditions[0].zone = 0x360006",
+      "set": {
+        "steps[0].conditions[0].filter_value": 463,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x360006"
+      },
+      "text": "{AUTO}{{VC}}:[Choose three of your 〈Workeroid〉 rear-guards, and put them into your soul] At the end of the battle that this unit attacked a vanguard, if you have a heart card with \"Nightmare Doll\" in its card name, you may pay the cost. If you do, put this unit into your G zone face up, choose up to two 〈Workeroid〉 from your soul, and call them to separate {RC}.",
+      "text_jp": "{AUTO}【{VC}】：[あなたの〈ワーカロイド〉のリアガードを３枚選び、ソウルに置く]このユニットがヴァンガードにアタックしたバトルの終了時、あなたの「ナイトメアドール」を含むハーツカードがあるなら、コストを払ってよい。払ったら、このユニットをＧゾーンに表で置き、ソウルから〈ワーカロイド〉を２枚まで選び、別々の{RC}にコールする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Workeroid"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "gfc02_019",
+    "base_score": 209
+  }
+}

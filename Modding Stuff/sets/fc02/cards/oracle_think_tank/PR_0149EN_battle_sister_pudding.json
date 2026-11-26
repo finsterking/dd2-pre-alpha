@@ -1,0 +1,80 @@
+{
+  "code": "PR/0149EN",
+  "id": 32090,
+  "base": "BT09/029",
+  "ability_table": "BT09",
+  "name": "Battle Sister, Pudding",
+  "name_jp": "バトルシスター ぷりん",
+  "reading_jp": "バトルシスター ぷりん",
+  "flavor": "",
+  "illustrator": "モレシャン",
+  "art": "../../art/printed/PR_0149EN_en.png",
+  "art_jp": "../../art/printed/PR_0149EN_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "TD07/005#0",
+      "steps": {
+        "1": "BT04/013#0:0"
+      },
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]",
+        "steps[0].selects[0]": "BT02/048#0:steps[1].selects[0]",
+        "steps[0].effects[0]": "BT02/048#0:steps[1].effects[0]",
+        "steps[1].selects[0]": "BT04/013#0:steps[0].selects[0]",
+        "steps[1].effects[0]": "BT09/092#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].conditions[1]",
+        "steps[1].costs[0]"
+      ],
+      "set": {
+        "steps": 2,
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].conditions[0].filter_value": 169,
+        "steps[1].selects[0].zone": "0x10006",
+        "steps[1].selects[0].filters": 0,
+        "steps[1].selects[0].filter": 0,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[1].selects[0].number": "0x10001",
+        "steps[1].selects[0].chooser": 256,
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].action": 1,
+        "steps[1].effects[0].amount": 3000,
+        "steps[1].effects[0].duration": 1
+      },
+      "_note": "promo (EN): TD07/005#0 (RC: attack hits a vanguard) with a vanguard with Battle Sister (part 169): a face down damage card face up (BT02/048#0's select / act), one of your other units +3000 EOT",
+      "text": "{AUTO}{{RC}}:When this unit's attack hits a vanguard, if you have a vanguard with \"Battle Sister\" in its card name, choose up to one card from your damage zone, turn it face up, choose up to one of your other units, and that unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}{{RC}}:When this unit's attack hits a vanguard, if you have a vanguard with \"Battle Sister\" in its card name, choose up to one card from your damage zone, turn it face up, choose up to one of your other units, and that unit gets {POWER}3000 until end of turn.",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0149",
+    "base_score": 209
+  }
+}

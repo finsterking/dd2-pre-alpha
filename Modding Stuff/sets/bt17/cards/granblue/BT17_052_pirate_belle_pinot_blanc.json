@@ -1,0 +1,61 @@
+{
+  "code": "BT17/052",
+  "id": 12752,
+  "base": "BT02/003",
+  "ability_table": "BT09",
+  "name": "Pirate Belle, Pinot Blanc",
+  "name_jp": "海賊麗人 ピノ・ブラン",
+  "reading_jp": "海賊麗人 ピノ・ブラン",
+  "flavor": "",
+  "illustrator": "りりんら",
+  "art": "../../art/printed/BT17_052_en.png",
+  "art_jp": "../../art/printed/BT17_052_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 20,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 4,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-BT08/027#1",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "flags": "0x10000",
+        "circle_count": 1,
+        "circle": 9,
+        "triggers[0].event": 908,
+        "triggers[0].scope": 0
+      },
+      "_note": "D-BT08/027#1 ([CB1]: call this card to RC, as BT11/037) in the drop zone (circle 9) on event 908 (your vanguard Legion)",
+      "_close": "exe-checked 2026-11-09 (notes/vgsim/guess_audit_20261109.md): retail drop-zone AUTOs have this shape (D-BT04/110#0: circle 9, select 0x230000, call; D-BT06/008#1 with [CB1]); event 908 goes out through the game's own fire_event, which reaches the drop zone as for those rows",
+      "text": "{AUTO}{Drop Zone}:[{CB:1}] When your vanguard Legion, you may pay the cost. If you do, call this unit to {RC}.",
+      "text_jp": "{AUTO}【ドロップゾーン】：[{CB:1}]あなたのヴァンガードが双闘した時、コストを払ってよい。払ったら、このカードを{RC}にコールする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Vampire"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT17_052EN",
+    "base_score": 203
+  }
+}

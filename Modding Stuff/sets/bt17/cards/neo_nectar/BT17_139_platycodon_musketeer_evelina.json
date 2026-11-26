@@ -1,0 +1,63 @@
+{
+  "code": "BT17/139",
+  "id": 12839,
+  "base": "BT08/062",
+  "ability_table": "BT09",
+  "name": "Platycodon Musketeer, Evelina",
+  "name_jp": "桔梗の銃士 エヴェリーナ",
+  "reading_jp": "桔梗の銃士 エヴェリーナ",
+  "flavor": "",
+  "illustrator": "垣野内成美",
+  "art": "../../art/printed/BT17_139_en.png",
+  "art_jp": "../../art/printed/BT17_139_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/089#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x10055",
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 1,
+        "steps[0].conditions[0].count_compare": 1
+      },
+      "clear": [],
+      "_note": "BT06/089#0 (VC/RC: attacks, kind 7 count, +3000 EOB): another of your units has this card's name (zone low 0x55, exe: not this card)",
+      "text": "{AUTO}{{VC}/{RC}}:When this unit attacks, if you have another unit with the same card name as this unit, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：このユニットがアタックした時、他のこのユニットと同名のあなたのユニットがいるなら、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT17_139EN",
+    "base_score": 208
+  }
+}

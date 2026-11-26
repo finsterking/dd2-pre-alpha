@@ -1,0 +1,86 @@
+{
+  "code": "BT14/S09",
+  "id": 17429,
+  "base": "BT01/001",
+  "ability_table": "BT09",
+  "name": "Sanctuary of Light, Planetal Dragon",
+  "name_jp": "光の聖域 プラネタル・ドラゴン",
+  "reading_jp": "光の聖域 プラネタル・ドラゴン",
+  "flavor": "",
+  "illustrator": "touge666",
+  "art": "../../art/printed/BT14_S09_en.png",
+  "art_jp": "../../art/printed/BT14_S09_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 22,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/010#0",
+      "entries": {
+        "steps[0].effects[0]": "D-BT02/095#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "circle": 1,
+        "steps[0].effects[0].target_filter_value": 277,
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "BT04/010#0 (attacks a vanguard) on VC with LB4: all your units with Sanctuary of Light +3000 EOT (D-BT02/095#0's target)",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):When this unit attacks a vanguard, all of your units with \"Sanctuary of Light\" in its card name gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：このユニットがヴァンガードにアタックした時、そのターン中、あなたのカード名に「光の聖域」を含むユニットすべての{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "BT04/002#0",
+      "set": {
+        "flags": "0x10000",
+        "triggers[0].join": 1,
+        "triggers[0].event": 1,
+        "triggers[1].join": 0,
+        "triggers[1].event": 0,
+        "steps[0].selects[0].zone": "0x50001",
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 277,
+        "steps[0].selects[0].grade": 0,
+        "steps[0].selects[0].grade_compare": 0,
+        "steps[0].selects[0].place": 0
+      },
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "_note": "BT04/002#0 ([CB2] search, call, shuffle) on event 1 only, no vanguard check: a card with Sanctuary of Light",
+      "text": "{AUTO}:[{CB:2}] When this unit is placed on {VC}, you may pay the cost. If you do, search your deck for up to one card with \"Sanctuary of Light\" in its card name, call it to {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}：[{CB:2}]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、あなたの山札からカード名に「光の聖域」を含むカードを１枚まで探し、{RC}にコールし、その山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "BT04/001#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 17321
+      },
+      "text": "{CONT}{{VC}}:If you have a card named \"Sanctuary of Light, Determinator\" in your soul, this unit gets {POWER}1000.",
+      "text_jp": "{CONT}【{VC}】：あなたのソウルに「光の聖域 デタミネイター」があるなら、このユニットの{POWER}1000。",
+      "_todo": true,
+      "_auto": "same shape as BT04/001#0: \"Blaster Dark\"->\"Sanctuary of Light, Determinator\" at steps[0].conditions[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "BT14/009"
+}

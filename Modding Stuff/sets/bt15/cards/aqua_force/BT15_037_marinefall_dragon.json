@@ -1,0 +1,77 @@
+{
+  "code": "BT15/037",
+  "id": 17637,
+  "base": "BT09/011",
+  "ability_table": "BT09",
+  "name": "Marinefall Dragon",
+  "name_jp": "マリンフォール・ドラゴン",
+  "reading_jp": "マリンフォール・ドラゴン",
+  "flavor": "Fear the oceans. Fear the dragons. That is a dragon of the seas.",
+  "illustrator": "ataboh",
+  "art": "../../art/printed/BT15_037_en.png",
+  "art_jp": "../../art/printed/BT15_037_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 40,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/011#0",
+      "entries": {
+        "steps[0].effects[0]": "BT09/012#1:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].selects[0]"
+      ],
+      "set": {
+        "steps[0].conditions[0].count": 5,
+        "steps[0].effects[0].amount": 2
+      },
+      "_note": "BT09/011#0 (LB4 attacks a vanguard, third battle or more; kind 11) with the fifth battle or more and draw two",
+      "text": "{AUTO}{{VC}}{LB:4} (This ability is active if you have four or more damage):When this unit attacks a vanguard, if it is the fifth battle of that turn or more, draw two cards.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：このユニットがヴァンガードにアタックした時、そのターンで５回目以降のバトル中なら、２枚引く。",
+      "_hand": true
+    },
+    {
+      "from": "TD07/002#0",
+      "entries": {
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]"
+      },
+      "set": {
+        "triggers[0].event": 46,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 16,
+        "triggers[0].filter_value": 22,
+        "steps[0].effects[0].amount": 2000
+      },
+      "_note": "TD07/002#0 (VC: this unit attacks, third battle or more -> +3000 EOB) on event 46 + trigger filter 16 = 22 ('when your <<Aqua Force>> attacks': any of your units, the vanguard included, as the real BT06/036#2 'When your <<Narukami>> attacks' on VC), +2000 until end of turn. recheck 2026-11-15: was event 176 (your REAR-GUARD attacks): this unit's own attacks as vanguard did not trigger it",
+      "text": "{AUTO}{{VC}}:When your <<Aqua Force>> attacks, if it is the third battle of that turn or more, this unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】：あなたの《アクアフォース》がアタックした時、そのターンで３回目以降のバトル中なら、そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Tear Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT15_037EN",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "code": "FC02/007",
+  "id": 32007,
+  "base": "BT09/006",
+  "ability_table": "BT09",
+  "name": "Twin Blade Liberator, Margaux",
+  "name_jp": "双剣の解放者 マルゴー",
+  "reading_jp": "双剣の解放者 マルゴー",
+  "flavor": "",
+  "illustrator": "えびら",
+  "art": "../../art/printed/FC02_007_en.png",
+  "art_jp": "../../art/printed/FC02_007_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/057#0",
+      "steps": {
+        "0": "EB03/014#1:0",
+        "1": "EB03/014#1:1",
+        "2": "EB03/014#1:2"
+      },
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].costs[1]": "BT09/047#0:steps[0].costs[1]",
+        "steps[1].effects[1]": "BT09/007#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "steps": 3,
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].costs[0].cost": "0x20001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 193,
+        "steps[0].costs[1].zone": "0x30001",
+        "steps[0].costs[1].filters": 1,
+        "steps[0].costs[1].filter": 2,
+        "steps[0].costs[1].filter_value": 193,
+        "steps[0].effects[0].target_number": 2,
+        "steps[1].selects[0].filters": 0,
+        "steps[1].selects[0].filter": 0,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[1].selects[0].number": "0x20002",
+        "steps[1].effects[1].target": "0x210000",
+        "steps[1].effects[1].amount": 5000,
+        "steps[1].effects[1].duration": 1
+      },
+      "_note": "BT02/057#0's ACT frame (LB4) with EB03/014#1's steps: [CB2 of Liberator cards & put one of your Liberator rear-guards on the bottom of your deck (cost 0xB on 0x30001)], look at two, up to two called to separate open RCs, this unit +5000 EOT, the rest to the bottom",
+      "text": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:2}-card with \"Liberator\" in its card name & Choose one of your rear-guards with \"Liberator\" in its card name, and put it on the bottom of your deck] Look at two cards from the top of your deck, search for up to two cards from among them, call them to separate open {RC}, this unit gets {POWER}5000 until end of turn, and put the rest on the bottom of your deck in any order.",
+      "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:2}-カード名に「解放者」を含むカード，あなたのカード名に「解放者」を含むリアガードを１枚選び、山札の下に置く]あなたの山札の上から２枚見て、２枚まで探し、ユニットのいない別々の{RC}にコールし、そのターン中、そのユニットの{POWER}5000し、残りのカードを山札の下に好きな順番で置く。",
+      "_hand": true
+    },
+    {
+      "from": "BT04/018#1",
+      "text": "{AUTO}{{VC}}:When this unit attacks a vanguard, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}2000。",
+      "_todo": true,
+      "_preview": "same text as BT04/018#1"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "-",
+    "img": "FC02_007EN",
+    "base_score": 209
+  }
+}

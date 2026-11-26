@@ -1,0 +1,104 @@
+{
+  "code": "PR/0106EN",
+  "id": 32085,
+  "base": "BT09/008",
+  "ability_table": "BT09",
+  "name": "Gravity Bolt Dragon",
+  "name_jp": "グラビティボルト・ドラゴン",
+  "reading_jp": "グラビティボルト・ドラゴン",
+  "flavor": "",
+  "illustrator": "イトウヨウイチ",
+  "art": "../../art/printed/PR_0106EN_en.png",
+  "art_jp": "../../art/printed/PR_0106EN_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT01/008#1",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].selects[0]": "DZ-BT03/096#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT01/033#1:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT04/010#0:steps[0].effects[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x10001",
+        "triggers[0].filter_value": 12,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 15,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].action": 1,
+        "steps[0].effects[1].amount": 5000,
+        "steps[0].effects[1].duration": 2
+      },
+      "_note": "promo (EN): BT01/008#1 (VC: drive check reveals, grade 3 <Narukami>) with LB4 and [CB1] (may pay): one of your opponent's front row rear-guards retired, this unit +5000 EOB",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:1}] When this unit's drive check reveals a grade 3 <<Narukami>>, you may pay the cost. If you do, choose one of your opponent's rear-guards in the front row, retire it, and this unit gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:1}] When this unit's drive check reveals a grade 3 <<Narukami>>, you may pay the cost. If you do, choose one of your opponent's rear-guards in the front row, retire it, and this unit gets {POWER}5000 until end of that battle.",
+      "_hand": true
+    },
+    {
+      "from": "BT02/057#0",
+      "entries": {
+        "steps[0].selects[0]": "DZ-BT06/FFR18#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "DZ-BT06/FFR18#1:steps[0].effects[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].selects[0].zone": "0x10064",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 247,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0
+      },
+      "_note": "promo (EN): BT02/057#0's ACT frame (VC, [CB1]) with DZ-BT06/FFR18#1's select on your locked cards (zone 0x10064) and its unlock act (247)",
+      "text": "{ACT}{{VC}}:[{CB:1}] Choose one of your locked cards, and unlock it.",
+      "text_jp": "{ACT}{{VC}}:[{CB:1}] Choose one of your locked cards, and unlock it.",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0106a",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "code": "BT13/S02",
+  "id": 14952,
+  "base": "BT01/035",
+  "ability_table": "BT09",
+  "name": "Shura Stealth Dragon, Kujikiricongo",
+  "name_jp": "修羅忍竜 クジキリコンゴウ",
+  "reading_jp": "修羅忍竜 クジキリコンゴウ",
+  "flavor": "",
+  "illustrator": "増田幹生",
+  "art": "../../art/printed/BT13_S02_en.png",
+  "art_jp": "../../art/printed/BT13_S02_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB01/034#2",
+      "steps": {
+        "1": "BT01/035#1:0",
+        "2": "BT01/035#1:0"
+      },
+      "entries": {
+        "steps[2].effects[0]": "BT05/019#0:steps[0].effects[0]",
+        "steps[2].effects[1]": "BT09/022#0:steps[2].effects[0]"
+      },
+      "clear": [
+        "steps[0].effects[1]",
+        "steps[1].conditions[0]",
+        "steps[1].costs[0]",
+        "steps[2].conditions[0]",
+        "steps[2].costs[0]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "steps": 3,
+        "triggers[0].filter_value": 9,
+        "steps[0].effects[0].amount": 10000,
+        "steps[2].effects[1].amount": 3
+      },
+      "_note": "Break Ride template: your vanguard +10000; your opponent discards a card of their choice (BT01/035#1); they choose a card, bound face down (243), back to hand at the end of the turn (hidden row #3)",
+      "text": "{AUTO}{LB:4}(This ability is active if you have four or more damage):When a <<Nubatama>> rides this unit, choose your vanguard, and until end of turn, that unit gets {POWER}10000, your opponent chooses one card from his or her hand, discard it, your opponent chooses one card from his or her hand, bind it face down, and at the end of that turn, your opponent puts that card bound by this effect into his or her hand.",
+      "text_jp": "{AUTO}{LB:4}（あなたのダメージが４枚以上で有効）：《ぬばたま》がこのユニットにライドした時、あなたのヴァンガードを１枚選び、そのターン中、{POWER}10000し、相手は自分の手札から１枚選び、捨て、相手は自分の手札から１枚選び、裏でバインドし、そのターンの終了時、相手はこの効果でバインドしたカードを手札に加える。",
+      "_hand": true
+    },
+    {
+      "from": "BT03/019#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].conditions[0].zone": "0x4000e",
+        "steps[0].conditions[0].count": 3,
+        "steps[0].effects[0].amount": 2000
+      },
+      "_note": "BT03/019#0 (attacks, a count <= N) on VC: opponent's hand <= 3, +2000",
+      "text": "{AUTO}{{VC}}:When this unit attacks, if the number of cards in your opponent's hand is three or less, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットがアタックした時、相手の手札が３枚以下なら、そのバトル中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    },
+    {
+      "from": "D-BT08/001#2",
+      "_note": "hidden row #3: the bound card back to the opponent's hand",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "BT13/002"
+}

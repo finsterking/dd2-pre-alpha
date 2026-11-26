@@ -1,0 +1,76 @@
+{
+  "code": "EB07/S01",
+  "id": 14701,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Hexagonal Magus",
+  "name_jp": "ヘキサゴナル・メイガス",
+  "reading_jp": "ヘキサゴナル・メイガス",
+  "flavor": "",
+  "illustrator": "伊藤彰",
+  "art": "../../art/printed/EB07_S01_en.png",
+  "art_jp": "../../art/printed/EB07_S01_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "BigMagic"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB01/034#2",
+      "steps": {
+        "0": "D-BT02/039#0:0",
+        "1": "D-BT05/009#0:1",
+        "2": "D-BT05/075#0:2",
+        "3": "EB01/034#2:0"
+      },
+      "clear": [
+        "steps[3].effects[1]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "steps": 4,
+        "triggers[0].filter_value": 3,
+        "steps[1].selects[0].chooser": 0,
+        "steps[3].effects_count": 1,
+        "steps[3].effects[0].amount": 10000
+      },
+      "_note": "EB01/034#2 (ride) LB4; look 3, one to hand, rest on top (D-BT05/075#0 step 2), vanguard +10000",
+      "text": "{AUTO}{LB:4}(This ability is active if you have four or more damage):When an <<Oracle Think Tank>> rides this unit, look at three cards from the top of your deck, search for one card from among them, put it into your hand, and put the rest on the top of your deck in any order, and choose your vanguard, and that unit gets {POWER}10000 until end of turn.",
+      "text_jp": "{AUTO}{LB:4}（あなたのダメージが４枚以上で有効）：《オラクルシンクタンク》がこのユニットにライドした時、あなたの山札の上から３枚見て、カードを１枚探し、手札に加え、残りのカードを山札の上に好きな順番で置き、あなたのヴァンガードを１枚選び、そのターン中、{POWER}10000。",
+      "_hand": true
+    },
+    {
+      "from": "TD04/002#0",
+      "set": {
+        "steps[0].effects[0].amount": 2000
+      },
+      "text": "{CONT}{{VC}}:During your turn, if the number of cards in your hand is four or more, this unit gets {POWER}2000.",
+      "text_jp": "{CONT}【{VC}】：あなたのターン中、あなたの手札が４枚以上なら、このユニットの{POWER}2000。",
+      "_todo": true,
+      "_auto": "same shape as TD04/002#0: 4000->2000 at steps[0].effects[0].amount"
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "EB07/001"
+}

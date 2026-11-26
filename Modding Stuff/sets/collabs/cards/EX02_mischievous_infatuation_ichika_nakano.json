@@ -1,0 +1,110 @@
+{
+  "code": "D-BT12/EX02",
+  "id": 18042,
+  "base": "D-BT12/058",
+  "name": "Mischievous Infatuation, Ichika Nakano",
+  "name_jp": "イジワルな恋心 中野一花",
+  "reading_jp": "イジワルナコイゴコロ ナカノイチカ",
+  "flavor": "Let's make it a summer you won't forget!",
+  "flavor_jp": "",
+  "illustrator": "©春場ねぎ・講談社／映画「五等分の花嫁」製作委員会",
+  "art": "art/DZ-BT02_EX02_en.png",
+  "art_jp": "art/D-BT12_EX02_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Dragon Empire",
+    "grade": 2,
+    "power": 10000,
+    "shield": 5000,
+    "race": 82,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 2,
+    "persona": 0,
+    "attack": "HeartMeteorite"
+  },
+  "copies": 4,
+  "_collab": "quintuplets",
+  "_card_kind": "Normal Unit",
+  "_en_print": "DZ-BT02/EX02EN",
+  "abilities": [
+    {
+      "from": "DZ-BT01/094#0",
+      "entries": {
+        "steps[0].conditions[0]": "D-BT06/073#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "D-BT01/004#1:steps[0].costs[0]",
+        "steps[0].costs[1]": "DZ-BT04/090#0:steps[0].costs[0]",
+        "steps[0].selects[0]": "D-BT01/004#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "D-BT01/004#1:steps[0].effects[0]",
+        "steps[1].conditions[0]": "D-BT08/073#0:steps[0].conditions[0]",
+        "steps[1].selects[0]": "D-BT08/082#0:steps[0].selects[0]",
+        "steps[1].effects[0]": "D-BT08/082#0:steps[0].effects[0]"
+      },
+      "set": {
+        "kind": 2,
+        "circle_count": 0,
+        "circle": 0,
+        "circle2": 0,
+        "keyword": 0,
+        "flags": 0,
+        "steps": 2,
+        "triggers[0].event": 2,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[0].join": 1,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].filter_value": 18041,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].costs_count": 2,
+        "steps[0].costs[1].filters": 1,
+        "steps[0].costs[1].filter": 7,
+        "steps[0].costs[1].filter_value": 82,
+        "steps[0].selects_count": 1,
+        "steps[0].effects_count": 1,
+        "steps[1].conditions_count": 1,
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].filter": 7,
+        "steps[1].conditions[0].filter_value": 82,
+        "steps[1].conditions[0].count": 5,
+        "steps[1].conditions[0].count_compare": 1,
+        "steps[1].costs_count": 0,
+        "steps[1].selects_count": 1,
+        "steps[1].effects_count": 1,
+        "steps[1].effects[0].action": 5,
+        "steps[1].effects[0].amount": 1
+      },
+      "_note": "step 0: your vanguard is \"Ichika\" (zone 0x20001 filter 1 = 18041), cost [CB1 & a <Quintuplet> from drop on the bottom of the deck] (cost type 0xb, DZ-BT04/090#0), retire; step 1: memory five names (kind 72) -> \"you may draw\" as a two-option choice",
+      "text": "{AUTO}:When this unit is placed on {RC}, if your vanguard is \"The Quintessential Quintuplets, Ichika Nakano\", {COST}[{CB:1} & put a <Quintuplet> from drop on the bottom of the deck], choose one of your opponent's rear-guards, and retire it. If your memory has five or more <Quintuplet> with different card names, you may draw a card.",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時、あなたのヴァンガードが「五等分の花嫁 中野一花」なら、{COST}[{CB:1}，ドロップから〈五つ子〉を１枚山札の下に置く]ことで、相手のリアガードを１枚選び、退却させる。あなたの思い出に〈五つ子〉が５種類以上なら、１枚引いてよい。"
+    }
+  ],
+  "choices": [
+    {
+      "ability": 0,
+      "step": 1,
+      "label_ids": [
+        3040,
+        3041
+      ],
+      "options": [
+        {
+          "en": "Draw a card.",
+          "jp": "１枚引く。"
+        },
+        {
+          "en": "Don't draw.",
+          "jp": "引かない。"
+        }
+      ]
+    }
+  ],
+  "_status": "exact",
+  "_engine": "none (game values only)",
+  "_test": [
+    "the draw prompt only shows with five names in memory"
+  ]
+}

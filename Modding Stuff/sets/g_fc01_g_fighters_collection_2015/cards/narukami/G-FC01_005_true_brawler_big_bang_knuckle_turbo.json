@@ -1,0 +1,85 @@
+{
+  "code": "G-FC01/005",
+  "id": 31475,
+  "base": "BT09/008",
+  "ability_table": "BT09",
+  "name": "True Brawler, Big Bang Knuckle Turbo",
+  "name_jp": "真・喧嘩屋 ビックバンナックル・ターボ",
+  "reading_jp": "真・喧嘩屋 ビックバンナックル・ターボ",
+  "flavor": "",
+  "illustrator": "椿春雨",
+  "art": "../../art/printed/G-FC01_005_en.png",
+  "art_jp": "../../art/printed/G-FC01_005_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 31,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを {VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:5375#1",
+      "_note": "Super row 5375#1 + step 1: with 2+ heart cards status 128 amount 5 (the exe reads the max status 128 value)",
+      "set": {
+        "steps[0].conditions[0].filter_value": 287,
+        "steps[0].effects[1].replace_value": 31475,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x360006",
+        "steps": 2,
+        "steps[1].conditions_count": 2,
+        "steps[1].costs_count": 0,
+        "steps[1].selects_count": 0,
+        "steps[1].effects_count": 1,
+        "steps[1].conditions[0].zone": "0x360006",
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].filter": 2,
+        "steps[1].conditions[0].filter_value": 287,
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[1].zone": "0x360006",
+        "steps[1].conditions[1].filters": 0,
+        "steps[1].conditions[1].filter": 0,
+        "steps[1].conditions[1].filter_value": 0,
+        "steps[1].conditions[1].kind": 7,
+        "steps[1].conditions[1].count": 2,
+        "steps[1].conditions[1].count_compare": 1,
+        "steps[1].effects[0].target": "0x210000",
+        "steps[1].effects[0].action": 254,
+        "steps[1].effects[0].amount": 5,
+        "steps[1].effects[0].duration": 1
+      },
+      "_close": "exact for 1 or 2 hearts (3+ hearts cannot happen: the max is VC + 5 RCs); shortcut kept: status 128 always includes the VC",
+      "text": "{ACT}{{VC}}{1/TURN}:[{CB:1} & {SB:1} & Choose a face down card from your G zone, and turn it face up] If you have a heart card with \"Big Bang Knuckle\" in its card name, until end of turn, this unit gets \"{CONT}{{VC}}:When this unit would choose a unit to attack, for each of your heart cards, choose up to three of your opponent's units, and this unit battles all of the chosen units in one attack.\", and {POWER}5000 for each face up card named \"True Brawler, Big Bang Knuckle Turbo\" in your G zone.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{CB:1}，{SB:1}，あなたのＧゾーンから裏のカードを１枚選び、表にする]あなたのカード名に「ビッグバンナックル」を含むハーツカードがあるなら、そのターン中、このユニットは『{CONT}【{VC}】：このユニットのアタックするユニットを選ぶ際、あなたのハーツカード１枚につき、相手のユニットを３枚まで選び、このユニットは１回のアタックで選んだユニットすべてとバトルする。』を得て、あなたのＧゾーンの表の「真・喧嘩屋 ビックバンナックル・ターボ」１枚につき、このユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Thunder Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "gfc01_005",
+    "base_score": 209
+  }
+}

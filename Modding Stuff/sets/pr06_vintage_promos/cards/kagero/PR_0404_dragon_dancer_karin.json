@@ -1,0 +1,68 @@
+{
+  "code": "PR/0404",
+  "id": 27381,
+  "base": "BT01/050",
+  "ability_table": "BT09",
+  "name": "Dragon Dancer, Karin",
+  "name_jp": "ドラゴンダンサー カリン",
+  "reading_jp": "ドラゴンダンサー カリン",
+  "flavor": "",
+  "illustrator": "ぴよ",
+  "art": "../../art/printed/PR_0404_en.png",
+  "art_jp": "../../art/printed/PR_0404_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15177#0",
+      "_note": "Super mod row PR/0404#0 (their card 15177), imported as is",
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "text": "{AUTO}{{VC}/{RC}}:Blaze (At the beginning of each of your attacks, if you have more rear-guards than your opponent, your vanguard becomes blazing until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：竜炎（あなたの各アタックの開始時、リアガードが相手より多いなら、そのターン中、あなたのヴァンガードを竜炎状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:15177#1",
+      "_note": "Super mod row PR/0404#1 (their card 15177), imported as is",
+      "text": "{AUTO}{{RC}}:[{SB:1}] When this unit boosts ({i:38}), if your vanguard is blazing, you may pay the cost. If you do, the boosted ({i:38}) unit gets {POWER}4000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：[{SB:1}]このユニットがブーストした時、あなたのヴァンガードが竜炎状態なら、コストを払ってよい。払ったら、そのバトル中、ブーストされたユニットの{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "super:15177#2",
+      "_note": "Super mod hidden row PR/0404#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0404",
+    "base_score": 203
+  }
+}

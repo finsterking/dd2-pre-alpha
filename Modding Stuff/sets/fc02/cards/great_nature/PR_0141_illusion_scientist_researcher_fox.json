@@ -1,0 +1,102 @@
+{
+  "code": "PR/0141",
+  "id": 32071,
+  "base": "BT09/085",
+  "ability_table": "BT09",
+  "name": "Illusion Scientist, Researcher Fox",
+  "name_jp": "幻想科学者 リサーチャー・フォックス",
+  "reading_jp": "幻想科学者 リサーチャー・フォックス",
+  "flavor": "",
+  "illustrator": "茶壱",
+  "art": "../../art/printed/PR_0141_en.png",
+  "art_jp": "../../art/printed/PR_0141_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 65,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "TD07/005#0",
+      "steps": {
+        "1": "BT04/002#0:0"
+      },
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].selects[0]": "BT04/013#0:steps[0].selects[0]",
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[1].effects[0]": "D-LBT01/016#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].conditions[1]",
+        "steps[1].conditions[0]",
+        "steps[1].costs[0]"
+      ],
+      "set": {
+        "flags": "0x10000",
+        "steps": 2,
+        "circle": 2,
+        "triggers[0].event": 390,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].conditions[0].kind": 1093,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].selects[0].zone": "0x20001",
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 174,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[1].selects[0].zone": "0x5001f",
+        "steps[1].selects[0].filters": 0,
+        "steps[1].selects[0].filter": 0,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[1].selects[0].grade": 0,
+        "steps[1].selects[0].grade_compare": 0,
+        "steps[1].selects[0].place": 0,
+        "steps[1].selects[0].number": "0x10001",
+        "steps[1].selects[0].chooser": 256,
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].action": 10,
+        "steps[1].effects[0].amount": 0,
+        "steps[1].effects[0].duration": 0
+      },
+      "_note": "Legion Campaign promo (EN): event 390 (during your end phase this unit goes from RC to the drop zone) with [CB1] (may pay), your vanguard is Legion: a unit on your VC is remembered (174), up to one deck card with its name goes to your hand (10), shuffle",
+      "text": "{AUTO}:[{CB:1}] During your end phase, when this unit is put into the drop zone from {RC}, if your vanguard is Legion, you may pay the cost. If you do, choose one of the units on your {VC}, search your deck for up to one card with the same card name as that unit, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}:[{CB:1}] During your end phase, when this unit is put into the drop zone from {RC}, if you vanguard is [Legion], you may pay the cost. If you do, choose one of the units on your {VC}, search your deck for up to one card with the same card name as that unit, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0141",
+    "base_score": 209
+  },
+  "_jp_pr": 234
+}

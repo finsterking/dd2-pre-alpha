@@ -1,0 +1,79 @@
+{
+  "code": "G-BT03/080",
+  "id": 31610,
+  "base": "BT05/034",
+  "ability_table": "BT09",
+  "name": "Chain Sickle Stealth Rogue, Onifundo",
+  "name_jp": "鎖鎌の忍鬼 オニフンドウ",
+  "reading_jp": "鎖鎌の忍鬼 オニフンドウ",
+  "flavor": "",
+  "illustrator": "叶之明",
+  "art": "../../art/printed/G-BT03_080_en.png",
+  "art_jp": "../../art/printed/G-BT03_080_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 42,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:5680#0",
+      "_note": "Super mod row G-BT03/080#0 (their card 5680), imported as is",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_hand": true
+    },
+    {
+      "from": "super:5680#1",
+      "_note": "Super mod row G-BT03/080#1 (their card 5680), imported as is. 2026-11-18 g_grants.py: the end-of-turn part is given to the called units (action 88 on 0x6B), not scheduled",
+      "set": {
+        "steps[1].effects[2].action": 88,
+        "steps[1].effects[2].target": "0x6b0000",
+        "steps[1].effects[2].amount": 2,
+        "steps[1].effects[2].duration": 1
+      },
+      "text": "{AUTO}{{RC}}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):[{SB:1} & Return this unit to your hand] At the beginning of your main phase, you may pay the cost. If you do, look at three cards from the top of your deck, search for up to one card from among them, call it to {RC}, shuffle your deck, and at the end of that turn, put the unit called with this effect on the bottom of your deck.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）：[{SB:1}，このユニットを手札に戻す]あなたのメインフェイズ開始時、コストを払ってよい。払ったら、あなたの山札の上から３枚見て、１枚まで探し、{RC}にコールし、その山札をシャッフルし、そのターンの終了時、この効果でコールされたユニットを山札の下に置く。",
+      "_hand": true
+    },
+    {
+      "from": "super:5680#2",
+      "_note": "Super mod hidden row G-BT03/080#2 (granted). 2026-11-18 g_grants.py: given to each called unit: event 70 on RC, acting on this unit",
+      "set": {
+        "kind": 0,
+        "triggers[0].event": 70,
+        "triggers[0].scope": 2,
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].target": "0x210000"
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT03_080EN",
+    "base_score": 203
+  }
+}

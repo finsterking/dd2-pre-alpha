@@ -1,0 +1,83 @@
+{
+  "code": "G-CHB01/024",
+  "id": 24124,
+  "base": "BT01/001",
+  "ability_table": "BT09",
+  "name": "Mace of Pledge, Iasius",
+  "name_jp": "誓願の奉杖 イアシウス",
+  "reading_jp": "誓願の奉杖 イアシウス",
+  "flavor": "",
+  "illustrator": "篠丸峰山",
+  "art": "../../art/printed/G-CHB01_024_en.png",
+  "art_jp": "../../art/printed/G-CHB01_024_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14913#0",
+      "_note": "Super mod row G-CHB01/024#0 (their card 14913), imported as is; remapped keyword = 16, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 16,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{GB:2} Brave (Active when you have three or less cards in your hand):When this unit is placed on {RC}, this unit gets {POWER}6000 until end of turn.",
+      "text_jp": "{AUTO}{GB:2}勇敢（あなたの手札が３枚以下で有効）：このユニットが{RC}に登場した時、そのターン中、このユニットの{POWER}6000。",
+      "_hand": true
+    },
+    {
+      "from": "super:14913#1",
+      "_note": "Super mod row G-CHB01/024#1 (their card 14913), imported as is",
+      "text": "{AUTO}Brave:{SB:1} When this unit is placed on {RC}, you may pay the cost. If you do, until end of turn, this unit gets \"{AUTO}{{RC}}:At the end of your turn, you may return this unit to your hand.\".",
+      "text_jp": "{AUTO}勇敢：[{SB:1}]このユニットが{RC}に登場した時、コストを払ってよい。払ったら、そのターン中、このユニットは『{AUTO}【{RC}】：あなたのターンの終了時、このユニットを手札に戻してよい。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:14913#2",
+      "_note": "Super mod hidden row G-CHB01/024#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 57
+      },
+      "_close": "exact",
+      "_note": "Brave marker row: keyword 57 (filter 8 = 57 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCHB01_024EN",
+    "base_score": 203
+  }
+}

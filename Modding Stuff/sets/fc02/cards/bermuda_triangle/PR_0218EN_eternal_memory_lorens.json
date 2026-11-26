@@ -1,0 +1,64 @@
+{
+  "code": "PR/0218EN",
+  "id": 32095,
+  "base": "EB02/006",
+  "ability_table": "BT09",
+  "name": "Eternal Memory, Lorens",
+  "name_jp": "永遠の宝物 ローレンス",
+  "reading_jp": "永遠の宝物 ローレンス",
+  "flavor": "",
+  "illustrator": "よも",
+  "art": "../../art/printed/PR_0218EN_en.png",
+  "art_jp": "../../art/printed/PR_0218EN_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "TD07/005#0",
+      "clear": [
+        "steps[0].conditions[1]"
+      ],
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].conditions[0].kind": 1093,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "_note": "TD07/005#0 (attack hits a vanguard, event 14: draw) on RC with condition 1013 (your vanguard is Legion) instead of the clan + battle-number conditions",
+      "text": "{AUTO}{{RC}}:When this unit's attack hits a vanguard, if your vanguard is Legion, draw a card.",
+      "text_jp": "{AUTO}{{RC}}:When this unit's attack hits a vanguard, if your vanguard is [Legion], draw a card.",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0218",
+    "base_score": 203
+  }
+}

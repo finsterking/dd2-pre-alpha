@@ -1,0 +1,54 @@
+{
+  "code": "BT12/013",
+  "id": 14213,
+  "base": "BT09/039",
+  "ability_table": "BT09",
+  "name": "Iron Fan Eradicator, Nirrti",
+  "name_jp": "鉄扇の抹消者 ラセツニョ",
+  "reading_jp": "鉄扇の抹消者 ラセツニョ",
+  "flavor": "",
+  "illustrator": "りりんら",
+  "art": "../../art/printed/BT12_013_en.png",
+  "art_jp": "../../art/printed/BT12_013_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 42,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "GustWind"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/018#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 12
+      },
+      "text": "{AUTO}{{VC}/{RC}}:[{CB:2}] When this unit's attack hits, if you have a <<Narukami>> vanguard, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[{CB:2}]このユニットのアタックがヒットした時、あなたの《なるかみ》のヴァンガードがいるなら、コストを払ってよい。払ったら、１枚引く。",
+      "_todo": true,
+      "_auto": "same shape as BT02/018#0: <<Nova Grappler>>-><<Narukami>> at steps[0].conditions[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "BT12_013EN",
+    "base_score": 209
+  }
+}

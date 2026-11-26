@@ -1,0 +1,68 @@
+{
+  "code": "BT12/062",
+  "id": 14262,
+  "base": "BT09/031",
+  "ability_table": "BT09",
+  "name": "Innocent Blade, Heartless",
+  "name_jp": "無心なる刃 ハートレス",
+  "reading_jp": "無心なる刃 ハートレス",
+  "flavor": "",
+  "illustrator": "碧風羽",
+  "art": "../../art/printed/BT12_062_en.png",
+  "art_jp": "../../art/printed/BT12_062_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 28,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "BlackBlade"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT08/061#0",
+      "entries": {
+        "steps[0].selects[0]": "D-SS04/001#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "D-SS04/001#1:steps[0].effects[0]",
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]"
+      },
+      "set": {
+        "circle": 1,
+        "steps[0].costs[0].cost": "0x20001",
+        "flags": "0x10000"
+      },
+      "_note": "BT08/061#0 (attack hits a vanguard) with D-SS04/001#1's lock of an opponent's RG",
+      "text": "{AUTO}{{VC}}:[{CB:2}] When this unit's attack hits a vanguard, you may pay the cost. If you do, choose one of your opponent's rear-guards, and lock it. (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "text_jp": "{AUTO}【{VC}】：[{CB:2}]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、相手のリアガードを１枚選び、呪縛する。（呪縛されたカードは、裏向きになり何もできない。持ち主のターンの終わりに表に戻る）",
+      "_hand": true
+    },
+    {
+      "from": "BT02/004#0",
+      "text": "{AUTO}{{VC}}:When this unit attacks a vanguard, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}3000。",
+      "_todo": true,
+      "_preview": "same text as BT02/004#0"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyberoid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT12_062EN",
+    "base_score": 139
+  }
+}

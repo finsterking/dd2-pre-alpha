@@ -1,0 +1,74 @@
+{
+  "code": "PR/0127EN",
+  "id": 32040,
+  "base": "BT05/004",
+  "ability_table": "BT09",
+  "name": "Revenger, Deathmaster Dragon",
+  "name_jp": "撃退者 デスマスター・ドラゴン",
+  "reading_jp": "撃退者 デスマスター・ドラゴン",
+  "flavor": "",
+  "illustrator": "KouTakano",
+  "art": "../../art/printed/PR_0127EN_en.png",
+  "art_jp": "../../art/printed/PR_0127EN_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB02/008#0",
+      "entries": {
+        "steps[0].costs[0]": "BT04/001#1:steps[0].costs[1]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": "0x10000",
+        "circle_count": 1,
+        "circle": 1,
+        "triggers[0].event": 12,
+        "steps[0].costs[0].cost": "0x10007",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 16,
+        "steps[0].costs[0].filter_value": 5,
+        "steps[0].effects[0].amount": 10000
+      },
+      "_note": "promo (EN): EB02/008#0 on VC, event 12, LB4, [retire one of your Shadow Paladin rear-guards] (may pay): +10000 EOB",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[Choose one of your <<Shadow Paladin>> rear-guards, and retire it] When this unit attacks a vanguard, you may pay the cost. If you do, this unit gets {POWER}10000 until end of that battle.",
+      "text_jp": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[Choose one of your <<Shadow Paladin>> rear-guards, and retire it] When this unit attacks a vanguard, you may pay the cost. If you do, this unit gets {POWER}10000 until end of that battle.",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0127",
+    "base_score": 203
+  }
+}

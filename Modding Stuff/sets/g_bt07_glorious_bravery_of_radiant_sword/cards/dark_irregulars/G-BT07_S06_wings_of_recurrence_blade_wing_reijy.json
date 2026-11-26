@@ -1,0 +1,55 @@
+{
+  "code": "G-BT07/S06",
+  "id": 23206,
+  "base": "BT07/005",
+  "ability_table": "BT09",
+  "name": "Wings of Recurrence, Blade Wing Reijy",
+  "name_jp": "再来の翼 ブレイドウイング・レジー",
+  "reading_jp": "再来の翼 ブレイドウイング・レジー",
+  "flavor": "",
+  "illustrator": "白井秀実",
+  "art": "../../art/printed/G-BT07_S06_en.png",
+  "art_jp": "../../art/printed/G-BT07_S06_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31154#0",
+      "_note": "Super mod row G-BT07/008#0 (their card 31154), imported as is",
+      "text": "{AUTO}{{VC}}:[{SB:15}] When this unit attacks a vanguard, if you have a card named \"Blade Wing Reijy\" in your soul, you may pay the cost. If you do, this unit gets {POWER}15000/{CRIT}2 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：[{SB:15}]このユニットがヴァンガードにアタックした時、あなたのソウルに「ブレイドウイング・レジー」があるなら、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}15000/{CRIT}２。",
+      "_hand": true
+    },
+    {
+      "from": "super:31154#1",
+      "_note": "Super row 31154#1 (event 158 grade == 3, Blade Wing not Reijy, attack did not hit -> ride this card standing)",
+      "_close": "exact: event high half 5 (grade ==) as retail 0x5010d",
+      "set": {
+        "triggers[0].filter_value": 462,
+        "triggers[0].filter2_value": 23008,
+        "steps[0].conditions[0].kind": 1077,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}(Soul):[{CB:1} & Choose three cards from your hand, and discard them] At the end of the battle that your grade 3 vanguard with \"Blade Wing\" in its card name not named \"Wings of Recurrence, Blade Wing Reijy\" attacked, if the attack did not hit during that battle, you may pay the cost. If you do, ride this card as {STAND}.",
+      "text_jp": "{AUTO}【ソウル】：[{CB:1}，手札から３枚選び、捨てる]あなたの、「再来の翼 ブレイドウイング・レジー」以外の「ブレイドウイング」を含むグレード３のヴァンガードがアタックしたバトルの終了時、アタックがヒットしていなかったら、コストを払ってよい。払ったら、このカードを{STAND}でライドする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT07/008"
+}

@@ -1,0 +1,71 @@
+{
+  "code": "G-TD01/004",
+  "id": 31004,
+  "base": "BT09/018",
+  "ability_table": "BT09",
+  "name": "Steam Knight, Ubara-tutu",
+  "name_jp": "スチームナイト ウバル・トゥトゥ",
+  "reading_jp": "スチームナイト ウバル・トゥトゥ",
+  "flavor": "",
+  "illustrator": "あおじ",
+  "art": "../../art/printed/G-TD01_004_en.png",
+  "art_jp": "../../art/printed/G-TD01_004_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 14,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/018#1",
+      "set": {
+        "steps[0].effects[0].amount": 6000,
+        "keyword": 15
+      },
+      "_note": "BT04/018#1 (VC: attacks a vanguard, +N until end of that battle), +6000; Generation Break 1 = keyword 15",
+      "text": "{AUTO}{{VC}}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):When this unit attacks a vanguard, this unit gets {POWER}6000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}6000。",
+      "_hand": true
+    },
+    {
+      "from": "DZ-BT06/FFR17#1",
+      "set": {
+        "flags": "0x10000",
+        "circle_count": 0,
+        "circle": 0,
+        "triggers[0].event": 1,
+        "steps[0].costs[0].cost": "0x20001",
+        "steps[0].selects[0].zone": "0x30011",
+        "steps[0].selects[0].grade": 2,
+        "steps[0].selects[0].grade_compare": 2
+      },
+      "_note": "DZ-BT06/FFR17#1 on event 1 (placed on VC) with [CB2]: an opponent's grade 2 or less rear-guard to the bottom of their deck",
+      "text": "{AUTO}:[{CB:2}] When this unit is placed on {VC}, you may pay the cost. If you do, choose one of your opponent's grade 2 or less rear-guards, and your opponent puts that unit on the bottom of his or her deck.",
+      "text_jp": "{AUTO}：[{CB:2}]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、相手のグレード２以下のリアガードを１枚選び、相手はそのユニットを山札の下に置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gearoid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD01_004EN",
+    "base_score": 139
+  }
+}

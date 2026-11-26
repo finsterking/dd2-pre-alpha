@@ -1,0 +1,63 @@
+{
+  "code": "G-FC03/013",
+  "id": 22554,
+  "base": "BT01/004",
+  "ability_table": "BT09",
+  "name": "Flame Emperor Dragon King, Irresist Dragon",
+  "name_jp": "炎帝龍王 イレジスト・ドラゴン",
+  "reading_jp": "炎帝龍王 イレジスト・ドラゴン",
+  "flavor": "",
+  "illustrator": "前河悠一",
+  "art": "../../art/printed/G-FC03_013_en.png",
+  "art_jp": "../../art/printed/G-FC03_013_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 60,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:31111#1",
+      "_note": "Super mod row G-FC03/013#1 (their card 31111), imported as is; remapped steps[1].conditions[0].filter = 907, steps[1].conditions[0].filter_value = 26, steps[2].conditions[0].filter = 907, steps[2].conditions[0].filter_value = 100",
+      "set": {
+        "steps[1].conditions[0].filter": 907,
+        "steps[1].conditions[0].filter_value": 26,
+        "steps[2].conditions[0].filter": 907,
+        "steps[2].conditions[0].filter_value": 100
+      },
+      "text": "{AUTO}{{VC}}:[{SB:1}] When this unit's attack hits a vanguard, you may pay the cost. If you do, choose one of your opponent's units, and retire all of your opponent's rear-guards in the same row as that unit.",
+      "text_jp": "{AUTO}【{VC}】：[{SB:1}]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、相手のユニットを１枚選び、そのユニットと同じ横列にいる相手のリアガードすべてを退却させる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Flame Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "gfc03_013",
+    "base_score": 203
+  }
+}

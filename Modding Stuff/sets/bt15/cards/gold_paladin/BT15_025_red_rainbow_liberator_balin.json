@@ -1,0 +1,62 @@
+{
+  "code": "BT15/025",
+  "id": 17625,
+  "base": "BT09/036",
+  "ability_table": "BT09",
+  "name": "Red Rainbow Liberator, Balin",
+  "name_jp": "赤虹の解放者 ベイリン",
+  "reading_jp": "赤虹の解放者 ベイリン",
+  "flavor": "Sir, please smile a little, nobody loves a sourpuss.",
+  "illustrator": "Morechand",
+  "art": "../../art/printed/BT15_025_en.png",
+  "art_jp": "../../art/printed/BT15_025_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT03/041#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]",
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]"
+      },
+      "set": {
+        "circle": 2,
+        "flags": 0,
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 263,
+        "steps[0].conditions[0].filter_value": 193,
+        "steps[0].effects[0].amount": 5000
+      },
+      "_note": "BT03/041#0 (event 64: your unit placed on RC) on RC with Blaster Blade Liberator (part 263), a Liberator vanguard, +5000 until end of turn",
+      "text": "{AUTO}{{RC}}:When your \"Blaster Blade Liberator\" is placed on {RC}, if you have a vanguard with \"Liberator\" in its card name, this unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：あなたの「ブラスター・ブレード・解放者」が{RC}に登場した時、あなたのカード名に「解放者」を含むヴァンガードがいるなら、そのターン中、このユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT15_025EN",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "code": "D-BT12/EX16",
+  "id": 18056,
+  "base": "D-BT12/069",
+  "name": "Night After School Festival, Nino Nakano",
+  "name_jp": "学園祭後夜 中野二乃",
+  "reading_jp": "ガクエンサイコウヤ ナカノニノ",
+  "flavor": "\"When the last festival comes to Nino\"",
+  "flavor_jp": "",
+  "illustrator": "©春場ねぎ・講談社／映画「五等分の花嫁」製作委員会",
+  "art": "art/DZ-BT02_EX16_en.png",
+  "art_jp": "art/D-BT12_EX16_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Dark States",
+    "grade": 1,
+    "power": 8000,
+    "shield": 5000,
+    "race": 82,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "persona": 0,
+    "attack": "HeartMeteorite"
+  },
+  "copies": 4,
+  "_collab": "quintuplets",
+  "_card_kind": "Normal Unit",
+  "_en_print": "DZ-BT02/EX16EN",
+  "abilities": [
+    {
+      "from": "DZ-BT01/094#0",
+      "entries": {
+        "steps[0].effects[0]": "D-SS03/003#0:steps[0].effects[1]"
+      },
+      "set": {
+        "kind": 2,
+        "circle_count": 0,
+        "circle": 0,
+        "circle2": 0,
+        "keyword": 0,
+        "flags": 0,
+        "steps": 1,
+        "triggers[0].event": 4,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter_value": 18080,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[0].join": 1,
+        "steps[0].conditions_count": 0,
+        "steps[0].costs_count": 0,
+        "steps[0].selects_count": 0,
+        "steps[0].effects_count": 1,
+        "steps[0].effects[0].target_filter_value": 18071
+      },
+      "_note": "Masergear Dragon D-SS03/003#0: event 4 + trigger filter 1 = the ridden unit is \"The Quintessential Quintuplets\" (D-PR/573, the exact name), you get the crest 18071 (target 0x280001, action 200)",
+      "text": "{AUTO}:When this unit is placed by riding from \"The Quintessential Quintuplets\", you get a \"The Quintuplets' Memories\" crest.",
+      "text_jp": "{AUTO}：このユニットが「五等分の花嫁」からライドして登場した時、あなたは「五等分の思い出」のクレストを得る。"
+    },
+    {
+      "from": "DZ-BT07/016#0",
+      "entries": {
+        "steps[0].conditions[0]": "D-BT08/073#0:steps[0].conditions[0]",
+        "steps[0].effects[0]": "D-BT08/044#1:steps[0].effects[0]"
+      },
+      "set": {
+        "kind": 1,
+        "circle_count": 1,
+        "circle": 3,
+        "circle2": 0,
+        "keyword": 0,
+        "flags": 0,
+        "steps": 1,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 7,
+        "steps[0].conditions[0].filter_value": 82,
+        "steps[0].conditions[0].count": 3,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps[0].costs_count": 0,
+        "steps[0].selects_count": 0,
+        "steps[0].effects_count": 1
+      },
+      "_note": "\"N or more <Quintuplet> with different card names in your memory\" = the game's kind 72 (different card names) on zone 0x490001 (order zone) + filter 7 = race 82; <Quintuplet> cards can only be in the order zone as memory",
+      "text": "{CONT}{{GC}}:If your memory has three or more <Quintuplet> with different card names, this unit gets {SHIELD}5000.",
+      "text_jp": "{CONT}【{GC}】：あなたの思い出に〈五つ子〉が３種類以上なら、このユニットの{SHIELD}5000。"
+    }
+  ],
+  "_status": "exact",
+  "_engine": "none (game values only)",
+  "_test": []
+}

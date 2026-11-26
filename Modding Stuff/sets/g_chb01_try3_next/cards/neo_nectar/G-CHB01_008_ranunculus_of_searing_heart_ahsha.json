@@ -1,0 +1,89 @@
+{
+  "code": "G-CHB01/008",
+  "id": 24108,
+  "base": "BT05/009",
+  "ability_table": "BT09",
+  "name": "Ranunculus of Searing Heart, Ahsha",
+  "name_jp": "胸焦がすラナンキュラス アーシャ",
+  "reading_jp": "胸焦がすラナンキュラス アーシャ",
+  "flavor": "",
+  "illustrator": "lack",
+  "art": "../../art/printed/G-CHB01_008_en.png",
+  "art_jp": "../../art/printed/G-CHB01_008_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 54,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14897#0",
+      "_note": "Super mod row G-CHB01/008#0 (their card 14897), imported as is; remapped triggers[0].event = 64, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 1, triggers[0].filter2 = 0, triggers[0].filter2_value = 0, triggers[0].filter_value = 24108, keyword = 16, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "triggers[0].event": 64,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[0].filter_value": 24108,
+        "keyword": 16,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "Bloom-{AUTO}{{VC}}{GB:2}:When your other unit with the same card name as this unit is placed on {RC}, {CC:1}/{SC:1}.",
+      "text_jp": "開花-{AUTO}【{VC}】{GB:2}：このユニットと同名の他のあなたのユニットが{RC}に登場した時、{CC:1}/{SC:1}。",
+      "_hand": true
+    },
+    {
+      "from": "super:14897#1",
+      "_note": "Super mod row G-CHB01/008#1 (their card 14897), imported as is",
+      "text": "{AUTO}{{VC}}:At the end of each turn, choose a card from your hand, and you may call it to {RC}.",
+      "text_jp": "{AUTO}【{VC}】：各ターンの終了時、あなたの手札から１枚選び、{RC}にコールしてよい。",
+      "_hand": true
+    },
+    {
+      "from": "super:14897#2",
+      "_note": "Super mod row G-CHB01/008#2 (their card 14897), imported as is",
+      "text": "{AUTO}{{VC}}:[{CB:1} & {SB:1}] When your G unit {i:30} during your turn, you may pay the cost. If you do, choose one of your rear-guards, search your deck for up to one card with the same card name as that unit, call it to {RC}, shuffle your deck, and the unit called with this effect gets \"Boost ({i:38})\" until end of turn.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}，{SB:1}]あなたのターン中、あなたのＧユニットが{i:30}した時、コストを払ってよい。払ったら、あなたのリアガードを１枚選び、山札からそのユニットと同名のカードを１枚まで探し、{RC}にコールし、山札をシャッフルし、そのターン中、この効果でコールされたユニットに『ブースト』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 52
+      },
+      "_close": "exact",
+      "_note": "Bloom marker row: keyword 52 (filter 8 = 52 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GCHB01_008EN",
+    "base_score": 203
+  }
+}

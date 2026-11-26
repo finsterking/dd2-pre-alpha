@@ -1,0 +1,192 @@
+{
+ "intro": [
+  "**Scope: only your own vintage decks in DD2** — the 34 vintage decks in your deck library (`Saved Games/VGDD2/DeckLibrary/library.bin`, read only, written 15:20 today). CPU recipes, deck lists and generated decks are left out (their results stay on disk).",
+  "",
+  "- **Fights:** each deck played 1000 checked fights against itself (a mirror), both sides by vgsim's greedy AI: **34,000 fights**. vgsim is our own Vanguard engine that runs the game's ability rows; it checks the game state after every move.",
+  "- **Cards reviewed:** every card of our mods in these decks (BT10-BT15, TD08-TD14, EB06-EB09). The author's sets (DZ-BT11, PR) are standard, so none are in your vintage decks. Retail cards in your decks were played but are not reviewed here.",
+  "- **Abilities the AI never used** were replayed in your decks with an AI that always uses them (50 fights each, the *eager* pass) and resolved once on a set-up board (the *forced* pass). Abilities that still never fired say why.",
+  "",
+  "Findings are sorted by where the fault lives: our card data, the author's data, rows copied from retail, and simulator gaps (listed separately: not card bugs). **(inferred)** = read from the rows and retail evidence, not seen in the game; check it in the game."
+ ],
+ "summary_notes": [
+  "In short: in 34,000 fights of your decks (engine 10.6.87, vintage_bt15 0.1.11) vgsim saw **no crash, no broken game state, no 1/Turn ability resolving twice and no Counter / Soul Blast paid beyond the printed cost**. Your known bugs: **Venus Luquier** now calls from the soul (fixed in 0.1.10 + 10.6.86); **Rubidium** still does nothing (its row is a placeholder, see the top table). **Omega Glendios's win** (10.6.87, action 561) works on a set-up board (test), but in your Glendios deck the opponent never had five locked cards at the start of your main phase: 629 checks, 0 wins; even with an AI that always uses Glendios's no-unlock ACT, 52 checks in 80 fights, 0 wins (five locked rear-guards is a full board). **Cold Death** (10.6.87, action 562) works on a set-up board (test: the opponent's top card goes face down onto the RC they pick, locked, with no placement events); it is not in your decks. **The Re-birth** now counts only your locked cards (0x10064). Grand Ezel Scissors still counts any player's (harmless in normal play).",
+  "",
+  "Why abilities did not fire (details per card in the per-set files): Break Ride (\"when X rides this unit\" at LB4) needs a re-ride with four damage, which these fights rarely had; Legion never happened because the greedy AI does not Legion (with an AI that does, the TD14 Legion ACTs worked); Aqua Force's \"Nth battle\" abilities need the vanguard to attack late, and the greedy AI attacks with the vanguard first (Tetra-drive #0 was cancelled 2815 of 2815 times for that reason, not a card bug). Each of those abilities resolved correctly on a set-up board.",
+  "",
+  "Other vintage findings from the earlier all-cards run (cards that are not in your decks: BT15/001 markup, EB08/027 text cost, BT12/062 duration) are kept in `card_bug_report_20261106/findings.json`.",
+  "",
+  "**Withdrawn: the 0x20093 item (Chatnoir BT13/020 #3, Tetra-drive BT13/008 #3) is a FALSE ALARM, not a card bug.** It was checked against VGDD2.exe: zone low 0x93 swaps the player and runs the same code as 0x2c, which looks the card up in the game's global battle list and never at the unit holding the ability. So 0x20093 = \"the opponent's vanguard is in the current battle\" = it is being attacked, exactly \"when your rear-guard attacks a vanguard\". Retail Psychic Grey BT08/050 agrees (it reads 0x10093 from the booster). vgsim's reading was wrong and is fixed (simulator gap 6); the Chatnoir and Tetra-drive decks were re-run on the fixed reading: 0 crashes. Chatnoir, Tetra-drive, Cobalt Wave BT13/018 and Dolgal BT14/056 are fine on this point.",
+  "",
+  "**Mirror audit** (`notes/vgsim_mirror_audit_20261106.md`): every code and field shape the vintage mod rows use, with where vgsim's meaning comes from. 65 codes are read from VGDD2.exe, 23 come from our engine hooks, **187 are still UNVERIFIED (from text / intent only) and are not proven in game**. No vintage row uses a code that no retail card uses, but **34 field combinations are mod-only** (the code is retail, this use of it is not: e.g. 0x77 with a grade, 0x20093, a REST cost on the vanguard) and **85 card specs are marked GUESS / APPROX**; both lists are in the audit and are not proven in game until checked against the exe. Checked against the exe this round: zone lows 0x77, 0x2c, 0x93, 0x65, 0x66, 4 and 0xB.",
+  "",
+  "vgsim reads the engine version from `mods/shared/native/dinput8_test.dll` (now 10.6.86, built 19:34) and applies our hooks only from the version that has them (0xFD needs 10.6.86). If the game runs an older engine than that file, tell me and I will pin it."
+ ],
+ "findings": [
+  {
+   "id": "alfred_lb5_any_call",
+   "cat": "ours",
+   "mod": "vintage_bt15",
+   "code": "BT15/003 + BT15/S03 (#0)",
+   "name": "Liberator, Monarch Sanctuary Alfred",
+   "nation": "United Sanctuary / Gold Paladin",
+   "decks": "BT15 Sanctuary Alfred (71)",
+   "deck_ids": [
+    "mine_71_BT15_Sanctuary_Alfred"
+   ],
+   "deck_cards": {
+    "mine_71_BT15_Sanctuary_Alfred": "BT15/003 Alfred (#0)"
+   },
+   "what": "FIXED in vintage_bt15 0.1.14 (2026-11-06). Was (reported by you in the game): the LB5 AUTO (+10000 / critical +1) also fired when you called Blaster Blade Liberator from your HAND, because the row triggered on event 64 (\"another of your units is placed on RC\", from anywhere). Now event 256 (\"your other unit is placed on RC from the deck\"), as retail D-BT12/082 and our BT12/052 / BT12/054; it shares event 64's trigger case, so the Blaster Blade Liberator name filter still works. A call from among the cards Alfred's own ACT looks at counts as from the deck (markers.c).",
+   "often": "every hand call of Blaster Blade Liberator with Alfred on VC at 5 damage (vgsim plays it exactly like the game, so the fights never looked wrong; the new shape check finds it)",
+   "printed_vs": "printed: when your Blaster Blade Liberator is placed on RC from your deck; row: from anywhere",
+   "row": "#0 event 64 -> 256, same trigger filter (name Blaster Blade Liberator); BT15/003 and BT15/S03",
+   "fix": "Done in 0.1.14. Check it once in the game: a hand call gives nothing, a call from the deck (his ACT) gives +10000 / +1.",
+   "evidence": "your report + screenshot (turn 13, VC 26000 / critical 2 after a hand call); vgsim test test_alfred_lb5_only_from_the_deck (hand call: critical 1; deck call: critical 2)",
+   "confidence": "confirmed",
+   "top": 1
+  },
+  {
+   "id": "dragonic_burnout_no_cost",
+   "cat": "ours",
+   "mod": "vintage_bt15",
+   "code": "BT15/014 + BT15/S10 (#0)",
+   "name": "Dragonic Burnout",
+   "nation": "Dragon Empire / Kagero",
+   "decks": "BT15 The Яe-birth (72)",
+   "deck_ids": [
+    "mine_72_BT15_The_e_birth"
+   ],
+   "deck_cards": {
+    "mine_72_BT15_The_e_birth": "BT15/014 Dragonic Burnout (#0)"
+   },
+   "what": "FIXED in vintage_bt15 0.1.13. Was: it put the Overlord on the bottom but never asked for the Soul Blast 1, so nothing was retired. Step 1 used condition 45, which in VGDD2.exe is \"this ability CALLED a card\" (result type 3 from FightActCall / CallGuardian), and Burnout never calls. Now: condition 28 = \"this ability put a card into the deck\" (result type 0x24 from FightActReturnDeck), as retail DZ-LBT01/023 #0. vgsim had read 45 too loosely (any chosen card), so the fights never showed it; vgsim now reads 45/33/28/134 exactly as the exe does.",
+   "often": "every resolution before 0.1.13",
+   "printed_vs": "printed: if you put a card on the bottom this way, [SB1] retire; was: never asked",
+   "row": "#0 step 1 condition 45 -> 28 (flags 0x10000)",
+   "fix": "Done. Check it once in the game.",
+   "evidence": "your report; vgsim test test_result_list_conditions_45_and_28 (Overlord to the bottom, SB1 paid, rear-guard retired)",
+   "confidence": "confirmed",
+   "top": 1
+  },
+  {
+   "id": "rubidium_redirect",
+   "cat": "ours",
+   "mod": "vintage_bt15",
+   "code": "BT15/032 (#0)",
+   "name": "Taboo Star-vader, Rubidium",
+   "nation": "Star Gate / Link Joker",
+   "decks": "BT15 Omega Glendios (73), with 4 Rubidium for the test",
+   "deck_ids": [
+    "mine_73_BT15_Omega_Glendios"
+   ],
+   "deck_cards": {
+    "mine_73_BT15_Omega_Glendios": "not in the deck: a copy with 4 Rubidium in place of 4 Ruin Magician was played"
+   },
+   "what": "FIXED in vintage_bt15 0.1.12 + engine 10.6.88 (action 563, redirect.c). Was: it never did anything (no real row). Now vgsim mirrors action 563: the defender's attacked record (its vanguard's) becomes the chosen Я rear-guard and the guardians already called guard that unit. In 200 fights of deck 73 with 4 Rubidium it redirected in the very first fight (3 times); the redirected attack then hit and retired the rear-guard instead of damaging the vanguard.",
+   "often": "fight 1 of the test: 3 redirects (turns 8 onward)",
+   "printed_vs": "printed: the attack moves to your Я rear-guard; now in vgsim: exactly that",
+   "row": "#0 event 6, cost retire this unit (0x210000, 7), condition VC = Omega Glendios, select 0x30001 part 273 (Я), action 563",
+   "fix": "Done. Check it once in the game with engine 10.6.88 installed.",
+   "evidence": "viewer rubidium_redirect_deck73.html (turn 8: Rubidium guards, Яeverse Cradle on FR is attacked instead and retired); vgsim test test_engine_10_6_88_rubidium_redirects_the_attack",
+   "confidence": "confirmed",
+   "top": 1
+  },
+  {
+   "id": "venus_luquier_fixed_calls",
+   "cat": "ours",
+   "mod": "vintage_bt15",
+   "code": "BT15/007 (#0)",
+   "name": "Silver Thorn Dragon Empress, Venus Luquier",
+   "nation": "Dark Zone / Pale Moon",
+   "decks": "BT15 Venus Luquier (75)",
+   "deck_ids": [
+    "mine_75_BT15_Venus_Luquier"
+   ],
+   "deck_cards": {
+    "mine_75_BT15_Venus_Luquier": "BT15/007 Venus Luquier (#0)"
+   },
+   "what": "FIXED in vintage_bt15 0.1.10 + engine 10.6.86. Was: the LB4 ACT Soul-Charged 2 but never let you call from the soul, because the row used zone 0x80077 (the game's 0x77 takes its limit from the last card returned to hand, never from the select's grade 6). Now: zone 0x800FD (our 10.6.86 hook: total grade <= the select's grade).",
+   "often": "before: 69 of 69 activations called nothing. Now, in your deck with an AI that always uses it: 75 of 75 activations called Pale Moon units from the soul, grade sums 0-6 (never above 6)",
+   "printed_vs": "printed: Soul-Charge 2, call up to five Pale Moon with total grade 6 or less from the soul; now in vgsim: exactly that",
+   "row": "#0 step 1 select: was 0x80077 + place 4, now 0x800FD grade 6 compare 2 number 0x50022 place 0 (BT15/007 and S07)",
+   "fix": "Done. Check it once in the game with engine 10.6.86 installed.",
+   "evidence": "your deck, an AI that always uses the ACT (viewer: turn 11, it calls from the soul)",
+   "confidence": "confirmed",
+   "top": 1
+  },
+  {
+   "id": "grand_ezel_unlocks_opponent",
+   "cat": "ours",
+   "mod": "vintage_bt14",
+   "code": "BT14/003 (#0)",
+   "name": "Salvation Lion, Grand Ezel Scissors",
+   "nation": "United Sanctuary / Gold Paladin",
+   "decks": "Grand Ezel Scissors (58)",
+   "deck_ids": [
+    "mine_58_Grand_Ezel_Scissors"
+   ],
+   "deck_cards": {
+    "mine_58_Grand_Ezel_Scissors": "BT14/003 Grand Ezel Scissors (#0)"
+   },
+   "what": "\"Unlock all of **your** locked cards\" selects all of zone 0x10066, which in the game is ANY player's locked cards (exe 0x1400b7d71 sets both players; retail D-SS04/017 prints \"any player's\"), so it would also unlock the opponent's locked cards. In normal play the opponent has no locked cards during your turn unless you locked them, which Gold Paladin does not, so this did not show in your fights.",
+   "often": "never visible in your deck's fights (70 activations, the opponent never had a locked card then)",
+   "printed_vs": "printed: your locked cards; row: any player's locked cards",
+   "row": "#0 step 0 select zone 0x10066 (all), action 247 unlock",
+   "fix": "Low priority. A 'your locked cards' selector does not exist in the retail codes vgsim knows; leave it, or limit it with an engine hook if it ever matters.",
+   "evidence": "VGDD2.exe zone low case + retail rows (not seen in a fight)",
+   "confidence": "confirmed",
+   "top": 2
+  }
+ ],
+ "gaps": [
+  "Eleven simulator fixes found by this hunt were fixed before the final numbers (none of them was a card bug; each has a test):",
+  "",
+  "1. \"When this unit boosts a unit named X / a <<clan>> with LB4\": vgsim tested the booster instead of the boosted unit, so all 47 such abilities (retail Wingal too) never fired.",
+  "2. Name parts on mod cards: vgsim compared the English name part (\"BattleSister\") with the English name. The game's loader uses its own English needle for mod cards (\"Battle Sister\"); vgsim now does the same.",
+  "3. Rest costs with a zone (\"choose one of your rear-guards and {REST} it\", Cruel Dragon's \"{REST} your vanguard\") rested the card itself.",
+  "4. The bind action only bound cards from the top of the deck; \"bind all of your opponent's rear-guards\" (Kabukicongo) bound nothing.",
+  "5. Abilities given \"until end of that battle\" were never taken back (Immortal, Asura Kaiser stood its vanguard after every later battle).",
+  "6. Zone lows 0x2c / 0x93 were read relative to the ability's holder (\"this unit's battle opponent\"). VGDD2.exe reads them from the global battle list: 0x2c = your unit in the current battle, 0x93 = the opponent's unit in the current battle (the exe swaps the player, then runs 0x2c's code), the zone high gives the circle; 0x20093 = the opponent's vanguard is being attacked. Retail Psychic Grey BT08/050 reads it from the booster. Fixed (test: Psychic Grey + Cobalt Wave). This also withdrew the 0x20093 finding: Chatnoir, Tetra-drive, Cobalt Wave and Dolgal are fine on this point.",
+  "7. ACTs from the soul and the order zone were never offered (Dimension Creeper, TD12 Daimariner / Daibattles / Daibrave, and 20 retail cards).",
+  "8. Zone low 0x77 used the select's grade as a fixed limit (from the card text). The exe never reads that field: the limit is the grade of the last card returned to hand this turn (history kind 0x11), none = nothing can be chosen. This hid the Venus Luquier bug. Fixed, with a test (Venus Luquier calls nothing; Alden D-BT13/011 calls off the card it returned).",
+  "9. Zone low 0x66 was read as \"your locked cards\"; the exe reads any player's. Fixed, with a test.",
+  "10. Zone low 0xFD (ours, engine 10.6.86, dzbt11_e5.c): fixed X = the select's grade, each card grade <= X, total <= X, X <= 0 = nothing; vgsim applies it only when the installed engine (mods/shared/native/dinput8_test.dll) is 10.6.86 or newer.",
+  "11. Dragonic Nouvelle Vague (EB09/001, S01) #1 is a placeholder row, but our hook eb09.c (engine 10.6.64+, keyed on the card id) nullifies the other player's trigger effects during the Nouvelle Vague player's turn. vgsim did not apply it; now it does (test).",
+  "12. Engine 10.6.87: action 561 (winaction.c, the effect's player wins), action 562 (facedown.c, the target's next RC placement this turn fires no placement events), zone low 0x64 (your locked cards, exe 0x1400b7d49). Also action 174 (remember cards, 64 retail rows) + zone high 0x3F (the remembered cards), the opponent's deck top (0x19000E) and a call onto the card owner's RC chosen by the opponent (chooser 1), which vgsim did not have. Test: Glendios wins, Cold Death puts a locked card face down without events."
+ ],
+ "method": [
+  "- Tools (all in `Modding Stuff/tools/vgsim`): `python -E -X utf8 -m vgsim hunt --mine -n 1000 -j 15` (reads the deck library read only, plays each vintage deck; results in `runs/hunt_mine/`), the eager pass (`runs/eager_mine.json`), `vgsim force` (`runs/force.json`), `vgsim bugreport --mine` (this file).",
+  "- Deck ids are `mine_<library id>_<name>`; the first vanguard is taken out of the 50 as in a vintage recipe.",
+  "- vgsim reads the same ability rows the game reads, but it is not the game: where the two could differ, the finding says (inferred)."
+ ],
+ "withdrawn": [
+  {
+   "id": "zone_20093_vc_holders",
+   "cat": "withdrawn",
+   "mod": "vintage_bt13",
+   "code": "BT13/020 (#3), BT13/008 (#3)",
+   "name": "Honorary Professor, Chatnoir; Blue Wave Dragon, Tetra-drive Dragon",
+   "nation": "Zoo / Great Nature; Magallanica / Aqua Force",
+   "decks": "Chatnoir Break Ride (45); Tetra-drive (DE) (53), Tetra-drive (SG) (54)",
+   "deck_ids": [
+    "mine_45_Chatnoir_Break_Ride",
+    "mine_53_Tetra_drive_DE",
+    "mine_54_Tetra_drive_SG"
+   ],
+   "what": "The AUTO these cards give their vanguard (\"when your <<clan>> rear-guard attacks a vanguard\") is built as event 176 (your rear-guard attacks) + a condition on zone 0x20093. No retail row uses 0x20093; retail uses low 0x93 only as \"this unit's battle opponent\" (0x10093). The vanguard holding the AUTO is not in that battle, so it has no battle opponent and the condition can never hold: Chatnoir's Break Ride bonus and Tetra-drive's 4th-battle bonus do nothing.",
+   "often": "In your decks the AUTO was never given in the fights (Chatnoir's Break Ride needs LB4 and a Great Nature re-ride; Tetra-drive's needs its vanguard to attack second). On a set-up board it triggers on every Great Nature rear-guard attack and is always cancelled. In the earlier all-cards run, Cobalt Wave Dragon (same construction, not in your decks) was cancelled 967 of 967 times.",
+   "printed_vs": "Chatnoir: the given \"{AUTO}{{VC}}:When your <<Great Nature>> rear-guard attacks a vanguard, ...\" never does anything. Tetra-drive: the 4th-battle effect it schedules never happens.",
+   "row": "BT13/020 #3 and BT13/008 #3 (hidden rows given by #0): event 176 + condition zone 0x20093 (kind 5)",
+   "fix": "Use the retail event for \"your rear-guard attacks a vanguard\": 248 (as D-BT12/013's given ability) with the clan filter on the trigger, and drop the 0x20093 condition. Same fix for Cobalt Wave BT13/018 #0 and Dolgal BT14/056 #0 (not in your decks).",
+   "evidence": "set-up board in vgsim (viewer: the given AUTO triggers on the rear-guard's attack and does nothing) + retail rows; how the game reads 0x20093 is not proven",
+   "confidence": "inferred",
+   "top": 1,
+   "deck_cards": {
+    "mine_45_Chatnoir_Break_Ride": "BT13/020 Chatnoir (#3)",
+    "mine_53_Tetra_drive_DE": "BT13/008 Tetra-drive (#3)",
+    "mine_54_Tetra_drive_SG": "BT13/008 Tetra-drive (#3)"
+   },
+   "note": "false alarm, checked against VGDD2.exe"
+  }
+ ]
+}

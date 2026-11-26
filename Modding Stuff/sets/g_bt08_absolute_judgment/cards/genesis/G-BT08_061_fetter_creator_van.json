@@ -1,0 +1,81 @@
+{
+  "code": "G-BT08/061",
+  "id": 22731,
+  "base": "BT09/038",
+  "ability_table": "BT09",
+  "name": "Fetter Creator, Van",
+  "name_jp": "戒めの作り手 ヴァン",
+  "reading_jp": "戒めの作り手 ヴァン",
+  "flavor": "",
+  "illustrator": "まろ",
+  "art": "../../art/printed/G-BT08_061_en.png",
+  "art_jp": "../../art/printed/G-BT08_061_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 52,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14513#0",
+      "_note": "Super mod row G-BT08/061#0 (their card 14513), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:14513#1",
+      "set": {
+        "triggers[0].event": 961,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "_note": "Super row 14513#1 on test event 961 (this unit RESTs while an ability of its owner resolves; gfix-engine 07:12, not 346 which also fires on its attack): one of your units +2000 EOT",
+      "_close": "exact (test engine event 961; shortcut: a REST paid as a cost of your ability may count)",
+      "text": "{AUTO}{{RC}}:When this unit {REST} due to the effect of your card, choose one of your units and it gets {POWER}2000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：あなたのカードの効果で、このユニットが{REST}された時、あなたのユニットを１枚選び、そのターン中、{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:14513#2",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "triggers[0].event": 303,
+        "steps[0].conditions_count": 0
+      },
+      "_note": "Super row 14513#2 on event 303 (your vanguard's drive check reveals) + filter 4 normal unit, GB1, this unit to soul -> draw",
+      "_close": "exact",
+      "text": "{AUTO}{{RC}}{GB:1}:[Put this unit into your soul] When your drive check reveals a normal unit, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[このユニットをソウルに置く]あなたのドライブチェックでノーマルユニットがでた時、コストを払ってよい。払ったら、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT08_061EN",
+    "base_score": 139
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "code": "EB10/024B",
+  "id": 16824,
+  "base": "EB02/004",
+  "ability_table": "BT09",
+  "name": "Duo Beast Ear, Lu Lu",
+  "name_jp": "Duo 獣耳同盟 ルールー",
+  "reading_jp": "Duo 獣耳同盟 ルールー",
+  "flavor": "",
+  "illustrator": "木村樹祟",
+  "art": "../../art/printed/EB10_024B_en.png",
+  "art_jp": "../../art/printed/EB10_024B_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "steps[0].conditions[0].filter_value": 407,
+        "steps[0].selects[0].zone": "0x10001",
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 1,
+        "steps[0].selects[0].filter_value": 16824,
+        "steps[0].selects[0].number": "0x40001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].amount": 2000
+      },
+      "_note": "BT04/013#0 (placed on RC, a chosen unit +N EOT) with no cost, vanguard with Duo (part 407): up to four of your units named Duo Beast Ear, Lu Lu (zone 0x10001 filter 1, this unit included) +2000 EOT",
+      "text": "{AUTO}:When this unit is placed on {RC}, if you have a vanguard with \"Duo\" in its card name, choose up to four of your \"Duo Beast Ear, Lu Lu\", and those units get {POWER}2000 until end of turn.",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時、あなたのカード名に「Duo」を含むヴァンガードがいるなら、あなたの「Duo 獣耳同盟 ルールー」を４枚まで選び、そのターン中、{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "EB10_024EN-B",
+    "base_score": 203
+  }
+}

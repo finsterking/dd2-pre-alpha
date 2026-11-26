@@ -1,0 +1,92 @@
+{
+  "code": "BT14/008",
+  "id": 17308,
+  "base": "BT09/008",
+  "ability_table": "BT09",
+  "name": "Eradicator, Tempest Bolt Dragon",
+  "name_jp": "抹消者 テンペストボルト・ドラゴン",
+  "reading_jp": "抹消者 テンペストボルト・ドラゴン",
+  "flavor": "",
+  "illustrator": "結城遼也",
+  "art": "../../art/printed/BT14_008_en.png",
+  "art_jp": "../../art/printed/BT14_008_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 31,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/007#0",
+      "entries": {
+        "steps[0].effects[0]": "BT01/009#1:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT01/009#1:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 194,
+        "steps[0].costs[0].cost": "0x30001",
+        "steps[0].effects[1].target": "0xe0001"
+      },
+      "_note": "BT09/007#0 (ACT VC LB4) with [CB3-Eradicator]: retire the opponent's rear-guards (BT01/009#1, 0xe000e) and yours (0xe0001)",
+      "_close": "exe-checked 2026-11-07 (notes/vgsim_exe_verify_20261107.md): zone high 0xe resolves like 3 (rear-guards) in zone_high_resolve 0x1400b8980",
+      "text": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:3}-card with \"Eradicator\" in its card name] Retire all rear-guards of all fighters.",
+      "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:3}-カード名に「抹消者」を含むカード]すべてのファイターのリアガードをすべて退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "PR/0067#1",
+      "entries": {
+        "steps[0].effects[0]": "DZ-LBT01/097#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "DZ-BT04/067#1:steps[0].effects[0]"
+      },
+      "set": {
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].amount2": 2000,
+        "steps[0].effects[0].duration": "0x80000",
+        "steps[0].effects[1].amount2": 2000,
+        "steps[0].effects[1].duration": "0x80000"
+      },
+      "_note": "PR/0067#1 (CONT VC during your turn) with +2000 per your open RC (action 334, DZ-LBT01/097#0) and per your opponent's open RC (action 80, DZ-BT04/067#1)",
+      "_close": "exe-checked 2026-11-07 (notes/vgsim_exe_verify_20261107.md): actions 334 / 80 are status 1 Power with a per-x amount (action -> status table), which a CONT applies like any status",
+      "text": "{CONT}{{VC}}:During your turn, this unit gets {POWER}2000 for each of all fighter's open {RC}.",
+      "text_jp": "{CONT}【{VC}】：あなたのターン中、すべてのファイターのカードのない{RC}１つにつき、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Thunder Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "BT14_008EN",
+    "base_score": 209
+  }
+}

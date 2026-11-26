@@ -1,0 +1,56 @@
+{
+  "code": "D-BT11/EX05",
+  "id": 18005,
+  "base": "D-BT11/093",
+  "name": "Parry Stag-beetle",
+  "name_jp": "セアカフタマタクワガタ",
+  "reading_jp": "セアカフタマタクワガタ",
+  "flavor": "A stag-beetle with unique split jaws. It is very fierce and loves to fight. Its tactic is to grip the opponent and pick it up with its jaws.",
+  "flavor_jp": "",
+  "illustrator": "©SEGA",
+  "art": "art/D-BT13_EX05_en.png",
+  "art_jp": "art/D-BT11_EX05_jp.png",
+  "illust_art": "art/D-BT13_EX05_en.png",
+  "illust_crop": "84,125,266,330",
+  "stats": {
+    "nation": "Stoicheia",
+    "grade": 2,
+    "power": 10000,
+    "shield": 5000,
+    "race": 78,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "persona": 0,
+    "attack": "CrossClaw"
+  },
+  "copies": 4,
+  "_collab": "mushiking",
+  "_card_kind": "Normal Unit",
+  "_en_print": "D-BT13/EX05EN",
+  "_mushi": {
+    "skill": 60,
+    "finishing": "Pinching",
+    "finishing_race": 80,
+    "super_finishing": "Rolling Clutch Hold",
+    "super_finishing_jp": "ローリングクラッチホールド",
+    "power": 160,
+    "stamina": 140,
+    "hitting": 45,
+    "pinching": 90,
+    "throwing": 45,
+    "_about": "printed Mushi stats read by the Attack set orders (EX11-EX19) through the crest EX20; the full table is registry.json \"mushi_stats\""
+  },
+  "abilities": [
+    {
+      "from": "DZ-BT07/081#1",
+      "_note": "text-only row (kind 1, no steps; Moon Gate DZ-BT07/081#1): the printed stat block as one text paragraph. EN = the official EN list text (4 lines), JP = the official JP text (12 lines).",
+      "text": "Power160\nSkill60\nFinishing Attack:Pinching\nSuper Finishing Attack:\"Rolling Clutch Hold\"",
+      "text_jp": "必殺わざ：ハサミ\n超必殺わざ：ローリングクラッチホールド\n【体長】９２ミリメートル\n【生まれたところ】タイ・マレー半島\n【せいかく】アタックタイプ\n【学名】Hexarthrius Parryi\nたいりょく：140\nダゲキわざ：45\nハサミわざ：90\nナゲわざ：45\nテクニック：60\nつよさ：160"
+    }
+  ],
+  "_status": "exact",
+  "_note": "<Mushi> unit: no ability; the printed stats (text-only row) are read by the Attack set orders EX11-EX19 through the engine table of collab_mk.c (conditions 1210-1212 on the attacking unit, by card id, else card name)",
+  "_engine": "none on this card (its stats are a row of the table in engine/collab_mk.c, DLL v10.6.96 (collab_mk.c))",
+  "_test": "see the Attack cards EX11-EX19 and the crest EX20"
+}

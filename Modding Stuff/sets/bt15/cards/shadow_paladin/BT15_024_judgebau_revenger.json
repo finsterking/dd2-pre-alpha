@@ -1,0 +1,72 @@
+{
+  "code": "BT15/024",
+  "id": 17624,
+  "base": "BT04/025",
+  "ability_table": "BT09",
+  "name": "Judgebau Revenger",
+  "name_jp": "ジャッジバウ・撃退者",
+  "reading_jp": "ジャッジバウ・撃退者",
+  "flavor": "Only those who dare to pursue two dreams, have the right to obtain both of them.",
+  "illustrator": "かわすみ",
+  "art": "../../art/printed/BT15_024_en.png",
+  "art_jp": "../../art/printed/BT15_024_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "EB03/026#1",
+      "entries": {
+        "steps[0].selects[0]": "BT04/002#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/037#0:steps[2].effects[0]",
+        "steps[0].effects[1]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "set": {
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 403,
+        "steps[0].selects[0].filter_value": 5,
+        "steps[0].selects[0].grade": 1,
+        "steps[0].selects[0].grade_compare": 2,
+        "steps[0].selects[0].place": 0,
+        "steps[0].selects[0].number": "0x20002",
+        "triggers[0].event": 28
+      },
+      "_note": "EB03/026#1 frame (RC [CB1 & put this unit into soul], may pay) on event 28 = 'when an attack hits during the battle that this unit boosted' (any unit hit; real BT05/016#1 with a name-part trigger filter on the boosted unit), boosting a unit with Phantom (part 403): up to two grade 1 or less Shadow Paladins from the deck called at REST (action 29) to separate RCs (number 0x20002, no place, as real BT05/022#0), shuffle",
+      "text": "{AUTO}{{RC}}:[{CB:1} & Put this unit into your soul] When an attack hits during the battle this unit boosted ({i:38}) a unit with \"Phantom\" in its card name, you may pay the cost. If you do, search your deck for up to two grade 1 or less <<Shadow Paladin>>, call them to separate {RC} as {REST}, and shuffle your deck.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}，このユニットをソウルに置く]このユニットがあなたのカード名に「ファントム」を含むユニットを{i:38}（ブースト）したバトル中、アタックがヒットした時、コストを払ってよい。払ったら、あなたの山札からグレード１以下の《シャドウパラディン》を２枚まで探し、別々の{RC}に{REST}でコールし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT15_024EN",
+    "base_score": 203
+  }
+}

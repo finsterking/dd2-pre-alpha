@@ -1,0 +1,68 @@
+{
+  "code": "G-BT06/047",
+  "id": 22367,
+  "base": "BT01/043",
+  "ability_table": "BT09",
+  "name": "Scouting Owl",
+  "name_jp": "スカウティング・オウル",
+  "reading_jp": "スカウティング・オウル",
+  "flavor": "",
+  "illustrator": "瞑丸イヌチヨ",
+  "art": "../../art/printed/G-BT06_047_en.png",
+  "art_jp": "../../art/printed/G-BT06_047_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26345#0",
+      "_note": "Super mod row G-BT06/047#0 (their card 26345), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{{RC}}{GB:1} Brave (This ability is active when you have three or less cards in your hand):[{SB:1}] At the beginning of the guard step of the battle that your vanguard was attacked, you may pay the cost. If you do, move this unit to your {GC} as {REST}, and this unit gets {SHIELD}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}勇敢（手札が３枚以下で有効）：[{SB:1}]あなたのヴァンガードがアタックされたバトルのガードステップ開始時、コストを払ってよい。払ったら、このユニットを{GC}に{REST}で移動し、そのバトル中、このユニットの{SHIELD}5000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 57
+      },
+      "_close": "exact",
+      "_note": "Brave marker row: keyword 57 (filter 8 = 57 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT06_047EN",
+    "base_score": 203
+  }
+}

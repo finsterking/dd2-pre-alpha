@@ -1,0 +1,80 @@
+{
+  "code": "G-TD03/019",
+  "id": 31059,
+  "base": "BT05/053",
+  "ability_table": "BT09",
+  "name": "Maiden of Daybreak",
+  "name_jp": "メイデン・オブ・デイブレイク",
+  "reading_jp": "メイデン・オブ・デイブレイク",
+  "flavor": "",
+  "illustrator": "ともひと",
+  "art": "../../art/printed/G-TD03_019_en.png",
+  "art_jp": "../../art/printed/G-TD03_019_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT08/028#1",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "entries": {
+        "steps[0].costs[0]": "BT05/022#0:steps[0].costs[0]",
+        "steps[1].selects[0]": "BT09/092#0:steps[0].selects[0]",
+        "steps[1].effects[0]": "BT09/092#0:steps[0].effects[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "triggers[0].join": 1,
+        "triggers[0].event": 2,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].selects[0].zone": "0x10001",
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[1].selects[0].zone": "0x1001f",
+        "steps[1].selects[0].filters": 0,
+        "steps[1].selects[0].filter": 0,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[1].selects[0].number": "0x20001",
+        "steps[1].selects[0].chooser": 256,
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].amount": 5000,
+        "steps[1].effects[0].duration": 1,
+        "keyword": 15
+      },
+      "_note": "BT08/028#1's two steps on event 2 (placed on RC), [put this unit on top of your deck] (BT05/022#0's cost), may pay: choose one of your units; up to two of your units with the same name as it (0x1001f) +5000 EOT; shuffle; Generation Break 1 = keyword 15",
+      "text": "{AUTO}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):[Put this unit on the top of your deck] When this unit is placed on {RC}, you may pay the cost. If you do, choose one of your units. Choose up to two of your units with the same card name as that unit, and those units get {POWER}5000 until end of turn. Shuffle your deck.",
+      "text_jp": "{AUTO}{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）：[このユニットを山札の上に置く]このユニットが{RC}に登場した時、コストを払ってよい。払ったら、あなたのユニットを１枚選ぶ。選んだら、そのユニットと同名のあなたのユニットを２枚まで選び、そのターン中、{POWER}5000。あなたの山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "TD",
+    "img": "GTD03_019EN",
+    "base_score": 243
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "code": "G-BT07/038",
+  "id": 23038,
+  "base": "BT07/005",
+  "ability_table": "BT09",
+  "name": "Mask of Demonic Frenzy, Ericrius",
+  "name_jp": "魔狂の仮面 エリクリエス",
+  "reading_jp": "魔狂の仮面 エリクリエス",
+  "flavor": "",
+  "illustrator": "田島幸枝",
+  "art": "../../art/printed/G-BT07_038_en.png",
+  "art_jp": "../../art/printed/G-BT07_038_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 42,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:12808#1",
+      "_note": "Super mod row G-BT07/038#1 (their card 12808), imported as is; remapped steps[0].conditions[0].kind = 1000, steps[0].conditions[0].zone = 0, steps[0].conditions[0].subject = 70, steps[2].effects[0].action = 918, steps[2].effects[0].cond_kind = 0",
+      "set": {
+        "steps[0].conditions[0].kind": 1000,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].subject": 70,
+        "steps[2].effects[0].action": 918,
+        "steps[2].effects[0].cond_kind": 0
+      },
+      "text": "{AUTO}{{VC}}Darkness (This ability is active if cards have been put into your soul during this turn):When this unit attacks a vanguard, you may {SC:2}. If the number of cards in your soul is six or more, until end of that battle, this unit gets \"{AUTO}{{VC}}:When this unit's attack hits, your opponent chooses one of his or her rear-guards, and retires it.\", and if the number of cards in your soul is fifteen or more, this unit gets {POWER}1000 for each card in your soul until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】深闇（このターン中、あなたのソウルにカードが置かれているなら有効）：このユニットがヴァンガードにアタックした時、{SC:2}してよい。あなたのソウルが６枚以上なら、そのバトル中、このユニットは『{AUTO}【{VC}】：このユニットのアタックがヒットした時、相手は自分のリアガードを１枚選び、退却させる。』を得て、あなたのソウルが15枚以上なら、そのバトル中、ソウル１枚につき、このユニットの{POWER}1000。",
+      "_hand": true
+    },
+    {
+      "from": "super:12808#2",
+      "_note": "Super mod hidden row G-BT07/038#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT07_038EN",
+    "base_score": 207
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "code": "G-TCB02/022",
+  "id": 23322,
+  "base": "BT09/009",
+  "ability_table": "BT09",
+  "name": "Ambush Demon Stealth Rogue, Kiyohime",
+  "name_jp": "伏魔忍鬼 キヨヒメ",
+  "reading_jp": "伏魔忍鬼 キヨヒメ",
+  "flavor": "",
+  "illustrator": "田島 幸枝",
+  "art": "../../art/printed/G-TCB02_022_en.png",
+  "art_jp": "../../art/printed/G-TCB02_022_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 42,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:31399#1",
+      "_note": "Super mod row G-TCB02/022#1 (their card 31399), imported as is; delayed row held by this card (65 on 0x210000, retail shape)",
+      "set": {
+        "steps[1].effects[2].target": "0x210000"
+      },
+      "text": "{AUTO}{{VC}}:[{SB:1}] When this unit's attack hits a vanguard, you may pay the cost. If you do, choose one of your rear-guards, search your deck for up to one card with the same card name as that unit, call it to {RC}, shuffle your deck, and at the end of that turn, return the unit called with this effect to your hand.",
+      "text_jp": "{AUTO}【{VC}】：[{SB:1}]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、あなたのリアガードを１枚選び、山札からそのユニットと同名のカードを１枚まで探し、{RC}にコールし、山札をシャッフルし、そのターンの終了時、この効果でコールされたユニットを手札に戻す。",
+      "_hand": true
+    },
+    {
+      "from": "super:31399#2",
+      "_note": "Super mod hidden row G-TCB02/022#2 (granted); acts on 0x6b0000 (retail BT02/039 / BT05/012 shape)",
+      "set": {
+        "steps[0].effects[0].target": "0x6b0000"
+      },
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "gtcb02_022",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "code": "D-PR/1443",
+  "id": 13698,
+  "base": "DZ-BT08/062",
+  "name": "Dancing Night Rose of the Nether Hour",
+  "name_jp": "冥刻に舞う夜薔薇",
+  "reading_jp": "メイコクニマウヨバラ",
+  "flavor": "",
+  "flavor_jp": "霧に煙る夜の海。其処は吸血姫たちの独壇場。",
+  "illustrator": "touge369",
+  "art": "art/D-PR_1021EN.png",
+  "art_jp": "art/D-PR_1443_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Stoicheia",
+    "grade": 3,
+    "power": 0,
+    "shield": 0,
+    "rarity": 17,
+    "race": 0,
+    "race2": 0,
+    "skill": 0,
+    "persona": 0
+  },
+  "copies": 4,
+  "_worker": "D_ks_st_lm",
+  "_printings": [
+    "D-PR/1444"
+  ],
+  "abilities": [
+    {
+      "from": "D-PR/9003#0",
+      "text": "This card can be played from drop, and play this if you have a \"Vampire Princess of Night Fog, Nightrose\" crest!\nBind this card, and perform one of the following.\n･Look at the top seven cards of your deck, choose up to one card from among them, discard it, shuffle the deck, and your vanguard gets {POWER}5000 until end of turn.\n･Choose a card from your drop, call it to {RC}, and it gets {POWER}5000 until end of turn.",
+      "text_jp": "このカードはドロップからでもプレイでき、あなたが「夜霧の吸血姫 ナイトローゼ」のクレストを持つならプレイできる！\nこのカードをバインドし、以下を１つ行う。\n・あなたの山札を上から７枚見て、１枚まで選び、捨て、山札をシャッフルし、そのターン中、あなたのヴァンガードの{POWER}5000。\n・あなたのドロップから１枚選び、{RC}にコールし、そのターン中、{POWER}5000。",
+      "steps": {
+        "1": "DZ-SS03/008#1:1",
+        "2": "DZ-SS03/008#1:0",
+        "3": "DZ-SS03/006#1:0"
+      },
+      "entries": {
+        "steps[0].conditions[0]": "DZ-SS03/008#1:steps[0].conditions[0]",
+        "steps[0].effects[2]": "D-PR/9003#0:steps[1].effects[1]",
+        "steps[1].conditions[0]": "D-PR/9003#0:steps[1].conditions[0]",
+        "steps[2].effects[0]": "BT03/078#0:steps[0].effects[0]",
+        "steps[3].effects[1]": "D-PR/765#1:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[4]",
+        "steps[3].costs[0]"
+      ],
+      "set": {
+        "steps[0].effects[2].action": 502,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].filters": 0,
+        "steps[2].conditions[0].filter": 0,
+        "steps[2].conditions[0].filter_value": 0,
+        "steps[2].conditions[0].kind": 1124,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].effects[0].amount": 5000,
+        "steps[3].conditions[0].zone": 0,
+        "steps[3].conditions[0].filters": 0,
+        "steps[3].conditions[0].filter": 0,
+        "steps[3].conditions[0].filter_value": 0,
+        "steps[3].conditions[0].grade": 0,
+        "steps[3].conditions[0].grade_compare": 0,
+        "steps[3].conditions[0].kind": 1124,
+        "steps[3].conditions[0].count": 1,
+        "steps[3].effects[1].amount": 5000
+      },
+      "_note": "Normal order on the frame of our proven modal from-drop order D-PR/9003#0: step 0 = \"if you have a Nightrose crest\" (Cam the Ghostie DZ-SS03/008: zone 0x480001 kind 5 filter 1 = crest DZ-SS03/T01 id 733; false = cannot play), choice (0x10004, labels 1560/1561), option 0 look at the top seven (cond 18), bind this card (0x230000 action 49), engine action 502 (remember the pick; target 1 = you, so it always has a target for an order); step 1 (looked cards exist) = DZ-SS03/008#1:1 choose up to one, discard, shuffle; step 2 (engine 1124 option 0) your vanguard (0x20001) +5000 until end of turn; step 3 (1124 option 1) = Negrolazy DZ-SS03/006#1:0 without its cost/condition: choose a card from your drop (0x60000), call it, +5000 until end of turn to the called unit (0x1f0000, D-PR/765). Text fixes: EN lacked the quotes and the word \"crest\" (the game's D-PR/1034 wording), stray \"----\" separator removed, bullets U+FF65."
+    },
+    {
+      "from": "D-PR/1034#1",
+      "text": "{AUTO}:When this card is discarded from hand while paying the cost for {i:30}, choose one of your vanguards or hearts, and until end of turn, reduce the next {i:8} cost you pay for that card's abilities by \u0001.",
+      "text_jp": "{AUTO}：このカードが{i:30}のコストを払う際に手札から捨てられた時、あなたの、ヴァンガードかハーツを１枚選び、そのターン中、次にそのカードの能力のコストで払う{i:8}は\u0001減る。",
+      "_note": "D-PR/1034#1 unchanged (the identical Stride-format bonus: event 187, select vanguard or heart zone 0x760001, action 157 next CB cost -1). Text = the game's own D-PR/1034 / D-PR/1038 (icons {i:30} Stride, {i:8} Counter Blast, count glyph)."
+    },
+    {
+      "from": "D-PR/9003#1",
+      "_note": "text-less CONT (D-PR/9003#1 = D-PR/1128#1: this card 0x230000 action 178) = \"This card can be played from drop\"."
+    }
+  ],
+  "choices": [
+    {
+      "ability": 0,
+      "step": 0,
+      "label_ids": [
+        1560,
+        1561
+      ],
+      "options": [
+        {
+          "en": "Look at the top seven cards, discard up to one,\nand your vanguard gets {POWER}5000.",
+          "jp": "山札の上から７枚見て、１枚まで捨て、\nヴァンガードの{POWER}5000。"
+        },
+        {
+          "en": "Call a card from your drop to {RC},\nand it gets {POWER}5000.",
+          "jp": "ドロップから１枚選び、{RC}にコールし、\n{POWER}5000。"
+        }
+      ]
+    }
+  ],
+  "_status": "exact",
+  "_test": "With the Nightrose crest only; from hand and from drop; option 0 vanguard +5000 even when no card is discarded; option 1 calls from drop."
+}

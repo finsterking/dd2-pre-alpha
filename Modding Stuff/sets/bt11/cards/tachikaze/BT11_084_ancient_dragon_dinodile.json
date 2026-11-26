@@ -1,0 +1,54 @@
+{
+  "code": "BT11/084",
+  "id": 13284,
+  "base": "BT03/061",
+  "ability_table": "BT09",
+  "name": "Ancient Dragon, Dinodile",
+  "name_jp": "古代竜 ディノダイル",
+  "reading_jp": "古代竜 ディノダイル",
+  "flavor": "",
+  "illustrator": "イトウヨウイチ",
+  "art": "../../art/printed/BT11_084_en.png",
+  "art_jp": "../../art/printed/BT11_084_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 10,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 41,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 1,
+    "attack": "Fang"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/048#0",
+      "set": {
+        "steps[1].conditions[0].filter_value": 10
+      },
+      "text": "{ACT}{{RC}}:[Put this unit into your soul] If you have a <<Tachikaze>> vanguard, choose up to one card from your damage zone, and turn it face up.",
+      "text_jp": "{ACT}【{RC}】：[このユニットをソウルに置く]あなたの《たちかぜ》のヴァンガードがいるなら、あなたのダメージゾーンから１枚まで選び、表にする。",
+      "_todo": true,
+      "_auto": "same shape as BT02/048#0: <<Spike Brothers>>-><<Tachikaze>> at steps[1].conditions[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dinodragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Critical",
+    "rar": "C",
+    "img": "BT11_084EN",
+    "base_score": 243
+  }
+}

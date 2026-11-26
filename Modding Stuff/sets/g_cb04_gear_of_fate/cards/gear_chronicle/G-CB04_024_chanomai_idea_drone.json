@@ -1,0 +1,77 @@
+{
+  "code": "G-CB04/024",
+  "id": 23474,
+  "base": "BT02/010",
+  "ability_table": "BT09",
+  "name": "Chanomai Idea-drone",
+  "name_jp": "雲散霧消の理想巨兵",
+  "reading_jp": "雲散霧消の理想巨兵",
+  "flavor": "",
+  "illustrator": "猫えモン",
+  "art": "../../art/printed/G-CB04_024_en.png",
+  "art_jp": "../../art/printed/G-CB04_024_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 11,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14634#0",
+      "_note": "Super mod row G-CB04/024#0 (their card 14634), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:14634#1",
+      "set": {
+        "steps[1].effects_count": 1,
+        "steps[1].effects[1].target": 0,
+        "steps[1].effects[1].action": 0,
+        "steps[1].effects[1].amount": 0,
+        "steps[1].effects[1].amount2": 0,
+        "steps[1].effects[1].duration": 0,
+        "steps[2].selects[0].filters": 0,
+        "steps[2].selects[0].filter": 0,
+        "steps[2].selects[0].filter_value": 0,
+        "steps[3].conditions[0].kind": 7,
+        "steps[3].conditions[0].zone": "0x1b0000",
+        "steps[3].conditions[0].count": 2,
+        "steps[3].conditions[0].count_compare": 1,
+        "steps[3].conditions[0].filters": 0,
+        "steps[3].conditions[0].filter": 0,
+        "steps[3].conditions[0].filter_value": 0,
+        "steps[2].selects[0].zone": "0x1f0000"
+      },
+      "_note": "Super row 14634#1 (placed on GC from hand, Gear Colossus VG, CB1, you may): reveal 5 + 136 to GC; choose two guardians other than a Chanomai, bind face up (49); 2 bound -> CC1 + shield +5000 EOB; their 905 (ours = DELETE) dropped, their condition 133 -> kind 7 on the chosen list >= 2; 2026-11-25: select from 0x1F (units this ability called)",
+      "_close": "INEXACT: reveal 5 + 136 to GC = probe (vgsim 136 inferred); the two come from the units this effect called",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {GC} from hand, if you have a <<Gear Colossus>> vanguard, you may pay the cost. If you do, call five cards from the top of your deck to {GC}. Then, choose two of the guardians called with this effect, and you may bind them face up. If you do, {CC:1}, and this unit gets {SHIELD}5000 until end of that battle.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが手札から{GC}に登場した時、あなたの〈ギアコロッサス〉のヴァンガードがいるなら、コストを払ってよい。払ったら、山札の上から５枚を{GC}にコールする。さらに、この効果でコールされたガーディアンを２枚選び、表でバインドしてよい。バインドしたら、{CC:1}し、そのバトル中、このユニットの{SHIELD}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Colossus"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCB04_024EN",
+    "base_score": 133
+  }
+}

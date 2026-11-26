@@ -1,0 +1,67 @@
+{
+  "code": "G-CHB01/035",
+  "id": 24135,
+  "base": "BT05/009",
+  "ability_table": "BT09",
+  "name": "Maiden of Flower Pistol",
+  "name_jp": "メイデン・オブ・フラワーピストル",
+  "reading_jp": "メイデン・オブ・フラワーピストル",
+  "flavor": "",
+  "illustrator": "藤ちょこ",
+  "art": "../../art/printed/G-CHB01_035_en.png",
+  "art_jp": "../../art/printed/G-CHB01_035_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 54,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26042#0",
+      "set": {
+        "triggers[0].event": 64,
+        "steps[0].selects_count": 1,
+        "steps[0].selects[0].zone": "0x2e0000",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].effects[0].action": 915,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].duration": 1
+      },
+      "_note": "Super 26042#0 (GB1) on event 64 (your other unit placed on RC): select the event card (0x2E), gc1.c 915 (as G-BT04/042) on this unit until end of turn",
+      "_close": "ok (inferred: a select on query 0x2E takes the event card, as vgsim's zone_cards)",
+      "_source": "PR/0327 #0 (pr_vintage_promos)",
+      "text": "{AUTO}{{VC}/{RC}}{GB:1}:When your other unit is placed on {RC}, this unit is also regarded as a unit with the same card name as that unit until end of turn.",
+      "text_jp": "{AUTO}【{VC}/{RC}】{GB:1}：他のあなたのユニットが{RC}に登場した時、そのターン中、このユニットをそのユニットの同名カードとしても扱う。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCHB01_035EN",
+    "base_score": 999
+  },
+  "_source": "pr_vintage_promos PR/0327"
+}

@@ -1,0 +1,65 @@
+{
+  "code": "BT17/012",
+  "id": 12712,
+  "base": "BT01/014",
+  "ability_table": "BT09",
+  "name": "Perdition Dragon, Menace Laser Dragon",
+  "name_jp": "煉獄竜 メナスレーザー・ドラゴン",
+  "reading_jp": "煉獄竜 メナスレーザー・ドラゴン",
+  "flavor": "",
+  "illustrator": "安達洋介",
+  "art": "../../art/printed/BT17_012_en.png",
+  "art_jp": "../../art/printed/BT17_012_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 60,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "entries": {
+        "steps[0].selects[0]": "BT01/002#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT01/033#1:steps[0].effects[0]",
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "steps[0].selects[0].zone": "0x30012",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 0,
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].conditions[0].filter_value": 414
+      },
+      "clear": [],
+      "_note": "BT04/013#0 (placed on RC [CB1], may pay), a Perdition vanguard (part 414): one of your opponent's rear-guards in this unit's column (zone 0x30012, D-BT02/061#0) retired",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {RC}, if you have a vanguard with \"Perdition\" in its card name, you may pay the cost. If you do, choose one of your opponent's rear-guards in the same column as this unit, and retire it.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{RC}に登場した時、あなたのカード名に「煉獄」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、このユニットと同じ縦列にいる相手のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Flame Dragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "BT17_012EN",
+    "base_score": 203
+  }
+}

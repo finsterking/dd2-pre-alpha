@@ -1,0 +1,61 @@
+{
+  "code": "BT12/082",
+  "id": 14282,
+  "base": "BT07/083",
+  "ability_table": "BT09",
+  "name": "Werhase Bandito",
+  "name_jp": "ヴェアヘーゼ・バンディート",
+  "reading_jp": "ヴェアヘーゼ・バンディート",
+  "flavor": "",
+  "illustrator": "齋藤タヶオ",
+  "art": "../../art/printed/BT12_082_en.png",
+  "art_jp": "../../art/printed/BT12_082_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 65,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Kick"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "TD06/012#0",
+      "set": {
+        "triggers[0].filters": 2,
+        "triggers[0].filter": "0x10010",
+        "triggers[0].filter_value": 17,
+        "triggers[0].filter2": 8,
+        "triggers[0].filter2_value": 26,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "TD06/012#0 (boosts X -> boosted +5000) with trigger clan 17 + filter 8 = 26, [CB1], +3000",
+      "_close": "exe-checked 2026-11-07 (notes/vgsim/vgsim_exe_verify_20261107.md): trigger filter 8 = card_has_keyword on the event card's live card (0x1400b200b)",
+      "text": "{AUTO}{{RC}}:[{CB:1}] When this unit boosts ({i:38}) a <<Dark Irregulars>> with {LB:4}, you may pay the cost. If you do, the boosted ({i:38}) unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}]このユニットが{LB:4}を持つ《ダークイレギュラーズ》を{i:38}（ブースト）した時、コストを払ってよい。払ったら、そのバトル中、{i:38}（ブースト）されたユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT12_082EN",
+    "base_score": 207
+  }
+}

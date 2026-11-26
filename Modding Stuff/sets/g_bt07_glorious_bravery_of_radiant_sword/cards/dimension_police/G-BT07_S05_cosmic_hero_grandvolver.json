@@ -1,0 +1,61 @@
+{
+  "code": "G-BT07/S05",
+  "id": 23205,
+  "base": "BT08/009",
+  "ability_table": "BT09",
+  "name": "Cosmic Hero, Grandvolver",
+  "name_jp": "宇宙勇機 グランボルバー",
+  "reading_jp": "宇宙勇機 グランボルバー",
+  "flavor": "",
+  "illustrator": "ヨシモト",
+  "art": "../../art/printed/G-BT07_S05_en.png",
+  "art_jp": "../../art/printed/G-BT07_S05_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31153#0",
+      "_note": "Super mod row G-BT07/007#0 (their card 31153), imported as is",
+      "text": "Burst-{ACT}{{RC}}{1/TURN}:[{CB:1}] If your vanguard's {i:11} is 15000 or greater, choose up to one of your other rear-guards, and that unit and this unit get {POWER}4000 until end of turn. If your vanguard's {i:11} is 30000 or greater, until end of turn, this unit gets \"{AUTO}{{RC}}:When this unit's attack hits a vanguard, {CC:2}.\".",
+      "text_jp": "超爆-{ACT}【{RC}】{1/TURN}：[{CB:1}]あなたのヴァンガードのパワーが15000以上なら、他のあなたのリアガードを１枚まで選び、そのターン中、そのユニットとこのユニットの{POWER}4000。あなたのヴァンガードのパワーが30000以上なら、そのターン中、このユニットは『{AUTO}【{RC}】：このユニットのアタックがヴァンガードにヒットした時、{CC:2}。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:31153#1",
+      "_note": "Super mod row G-BT07/007#1 (their card 31153), imported as is",
+      "text": "{CONT}{{VC}/{RC}}/{GC}:Resist (This unit cannot be chosen by the effects of your opponent's cards)",
+      "text_jp": "{CONT}【{VC}/{RC}/{GC}】：抵抗（相手のカードの効果で選ばれない）",
+      "_hand": true
+    },
+    {
+      "from": "super:31153#2",
+      "_note": "Super mod hidden row G-BT07/007#2 (granted); CC2 in the retail shape (select 0x70003 + action 6 on 0x1b, step 0)",
+      "set": {
+        "steps[0].selects_count": 1,
+        "steps[0].selects[0].zone": "0x70003",
+        "steps[0].selects[0].number": "0x20001",
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].amount": 0
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT07/007"
+}

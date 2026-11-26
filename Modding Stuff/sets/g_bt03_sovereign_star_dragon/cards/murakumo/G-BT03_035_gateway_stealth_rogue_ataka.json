@@ -1,0 +1,61 @@
+{
+  "code": "G-BT03/035",
+  "id": 31565,
+  "base": "BT09/047",
+  "ability_table": "BT09",
+  "name": "Gateway Stealth Rogue, Ataka",
+  "name_jp": "関門の忍鬼 アタカ",
+  "reading_jp": "関門の忍鬼 アタカ",
+  "flavor": "",
+  "illustrator": "lack",
+  "art": "../../art/printed/G-BT03_035_en.png",
+  "art_jp": "../../art/printed/G-BT03_035_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 42,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:5472#0",
+      "_note": "Super mod row G-BT03/035#0 (their card 5472), imported as is; remapped steps[0].selects[0].filter_value = 442",
+      "set": {
+        "steps[0].selects[0].filter_value": 442
+      },
+      "text": "{AUTO}:[Choose a grade 3 card from your hand, and reveal it] When this unit is placed on {RC} from hand, you may pay the cost. If you do, search your deck for up to one grade 3 card with \"Yasuie\" in its card name, reveal it to your opponent, put it into your hand, shuffle your deck, choose a card from your hand, and discard it.",
+      "text_jp": "{AUTO}：[あなたの手札からグレード３のカードを１枚選び、公開する]このユニットが手札から{RC}に登場した時、コストを払ってよい。払ったら、あなたの山札からカード名に「ヤスイエ」を含むグレード３のカードを１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルし、あなたの手札から１枚選び、捨てる。",
+      "_hand": true
+    },
+    {
+      "from": "DZ-SS02/009#0",
+      "_note": "retail Masquerade Bunny's CONT hand row (action 206 amount 3): grade +2 while paying for Stride (their action 833)",
+      "_close": "exact: grade 1 + 2 = the retail row's 'as a grade 3'",
+      "text": "{CONT}{Hand}:While you are paying the cost for {i:30}, this card gets grade +2.",
+      "text_jp": "{CONT}【手札】：あなたが{i:30}のコストを払う際、このカードのグレードを＋２する。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT03_035EN",
+    "base_score": 209
+  }
+}

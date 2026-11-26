@@ -1,0 +1,76 @@
+{
+  "code": "G-BT07/072",
+  "id": 23072,
+  "base": "BT04/072",
+  "ability_table": "BT09",
+  "name": "Inspire Yell Dragon",
+  "name_jp": "インスパイアエール・ドラゴン",
+  "reading_jp": "インスパイアエール・ドラゴン",
+  "flavor": "",
+  "illustrator": "中村エイト",
+  "art": "../../art/printed/G-BT07_072_en.png",
+  "art_jp": "../../art/printed/G-BT07_072_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 60,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31215#0",
+      "_note": "Super mod row G-BT07/072#0 (their card 31215), imported as is",
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "text": "{AUTO}{{VC}/{RC}}:Blaze (At the beginning of each of your attacks, if you have more rear-guards than your opponent, your vanguard becomes blazing until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：竜炎（あなたの各アタックの開始時、リアガードが相手より多いなら、そのターン中、あなたのヴァンガードを竜炎状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:31215#1",
+      "set": {
+        "triggers[0].event": 951,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "_note": "Super row 31215#1 on event 951 (your vanguard becomes blazing): RC GB1, may put this on the deck bottom: draw, a unit +5000 EOT, shuffle",
+      "_close": "exact (test engine event 951)",
+      "text": "{AUTO}{{RC}}{GB:1}:[Put this unit on the bottom of your deck] When your vanguard becomes blazing, you may pay the cost. If you do, draw a card, choose one of your units, and it gets {POWER}5000 until end of turn. Shuffle your deck.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[このユニットを山札の下に置く]あなたのヴァンガードが竜炎状態になった時、コストを払ってよい。払ったら、１枚引き、あなたのユニットを１枚選び、そのターン中、{POWER}5000。山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "super:31215#2",
+      "_note": "Super mod hidden row G-BT07/072#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Flame Dragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "GBT07_072EN",
+    "base_score": 243
+  }
+}

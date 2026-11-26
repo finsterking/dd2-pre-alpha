@@ -1,0 +1,458 @@
+{
+ "deck": "140",
+ "games": 40,
+ "wins": 28,
+ "rounds": [
+  {
+   "round": 1,
+   "games": 10,
+   "wins": 6,
+   "tested": [
+    "patch guard_enough5",
+    "patch boost_vanguard",
+    "patch no_reride3"
+   ],
+   "kept": [],
+   "at": "2026-11-15 13:36"
+  },
+  {
+   "round": 2,
+   "games": 10,
+   "wins": 7,
+   "tested": [
+    "patch guard_enough5",
+    "no BT02/035 1"
+   ],
+   "kept": [
+    "patch guard_enough5"
+   ],
+   "at": "2026-11-15 13:37"
+  },
+  {
+   "round": 3,
+   "games": 10,
+   "wins": 7,
+   "tested": [
+    "patch trigger_hit"
+   ],
+   "kept": [],
+   "at": "2026-11-15 13:37"
+  },
+  {
+   "round": 4,
+   "games": 10,
+   "wins": 8,
+   "tested": [
+    "no BT02/035 1",
+    "no BT02/034 0",
+    "act_yes BT02/069 0"
+   ],
+   "kept": [],
+   "at": "2026-11-15 13:38"
+  }
+ ],
+ "mistakes": {
+  "coach main: chose end main phase, better call to back": {
+   "times": 4,
+   "games": 4,
+   "gap": 46.27,
+   "cand": [
+    "patch",
+    "boost_vanguard"
+   ],
+   "last": 34
+  },
+  "coach main: chose call to back, better call to front": {
+   "times": 5,
+   "games": 5,
+   "gap": 80.59,
+   "cand": null,
+   "last": 38
+  },
+  "coach ride: chose ride, better no ride": {
+   "times": 4,
+   "games": 4,
+   "gap": 26.97,
+   "cand": [
+    "patch",
+    "no_reride3"
+   ],
+   "last": 34
+  },
+  "coach main: chose call to back, better end main phase": {
+   "times": 14,
+   "games": 8,
+   "gap": 135.18,
+   "cand": null,
+   "last": 34
+  },
+  "coach main: chose call to front, better end main phase": {
+   "times": 5,
+   "games": 5,
+   "gap": 38.45,
+   "cand": null,
+   "last": 37
+  },
+  "coach main: chose end main phase, better call to front": {
+   "times": 13,
+   "games": 11,
+   "gap": 250.96,
+   "cand": null,
+   "last": 38
+  },
+  "coach attack: chose RG attacks VG boosted, better RG attacks VG boosted": {
+   "times": 1,
+   "games": 1,
+   "gap": 7.91,
+   "cand": null,
+   "last": 2
+  },
+  "coach attack: chose VG attacks VG boosted, better RG attacks VG boosted": {
+   "times": 1,
+   "games": 1,
+   "gap": 7.7,
+   "cand": null,
+   "last": 2
+  },
+  "coach guard: chose guard, better no (more) guard": {
+   "times": 14,
+   "games": 10,
+   "gap": 311.58,
+   "cand": null,
+   "last": 40
+  },
+  "coach main: chose call to back, better act (BT02/069 #0 Chaos Dragon, Dinochaos)": {
+   "times": 2,
+   "games": 2,
+   "gap": 3.29,
+   "cand": [
+    "act_yes",
+    "BT02/069",
+    0
+   ],
+   "last": 33
+  },
+  "coach ride: chose no ride, better ride": {
+   "times": 21,
+   "games": 14,
+   "gap": 396.56,
+   "cand": null,
+   "last": 37
+  },
+  "coach attack: chose RG attacks VG unboosted, better RG attacks VG boosted": {
+   "times": 1,
+   "games": 1,
+   "gap": 7.97,
+   "cand": null,
+   "last": 4
+  },
+  "coach ride: chose ride, better ride": {
+   "times": 2,
+   "games": 2,
+   "gap": 3.75,
+   "cand": null,
+   "last": 11
+  },
+  "coach main: chose call to back, better call to back": {
+   "times": 8,
+   "games": 5,
+   "gap": 183.5,
+   "cand": null,
+   "last": 36
+  },
+  "coach ab_use: chose yes, better no (BT02/035 #1 Dragon Egg)": {
+   "times": 4,
+   "games": 4,
+   "gap": 28.88,
+   "cand": [
+    "no",
+    "BT02/035",
+    1
+   ],
+   "last": 34
+  },
+  "coach main: chose call to front, better call to back": {
+   "times": 8,
+   "games": 7,
+   "gap": 63.83,
+   "cand": null,
+   "last": 36
+  },
+  "coach main: chose swap, better call to back": {
+   "times": 1,
+   "games": 1,
+   "gap": 15.25,
+   "cand": null,
+   "last": 6
+  },
+  "coach main: chose call to front, better call to front": {
+   "times": 3,
+   "games": 3,
+   "gap": 6.71,
+   "cand": null,
+   "last": 33
+  },
+  "coach attack: chose RG attacks VG boosted, better VG attacks VG boosted": {
+   "times": 4,
+   "games": 4,
+   "gap": 94.54,
+   "cand": null,
+   "last": 37
+  },
+  "coach ab_cost: chose cost, better cost (BT03/032 #0 Raging Dragon, Blastsaurus)": {
+   "times": 4,
+   "games": 4,
+   "gap": 50.2,
+   "cand": null,
+   "last": 34
+  },
+  "coach trigger: chose power to a standing unit, better power to the attacker": {
+   "times": 3,
+   "games": 2,
+   "gap": 60.82,
+   "cand": [
+    "patch",
+    "trigger_hit"
+   ],
+   "last": 30
+  },
+  "coach trigger: chose power to a standing unit, better power to a standing unit": {
+   "times": 2,
+   "games": 2,
+   "gap": 16.61,
+   "cand": null,
+   "last": 25
+  },
+  "coach trigger: chose power to a standing unit, better power to a rested unit": {
+   "times": 5,
+   "games": 4,
+   "gap": 123.95,
+   "cand": null,
+   "last": 37
+  },
+  "coach attack: chose RG attacks VG unboosted, better VG attacks VG unboosted": {
+   "times": 1,
+   "games": 1,
+   "gap": 1.39,
+   "cand": null,
+   "last": 22
+  },
+  "coach attack: chose VG attacks VG boosted, better RG attacks VG unboosted": {
+   "times": 1,
+   "games": 1,
+   "gap": 1.5,
+   "cand": null,
+   "last": 22
+  },
+  "coach main: chose call to front, better act (BT02/069 #0 Chaos Dragon, Dinochaos)": {
+   "times": 1,
+   "games": 1,
+   "gap": 1.07,
+   "cand": [
+    "act_yes",
+    "BT02/069",
+    0
+   ],
+   "last": 23
+  },
+  "coach ab_select: chose pick, better stop (BT03/032 #0 Raging Dragon, Blastsaurus)": {
+   "times": 3,
+   "games": 2,
+   "gap": 51.74,
+   "cand": null,
+   "last": 34
+  },
+  "coach guard: chose guard, better guard": {
+   "times": 1,
+   "games": 1,
+   "gap": 57.33,
+   "cand": null,
+   "last": 27
+  },
+  "coach ab_circle: chose circle, better circle (BT03/032 #0 Raging Dragon, Blastsaurus)": {
+   "times": 1,
+   "games": 1,
+   "gap": 5.56,
+   "cand": null,
+   "last": 28
+  },
+  "coach ab_use: chose yes, better no (BT02/034 #0 Winged Dragon, Skyptero)": {
+   "times": 2,
+   "games": 2,
+   "gap": 11.43,
+   "cand": [
+    "no",
+    "BT02/034",
+    0
+   ],
+   "last": 34
+  },
+  "coach attack: chose VG attacks VG boosted, better RG attacks RG unboosted": {
+   "times": 1,
+   "games": 1,
+   "gap": 8.26,
+   "cand": null,
+   "last": 30
+  },
+  "coach main: chose swap, better call to front": {
+   "times": 2,
+   "games": 2,
+   "gap": 24.89,
+   "cand": null,
+   "last": 35
+  },
+  "coach ab_cost: chose cost, better cost (BT03/017 #1 Archbird)": {
+   "times": 1,
+   "games": 1,
+   "gap": 79.3,
+   "cand": null,
+   "last": 33
+  },
+  "coach attack: chose RG attacks VG unboosted, better RG attacks RG unboosted": {
+   "times": 1,
+   "games": 1,
+   "gap": 7.61,
+   "cand": null,
+   "last": 36
+  }
+ },
+ "tested": {
+  "patch guard_enough5": {
+   "seen": 6,
+   "n": 200,
+   "base": 156,
+   "with": 162,
+   "up": 7,
+   "down": 1,
+   "z": 2.12,
+   "at_game": 20,
+   "tries": 2,
+   "seeds": [
+    131,
+    137
+   ],
+   "confirm": [
+    152,
+    159,
+    200
+   ],
+   "z2": 2.33,
+   "kept": true
+  },
+  "patch boost_vanguard": {
+   "seen": 3,
+   "n": 200,
+   "base": 144,
+   "with": 148,
+   "up": 10,
+   "down": 6,
+   "z": 1.0,
+   "at_game": 10,
+   "tries": 1,
+   "seeds": [
+    31,
+    37
+   ],
+   "kept": false
+  },
+  "patch no_reride3": {
+   "seen": 3,
+   "n": 200,
+   "base": 144,
+   "with": 143,
+   "up": 5,
+   "down": 6,
+   "z": -0.3,
+   "at_game": 10,
+   "tries": 1,
+   "seeds": [
+    31,
+    37
+   ],
+   "kept": false
+  },
+  "no BT02/035 1": {
+   "seen": 4,
+   "n": 200,
+   "base": 162,
+   "with": 158,
+   "up": 4,
+   "down": 8,
+   "z": -1.15,
+   "at_game": 40,
+   "tries": 2,
+   "seeds": [
+    131,
+    137
+   ],
+   "kept": false
+  },
+  "patch trigger_hit": {
+   "seen": 2,
+   "n": 200,
+   "base": 148,
+   "with": 144,
+   "up": 6,
+   "down": 10,
+   "z": -1.0,
+   "at_game": 30,
+   "tries": 1,
+   "seeds": [
+    31,
+    37
+   ],
+   "kept": false
+  },
+  "no BT02/034 0": {
+   "seen": 2,
+   "n": 200,
+   "base": 148,
+   "with": 135,
+   "up": 5,
+   "down": 18,
+   "z": -2.71,
+   "at_game": 40,
+   "tries": 1,
+   "seeds": [
+    31,
+    37
+   ],
+   "kept": false
+  },
+  "act_yes BT02/069 0": {
+   "seen": 2,
+   "n": 200,
+   "base": 148,
+   "with": 133,
+   "up": 5,
+   "down": 20,
+   "z": -3.0,
+   "at_game": 40,
+   "tries": 1,
+   "seeds": [
+    31,
+    37
+   ],
+   "kept": false
+  }
+ },
+ "kept": {
+  "rules": [],
+  "picks": [],
+  "patches": [
+   "guard_enough5"
+  ]
+ },
+ "learned": [
+  [
+   "patch",
+   "guard_enough5"
+  ]
+ ],
+ "file_sig": "override:5c22e0e21255",
+ "name": "140 Ravenous Dragon, Gigarex (vintage)",
+ "ai": 1110,
+ "reg": "vintage",
+ "p2": "greedy",
+ "vs": "140"
+}

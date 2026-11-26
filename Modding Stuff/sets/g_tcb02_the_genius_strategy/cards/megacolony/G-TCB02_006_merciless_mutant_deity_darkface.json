@@ -1,0 +1,108 @@
+{
+  "code": "G-TCB02/006",
+  "id": 23306,
+  "base": "EB03/004",
+  "ability_table": "BT09",
+  "name": "Merciless Mutant Deity, Darkface",
+  "name_jp": "暴虐怪神 ダークフェイス",
+  "reading_jp": "暴虐怪神 ダークフェイス",
+  "flavor": "",
+  "illustrator": "touge369",
+  "art": "../../art/printed/G-TCB02_006_en.png",
+  "art_jp": "../../art/printed/G-TCB02_006_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 23,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 3,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:31384#1",
+      "set": {
+        "steps[0].effects[0].target_filter_value": 23306,
+        "steps[0].conditions[0].kind": 6,
+        "steps[0].conditions[0].zone": "0x100E4",
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[1].effects[1].action": 918,
+        "steps[1].effects[1].cond_kind": 0,
+        "steps[0].effects_count": 0,
+        "steps[1].selects[0].number": 62324737,
+        "steps[1].effects[0].action": 71,
+        "steps[1].effects[0].amount": 0,
+        "steps[1].effects_count": 3,
+        "steps[1].effects[2].index": 2,
+        "steps[1].effects[2].target": "0x1b0000",
+        "steps[1].effects[2].action": 18,
+        "steps[1].effects[2].amount": 2,
+        "steps[1].effects[2].amount2": 0,
+        "steps[1].effects[2].duration": 4,
+        "steps[1].effects[2].target_number": 0,
+        "steps[1].effects[2].cond_kind": 0,
+        "steps[1].effects[2].cond_zone": 0
+      },
+      "_note": "Super row 31384#1 (Dark Device ACT): up to number 951 (face-up Darkface) opponent's RGs cannot intercept until end of their next turn (71, duration 4, DZ-BT02/105#0); +5000 per chosen (918 on 0x1B); their 905 dropped",
+      "_close": "INEXACT (P3, GC1_P3 test engine): 'cannot be chosen by its owner's card effects and costs' via a granted CONT: can be chosen, the effect does nothing to it, costs not covered (the game's own Resist works the same way)",
+      "text": "{ACT}{{VC}}{1/TURN}Dark Device (Active when your opponent has no {STAND} units in the same column as this unit):[{CB:1} & Choose a face down card from your G zone, and turn it face up] Choose up to the same number of your opponent's rear-guards as the number of face up cards named \"Merciless Mutant Deity, Darkface\" in your G zone, and until end of your opponent's next turn, they get \"{CONT}{{RC}}:This unit cannot intercept ({i:37}), and cannot be chosen by your card effects and costs.\", and for each rear-guard chosen with this effect, this unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}暗躍（同じ縦列に相手の{STAND}しているユニットがいないなら有効）：[{CB:1}，Ｇゾーンから裏のカードを１枚選び、表にする]相手のリアガードをＧゾーンの表の「暴虐怪神 ダークフェイス」と同じ枚数まで選び、次の相手のターンの終了時まで、『{CONT}【{RC}】：このユニットはインターセプトできず、あなたのカードの効果やコストで選べない。』を与え、この効果で選んだリアガード１枚につき、そのターン中、このユニットの{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0,
+        "circle_count": 1,
+        "circle": 2,
+        "steps": 1,
+        "steps[0].conditions_count": 0,
+        "steps[0].costs_count": 0,
+        "steps[0].selects_count": 0,
+        "steps[0].effects_count": 1,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 966,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].amount2": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[0].effects[0].target_number": 0,
+        "steps[0].effects[0].cond_kind": 0,
+        "steps[0].effects[0].cond_zone": 0
+      },
+      "_note": "g-engine P3: granted CONT, action 966 (status 620, GC1_P3 test engine)",
+      "_close": "exact (P3 status, GC1_P3)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Insect"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "gtcb02_006",
+    "base_score": 203
+  }
+}

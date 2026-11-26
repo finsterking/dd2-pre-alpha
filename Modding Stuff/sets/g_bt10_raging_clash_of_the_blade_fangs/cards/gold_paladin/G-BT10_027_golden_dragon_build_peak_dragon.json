@@ -1,0 +1,87 @@
+{
+  "code": "G-BT10/027",
+  "id": 25127,
+  "base": "BT09/006",
+  "ability_table": "BT09",
+  "name": "Golden Dragon, Build Peak Dragon",
+  "name_jp": "黄金竜 ビルドピーク・ドラゴン",
+  "reading_jp": "黄金竜 ビルドピーク・ドラゴン",
+  "flavor": "",
+  "illustrator": "ヨシモト",
+  "art": "../../art/printed/G-BT10_027_en.png",
+  "art_jp": "../../art/printed/G-BT10_027_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 22,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only: Super row 15597#1 flagged",
+      "_close": "INEXACT: text only (event 499 with filter 9 0x780002fc: no mapping (EV499; sub-event 12); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002))",
+      "text": "{AUTO}Unite (Active if you have called two or more cards to {RC} or {GC} during this turn):When this unit is put into your G zone from {VC}, {CC:1}/{SC:1}.",
+      "text_jp": "{AUTO}結束（このターン中、あなたが{RC}か{GC}に２枚以上コールしていれば有効）：このユニットが{VC}からＧゾーンに置かれた時、{CC:1}/{SC:1}。",
+      "_hand": true
+    },
+    {
+      "from": "super:15597#2",
+      "_note": "Super mod row G-BT10/027#2 (their card 15597), imported as is; remapped steps[0].effects[0].action = 918, steps[0].effects[0].amount = 1, steps[0].effects[0].while_value = 0, steps[0].effects[0].cond_kind = 0",
+      "set": {
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].while_value": 0,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "{CONT}{{VC}}:This unit gets {POWER}3000 for each of your rear-guards.",
+      "text_jp": "{CONT}【{VC}】：あなたのリアガード１枚につき、このユニットの{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 59
+      },
+      "_close": "exact",
+      "_note": "Unite marker row: keyword 59 (filter 8 = 59 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cosmo Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT10_027EN",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "code": "BT11/095",
+  "id": 13295,
+  "base": "BT09/027",
+  "ability_table": "BT09",
+  "name": "Silent Ripple, Sotirio",
+  "name_jp": "静かなる波紋 ソティリオ",
+  "reading_jp": "静かなる波紋 ソティリオ",
+  "flavor": "",
+  "illustrator": "藤ちょこ",
+  "art": "../../art/printed/BT11_095_en.png",
+  "art_jp": "../../art/printed/BT11_095_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 1,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Thrust_Water"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/001#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 13242
+      },
+      "text": "{CONT}{{VC}}:If you have a card named \"Starting Ripple, Alecs\" in your soul, this unit gets {POWER}1000.",
+      "text_jp": "{CONT}【{VC}】：あなたのソウルに「始まりの波紋 アレックス」があるなら、このユニットの{POWER}1000。",
+      "_todo": true,
+      "_auto": "same shape as BT04/001#0: \"Blaster Dark\"->\"Starting Ripple, Alecs\" at steps[0].conditions[0].filter_value"
+    },
+    {
+      "from": "EB03/015#0",
+      "entries": {
+        "steps[0].conditions[0]": "EB03/029#0:steps[0].conditions[0]",
+        "steps[1].conditions[0]": "EB03/029#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "triggers[0].filters": 2,
+        "triggers[0].filter": "0x10003",
+        "triggers[0].filter_value": 13241,
+        "triggers[0].filter2": 16,
+        "triggers[0].filter2_value": 22,
+        "steps[0].conditions[0].filter_value": 13242,
+        "steps[1].conditions[0].filter_value": 13242,
+        "steps[1].selects[0].filters": 1,
+        "steps[1].selects[0].filter": 1,
+        "steps[1].selects[0].filter_value": 13241,
+        "steps[1].selects[0].filter2": 0,
+        "steps[1].selects[0].filter2_value": 0,
+        "steps[1].effects[0].action": 132
+      },
+      "_note": "EB03/015#0 (ridden -> look at 7, search) with BT09/023#1's trigger (an <<Aqua Force>> not named Pavroth: filter 0x10003 + clan), Alecs-in-soul condition (EB03/029#0) on both steps, search Pavroth and ride it (BT03/007#1 action 132), shuffle",
+      "_close": "exe-checked 2026-11-07: the same look / select 0x1a0000 / action 132 steps as retail BT03/007#1 (a ride from the looked cards inside an AUTO)",
+      "text": "{AUTO}:When an <<Aqua Force>> not named \"Rising Ripple, Pavroth\" rides this unit, if you have a card named \"Starting Ripple, Alecs\" in your soul, look at up to seven cards from the top of your deck, search for up to one card named \"Rising Ripple, Pavroth\" from among them, ride it, and shuffle your deck.",
+      "text_jp": "{AUTO}：「高まる波紋 パヴロス」以外のグレード２の《アクアフォース》がこのユニットにライドした時、あなたのソウルに「始まりの波紋 アレックス」があるなら、あなたの山札の上から７枚まで見て、「高まる波紋 パヴロス」を１枚まで探し、ライドし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Aquaroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT11_095EN",
+    "base_score": 209
+  }
+}

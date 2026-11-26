@@ -1,0 +1,83 @@
+{
+  "code": "EB10/004W",
+  "id": 16904,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Duo Flower Girl, Lily",
+  "name_jp": "Duo 花開く乙女 リリ",
+  "reading_jp": "Duo 花開く乙女 リリ",
+  "flavor": "",
+  "illustrator": "なつめえり",
+  "art": "../../art/printed/EB10_004W_en.png",
+  "art_jp": "../../art/printed/EB10_004W_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/018#1",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].selects[0]": "BT02/020#0:steps[0].selects[0]",
+        "steps[0].selects[1]": "BT07/017#1:steps[1].selects[0]",
+        "steps[0].effects[0]": "BT02/020#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT07/017#1:steps[1].effects[0]",
+        "steps[0].effects[2]": "BT07/017#1:steps[1].effects[1]"
+      },
+      "set": {
+        "steps": 1,
+        "steps[0].selects[1].number": "0x10002",
+        "steps[0].selects[1].chooser": 256,
+        "steps[0].selects[1].place": 0,
+        "steps[0].effects[1].target": "0x1c0000",
+        "steps[0].effects[1].action": 4,
+        "steps[0].effects[2].target": 1,
+        "steps[0].effects[2].action": 12,
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": "0x10000",
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 407,
+        "steps[0].costs[0].cost": "0x20001"
+      },
+      "_note": "BT04/018#1 frame: VC: attacks a vanguard (event 12), LB4, [CB2] (may pay), a rear-guard with Duo; ONE step like D-LBT01/045: select 0 = the rear-guard, select 1 = deck card(s) with its name (zone low 0x1F = last card chosen in select 0, picked before anything moves), effects: list 0 back to hand (28), list 1 (0x1c0000) called to {RC}, shuffle. Was 2 steps: the game purges chosen-list cards that moved before every select, so after the return the step-1 search matched nothing.",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:2}] When this unit attacks a vanguard, you may pay the cost. If you do, choose one of your rear-guards with \"Duo\" in its card name, return it to your hand, search your deck for up to one card with the same name as that unit, call it to {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:2}]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、あなたのカード名に「Duo」を含むリアガードを１枚選び、手札に戻し、あなたの山札からそのユニットと同名のカードを１枚まで探し、{RC}にコールし、その山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "BT02/057#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].effects[0].amount": 2000
+      },
+      "_note": "BT02/057#0 (ACT [CB1] +N EOT) on VC: +2000",
+      "text": "{ACT}{{VC}}:[{CB:1}] This unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{ACT}【{VC}】：[{CB:1}]そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "EB10/004B"
+}

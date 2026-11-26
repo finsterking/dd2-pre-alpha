@@ -1,0 +1,106 @@
+{
+  "code": "EB09/001",
+  "id": 17521,
+  "base": "BT01/004",
+  "ability_table": "BT09",
+  "name": "Transcendence Dragon, Dragonic Nouvelle Vague",
+  "name_jp": "超越龍 ドラゴニック・ヌーベルバーグ",
+  "reading_jp": "超越龍 ドラゴニック・ヌーベルバーグ",
+  "flavor": "",
+  "illustrator": "DESIGN: 伊藤彰 ILLUST: 百瀬寿",
+  "art": "../../art/printed/EB09_001_en.png",
+  "art_jp": "../../art/printed/EB09_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 4,
+    "power": 13000,
+    "shield": 0,
+    "race": 60,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/017#0",
+      "entries": {
+        "steps[0].costs[1]": "PR/0005#0:steps[0].costs[0]",
+        "steps[0].costs[2]": "BT09/017#0:steps[0].costs[1]",
+        "steps[0].effects[0]": "BT01/009#1:steps[0].effects[0]"
+      },
+      "set": {
+        "steps": 1,
+        "steps[0].costs[0].cost": "0x30001",
+        "steps[0].costs[1].cost": "0x30002",
+        "steps[0].costs[2].filter_value": 17521
+      },
+      "_note": "BT09/017#0 (ACT VC LB4) with [CB3 & SB3 & discard a card named \"Transcendence Dragon, Dragonic Nouvelle Vague\" (BT09/017#0's own discard cost, filter 1 = same name as id; was zone 0x40055 in 0.1.2)]: retire all of your opponent's rear-guards (BT01/009#1's effect)",
+      "text": "{ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:3} & {SB:3} & Choose a card named \"Transcendence Dragon, Dragonic Nouvelle Vague\" from your hand, and discard it] Retire all of your opponent's rear-guards.",
+      "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:3}，{SB:3}，あなたの手札から「超越龍 ドラゴニック・ヌーベルバーグ」を１枚選び、捨てる]相手のリアガードをすべて退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_note": "text row (D-BT05/039#1, keyword 0): engine 10.6.64 eb09.c skips action 226 (the trigger effect) of the non-turn player's checked cards while the turn player's vanguard is this card (ids 17521 / 17561)",
+      "text": "{CONT}{{VC}}:During your turn, all of your opponent's trigger effects are nullified.",
+      "text_jp": "{CONT}【{VC}】：あなたのターン中、相手のトリガーの効果をすべて無効にする。",
+      "_hand": true
+    },
+    {
+      "from": "BT02/017#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].conditions[0].zone": "0x20093",
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0
+      },
+      "_note": "BT02/017#0 (CONT, during the battle this unit attacks: opponent cannot call grade 0 to GC) on VC; its vanguard condition replaced by kind 5 zone 0x20093 = the opponent's vanguard is in this battle, so only when this unit attacks a vanguard (until 0.1.x also when it attacked a rear-guard)",
+      "text": "{CONT}{{VC}}:During the battle that this unit attacks a vanguard, your opponent cannot call grade 0 units from hand to {GC}.",
+      "text_jp": "{CONT}【{VC}】：このユニットがヴァンガードにアタックしたバトル中、相手はグレード０のユニットを手札から{GC}にコールできない。",
+      "_hand": true
+    },
+    {
+      "from": "BT08/098#0",
+      "set": {
+        "steps[0].effects[0].amount": -1000
+      },
+      "_note": "BT08/098#0 (CONT RC: this unit -N) with -1000",
+      "text": "{CONT}{{RC}}:This unit gets {i:11}1000.",
+      "text_jp": "{CONT}【{RC}】：このユニットの{i:11}1000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "_note": "Lord (BT09/002#2)",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Flame Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "EB09_001EN",
+    "base_score": 133
+  }
+}

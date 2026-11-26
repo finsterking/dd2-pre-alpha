@@ -1,0 +1,53 @@
+{
+  "code": "BT17/040",
+  "id": 12740,
+  "base": "BT08/009",
+  "ability_table": "BT09",
+  "name": "Metalborg, Lionetter",
+  "name_jp": "鋼闘機 ライオネッター",
+  "reading_jp": "鋼闘機 ライオネッター",
+  "flavor": "",
+  "illustrator": "谷裕司",
+  "art": "../../art/printed/BT17_040_en.png",
+  "art_jp": "../../art/printed/BT17_040_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT05/014#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 413
+      },
+      "text": "{AUTO}{{RC}}:When this unit attacks, if you have a vanguard with \"Metalborg\" in its card name, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがアタックした時、あなたのカード名に「鋼闘機」を含むヴァンガードがいるなら、そのバトル中、このユニットの{POWER}3000。",
+      "_todo": true,
+      "_auto": "same shape as BT05/014#0: \"Blaster\"->\"Metalborg\" at steps[0].conditions[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT17_040EN",
+    "base_score": 208
+  }
+}

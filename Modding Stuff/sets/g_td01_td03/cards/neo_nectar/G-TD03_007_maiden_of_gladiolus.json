@@ -1,0 +1,75 @@
+{
+  "code": "G-TD03/007",
+  "id": 31047,
+  "base": "BT08/011",
+  "ability_table": "BT09",
+  "name": "Maiden of Gladiolus",
+  "name_jp": "メイデン・オブ・グラジオラス",
+  "reading_jp": "メイデン・オブ・グラジオラス",
+  "flavor": "",
+  "illustrator": "ことぶきつかさ",
+  "art": "../../art/printed/G-TD03_007_en.png",
+  "art_jp": "../../art/printed/G-TD03_007_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT08/028#1",
+      "clear": [],
+      "set": {
+        "kind": 2,
+        "steps[0].selects[0].zone": "0x30006",
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "flags": "0x10000",
+        "triggers[0].join": 1,
+        "triggers[0].event": 12,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "keyword": 15
+      },
+      "_note": "BT08/028#1 (choose a rear-guard, same-name deck search, call, shuffle) on event 12: RC: attacks a vanguard, if boosted [CB1], one of your OTHER rear-guards; Generation Break 1 = keyword 15",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].conditions[0]": "DZ-BT08/070#1:steps[0].conditions[0]"
+      },
+      "text": "{AUTO}{{RC}}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):[{CB:1}] When this unit attacks a vanguard, if this unit is boosted ({i:38}), you may pay the cost. If you do, choose one of your other rear-guards, search your deck for up to one card with the same card name as that unit, call it to {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）：[{CB:1}]このユニットがヴァンガードにアタックした時、このユニットが{i:38}（ブースト）されているなら、コストを払ってよい。払ったら、他のあなたのリアガードを１枚選び、あなたの山札からそのユニットと同名のカードを１枚まで探し、{RC}にコールし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD03_007EN",
+    "base_score": 208
+  }
+}

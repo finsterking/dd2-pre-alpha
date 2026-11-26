@@ -1,0 +1,62 @@
+{
+  "code": "BT11/061",
+  "id": 13261,
+  "base": "BT01/023",
+  "ability_table": "BT09",
+  "name": "Breath of Demise, Vulcan",
+  "name_jp": "終焉の吐息 ウルカヌス",
+  "reading_jp": "終焉の吐息 ウルカヌス",
+  "flavor": "",
+  "illustrator": "茶壱",
+  "art": "../../art/printed/BT11_061_en.png",
+  "art_jp": "../../art/printed/BT11_061_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 30,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "FlameRadiation"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/046#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 8
+      },
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {VC} or {RC}, if you have a <<Kagero>> vanguard, you may pay the cost. If you do, put the top card of your deck into your damage zone, and at the end of that turn, choose a card from your damage zone, return it to your deck, and shuffle your deck.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{VC}か{RC}に登場した時、あなたの《かげろう》のヴァンガードがいるなら、コストを払ってよい。払ったら、あなたの山札の上から１枚をダメージゾーンに置き、そのターンの終了時、あなたのダメージゾーンから１枚選び、山札に戻し、その山札をシャッフルする。",
+      "_todo": true,
+      "_auto": "same shape as BT09/046#0: <<Murakumo>>-><<Kagero>> at steps[0].conditions[0].filter_value"
+    },
+    {
+      "from": "BT09/046#1",
+      "_note": "hidden kind-0 row #1 that BT09/046#0's effect 65 (amount 1) schedules: end of that turn -> a damage zone card back to the deck, shuffle",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Salamander"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT11_061EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "code": "BT11/047",
+  "id": 13247,
+  "base": "BT09/078",
+  "ability_table": "BT09",
+  "name": "Order Celestial, Yeqon",
+  "name_jp": "秩序の守護天使 イェクン",
+  "reading_jp": "秩序の守護天使 イェクン",
+  "flavor": "",
+  "illustrator": "おにねこ",
+  "art": "../../art/printed/BT11_047_en.png",
+  "art_jp": "../../art/printed/BT11_047_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 4,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 9,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "MagicCircle"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT07/006#0",
+      "clear": [
+        "steps[0].conditions[1]"
+      ],
+      "set": {
+        "steps[0].conditions[0].zone": "0x70002",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 13202,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "_note": "BT07/006#0 ([discard] placed on RC -> draw) with the face up Zerachiel condition only",
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {RC}, if you have a face up card named \"Solidify Celestial, Zerachiel\" in your damage zone, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}：[あなたの手札から１枚選び、捨てる]このユニットが{RC}に登場した時、あなたのダメージゾーンに表の「団結の守護天使 ザラキエル」があるなら、コストを払ってよい。払ったら、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT11_047EN",
+    "base_score": 209
+  }
+}

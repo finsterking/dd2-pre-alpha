@@ -1,0 +1,129 @@
+{
+  "code": "D-PR/1273",
+  "id": 13651,
+  "base": "DZ-BT08/041",
+  "name": "Nevermore, Rinna",
+  "name_jp": "一度きりのこの夏を リンナ",
+  "reading_jp": "ネヴァーモア リンナ",
+  "flavor": "This summer, I'm going to have lots of fun!\nI need to plan it out properly!",
+  "flavor_jp": "夏は沢山遊ぶんだ！プランをしっかり練らなくちゃ！",
+  "illustrator": "海原カイロ",
+  "art": "art/D-PR_910EN.png",
+  "art_jp": "art/D-PR_1273_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Lyrical Monasterio",
+    "grade": 1,
+    "power": 8000,
+    "shield": 5000,
+    "rarity": 17,
+    "race": 7,
+    "race2": 0,
+    "skill": 1,
+    "persona": 0,
+    "attack": "Sound2"
+  },
+  "copies": 4,
+  "_worker": "D_ks_st_lm",
+  "_printings": [
+    "D-PR/1274"
+  ],
+  "abilities": [
+    {
+      "from": "DZ-BT04/015#0",
+      "steps": {
+        "0": "D-PR/858#1:0",
+        "1": "DZ-BT08/062#0:0",
+        "2": "DZ-BT04/015#0:2",
+        "3": "DZ-SS11/007#0:2"
+      },
+      "entries": {
+        "steps[0].conditions[0]": "D-LBT02/025#1:steps[0].conditions[0]",
+        "steps[0].costs[2]": "D-BT12/015#0:steps[0].costs[0]",
+        "steps[1].effects[0]": "DZ-BT04/015#0:steps[1].effects[0]",
+        "steps[1].effects[1]": "D-PR/9003#0:steps[1].effects[1]",
+        "steps[2].conditions[0]": "D-PR/9003#0:steps[1].conditions[0]",
+        "steps[3].conditions[0]": "DZ-BT02/024#1:steps[0].conditions[1]"
+      },
+      "clear": [
+        "steps[0].effects[0]",
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "flags": 0,
+        "steps[0].costs[2].cond_kind": 18,
+        "steps[0].costs[2].cond_count": 1,
+        "steps[1].effects[0].cond_kind": 18,
+        "steps[1].effects[0].target_number": 5,
+        "steps[1].effects[1].action": 502,
+        "steps[2].selects[0].filter": 8,
+        "steps[2].selects[0].filter_value": 8,
+        "steps[3].conditions[0].kind": 1124,
+        "steps[3].conditions[0].count": 1,
+        "steps[3].selects[0].filter": 32,
+        "steps[3].selects[0].filter_value": 2501
+      },
+      "text": "{AUTO}:When this unit is placed on {RC}, if your vanguard has the Powerful ability, {COST}[retire another rear-guard or {CB:1}], and perform one of the following.\n･Look at the top five cards of your deck, choose up to one card with the Powerful ability from among them, reveal it and put it into hand, and shuffle the deck.\n･Search your deck or drop for up to one card with original card name \"Coming Beauty, Herminia\", reveal it and put it into hand, and if you searched the deck, shuffle the deck.",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時、あなたのヴァンガードが全力能力を持つなら、{COST}[{CB:1}か他のリアガードを１枚退却させる]ことで、以下を１つ行う。\n・あなたの山札を上から５枚見て、全力能力を持つカードを１枚まで選び、公開して手札に加え、山札をシャッフルする。\n・あなたの、山札かドロップから元々のカード名が「新世代の美 エルミニア」のカードを１枚まで探し、公開して手札に加え、山札から探したなら、山札をシャッフルする。",
+      "_note": "Frame Lagrace DZ-BT04/015#0 (event 2, its \"you may\" flag removed). Step 0: if your vanguard has the Powerful ability (Signe D-LBT02/025#1 condition: filter 8 = keyword 8 Powerful), COST [{CB:1} or retire another rear-guard] = the alternative-cost layout of D-PR/858#1 (marker 0x10012, option 0 CB1, option 1 Rosarium Fairy D-BT12/015 \"retire another rear-guard\" 0x10007 zone 0x30006; labels 1554/1555). Step 1: \"perform one of the following\" choice (0x10004, labels 1556/1557), option 0 look at the top five (cond 18), engine action 502 (remember the pick); step 2 (looked cards exist) = Lagrace DZ-BT04/015#0:2 with filter 8 = 8 (a card with the Powerful ability), reveal + hand, shuffle; step 3 (engine 1124 option 1) = Vyrgilla DZ-SS11/007#0:2 search deck or drop (0x380001) for original card name (filter 32) 2501 \"Coming Beauty, Herminia\", reveal + hand, shuffle if the deck was searched (cond_kind 76). Converter fix: the \"]\" closing the cost was missing (it is missing on the official EN card too)."
+    },
+    {
+      "from": "D-LBT02/025#1",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-LBT01/068#0:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "D-LBT02/025#0:steps[0].conditions[0]"
+      },
+      "clear": [
+        "steps[1]"
+      ],
+      "set": {
+        "keyword": 8,
+        "flags": 1,
+        "steps[0].conditions[0].filter_value": 42,
+        "steps[0].conditions[0].count_compare": "0x10000"
+      },
+      "text": "Powerful - {AUTO}{{RC}}{1/TURN}:At the end of the battle this unit boosted, if you have a grade 3 or greater vanguard with \"Herminia\" in its card name, and your soul has no cards, {STAND} this unit.",
+      "text_jp": "全力－{AUTO}【{RC}】{1/TURN}：このユニットがブーストしたバトル終了時、あなたのヴァンガードが「エルミニア」を含むグレード３以上で、あなたのソウルが０枚なら、このユニットを{STAND}させる。",
+      "_note": "Signe D-LBT02/025#1 (event 21 end of the battle this unit boosted, {RC}; {STAND} this unit 0x210000 action 17) as a Powerful ability (header keyword 8, so filter 8 = 8 finds this card) with 1/TURN, conditions = grade 3+ vanguard with part 42 Herminia AND your soul has no cards (Signe #0: zone 0x80001 kind 7 count 0 compare 5); Signe's soul-to-drop step removed."
+    }
+  ],
+  "choices": [
+    {
+      "ability": 0,
+      "step": 0,
+      "label_ids": [
+        1554,
+        1555
+      ],
+      "options": [
+        {
+          "en": "{CB:1}",
+          "jp": "{CB:1}"
+        },
+        {
+          "en": "Retire another rear-guard",
+          "jp": "他のリアガードを１枚退却させる"
+        }
+      ]
+    },
+    {
+      "ability": 0,
+      "step": 1,
+      "label_ids": [
+        1556,
+        1557
+      ],
+      "options": [
+        {
+          "en": "Look at the top five cards, and put up to one\ncard with the Powerful ability into hand.",
+          "jp": "山札の上から５枚見て、全力能力を持つ\nカードを１枚まで手札に加える。"
+        },
+        {
+          "en": "Search your deck or drop for up to one\n\"Coming Beauty, Herminia\", and put it into hand.",
+          "jp": "山札かドロップから「新世代の美 エルミニア」\nを１枚まで探し、手札に加える。"
+        }
+      ]
+    }
+  ],
+  "_status": "exact"
+}

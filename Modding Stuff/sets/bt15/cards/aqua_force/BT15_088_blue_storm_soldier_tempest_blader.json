@@ -1,0 +1,58 @@
+{
+  "code": "BT15/088",
+  "id": 17688,
+  "base": "BT08/037",
+  "ability_table": "BT09",
+  "name": "Blue Storm Soldier, Tempest Blader",
+  "name_jp": "蒼嵐兵 テンペスト・ブレーダー",
+  "reading_jp": "蒼嵐兵 テンペスト・ブレーダー",
+  "flavor": "She is capable of turning a wave-like attack into a storm.",
+  "illustrator": "チェロキー",
+  "art": "../../art/printed/BT15_088_en.png",
+  "art_jp": "../../art/printed/BT15_088_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 1,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 401,
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "BT04/013#0 (placed on RC: another of your units +N EOT) without cost, another unit with Blue Storm, +3000",
+      "text": "{AUTO}:When this unit is placed on {RC}, choose another of your unit with \"Blue Storm\" in its card name, and that unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時、他のあなたのカード名に「蒼嵐」を含むユニットを１枚選び、そのターン中、{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Aquaroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT15_088EN",
+    "base_score": 208
+  }
+}

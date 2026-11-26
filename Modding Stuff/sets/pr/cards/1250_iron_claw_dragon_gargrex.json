@@ -1,0 +1,59 @@
+{
+  "code": "D-PR/1250",
+  "id": 13644,
+  "base": "DZ-BT07/069",
+  "name": "Iron Claw Dragon, Gargrex",
+  "name_jp": "鉄爪竜 ガルグレックス",
+  "reading_jp": "テッソウリュウ ガルグレックス",
+  "flavor": "Instinct selects the prey. Then, the prized claws are unleashed.",
+  "flavor_jp": "本能のままに獲物を見定め、自慢の爪を振るうのだ。",
+  "illustrator": "カエルDX",
+  "art": "art/DZ-SS15_Re07EN.png",
+  "art_jp": "art/D-PR_1250_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Dragon Empire",
+    "grade": 1,
+    "power": 8000,
+    "shield": 5000,
+    "rarity": 17,
+    "race": 41,
+    "race2": 0,
+    "skill": 1,
+    "persona": 0,
+    "attack": "Claw"
+  },
+  "copies": 4,
+  "_worker": "C_de_ds_bg",
+  "_printings": [],
+  "abilities": [
+    {
+      "from": "DZ-BT05/072#0",
+      "set": {
+        "triggers[0].filter_value": 13643,
+        "steps[1].selects[0].filter": 7,
+        "steps[1].selects[0].filter_value": 41
+      },
+      "_note": "Colorass DZ-BT05/072#0 (rode upon by \"X\": event 5 + trigger filter 1 = 13643 Iron Arm Dragon, Gargrex; look at the top five, choose up to one, reveal it and put it into hand, shuffle) with the select's name filter replaced by race filter 7 = 41 <Dinodragon>.",
+      "text": "{AUTO}:When this unit is rode upon by \"Iron Arm Dragon, Gargrex\", look at the top five cards of your deck, choose up to one <Dinodragon> from among them, reveal it and put it into hand, and shuffle the deck.",
+      "text_jp": "{AUTO}：このユニットが「鉄腕竜 ガルグレックス」にライドされた時、あなたの山札を上から５枚見て、〈ディノドラゴン〉を１枚まで選び、公開して手札に加え、山札をシャッフルする。"
+    },
+    {
+      "from": "DZ-BT06/023#0",
+      "entries": {
+        "steps[0].conditions[0]": "D-BT10/009#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "triggers[0].join": 2,
+        "triggers[1].join": 2,
+        "triggers[1].event": 367,
+        "steps[0].conditions[0].filter": 7,
+        "steps[0].conditions[0].filter_value": 41
+      },
+      "_note": "Nahid DZ-BT06/023#0 (event 22 'this card is discarded from hand during your turn' -> put this card into soul, target 0x230000 action 22, mandatory) + trigger 1 = event 367 'retired from RC by a card's ability during your turn' (Hines D-PR/1071#1), joined by OR (join 2 on both, as DZ-BT10/033); condition 'you have a <Dinodragon> vanguard' (zone 0x20001 kind 5, race filter 7 = 41).",
+      "text": "{AUTO}:When this card is discarded from hand during your turn or retired from {RC} by a card's ability during your turn, if you have a <Dinodragon> vanguard, put this card into soul.",
+      "text_jp": "{AUTO}：あなたのターンにこのカードが、手札から捨てられた時かカードの能力で{RC}から退却した時、あなたのヴァンガードが〈ディノドラゴン〉なら、このカードをソウルに置く。"
+    }
+  ],
+  "_status": "exact"
+}

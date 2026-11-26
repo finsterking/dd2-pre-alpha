@@ -1,0 +1,79 @@
+{
+  "code": "G-BT07/063",
+  "id": 23063,
+  "base": "BT01/004",
+  "ability_table": "BT09",
+  "name": "Wyvern Strike, Galgi",
+  "name_jp": "ワイバーンストライク ガルギィ",
+  "reading_jp": "ワイバーンストライク ガルギィ",
+  "flavor": "",
+  "illustrator": "椿春雨",
+  "art": "../../art/printed/G-BT07_063_en.png",
+  "art_jp": "../../art/printed/G-BT07_063_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 5,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31206#0",
+      "_note": "Super mod row G-BT07/063#0 (their card 31206), imported as is",
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "text": "{AUTO}{{VC}/{RC}}:Blaze (At the beginning of each of your attacks, if you have more rear-guards than your opponent, your vanguard becomes blazing until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：竜炎（あなたの各アタックの開始時、リアガードが相手より多いなら、そのターン中、あなたのヴァンガードを竜炎状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:31206#1",
+      "_note": "Super mod row G-BT07/063#1 (their card 31206), imported as is",
+      "text": "{AUTO}{{VC}}{GB:1}:When your unit attacks a vanguard, if this unit is blazing, the attacking unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】{GB:1}：あなたのユニットがヴァンガードにアタックした時、このユニットが竜炎状態なら、そのバトル中、アタックしているユニットの{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "super:31206#2",
+      "_note": "Super mod row G-BT07/063#2 (their card 31206), imported as is; remapped steps[1].selects[0].filter = 8, steps[1].selects[0].filter_value = 53",
+      "set": {
+        "steps[1].selects[0].filter": 8,
+        "steps[1].selects[0].filter_value": 53
+      },
+      "text": "{AUTO}:[{CB:1} & {SB:1}] When this unit is placed on {VC}, you may pay the cost. If you do, look at five cards from the top of your deck, search for up to one card with the blaze ability from among them, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}：[{CB:1}，{SB:1}]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、山札の上から５枚見て、竜炎能力を持つカードを１枚まで探し、相手に見せ、手札に加え、山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "super:31206#3",
+      "_note": "Super mod hidden row G-BT07/063#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Winged Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT07_063EN",
+    "base_score": 203
+  }
+}

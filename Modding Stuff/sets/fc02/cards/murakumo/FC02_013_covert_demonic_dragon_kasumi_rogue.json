@@ -1,0 +1,156 @@
+{
+  "code": "FC02/013",
+  "id": 32013,
+  "base": "BT09/009",
+  "ability_table": "BT09",
+  "name": "Covert Demonic Dragon, Kasumi Rogue",
+  "name_jp": "隠密魔竜 カスミローグ",
+  "reading_jp": "隠密魔竜 カスミローグ",
+  "flavor": "",
+  "illustrator": "安達洋介",
+  "art": "../../art/printed/FC02_013_en.png",
+  "art_jp": "../../art/printed/FC02_013_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/025#0",
+      "steps": {
+        "1": "BT04/002#0:0"
+      },
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].selects[0]": "BT04/013#0:steps[0].selects[0]"
+      },
+      "clear": [
+        "steps[0].conditions[0]",
+        "steps[1].conditions[0]",
+        "steps[1].costs[0]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": "0x10000",
+        "steps": 2,
+        "circle_count": 1,
+        "circle": 1,
+        "triggers[0].event": 910,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].selects[0].zone": "0x2e0000",
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].selects[0].grade": 0,
+        "steps[0].selects[0].grade_compare": 0,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 174,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[1].selects[0].zone": "0x5001f",
+        "steps[1].selects[0].filters": 0,
+        "steps[1].selects[0].filter": 0,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[1].selects[0].grade": 0,
+        "steps[1].selects[0].grade_compare": 0,
+        "steps[1].selects[0].place": 0,
+        "steps[1].selects[0].number": "0x10001",
+        "steps[1].selects[0].chooser": 256,
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].action": 136,
+        "steps[1].effects[0].amount": 0,
+        "steps[1].effects[0].duration": 0
+      },
+      "_note": "BT02/025#0's frame on engine event 910 (your unit placed on GC from your hand, otherev.c 10.6.100) on VC, LB4, [CB1] (may pay): step 0 chooses the triggering unit (zone 0x2e0000) and remembers it (action 174), step 1 searches the deck for up to one card with its name (zone low 0x1F) and calls it to GC (action 136, as BT14/013's quintet), shuffle (BT04/002#0's effect 1)",
+      "_close": "exe-checked 2026-11-09 (notes/vgsim/guess_audit_20261109.md): a select on the event card (0x2e0000) is retail BT07/001#0's shape; action 136's handler (0x1402f56a6 -> 0x1402fa940) takes the effect's target list, so the chosen deck card is called to GC as the quintet walls' revealed cards are",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:1}] When a unit is placed on {GC} from your hand, you may pay the cost. If you do, search your deck for up to one card with the same card name as that unit, call it to {GC} as {REST}, and shuffle your deck.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:1}]あなたのユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたの山札からそのユニットと同名のカードを１枚まで探し、{GC}に{REST}でコールし、その山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "BT02/057#0",
+      "steps": {
+        "1": "BT04/002#0:0"
+      },
+      "entries": {
+        "steps[0].selects[0]": "BT04/013#0:steps[0].selects[0]",
+        "steps[1].effects[2]": "BT09/022#0:steps[2].effects[0]"
+      },
+      "clear": [
+        "steps[1].conditions[0]",
+        "steps[1].costs[0]"
+      ],
+      "set": {
+        "steps": 2,
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].selects[0].zone": "0x30009",
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].selects[0].grade": 2,
+        "steps[0].selects[0].grade_compare": 1,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 174,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[1].selects[0].zone": "0x5001f",
+        "steps[1].selects[0].filters": 0,
+        "steps[1].selects[0].filter": 0,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[1].selects[0].grade": 0,
+        "steps[1].selects[0].grade_compare": 0,
+        "steps[1].selects[0].place": 0,
+        "steps[1].selects[0].number": "0x10002",
+        "steps[1].selects[0].chooser": 256,
+        "steps[1].effects[2].target": "0x210000",
+        "steps[1].effects[2].amount": 2
+      },
+      "_note": "BT02/057#0's ACT frame on VC, [CB1]: step 0 one of your grade 2 or greater rear-guards (action 174 = remember), step 1 up to one deck card with its name (zone low 0x1F) called, shuffle (BT04/002#0's step); hidden row #2 (BT09/022#1's form) puts the called unit on the deck bottom at the end of the turn",
+      "text": "{ACT}{{VC}}:[{CB:1}] Choose one of your grade 2 or greater rear-guards, search your deck for up to one card with the same card name as that unit, call it to {RC}, shuffle your deck, and at the end of that turn, put the unit called with this effect on the bottom of your deck.",
+      "text_jp": "{ACT}【{VC}】：[{CB:1}]あなたのグレード２以上のリアガードを１枚選び、あなたの山札からそのユニットと同名のカードを１枚まで探し、{RC}にコールし、その山札をシャッフルし、そのターンの終了時、この効果でコールされたユニットを山札の下に置く。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/022#1",
+      "set": {
+        "steps[0].effects[0].target": "0x6b0000"
+      },
+      "_note": "hidden row #2 (scheduled by #1): the unit this ability called to the deck bottom at the end of the turn",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "-",
+    "img": "FC02_013EN",
+    "base_score": 209
+  }
+}

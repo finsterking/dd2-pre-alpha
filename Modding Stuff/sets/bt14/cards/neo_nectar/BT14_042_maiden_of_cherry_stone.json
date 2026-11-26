@@ -1,0 +1,65 @@
+{
+  "code": "BT14/042",
+  "id": 17342,
+  "base": "BT08/014",
+  "ability_table": "BT09",
+  "name": "Maiden of Cherry Stone",
+  "name_jp": "メイデン・オブ・チェリーストーン",
+  "reading_jp": "メイデン・オブ・チェリーストーン",
+  "flavor": "",
+  "illustrator": "叶之明",
+  "art": "../../art/printed/BT14_042_en.png",
+  "art_jp": "../../art/printed/BT14_042_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT08/091#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "BT09/047#0:steps[0].costs[1]",
+        "steps[0].selects[0]": "BT09/047#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/037#0:steps[2].effects[0]",
+        "steps[0].effects[1]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "set": {
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].conditions[0].filter_value": 25,
+        "steps[0].costs[0].cost": "0x1000a",
+        "steps[0].selects[0].filter_value": 17341
+      },
+      "_note": "BT08/091#0 (event 30) with [this unit on top of the deck: cost type 0xA on this unit, as retail BT05/022#0], Neo Nectar vanguard: Maiden of Cherry Bloom from the deck called at REST, shuffle. Until 0.1.16 cost 0x14 (reveal + deck: pay kind 0x11 sets no top flag, maybe the bottom)",
+      "text": "{AUTO}{{RC}}:[Put this unit on the top of your deck] When an attack hits a vanguard during the battle that this unit boosted ({i:38}), if you have a <<Neo Nectar>> vanguard, you may pay the cost. If you do, search your deck for up to one card named \"Maiden of Cherry Bloom\", call it to {RC} at {REST}, and shuffle your deck.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットを山札の上に置く]このユニットが{i:38}（ブースト）したバトル中、アタックがヴァンガードにヒットした時、あなたの《ネオネクタール》のヴァンガードがいるなら、コストを払ってよい。払ったら、あなたの山札から「メイデン・オブ・チェリーブルーム」を１枚まで探し、{RC}に{REST}でコールし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT14_042EN",
+    "base_score": 208
+  }
+}

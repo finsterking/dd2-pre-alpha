@@ -1,0 +1,53 @@
+{
+  "code": "BT13/098",
+  "id": 14928,
+  "base": "TD07/016",
+  "ability_table": "BT09",
+  "name": "Battle Siren, Mallika",
+  "name_jp": "戦場の歌姫 マリカ",
+  "reading_jp": "戦場の歌姫 マリカ",
+  "flavor": "",
+  "illustrator": "おにねこ",
+  "art": "../../art/printed/BT13_098_en.png",
+  "art_jp": "../../art/printed/BT13_098_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 0,
+    "power": 4000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 2
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/059#0",
+      "set": {
+        "steps[0].selects[0].filter_value": 22
+      },
+      "text": "{ACT}{{RC}}:[Put this unit into your soul] Choose up to one of your <<Aqua Force>>, and that unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】：[このユニットをソウルに置く]あなたの《アクアフォース》を１枚まで選び、そのターン中、{POWER}3000。",
+      "_todo": true,
+      "_auto": "same shape as BT02/059#0: <<Royal Paladin>>-><<Aqua Force>> at steps[0].selects[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Draw",
+    "rar": "C",
+    "img": "BT13_098EN",
+    "base_score": 223
+  }
+}

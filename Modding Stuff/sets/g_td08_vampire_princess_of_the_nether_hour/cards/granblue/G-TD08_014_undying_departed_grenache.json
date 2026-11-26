@@ -1,0 +1,77 @@
+{
+  "code": "G-TD08/014",
+  "id": 22484,
+  "base": "BT01/078",
+  "ability_table": "BT09",
+  "name": "Undying Departed, Grenache",
+  "name_jp": "死せざる死者 グルナッシュ",
+  "reading_jp": "死せざる死者 グルナッシュ",
+  "flavor": "",
+  "illustrator": "鹿澄ハル",
+  "art": "../../art/printed/G-TD08_014_en.png",
+  "art_jp": "../../art/printed/G-TD08_014_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 20,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 20,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:12490#0",
+      "_note": "Super mod row G-TD08/014#0 (their card 12490), imported as is",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_hand": true
+    },
+    {
+      "from": "super:12490#1",
+      "_note": "Super mod row G-TD08/014#1 (their card 12490), imported as is",
+      "text": "{AUTO}:Hollow (When this unit is placed on {RC}, you may have it become hollowed. If you do, retire it at the end of turn)",
+      "text_jp": "{AUTO}：亡霊（{RC}に登場時、亡霊状態にしてよい。そうしたら、ターン終了時に退却）",
+      "_hand": true
+    },
+    {
+      "from": "super:12490#2",
+      "_note": "Super mod row G-TD08/014#2 (their card 12490), imported as is; remapped steps[0].conditions[0].kind = 1074, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "steps[0].conditions[0].kind": 1074,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):When this unit is put into the drop zone from {RC} due to the effect of the hollow ability, {CC:2}.",
+      "text_jp": "{AUTO}{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）：亡霊能力の効果で、このユニットが{RC}からドロップゾーンに置かれた時、{CC:2}。",
+      "_hand": true
+    },
+    {
+      "from": "super:12490#3",
+      "_note": "Super mod hidden row G-TD08/014#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Ghost"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD08_014EN",
+    "base_score": 203
+  }
+}

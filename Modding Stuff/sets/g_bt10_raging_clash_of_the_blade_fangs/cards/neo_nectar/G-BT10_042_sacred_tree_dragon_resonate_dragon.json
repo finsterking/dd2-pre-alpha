@@ -1,0 +1,66 @@
+{
+  "code": "G-BT10/042",
+  "id": 25142,
+  "base": "BT05/009",
+  "ability_table": "BT09",
+  "name": "Sacred Tree Dragon, Resonate Dragon",
+  "name_jp": "聖樹竜 レゾネート・ドラゴン",
+  "reading_jp": "聖樹竜 レゾネート・ドラゴン",
+  "flavor": "",
+  "illustrator": "増田幹生",
+  "art": "../../art/printed/G-BT10_042_en.png",
+  "art_jp": "../../art/printed/G-BT10_042_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 59,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:15704#1",
+      "_note": "Super mod row G-BT10/042#1 (their card 15704), imported as is; remapped triggers[0].event = 64, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 1, triggers[0].filter2 = 0, triggers[0].filter2_value = 0, triggers[0].filter_value = 25142",
+      "set": {
+        "triggers[0].event": 64,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[0].filter_value": 25142
+      },
+      "text": "Bloom-{AUTO}{{VC}}:When your other unit with the same card name as this unit is placed on {RC}, that unit and this unit get {POWER}8000 until end of turn.",
+      "text_jp": "開花-{AUTO}【{VC}】：このユニットと同名の他のあなたのユニットが{RC}に登場した時、そのターン中、そのユニットとこのユニットの{POWER}8000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Forest Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT10_042EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "code": "EB06/014",
+  "id": 17474,
+  "base": "BT02/075",
+  "ability_table": "BT09",
+  "name": "Mirror Diva, Biscayne",
+  "name_jp": "鏡の歌姫 ビスケ",
+  "reading_jp": "鏡の歌姫 ビスケ",
+  "flavor": "",
+  "illustrator": "魚",
+  "art": "../../art/printed/EB06_014_en.png",
+  "art_jp": "../../art/printed/EB06_014_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB02/015#0",
+      "entries": {
+        "steps[0].costs[0]": "PR/0005#0:steps[0].costs[0]",
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "triggers[0].event": 2,
+        "steps[1].selects[0].filter2": 0,
+        "steps[1].selects[0].filter2_value": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].costs[0].cost": "0x10002",
+        "steps[0].conditions[0].filter_value": 21,
+        "steps[1].selects[0].filters": 1,
+        "steps[1].selects[0].filter": 1,
+        "steps[1].selects[0].filter_value": 17474
+      },
+      "_note": "EB02/015#0 (look at seven, a named card to the hand, shuffle) on event 2 (placed on RC) with [SB1] and a Bermuda vanguard, looking for \"Mirror Diva, Biscayne\"",
+      "text": "{AUTO}:[{SB:1}] When this unit is placed on {RC}, if you have a <<Bermuda Triangle>> vanguard, you may pay the cost. If you do, look at up to seven cards from the top of your deck, search for up to one card named \"Mirror Diva, Biscayne\" from among them, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}：[{SB:1}]このユニットが{RC}に登場した時、あなたの《バミューダ△》のヴァンガードがいるなら、コストを払ってよい。払ったら、あなたの山札の上から７枚まで見て、「鏡の歌姫 ビスケ」を１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "EB06_014EN",
+    "base_score": 203
+  }
+}

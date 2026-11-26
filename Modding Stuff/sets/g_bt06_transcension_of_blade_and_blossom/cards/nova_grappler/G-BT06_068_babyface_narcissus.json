@@ -1,0 +1,76 @@
+{
+  "code": "G-BT06/068",
+  "id": 22388,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Babyface Narcissus",
+  "name_jp": "ベビーフェイス・ナルシス",
+  "reading_jp": "ベビーフェイス・ナルシス",
+  "flavor": "",
+  "illustrator": "モレシャン",
+  "art": "../../art/printed/G-BT06_068_en.png",
+  "art_jp": "../../art/printed/G-BT06_068_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 6,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26366#0",
+      "_note": "Super mod row G-BT06/068#0 (their card 26366), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "Rush-{AUTO}{{RC}}{GB:1}:When this unit {STAND} due to an effect from one of your cards, until end of turn, this unit gets \"{AUTO}{{RC}}{GB:1}:When this unit's attack hits a vanguard, {CC:1}/{SC:1}.\".",
+      "text_jp": "闘魂-{AUTO}【{RC}】{GB:1}：あなたのカードの効果で、このユニットが{STAND}した時、そのターン中、このユニットは『{AUTO}【{RC}】{GB:1}：このユニットのアタックがヴァンガードにヒットした時、{CC:1}/{SC:1}。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:26366#1",
+      "_note": "Super mod hidden row G-BT06/068#1 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 51
+      },
+      "_close": "exact",
+      "_note": "Rush marker row: keyword 51 (filter 8 = 51 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Alien"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT06_068EN",
+    "base_score": 209
+  }
+}

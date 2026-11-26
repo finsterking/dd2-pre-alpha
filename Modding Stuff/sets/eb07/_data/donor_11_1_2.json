@@ -1,0 +1,544 @@
+{
+ "TD12/001": {
+  "rows": {
+   "0": {
+    "from": "EB01/034#2",
+    "steps": {
+     "1": "EB01/034#2:0"
+    },
+    "entries": {
+     "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+     "steps[0].effects[2]": "BT08/039#1:steps[0].effects[1]",
+     "steps[1].effects[0]": "DZ-BT08/053#0:steps[0].effects[1]"
+    },
+    "set": {
+     "keyword": 26,
+     "active_kind": 1,
+     "active_value": 4,
+     "flags": "0x10000",
+     "triggers[0].filter_value": 14,
+     "steps[0].costs_count": 1,
+     "steps[0].costs[0].cost": "0x10001",
+     "steps[0].effects_count": 3,
+     "steps[0].effects[0].amount": 10000,
+     "steps[0].effects[2].amount": 3,
+     "steps": 2,
+     "steps[1].effects_count": 1,
+     "steps[1].effects[0].amount": 4,
+     "steps[1].selects_count": 0
+    },
+    "text": "{AUTO}{LB:4}(This ability is active if you have four or more damage):[{CB:1}] When a <<Dimension Police>> rides this unit, you may pay the cost. If you do, choose your vanguard, and until end of turn, that unit gets {POWER}10000/{CRIT}1, and \"{AUTO}{{VC}}:When this unit's drive check reveals a grade 3 <<Dimension Police>>, choose one of your opponent's guardians, retire it, and that unit's effects with \"cannot be hit\" is nullified.\".",
+    "text_jp": "{AUTO}{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:1}]《ディメンジョンポリス》がこのユニットにライドした時、コストを払ってよい。払ったら、あなたのヴァンガードを１枚選び、そのターン中、{POWER}10000/{CRIT}１し、『{AUTO}【{VC}】：このユニットのドライブチェックでグレード３の《ディメンジョンポリス》が出た時、相手のガーディアンを１枚選び、退却させ、そのユニットの『ヒットされない』を含む効果をすべて無効にする。』を与える。",
+    "_note": "hand: EB01/034#2 (event 5 rode upon, no circle = works from the soul, trigger filter 16 = 14 Dimension Police) + LB4 header (keyword 26, active 1/4) + cost CB1 (BT02/057#0 entry) + flag 0x10000; step 0: choose your vanguard (0x20001), +10000 / crit +1 / grant hidden row #3 (BT08/039#1 action 88, until end of turn); step 1 (only runs if the cost was paid, as real BT05/012#0, EB03/014#1): grant hidden row #4 to your vanguard with the real DZ-BT08/053#0 entry (target 0x20001 = your vanguard, action 88, until end of turn), so the vanguard is not chosen a second time (recheck 2026-11-03; was a second 'choose your vanguard' select)"
+   },
+   "3": {
+    "from": "PR/0003#0",
+    "steps": {
+     "0": "D-BT03/009#0:1"
+    },
+    "entries": {
+     "steps[0].effects[0]": "D-BT03/009#0:steps[1].effects[0]"
+    },
+    "set": {
+     "kind": 0,
+     "triggers[0].filter_value": 14,
+     "steps[0].conditions_count": 0,
+     "steps[0].selects[0].zone": "0x5f000e",
+     "steps[0].selects[0].number": "0x10001",
+     "steps[0].selects[0].chooser": 0,
+     "steps[0].effects_count": 1
+    },
+    "text": "",
+    "text_jp": "",
+    "_note": "hidden kind-0 row #3 granted by #0: PR/0003#0 trigger ({VC}, event 0x5010d drive check reveals grade = 3, trigger filter 16 = 14) + D-BT03/009#0 step 1 retire entry; select = your opponent's guardian (zone 0x5f000e, number 0x10001, mandatory 'choose one', as DZ-BT09/008 #2 and DZ-BT11/105; recheck 2026-11-03: chooser 256 = 'up to one' removed)",
+    "_hidden": true
+   }
+  }
+ },
+ "EB08/002": {
+  "rows": {
+   "0": {
+    "from": "BT04/008#1",
+    "clear": [
+     "steps[0].effects[1]"
+    ],
+    "set": {
+     "keyword": 26,
+     "active_kind": 1,
+     "active_value": 4,
+     "flags": 1,
+     "triggers[0].join": 2,
+     "triggers[0].event": 294,
+     "triggers[0].filters": 1,
+     "triggers[0].filter": 2,
+     "triggers[0].filter_value": 260,
+     "triggers[1].join": 2,
+     "triggers[1].event": 316,
+     "triggers[1].filters": 1,
+     "triggers[1].filter": 2,
+     "triggers[1].filter_value": 260,
+     "steps[0].effects_count": 1
+    },
+    "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:2} & Choose two <<Nova Grappler>> from your hand, and discard them] When your vanguard or rear-guard with \"Blau\" in its card name's attack hits a vanguard, you may pay the cost. If you do, {STAND} all of your units in the same column as this unit. This ability cannot be used for the rest of that turn. (Even if you do not pay the cost, this ability cannot be used for the rest of that turn.)",
+    "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:2}，あなたの手札から《ノヴァグラップラー》を２枚選び、捨てる]あなたのカード名に「ブラウ」を含む、ヴァンガードかリアガードのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、このユニットと同じ縦列にいるあなたのユニットをすべて{STAND}する。そのターン中、この能力は使えなくなる。（コストを払わなくても、この能力は使えなくなる）",
+    "_note": "BT04/008#1 (Stern Blaukluger: CB2 & discard two <<Nova Grappler>>; STAND all of your units in the same column as this unit = select 0xc000a, all) without the lose-Twin-Drive effect, + LB4 + 1/Turn flag. Two triggers OR-joined (join 2, as PR/0049): event 294 = your VANGUARD's attack hits a vanguard (real D-LBT04/063) and event 316 = your REAR-GUARD's attack hits a vanguard (real TD03/001#0), each with trigger filter 2 = name part 260 \"Blau\". Both are fired by 0x1400d1350 only when the hit unit is a vanguard, with the attacker as event card, and their case (0x1402d7aa0, as event 40 BT04/015 clan filter and 366 D-PR/704 name filter) applies the trigger filters to it and checks it is yours (includes this unit itself). 1/Turn = header flag 1; the vanilla game probably spends it on use (RULES_NOTES 1/Turn), which is what \"(Even if you do not pay the cost ...)\" asks for (not tested in game)."
+   }
+  }
+ },
+ "EB08/008": {
+  "rows": {
+   "1": {
+    "from": "BT02/019#1",
+    "text": "{AUTO}:[Choose a <<Nova Grappler>> from your hand, and discard it] When this unit is placed on {GC}, you may pay the cost. If you do, choose one of your <<Nova Grappler>> that is being attacked, and that unit cannot be hit until end of that battle.",
+    "text_jp": "{AUTO}：[あなたの手札から《ノヴァグラップラー》を１枚選び、捨てる]このユニットが{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされている《ノヴァグラップラー》を１枚選び、そのバトル中、そのユニットは、ヒットされない。",
+    "_note": "same text as BT02/019#1 (Twin Blader: discard a <<Nova Grappler>>, your attacked <<Nova Grappler>> cannot be hit)"
+   }
+  }
+ },
+ "EB07/002": {
+  "rows": {
+   "0": {
+    "from": "TD04/002#0",
+    "entries": {
+     "steps[0].effects[1]": "D-LBT03/066#0:steps[0].effects[0]"
+    },
+    "set": {
+     "keyword": 26,
+     "active_kind": 1,
+     "active_value": 4,
+     "steps[0].effects_count": 2,
+     "steps[0].effects[0].amount": 3000,
+     "steps[0].effects[1].amount": 3,
+     "steps[0].effects[1].duration": "0x80000"
+    },
+    "text": "{CONT}{{VC}}{LB:4}(This ability is active if you have four or more damage):During your turn, if the number of cards in your hand is four or more, this unit gets {POWER}3000 and \"{AUTO}{{VC}}:When this unit's attack hits a vanguard, draw a card.\".",
+    "text_jp": "{CONT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：あなたのターン中、あなたの手札が４枚以上なら、このユニットの{POWER}3000し、『{AUTO}【{VC}】：このユニットのアタックがヴァンガードにヒットした時、１枚引く。』を得る。",
+    "_note": "TD04/002#0 (VC, hand 4+, power during your turn) + LB4 header, +3000, and a CONT grant (action 88 amount 3, D-LBT03/066#0 entry) of hidden row #3 with duration \"during your turn\" 0x80000 as the real D-BT10/035#0 grant"
+   }
+  }
+ },
+ "EB07/003": {
+  "rows": {
+   "0": {
+    "from": "BT09/007#1",
+    "steps": {
+     "1": "D-BT02/039#0:0",
+     "2": "D-BT05/009#0:1"
+    },
+    "set": {
+     "keyword": 26,
+     "active_kind": 1,
+     "active_value": 4,
+     "steps[0].costs[1].filter_value": 14653,
+     "steps[1].effects[0].target_number": 5,
+     "steps[2].selects[0].number": "0x20001",
+     "steps[2].selects[0].chooser": 0
+    },
+    "text": "{ACT}{LB:4}(This ability is active if you have four or more damage):[{CB:1} & Choose a card named \"Battle Sister, Monaka\" from your hand, and discard it] Look at five cards from the top of your deck, search for two cards from among them, put them into your hand, and put the rest on the bottom of your deck in any order.",
+    "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:1}，あなたの手札から「バトルシスター もなか」を１枚選び、捨てる]あなたの山札の上から５枚見て、カードを２枚探し、手札に加え、残りのカードを山札の下に好きな順番で置く。",
+    "_note": "BT09/007#1 (ACT VC, CB1 + discard a card named \"Battle Sister, Monaka\" = filter 1 own id) + LB4 header; look at 5 (D-BT02/039#0 step 0), choose exactly two (select 0x20001 without the \"up to\" chooser 256, as D-BT04/071#0 / BT06/025#1) -> hand, rest to the bottom in any order. VC as the JP text (【起】【(V)】); the EN print omits the circle"
+   }
+  }
+ },
+ "EB07/007": {
+  "rows": {
+   "1": {
+    "from": "BT01/019#1",
+    "text": "{AUTO}:[Choose an <<Oracle Think Tank>> from your hand, and discard it] When this unit is placed on {GC}, you may pay the cost. If you do, choose one of your <<Oracle Think Tank>> that is being attacked, and that unit cannot be hit until end of that battle.",
+    "text_jp": "{AUTO}：[あなたの手札から《オラクルシンクタンク》を１枚選び、捨てる]このユニットが{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされている《オラクルシンクタンク》を１枚選び、そのバトル中、そのユニットは、ヒットされない。",
+    "_note": "same text as BT01/019#1 (Battle Sister, Chocolat, the OTT perfect guard)"
+   }
+  }
+ },
+ "EB07/034": {
+  "rows": {
+   "0": {
+    "from": "BT02/068#0",
+    "text": "{ACT}{{RC}}:[Put this unit into your soul] If you have an <<Oracle Think Tank>> vanguard, draw up to one card.",
+    "text_jp": "{ACT}【{RC}】：[このユニットをソウルに置く]あなたの《オラクルシンクタンク》のヴァンガードがいるなら、１枚まで引く。",
+    "_note": "reprint BT02/068#0 rows, except the \"you may\" Yes/No prompt (select 0x10020, empty text panel on a new card): two-option choice select 0x10004 from D-BT07/005#0 step 1 (the game's own \"you may draw\" choice) + labels; the draw keeps cond_kind 18 = option 0",
+    "entries": {
+     "steps[1].selects[0]": "D-BT07/005#0:steps[1].selects[0]"
+    }
+   }
+  },
+  "fields": {
+   "choices": [
+    {
+     "ability": 0,
+     "step": 1,
+     "options": [
+      {
+       "en": "Draw a card.",
+       "jp": "1枚引く"
+      },
+      {
+       "en": "Don't draw.",
+       "jp": "引かない"
+      }
+     ],
+     "label_ids": [
+      1714,
+      1715
+     ]
+    }
+   ],
+   "names": {
+    "zh-hans": "通灵鸟",
+    "zh-hant": "通靈鳥"
+   }
+  }
+ },
+ "TD12/002": {
+  "fields": {
+   "names": {
+    "zh-hans": "超次元机器人 大勇者",
+    "zh-hant": "超次元機器人 大勇者"
+   }
+  }
+ },
+ "TD12/003": {
+  "fields": {
+   "names": {
+    "zh-hans": "电星合体 宇宙大帝",
+    "zh-hant": "電星合體 宇宙大帝"
+   }
+  }
+ },
+ "TD12/005": {
+  "fields": {
+   "names": {
+    "zh-hans": "次元机器人 大飞龙号",
+    "zh-hant": "次元機器人 大飛龍號"
+   }
+  }
+ },
+ "TD12/007": {
+  "fields": {
+   "names": {
+    "zh-hans": "超次元机器人 大小姐",
+    "zh-hant": "超次元機器人 大小姐"
+   }
+  }
+ },
+ "TD12/009": {
+  "fields": {
+   "names": {
+    "zh-hans": "歌者机 雏菊",
+    "zh-hant": "歌者機 雛菊"
+   }
+  }
+ },
+ "TD12/012": {
+  "fields": {
+   "names": {
+    "zh-hans": "次元机器人 大水手号",
+    "zh-hant": "次元機器人 大水手號"
+   }
+  }
+ },
+ "TD12/013": {
+  "fields": {
+   "names": {
+    "zh-hans": "次元机器人 小勇者",
+    "zh-hant": "次元機器人 小勇者"
+   }
+  }
+ },
+ "TD12/014": {
+  "fields": {
+   "names": {
+    "zh-hans": "次元机器人 大战役号",
+    "zh-hant": "次元機器人 大戰役號"
+   }
+  }
+ },
+ "EB08/004": {
+  "fields": {
+   "names": {
+    "zh-hans": "阿修罗･凯撒",
+    "zh-hant": "阿修羅･凱撒"
+   }
+  }
+ },
+ "EB08/005": {
+  "fields": {
+   "names": {
+    "zh-hans": "星･睿智宙蓝",
+    "zh-hant": "星･睿智宙藍"
+   }
+  }
+ },
+ "EB08/010": {
+  "fields": {
+   "names": {
+    "zh-hans": "灭绝杰克",
+    "zh-hant": "滅絕傑克"
+   }
+  }
+ },
+ "EB08/014": {
+  "fields": {
+   "names": {
+    "zh-hans": "睿智宙蓝",
+    "zh-hant": "睿智宙藍"
+   }
+  }
+ },
+ "EB08/018": {
+  "fields": {
+   "names": {
+    "zh-hans": "肌肉大力神",
+    "zh-hant": "肌肉大力神"
+   }
+  }
+ },
+ "EB08/019": {
+  "fields": {
+   "names": {
+    "zh-hans": "铁球",
+    "zh-hant": "鐵球"
+   }
+  }
+ },
+ "EB08/020": {
+  "fields": {
+   "names": {
+    "zh-hans": "饥饿蛋人",
+    "zh-hant": "饑餓蛋人"
+   }
+  }
+ },
+ "EB08/021": {
+  "fields": {
+   "names": {
+    "zh-hans": "强硬小子",
+    "zh-hant": "強硬小子"
+   }
+  }
+ },
+ "EB08/022": {
+  "fields": {
+   "names": {
+    "zh-hans": "绿洲少女",
+    "zh-hant": "綠洲少女"
+   }
+  }
+ },
+ "EB08/023": {
+  "fields": {
+   "names": {
+    "zh-hans": "陶俑机修工",
+    "zh-hant": "陶俑機修工"
+   }
+  }
+ },
+ "EB08/025": {
+  "fields": {
+   "names": {
+    "zh-hans": "全能报道员",
+    "zh-hant": "全能報道員"
+   }
+  }
+ },
+ "EB08/026": {
+  "fields": {
+   "names": {
+    "zh-hans": "装甲宙蓝",
+    "zh-hant": "裝甲宙藍"
+   }
+  }
+ },
+ "EB08/028": {
+  "fields": {
+   "names": {
+    "zh-hans": "门徒宙蓝",
+    "zh-hant": "門徒宙藍"
+   }
+  }
+ },
+ "EB08/030": {
+  "fields": {
+   "names": {
+    "zh-hans": "闪耀小姐",
+    "zh-hant": "閃耀小姐"
+   }
+  }
+ },
+ "EB08/032": {
+  "fields": {
+   "names": {
+    "zh-hans": "The･锣",
+    "zh-hant": "The･鑼"
+   }
+  }
+ },
+ "EB08/035": {
+  "fields": {
+   "names": {
+    "zh-hans": "战斗引发者",
+    "zh-hant": "戰鬥引發者"
+   }
+  }
+ },
+ "EB07/008": {
+  "fields": {
+   "names": {
+    "zh-hans": "帝国皇女",
+    "zh-hant": "帝國皇女"
+   }
+  }
+ },
+ "EB07/009": {
+  "fields": {
+   "names": {
+    "zh-hans": "邪眼的美姬 尤瑞艾莉",
+    "zh-hant": "邪眼的美姬 尤瑞艾莉"
+   }
+  }
+ },
+ "EB07/012": {
+  "fields": {
+   "names": {
+    "zh-hans": "战斗修女 马卡龙",
+    "zh-hant": "戰鬥修女 馬卡龍"
+   }
+  }
+ },
+ "EB07/013": {
+  "fields": {
+   "names": {
+    "zh-hans": "应许之女",
+    "zh-hant": "應許之女"
+   }
+  }
+ },
+ "EB07/015": {
+  "fields": {
+   "names": {
+    "zh-hans": "小女巫 璐璐",
+    "zh-hant": "小女巫 璐璐"
+   }
+  }
+ },
+ "EB07/017": {
+  "fields": {
+   "names": {
+    "zh-hans": "战斗修女 果派",
+    "zh-hant": "戰鬥修女 果派"
+   }
+  }
+ },
+ "EB07/019": {
+  "fields": {
+   "names": {
+    "zh-hans": "蓝鳞鹿",
+    "zh-hant": "藍鱗鹿"
+   }
+  }
+ },
+ "EB07/020": {
+  "fields": {
+   "names": {
+    "zh-hans": "新月之夜的阴阳师",
+    "zh-hant": "新月之夜的陰陽師"
+   }
+  }
+ },
+ "EB07/021": {
+  "fields": {
+   "names": {
+    "zh-hans": "神谕守护者 双子",
+    "zh-hant": "神諭守護者 雙子"
+   }
+  }
+ },
+ "EB07/022": {
+  "fields": {
+   "names": {
+    "zh-hans": "圆环魔法师",
+    "zh-hant": "圓環魔法師"
+   }
+  }
+ },
+ "EB07/023": {
+  "fields": {
+   "names": {
+    "zh-hans": "战斗修女 蛋糕卷",
+    "zh-hant": "戰鬥修女 蛋糕卷"
+   }
+  }
+ },
+ "EB07/025": {
+  "fields": {
+   "names": {
+    "zh-hans": "战斗修女 枫糖",
+    "zh-hant": "戰鬥修女 楓糖"
+   }
+  }
+ },
+ "EB07/026": {
+  "fields": {
+   "names": {
+    "zh-hans": "花瓣妖精",
+    "zh-hant": "花瓣妖精"
+   }
+  }
+ },
+ "EB07/028": {
+  "fields": {
+   "names": {
+    "zh-hans": "幸运鸟",
+    "zh-hant": "幸運鳥"
+   }
+  }
+ },
+ "EB07/029": {
+  "fields": {
+   "names": {
+    "zh-hans": "战斗修女 姜汁",
+    "zh-hant": "戰鬥修女 薑汁"
+   }
+  }
+ },
+ "EB07/030": {
+  "fields": {
+   "names": {
+    "zh-hans": "奇迹小子",
+    "zh-hant": "奇跡小子"
+   }
+  }
+ },
+ "EB07/031": {
+  "fields": {
+   "names": {
+    "zh-hans": "战斗修女 提拉米苏",
+    "zh-hant": "戰鬥修女 提拉米蘇"
+   }
+  }
+ },
+ "EB07/032": {
+  "fields": {
+   "names": {
+    "zh-hans": "战斗修女 阿萨姆",
+    "zh-hant": "戰鬥修女 阿薩姆"
+   }
+  }
+ },
+ "EB07/033": {
+  "fields": {
+   "names": {
+    "zh-hans": "战斗修女 茶",
+    "zh-hant": "戰鬥修女 茶"
+   }
+  }
+ },
+ "EB07/035": {
+  "fields": {
+   "names": {
+    "zh-hans": "菱形魔法师",
+    "zh-hant": "菱形魔法師"
+   }
+  }
+ }
+}

@@ -1,0 +1,93 @@
+{
+  "code": "G-BT09/008",
+  "id": 22828,
+  "base": "BT01/020",
+  "ability_table": "BT09",
+  "name": "Great Hero, Rising Supernova",
+  "name_jp": "大英雄 ライジング・スーパーノヴァ",
+  "reading_jp": "大英雄 ライジング・スーパーノヴァ",
+  "flavor": "",
+  "illustrator": "touge369",
+  "art": "../../art/printed/G-BT09_008_en.png",
+  "art_jp": "../../art/printed/G-BT09_008_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 10,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:14747#1",
+      "set": {
+        "steps[0].effects[0].target_filter_value": 22828,
+        "steps[1].effects[0].action": 88,
+        "steps[1].effects[0].amount": 2,
+        "steps[1].effects_count": 2,
+        "steps[1].effects[1].index": 1,
+        "steps[1].effects[1].action": 949,
+        "steps[1].effects[1].amount": 2,
+        "steps[1].effects[1].target": "0x1b0000",
+        "steps[0].effects_count": 0,
+        "steps[1].selects[0].number": 62324737,
+        "steps[2].conditions[0].filter": 8,
+        "steps[2].conditions[0].filter_value": 202
+      },
+      "_note": "Super row 14747#1 (attacks a vanguard, may turn a G card face up: up to 951 of your RGs become charging (row 2); 4+ charging RGs (filter 8 = 202) -> all your units +10000 EOT); their 905 dropped",
+      "_close": "exact (number 951, G test engine; charging = importer STATES marker)",
+      "text": "{AUTO}{{VC}}:[Choose a face down card from your G zone, and turn it face up] When this unit attacks a vanguard, you may pay the cost. If you do, choose up to the same number of your rear-guards as the number of face up \"Great Hero, Rising Supernova\" in your G zone, they become charging, and if four or more of your rear-guards are charging, all of your units get {POWER}10000 until end of turn. (Units without the charge ability can be charging too)",
+      "text_jp": "{AUTO}【{VC}】：[あなたのＧゾーンから裏のカードを１枚選び、表にする]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、あなたのリアガードをＧゾーンの表の「大英雄 ライジング・スーパーノヴァ」と同じ枚数まで選び、突撃状態にし、あなたの突撃状態のリアガードが４枚以上なら、そのターン中、あなたのユニットすべての{POWER}10000。（突撃を持たないユニットも突撃状態にできる）",
+      "_hand": true
+    },
+    {
+      "from": "D-LBT03/001#1",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "keyword": 202,
+        "triggers[0].join": 3,
+        "triggers[0].event": 299,
+        "triggers[1].join": 2,
+        "triggers[1].event": 21,
+        "triggers[2].join": 2,
+        "triggers[2].event": 417
+      },
+      "_note": "charging (state 2) marker row: keyword 202, end of its battle -> deck bottom (D-LBT03/001#1)",
+      "_close": "exact (importer STATES marker)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Ogre"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GBT09_008EN",
+    "base_score": 203
+  }
+}

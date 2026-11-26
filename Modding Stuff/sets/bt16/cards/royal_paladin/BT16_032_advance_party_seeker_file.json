@@ -1,0 +1,80 @@
+{
+  "code": "BT16/032",
+  "id": 17832,
+  "base": "BT03/036",
+  "ability_table": "BT09",
+  "name": "Advance Party Seeker, File",
+  "name_jp": "先陣の探索者 ファイル",
+  "reading_jp": "先陣の探索者 ファイル",
+  "flavor": "",
+  "illustrator": "かわすみ",
+  "art": "../../art/printed/BT16_032_en.png",
+  "art_jp": "../../art/printed/BT16_032_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT04/002#0",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].join": 1,
+        "triggers[0].event": 908,
+        "triggers[1].join": 0,
+        "triggers[1].event": 0,
+        "steps[0].selects[0].number": "0x10002",
+        "steps[0].selects[0].place": 0,
+        "steps[0].selects[0].grade": 0,
+        "steps[0].selects[0].grade_compare": 0,
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 1,
+        "steps[0].selects[0].filter_value": 17445,
+        "circle_count": 1,
+        "circle": 2,
+        "flags": "0x10000"
+      },
+      "_note": "BT04/002#0 (deck search, call, shuffle) on event 908: [put this unit into your soul] (may pay), up to one Blaster Blade Seeker called",
+      "entries": {
+        "steps[0].costs[0]": "BT02/048#0:steps[0].costs[0]"
+      },
+      "text": "{AUTO}{{RC}}:[Put this unit into your soul] When your vanguard Legion, you may pay the cost. If you do, search your deck for up to one card named \"Blaster Blade Seeker\", call it to {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]あなたのヴァンガードが双闘した時、コストを払ってよい。払ったら、あなたの山札から「ブラスター・ブレード・探索者」を１枚まで探し、{RC}にコールし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT16_032EN",
+    "base_score": 203
+  }
+}

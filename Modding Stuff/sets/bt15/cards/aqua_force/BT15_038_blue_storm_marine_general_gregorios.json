@@ -1,0 +1,53 @@
+{
+  "code": "BT15/038",
+  "id": 17638,
+  "base": "BT09/025",
+  "ability_table": "BT09",
+  "name": "Blue Storm Marine General, Gregorios",
+  "name_jp": "蒼嵐水将 グレゴリオス",
+  "reading_jp": "蒼嵐水将 グレゴリオス",
+  "flavor": "We are the Blue Storm Fleet, not to be taken lightly.",
+  "illustrator": "三好載克",
+  "art": "../../art/printed/BT15_038_en.png",
+  "art_jp": "../../art/printed/BT15_038_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 1,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT05/014#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 401
+      },
+      "text": "{AUTO}{{RC}}:When this unit attacks, if you have a vanguard with \"Blue Storm\" in its card name, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがアタックした時、あなたのカード名に「蒼嵐」を含むヴァンガードがいるなら、そのバトル中、このユニットの{POWER}3000。",
+      "_todo": true,
+      "_auto": "same shape as BT05/014#0: \"Blaster\"->\"Blue Storm\" at steps[0].conditions[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Aquaroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT15_038EN",
+    "base_score": 209
+  }
+}

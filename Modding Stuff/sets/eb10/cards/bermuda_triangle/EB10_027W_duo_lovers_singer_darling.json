@@ -1,0 +1,61 @@
+{
+  "code": "EB10/027W",
+  "id": 16927,
+  "base": "EB02/014",
+  "ability_table": "BT09",
+  "name": "Duo Lovers Singer, Darling",
+  "name_jp": "Duo 親愛の歌声 ダーリング",
+  "reading_jp": "Duo 親愛の歌声 ダーリング",
+  "flavor": "",
+  "illustrator": "にもし",
+  "art": "../../art/printed/EB10_027W_en.png",
+  "art_jp": "../../art/printed/EB10_027W_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "EB02/014#1",
+      "entries": {
+        "steps[1].selects[1]": "BT07/017#1:steps[1].selects[0]"
+      },
+      "set": {
+        "steps": 2,
+        "steps[1].selects[0].filter": 2,
+        "steps[1].selects[0].filter_value": 407,
+        "steps[1].selects[1].zone": "0x3001f",
+        "steps[1].selects[1].number": 1,
+        "steps[1].selects[1].chooser": 0,
+        "steps[1].selects[1].place": 0,
+        "steps[1].effects[0].target": "0x1c0000",
+        "steps[1].effects[0].action": 28
+      },
+      "_note": "EB02/014#1 (ACT RC [soul this], Bermuda Triangle vanguard) in ONE step: select 0 = a rear-guard with Duo (part 407), select 1 = all your rear-guards with its name (zone 0x3001f, number 1 = all; includes the chosen one), effect = list 1 (0x1c0000) back to hand. Was 2 steps (return the chosen one, then 0x3001f): the game purges chosen-list cards that moved before every select, so the step-2 name search matched nothing.",
+      "_close": "hand: 'one of your units' is chosen among rear-guards (a vanguard cannot return; the text then says 'that rear-guard')",
+      "text": "{ACT}{{RC}}:[Put this unit into your soul] If you have a <<Bermuda Triangle>> vanguard, choose one of your units with \"Duo\" in its card name, return all units with the same name as that rear-guard to your hand.",
+      "text_jp": "{ACT}【{RC}】：[このユニットをソウルに置く]あなたの《バミューダ△》のヴァンガードがいるなら、あなたのカード名に「Duo」を含むユニットを１枚選び、あなたのそのユニットと同名のリアガードを手札にすべて戻す。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "EB10/027B"
+}

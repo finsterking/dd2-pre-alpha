@@ -1,0 +1,71 @@
+{
+  "code": "EB09/014",
+  "id": 17534,
+  "base": "BT01/049",
+  "ability_table": "BT09",
+  "name": "Nouvelleroman Dragon",
+  "name_jp": "ヌーベルロマン・ドラゴン",
+  "reading_jp": "ヌーベルロマン・ドラゴン",
+  "flavor": "",
+  "illustrator": "田口美穂",
+  "art": "../../art/printed/EB09_014_en.png",
+  "art_jp": "../../art/printed/EB09_014_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 60,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0087#0",
+      "entries": {
+        "steps[0].costs[0]": "D-LBT01/035#0:steps[0].costs[0]",
+        "steps[0].selects[0]": "BT04/075#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT04/075#1:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT04/075#1:steps[0].effects[1]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 1,
+        "steps[0].costs[0].filter_value": 17521,
+        "steps[0].costs[0].filter2": 0,
+        "steps[0].costs[0].filter2_value": 0,
+        "steps[0].conditions[0].filter_value": 8,
+        "steps[0].selects[0].zone": "0x50009",
+        "steps[0].selects[0].filter": 16,
+        "steps[0].selects[0].filter_value": 8,
+        "steps[0].selects[0].grade": 3,
+        "steps[0].selects[0].grade_compare": 1,
+        "steps[0].selects[0].number": "0x10001"
+      },
+      "_note": "PR/0087#0 (placed on VC or RC, <<clan>> vanguard) with D-LBT01/035#0's cost (reveal a card from the hand, put it on top of the deck; cost 0x10014) for \"Transcendence Dragon, Dragonic Nouvelle Vague\": up to one grade 3 or greater Kagero from the deck to the hand (BT04/075#1), shuffle",
+      "text": "{AUTO}:[Choose a card named \"Transcendence Dragon, Dragonic Nouvelle Vague\" from your hand, reveal it to your opponent, and put it on the top of your deck] When this unit is placed on {VC} or {RC}, if you have a <<Kagero>> vanguard, you may pay the cost. If you do, search your deck for up to one grade 3 or greater <<Kagero>>, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}：[あなたの手札から「超越龍 ドラゴニック・ヌーベルバーグ」を１枚選び、相手に見せ、山札の上に置く]このユニットが{VC}か{RC}に登場した時、あなたの《かげろう》のヴァンガードがいるなら、コストを払ってよい。払ったら、あなたの山札からグレード３以上の《かげろう》を１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Flame Dragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "EB09_014EN",
+    "base_score": 203
+  }
+}

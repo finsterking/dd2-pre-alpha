@@ -1,0 +1,252 @@
+{
+ "deck": "146",
+ "games": 40,
+ "wins": 31,
+ "rounds": [
+  {
+   "round": 1,
+   "games": 10,
+   "wins": 5,
+   "tested": [
+    "patch trigger_hit"
+   ],
+   "kept": [],
+   "at": "2026-11-15 13:39"
+  },
+  {
+   "round": 2,
+   "games": 10,
+   "wins": 9,
+   "tested": [
+    "patch guard_at4"
+   ],
+   "kept": [],
+   "at": "2026-11-15 13:40"
+  },
+  {
+   "round": 3,
+   "games": 10,
+   "wins": 9,
+   "tested": [
+    "patch no_reride3"
+   ],
+   "kept": [],
+   "at": "2026-11-15 13:40"
+  },
+  {
+   "round": 4,
+   "games": 10,
+   "wins": 8,
+   "tested": [
+    "act_yes BT04/001 1"
+   ],
+   "kept": [],
+   "at": "2026-11-15 13:41"
+  }
+ ],
+ "mistakes": {
+  "coach guard: chose no (more) guard, better guard": {
+   "times": 3,
+   "games": 3,
+   "gap": 33.89,
+   "cand": [
+    "patch",
+    "guard_at4"
+   ],
+   "last": 38
+  },
+  "coach trigger: chose power to a standing unit, better power to the attacker": {
+   "times": 3,
+   "games": 3,
+   "gap": 40.01,
+   "cand": [
+    "patch",
+    "trigger_hit"
+   ],
+   "last": 15
+  },
+  "coach guard: chose guard, better no (more) guard": {
+   "times": 8,
+   "games": 5,
+   "gap": 72.51,
+   "cand": null,
+   "last": 34
+  },
+  "coach main: chose end main phase, better call to front": {
+   "times": 19,
+   "games": 13,
+   "gap": 340.84,
+   "cand": null,
+   "last": 38
+  },
+  "coach main: chose call to back, better act (BT04/001 #1 Phantom Blaster Dragon)": {
+   "times": 2,
+   "games": 2,
+   "gap": 21.34,
+   "cand": [
+    "act_yes",
+    "BT04/001",
+    1
+   ],
+   "last": 37
+  },
+  "coach main: chose end main phase, better call to back": {
+   "times": 16,
+   "games": 10,
+   "gap": 183.38,
+   "cand": null,
+   "last": 36
+  },
+  "coach guard: chose guard, better guard": {
+   "times": 2,
+   "games": 2,
+   "gap": 48.18,
+   "cand": null,
+   "last": 38
+  },
+  "coach attack: chose RG attacks VG boosted, better VG attacks VG unboosted": {
+   "times": 1,
+   "games": 1,
+   "gap": 7.76,
+   "cand": null,
+   "last": 14
+  },
+  "coach attack: chose RG attacks VG boosted, better VG attacks VG boosted": {
+   "times": 3,
+   "games": 3,
+   "gap": 46.74,
+   "cand": null,
+   "last": 20
+  },
+  "coach main: chose call to front, better call to front": {
+   "times": 3,
+   "games": 2,
+   "gap": 11.53,
+   "cand": null,
+   "last": 16
+  },
+  "coach attack: chose RG attacks VG unboosted, better RG attacks VG boosted": {
+   "times": 2,
+   "games": 2,
+   "gap": 23.21,
+   "cand": null,
+   "last": 39
+  },
+  "coach attack: chose RG attacks VG unboosted, better VG attacks VG boosted": {
+   "times": 2,
+   "games": 2,
+   "gap": 15.67,
+   "cand": null,
+   "last": 28
+  },
+  "coach ride: chose ride, better no ride": {
+   "times": 3,
+   "games": 3,
+   "gap": 10.85,
+   "cand": [
+    "patch",
+    "no_reride3"
+   ],
+   "last": 31
+  },
+  "coach main: chose call to back, better call to back": {
+   "times": 2,
+   "games": 2,
+   "gap": 23.72,
+   "cand": null,
+   "last": 38
+  },
+  "coach main: chose call to front, better call to back": {
+   "times": 1,
+   "games": 1,
+   "gap": 16.16,
+   "cand": null,
+   "last": 27
+  },
+  "coach attack: chose VG attacks VG boosted, better VG attacks VG unboosted": {
+   "times": 1,
+   "games": 1,
+   "gap": 8.22,
+   "cand": null,
+   "last": 29
+  }
+ },
+ "tested": {
+  "patch trigger_hit": {
+   "seen": 2,
+   "n": 200,
+   "base": 156,
+   "with": 143,
+   "up": 1,
+   "down": 14,
+   "z": -3.36,
+   "at_game": 10,
+   "tries": 1,
+   "seeds": [
+    31,
+    37
+   ],
+   "kept": false
+  },
+  "patch guard_at4": {
+   "seen": 2,
+   "n": 200,
+   "base": 156,
+   "with": 156,
+   "up": 3,
+   "down": 3,
+   "z": 0.0,
+   "at_game": 20,
+   "tries": 1,
+   "seeds": [
+    31,
+    37
+   ],
+   "kept": false
+  },
+  "patch no_reride3": {
+   "seen": 2,
+   "n": 200,
+   "base": 156,
+   "with": 126,
+   "up": 0,
+   "down": 30,
+   "z": -5.48,
+   "at_game": 30,
+   "tries": 1,
+   "seeds": [
+    31,
+    37
+   ],
+   "kept": false
+  },
+  "act_yes BT04/001 1": {
+   "seen": 2,
+   "n": 200,
+   "base": 156,
+   "with": 130,
+   "up": 2,
+   "down": 28,
+   "z": -4.75,
+   "at_game": 40,
+   "tries": 1,
+   "seeds": [
+    31,
+    37
+   ],
+   "kept": false
+  }
+ },
+ "kept": {
+  "rules": [],
+  "picks": [],
+  "patches": []
+ },
+ "learned": [],
+ "file_sig": "override:e56b4b5b3a7a",
+ "name": "146 Phantom Blaster Overlord (vintage)",
+ "ai": 1810,
+ "reg": "vintage",
+ "p2": "greedy",
+ "vs": "146"
+}

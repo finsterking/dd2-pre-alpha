@@ -1,0 +1,80 @@
+{
+  "code": "G-BT10/006",
+  "id": 25106,
+  "base": "BT09/006",
+  "ability_table": "BT09",
+  "name": "Golden Holy Sword, Gurguit",
+  "name_jp": "黄金の聖剣 グルグウィント",
+  "reading_jp": "黄金の聖剣 グルグウィント",
+  "flavor": "",
+  "illustrator": "えびら",
+  "art": "../../art/printed/G-BT10_006_en.png",
+  "art_jp": "../../art/printed/G-BT10_006_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15576#0",
+      "_note": "Super mod row G-BT10/006#0 (their card 15576), imported as is; remapped keyword = 16, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[1].kind = 1000, steps[0].conditions[1].zone = 0, steps[0].conditions[1].subject = 50",
+      "set": {
+        "keyword": 16,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 1000,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].subject": 50
+      },
+      "text": "{CONT}{{VC}}{GB:2} Unite (Active if you have called two or more cards to {RC} or {GC} during this turn):All of your rear-guards get \"Intercept ({i:37})\" and \"{CONT}{{RC}}:During the battle that your vanguard was attacked, this unit can intercept ({i:37}) from the back row.\".",
+      "text_jp": "{CONT}【{VC}】{GB:2}結束（このターン中、あなたが{RC}か{GC}に２枚以上コールしていれば有効）：あなたのリアガードすべてに、『インターセプト』と『{CONT}【{RC}】：あなたのヴァンガードがアタックされたバトル中、このユニットは後列からインターセプトできる。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:15576#1",
+      "_note": "Super mod row G-BT10/006#1 (their card 15576), imported as is; remapped steps[2].conditions[0].filter = 8, steps[2].conditions[0].filter_value = 59, steps[3].conditions[0].filter = 8, steps[3].conditions[0].filter_value = 59",
+      "set": {
+        "steps[2].conditions[0].filter": 8,
+        "steps[2].conditions[0].filter_value": 59,
+        "steps[3].conditions[0].filter": 8,
+        "steps[3].conditions[0].filter_value": 59
+      },
+      "text": "{AUTO}{{VC}}:[{CB:1} & {SB:1}] When your G unit {i:30} during your turn, you may pay the cost. If you do, look at four cards from the top of your deck, call a card from among them to {RC}, shuffle your deck, and if you called a unit with the unite ability, look at the top card of your deck, and call it to {RC} as {REST}.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}，{SB:1}]あなたのターン中、あなたのＧユニットが{i:30}した時、コストを払ってよい。払ったら、あなたの山札の上から４枚見て、１枚を{RC}にコールし、山札をシャッフルし、結束能力を持つユニットをコールしたら、山札の上から１枚見て、{RC}に{REST}でコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:15576#2",
+      "_note": "Super mod hidden row G-BT10/006#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GBT10_006EN",
+    "base_score": 209
+  }
+}

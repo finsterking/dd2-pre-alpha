@@ -1,0 +1,89 @@
+{
+  "code": "G-BT08/023",
+  "id": 22693,
+  "base": "BT03/018",
+  "ability_table": "BT09",
+  "name": "Knight of Persistence, Fulgenius",
+  "name_jp": "貫徹の騎士 フルゲニウス",
+  "reading_jp": "貫徹の騎士 フルゲニウス",
+  "flavor": "",
+  "illustrator": "いけだ",
+  "art": "../../art/printed/G-BT08_023_en.png",
+  "art_jp": "../../art/printed/G-BT08_023_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14476#0",
+      "_note": "Super mod row G-BT08/023#0 (their card 14476), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].effects[0].action = 918, steps[0].effects[0].cond_kind = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "{AUTO}{{VC}}{GB:1} Brave (This ability is active when you have three or less cards in your hand):When this unit attacks a vanguard, this unit gets {POWER}5000 for each of your grade 2 rear-guards until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】{GB:1}勇敢（手札が３枚以下で有効）：このユニットがヴァンガードにアタックした時、そのバトル中、あなたのグレード２のリアガード１枚につき、このユニットの{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "super:14476#1",
+      "_note": "Super mod row G-BT08/023#1 (their card 14476), imported as is; remapped steps[1].conditions[0].filter = 8, steps[1].conditions[0].filter_value = 57",
+      "set": {
+        "steps[1].conditions[0].filter": 8,
+        "steps[1].conditions[0].filter_value": 57
+      },
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {VC}, you may pay the cost. If you do, search your deck for up to one grade 2 card, call it to {RC}, shuffle your deck, and if that unit has the brave ability, at the end of that turn, you may return that unit to your hand.",
+      "text_jp": "{AUTO}：[手札から１枚選び、捨てる]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、山札からグレード２のカードを１枚まで探し、{RC}にコールし、山札をシャッフルし、そのユニットが勇敢能力を持つなら、そのターンの終了時、そのユニットを手札に戻してよい。",
+      "_hand": true
+    },
+    {
+      "from": "super:14476#2",
+      "_note": "Super mod hidden row G-BT08/023#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 57
+      },
+      "_close": "exact",
+      "_note": "Brave marker row: keyword 57 (filter 8 = 57 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT08_023EN",
+    "base_score": 203
+  }
+}

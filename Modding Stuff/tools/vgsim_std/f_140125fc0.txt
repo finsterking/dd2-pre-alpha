@@ -1,0 +1,13 @@
+; sub_140125fc0  0x140125fc0-0x140125fd8  (24 bytes, bounds guessed: no .pdata entry)
+  140125fc0  movsx edx, cx
+  140125fc3  sub edx, 2
+  140125fc6  je loc_140125fd5
+  140125fc8  sub edx, 3
+  140125fcb  je loc_140125fd5
+  140125fcd  cmp edx, 1
+  140125fd0  je loc_140125fd5
+  140125fd2  xor al, al
+  140125fd4  ret
+loc_140125fd5:
+  140125fd5  mov al, 1
+  140125fd7  ret

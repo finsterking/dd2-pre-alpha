@@ -1,0 +1,261 @@
+{
+ "deck": "137",
+ "games": 40,
+ "wins": 25,
+ "rounds": [
+  {
+   "round": 1,
+   "games": 10,
+   "wins": 6,
+   "tested": [
+    "patch guard_enough5"
+   ],
+   "kept": [],
+   "at": "2026-11-15 13:07"
+  },
+  {
+   "round": 2,
+   "games": 10,
+   "wins": 7,
+   "tested": [
+    "patch guard_enough5"
+   ],
+   "kept": [],
+   "at": "2026-11-15 13:08"
+  },
+  {
+   "round": 3,
+   "games": 10,
+   "wins": 7,
+   "tested": [
+    "act_yes BT04/029 0"
+   ],
+   "kept": [],
+   "at": "2026-11-15 13:09"
+  },
+  {
+   "round": 4,
+   "games": 10,
+   "wins": 5,
+   "tested": [
+    "patch trigger_hit"
+   ],
+   "kept": [],
+   "at": "2026-11-15 13:09"
+  }
+ ],
+ "mistakes": {
+  "coach trigger: chose power to a standing unit, better power to a rested unit": {
+   "times": 5,
+   "games": 5,
+   "gap": 112.32,
+   "cand": null,
+   "last": 29
+  },
+  "coach main: chose end main phase, better call to front": {
+   "times": 9,
+   "games": 6,
+   "gap": 127.58,
+   "cand": null,
+   "last": 37
+  },
+  "coach guard: chose no (more) guard, better intercept": {
+   "times": 2,
+   "games": 2,
+   "gap": 2.1,
+   "cand": null,
+   "last": 40
+  },
+  "coach guard: chose guard, better no (more) guard": {
+   "times": 14,
+   "games": 13,
+   "gap": 462.83,
+   "cand": [
+    "patch",
+    "guard_enough5"
+   ],
+   "last": 35
+  },
+  "coach attack: chose RG attacks VG boosted, better VG attacks VG boosted": {
+   "times": 6,
+   "games": 5,
+   "gap": 47.0,
+   "cand": null,
+   "last": 21
+  },
+  "coach ab_cost: chose cost, better cost (BT04/014 #1 Diamond Ace)": {
+   "times": 3,
+   "games": 3,
+   "gap": 89.16,
+   "cand": null,
+   "last": 28
+  },
+  "coach ride: chose ride, better no ride": {
+   "times": 1,
+   "games": 1,
+   "gap": 49.92,
+   "cand": [
+    "patch",
+    "no_reride3"
+   ],
+   "last": 10
+  },
+  "coach trigger: chose power to a standing unit, better power to the attacker": {
+   "times": 2,
+   "games": 2,
+   "gap": 45.72,
+   "cand": [
+    "patch",
+    "trigger_hit"
+   ],
+   "last": 38
+  },
+  "coach ab_select: chose pick, better pick (BT04/013 #0 Cosmo Beak)": {
+   "times": 2,
+   "games": 2,
+   "gap": 22.98,
+   "cand": null,
+   "last": 29
+  },
+  "coach attack: chose VG attacks VG boosted, better RG attacks VG boosted": {
+   "times": 1,
+   "games": 1,
+   "gap": 30.19,
+   "cand": null,
+   "last": 11
+  },
+  "coach main: chose call to front, better call to back": {
+   "times": 3,
+   "games": 3,
+   "gap": 27.99,
+   "cand": null,
+   "last": 33
+  },
+  "coach main: chose end main phase, better call to back": {
+   "times": 4,
+   "games": 4,
+   "gap": 56.95,
+   "cand": null,
+   "last": 31
+  },
+  "coach attack: chose RG attacks VG unboosted, better VG attacks VG boosted": {
+   "times": 1,
+   "games": 1,
+   "gap": 15.8,
+   "cand": null,
+   "last": 18
+  },
+  "coach main: chose end main phase, better act (BT04/029 #0 Cosmo Roar)": {
+   "times": 2,
+   "games": 2,
+   "gap": 71.39,
+   "cand": [
+    "act_yes",
+    "BT04/029",
+    0
+   ],
+   "last": 28
+  },
+  "coach main: chose call to back, better call to front": {
+   "times": 1,
+   "games": 1,
+   "gap": 32.12,
+   "cand": null,
+   "last": 28
+  },
+  "coach guard: chose intercept, better no (more) guard": {
+   "times": 2,
+   "games": 2,
+   "gap": 10.84,
+   "cand": null,
+   "last": 33
+  },
+  "coach main: chose act, better call to back (BT05/075 #0 Guide Dolphin)": {
+   "times": 1,
+   "games": 1,
+   "gap": 1.04,
+   "cand": [
+    "act_no",
+    "BT05/075",
+    0
+   ],
+   "last": 33
+  },
+  "coach main: chose call to front, better call to front": {
+   "times": 2,
+   "games": 2,
+   "gap": 2.45,
+   "cand": null,
+   "last": 34
+  },
+  "coach attack: chose VG attacks VG boosted, better RG attacks RG boosted": {
+   "times": 1,
+   "games": 1,
+   "gap": 6.77,
+   "cand": null,
+   "last": 36
+  }
+ },
+ "tested": {
+  "patch guard_enough5": {
+   "seen": 7,
+   "n": 200,
+   "base": 138,
+   "with": 142,
+   "up": 6,
+   "down": 2,
+   "z": 1.41,
+   "at_game": 20,
+   "tries": 2,
+   "seeds": [
+    131,
+    137
+   ],
+   "kept": false
+  },
+  "act_yes BT04/029 0": {
+   "seen": 2,
+   "n": 200,
+   "base": 125,
+   "with": 79,
+   "up": 5,
+   "down": 51,
+   "z": -6.15,
+   "at_game": 30,
+   "tries": 1,
+   "seeds": [
+    31,
+    37
+   ],
+   "kept": false
+  },
+  "patch trigger_hit": {
+   "seen": 2,
+   "n": 200,
+   "base": 125,
+   "with": 125,
+   "up": 0,
+   "down": 0,
+   "z": 0.0,
+   "at_game": 40,
+   "tries": 1,
+   "seeds": [
+    31,
+    37
+   ],
+   "kept": false
+  }
+ },
+ "kept": {
+  "rules": [],
+  "picks": [],
+  "patches": []
+ },
+ "learned": [],
+ "file_sig": "override:ba9d7887aa9f",
+ "name": "137 Enigman Storm (vintage)",
+ "ai": 810,
+ "reg": "vintage",
+ "p2": "greedy",
+ "vs": "137"
+}

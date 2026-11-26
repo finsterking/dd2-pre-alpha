@@ -1,0 +1,42 @@
+{
+  "schema": "dd2-set-mod/v1",
+  "id": "vintage_mt01",
+  "name": "Vintage MT01",
+  "version": "0.1.1",
+  "enabled": true,
+  "priority": 21,
+  "overlay_mode": "additive",
+  "target_exe_sha256": "e5a4d4bbecd8d403235b90e549beacaa0b1319f716b7398211070985bcf226e1",
+  "content_counts": {
+    "cards": 7,
+    "abilities": 10,
+    "packs": 0
+  },
+  "asset_root": "assets",
+  "requires": [
+    "shared"
+  ],
+  "set_id": "MT01",
+  "card_id_range": [
+    29901,
+    29913
+  ],
+  "fragments": {
+    "cards": "data/cards.json",
+    "abilities": "data/abilities.json"
+  },
+  "precompiled_card_rows": {
+    "file": "compiled/card_rows.bin",
+    "row_size": 172,
+    "sha256": "4e74c07a9a148aa1e99ae2a33c806df2d3ae8d138fc1ec36402a5c0decbcb3dc"
+  },
+  "precompiled_ability_rows": {
+    "file": "compiled/ability_rows.bin",
+    "row_size": 7144,
+    "sha256": "4fa8c36ca2a8ceb6103076b4cf10536d20c28003bdca979fb9f9f14260162bd6"
+  },
+  "name_parts": {},
+  "notes": [
+    "0.1.1: MT01 (ids 29900+N, specials 29950+nn), all rows regulation vintage; checklist in Modding Stuff/sets/mt01_rise_to_royalty/_data/coverage.md. Installed 2026-11-16 (shop deck under VG-TD)."
+  ]
+}

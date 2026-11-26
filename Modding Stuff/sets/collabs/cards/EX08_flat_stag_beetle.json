@@ -1,0 +1,56 @@
+{
+  "code": "D-BT11/EX08",
+  "id": 18008,
+  "base": "D-BT11/095",
+  "name": "Flat Stag-beetle",
+  "name_jp": "ヒラタクワガタ",
+  "reading_jp": "ヒラタクワガタ",
+  "flavor": "A stag-beetle characterized by large well-built jaws and a flat body. It is very gentle but fights with incredible power when backed into a corner.",
+  "flavor_jp": "",
+  "illustrator": "©SEGA",
+  "art": "art/D-BT13_EX08_en.png",
+  "art_jp": "art/D-BT11_EX08_jp.png",
+  "illust_art": "art/D-BT13_EX08_en.png",
+  "illust_crop": "84,125,266,330",
+  "stats": {
+    "nation": "Stoicheia",
+    "grade": 1,
+    "power": 8000,
+    "shield": 5000,
+    "race": 78,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "persona": 0,
+    "attack": "CrossClaw"
+  },
+  "copies": 4,
+  "_collab": "mushiking",
+  "_card_kind": "Normal Unit",
+  "_en_print": "D-BT13/EX08EN",
+  "_mushi": {
+    "skill": 90,
+    "finishing": "Pinching",
+    "finishing_race": 80,
+    "super_finishing": "Kingfisher Hug",
+    "super_finishing_jp": "カワセミハッグ",
+    "power": 120,
+    "stamina": 100,
+    "hitting": 35,
+    "pinching": 70,
+    "throwing": 35,
+    "_about": "printed Mushi stats read by the Attack set orders (EX11-EX19) through the crest EX20; the full table is registry.json \"mushi_stats\""
+  },
+  "abilities": [
+    {
+      "from": "DZ-BT07/081#1",
+      "_note": "text-only row (kind 1, no steps; Moon Gate DZ-BT07/081#1): the printed stat block as one text paragraph. EN = the official EN list text (4 lines), JP = the official JP text (12 lines).",
+      "text": "Power120\nSkill90\nFinishing Attack:Pinching\nSuper Finishing Attack:\"Kingfisher Hug\"",
+      "text_jp": "必殺わざ：ハサミ\n超必殺わざ：カワセミハッグ\n【体長】７５ミリメートル\n【生まれたところ】日本\n【せいかく】アタックタイプ\n【学名】Dorcus Titanus\nたいりょく：100\nダゲキわざ：35\nハサミわざ：70\nナゲわざ：35\nテクニック：90\nつよさ：120"
+    }
+  ],
+  "_status": "exact",
+  "_note": "<Mushi> unit: no ability; the printed stats (text-only row) are read by the Attack set orders EX11-EX19 through the engine table of collab_mk.c (conditions 1210-1212 on the attacking unit, by card id, else card name)",
+  "_engine": "none on this card (its stats are a row of the table in engine/collab_mk.c, DLL v10.6.96 (collab_mk.c))",
+  "_test": "see the Attack cards EX11-EX19 and the crest EX20"
+}

@@ -1,0 +1,58 @@
+{
+  "code": "G-BT10/024",
+  "id": 25124,
+  "base": "BT01/044",
+  "ability_table": "BT09",
+  "name": "Knight of Encouragement, Hallborn",
+  "name_jp": "精励の騎士 ハルボン",
+  "reading_jp": "精励の騎士 ハルボン",
+  "flavor": "",
+  "illustrator": "藤ちょこ",
+  "art": "../../art/printed/G-BT10_024_en.png",
+  "art_jp": "../../art/printed/G-BT10_024_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15594#0",
+      "_note": "Super mod row G-BT10/024#0 (their card 15594), imported as is; remapped triggers[0].filter2 = 8, triggers[0].filter2_value = 57, triggers[1].filter2 = 8, triggers[1].filter2_value = 57, steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002",
+      "set": {
+        "triggers[0].filter2": 8,
+        "triggers[0].filter2_value": 57,
+        "triggers[1].filter2": 8,
+        "triggers[1].filter2_value": 57,
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002"
+      },
+      "text": "{AUTO}{{RC}}{GB:1}:[{SB:1} & Retire this unit] When your grade 2 unit with the brave ability is retired from {RC} or {GC}, you may pay the cost. If you do, return that card to your hand.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[{SB:1}，このユニットを退却させる]あなたの勇敢能力を持つグレード２のユニットが、{RC}か{GC}から退却した時、コストを払ってよい。払ったら、そのカードを手札に戻す。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT10_024EN",
+    "base_score": 203
+  }
+}

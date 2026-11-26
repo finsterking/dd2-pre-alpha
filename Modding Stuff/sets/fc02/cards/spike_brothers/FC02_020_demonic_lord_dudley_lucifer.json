@@ -1,0 +1,95 @@
+{
+  "code": "FC02/020",
+  "id": 32020,
+  "base": "BT01/020",
+  "ability_table": "BT09",
+  "name": "Demonic Lord, Dudley Lucifer",
+  "name_jp": "魔王 ダッドリー・ルシファー",
+  "reading_jp": "魔王 ダッドリー・ルシファー",
+  "flavor": "",
+  "illustrator": "山﨑奈苗",
+  "art": "../../art/printed/FC02_020_en.png",
+  "art_jp": "../../art/printed/FC02_020_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 10,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/024#0",
+      "entries": {
+        "steps[0].costs[0]": "BT03/002#1:steps[0].costs[1]",
+        "steps[0].selects[0]": "D-LBT04/007#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT04/002#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT09/007#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": "0x10000",
+        "circle": 1,
+        "steps[0].costs[0].filters": 0,
+        "steps[0].costs[0].filter": 0,
+        "steps[0].costs[0].filter_value": 0,
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].selects[0].number": "0x10002",
+        "steps[0].effects[1].target": "0x1f0000",
+        "steps[0].effects[1].target_filters": 1,
+        "steps[0].effects[1].target_filter": 2,
+        "steps[0].effects[1].target_filter_value": 163,
+        "steps[0].effects[1].amount": 10000,
+        "steps[0].effects[1].duration": 1
+      },
+      "_note": "BT09/024#0's frame (event 123: end of the battle this attacked a vanguard) on VC, LB4, [put one of your rear-guards into your soul] (may pay): up to one card from your hand called; the called unit (0x1F) with Dudley (part 163, effect filter) +10000 EOT",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[Choose one of your rear-guards, and put it into your soul] At the end of the battle that this unit attacked a vanguard, you may pay the cost. If you do, choose up to one card from your hand, call it to {RC}, and if that unit is a unit with \"Dudley\" in its card name, that unit gets {POWER}10000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[あなたのリアガードを１枚選び、ソウルに置く]このユニットがヴァンガードにアタックしたバトルの終了時、コストを払ってよい。払ったら、あなたの手札から１枚まで選び、{RC}にコールし、そのユニットがカード名に「ダッドリー」を含むユニットなら、そのターン中、そのユニットの{POWER}10000。",
+      "_hand": true
+    },
+    {
+      "from": "BT02/057#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].effects[0].amount": 2000,
+        "steps[0].costs[0].cost": "0x10001"
+      },
+      "_note": "BT02/057#0 (ACT [CB1] +1000 EOT) on VC only: [CB1], +2000",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]"
+      },
+      "text": "{ACT}{{VC}}:[{CB:1}] This unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{ACT}【{VC}】：[{CB:1}]そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Ogre"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "-",
+    "img": "FC02_020EN",
+    "base_score": 203
+  }
+}

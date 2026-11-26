@@ -1,0 +1,75 @@
+{
+  "code": "TD12/011",
+  "id": 14611,
+  "base": "BT08/047",
+  "ability_table": "BT09",
+  "name": "Dimensional Robo, Daibrave",
+  "name_jp": "次元ロボ ダイブレイブ",
+  "reading_jp": "次元ロボ ダイブレイブ",
+  "flavor": "",
+  "illustrator": "STS",
+  "art": "../../art/printed/TD12_011_en.png",
+  "art_jp": "../../art/printed/TD12_011_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Beam"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT08/048#0",
+      "entries": {
+        "steps[0].effects[0]": "BT08/039#1:steps[0].effects[1]"
+      },
+      "set": {
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].amount": 1
+      },
+      "_note": "BT08/048#0 (soul to drop): up to one Dimension Police vanguard gets hidden row #1",
+      "text": "{ACT}{Soul}:[Put this card into your drop zone] Choose up to one of your <<Dimension Police>> vanguards, and until end of turn, that unit gets \"{AUTO}{{VC}}:[{CB:1}] When this unit's attack hits a vanguard, you may pay the cost. If you do, draw a card.\".",
+      "text_jp": "{ACT}【ソウル】：[このカードをドロップゾーンに置く]あなたの《ディメンジョンポリス》のヴァンガードを１枚まで選び、そのターン中、『{AUTO}【{VC}】：[{CB:1}]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、１枚引く。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "BT07/040#0",
+      "entries": {
+        "steps[0].effects[0]": "BT09/012#1:steps[0].effects[0]"
+      },
+      "set": {
+        "kind": 0,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].selects_count": 0,
+        "steps[0].effects[0].amount": 1
+      },
+      "_note": "hidden row #1 granted to the vanguard: hit, CB1, draw",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "TD12_011EN",
+    "base_score": 208
+  }
+}

@@ -1,0 +1,126 @@
+; sub_140315fd0  0x140315fd0-0x140316167  (407 bytes)
+  140315fd0  mov byte ptr [rsp + 0x18], r8b
+  140315fd5  push rbx
+  140315fd6  push rbp
+  140315fd7  push rsi
+  140315fd8  push r12
+  140315fda  push r13
+  140315fdc  sub rsp, 0x20
+  140315fe0  mov r12d, dword ptr [rdx + 0xc]
+  140315fe4  mov rbp, rdx
+  140315fe7  mov qword ptr [rsp + 0x50], rdi
+  140315fec  movzx r13d, cx
+  140315ff0  mov qword ptr [rsp + 0x58], r14
+  140315ff5  xor esi, esi
+  140315ff7  mov qword ptr [rsp + 0x68], r15
+  140315ffc  nop dword ptr [rax]
+loc_140316000:
+  140316000  cmp esi, r12d
+  140316003  je loc_14031614c
+  140316009  movsxd rax, esi
+  14031600c  imul rbx, rax, 0xb98
+  140316013  add rbx, qword ptr [rbp + 0x18]
+  140316017  movzx edi, word ptr [rbx + 4]
+  14031601b  movzx ecx, di
+  14031601e  call 0x140126e60                                     ; sub_140126e60
+  140316023  mov rdx, qword ptr [rip + 0x8e73c6]                  ; 0x140bfd3f0 g_game
+  14031602a  xor r8d, r8d
+  14031602d  test rdx, rdx
+  140316030  movzx r15d, ax
+  140316034  lea rcx, [rdx + 0x6b0]
+  14031603b  cmovne r8, rcx
+  14031603f  test r8, r8
+  140316042  jne loc_140316048
+  140316044  xor ecx, ecx
+  140316046  jmp loc_14031604f
+loc_140316048:
+  140316048  lea rcx, [r8 + 0xd80]
+loc_14031604f:
+  14031604f  call 0x1400b1c70                                     ; trigger_effect_source_check
+  140316054  mov edx, 6
+  140316059  mov r8, rbx
+  14031605c  movzx ecx, di
+  14031605f  mov r14, rax
+  140316062  call 0x140313080                                     ; fire_event
+  140316067  mov edx, 0x160
+  14031606c  mov r8, rbx
+  14031606f  movzx ecx, di
+  140316072  call 0x140313080                                     ; fire_event
+  140316077  cmp word ptr [rbx + 0x12], 9
+  14031607c  jne loc_1403160da
+  14031607e  mov r8d, dword ptr [rbp + 0xc]
+  140316082  xor edx, edx
+loc_140316084:
+  140316084  cmp edx, r8d
+  140316087  je loc_1403160ca
+  140316089  movsxd rax, edx
+  14031608c  imul rax, rax, 0xb98
+  140316093  add rax, qword ptr [rbp + 0x18]
+  140316097  mov rcx, qword ptr [rax + 0xd0]
+  14031609e  cmp qword ptr [rbx + 0xd0], rcx
+  1403160a5  jne loc_1403160af
+  1403160a7  mov ecx, dword ptr [rax + 0xc]
+  1403160aa  cmp dword ptr [rbx + 0xc], ecx
+  1403160ad  je loc_1403160b6
+loc_1403160af:
+  1403160af  cmp word ptr [rax + 0x12], 9
+  1403160b4  je loc_1403160ba
+loc_1403160b6:
+  1403160b6  inc edx
+  1403160b8  jmp loc_140316084
+loc_1403160ba:
+  1403160ba  mov edx, 0x117
+  1403160bf  mov r8, rbx
+  1403160c2  movzx ecx, di
+  1403160c5  call 0x140313080                                     ; fire_event
+loc_1403160ca:
+  1403160ca  mov edx, 0x11b
+  1403160cf  mov r8, rbx
+  1403160d2  movzx ecx, di
+  1403160d5  call 0x140313080                                     ; fire_event
+loc_1403160da:
+  1403160da  movzx ecx, word ptr [rbx + 0x12]
+  1403160de  call 0x1401261d0                                     ; sub_1401261d0
+  1403160e3  test al, al
+  1403160e5  je loc_1403160f7
+  1403160e7  mov edx, 0x1bd
+  1403160ec  mov r8, rbx
+  1403160ef  movzx ecx, di
+  1403160f2  call 0x140313080                                     ; fire_event
+loc_1403160f7:
+  1403160f7  cmp di, r13w
+  1403160fb  jne loc_14031610d
+  1403160fd  mov edx, 0x1ac
+  140316102  mov r8, rbx
+  140316105  movzx ecx, di
+  140316108  call 0x140313080                                     ; fire_event
+loc_14031610d:
+  14031610d  mov edx, 0x1d2
+  140316112  mov r8, rbx
+  140316115  movzx ecx, r15w
+  140316119  call 0x140313080                                     ; fire_event
+  14031611e  cmp byte ptr [rsp + 0x60], 0
+  140316123  je loc_140316145
+  140316125  movzx ecx, word ptr [rbx + 0x12]
+  140316129  call 0x1401261d0                                     ; sub_1401261d0
+  14031612e  test al, al
+  140316130  je loc_140316145
+  140316132  mov edx, 0x16c
+  140316137  mov r9, r14
+  14031613a  mov r8, rbx
+  14031613d  movzx ecx, di
+  140316140  call 0x140312ed0                                     ; fire_event_source
+loc_140316145:
+  140316145  inc esi
+  140316147  jmp loc_140316000
+loc_14031614c:
+  14031614c  mov r15, qword ptr [rsp + 0x68]
+  140316151  mov r14, qword ptr [rsp + 0x58]
+  140316156  mov rdi, qword ptr [rsp + 0x50]
+  14031615b  add rsp, 0x20
+  14031615f  pop r13
+  140316161  pop r12
+  140316163  pop rsi
+  140316164  pop rbp
+  140316165  pop rbx
+  140316166  ret

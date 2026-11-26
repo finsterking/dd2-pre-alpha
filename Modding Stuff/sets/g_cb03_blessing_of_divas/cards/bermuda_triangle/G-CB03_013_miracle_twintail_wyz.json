@@ -1,0 +1,90 @@
+{
+  "code": "G-CB03/013",
+  "id": 22613,
+  "base": "EB02/007",
+  "ability_table": "BT09",
+  "name": "Miracle Twintail, Wyz",
+  "name_jp": "ミラクル・ツインテール ウィズ",
+  "reading_jp": "ミラクル・ツインテール ウィズ",
+  "flavor": "",
+  "illustrator": "藤ちょこ",
+  "art": "../../art/printed/G-CB03_013_en.png",
+  "art_jp": "../../art/printed/G-CB03_013_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31295#0",
+      "_note": "Super mod row G-CB03/013#0 (their card 31295), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:31295#1",
+      "_note": "Super mod row G-CB03/013#1 (their card 31295), imported as is",
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose one of your vanguards that is being attacked, and that unit cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}：[手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされているヴァンガードを１枚選び、そのバトル中、そのユニットは、ヒットされない。",
+      "_hand": true
+    },
+    {
+      "from": "super:31295#2",
+      "_note": "Super mod row G-CB03/013#2 (their card 31295), imported as is; remapped triggers[0].event = 159, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0, steps = 1",
+      "clear": [
+        "steps[1].effects[0]",
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "triggers[0].event": 159,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps": 1
+      },
+      "text": "{AUTO}{{VC}/{RC}}:Harmony",
+      "text_jp": "{AUTO}【{VC}/{RC}】：♪♪",
+      "_hand": true
+    },
+    {
+      "from": "super:31295#3",
+      "_note": "Super mod row G-CB03/013#3 (their card 31295), imported as is",
+      "text": "{AUTO}{{RC}}{GB:1}:[Choose a card from your hand, and discard it] At the end of each turn, if this unit is in harmony, you may pay the cost. If you do, return this unit to your hand.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[手札から１枚選び、捨てる]各ターンの終了時、このユニットが♪♪状態なら、コストを払ってよい。払ったら、このユニットを手札に戻す。",
+      "_hand": true
+    },
+    {
+      "from": "super:31295#4",
+      "_note": "Super mod hidden row G-CB03/013#4 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GCB03_013EN",
+    "base_score": 203
+  }
+}

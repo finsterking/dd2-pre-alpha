@@ -1,0 +1,76 @@
+{
+  "code": "BT14/063",
+  "id": 17363,
+  "base": "BT09/038",
+  "ability_table": "BT09",
+  "name": "Scarlet Lion Cub, Caria",
+  "name_jp": "緋色の小獅子 カリア",
+  "reading_jp": "緋色の小獅子 カリア",
+  "flavor": "",
+  "illustrator": "村山竜大",
+  "art": "../../art/printed/BT14_063_en.png",
+  "art_jp": "../../art/printed/BT14_063_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT08/091#0",
+      "steps": {
+        "1": "EB03/014#1:1",
+        "2": "BT09/037#0:3"
+      },
+      "entries": {
+        "steps[0].costs[0]": "BT02/048#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "EB03/014#1:steps[0].effects[0]",
+        "steps[1].effects[0]": "BT09/037#0:steps[2].effects[0]",
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "steps": 3,
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 90,
+        "steps[0].conditions[0].zone": "0x2002c",
+        "steps[0].conditions[0].filter_value": 90,
+        "steps[0].effects[0].target_number": 2,
+        "steps[1].selects[0].filter_value": 6
+      },
+      "_note": "BT08/091#0 (event 30, hit in the battle this boosted X) filtered to Ezel, [soul]: look at two (EB03/014#1), up to two Gold Paladin called at REST (action 29), then the rest to the bottom in its OWN step (BT09/037#0's step 3, action 41 on the looked cards). 0.1.6 had the 41 in the call's step (PR/0070#0's shape, which calls with action 4): the user saw the rest stay on top (2026-11-06); every retail row with a REST call (29) puts the 41 in a later step. Step-0 condition kind 5 zone 0x2002c + Ezel = your vanguard with Ezel is in this battle (zone low 0x2c, 0x1400b7739), so the boosted unit is that vanguard (until 0.1.16 an Ezel rear-guard counted too)",
+      "text": "{AUTO}{{RC}}:[Put this unit into your soul] When an attack hits a vanguard during the battle that this unit boosted ({i:38}) a vanguard with \"Ezel\" in its card name, you may pay the cost. If you do, look at up to two cards from the top of your deck, search for up to two <<Gold Paladin>> from among them, call them to open {RC} at {REST}, and put the rest on the bottom of your deck in any order.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]このユニットがカード名に「エイゼル」を含むヴァンガードを{i:38}（ブースト）したバトル中、アタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、あなたの山札の上から２枚まで見て、《ゴールドパラディン》を２枚まで探し、ユニットのいない{RC}に{REST}でコールし、残りのカードを山札の下に好きな順番で置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT14_063EN",
+    "base_score": 209
+  }
+}

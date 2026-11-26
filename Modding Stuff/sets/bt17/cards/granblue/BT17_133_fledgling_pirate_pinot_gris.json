@@ -1,0 +1,80 @@
+{
+  "code": "BT17/133",
+  "id": 12833,
+  "base": "BT01/078",
+  "ability_table": "BT09",
+  "name": "Fledgling Pirate, Pinot Gris",
+  "name_jp": "駆け出し海賊 ピノ・グリ",
+  "reading_jp": "駆け出し海賊 ピノ・グリ",
+  "flavor": "",
+  "illustrator": "おにねこ",
+  "art": "../../art/printed/BT17_133_en.png",
+  "art_jp": "../../art/printed/BT17_133_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 20,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 42,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT01/033#1",
+      "entries": {
+        "steps[0].selects[0]": "BT07/013#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT04/002#0:steps[0].effects[0]",
+        "steps[0].costs[0]": "BT02/048#0:steps[0].costs[0]"
+      },
+      "set": {
+        "triggers[0].scope": 0,
+        "steps[0].selects[0].zone": "0x60001",
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].selects[0].place": 0,
+        "steps[0].selects[0].chooser": 256,
+        "triggers[0].join": 1,
+        "triggers[0].event": 908,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "circle_count": 1,
+        "circle": 2,
+        "flags": "0x10000"
+      },
+      "clear": [],
+      "_note": "BT01/033#1's frame on RC, event 908, [put this unit into your soul] (may pay): a card from your drop zone called to RC",
+      "text": "{AUTO}{{RC}}:[Put this unit into your soul] When your vanguard Legion, you may pay the cost. If you do, choose a card from your drop zone, and call it to {RC}.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]あなたのヴァンガードが双闘した時、コストを払ってよい。払ったら、あなたのドロップゾーンから１枚選び、{RC}にコールする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT17_133EN",
+    "base_score": 203
+  }
+}

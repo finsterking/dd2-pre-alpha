@@ -1,0 +1,55 @@
+{
+  "code": "BT12/063",
+  "id": 14263,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Furious Claw Star-vader, Niobium",
+  "name_jp": "凶爪の星輝兵 ニオブ",
+  "reading_jp": "凶爪の星輝兵 ニオブ",
+  "flavor": "",
+  "illustrator": "Azusa",
+  "art": "../../art/printed/BT12_063_en.png",
+  "art_jp": "../../art/printed/BT12_063_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 28,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Claw_Dark"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/015#0",
+      "set": {
+        "triggers[0].event": 590,
+        "steps[0].conditions[0].filter_value": 15,
+        "steps[0].effects[0].amount": 2000
+      },
+      "text": "{AUTO}{{RC}}:When your opponent's rear-guard is locked due to an effect from one of your cards, if you have a <<Link Joker>> vanguard, this unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：あなたのカードの効果で、相手のリアガードが呪縛された時、あなたの《リンクジョーカー》のヴァンガードがいるなら、そのターン中、このユニットの{POWER}2000。",
+      "_note": "BT02/015#0 (AUTO RC, kind 5 <<clan>> vanguard on 0x20001, this unit +N until end of turn) with engine v10.6.44 event 590 = \"your opponent's rear-guard is locked due to an effect from one of your cards\" (fired from the lock act per locked rear-guard, dispatched as the game's 328: source = your card, event card = opponent's), clan 15 Link Joker, +2000. One trigger per locked rear-guard, as printed."
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyberoid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT12_063EN",
+    "base_score": 139
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "code": "G-RC01/S03",
+  "id": 24073,
+  "base": "BT05/004",
+  "ability_table": "BT09",
+  "name": "Supremacy Black Dragon, Aurageyser Dragon",
+  "name_jp": "覇道黒竜 オーラガイザー・ドラゴン",
+  "reading_jp": "覇道黒竜 オーラガイザー・ドラゴン",
+  "flavor": "",
+  "illustrator": "タカヤマトシアキ",
+  "art": "../../art/printed/G-RC01_S03_en.png",
+  "art_jp": "../../art/printed/G-RC01_S03_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "_source": "G-BT03/003 #0 (g_bt03_sovereign_star_dragon)",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:5440#1",
+      "_note": "Super mod row G-BT03/003#1 (their card 5440), imported as is; remapped steps[0].conditions[0].filter_value = 31533, steps[1].costs[0].filter_value = 31533",
+      "set": {
+        "steps[0].conditions[0].filter_value": 31533,
+        "steps[1].costs[0].filter_value": 31533
+      },
+      "_source": "G-BT03/003 #1 (g_bt03_sovereign_star_dragon)",
+      "text": "{AUTO}{{VC}}:[{CB:1} & {SB:1} & Choose a face down card named \"Supremacy Black Dragon, Aurageyser Dragon\" from your G zone, turn it face up, choose two of your rear-guards, and retire them] When this unit attacks a vanguard, you may pay the cost. If you do, reveal two cards from the top of your deck. This unit gets {POWER}5000 for each grade 1 or less card revealed with this effect until end of turn. Put the cards revealed with this effect into your hand.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}，{SB:1}，あなたのＧゾーンから裏の「覇道黒竜 オーラガイザー・ドラゴン」を１枚選び、表にする，あなたのリアガードを２枚選び、退却させる]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、あなたの山札の上から２枚公開する。そのターン中、この効果で公開したグレード１以下のカード１枚につき、このユニットの{POWER}5000。この効果で公開したカードを手札に加える。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_source": "g_bt03_sovereign_star_dragon G-BT03/003",
+  "_printing_of": "G-RC01/003"
+}

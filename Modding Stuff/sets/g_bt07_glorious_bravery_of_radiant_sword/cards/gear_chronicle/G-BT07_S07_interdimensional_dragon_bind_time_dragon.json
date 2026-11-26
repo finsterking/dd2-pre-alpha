@@ -1,0 +1,73 @@
+{
+  "code": "G-BT07/S07",
+  "id": 23207,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Interdimensional Dragon, Bind Time Dragon",
+  "name_jp": "時空竜 バインドタイム・ドラゴン",
+  "reading_jp": "時空竜 バインドタイム・ドラゴン",
+  "flavor": "",
+  "illustrator": "HMK84",
+  "art": "../../art/printed/G-BT07_S07_en.png",
+  "art_jp": "../../art/printed/G-BT07_S07_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 12,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:31155#1",
+      "set": {
+        "steps[0].costs[2].filter_value": 23009,
+        "steps[4].conditions[0].kind": 5,
+        "steps[4].conditions[0].zone": "0x360006",
+        "steps[2].selects_count": 1,
+        "steps[2].selects[0].zone": "0x30018",
+        "steps[2].selects[0].number": "0x3b90001",
+        "steps[2].selects[0].chooser": 1,
+        "steps[2].effects_count": 1,
+        "steps[2].effects[0].action": 41,
+        "steps[2].effects[0].target": "0x1b0000",
+        "steps[2].effects[0].amount": 0,
+        "steps[2].effects[0].amount2": 0,
+        "steps[2].effects[0].duration": 0,
+        "steps[3].conditions_count": 0,
+        "steps[3].selects_count": 0,
+        "steps[3].effects_count": 0,
+        "steps[4].selects_count": 1,
+        "steps[4].selects[0].zone": "0x70003",
+        "steps[4].selects[0].number": "0x20001",
+        "steps[4].effects[0].target": "0x1b0000",
+        "steps[4].effects[0].amount": 0
+      },
+      "_note": "Super row 31155#1: GB2, CB2 + SB1 + flip; bind any of your RGs, +10000 / crit 1 EOT; the opponent puts N of their RGs on the deck bottom, N = number 953 (your bind zone); Gear Beast heart: CC2 / SC2; CC2 in the retail shape (select 0x70003 + action 6 on 0x1b, step 4)",
+      "_close": "exact (test engine number 953)",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "text": "{AUTO}{{VC}}{GB:2}:[{CB:2} & {SB:1} & Choose a face down card named \"Interdimensional Dragon, Bind Time Dragon\" from your G zone, and turn it face up] When this unit attacks, you may pay the cost. If you do, choose one or more of your rear-guards, bind them face up, and this unit gets {POWER}10000/{CRIT}1 until end of turn. For each card in your bind zone, your opponent chooses one of his or her rear-guards, and puts them on the bottom of his or her deck in any order. If you have a <<Gear Beast>> heart card, {CC:2}/{SC:2}.",
+      "text_jp": "{AUTO}【{VC}】{GB:2}：[{CB:2}，{SB:1}，Ｇゾーンから裏の「時空竜 バインドタイム・ドラゴン」を１枚選び、表にする]このユニットがアタックした時、コストを払ってよい。払ったら、あなたのリアガードを１枚以上選び、表でバインドし、そのターン中、このユニットの{POWER}10000/{CRIT}１。あなたのバインドゾーンのカード１枚につき、相手は自分のリアガードを１枚選び、山札の下に好きな順番で置く。あなたの〈ギアビースト〉がハーツカードなら、{CC:2}/{SC:2}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT07/009"
+}

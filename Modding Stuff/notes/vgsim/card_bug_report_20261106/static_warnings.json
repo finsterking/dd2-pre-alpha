@@ -1,0 +1,5365 @@
+{
+ "note": "Raw text-vs-row warnings (vgsim textcheck). Most are not bugs: abilities split over hidden rows, 'choose one of' costs, retail conventions. Only the hand-checked ones are in the report.",
+ "warnings": [
+  {
+   "mod": "customs",
+   "code": "TD08/003",
+   "card": "Onslaught Liberator, Maelzion",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "customs",
+   "code": "TD08/006",
+   "card": "Blaster Blade Liberator",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "customs",
+   "code": "TD09/002",
+   "card": "Barrage Eradicator, Zion",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "customs",
+   "code": "TD09/006",
+   "card": "Assassin Sword Eradicator, Susei",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "customs",
+   "code": "D-IB01/002",
+   "card": "Runaway Explosion",
+   "ability": 2,
+   "rule": "kind",
+   "message": "text CONT but the row is kind 2",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "customs",
+   "code": "D-IB01/003",
+   "card": "Lethal Bomb",
+   "ability": 1,
+   "rule": "kind",
+   "message": "text CONT but the row is kind 2",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "customs",
+   "code": "D-IB01/004",
+   "card": "Chain Detonation",
+   "ability": 2,
+   "rule": "kind",
+   "message": "text CONT but the row is kind 2",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "customs",
+   "code": "D-IB01/006",
+   "card": "Infiltrating Sniper, Ruby",
+   "ability": 0,
+   "rule": "name part",
+   "message": "text \"Blastina\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "customs",
+   "code": "D-IB01/007",
+   "card": "Warehouse Keeper, Chiya",
+   "ability": 0,
+   "rule": "name part",
+   "message": "text \"Blastina\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/002",
+   "card": "Desolate Flare Dragon",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/007",
+   "card": "Super Dimensional Robo, Shadowkaiser",
+   "ability": 1,
+   "rule": "power",
+   "message": "text [5000, 10000], row [5000]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/008",
+   "card": "Super Dimensional Robo, Daikaiser",
+   "ability": 0,
+   "rule": "cost",
+   "message": "row pays ['0x2000b', '0x2000b'] but the text has no cost",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/008",
+   "card": "Super Dimensional Robo, Daikaiser",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'when this unit attacks\\b(?! a)' wants event [3], row [149]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/010",
+   "card": "Ultimate Regalia of Almighty, Minerva",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [5000, 10000], row [10000]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/010",
+   "card": "Ultimate Regalia of Almighty, Minerva",
+   "ability": 0,
+   "rule": "clan",
+   "message": "text <<Genesis>> (clan 7), row clans none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0052
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/011",
+   "card": "Blazing Lion, Platina Ezel",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [2000], row [2000, 10000]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/013",
+   "card": "Clear Magic, Viviney",
+   "ability": 0,
+   "rule": "clan",
+   "message": "text <<Genesis>> (clan 7), row clans none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0052
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/013",
+   "card": "Clear Magic, Viviney",
+   "ability": 1,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row {(1, 1): 2}",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/013",
+   "card": "Clear Magic, Viviney",
+   "ability": 1,
+   "rule": "clan",
+   "message": "text <<Genesis>> (clan 7), row clans none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0052
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/016",
+   "card": "Thruster Vixen",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [251]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/016",
+   "card": "Thruster Vixen",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'at the beginning of your battle phase' wants event [15, 204], row [38]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/025",
+   "card": "Avidity Slurper",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'when this unit boosts' wants event [7, 41, 43, 118, 418], row [134]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/027",
+   "card": "Dimensional Robo, Kaizard",
+   "ability": 0,
+   "rule": "name part",
+   "message": "text \"Dimensional Robo\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/030",
+   "card": "SuPPLY 9-U",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'at the beginning of your battle phase' wants event [15, 204], row [38]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/032",
+   "card": "Nebula Knight of Mounted Shot, Hargena",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'when this unit attacks a vanguard' wants event [12], row [118]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/034",
+   "card": "Slash Feather Dragon",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/036",
+   "card": "Fast Lightning of Dark Night Undercover, Wiola",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text none, row {(1, 1): 1}",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/040",
+   "card": "Follower Rabbits",
+   "ability": 1,
+   "rule": "CB/SB",
+   "message": "text none, row {(1, 1): 1}",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/050",
+   "card": "Toys Are Made for Children",
+   "ability": 1,
+   "rule": "kind",
+   "message": "text CONT but the row is kind 2",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/052",
+   "card": "Dimensional Robo, Daispray",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\} from (your )?soul' wants event [140], row [338]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/086",
+   "card": "Dimensional Robo, Kaisergrader",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\} from (your )?soul' wants event [140], row [338]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/094",
+   "card": "Nebula Knight of Craving, Corleanis",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit boosts' wants event [7, 41, 43, 118, 418], row [90]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/101",
+   "card": "Jaagra the Fighter",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [6000], row []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/EX01",
+   "card": "Beyond Bang Brave!! Bang Brave Big Bravern",
+   "ability": 1,
+   "rule": "1/Turn",
+   "message": "text 1/Turn True, row flag False",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0036
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/EX01",
+   "card": "Beyond Bang Brave!! Bang Brave Big Bravern",
+   "ability": 1,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/EX02",
+   "card": "World Savior, Bravern",
+   "ability": 0,
+   "rule": "cost",
+   "message": "row pays ['0x2000b', '0x2000b'] but the text has no cost",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/EX03",
+   "card": "Lone Warrior, Superbia (Deathdrives)",
+   "ability": 1,
+   "rule": "CB/SB",
+   "message": "text none, row {(1, 1): 1}",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/EX05",
+   "card": "Hero of Justice, Lewis Smith (Brave Knights)",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(2, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/EX08",
+   "card": "True Life, Verum Vita (Deathdrives)",
+   "ability": 1,
+   "rule": "cost",
+   "message": "text cost [ride this card] but the row pays nothing",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/EX13",
+   "card": "Next-Gen \"TS\", Rising Orthus",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [5000, 10000], row [5000]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/EX14",
+   "card": "Support \"TS\", Rekka (Guided Missiles)",
+   "ability": 0,
+   "rule": "duration",
+   "message": "'until end of that battle' but durations [0, 1]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0078
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/EX17",
+   "card": "Fearless Maiden, Akira Mishima (Brave Knights)",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(2, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/EX20",
+   "card": "Everybody's Big Bro, Hiro Aulii (Brave Knights)",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(2, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/EX21",
+   "card": "Free-Spirited Lady, Shelley Rolen (Brave Knights)",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(2, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/EX22",
+   "card": "Caring Older Sister, Hibiki Rio (Brave Knights)",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(2, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/EX33",
+   "card": "Soul-Stirring Clash",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'at the beginning of your battle phase' wants event [15, 204], row [38]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/EXS01",
+   "card": "World Savior, Bravern",
+   "ability": 0,
+   "rule": "cost",
+   "message": "row pays ['0x2000b', '0x2000b'] but the text has no cost",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/EXS02",
+   "card": "Super Dimensional Robo, Daikaiser",
+   "ability": 0,
+   "rule": "cost",
+   "message": "row pays ['0x2000b', '0x2000b'] but the text has no cost",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/EXS02",
+   "card": "Super Dimensional Robo, Daikaiser",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'when this unit attacks\\b(?! a)' wants event [3], row [149]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/EXS03",
+   "card": "Lone Warrior, Superbia (Deathdrives)",
+   "ability": 1,
+   "rule": "CB/SB",
+   "message": "text none, row {(1, 1): 1}",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/EXS04",
+   "card": "Hero of Justice, Lewis Smith (Brave Knights)",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(2, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/FFR02",
+   "card": "Desolate Flare Dragon",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/FFR07",
+   "card": "Super Dimensional Robo, Shadowkaiser",
+   "ability": 1,
+   "rule": "power",
+   "message": "text [5000, 10000], row [5000]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/FFR08",
+   "card": "Super Dimensional Robo, Daikaiser",
+   "ability": 0,
+   "rule": "cost",
+   "message": "row pays ['0x2000b', '0x2000b'] but the text has no cost",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/FFR08",
+   "card": "Super Dimensional Robo, Daikaiser",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'when this unit attacks\\b(?! a)' wants event [3], row [149]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/FFR10",
+   "card": "Ultimate Regalia of Almighty, Minerva",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [5000, 10000], row [10000]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/FFR10",
+   "card": "Ultimate Regalia of Almighty, Minerva",
+   "ability": 0,
+   "rule": "clan",
+   "message": "text <<Genesis>> (clan 7), row clans none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0052
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/FFR11",
+   "card": "Blazing Lion, Platina Ezel",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [2000], row [2000, 10000]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/FFR13",
+   "card": "Clear Magic, Viviney",
+   "ability": 0,
+   "rule": "clan",
+   "message": "text <<Genesis>> (clan 7), row clans none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0052
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/FFR13",
+   "card": "Clear Magic, Viviney",
+   "ability": 1,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row {(1, 1): 2}",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/FFR13",
+   "card": "Clear Magic, Viviney",
+   "ability": 1,
+   "rule": "clan",
+   "message": "text <<Genesis>> (clan 7), row clans none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0052
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/FFR16",
+   "card": "Thruster Vixen",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [251]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/FFR16",
+   "card": "Thruster Vixen",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'at the beginning of your battle phase' wants event [15, 204], row [38]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/FR12",
+   "card": "Avidity Slurper",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'when this unit boosts' wants event [7, 41, 43, 118, 418], row [134]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/FR18",
+   "card": "Toys Are Made for Children",
+   "ability": 1,
+   "rule": "kind",
+   "message": "text CONT but the row is kind 2",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/FR19",
+   "card": "Dimensional Robo, Kaizard",
+   "ability": 0,
+   "rule": "name part",
+   "message": "text \"Dimensional Robo\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/FR22",
+   "card": "SuPPLY 9-U",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'at the beginning of your battle phase' wants event [15, 204], row [38]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/FR24",
+   "card": "Dimensional Robo, Daispray",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\} from (your )?soul' wants event [140], row [338]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/FR29",
+   "card": "Nebula Knight of Mounted Shot, Hargena",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'when this unit attacks a vanguard' wants event [12], row [118]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/FR31",
+   "card": "Slash Feather Dragon",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/FR33",
+   "card": "Fast Lightning of Dark Night Undercover, Wiola",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text none, row {(1, 1): 1}",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/FR42",
+   "card": "Follower Rabbits",
+   "ability": 1,
+   "rule": "CB/SB",
+   "message": "text none, row {(1, 1): 1}",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/SEC03",
+   "card": "Super Dimensional Robo, Daikaiser",
+   "ability": 0,
+   "rule": "cost",
+   "message": "row pays ['0x2000b', '0x2000b'] but the text has no cost",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/SEC03",
+   "card": "Super Dimensional Robo, Daikaiser",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'when this unit attacks\\b(?! a)' wants event [3], row [149]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/SEC04",
+   "card": "Ultimate Regalia of Almighty, Minerva",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [5000, 10000], row [10000]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/SEC04",
+   "card": "Ultimate Regalia of Almighty, Minerva",
+   "ability": 0,
+   "rule": "clan",
+   "message": "text <<Genesis>> (clan 7), row clans none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0052
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/SEC05",
+   "card": "Blazing Lion, Platina Ezel",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [2000], row [2000, 10000]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/SR02",
+   "card": "Desolate Flare Dragon",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/SR13",
+   "card": "Avidity Slurper",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'when this unit boosts' wants event [7, 41, 43, 118, 418], row [134]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/SR15",
+   "card": "Super Dimensional Robo, Shadowkaiser",
+   "ability": 1,
+   "rule": "power",
+   "message": "text [5000, 10000], row [5000]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/SR16",
+   "card": "Super Dimensional Robo, Daikaiser",
+   "ability": 0,
+   "rule": "cost",
+   "message": "row pays ['0x2000b', '0x2000b'] but the text has no cost",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/SR16",
+   "card": "Super Dimensional Robo, Daikaiser",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'when this unit attacks\\b(?! a)' wants event [3], row [149]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/SR18",
+   "card": "Dimensional Robo, Kaizard",
+   "ability": 0,
+   "rule": "name part",
+   "message": "text \"Dimensional Robo\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/SR21",
+   "card": "SuPPLY 9-U",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'at the beginning of your battle phase' wants event [15, 204], row [38]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/SR22",
+   "card": "Ultimate Regalia of Almighty, Minerva",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [5000, 10000], row [10000]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/SR22",
+   "card": "Ultimate Regalia of Almighty, Minerva",
+   "ability": 0,
+   "rule": "clan",
+   "message": "text <<Genesis>> (clan 7), row clans none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0052
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/SR23",
+   "card": "Blazing Lion, Platina Ezel",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [2000], row [2000, 10000]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/SR25",
+   "card": "Clear Magic, Viviney",
+   "ability": 0,
+   "rule": "clan",
+   "message": "text <<Genesis>> (clan 7), row clans none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0052
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/SR25",
+   "card": "Clear Magic, Viviney",
+   "ability": 1,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row {(1, 1): 2}",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/SR25",
+   "card": "Clear Magic, Viviney",
+   "ability": 1,
+   "rule": "clan",
+   "message": "text <<Genesis>> (clan 7), row clans none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0052
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/SR28",
+   "card": "Nebula Knight of Mounted Shot, Hargena",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'when this unit attacks a vanguard' wants event [12], row [118]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/SR30",
+   "card": "Slash Feather Dragon",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/SR32",
+   "card": "Fast Lightning of Dark Night Undercover, Wiola",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text none, row {(1, 1): 1}",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/SR34",
+   "card": "Thruster Vixen",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [251]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/SR34",
+   "card": "Thruster Vixen",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'at the beginning of your battle phase' wants event [15, 204], row [38]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt09",
+   "code": "DZ-BT09/SR39",
+   "card": "Follower Rabbits",
+   "ability": 1,
+   "rule": "CB/SB",
+   "message": "text none, row {(1, 1): 1}",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/001",
+   "card": "Venatiol, Dhinbarada",
+   "ability": 1,
+   "rule": "power",
+   "message": "text [5000], row [140]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/003",
+   "card": "Dancing Princess of Resonating Rock, Crushuna",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row {(1, 1): 1, (2, 1): 1}",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/004",
+   "card": "Demonic Jewel Dragon Emperor, Drajeweled Magnus",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'at the beginning of your battle phase' wants event [15, 204], row [38]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/004",
+   "card": "Demonic Jewel Dragon Emperor, Drajeweled Magnus",
+   "ability": 2,
+   "rule": "CB/SB",
+   "message": "text {(2, 4): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/004",
+   "card": "Demonic Jewel Dragon Emperor, Drajeweled Magnus",
+   "ability": 2,
+   "rule": "duration",
+   "message": "'until end of that battle' but durations [1]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0078
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/005",
+   "card": "Demonic Jewel Dragon, Geodrahl",
+   "ability": 1,
+   "rule": "duration",
+   "message": "'until end of that battle' but durations [0]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0078
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/007",
+   "card": "Veardol Heady",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(2, 2): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/008",
+   "card": "Magnetism Monster, Magnides",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [251]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/009",
+   "card": "The Third Mythisch, \"Heljasstvinr\" Helgvarr",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [252]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/011",
+   "card": "Perfect Surgery, Ascelael",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [252]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/015",
+   "card": "One Who Arrived at Paradise, Leaves Feather Dragon",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [252]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/018",
+   "card": "ActableCrescent, Cernalish",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [252]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/019",
+   "card": "Sharp Bullet of Dust Storm, Thruston",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\} from (your )?deck' wants event [210], row [196]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/019",
+   "card": "Sharp Bullet of Dust Storm, Thruston",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'at the beginning of your battle phase' wants event [15, 204], row [38]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/029",
+   "card": "Gravidia Barwell",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [68]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/031",
+   "card": "Impervious Dragon",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [5000, 10000], row [5000]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/047",
+   "card": "Steam Performer, Hurrya",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [223]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/056",
+   "card": "Urgent Plunger Angel",
+   "ability": 0,
+   "rule": "circles",
+   "message": "text works on [2], row circles []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0085
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/079",
+   "card": "Sneak Stalker",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'at the beginning of your battle phase' wants event [15, 204], row [38]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/090",
+   "card": "Biofluid Monster, Nebajuwal",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit boosts' wants event [7, 41, 43, 118, 418], row [164]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/113",
+   "card": "Juicy-Fruity, Nana Banaana",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [5000], row []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/119",
+   "card": "Juicy-Fruity, Appe Lelen",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [5000], row []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/FFR01",
+   "card": "Venatiol, Dhinbarada",
+   "ability": 1,
+   "rule": "power",
+   "message": "text [5000], row [140]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/FFR03",
+   "card": "Dancing Princess of Resonating Rock, Crushuna",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row {(1, 1): 1, (2, 1): 1}",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/FFR04",
+   "card": "Demonic Jewel Dragon Emperor, Drajeweled Magnus",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'at the beginning of your battle phase' wants event [15, 204], row [38]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/FFR04",
+   "card": "Demonic Jewel Dragon Emperor, Drajeweled Magnus",
+   "ability": 2,
+   "rule": "CB/SB",
+   "message": "text {(2, 4): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/FFR04",
+   "card": "Demonic Jewel Dragon Emperor, Drajeweled Magnus",
+   "ability": 2,
+   "rule": "duration",
+   "message": "'until end of that battle' but durations [1]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0078
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/FFR05",
+   "card": "Demonic Jewel Dragon, Geodrahl",
+   "ability": 1,
+   "rule": "duration",
+   "message": "'until end of that battle' but durations [0]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0078
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/FFR07",
+   "card": "Veardol Heady",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(2, 2): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/FFR08",
+   "card": "Magnetism Monster, Magnides",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [251]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/FFR09",
+   "card": "The Third Mythisch, \"Heljasstvinr\" Helgvarr",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [252]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/FFR11",
+   "card": "Perfect Surgery, Ascelael",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [252]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/FFR15",
+   "card": "One Who Arrived at Paradise, Leaves Feather Dragon",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [252]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/FFR18",
+   "card": "ActableCrescent, Cernalish",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [252]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/FR01",
+   "card": "Sharp Bullet of Dust Storm, Thruston",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\} from (your )?deck' wants event [210], row [196]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/FR01",
+   "card": "Sharp Bullet of Dust Storm, Thruston",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'at the beginning of your battle phase' wants event [15, 204], row [38]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/FR13",
+   "card": "Steam Performer, Hurrya",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [223]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/FR19",
+   "card": "Gravidia Barwell",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [68]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/FR25",
+   "card": "Impervious Dragon",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [5000, 10000], row [5000]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/FR30",
+   "card": "Urgent Plunger Angel",
+   "ability": 0,
+   "rule": "circles",
+   "message": "text works on [2], row circles []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0085
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/SEC01",
+   "card": "Venatiol, Dhinbarada",
+   "ability": 1,
+   "rule": "power",
+   "message": "text [5000], row [140]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/SEC02",
+   "card": "Demonic Jewel Dragon Emperor, Drajeweled Magnus",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'at the beginning of your battle phase' wants event [15, 204], row [38]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/SEC02",
+   "card": "Demonic Jewel Dragon Emperor, Drajeweled Magnus",
+   "ability": 2,
+   "rule": "CB/SB",
+   "message": "text {(2, 4): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/SEC02",
+   "card": "Demonic Jewel Dragon Emperor, Drajeweled Magnus",
+   "ability": 2,
+   "rule": "duration",
+   "message": "'until end of that battle' but durations [1]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0078
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/SEC03",
+   "card": "The Third Mythisch, \"Heljasstvinr\" Helgvarr",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [252]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/SR01",
+   "card": "Venatiol, Dhinbarada",
+   "ability": 1,
+   "rule": "power",
+   "message": "text [5000], row [140]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/SR03",
+   "card": "Dancing Princess of Resonating Rock, Crushuna",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row {(1, 1): 1, (2, 1): 1}",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/SR04",
+   "card": "Sharp Bullet of Dust Storm, Thruston",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\} from (your )?deck' wants event [210], row [196]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/SR04",
+   "card": "Sharp Bullet of Dust Storm, Thruston",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'at the beginning of your battle phase' wants event [15, 204], row [38]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/SR08",
+   "card": "Demonic Jewel Dragon Emperor, Drajeweled Magnus",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'at the beginning of your battle phase' wants event [15, 204], row [38]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/SR08",
+   "card": "Demonic Jewel Dragon Emperor, Drajeweled Magnus",
+   "ability": 2,
+   "rule": "CB/SB",
+   "message": "text {(2, 4): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/SR08",
+   "card": "Demonic Jewel Dragon Emperor, Drajeweled Magnus",
+   "ability": 2,
+   "rule": "duration",
+   "message": "'until end of that battle' but durations [1]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0078
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/SR09",
+   "card": "Demonic Jewel Dragon, Geodrahl",
+   "ability": 1,
+   "rule": "duration",
+   "message": "'until end of that battle' but durations [0]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0078
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/SR15",
+   "card": "Veardol Heady",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(2, 2): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/SR16",
+   "card": "Magnetism Monster, Magnides",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [251]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/SR17",
+   "card": "The Third Mythisch, \"Heljasstvinr\" Helgvarr",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [252]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/SR20",
+   "card": "Gravidia Barwell",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [68]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/SR23",
+   "card": "Perfect Surgery, Ascelael",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [252]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/SR25",
+   "card": "Impervious Dragon",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [5000, 10000], row [5000]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/SR31",
+   "card": "One Who Arrived at Paradise, Leaves Feather Dragon",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [252]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt10",
+   "code": "DZ-BT10/SR38",
+   "card": "ActableCrescent, Cernalish",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [252]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/001",
+   "card": "Judgment Blades Equip, Ars Vairina",
+   "ability": 2,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [153]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/004",
+   "card": "Eternal Overload Colossus",
+   "ability": 2,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [161]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/006",
+   "card": "Demonic Jewel Dragon, Lavenajader",
+   "ability": 2,
+   "rule": "name part",
+   "message": "text \"Drajeweled\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/012",
+   "card": "Wings of Lifebrook, Soel",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'when this unit boosts' wants event [7, 41, 43, 118, 418], row [164]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/013",
+   "card": "Bandmaster of Blooming Dreams, Lianorn Traumend",
+   "ability": 2,
+   "rule": "event",
+   "message": "trigger clause 'when this unit attacks\\b(?! a)' wants event [3], row [149]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/014",
+   "card": "Artful Display of United Hearts, Mollmoire",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row {(1, 1): 1, (2, 1): 1}",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/021",
+   "card": "Venatiol, Lugeila",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'at the beginning of your battle phase' wants event [15, 204], row [38]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/028",
+   "card": "Galactic B-Hero, Combinate Nychia",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [552]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/034",
+   "card": "Driveout Dragon",
+   "ability": 0,
+   "rule": "soul charge",
+   "message": "text SC1, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0016
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/050",
+   "card": "Direful Doll, Corinna",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [68]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/056",
+   "card": "Trapeziumbase Sorceress",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'when this unit attacks\\b(?! a)' wants event [3], row [118]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/058",
+   "card": "Knight of Ascendancy, Sigeric",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [161]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/060",
+   "card": "Vigilance Hunter, Vigilar",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [161]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/064",
+   "card": "Solitary World, Ezorina",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [5000], row []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/087",
+   "card": "Coriolis Emitter",
+   "ability": 0,
+   "rule": "duration",
+   "message": "row lasts until end of battle, the text does not say so",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0078
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/087",
+   "card": "Coriolis Emitter",
+   "ability": 0,
+   "rule": "duration",
+   "message": "'until end of turn' but durations [2]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0078
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/093",
+   "card": "Galaxy Eternal Prison, Galactolus",
+   "ability": 1,
+   "rule": "circles",
+   "message": "text works on [8], row circles []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0085
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/105",
+   "card": "Plateshattering Brave Shooter",
+   "ability": 0,
+   "rule": "1/Turn",
+   "message": "text 1/Turn True, row flag False",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0036
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/105",
+   "card": "Plateshattering Brave Shooter",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/EX04",
+   "card": "Einsam Extermination, Fern",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/EX04",
+   "card": "Einsam Extermination, Fern",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [5000, 10000], row [5000]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/EX05",
+   "card": "Mage of a Peaceful Era, Frieren",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [251]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/EX06",
+   "card": "Confrontation With the Lord of the Mountain, Stark",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(2, 2): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/EX11",
+   "card": "Tomboyish Ice Mage, Lawine",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit attacks a vanguard' wants event [12], row [118]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/EX25",
+   "card": "Magic That Turns Sweet Grapes Into Sour Ones",
+   "ability": 3,
+   "rule": "cost",
+   "message": "row pays ['0x10003'] but the text has no cost",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/FFR01",
+   "card": "Judgment Blades Equip, Ars Vairina",
+   "ability": 2,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [153]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/FFR04",
+   "card": "Eternal Overload Colossus",
+   "ability": 2,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [161]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/FFR06",
+   "card": "Demonic Jewel Dragon, Lavenajader",
+   "ability": 2,
+   "rule": "name part",
+   "message": "text \"Drajeweled\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/FFR12",
+   "card": "Wings of Lifebrook, Soel",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'when this unit boosts' wants event [7, 41, 43, 118, 418], row [164]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/FFR13",
+   "card": "Bandmaster of Blooming Dreams, Lianorn Traumend",
+   "ability": 2,
+   "rule": "event",
+   "message": "trigger clause 'when this unit attacks\\b(?! a)' wants event [3], row [149]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/FFR14",
+   "card": "Artful Display of United Hearts, Mollmoire",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row {(1, 1): 1, (2, 1): 1}",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/FR03",
+   "card": "Venatiol, Lugeila",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'at the beginning of your battle phase' wants event [15, 204], row [38]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/FR16",
+   "card": "Direful Doll, Corinna",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [68]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/FR18",
+   "card": "Galactic B-Hero, Combinate Nychia",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [552]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/FR28",
+   "card": "Driveout Dragon",
+   "ability": 0,
+   "rule": "soul charge",
+   "message": "text SC1, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0016
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/FR30",
+   "card": "Trapeziumbase Sorceress",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'when this unit attacks\\b(?! a)' wants event [3], row [118]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/FR32",
+   "card": "Knight of Ascendancy, Sigeric",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [161]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/FR38",
+   "card": "Vigilance Hunter, Vigilar",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [161]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/FR46",
+   "card": "Solitary World, Ezorina",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [5000], row []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/SEC01",
+   "card": "Judgment Blades Equip, Ars Vairina",
+   "ability": 2,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [153]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/SEC05",
+   "card": "Bandmaster of Blooming Dreams, Lianorn Traumend",
+   "ability": 2,
+   "rule": "event",
+   "message": "trigger clause 'when this unit attacks\\b(?! a)' wants event [3], row [149]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/SR01",
+   "card": "Judgment Blades Equip, Ars Vairina",
+   "ability": 2,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [153]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/SR06",
+   "card": "Venatiol, Lugeila",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'at the beginning of your battle phase' wants event [15, 204], row [38]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/SR08",
+   "card": "Eternal Overload Colossus",
+   "ability": 2,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [161]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/SR10",
+   "card": "Demonic Jewel Dragon, Lavenajader",
+   "ability": 2,
+   "rule": "name part",
+   "message": "text \"Drajeweled\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/SR19",
+   "card": "Galactic B-Hero, Combinate Nychia",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\}(?! from)' wants event [2, 110], row [552]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/SR24",
+   "card": "Wings of Lifebrook, Soel",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'when this unit boosts' wants event [7, 41, 43, 118, 418], row [164]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/SR28",
+   "card": "Driveout Dragon",
+   "ability": 0,
+   "rule": "soul charge",
+   "message": "text SC1, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0016
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/SR29",
+   "card": "Bandmaster of Blooming Dreams, Lianorn Traumend",
+   "ability": 2,
+   "rule": "event",
+   "message": "trigger clause 'when this unit attacks\\b(?! a)' wants event [3], row [149]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt11",
+   "code": "DZ-BT11/SR30",
+   "card": "Artful Display of United Hearts, Mollmoire",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row {(1, 1): 1, (2, 1): 1}",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/009",
+   "card": "Blue Deathster, \"Skyrenspecter\" Avantgarda Masques",
+   "ability": 0,
+   "rule": "name part",
+   "message": "text \"Avantgarda\" in its card name, row name parts none",
+   "inherited_from": "D-BT11/004#0",
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/009",
+   "card": "Blue Deathster, \"Skyrenspecter\" Avantgarda Masques",
+   "ability": 2,
+   "rule": "event",
+   "message": "trigger clause 'at the beginning of your battle phase' wants event [15, 204], row [38]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/002",
+   "card": "Brawler, Big Bang Knuckle Dragon",
+   "ability": 0,
+   "rule": "cost",
+   "message": "row pays ['0x2000b', '0x2000b'] but the text has no cost",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/021",
+   "card": "Brawler, Big Bang Slash Dragon",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [5000], row []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/043",
+   "card": "Agony Claw Dragon",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [5000, 10000], row [5000]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/013",
+   "card": "Knight of Sustenance, Aiden",
+   "ability": 1,
+   "rule": "kind",
+   "message": "text AUTO but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/013",
+   "card": "Knight of Sustenance, Aiden",
+   "ability": 1,
+   "rule": "name part",
+   "message": "text \"Leuhanmaris\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/033",
+   "card": "Willow-Piercing Nebula Knight, Picky",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [5000], row []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/035",
+   "card": "Knight of Sword Force, Caerdif",
+   "ability": 1,
+   "rule": "kind",
+   "message": "text AUTO but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/035",
+   "card": "Knight of Sword Force, Caerdif",
+   "ability": 1,
+   "rule": "cost",
+   "message": "text cost [put this card on the bottom of the deck] but the row pays nothing",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/035",
+   "card": "Knight of Sword Force, Caerdif",
+   "ability": 1,
+   "rule": "name part",
+   "message": "text \"Leuhanmaris\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/036",
+   "card": "Divine Sister, Crostata",
+   "ability": 1,
+   "rule": "kind",
+   "message": "text AUTO but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/036",
+   "card": "Divine Sister, Crostata",
+   "ability": 1,
+   "rule": "1/Turn",
+   "message": "text 1/Turn True, row flag False",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0036
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/036",
+   "card": "Divine Sister, Crostata",
+   "ability": 1,
+   "rule": "power",
+   "message": "text [5000], row []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/036",
+   "card": "Divine Sister, Crostata",
+   "ability": 1,
+   "rule": "name part",
+   "message": "text \"Divine Sister\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/037",
+   "card": "Dragwizard, Fuamnach",
+   "ability": 0,
+   "rule": "name part",
+   "message": "text \"Ogma\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/058",
+   "card": "Water Slash Nebula Knight, Kanacus",
+   "ability": 0,
+   "rule": "kind",
+   "message": "text AUTO but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/058",
+   "card": "Water Slash Nebula Knight, Kanacus",
+   "ability": 0,
+   "rule": "cost",
+   "message": "text cost [bind a total of two cards with the same card name as this ca] but the row pays nothing",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/058",
+   "card": "Water Slash Nebula Knight, Kanacus",
+   "ability": 0,
+   "rule": "name part",
+   "message": "text \"Corleanis\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/059",
+   "card": "Liegaon",
+   "ability": 0,
+   "rule": "circles",
+   "message": "text works on [2], row circles []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0085
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/100",
+   "card": "Altruism Eagle",
+   "ability": 0,
+   "rule": "kind",
+   "message": "text AUTO but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/100",
+   "card": "Altruism Eagle",
+   "ability": 0,
+   "rule": "circles",
+   "message": "text works on [2], row circles []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0085
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/100",
+   "card": "Altruism Eagle",
+   "ability": 0,
+   "rule": "cost",
+   "message": "text cost [put this unit on the bottom of the deck] but the row pays nothing",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/100",
+   "card": "Altruism Eagle",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [5000], row []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/017",
+   "card": "Dragontree Wretch, Eleme Daat",
+   "ability": 1,
+   "rule": "kind",
+   "message": "text ACT but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/017",
+   "card": "Dragontree Wretch, Eleme Daat",
+   "ability": 1,
+   "rule": "circles",
+   "message": "text works on [9], row circles []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0085
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/017",
+   "card": "Dragontree Wretch, Eleme Daat",
+   "ability": 1,
+   "rule": "cost",
+   "message": "text cost [Remove this card] but the row pays nothing",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/017",
+   "card": "Dragontree Wretch, Eleme Daat",
+   "ability": 1,
+   "rule": "name part",
+   "message": "text \"Masques\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/019",
+   "card": "Fire Regalis",
+   "ability": 1,
+   "rule": "kind",
+   "message": "text CONT but the row is kind 4",
+   "inherited_from": "DZ-BT06/020#1",
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FFR02",
+   "card": "Brawler, Big Bang Knuckle Dragon",
+   "ability": 0,
+   "rule": "cost",
+   "message": "row pays ['0x2000b', '0x2000b'] but the text has no cost",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FFR09",
+   "card": "Blue Deathster, \"Skyrenspecter\" Avantgarda Masques",
+   "ability": 0,
+   "rule": "name part",
+   "message": "text \"Avantgarda\" in its card name, row name parts none",
+   "inherited_from": "D-BT11/004#0",
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FFR09",
+   "card": "Blue Deathster, \"Skyrenspecter\" Avantgarda Masques",
+   "ability": 2,
+   "rule": "event",
+   "message": "trigger clause 'at the beginning of your battle phase' wants event [15, 204], row [38]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FFR13",
+   "card": "Knight of Sustenance, Aiden",
+   "ability": 1,
+   "rule": "kind",
+   "message": "text AUTO but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FFR13",
+   "card": "Knight of Sustenance, Aiden",
+   "ability": 1,
+   "rule": "name part",
+   "message": "text \"Leuhanmaris\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FFR14",
+   "card": "Deeplands, Reguregnus",
+   "ability": 1,
+   "rule": "kind",
+   "message": "text AUTO but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FFR14",
+   "card": "Deeplands, Reguregnus",
+   "ability": 1,
+   "rule": "circles",
+   "message": "text works on [1], row circles []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0085
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FFR14",
+   "card": "Deeplands, Reguregnus",
+   "ability": 1,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FFR14",
+   "card": "Deeplands, Reguregnus",
+   "ability": 1,
+   "rule": "cost",
+   "message": "text cost [{CB:1} & retire two rear-guards] but the row pays nothing",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FFR15",
+   "card": "Deeplands, Reguregnus Athanasios",
+   "ability": 0,
+   "rule": "kind",
+   "message": "text AUTO but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FFR15",
+   "card": "Deeplands, Reguregnus Athanasios",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(2, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FFR15",
+   "card": "Deeplands, Reguregnus Athanasios",
+   "ability": 0,
+   "rule": "cost",
+   "message": "text cost [{SB:1}] but the row pays nothing",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FFR16",
+   "card": "Fredure of Spring Joy",
+   "ability": 2,
+   "rule": "duration",
+   "message": "'until end of turn' but durations [2]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0078
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FFR17",
+   "card": "Dragontree Wretch, Eleme Daat",
+   "ability": 1,
+   "rule": "kind",
+   "message": "text ACT but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FFR17",
+   "card": "Dragontree Wretch, Eleme Daat",
+   "ability": 1,
+   "rule": "circles",
+   "message": "text works on [9], row circles []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0085
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FFR17",
+   "card": "Dragontree Wretch, Eleme Daat",
+   "ability": 1,
+   "rule": "cost",
+   "message": "text cost [Remove this card] but the row pays nothing",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FFR17",
+   "card": "Dragontree Wretch, Eleme Daat",
+   "ability": 1,
+   "rule": "name part",
+   "message": "text \"Masques\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FR02",
+   "card": "Brawler, Big Bang Slash Dragon",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [5000], row []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FR05",
+   "card": "Agony Claw Dragon",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [5000, 10000], row [5000]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FR27",
+   "card": "Willow-Piercing Nebula Knight, Picky",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [5000], row []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FR29",
+   "card": "Knight of Sword Force, Caerdif",
+   "ability": 1,
+   "rule": "kind",
+   "message": "text AUTO but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FR29",
+   "card": "Knight of Sword Force, Caerdif",
+   "ability": 1,
+   "rule": "cost",
+   "message": "text cost [put this card on the bottom of the deck] but the row pays nothing",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FR29",
+   "card": "Knight of Sword Force, Caerdif",
+   "ability": 1,
+   "rule": "name part",
+   "message": "text \"Leuhanmaris\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FR30",
+   "card": "Divine Sister, Crostata",
+   "ability": 1,
+   "rule": "kind",
+   "message": "text AUTO but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FR30",
+   "card": "Divine Sister, Crostata",
+   "ability": 1,
+   "rule": "1/Turn",
+   "message": "text 1/Turn True, row flag False",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0036
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FR30",
+   "card": "Divine Sister, Crostata",
+   "ability": 1,
+   "rule": "power",
+   "message": "text [5000], row []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FR30",
+   "card": "Divine Sister, Crostata",
+   "ability": 1,
+   "rule": "name part",
+   "message": "text \"Divine Sister\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FR31",
+   "card": "Dragwizard, Fuamnach",
+   "ability": 0,
+   "rule": "name part",
+   "message": "text \"Ogma\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FR34",
+   "card": "Water Slash Nebula Knight, Kanacus",
+   "ability": 0,
+   "rule": "kind",
+   "message": "text AUTO but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FR34",
+   "card": "Water Slash Nebula Knight, Kanacus",
+   "ability": 0,
+   "rule": "cost",
+   "message": "text cost [bind a total of two cards with the same card name as this ca] but the row pays nothing",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FR34",
+   "card": "Water Slash Nebula Knight, Kanacus",
+   "ability": 0,
+   "rule": "name part",
+   "message": "text \"Corleanis\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FR35",
+   "card": "Liegaon",
+   "ability": 0,
+   "rule": "circles",
+   "message": "text works on [2], row circles []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0085
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FR36",
+   "card": "Valgrowth of Expansive Summer",
+   "ability": 1,
+   "rule": "kind",
+   "message": "text AUTO but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FR42",
+   "card": "Conservation Elf",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(2, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FR42",
+   "card": "Conservation Elf",
+   "ability": 0,
+   "rule": "cost",
+   "message": "text cost [{SB:1}] but the row pays nothing",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FR43",
+   "card": "Brisk Mustelid",
+   "ability": 0,
+   "rule": "kind",
+   "message": "text ACT but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FR43",
+   "card": "Brisk Mustelid",
+   "ability": 0,
+   "rule": "circles",
+   "message": "text works on [9], row circles []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0085
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FR43",
+   "card": "Brisk Mustelid",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(2, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FR43",
+   "card": "Brisk Mustelid",
+   "ability": 0,
+   "rule": "cost",
+   "message": "text cost [{SB:1} & bind this card] but the row pays nothing",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FR43",
+   "card": "Brisk Mustelid",
+   "ability": 0,
+   "rule": "name part",
+   "message": "text \"Skyruler\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FR44",
+   "card": "Call of Deep Lands",
+   "ability": 1,
+   "rule": "circles",
+   "message": "text works on [8], row circles []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0085
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FR44",
+   "card": "Call of Deep Lands",
+   "ability": 1,
+   "rule": "power",
+   "message": "text [5000], row []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FR44",
+   "card": "Call of Deep Lands",
+   "ability": 1,
+   "rule": "name part",
+   "message": "text \"Deeplands\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/FR44",
+   "card": "Call of Deep Lands",
+   "ability": 1,
+   "rule": "name part",
+   "message": "text \"Reguregnus\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SEC02",
+   "card": "Brawler, Big Bang Knuckle Dragon",
+   "ability": 0,
+   "rule": "cost",
+   "message": "row pays ['0x2000b', '0x2000b'] but the text has no cost",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SEC03",
+   "card": "Brawler, Big Bang Slash Dragon",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [5000], row []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SEC06",
+   "card": "Deeplands, Reguregnus Athanasios",
+   "ability": 0,
+   "rule": "kind",
+   "message": "text AUTO but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SEC06",
+   "card": "Deeplands, Reguregnus Athanasios",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(2, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SEC06",
+   "card": "Deeplands, Reguregnus Athanasios",
+   "ability": 0,
+   "rule": "cost",
+   "message": "text cost [{SB:1}] but the row pays nothing",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SECV05",
+   "card": "Deeplands, Reguregnus",
+   "ability": 1,
+   "rule": "kind",
+   "message": "text AUTO but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SECV05",
+   "card": "Deeplands, Reguregnus",
+   "ability": 1,
+   "rule": "circles",
+   "message": "text works on [1], row circles []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0085
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SECV05",
+   "card": "Deeplands, Reguregnus",
+   "ability": 1,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SECV05",
+   "card": "Deeplands, Reguregnus",
+   "ability": 1,
+   "rule": "cost",
+   "message": "text cost [{CB:1} & retire two rear-guards] but the row pays nothing",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SR02",
+   "card": "Brawler, Big Bang Knuckle Dragon",
+   "ability": 0,
+   "rule": "cost",
+   "message": "row pays ['0x2000b', '0x2000b'] but the text has no cost",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SR06",
+   "card": "Brawler, Big Bang Slash Dragon",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [5000], row []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SR17",
+   "card": "Blue Deathster, \"Skyrenspecter\" Avantgarda Masques",
+   "ability": 0,
+   "rule": "name part",
+   "message": "text \"Avantgarda\" in its card name, row name parts none",
+   "inherited_from": "D-BT11/004#0",
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SR17",
+   "card": "Blue Deathster, \"Skyrenspecter\" Avantgarda Masques",
+   "ability": 2,
+   "rule": "event",
+   "message": "trigger clause 'at the beginning of your battle phase' wants event [15, 204], row [38]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SR26",
+   "card": "Knight of Sustenance, Aiden",
+   "ability": 1,
+   "rule": "kind",
+   "message": "text AUTO but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SR26",
+   "card": "Knight of Sustenance, Aiden",
+   "ability": 1,
+   "rule": "name part",
+   "message": "text \"Leuhanmaris\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SR27",
+   "card": "Willow-Piercing Nebula Knight, Picky",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [5000], row []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SR29",
+   "card": "Knight of Sword Force, Caerdif",
+   "ability": 1,
+   "rule": "kind",
+   "message": "text AUTO but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SR29",
+   "card": "Knight of Sword Force, Caerdif",
+   "ability": 1,
+   "rule": "cost",
+   "message": "text cost [put this card on the bottom of the deck] but the row pays nothing",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SR29",
+   "card": "Knight of Sword Force, Caerdif",
+   "ability": 1,
+   "rule": "name part",
+   "message": "text \"Leuhanmaris\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SR30",
+   "card": "Divine Sister, Crostata",
+   "ability": 1,
+   "rule": "kind",
+   "message": "text AUTO but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SR30",
+   "card": "Divine Sister, Crostata",
+   "ability": 1,
+   "rule": "1/Turn",
+   "message": "text 1/Turn True, row flag False",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0036
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SR30",
+   "card": "Divine Sister, Crostata",
+   "ability": 1,
+   "rule": "power",
+   "message": "text [5000], row []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SR30",
+   "card": "Divine Sister, Crostata",
+   "ability": 1,
+   "rule": "name part",
+   "message": "text \"Divine Sister\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SR31",
+   "card": "Dragwizard, Fuamnach",
+   "ability": 0,
+   "rule": "name part",
+   "message": "text \"Ogma\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SR32",
+   "card": "Deeplands, Reguregnus",
+   "ability": 1,
+   "rule": "kind",
+   "message": "text AUTO but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SR32",
+   "card": "Deeplands, Reguregnus",
+   "ability": 1,
+   "rule": "circles",
+   "message": "text works on [1], row circles []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0085
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SR32",
+   "card": "Deeplands, Reguregnus",
+   "ability": 1,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SR32",
+   "card": "Deeplands, Reguregnus",
+   "ability": 1,
+   "rule": "cost",
+   "message": "text cost [{CB:1} & retire two rear-guards] but the row pays nothing",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SR33",
+   "card": "Deeplands, Reguregnus Athanasios",
+   "ability": 0,
+   "rule": "kind",
+   "message": "text AUTO but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SR33",
+   "card": "Deeplands, Reguregnus Athanasios",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(2, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SR33",
+   "card": "Deeplands, Reguregnus Athanasios",
+   "ability": 0,
+   "rule": "cost",
+   "message": "text cost [{SB:1}] but the row pays nothing",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SR34",
+   "card": "Fredure of Spring Joy",
+   "ability": 2,
+   "rule": "duration",
+   "message": "'until end of turn' but durations [2]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0078
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SR35",
+   "card": "Valgrowth of Expansive Summer",
+   "ability": 1,
+   "rule": "kind",
+   "message": "text AUTO but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SR39",
+   "card": "Dragontree Wretch, Eleme Daat",
+   "ability": 1,
+   "rule": "kind",
+   "message": "text ACT but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SR39",
+   "card": "Dragontree Wretch, Eleme Daat",
+   "ability": 1,
+   "rule": "circles",
+   "message": "text works on [9], row circles []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0085
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SR39",
+   "card": "Dragontree Wretch, Eleme Daat",
+   "ability": 1,
+   "rule": "cost",
+   "message": "text cost [Remove this card] but the row pays nothing",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/SR39",
+   "card": "Dragontree Wretch, Eleme Daat",
+   "ability": 1,
+   "rule": "name part",
+   "message": "text \"Masques\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/014",
+   "card": "Deeplands, Reguregnus",
+   "ability": 1,
+   "rule": "kind",
+   "message": "text AUTO but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/014",
+   "card": "Deeplands, Reguregnus",
+   "ability": 1,
+   "rule": "circles",
+   "message": "text works on [1], row circles []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0085
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/014",
+   "card": "Deeplands, Reguregnus",
+   "ability": 1,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/014",
+   "card": "Deeplands, Reguregnus",
+   "ability": 1,
+   "rule": "cost",
+   "message": "text cost [{CB:1} & retire two rear-guards] but the row pays nothing",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/015",
+   "card": "Deeplands, Reguregnus Athanasios",
+   "ability": 0,
+   "rule": "kind",
+   "message": "text AUTO but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/015",
+   "card": "Deeplands, Reguregnus Athanasios",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(2, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/015",
+   "card": "Deeplands, Reguregnus Athanasios",
+   "ability": 0,
+   "rule": "cost",
+   "message": "text cost [{SB:1}] but the row pays nothing",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/016",
+   "card": "Fredure of Spring Joy",
+   "ability": 2,
+   "rule": "duration",
+   "message": "'until end of turn' but durations [2]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0078
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/038",
+   "card": "Valgrowth of Expansive Summer",
+   "ability": 1,
+   "rule": "kind",
+   "message": "text AUTO but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/062",
+   "card": "Conservation Elf",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(2, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/062",
+   "card": "Conservation Elf",
+   "ability": 0,
+   "rule": "cost",
+   "message": "text cost [{SB:1}] but the row pays nothing",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/063",
+   "card": "Brisk Mustelid",
+   "ability": 0,
+   "rule": "kind",
+   "message": "text ACT but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/063",
+   "card": "Brisk Mustelid",
+   "ability": 0,
+   "rule": "circles",
+   "message": "text works on [9], row circles []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0085
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/063",
+   "card": "Brisk Mustelid",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(2, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/063",
+   "card": "Brisk Mustelid",
+   "ability": 0,
+   "rule": "cost",
+   "message": "text cost [{SB:1} & bind this card] but the row pays nothing",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0066
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/063",
+   "card": "Brisk Mustelid",
+   "ability": 0,
+   "rule": "name part",
+   "message": "text \"Skyruler\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/064",
+   "card": "Call of Deep Lands",
+   "ability": 1,
+   "rule": "circles",
+   "message": "text works on [8], row circles []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0085
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/064",
+   "card": "Call of Deep Lands",
+   "ability": 1,
+   "rule": "power",
+   "message": "text [5000], row []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/064",
+   "card": "Call of Deep Lands",
+   "ability": 1,
+   "rule": "name part",
+   "message": "text \"Deeplands\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/064",
+   "card": "Call of Deep Lands",
+   "ability": 1,
+   "rule": "name part",
+   "message": "text \"Reguregnus\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/106",
+   "card": "Winter Preparation, Houndrea",
+   "ability": 0,
+   "rule": "event",
+   "message": "trigger clause 'when this unit attacks\\b(?! a)' wants event [3], row [118]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "dzbt12",
+   "code": "DZ-BT12/109",
+   "card": "Deeplands, Gliaane",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row none",
+   "inherited_from": "DZ-SS11/025#0",
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1061",
+   "card": "Gabwelius",
+   "ability": 0,
+   "rule": "kind",
+   "message": "text CONT but the row is kind 5",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1061",
+   "card": "Gabwelius",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [100], row []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1061",
+   "card": "Gabwelius",
+   "ability": 0,
+   "rule": "draw",
+   "message": "text draws 1, row draws nothing",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0025
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1065",
+   "card": "Sybilt",
+   "ability": 0,
+   "rule": "kind",
+   "message": "text CONT but the row is kind 5",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1065",
+   "card": "Sybilt",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [100], row []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1065",
+   "card": "Sybilt",
+   "ability": 0,
+   "rule": "draw",
+   "message": "text draws 1, row draws nothing",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0025
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1271",
+   "card": "Stab Magician, Knilfade",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1271",
+   "card": "Stab Magician, Knilfade",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [5000, 10000], row [5000]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1271",
+   "card": "Stab Magician, Knilfade",
+   "ability": 0,
+   "rule": "draw",
+   "message": "text draws 1, row draws nothing",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0025
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1271",
+   "card": "Stab Magician, Knilfade",
+   "ability": 0,
+   "rule": "name part",
+   "message": "text \"Luquier\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1271",
+   "card": "Stab Magician, Knilfade",
+   "ability": 0,
+   "rule": "clan",
+   "message": "text <<Pale Moon>> (clan 18), row clans none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0052
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1285",
+   "card": "Undulate Assault",
+   "ability": 0,
+   "rule": "clan",
+   "message": "text <<Aqua Force>> (clan 22), row clans none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0052
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1285",
+   "card": "Undulate Assault",
+   "ability": 2,
+   "rule": "event",
+   "message": "trigger clause 'when this unit boosts' wants event [7, 41, 43, 118, 418], row [164]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1388",
+   "card": "Dragritter, Khaleem",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1388",
+   "card": "Dragritter, Khaleem",
+   "ability": 0,
+   "rule": "clan",
+   "message": "text <<Narukami>> (clan 12), row clans none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0052
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1390",
+   "card": "Thorns of Gourmet, Nizroch",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(2, 2): 1}, row {(2, 2): 2}",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1390",
+   "card": "Thorns of Gourmet, Nizroch",
+   "ability": 1,
+   "rule": "power",
+   "message": "text [5000, 10000], row [5000]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1402",
+   "card": "Sylvan Horned Beast, Marghor",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1404",
+   "card": "Rainy Day, Shaerra",
+   "ability": 2,
+   "rule": "CB/SB",
+   "message": "text none, row {(2, 2): 1}",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1416",
+   "card": "Beauteous Eternity, Lururatye",
+   "ability": 0,
+   "rule": "kind",
+   "message": "text CONT but the row is kind 5",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0084
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1453",
+   "card": "Judgment Hades Dragon, Vegardile",
+   "ability": 0,
+   "rule": "clan",
+   "message": "text <<Shadow Paladin>> (clan 5), row clans none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0052
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1453",
+   "card": "Judgment Hades Dragon, Vegardile",
+   "ability": 3,
+   "rule": "duration",
+   "message": "'until end of that battle' but durations [1]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0078
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1515",
+   "card": "Combat Beast Machine, Hayabusamaru",
+   "ability": 1,
+   "rule": "power",
+   "message": "text [5000, 10000], row [5000]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1070",
+   "card": "Incinerate Dragon",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'at the beginning of your battle phase' wants event [15, 204], row [38]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1125",
+   "card": "Divine Sister, Arrozconleche",
+   "ability": 1,
+   "rule": "duration",
+   "message": "'until end of that battle' but durations [1]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0078
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1137",
+   "card": "Spin Equip Dragon, Buzzsaw",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(2, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1137",
+   "card": "Spin Equip Dragon, Buzzsaw",
+   "ability": 0,
+   "rule": "name part",
+   "message": "text \"Trickstar\" in its card name, row name parts ['Nirvana']",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1272",
+   "card": "Stab Magician, Knilfade",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1272",
+   "card": "Stab Magician, Knilfade",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [5000, 10000], row [5000]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1272",
+   "card": "Stab Magician, Knilfade",
+   "ability": 0,
+   "rule": "draw",
+   "message": "text draws 1, row draws nothing",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0025
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1272",
+   "card": "Stab Magician, Knilfade",
+   "ability": 0,
+   "rule": "name part",
+   "message": "text \"Luquier\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0277
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1272",
+   "card": "Stab Magician, Knilfade",
+   "ability": 0,
+   "rule": "clan",
+   "message": "text <<Pale Moon>> (clan 18), row clans none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0052
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1286",
+   "card": "Undulate Assault",
+   "ability": 0,
+   "rule": "clan",
+   "message": "text <<Aqua Force>> (clan 22), row clans none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0052
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1286",
+   "card": "Undulate Assault",
+   "ability": 2,
+   "rule": "event",
+   "message": "trigger clause 'when this unit boosts' wants event [7, 41, 43, 118, 418], row [164]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1347",
+   "card": "Dimensional Robo, Kaisergrader",
+   "ability": 1,
+   "rule": "event",
+   "message": "trigger clause 'when this unit is placed on \\{RC\\} from (your )?soul' wants event [140], row [338]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0429
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1362",
+   "card": "Jaagra the Fighter",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [6000], row []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1389",
+   "card": "Dragritter, Khaleem",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1389",
+   "card": "Dragritter, Khaleem",
+   "ability": 0,
+   "rule": "clan",
+   "message": "text <<Narukami>> (clan 12), row clans none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0052
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1391",
+   "card": "Thorns of Gourmet, Nizroch",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(2, 2): 1}, row {(2, 2): 2}",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1391",
+   "card": "Thorns of Gourmet, Nizroch",
+   "ability": 1,
+   "rule": "power",
+   "message": "text [5000, 10000], row [5000]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.019
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1403",
+   "card": "Sylvan Horned Beast, Marghor",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1405",
+   "card": "Rainy Day, Shaerra",
+   "ability": 2,
+   "rule": "CB/SB",
+   "message": "text none, row {(2, 2): 1}",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0131
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1454",
+   "card": "Judgment Hades Dragon, Vegardile",
+   "ability": 0,
+   "rule": "clan",
+   "message": "text <<Shadow Paladin>> (clan 5), row clans none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0052
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1454",
+   "card": "Judgment Hades Dragon, Vegardile",
+   "ability": 3,
+   "rule": "duration",
+   "message": "'until end of that battle' but durations [1]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0078
+  },
+  {
+   "mod": "pr",
+   "code": "D-PR/1513",
+   "card": "Galaxy Eternal Prison, Galactolus",
+   "ability": 1,
+   "rule": "circles",
+   "message": "text works on [8], row circles []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0085
+  },
+  {
+   "mod": "vintage_bt10",
+   "code": "BT10/009",
+   "card": "Dogmatize Jewel Knight, Sybill",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt10",
+   "code": "BT10/010",
+   "card": "Flashing Jewel Knight, Iseult",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt10",
+   "code": "BT10/011",
+   "card": "Halo Liberator, Mark",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt10",
+   "code": "BT10/012",
+   "card": "Liberator of the Flute, Escrad",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt10",
+   "code": "BT10/013",
+   "card": "Battle Deity of the Night, Artemis",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt10",
+   "code": "BT10/014",
+   "card": "Broom Witch, Callaway",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt10",
+   "code": "BT10/015",
+   "card": "Goddess of Self-sacrifice, Kushinada",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt10",
+   "code": "BT10/017",
+   "card": "Eradicator Wyvern Guard, Guld",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt10",
+   "code": "BT10/020",
+   "card": "Cheer Girl, Marilyn",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt10",
+   "code": "BT10/029",
+   "card": "Battle Maiden, Sahohime",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt10",
+   "code": "BT10/036",
+   "card": "Eradicator, Saucer Cannon Wyvern",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt10",
+   "code": "BT10/S12",
+   "card": "Blaster Blade Liberator",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt10",
+   "code": "BT10/S09",
+   "card": "Dogmatize Jewel Knight, Sybill",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt10",
+   "code": "BT10/S10",
+   "card": "Battle Deity of the Night, Artemis",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt11",
+   "code": "BT11/009",
+   "card": "Adamantine Celestial, Aniel",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT06/012#1",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt11",
+   "code": "BT11/043",
+   "card": "Booting Celestial, Sandalphon",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "EB02/008#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt11",
+   "code": "BT11/008",
+   "card": "Last Card, Revonn",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt11",
+   "code": "BT11/020",
+   "card": "Emerald Shield, Paschal",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT08/019#1",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt11",
+   "code": "BT11/102",
+   "card": "Mass Production Sailor",
+   "ability": 1,
+   "rule": "named card",
+   "message": "text \"Mass Production Sailor\", row names none",
+   "inherited_from": "BT04/080#0",
+   "retail_rows_with_this_warning": 0.0166
+  },
+  {
+   "mod": "vintage_bt11",
+   "code": "BT11/S08",
+   "card": "Last Card, Revonn",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt11",
+   "code": "BT11/003",
+   "card": "Goddess of Good Luck, Fortuna",
+   "ability": 0,
+   "rule": "duration",
+   "message": "row lasts until end of battle, the text does not say so",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0062
+  },
+  {
+   "mod": "vintage_bt11",
+   "code": "BT11/028",
+   "card": "Witch of Ravens, Chamomile",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt11",
+   "code": "BT11/029",
+   "card": "Witch of Frogs, Melissa",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt11",
+   "code": "BT11/056",
+   "card": "Pineapple Law",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT09/046#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt11",
+   "code": "BT11/S03",
+   "card": "Goddess of Good Luck, Fortuna",
+   "ability": 0,
+   "rule": "duration",
+   "message": "row lasts until end of battle, the text does not say so",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0062
+  },
+  {
+   "mod": "vintage_bt11",
+   "code": "BT11/011",
+   "card": "Seal Dragon, Rinocross",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT01/015#1",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt11",
+   "code": "BT11/061",
+   "card": "Breath of Demise, Vulcan",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT09/046#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt11",
+   "code": "BT11/066",
+   "card": "Breath of Origin, Rolamandri",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT09/046#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt11",
+   "code": "BT11/012",
+   "card": "Ancient Dragon, Spinodriver",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt11",
+   "code": "BT11/013",
+   "card": "Ancient Dragon, Tyrannolegend",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "PR/0082#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt11",
+   "code": "BT11/015",
+   "card": "Ancient Dragon, Paraswall",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT09/016#1",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt11",
+   "code": "BT11/037",
+   "card": "Ancient Dragon, Iguanogorg",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt11",
+   "code": "BT11/075",
+   "card": "Ancient Dragon, Stegobuster",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "EB02/008#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt11",
+   "code": "BT11/076",
+   "card": "Ancient Dragon, Dinocrowd",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "PR/0082#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt11",
+   "code": "BT11/080",
+   "card": "Ancient Dragon, Gattlingaro",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "PR/0082#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt11",
+   "code": "BT11/S09",
+   "card": "Ancient Dragon, Spinodriver",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt11",
+   "code": "BT11/S10",
+   "card": "Ancient Dragon, Tyrannolegend",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "PR/0082#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt12",
+   "code": "BT12/017",
+   "card": "Amon's Follower, Vlad Specula",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT03/011#1",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt12",
+   "code": "BT12/083",
+   "card": "Amon's Follower, Fate Collector",
+   "ability": 1,
+   "rule": "kind",
+   "message": "text CONT but the row is kind 2",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0
+  },
+  {
+   "mod": "vintage_bt12",
+   "code": "BT12/S11",
+   "card": "Demon World Marquis, Amon",
+   "ability": 0,
+   "rule": "clan",
+   "message": "text <<Dark Irregulars>> (clan 17), row clans none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0152
+  },
+  {
+   "mod": "vintage_bt12",
+   "code": "BT12/014",
+   "card": "Barrier Star-vader, Promethium",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT09/016#1",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt12",
+   "code": "BT12/062",
+   "card": "Innocent Blade, Heartless",
+   "ability": 1,
+   "rule": "duration",
+   "message": "'until end of that battle' but durations [1]",
+   "inherited_from": "BT02/004#0",
+   "retail_rows_with_this_warning": 0.0062
+  },
+  {
+   "mod": "vintage_bt12",
+   "code": "BT12/013",
+   "card": "Iron Fan Eradicator, Nirrti",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT02/018#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt12",
+   "code": "BT12/027",
+   "card": "Rising Phoenix",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "PR/0058#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt12",
+   "code": "BT12/029",
+   "card": "Exorcist Mage, Dan Dan",
+   "ability": 1,
+   "rule": "kind",
+   "message": "text CONT but the row is kind 2",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0
+  },
+  {
+   "mod": "vintage_bt12",
+   "code": "BT12/020",
+   "card": "Silver Thorn Hypnos, Lydia",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT03/016#1",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt12",
+   "code": "BT12/097",
+   "card": "Silver Thorn Assistant, Ionela",
+   "ability": 1,
+   "rule": "circles",
+   "message": "text works on [2], row circles [10]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0055
+  },
+  {
+   "mod": "vintage_bt12",
+   "code": "BT12/001",
+   "card": "Revenger, Raging Form Dragon",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "EB02/008#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt12",
+   "code": "BT12/010",
+   "card": "Dark Cloak Revenger, Tartu",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT04/002#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt12",
+   "code": "BT12/011",
+   "card": "Dark Revenger, Mac Lir",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT04/011#1",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt12",
+   "code": "BT12/022",
+   "card": "Revenger, Dark Bond Trumpeter",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT04/002#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt12",
+   "code": "BT12/S01",
+   "card": "Revenger, Raging Form Dragon",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "EB02/008#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt12",
+   "code": "BT12/S12",
+   "card": "Blaster Dark Revenger",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "PR/0087#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt13",
+   "code": "BT13/008",
+   "card": "Blue Wave Dragon, Tetra-drive Dragon",
+   "ability": 0,
+   "rule": "clan",
+   "message": "text <<Aqua Force>> (clan 22), row clans none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0152
+  },
+  {
+   "mod": "vintage_bt13",
+   "code": "BT13/039",
+   "card": "Wheel Assault",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt13",
+   "code": "BT13/S08",
+   "card": "Blue Wave Dragon, Tetra-drive Dragon",
+   "ability": 0,
+   "rule": "clan",
+   "message": "text <<Aqua Force>> (clan 22), row clans none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0152
+  },
+  {
+   "mod": "vintage_bt13",
+   "code": "BT13/006",
+   "card": "Original Saver, Zero",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [10000], row [5000, 10000]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0
+  },
+  {
+   "mod": "vintage_bt13",
+   "code": "BT13/014",
+   "card": "Dimensional Robo, Daishield",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT09/016#1",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt13",
+   "code": "BT13/029",
+   "card": "Dimensional Robo, Daiheart",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt13",
+   "code": "BT13/S06",
+   "card": "Original Saver, Zero",
+   "ability": 0,
+   "rule": "power",
+   "message": "text [10000], row [5000, 10000]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0
+  },
+  {
+   "mod": "vintage_bt13",
+   "code": "BT13/036",
+   "card": "Rotten Sea Necromancer, Barbaros",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT07/013#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt13",
+   "code": "BT13/037",
+   "card": "Sea Strolling Banshee",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT07/020#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt13",
+   "code": "BT13/042",
+   "card": "Wash Up Racoon",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT07/065#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt13",
+   "code": "BT13/034",
+   "card": "Paradise Elk",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT02/018#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt13",
+   "code": "BT13/035",
+   "card": "Earnest Star-vader, Selenium",
+   "ability": 1,
+   "rule": "kind",
+   "message": "text AUTO but the row is kind 3",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0
+  },
+  {
+   "mod": "vintage_bt13",
+   "code": "BT13/035",
+   "card": "Earnest Star-vader, Selenium",
+   "ability": 1,
+   "rule": "1/Turn",
+   "message": "text 1/Turn False, row flag True",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0
+  },
+  {
+   "mod": "vintage_bt13",
+   "code": "BT13/012",
+   "card": "Beast Deity, Brainy Papio",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT02/008#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt13",
+   "code": "BT13/013",
+   "card": "Beast Deity, Solar Falcon",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT09/016#1",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt13",
+   "code": "BT13/027",
+   "card": "Energy Charger",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT02/025#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt13",
+   "code": "BT13/011",
+   "card": "Stealth Beast, Mijingakure",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT09/016#1",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt13",
+   "code": "BT13/025",
+   "card": "Stealth Beast, Kuroko",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "EB02/013#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt13",
+   "code": "BT13/050",
+   "card": "Stealth Dragon, Kokujyo",
+   "ability": 0,
+   "rule": "kind",
+   "message": "text AUTO but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0
+  },
+  {
+   "mod": "vintage_bt13",
+   "code": "BT13/050",
+   "card": "Stealth Dragon, Kokujyo",
+   "ability": 0,
+   "rule": "duration",
+   "message": "'until end of turn' but durations [0]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0062
+  },
+  {
+   "mod": "vintage_bt13",
+   "code": "TD13/005",
+   "card": "Battle Maiden, Sahohime",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT07/018#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt14",
+   "code": "BT14/066",
+   "card": "Angelic Wiseman",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT02/043#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt14",
+   "code": "BT14/025",
+   "card": "Blue Skies Liberator, Hengist",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT02/018#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt14",
+   "code": "BT14/082",
+   "card": "Calamity Tower Wyvern",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT02/025#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt14",
+   "code": "BT14/020",
+   "card": "Red Rose Musketeer, Antonio",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT05/011#1",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt14",
+   "code": "BT14/045",
+   "card": "Jewel Knight, Tranmy",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT09/046#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt14",
+   "code": "BT14/046",
+   "card": "Sanctuary of Light, Little Storm",
+   "ability": 1,
+   "rule": "clan",
+   "message": "text <<Royal Paladin>> (clan 2), row clans none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0152
+  },
+  {
+   "mod": "vintage_bt14",
+   "code": "BT14/047",
+   "card": "Jewel Knight, Melmy",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT09/046#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt15",
+   "code": "BT15/014",
+   "card": "Dragonic Burnout",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT04/013#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt15",
+   "code": "BT15/S10",
+   "card": "Dragonic Burnout",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT04/013#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt15",
+   "code": "BT15/000",
+   "card": "Star-vader, \"Omega\" Glendios",
+   "ability": 0,
+   "rule": "kind",
+   "message": "text AUTO but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0
+  },
+  {
+   "mod": "vintage_bt15",
+   "code": "BT15/000",
+   "card": "Star-vader, \"Omega\" Glendios",
+   "ability": 0,
+   "rule": "circles",
+   "message": "text works on [1], row circles []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0055
+  },
+  {
+   "mod": "vintage_bt15",
+   "code": "BT15/000",
+   "card": "Star-vader, \"Omega\" Glendios",
+   "ability": 0,
+   "rule": "limit break",
+   "message": "text LB5, row keyword 0 value 0",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0
+  },
+  {
+   "mod": "vintage_bt15",
+   "code": "BT15/016",
+   "card": "Star-vader, Freezeray Dragon",
+   "ability": 0,
+   "rule": "kind",
+   "message": "text AUTO but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0
+  },
+  {
+   "mod": "vintage_bt15",
+   "code": "BT15/016",
+   "card": "Star-vader, Freezeray Dragon",
+   "ability": 0,
+   "rule": "duration",
+   "message": "'until end of turn' but durations [0]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0062
+  },
+  {
+   "mod": "vintage_bt15",
+   "code": "BT15/031",
+   "card": "Star-vader, Cold Death Dragon",
+   "ability": 0,
+   "rule": "kind",
+   "message": "text AUTO but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0
+  },
+  {
+   "mod": "vintage_bt15",
+   "code": "BT15/031",
+   "card": "Star-vader, Cold Death Dragon",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt15",
+   "code": "BT15/031",
+   "card": "Star-vader, Cold Death Dragon",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text {(1, 1): 1}, row none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0
+  },
+  {
+   "mod": "vintage_bt15",
+   "code": "BT15/031",
+   "card": "Star-vader, Cold Death Dragon",
+   "ability": 0,
+   "rule": "cost",
+   "message": "text cost [{CB:1}] but the row pays nothing",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0021
+  },
+  {
+   "mod": "vintage_bt15",
+   "code": "BT15/031",
+   "card": "Star-vader, Cold Death Dragon",
+   "ability": 0,
+   "rule": "clan",
+   "message": "text <<Link Joker>> (clan 15), row clans none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0152
+  },
+  {
+   "mod": "vintage_bt15",
+   "code": "BT15/032",
+   "card": "Taboo Star-vader, Rubidium",
+   "ability": 0,
+   "rule": "kind",
+   "message": "text AUTO but the row is kind 1",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0
+  },
+  {
+   "mod": "vintage_bt15",
+   "code": "BT15/032",
+   "card": "Taboo Star-vader, Rubidium",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt15",
+   "code": "BT15/032",
+   "card": "Taboo Star-vader, Rubidium",
+   "ability": 0,
+   "rule": "cost",
+   "message": "text cost [Retire this unit] but the row pays nothing",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0021
+  },
+  {
+   "mod": "vintage_bt15",
+   "code": "BT15/032",
+   "card": "Taboo Star-vader, Rubidium",
+   "ability": 0,
+   "rule": "name part",
+   "message": "text \"Я\" in its card name, row name parts none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0021
+  },
+  {
+   "mod": "vintage_bt15",
+   "code": "BT15/032",
+   "card": "Taboo Star-vader, Rubidium",
+   "ability": 0,
+   "rule": "named card",
+   "message": "text \"Star-vader, \", row names none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0166
+  },
+  {
+   "mod": "vintage_bt15",
+   "code": "BT15/034",
+   "card": "Star-vader, Worldline Dragon",
+   "ability": 0,
+   "rule": "circles",
+   "message": "text works on [1], row circles [1, 7]",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0055
+  },
+  {
+   "mod": "vintage_bt15",
+   "code": "BT15/069",
+   "card": "Negligible Hydra",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT09/046#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt15",
+   "code": "BT15/071",
+   "card": "Imaginary Orthos",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT09/046#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt15",
+   "code": "BT15/036",
+   "card": "Silver Thorn Assistant, Zelma",
+   "ability": 0,
+   "rule": "named card",
+   "message": "text \"Silver Thorn Assistant, Zelma\", row names none",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0166
+  },
+  {
+   "mod": "vintage_bt15",
+   "code": "BT15/001",
+   "card": "Revenger, Desperate Dragon",
+   "ability": 1,
+   "rule": "text markup",
+   "message": "circle written as [{VC}] instead of {{VC}}: the game shows it as plain text",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0014
+  },
+  {
+   "mod": "vintage_bt15",
+   "code": "BT15/011",
+   "card": "Black-winged Swordbreaker",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT02/025#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt15",
+   "code": "BT15/045",
+   "card": "Demon World Castle, Sturmangriff",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT09/046#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_bt15",
+   "code": "BT15/S01",
+   "card": "Revenger, Desperate Dragon",
+   "ability": 1,
+   "rule": "text markup",
+   "message": "circle written as [{VC}] instead of {{VC}}: the game shows it as plain text",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0014
+  },
+  {
+   "mod": "vintage_bt15",
+   "code": "TD14/003",
+   "card": "Blue Flame Seeker, Taranis",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "EB02/008#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb06_eb09",
+   "code": "EB06/005",
+   "card": "PR♥ISM-Promise, Celtic",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT04/013#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb06_eb09",
+   "code": "EB06/006",
+   "card": "PR♥ISM-Image, Clear",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT04/013#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb06_eb09",
+   "code": "EB06/007",
+   "card": "Mermaid Idol, Elly",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "EB02/007#1",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb06_eb09",
+   "code": "EB06/012",
+   "card": "Sweets Harmony, Mona",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT04/013#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb06_eb09",
+   "code": "EB06/018",
+   "card": "Intelli-beauty, Loire",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT07/048#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb06_eb09",
+   "code": "EB06/025",
+   "card": "Library Madonna, Rion",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT07/048#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb06_eb09",
+   "code": "EB06/035",
+   "card": "PR♥ISM-Miracle, Irish",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT04/013#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb06_eb09",
+   "code": "EB06/S05",
+   "card": "PR♥ISM-Promise, Celtic",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT04/013#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb06_eb09",
+   "code": "EB09/001",
+   "card": "Transcendence Dragon, Dragonic Nouvelle Vague",
+   "ability": 1,
+   "rule": "circles",
+   "message": "text works on [1], row circles []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0055
+  },
+  {
+   "mod": "vintage_eb06_eb09",
+   "code": "EB09/006",
+   "card": "Nouvellecritic Dragon",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "PR/0087#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb06_eb09",
+   "code": "EB09/008",
+   "card": "Dragon Dancer, Maria",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT01/015#1",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb06_eb09",
+   "code": "EB09/010",
+   "card": "Dragon Knight, Neshat",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT02/018#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb06_eb09",
+   "code": "EB09/011",
+   "card": "Berserk Dragon",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "TD02/005#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb06_eb09",
+   "code": "EB09/024",
+   "card": "Guard Griffin",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "EB01/013#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb06_eb09",
+   "code": "EB09/025",
+   "card": "Flame of Hope, Aermo",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "TD02/009#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb06_eb09",
+   "code": "EB09/S01",
+   "card": "Transcendence Dragon, Dragonic Nouvelle Vague",
+   "ability": 1,
+   "rule": "circles",
+   "message": "text works on [1], row circles []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0055
+  },
+  {
+   "mod": "vintage_eb07_eb08_td12",
+   "code": "TD12/003",
+   "card": "Electro-star Combination, Cosmogreat",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "PR/0084#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb07_eb08_td12",
+   "code": "EB08/002",
+   "card": "Galaxy Blaukluger",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT04/008#1",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb07_eb08_td12",
+   "code": "EB08/003",
+   "card": "Mond Blaukluger",
+   "ability": 0,
+   "rule": "circles",
+   "message": "text works on [1], row circles []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0055
+  },
+  {
+   "mod": "vintage_eb07_eb08_td12",
+   "code": "EB08/005",
+   "card": "Stern Blaukluger",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT04/008#1",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb07_eb08_td12",
+   "code": "EB08/006",
+   "card": "Mars Blaukluger",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb07_eb08_td12",
+   "code": "EB08/007",
+   "card": "Flower Ray Leprechaun",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb07_eb08_td12",
+   "code": "EB08/008",
+   "card": "Blau Dunkelheit",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT02/019#1",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb07_eb08_td12",
+   "code": "EB08/016",
+   "card": "Morgenrot",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "PR/0107#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb07_eb08_td12",
+   "code": "EB08/017",
+   "card": "Pluto Blaukluger",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT07/040#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb07_eb08_td12",
+   "code": "EB08/026",
+   "card": "Blaupanzer",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT04/075#1",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb07_eb08_td12",
+   "code": "EB08/027",
+   "card": "Blade Arm Leprechaun",
+   "ability": 0,
+   "rule": "CB/SB",
+   "message": "text none, row {(2, 1): 1}",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0
+  },
+  {
+   "mod": "vintage_eb07_eb08_td12",
+   "code": "EB08/027",
+   "card": "Blade Arm Leprechaun",
+   "ability": 0,
+   "rule": "cost",
+   "message": "text says 'pay the cost' but prints no cost; the row pays ['0x10002']",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0021
+  },
+  {
+   "mod": "vintage_eb07_eb08_td12",
+   "code": "EB08/027",
+   "card": "Blade Arm Leprechaun",
+   "ability": 0,
+   "rule": "cost",
+   "message": "row pays ['0x10002'] but the text has no cost",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0021
+  },
+  {
+   "mod": "vintage_eb07_eb08_td12",
+   "code": "EB08/S02",
+   "card": "Galaxy Blaukluger",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT04/008#1",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb07_eb08_td12",
+   "code": "EB08/S03",
+   "card": "Mond Blaukluger",
+   "ability": 0,
+   "rule": "circles",
+   "message": "text works on [1], row circles []",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.0055
+  },
+  {
+   "mod": "vintage_eb07_eb08_td12",
+   "code": "EB08/S04",
+   "card": "Blau Dunkelheit",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT02/019#1",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb07_eb08_td12",
+   "code": "EB07/007",
+   "card": "Tetra Magus",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT01/019#1",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb07_eb08_td12",
+   "code": "EB07/010",
+   "card": "Oracle Agent, Royce",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "PR/0107#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb07_eb08_td12",
+   "code": "EB07/013",
+   "card": "Promise Daughter",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "EB01/011#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb07_eb08_td12",
+   "code": "EB07/015",
+   "card": "Little Witch, LuLu",
+   "ability": 1,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT07/039#1",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb07_eb08_td12",
+   "code": "EB07/018",
+   "card": "Battle Sister, Caramel",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT09/070#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb07_eb08_td12",
+   "code": "EB07/028",
+   "card": "Luck Bird",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "BT02/033#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_eb07_eb08_td12",
+   "code": "EB07/035",
+   "card": "Lozenge Magus",
+   "ability": 2,
+   "rule": "event",
+   "message": "trigger clause 'rides this unit' wants event [4, 5, 330], row [7]",
+   "inherited_from": "BT01/027#2",
+   "retail_rows_with_this_warning": 0.0041
+  },
+  {
+   "mod": "vintage_eb07_eb08_td12",
+   "code": "EB07/035",
+   "card": "Lozenge Magus",
+   "ability": 2,
+   "rule": "duration",
+   "message": "row lasts until end of battle, the text does not say so",
+   "inherited_from": "BT01/027#2",
+   "retail_rows_with_this_warning": 0.0062
+  },
+  {
+   "mod": "vintage_eb07_eb08_td12",
+   "code": "EB07/035",
+   "card": "Lozenge Magus",
+   "ability": 2,
+   "rule": "clan",
+   "message": "text <<Oracle Think Tank>> (clan 3), row clans none",
+   "inherited_from": "BT01/027#2",
+   "retail_rows_with_this_warning": 0.0152
+  },
+  {
+   "mod": "vintage_td10_td11",
+   "code": "TD11/002",
+   "card": "Star-vader, Francium",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "EB02/008#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_td10_td11",
+   "code": "TD10/001",
+   "card": "Illusionary Revenger, Mordred Phantom",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": null,
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_td10_td11",
+   "code": "TD10/003",
+   "card": "Labyrinth Revenger, Arawn",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "EB02/008#0",
+   "retail_rows_with_this_warning": 0.1566
+  },
+  {
+   "mod": "vintage_td10_td11",
+   "code": "TD10/006",
+   "card": "Blaster Dark Revenger",
+   "ability": 0,
+   "rule": "you may",
+   "message": "'you may pay the cost' but the row is not optional (flag 0x10000)",
+   "inherited_from": "PR/0087#0",
+   "retail_rows_with_this_warning": 0.1566
+  }
+ ]
+}

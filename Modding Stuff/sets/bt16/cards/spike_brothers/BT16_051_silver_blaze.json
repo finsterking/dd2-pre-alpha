@@ -1,0 +1,80 @@
+{
+  "code": "BT16/051",
+  "id": 17851,
+  "base": "BT01/074",
+  "ability_table": "BT09",
+  "name": "Silver Blaze",
+  "name_jp": "シルバー・ブレイズ",
+  "reading_jp": "シルバー・ブレイズ",
+  "flavor": "",
+  "illustrator": "Morechand",
+  "art": "../../art/printed/BT16_051_en.png",
+  "art_jp": "../../art/printed/BT16_051_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 42,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT02/047#0",
+      "entries": {
+        "steps[0].costs[0]": "PR/0005#0:steps[0].costs[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps[0].conditions[0].kind": 1093,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].costs[0].cost": "0x10002",
+        "steps[0].effects[1].amount": 1
+      },
+      "_note": "DZ-BT02/047#0 (RC: attacks a vanguard, you may +10000 EOB, at the end of that battle hidden row N, action 25) with [SB1] (may pay) and condition 1013; hidden row #1: this unit to the deck, shuffle",
+      "text": "{AUTO}{{RC}}:[{SB:1}] When this unit attacks a vanguard, if your vanguard is Legion, you may pay the cost. If you do, this unit gets {POWER}10000 until end of that battle, at the end of that battle, return this unit to your deck, and shuffle your deck.",
+      "text_jp": "{AUTO}【{RC}】：[{SB:1}]このユニットがヴァンガードにアタックした時、あなたのヴァンガードが双闘しているなら、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}10000し、そのバトルの終了時、このユニットを山札に戻し、その山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "DZ-BT06/098#1",
+      "entries": {
+        "steps[0].effects[1]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "set": {
+        "steps[0].effects[0].action": 39,
+        "steps[0].effects[1].target": 1
+      },
+      "_note": "hidden row #1 (scheduled by #0 at the end of that battle): this unit to the top of the deck (action 39), shuffle = 'return this unit to your deck, and shuffle'",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT16_051EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "code": "G-BT09/046",
+  "id": 22866,
+  "base": "BT09/076",
+  "ability_table": "BT09",
+  "name": "Artistic Celestial Machariel",
+  "name_jp": "至妙の守護天使 マカリエル",
+  "reading_jp": "至妙の守護天使 マカリエル",
+  "flavor": "",
+  "illustrator": "鹿澄ハル",
+  "art": "../../art/printed/G-BT09_046_en.png",
+  "art_jp": "../../art/printed/G-BT09_046_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 4,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 9,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14785#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 214,
+        "steps[2].selects[0].filter_value": 22866,
+        "circle_count": 1,
+        "circle": 19,
+        "triggers[0].event": 954,
+        "triggers[0].scope": 0,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "steps[1].conditions[0].zone": "0x1b0000",
+        "steps[1].conditions[0].grade": 0,
+        "steps[1].conditions[0].grade_compare": 0,
+        "steps[1].conditions[0].subject_value": 0,
+        "steps[1].conditions[0].filters": 0,
+        "steps[1].conditions[0].filter": 0,
+        "steps[1].conditions[0].filter_value": 0,
+        "steps[1].conditions[0].count": 1,
+        "steps[1].conditions[0].count_compare": 1,
+        "steps[1].conditions[0].kind": 7
+      },
+      "_note": "Super row 14785#0 on test event 954 (this card into the damage zone), damage zone circle 19",
+      "_close": "exact (test engine event 954)",
+      "text": "{AUTO}:When this card is put into the damage zone, if you have a vanguard with \"Celestial\" in its card name, you may put this card into your drop zone from face up. If you do, reveal four cards from the top of your deck, choose a card other than \"Artistic Celestial Machariel\" from among them, put it into your damage zone face up, and put the rest on the bottom of your deck in any order.",
+      "text_jp": "{AUTO}：このカードがダメージゾーンに置かれた時、あなたの「守護天使」を含むヴァンガードがいるなら、表のこのカードをドロップゾーンに置いてよい。置いたら、あなたの山札の上から４枚を公開し、「至妙の守護天使 マカリエル」以外のカードを１枚選び、ダメージゾーンに表で置き、残りのカードを山札の下に好きな順番で置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT09_046EN",
+    "base_score": 209
+  }
+}

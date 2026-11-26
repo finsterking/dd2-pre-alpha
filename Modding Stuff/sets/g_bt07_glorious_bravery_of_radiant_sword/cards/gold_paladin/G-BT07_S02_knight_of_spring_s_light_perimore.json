@@ -1,0 +1,55 @@
+{
+  "code": "G-BT07/S02",
+  "id": 23202,
+  "base": "BT09/036",
+  "ability_table": "BT09",
+  "name": "Knight of Spring's Light, Perimore",
+  "name_jp": "春光の騎士 ベリーモール",
+  "reading_jp": "春光の騎士 ベリーモール",
+  "flavor": "",
+  "illustrator": "タダ",
+  "art": "../../art/printed/G-BT07_S02_en.png",
+  "art_jp": "../../art/printed/G-BT07_S02_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31150#0",
+      "_note": "Super mod row G-BT07/004#0 (their card 31150), imported as is; remapped steps[0].conditions[0].kind = 1000, steps[0].conditions[0].zone = 0, steps[0].conditions[0].subject = 50",
+      "set": {
+        "steps[0].conditions[0].kind": 1000,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].subject": 50
+      },
+      "text": "{CONT}{{RC}}Unite (This ability is active if you have called two or more cards to {RC} or {GC} during this turn):This unit gets {POWER}2000.",
+      "text_jp": "{CONT}【{RC}】結束（このターン中、あなたが{RC}か{GC}に２枚以上コールしていれば有効）：このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:31150#1",
+      "set": {
+        "steps[1].selects[0].place": 3
+      },
+      "_note": "Super row 31150#1 with exe place 3 (same column) for their place 43",
+      "_close": "exact",
+      "text": "{AUTO}{GB:1}:{CB:1} When this unit is placed on {RC}, you may pay the cost. If you do, look at three cards from the top of your deck, search for up to one card from among them, call it to a {RC} in the same column as this unit, and put the rest on the bottom of your deck in any order.",
+      "text_jp": "{AUTO}{GB:1}：[{CB:1}]このユニットが{RC}に登場した時、コストを払ってよい。払ったら、山札の上から３枚見て、１枚まで探し、同じ縦列の{RC}にコールし、残りのカードを山札の下に好きな順番で置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT07/004"
+}

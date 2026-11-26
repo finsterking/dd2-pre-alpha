@@ -1,0 +1,75 @@
+{
+  "code": "G-CB04/035",
+  "id": 23485,
+  "base": "BT09/042",
+  "ability_table": "BT09",
+  "name": "Steam Hunter, Emen-bara",
+  "name_jp": "スチームハンター エメンバーラ",
+  "reading_jp": "スチームハンター エメンバーラ",
+  "flavor": "",
+  "illustrator": "ゆきさめ",
+  "art": "../../art/printed/G-CB04_035_en.png",
+  "art_jp": "../../art/printed/G-CB04_035_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 14,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14645#0",
+      "steps": {
+        "3": "D-PR/676#0:1"
+      },
+      "set": {
+        "steps[1].conditions[0].filter_value": 487,
+        "steps[2].conditions[0].filter_value": 487,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps": 4,
+        "steps[2].effects[0].action": 41,
+        "steps[2].effects[0].amount": 0,
+        "steps[2].effects[0].amount2": 0,
+        "steps[3].conditions_count": 1,
+        "steps[3].conditions[0].kind": 28,
+        "steps[3].selects[0].zone": "0x500ee",
+        "steps[3].selects[0].chooser": 257,
+        "steps[3].effects_count": 2,
+        "steps[3].effects[1].action": 12,
+        "steps[3].effects[1].target": 14,
+        "steps[3].effects[1].amount": 0,
+        "steps[3].effects[1].duration": 0
+      },
+      "_note": "Super row 14645#0 (bind zone ACT, GB1, CB1, Chronofang VG: call this card; may choose an opponent's RG -> their deck (41)) + step 3 = D-PR/676 #0 step 1 on 0x500EE: the opponent calls up to one grade -1 card, shuffles their deck (12 target 14)",
+      "_close": "exact (test engine 0xEE; deck high 5 with the owner switch INFERRED, check in vgsim)",
+      "text": "{ACT}[Bind zone]{GB:1}:{CB:1} If you have a vanguard with \"Chronofang\" in its card name, call this card to {RC}. Then, you may choose one of your opponent's rear-guards. If you do, your opponent returns that unit to his or her deck, searches for up to one card with grade -1 than that card, calls it to {RC}, and shuffles his or her deck. (Your opponent can choose not to find a card if there is none he or she wishes to call)",
+      "text_jp": "{ACT}【バインドゾーン】{GB:1}：[{CB:1}]あなたの「クロノファング」を含むヴァンガードがいるなら、このカードを{RC}にコールする。さらに、相手のリアガードを１枚選んでよい。選んだら、相手はそのユニットを自分の山札に戻し、そのカードのグレード－１のカードを１枚まで探し、{RC}にコールし、山札をシャッフルする。（コールしたいカードがない時は見つからなかったことにできる）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gearoid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCB04_035EN",
+    "base_score": 139
+  }
+}

@@ -1,0 +1,55 @@
+﻿{
+    "schema":  "dd2-set-mod/v1",
+    "id":  "vintage_eb07_eb08_td12",
+    "name":  "Vintage TD12 + EB07 + EB08",
+    "version":  "0.1.11",
+    "enabled":  true,
+    "priority":  14,
+    "overlay_mode":  "additive",
+    "target_exe_sha256":  "e5a4d4bbecd8d403235b90e549beacaa0b1319f716b7398211070985bcf226e1",
+    "content_counts":  {
+                           "cards":  95,
+                           "abilities":  138,
+                           "packs":  0
+                       },
+    "asset_root":  "assets",
+    "requires":  [
+                     "shared"
+                 ],
+    "set_id":  "EB08",
+    "card_id_range":  [
+                          14601,
+                          14804
+                      ],
+    "fragments":  {
+                      "cards":  "data/cards.json",
+                      "abilities":  "data/abilities.json"
+                  },
+    "precompiled_card_rows":  {
+                                  "file":  "compiled/card_rows.bin",
+                                  "row_size":  172,
+                                  "sha256":  "23724ad02eb5938bd39f29099121e5256be868c135cb725d6569d0aa86f0daa6"
+                              },
+    "precompiled_ability_rows":  {
+                                     "file":  "compiled/ability_rows.bin",
+                                     "row_size":  7144,
+                                     "sha256":  "afceba395f4576b17fcdadcf711c2f48e5d167a4443c94d7648ca809b1179574"
+                                 },
+    "name_parts":  {
+                       "260":  {
+                                   "en":  "Blau",
+                                   "jp":  "ブラウ"
+                               },
+                       "261":  {
+                                   "en":  "Magus",
+                                   "jp":  "メイガス"
+                               },
+                       "262":  {
+                                   "en":  "Asura",
+                                   "jp":  "アシュラ"
+                               }
+                   },
+    "notes":  [
+                  "0.1.11: checklist in Modding Stuff/sets/eb07/_data/coverage.md. Name parts 260+ are this project\u0027s."
+              ]
+}

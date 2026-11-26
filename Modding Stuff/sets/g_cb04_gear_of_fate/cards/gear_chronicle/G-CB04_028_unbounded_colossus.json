@@ -1,0 +1,101 @@
+{
+  "code": "G-CB04/028",
+  "id": 23478,
+  "base": "BT09/018",
+  "ability_table": "BT09",
+  "name": "Unbounded Colossus",
+  "name_jp": "縦横無尽の時空巨兵",
+  "reading_jp": "縦横無尽の時空巨兵",
+  "flavor": "",
+  "illustrator": "天神英貴",
+  "art": "../../art/printed/G-CB04_028_en.png",
+  "art_jp": "../../art/printed/G-CB04_028_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 11,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14638#0",
+      "steps": {
+        "1": "D-PR/676#0:1"
+      },
+      "set": {
+        "steps": 2,
+        "steps[0].effects[0].action": 49,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].amount2": 0,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].action": 914,
+        "steps[1].effects[1].action": 12,
+        "steps[1].effects[1].target": 1,
+        "steps[1].effects[1].duration": 0,
+        "steps[1].effects[2].action": 65,
+        "steps[1].effects[2].target": "0x230000",
+        "steps[1].effects[2].amount": 1,
+        "steps[0].conditions[0].kind": 332,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "_note": "Time Leap (tools/mod_pipeline/time_leap.py): Super row 14638#0 with their 904 -> bind (49), step 1 = D-PR/676 #0 step 1 (grade +1 from the deck, call, shuffle) + schedule row #1",
+      "_close": "exact (time_leap.py, test engine 914 / 905)",
+      "text": "Time Leap-{AUTO}{{VC}/{RC}}:[{CB:1}] At the end of the battle that your vanguard attacked, if your drive check did not reveal any trigger units during that turn, you may pay the cost. If you do, choose one of your other rear-guards, and time leap it. (Bind it, call a grade +1 card from your deck, and shuffle your deck. At the end of the turn, put the called unit on the bottom of your deck, and call the bound card)",
+      "text_jp": "時翔-{AUTO}【{VC}/{RC}】：[{CB:1}]あなたのヴァンガードがアタックしたバトルの終了時、そのターン中、あなたのドライブチェックでトリガーユニットがでていないなら、コストを払ってよい。払ったら、他のあなたのリアガードを１枚選び、タイムリープさせる。（バインドし、山札からグレード＋１をコールし、シャッフル。ターン終了時、コールされたユニットを山札の下に置き、バインドされたカードをコール）",
+      "_hand": true
+    },
+    {
+      "from": "super:31435#2",
+      "steps": {
+        "1": "D-PR/676#0:1"
+      },
+      "clear": [
+        "steps[1].effects[1]",
+        "steps[1].effects[2]"
+      ],
+      "set": {
+        "steps": 2,
+        "steps[0].effects[0].action": 41,
+        "steps[0].effects[0].target": "0x6b0000",
+        "steps[1].selects[0].zone": "0x90002",
+        "steps[1].selects[0].filter": 905,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[1].selects[0].grade_compare": 0,
+        "steps[1].effects_count": 1
+      },
+      "_note": "Time Leap end of turn (time_leap.py): the called unit to the deck bottom, the bound card called",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Colossus"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCB04_028EN",
+    "base_score": 139
+  }
+}

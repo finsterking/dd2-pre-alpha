@@ -1,0 +1,179 @@
+{
+  "code": "G-BT08/001",
+  "id": 22671,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Mythical Hellsky Beast, Fenrir",
+  "name_jp": "天獄神獣 フェンリル",
+  "reading_jp": "天獄神獣 フェンリル",
+  "flavor": "",
+  "illustrator": "DaisukeIzuka",
+  "art": "../../art/printed/G-BT08_001_en.png",
+  "art_jp": "../../art/printed/G-BT08_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 52,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "D-TD02/017#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "keyword": 16,
+        "triggers[0].event": 64,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 8,
+        "triggers[0].filter_value": 69,
+        "steps": 3,
+        "steps[1].selects[0].chooser": 256,
+        "steps[1].effects_count": 1,
+        "steps[2].selects_count": 1,
+        "steps[2].selects[0].zone": "0x1a0000",
+        "steps[2].selects[0].number": 5,
+        "steps[2].selects[0].chooser": 0,
+        "steps[2].selects[0].filters": 0,
+        "steps[2].selects[0].filter": 0,
+        "steps[2].selects[0].filter_value": 0,
+        "steps[2].selects[0].filter2": 0,
+        "steps[2].selects[0].filter2_value": 0,
+        "steps[2].selects[0].grade": 0,
+        "steps[2].selects[0].grade_compare": 0,
+        "steps[2].effects_count": 1,
+        "steps[2].effects[0].target": "0x1b0000",
+        "steps[2].effects[0].action": 39,
+        "steps[2].effects[0].amount": 0,
+        "steps[2].effects[0].amount2": 0,
+        "steps[2].effects[0].duration": 0,
+        "steps[2].effects[0].target_number": 0,
+        "steps[2].effects[0].target_filters": 0,
+        "steps[2].effects[0].target_filter": 0,
+        "steps[2].effects[0].target_filter_value": 0,
+        "steps[2].effects[0].cond_zone": 0,
+        "steps[2].effects[0].cond_kind": 0,
+        "steps[2].effects[0].cond_count": 0,
+        "steps[2].effects[0].cond_filters": 0,
+        "steps[2].effects[0].cond_filter": 0,
+        "steps[2].effects[0].cond_filter_value": 0
+      },
+      "_note": "rough Fenrir #1: your other revelation unit placed on RC -> look 2, up to 1 to soul, rest on top in any order",
+      "_close": "exact (vt61 Fenrir veto: printed revelation rows on your RCs do not trigger; shortcut: event 959 'by Revelation' does not see this row as Revelation)",
+      "text": "{CONT}{{VC}}{GB:2}:Your rear-guards' revelation ability changes to \"{AUTO}:When this unit is placed on {RC}, look at two cards from the top of your deck, search for up to one card from among them, put it into your soul, and put the rest on the top of your deck in any order.\".",
+      "text_jp": "{CONT}【{VC}】{GB:2}：あなたのリアガードの天啓能力を『{AUTO}：このユニットが{RC}に登場した時、山札の上から２枚見て、１枚まで探し、ソウルに置き、残りのカードを山札の上に好きな順番で置く。』に変更する。",
+      "_hand": true
+    },
+    {
+      "from": "super:14288#2",
+      "set": {
+        "steps": 2,
+        "steps[0].effects_count": 1,
+        "steps[0].selects[0].zone": 0,
+        "steps[0].selects[0].number": "0x10004",
+        "steps[0].selects[0].chooser": 0,
+        "steps[1].conditions_count": 1,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].grade": 0,
+        "steps[1].conditions[0].grade_compare": 0,
+        "steps[1].conditions[0].subject_value": 0,
+        "steps[1].conditions[0].filters": 0,
+        "steps[1].conditions[0].filter": 0,
+        "steps[1].conditions[0].filter_value": 0,
+        "steps[1].conditions[0].count": 1,
+        "steps[1].conditions[0].count_compare": 0,
+        "steps[1].conditions[0].kind": 18,
+        "steps[1].selects_count": 1,
+        "steps[1].selects[0].zone": "0x30001",
+        "steps[1].selects[0].number": "0x10001",
+        "steps[1].selects[0].chooser": 0,
+        "steps[1].selects[0].filters": 0,
+        "steps[1].effects_count": 3,
+        "steps[1].effects[0].target": 1,
+        "steps[1].effects[0].action": 7,
+        "steps[1].effects[0].amount": 1,
+        "steps[1].effects[0].duration": 0,
+        "steps[1].effects[0].cond_kind": 0,
+        "steps[1].effects[0].cond_count": 0,
+        "steps[1].effects[1].target": "0x1b0000",
+        "steps[1].effects[1].action": 1,
+        "steps[1].effects[1].amount": 3000,
+        "steps[1].effects[1].duration": 1,
+        "steps[1].effects[1].cond_kind": 0,
+        "steps[1].effects[1].cond_count": 0,
+        "steps[1].effects[2].target": "0x210000",
+        "steps[1].effects[2].action": 1,
+        "steps[1].effects[2].amount": 3000,
+        "steps[1].effects[2].duration": 1,
+        "steps[1].effects[2].cond_kind": 0,
+        "steps[1].effects[2].cond_count": 0
+      },
+      "_note": "Super row 14288#2 (ACT VC, CB1 + SB3): choice (0x10004) option 0 = draw; 'if you do not' (their 909 -> row 4) = step 1 on option 1: SC1, one of your rear-guards and this unit +3000 EOT",
+      "_close": "INEXACT: the Soul Charge is not optional ('up to one'); exact otherwise",
+      "text": "{ACT}{{VC}}:[{CB:1} & {SB:3}] You may draw a card. If you do not, put up to one card from the top of your deck into your soul, choose one of your rear-guards, and that unit and this unit get {POWER}3000 until end of turn.",
+      "text_jp": "{ACT}【{VC}】：[{CB:1}，{SB:3}]１枚引いてよい。引かないなら、山札の上から１枚までソウルに置き、あなたのリアガードを１枚選び、そのターン中、そのユニットとこのユニットの{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "super:14288#3",
+      "_note": "Super mod hidden row G-BT08/001#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:14288#4",
+      "_note": "Super mod hidden row G-BT08/001#4 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "GBT08_001EN",
+    "base_score": 139
+  },
+  "choices": [
+    {
+      "ability": 2,
+      "step": 0,
+      "options": [
+        {
+          "en": "Draw a card.",
+          "jp": "１枚引く"
+        },
+        {
+          "en": "Soul Charge 1, and a rear-guard and this unit get +3000.",
+          "jp": "ソウルチャージ１、リアガード１枚とこのユニットはパワー＋3000"
+        }
+      ]
+    }
+  ]
+}

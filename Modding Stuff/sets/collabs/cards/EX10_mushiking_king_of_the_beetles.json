@@ -1,0 +1,57 @@
+{
+  "code": "D-BT11/EX10",
+  "id": 18010,
+  "base": "D-BT11/100",
+  "name": "Mushiking: King of the Beetles",
+  "name_jp": "甲虫王者 ムシキング",
+  "reading_jp": "コウチュウオウジャ ムシキング",
+  "flavor": "",
+  "flavor_jp": "",
+  "illustrator": "©SEGA",
+  "art": "art/D-BT13_EX10_en.png",
+  "art_jp": "art/D-BT11_EX10_jp.png",
+  "illust_art": "art/D-BT13_EX10_en.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Stoicheia",
+    "grade": 0,
+    "power": 6000,
+    "shield": 5000,
+    "race": 0,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "persona": 0,
+    "attack": "Tackle"
+  },
+  "copies": 4,
+  "_collab": "mushiking",
+  "_card_kind": "Normal Unit",
+  "_en_print": "D-BT13/EX10EN",
+  "abilities": [
+    {
+      "from": "D-SS03/003#0",
+      "entries": {
+        "steps[0].effects[0]": "D-SS03/003#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "triggers[0].event": 5,
+        "triggers[0].filters": 2,
+        "triggers[0].filter": "0x10007",
+        "triggers[0].filter_value": 78,
+        "triggers[0].filter2": 22,
+        "triggers[0].filter2_value": 1,
+        "steps[0].effects[0].target_filter_value": 18020
+      },
+      "_note": "Masergear Dragon D-SS03/003#0 (\"you get a \"X\" crest\": target 0x280001 + target_filter 1 = the crest id, action 200) without its draw; trigger = event 5 \"this unit is rode upon\" (fired with the new vanguard as source, so the trigger filters test it: Synfol DZ-BT03/089 names the rider the same way) + filters race 78 <Mushi> AND (first pair 0x10007) filter 22 grade = 1",
+      "text": "{AUTO}:When this unit is rode upon by a grade 1 <Mushi>, you get a \"Mushiking: King of the Beetles Machine\" crest.",
+      "text_jp": "{AUTO}：このユニットがグレード１の〈ムシ〉にライドされた時、あなたは「甲虫王者 ムシキング 筐体」のクレストを得る。"
+    }
+  ],
+  "_status": "exact",
+  "_engine": "none (game data only); the crest it gives is D-BT11/EX20 (id 18020, token row 5)",
+  "_test": "Ride a grade 1 <Mushi> (EX07-EX09) over this: the crest appears in the crest zone and its \"when you get this crest\" search starts. Riding another grade 1 over it gives nothing."
+}

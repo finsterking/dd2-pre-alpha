@@ -1,0 +1,76 @@
+{
+  "code": "PR/0441",
+  "id": 27387,
+  "base": "EB02/005",
+  "ability_table": "BT09",
+  "name": "Wonder Frill, Nanoka",
+  "name_jp": "ワンダーフリル ナノカ",
+  "reading_jp": "ワンダーフリル ナノカ",
+  "flavor": "",
+  "illustrator": "すぐり",
+  "art": "../../art/printed/PR_0441_en.png",
+  "art_jp": "../../art/printed/PR_0441_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15298#0",
+      "_note": "Super mod row PR/0441#0 (their card 15298), imported as is; remapped triggers[0].event = 159, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0, steps = 1",
+      "clear": [
+        "steps[1].effects[0]",
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "triggers[0].event": 159,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps": 1
+      },
+      "text": "{AUTO}{{VC}/{RC}}:Harmony (When your other unit is placed in the same column as this unit, both units become in harmony until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：♪♪（他のあなたのユニットが同じ縦列に登場した時、そのターン中、双方を♪♪状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:15298#1",
+      "_note": "Super mod row PR/0441#1 (their card 15298), imported as is",
+      "text": "{AUTO}{{RC}}:When this unit's attack hits a vanguard, if this unit is in harmony, {CC:1}. Then, you may return this unit to your hand.",
+      "text_jp": "{AUTO}【{RC}】：このユニットのアタックがヴァンガードにヒットした時、このユニットが♪♪状態なら、{CC:1}。さらに、このユニットを手札に戻してよい。",
+      "_hand": true
+    },
+    {
+      "from": "super:15298#2",
+      "_note": "Super mod hidden row PR/0441#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0441",
+    "base_score": 203
+  }
+}

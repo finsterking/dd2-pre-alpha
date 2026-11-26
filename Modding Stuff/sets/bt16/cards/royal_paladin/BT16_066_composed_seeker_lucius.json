@@ -1,0 +1,71 @@
+{
+  "code": "BT16/066",
+  "id": 17866,
+  "base": "BT03/036",
+  "ability_table": "BT09",
+  "name": "Composed Seeker, Lucius",
+  "name_jp": "自若の探索者 ルキウス",
+  "reading_jp": "自若の探索者 ルキウス",
+  "flavor": "",
+  "illustrator": "雅",
+  "art": "../../art/printed/BT16_066_en.png",
+  "art_jp": "../../art/printed/BT16_066_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT05/056#0",
+      "set": {
+        "triggers[0].event": 7,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x10007",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 2,
+        "steps[0].conditions[0].filter_value": 404,
+        "steps[0].conditions[0].count": 3,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "BT05/056#0 (boost) on event 7, three or more front row units with Seeker (kind 7 on 0x10007), +3000",
+      "text": "{AUTO}{{RC}}:When this unit boosts ({i:38}), if the number of vanguards or rear-guards in your front row with \"Seeker\" in its card name is three or more, the boosted ({i:38}) unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットが{i:38}（ブースト）した時、あなたの前列のカード名に「探索者」を含む、ヴァンガードかリアガードが３枚以上なら、そのバトル中、{i:38}（ブースト）されたユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT16_066EN",
+    "base_score": 203
+  }
+}

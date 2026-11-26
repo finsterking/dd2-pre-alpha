@@ -1,0 +1,62 @@
+{
+  "code": "G-BT05/067",
+  "id": 22067,
+  "base": "BT06/096",
+  "ability_table": "BT09",
+  "name": "Brawler, Streetfight Dragon",
+  "name_jp": "喧嘩屋 ストリートファイト・ドラゴン",
+  "reading_jp": "喧嘩屋 ストリートファイト・ドラゴン",
+  "flavor": "",
+  "illustrator": "近藤途轍",
+  "art": "../../art/printed/G-BT05_067_en.png",
+  "art_jp": "../../art/printed/G-BT05_067_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 50,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 1
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:7599#0",
+      "_note": "Super mod row G-BT05/067#0 (their card 7599), imported as is; remapped steps[0].conditions[0].filter_value = 291, steps[0].selects[0].filter_value = 291",
+      "set": {
+        "steps[0].conditions[0].filter_value": 291,
+        "steps[0].selects[0].filter_value": 291
+      },
+      "text": "{ACT}{{RC}}:[Put this unit on the top of your deck] If you have a vanguard with \"Brawler\" in its card name, choose up to one of your other rear-guards with \"Brawler\" in its card name, and until end of turn, it gets \"{AUTO}{{RC}}:When your vanguard's attack hits, this unit gets {POWER}3000 until end of turn.\". Shuffle your deck.",
+      "text_jp": "{ACT}【{RC}】：[このユニットを山札の上に置く]あなたの「喧嘩屋」を含むヴァンガードがいるなら、他のあなたの「喧嘩屋」を含むリアガードを１枚まで選び、そのターン中、『{AUTO}【{RC}】：あなたのヴァンガードのアタックがヒットした時、そのターン中、このユニットの{POWER}3000。』を与える。山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "super:7599#1",
+      "_note": "Super mod hidden row G-BT05/067#1 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dragonman"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Critical",
+    "rar": "C",
+    "img": "GBT05_067EN",
+    "base_score": 243
+  }
+}

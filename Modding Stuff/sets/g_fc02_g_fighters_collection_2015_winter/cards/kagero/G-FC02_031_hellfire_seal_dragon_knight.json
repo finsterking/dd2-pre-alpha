@@ -1,0 +1,55 @@
+{
+  "code": "G-FC02/031",
+  "id": 22181,
+  "base": "BT01/014",
+  "ability_table": "BT09",
+  "name": "Hellfire Seal Dragon Knight",
+  "name_jp": "炎獄の封竜騎士",
+  "reading_jp": "炎獄の封竜騎士",
+  "flavor": "",
+  "illustrator": "あんべよしろう",
+  "art": "../../art/printed/G-FC02_031_en.png",
+  "art_jp": "../../art/printed/G-FC02_031_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 42,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:25955#0",
+      "_note": "Super mod row G-FC02/031#0 (their card 25955), imported as is; remapped steps[0].conditions[0].filter_value = 215, steps[0].effects[1].action = 918, steps[0].effects[1].cond_kind = 0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 215,
+        "steps[0].effects[1].action": 918,
+        "steps[0].effects[1].cond_kind": 0
+      },
+      "text": "{ACT}{{RC}}{1/TURN}:[{CB:1} & {SB:1}] If you have a vanguard with \"Seal Dragon\" in its card name, until end of turn, all of your opponent's rear-guards cannot intercept ({i:37}). Then, this unit gets {POWER}2000 for each of your opponent's grade 2 units until end of turn.",
+      "text_jp": "{ACT}【{RC}】{1/TURN}：[{CB:1}，{SB:1}]あなたの「封竜」を含むヴァンガードがいるなら、そのターン中、相手のリアガードすべてはインターセプトできない。さらに、そのターン中、相手のグレード２のユニット１枚につき、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "gfc02_031",
+    "base_score": 203
+  }
+}

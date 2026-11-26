@@ -1,0 +1,62 @@
+{
+  "code": "G-TCB02/056",
+  "id": 23356,
+  "base": "BT04/061",
+  "ability_table": "BT09",
+  "name": "Hypnotic Mutant, Hypnomoth",
+  "name_jp": "誘眠怪人 ヒュプノモス",
+  "reading_jp": "誘眠怪人 ヒュプノモス",
+  "flavor": "",
+  "illustrator": "full_atsushi",
+  "art": "../../art/printed/G-TCB02_056_en.png",
+  "art_jp": "../../art/printed/G-TCB02_056_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 23,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 3,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31430#0",
+      "_note": "Super mod row G-TCB02/056#0 (their card 31430), imported as is; remapped steps[0].effects[0].cond_filter = 8, steps[0].effects[0].cond_filter_value = 67, steps[0].conditions[0].kind = 6, steps[0].conditions[0].zone = 0x100E4, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].effects[0].action = 918, steps[0].effects[0].amount = 1, steps[0].effects[0].while_value = 0, steps[0].effects[0].cond_kind = 0",
+      "set": {
+        "steps[0].effects[0].cond_filter": 8,
+        "steps[0].effects[0].cond_filter_value": 67,
+        "steps[0].conditions[0].kind": 6,
+        "steps[0].conditions[0].zone": "0x100E4",
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].while_value": 0,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "{CONT}{{RC}}Dark Device (Active when your opponent has no {STAND} units in the same column as this unit):This unit gets {POWER}1000 for each of your other units with the dark device ability.",
+      "text_jp": "{CONT}【{RC}】暗躍（同じ縦列に相手の{STAND}しているユニットがいないなら有効）：他のあなたの暗躍能力を持つユニット１枚につき、このユニットの{POWER}1000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Insect"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "gtcb02_056",
+    "base_score": 203
+  }
+}

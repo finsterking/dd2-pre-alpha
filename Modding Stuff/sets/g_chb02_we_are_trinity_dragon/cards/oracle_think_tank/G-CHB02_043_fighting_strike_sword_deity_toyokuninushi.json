@@ -1,0 +1,81 @@
+{
+  "code": "G-CHB02/043",
+  "id": 24293,
+  "base": "BT09/012",
+  "ability_table": "BT09",
+  "name": "Fighting Strike Sword Deity, Toyokuninushi",
+  "name_jp": "闘撃刀神 トヨクニヌシ",
+  "reading_jp": "闘撃刀神 トヨクニヌシ",
+  "flavor": "",
+  "illustrator": "タダ",
+  "art": "../../art/printed/G-CHB02_043_en.png",
+  "art_jp": "../../art/printed/G-CHB02_043_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 52,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15506#0",
+      "_note": "Super mod row G-CHB02/043#0 (their card 15506), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002",
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002"
+      },
+      "text": "{AUTO}{{VC}/{RC}}{GB:1}:When this unit attacks a vanguard, this unit gets {POWER}4000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】{GB:1}：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "super:15506#1",
+      "_note": "Super mod row G-CHB02/043#1 (their card 15506), imported as is",
+      "text": "{CONT}{{RC}}Oracle (Active when you have five or more cards in your hand):This unit gets \"Intercept ({i:37})\" and \"{AUTO}:When this unit intercepts ({i:37}), this unit gets {SHIELD}5000 until end of that battle.\".",
+      "text_jp": "{CONT}【{RC}】神託（あなたの手札が５枚以上で有効）：このユニットは、『インターセプト』と『{AUTO}：このユニットがインターセプトした時、そのバトル中、このユニットの{SHIELD}5000。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:15506#2",
+      "_note": "Super mod hidden row G-CHB02/043#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 61
+      },
+      "_close": "exact",
+      "_note": "Oracle marker row: keyword 61 (filter 8 = 61 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCHB02_043EN",
+    "base_score": 209
+  }
+}

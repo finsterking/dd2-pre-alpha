@@ -1,0 +1,78 @@
+{
+  "code": "BT12/093",
+  "id": 14293,
+  "base": "BT09/042",
+  "ability_table": "BT09",
+  "name": "Silver Thorn Beast Tamer, Ana",
+  "name_jp": "銀の茨の獣使い アナ",
+  "reading_jp": "銀の茨の獣使い アナ",
+  "flavor": "",
+  "illustrator": "mikebosi",
+  "art": "../../art/printed/BT12_093_en.png",
+  "art_jp": "../../art/printed/BT12_093_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Whip"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT03/003#0",
+      "entries": {
+        "steps[0].effects[1]": "BT07/016#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].conditions[0]",
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "flags": "0x10000",
+        "circle_count": 1,
+        "circle": 2,
+        "triggers[0].event": 30,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 16,
+        "triggers[0].filter_value": 18,
+        "steps[0].selects[0].zone": "0x80001",
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 252,
+        "steps[0].selects[0].chooser": 256
+      },
+      "text": "{AUTO}{{RC}}:[{CB:1}] When an attack hits a vanguard during the battle that this unit boosted ({i:38}) a <<Pale Moon>>, you may pay the cost. If you do, choose up to one card from your soul with \"Silver Thorn\" in its card name, call it to {RC}, and at the end of that turn, put that unit into your soul.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}]このユニットが《ペイルムーン》を{i:38}（ブースト）したバトル中、アタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、あなたのソウルからカード名に「銀の茨」を含むカードを１枚まで選び、{RC}にコールし、そのターンの終了時、そのユニットをソウルに置く。",
+      "_note": "BT03/003#0 ([CB1], call from soul) on RC, event 30 (an attack hits a vanguard during the battle this unit boosted) with trigger clan filter 18 on the boosted unit (as BT10/050#1), you may pay; BT03/003#0's <<Pale Moon>> vanguard condition removed (not printed); choose up to one card with \"Silver Thorn\" (name part 252) from your soul (chooser 256) and call it; BT07/016#0's effect 65 on this card schedules hidden row #1"
+    },
+    {
+      "from": "DZ-BT04/005#2",
+      "text": "",
+      "text_jp": "",
+      "_note": "hidden kind-0 row #1 scheduled by #0's effect 65: the real DZ-BT04/005#2 (= DZ-BT02/119#2) as is: event 35 (end of that turn), the unit this ability called (0x6b0000) into the soul (action 22)",
+      "_hidden": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT12_093EN",
+    "base_score": 209
+  }
+}

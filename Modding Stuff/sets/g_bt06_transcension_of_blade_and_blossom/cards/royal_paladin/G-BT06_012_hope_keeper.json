@@ -1,0 +1,90 @@
+{
+  "code": "G-BT06/012",
+  "id": 22332,
+  "base": "BT01/011",
+  "ability_table": "BT09",
+  "name": "Hope Keeper",
+  "name_jp": "希望の守り手",
+  "reading_jp": "希望の守り手",
+  "flavor": "",
+  "illustrator": "藤島康介",
+  "art": "../../art/printed/G-BT06_012_en.png",
+  "art_jp": "../../art/printed/G-BT06_012_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 9,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31363#0",
+      "_note": "Super mod row G-BT06/012#0 (their card 31363), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:31363#1",
+      "_note": "Super mod row G-BT06/012#1 (their card 31363), imported as is",
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose up to one of your vanguards that is being attacked, and that unit cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}：[手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされているヴァンガードを１枚まで選び、そのバトル中、そのユニットは、ヒットされない。",
+      "_hand": true
+    },
+    {
+      "from": "super:31363#2",
+      "_note": "Super mod row G-BT06/012#2 (their card 31363), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{GB:1} Brave (This ability is active when you have three or less cards in your hand):When this unit is placed on {RC}, until end of turn, this unit gets {POWER}2000, and \"{AUTO}{{RC}}:[{CB:1}] At the end of your turn, you may pay the cost. If you do, return this unit to your hand.\".",
+      "text_jp": "{AUTO}{GB:1}勇敢（手札が３枚以下で有効）：このユニットが{RC}に登場した時、そのターン中、このユニットの{POWER}2000し、『{AUTO}【{RC}】：[{CB:1}]あなたのターンの終了時、コストを払ってよい。払ったら、このユニットを手札に戻す。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:31363#3",
+      "_note": "Super mod hidden row G-BT06/012#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 57
+      },
+      "_close": "exact",
+      "_note": "Brave marker row: keyword 57 (filter 8 = 57 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT06_012EN",
+    "base_score": 203
+  }
+}

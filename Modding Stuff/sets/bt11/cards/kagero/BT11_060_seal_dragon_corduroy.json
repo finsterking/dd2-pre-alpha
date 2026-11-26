@@ -1,0 +1,82 @@
+{
+  "code": "BT11/060",
+  "id": 13260,
+  "base": "BT01/014",
+  "ability_table": "BT09",
+  "name": "Seal Dragon, Corduroy",
+  "name_jp": "封竜 コーデュロイ",
+  "reading_jp": "封竜 コーデュロイ",
+  "flavor": "",
+  "illustrator": "仙田聡",
+  "art": "../../art/printed/BT11_060_en.png",
+  "art_jp": "../../art/printed/BT11_060_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 60,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "DarkMagic"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0087#0",
+      "set": {
+        "flags": "0x10000",
+        "steps[0].conditions[0].filter_value": 8,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 215,
+        "steps[0].selects[0].zone": "0x3000e",
+        "steps[1].conditions[0].filter_value": 8,
+        "steps[1].effects[0].target": "0x19000e",
+        "steps[1].effects[0].target_number": 4,
+        "steps[2].selects[0].grade": 2,
+        "steps[2].selects[0].grade_compare": 5,
+        "steps[2].selects[0].chooser": 257,
+        "steps[3].conditions[0].filter_value": 8,
+        "steps[3].effects[0].target": 14
+      },
+      "steps": {
+        "1": "D-BT02/045#0:1",
+        "2": "D-BT02/045#0:2"
+      },
+      "entries": {
+        "steps[1].conditions[0]": "PR/0087#0:steps[0].conditions[0]",
+        "steps[3].conditions[0]": "PR/0087#0:steps[0].conditions[0]",
+        "steps[3].effects[0]": "D-BT02/045#0:steps[2].effects[1]"
+      },
+      "clear": [
+        "steps[1].costs[0]",
+        "steps[1].costs[1]",
+        "steps[2].conditions[0]",
+        "steps[2].effects[1]"
+      ],
+      "text": "{AUTO}:[{CB:1}-card with \"Seal Dragon\" in its card name] When this unit is placed on {VC} or {RC}, if you have a <<Kagero>> vanguard, you may pay the cost. If you do, choose one of your opponent's rear-guards, retire it, and your opponent looks at up to four cards from the top of his or her deck, searches for up to one grade 2 unit, calls it to {RC}, and shuffles his or her deck.",
+      "text_jp": "{AUTO}：[{CB:1}-カード名に「封竜」を含むカード]このユニットが{VC}か{RC}に登場した時、あなたの《かげろう》のヴァンガードがいるなら、コストを払ってよい。払ったら、相手のリアガードを１枚選び、退却させ、相手は自分の山札の上から４枚まで見て、グレード２のユニットを１枚まで探し、{RC}にコールし、相手はその山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Flame Dragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT11_060EN",
+    "base_score": 203
+  }
+}

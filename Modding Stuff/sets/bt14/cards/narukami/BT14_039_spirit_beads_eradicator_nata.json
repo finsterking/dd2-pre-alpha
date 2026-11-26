@@ -1,0 +1,84 @@
+{
+  "code": "BT14/039",
+  "id": 17339,
+  "base": "BT06/041",
+  "ability_table": "BT09",
+  "name": "Spirit Beads Eradicator, Nata",
+  "name_jp": "霊珠の抹消者 ナタ",
+  "reading_jp": "霊珠の抹消者 ナタ",
+  "flavor": "",
+  "illustrator": "かわすみ",
+  "art": "../../art/printed/BT14_039_en.png",
+  "art_jp": "../../art/printed/BT14_039_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 42,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT02/048#0",
+      "entries": {
+        "steps[1].selects[0]": "EB01/034#2:steps[0].selects[0]",
+        "steps[1].effects[0]": "BT08/039#1:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[1].conditions[0]"
+      ],
+      "set": {
+        "steps[1].selects[0].filters": 1,
+        "steps[1].selects[0].filter": 2,
+        "steps[1].selects[0].filter_value": 194,
+        "steps[1].effects[0].amount": 2
+      },
+      "_note": "BT02/048#0 (ACT RC [soul]): choose your vanguard with Eradicator, grant hidden row #2 until end of turn",
+      "text": "{ACT}{{RC}}:[Put this unit into your soul] Choose your vanguard with \"Eradicator\" in its card name, and until end of turn, this unit gets \"{AUTO}{{VC}}:When your opponent's rear-guard is put into the drop zone due to an effect from one of your cards, this unit gets {POWER}3000 until end of turn.\".",
+      "text_jp": "{ACT}【{RC}】：[このユニットをソウルに置く]あなたのカード名に「抹消者」を含むヴァンガードを１枚選び、そのターン中、『{AUTO}【{VC}】：あなたのカードの効果で、相手のリアガードがドロップゾーンに置かれた時、そのターン中、このユニットの{POWER}3000。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "BT02/005#0",
+      "set": {
+        "kind": 0,
+        "circle_count": 1,
+        "circle": 1,
+        "triggers[0].event": 328
+      },
+      "_note": "hidden row #2: opponent's rear-guard put into the drop by your card: this unit +3000 EOT",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT14_039EN",
+    "base_score": 203
+  }
+}

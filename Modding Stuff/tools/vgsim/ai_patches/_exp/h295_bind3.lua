@@ -1,0 +1,1 @@
+VGFIX_HAO_BIND = 3

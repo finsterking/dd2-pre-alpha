@@ -1,0 +1,72 @@
+{
+  "code": "BT13/101",
+  "id": 14931,
+  "base": "BT09/091",
+  "ability_table": "BT09",
+  "name": "Telescope Rabbit",
+  "name_jp": "テレスコープ・ラビット",
+  "reading_jp": "テレスコープ・ラビット",
+  "flavor": "",
+  "illustrator": "はま",
+  "art": "../../art/printed/BT13_101_en.png",
+  "art_jp": "../../art/printed/BT13_101_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT02/080#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].costs[1]": "BT02/080#0:steps[0].costs[0]"
+      },
+      "set": {
+        "steps[0].effects[1].amount": 2
+      },
+      "_note": "BT02/080#0 ([rest] +4000, retired at the end of the turn: hidden row #2) with [CB1 & rest]",
+      "text": "{ACT}{{RC}}:[{CB:1} & {REST} this unit] Choose one of your <<Great Nature>> rear-guards, and that unit gets {POWER}4000 until end of turn, and at the end of that turn, retire that unit.",
+      "text_jp": "{ACT}【{RC}】：[{CB:1}，このユニットを{REST}する]あなたの《グレートネイチャー》のリアガードを１枚選び、そのターン中、{POWER}4000し、そのターンの終了時、そのユニットを退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "BT02/080#1",
+      "_note": "hidden row #2: at the end of the turn, retire the chosen unit",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT13_101EN",
+    "base_score": 209
+  }
+}

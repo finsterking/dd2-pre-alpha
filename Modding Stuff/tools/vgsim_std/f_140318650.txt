@@ -1,0 +1,33 @@
+; sub_140318650  0x140318650-0x1403186b8  (104 bytes)
+  140318650  push rbx
+  140318652  sub rsp, 0x20
+  140318656  cmp dword ptr [rcx + 0xc], 0
+  14031865a  mov rbx, rcx
+  14031865d  je loc_1403186b0
+  14031865f  call 0x140169080                                     ; sub_140169080
+  140318664  test al, al
+  140318666  je loc_1403186b0
+  140318668  mov rax, qword ptr [rbx + 0x18]
+  14031866c  movsx rcx, word ptr [rax + 4]
+  140318671  cmp cx, 1
+  140318675  ja loc_1403186b0
+  140318677  lea rax, [rcx + 0x1c]
+  14031867b  imul rcx, rax, 0x38
+  14031867f  add rcx, qword ptr [rip + 0x8e4d6a]                  ; 0x140bfd3f0 g_game
+  140318686  call 0x1400549b0                                     ; fighter_of
+  14031868b  test rax, rax
+  14031868e  je loc_1403186b0
+  140318690  mov rcx, rax
+  140318693  call 0x140133870                                     ; sub_140133870
+  140318698  mov r9b, 1
+  14031869b  xor r8d, r8d
+  14031869e  mov edx, 0x71
+  1403186a3  mov rcx, rax
+  1403186a6  add rsp, 0x20
+  1403186aa  pop rbx
+  1403186ab  jmp 0x140112a30                                      ; sub_140112a30
+loc_1403186b0:
+  1403186b0  xor al, al
+  1403186b2  add rsp, 0x20
+  1403186b6  pop rbx
+  1403186b7  ret

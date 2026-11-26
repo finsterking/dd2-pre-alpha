@@ -1,0 +1,71 @@
+{
+  "code": "G-SD02/007",
+  "id": 22513,
+  "base": "BT09/036",
+  "ability_table": "BT09",
+  "name": "Knight of New Sun, Catillus",
+  "name_jp": "新陽の騎士 カティルス",
+  "reading_jp": "新陽の騎士 カティルス",
+  "flavor": "",
+  "illustrator": "いけだ",
+  "art": "../../art/printed/G-SD02_007_en.png",
+  "art_jp": "../../art/printed/G-SD02_007_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26439#0",
+      "_note": "Super mod row G-FTD01/007#0 (their card 26439), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[1].kind = 1000, steps[0].conditions[1].zone = 0, steps[0].conditions[1].subject = 50",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 1000,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].subject": 50
+      },
+      "text": "{CONT}{{RC}}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone) Unite (This ability is active if you have called two or more cards to {RC} or {GC} during this turn):This unit gets {POWER}3000.",
+      "text_jp": "{CONT}【{RC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）結束（このターン中、あなたが{RC}か{GC}に２枚以上コールしていれば有効）：このユニットの{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 59
+      },
+      "_close": "exact",
+      "_note": "Unite marker row: keyword 59 (filter 8 = 59 reads it; the Unite row itself carries GB1 = keyword 15)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "SD",
+    "img": "gsd02_007",
+    "base_score": 209
+  }
+}

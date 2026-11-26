@@ -1,0 +1,71 @@
+{
+  "code": "G-BT07/055",
+  "id": 23055,
+  "base": "BT09/036",
+  "ability_table": "BT09",
+  "name": "Bullrgal",
+  "name_jp": "ぶるるがる",
+  "reading_jp": "ぶるるがる",
+  "flavor": "",
+  "illustrator": "木下勇樹",
+  "art": "../../art/printed/G-BT07_055_en.png",
+  "art_jp": "../../art/printed/G-BT07_055_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31198#0",
+      "_note": "Super mod row G-BT07/055#0 (their card 31198), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[1].kind = 1000, steps[0].conditions[1].zone = 0, steps[0].conditions[1].subject = 50",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 1000,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].subject": 50
+      },
+      "text": "{AUTO}{{RC}}{GB:1} Unite (This ability is active if you have called two or more cards to {RC} or {GC} during this turn):When this unit attacks a vanguard, this unit gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}結束（このターン中、あなたが{RC}か{GC}に２枚以上コールしていれば有効）：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 59
+      },
+      "_close": "exact",
+      "_note": "Unite marker row: keyword 59 (filter 8 = 59 reads it; the Unite row itself carries GB = 15 / 16)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT07_055EN",
+    "base_score": 209
+  }
+}

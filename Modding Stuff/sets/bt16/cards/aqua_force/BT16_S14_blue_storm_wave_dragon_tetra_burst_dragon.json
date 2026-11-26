@@ -1,0 +1,132 @@
+{
+  "code": "BT16/S14",
+  "id": 17964,
+  "base": "BT09/002",
+  "ability_table": "BT09",
+  "name": "Blue Storm Wave Dragon, Tetra-burst Dragon",
+  "name_jp": "蒼嵐波竜 テトラバースト・ドラゴン",
+  "reading_jp": "蒼嵐波竜 テトラバースト・ドラゴン",
+  "flavor": "",
+  "illustrator": "竜徹",
+  "art": "../../art/printed/BT16_S14_en.png",
+  "art_jp": "../../art/printed/BT16_S14_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 40,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/007#0",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT04/002#1:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].conditions[2]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "BT09/047#0:steps[0].costs[1]",
+        "steps[0].selects[0]": "BT04/075#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT04/002#0:steps[0].effects[0]",
+        "steps[0].effects[2]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "keyword": 0,
+        "active_kind": 0,
+        "active_value": 0,
+        "flags": 0,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].kind": 1007,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].conditions[2].zone": "0x60001",
+        "steps[0].conditions[2].filters": 0,
+        "steps[0].conditions[2].filter": 0,
+        "steps[0].conditions[2].filter_value": 0,
+        "steps[0].conditions[2].count": 4,
+        "steps[0].conditions[2].count_compare": 1,
+        "steps[0].costs[0].zone": "0x60001",
+        "steps[0].costs[0].cost": "0x4000b",
+        "steps[0].selects[0].filter_value": 17856,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 442,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].action": 441
+      },
+      "_note": "Legion (TD14's legion_act: DZ-BT09/008#0's shape on BT09/007#0's ACT VC frame, no LB): opponent's vanguard grade 3+, 1007, four or more drop cards; four drop cards to the deck bottom; up to one Blue Storm Marine General, Starless (id 17856) from the deck: 442, 441, shuffle",
+      "text": "{ACT}{{VC}}:{i:55} \"Blue Storm Marine General, Starless\" (If your opponent's vanguard is grade 3 or greater, this unit may return four cards from your drop zone into your deck once, search your deck for the specified card, and Legion)",
+      "text_jp": "{ACT}【{VC}】：{i:55} 「蒼嵐水将 スターレス」（相手ヴァンガードがグレード３以上なら、このユニットは１度だけドロップゾーンから４枚山札に戻し、山札から指定カードを探し、双闘できる）",
+      "_hand": true
+    },
+    {
+      "from": "TD07/002#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].conditions[1]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].effects[1]": "EB01/034#2:steps[0].effects[1]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "triggers[0].event": 12,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].conditions[0].count": 4,
+        "steps[0].conditions[1].kind": 1006,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].effects[0].amount": 5000,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].duration": 2
+      },
+      "_note": "TD07/002#0 (VC: attacks, battle number, +N EOB) on event 12 with [CB1] (may pay), fourth battle or more (kind 53 >= 4) and condition 1006 (this unit is Legion): +5000 / +1 critical EOB",
+      "text": "{AUTO}{{VC}}:[{CB:1}] When this unit attacks a vanguard, if this unit is Legion, and if it is the fourth battle of that turn or more, you may pay the cost. If you do, this unit gets {POWER}5000/{CRIT}1 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]このユニットがヴァンガードにアタックした時、このユニットが双闘していて、そのターンで４回目以降のバトル中なら、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}5000/{CRIT}１。",
+      "_hand": true
+    },
+    {
+      "from": "BT04/018#1",
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x1000b",
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 1,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "BT04/018#1 (VC: attacks a vanguard) with kind 7 on zone 0x1000b (your other units in this unit's column) >= 1, +3000 EOB",
+      "_close": "exact (2026-11-11 APPROX audit): the zone 1 query matches the attached Legion mate (query_zone_match case 1) and the column test reads card +0x20 = the VC circle, so the mate is 'another unit in your middle column' as rule 6.4.3.2 says (vgsim interp zone 1 since 2026-11-11)",
+      "text": "{AUTO}{{VC}}:When this unit attacks a vanguard, if you have another unit in your middle column, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットがヴァンガードにアタックした時、中央列に他のあなたのユニットがいるなら、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "BT16/010"
+}

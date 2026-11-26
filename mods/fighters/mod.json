@@ -1,0 +1,37 @@
+{
+  "schema": "dd2-set-mod/v1",
+  "id": "fighters",
+  "name": "Additional Fighters",
+  "version": "1.2.0",
+  "enabled": true,
+  "priority": 50,
+  "requires": [
+    "shared"
+  ],
+  "overlay_mode": "additive",
+  "target_exe_sha256": "e5a4d4bbecd8d403235b90e549beacaa0b1319f716b7398211070985bcf226e1",
+  "content_counts": {
+    "cards": 0,
+    "abilities": 0,
+    "packs": 0,
+    "fighters": 10
+  },
+  "asset_root": "assets",
+  "resource_overrides": {
+    "table/common/sound/snddata_win.tbb": "resources/table/common/sound/snddata_win.tbb",
+    "table/fight/fight_voice/fight_voice.tbb": "resources/table/fight/fight_voice/fight_voice.tbb",
+    "table/menu/fighters_note/fighters_note.tbb": "resources/table/menu/fighters_note/fighters_note.tbb",
+    "table/achievement/achievement.tbb": "resources/table/achievement/achievement.tbb",
+    "table/common/chara_color/chara_color.tbb": "resources/table/common/chara_color/chara_color.tbb",
+    "table/common/common.mbb": "resources/table/common/common.mbb",
+    "language/en/table/common/common.mbb": "resources/language/en/table/common/common.mbb",
+    "language/zhch/table/common/common.mbb": "resources/language/zhch/table/common/common.mbb",
+    "language/zhtw/table/common/common.mbb": "resources/language/zhtw/table/common/common.mbb",
+    "table/fight/fight_cardlink/fight_cardlink.tbb": "resources/table/fight/fight_cardlink/fight_cardlink.tbb"
+  },
+  "roles": [
+    "navigator",
+    "deck_fighter"
+  ],
+  "cpu_opponents": false
+}

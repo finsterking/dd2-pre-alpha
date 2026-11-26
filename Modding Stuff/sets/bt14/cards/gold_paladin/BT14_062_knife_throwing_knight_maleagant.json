@@ -1,0 +1,59 @@
+{
+  "code": "BT14/062",
+  "id": 17362,
+  "base": "TD05/013",
+  "ability_table": "BT09",
+  "name": "Knife Throwing Knight, Maleagant",
+  "name_jp": "投刃の騎士 メリアグランス",
+  "reading_jp": "投刃の騎士 メリアグランス",
+  "flavor": "",
+  "illustrator": "Hirokorin",
+  "art": "../../art/printed/BT14_062_en.png",
+  "art_jp": "../../art/printed/BT14_062_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 1,
+    "power": 5000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/025#0",
+      "entries": {
+        "steps[0].selects[0]": "BT02/048#0:steps[1].selects[0]",
+        "steps[0].effects[0]": "BT02/048#0:steps[1].effects[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps[0].conditions[0].filter_value": 6,
+        "steps[0].selects[0].number": "0x20001"
+      },
+      "_note": "BT02/025#0 ([SB2] placed on RC, clan vanguard, may pay) with BT02/048#0's 'turn face up', up to two",
+      "text": "{AUTO}:[{SB:2}] When this unit is placed on {RC}, if you have a <<Gold Paladin>> vanguard, you may pay the cost. If you do, choose up to two cards from your damage zone, and turn them face up.",
+      "text_jp": "{AUTO}：[{SB:2}]このユニットが{RC}に登場した時、あなたの《ゴールドパラディン》のヴァンガードがいるなら、コストを払ってよい。払ったら、あなたのダメージゾーンから２枚まで選び、表にする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT14_062EN",
+    "base_score": 203
+  }
+}

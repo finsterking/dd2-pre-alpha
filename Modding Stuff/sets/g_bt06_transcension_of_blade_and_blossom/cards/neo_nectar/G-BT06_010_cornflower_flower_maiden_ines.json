@@ -1,0 +1,93 @@
+{
+  "code": "G-BT06/010",
+  "id": 22330,
+  "base": "BT05/009",
+  "ability_table": "BT09",
+  "name": "Cornflower Flower Maiden, Ines",
+  "name_jp": "矢車菊の花乙女 イーネス",
+  "reading_jp": "矢車菊の花乙女 イーネス",
+  "flavor": "",
+  "illustrator": "風間雷太",
+  "art": "../../art/printed/G-BT06_010_en.png",
+  "art_jp": "../../art/printed/G-BT06_010_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 54,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26159#0",
+      "_note": "Super mod row G-BT06/010#0 (their card 26159), imported as is; remapped triggers[0].filter_value = 22330, steps[0].selects[0].filter_value = 22330, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "triggers[0].filter_value": 22330,
+        "steps[0].selects[0].filter_value": 22330,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "Bloom-{AUTO}{{RC}}{GB:1}:When your other \"Cornflower Flower Maiden, Ines\" is placed on {RC}, choose up to five of your \"Cornflower Flower Maiden, Ines\" on {RC}, and until end of turn, they get \"{AUTO}{{RC}}:[Put this unit on the bottom of your deck] At the end of the turn, you may pay the cost. If you do, look at five cards from the top of your deck, search for up to one card with the bloom ability from among them, reveal it to your opponent, put it into your hand, and shuffle your deck.\".",
+      "text_jp": "開花-{AUTO}【{RC}】{GB:1}：他のあなたの「矢車菊の花乙女 イーネス」が{RC}に登場した時、{RC}の「矢車菊の花乙女 イーネス」を５枚まで選び、そのターン中、『{AUTO}【{RC}】：[このユニットを山札の下に置く]ターンの終了時、コストを払ってよい。払ったら、山札の上から５枚見て、開花能力を持つカードを１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルする。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:26159#1",
+      "_note": "Super mod row G-BT06/010#1 (their card 26159), imported as is; remapped steps[1].selects[0].filter = 8, steps[1].selects[0].filter_value = 52",
+      "set": {
+        "steps[1].selects[0].filter": 8,
+        "steps[1].selects[0].filter_value": 52
+      },
+      "text": "{AUTO}:[{CB:1} & {SB:1}] When this unit is placed on {VC}, you may pay the cost. If you do, look at five cards from the top of your deck, search for up to one card with the bloom ability from among them, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}：[{CB:1}，{SB:1}]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、山札の上から５枚見て、開花能力を持つカードを１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "super:26159#2",
+      "_note": "Super mod hidden row G-BT06/010#2 (granted)",
+      "set": {
+        "steps[1].selects[0].filter": 8,
+        "steps[1].selects[0].filter_value": 52
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 52
+      },
+      "_close": "exact",
+      "_note": "Bloom marker row: keyword 52 (filter 8 = 52 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GBT06_010EN",
+    "base_score": 203
+  }
+}

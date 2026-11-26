@@ -1,0 +1,69 @@
+{
+  "code": "G-TCB02/003",
+  "id": 23303,
+  "base": "BT09/013",
+  "ability_table": "BT09",
+  "name": "Omniscience Dragon, Afanc",
+  "name_jp": "全智竜 アーヴァンク",
+  "reading_jp": "全智竜 アーヴァンク",
+  "flavor": "",
+  "illustrator": "あおじ",
+  "art": "../../art/printed/G-TCB02_003_en.png",
+  "art_jp": "../../art/printed/G-TCB02_003_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 66,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:31380#1",
+      "_note": "Super mod row G-TCB02/003#1 (their card 31380), imported as is; remapped steps[0].effects[1].action = 918, steps[0].effects[1].cond_kind = 0",
+      "set": {
+        "steps[0].effects[1].action": 918,
+        "steps[0].effects[1].cond_kind": 0
+      },
+      "text": "{ACT}{{VC}}{1/TURN}:[{CB:1} & Choose a face down card from your G zone, and turn it face up] Choose any number of your rear-guards, and until end of turn, they get \"{CONT}{{RC}}:This unit cannot be retired by card effects.\", and for each rear-guard chosen with this effect, this unit gets {POWER}4000.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{CB:1}，Ｇゾーンから裏のカードを１枚選び、表にする]あなたのリアガードを好きな枚数選び、そのターン中、『{CONT}【{RC}】：このユニットはカードの効果で退却しない。』を与え、この効果で選んだリアガード１枚につき、このユニットの{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "super:31380#2",
+      "_note": "Super mod hidden row G-TCB02/003#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Wild Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "gtcb02_003",
+    "base_score": 189
+  }
+}

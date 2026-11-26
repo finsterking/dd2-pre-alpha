@@ -1,0 +1,80 @@
+{
+  "code": "G-FC03/044",
+  "id": 22585,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Sailor's Medley, Nasha",
+  "name_jp": "波間の美唱 ナージャ",
+  "reading_jp": "波間の美唱 ナージャ",
+  "flavor": "",
+  "illustrator": "みよしの",
+  "art": "../../art/printed/G-FC03_044_en.png",
+  "art_jp": "../../art/printed/G-FC03_044_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31138#0",
+      "_note": "Super mod row G-FC03/044#0 (their card 31138), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "{i:60}(Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "{i:60}（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンの表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:31138#1",
+      "set": {
+        "steps[1].conditions[1].zone": "0x100e6",
+        "steps[1].conditions[1].grade_compare": 5
+      },
+      "_note": "Super row 31138#1 (placed on GC: reveal up to one hand card; you have a unit with the same grade (zone 0x100e6: units, low 0xE6 = grade == the revealed card's, gc1.c E18) -> shield +5000 EOB)",
+      "_close": "exact (E18: zone low 0xE6, G test engine; first use in a condition)",
+      "text": "{AUTO}:When this unit is placed on {GC}, choose up to one card from your hand, reveal it, and if you have a unit with the same grade as that card, this unit gets {SHIELD}5000 until end of that battle.",
+      "text_jp": "{AUTO}：このユニットが{GC}に登場した時、手札から１枚まで選び、公開し、そのカードと同じグレードのあなたのユニットがいるなら、そのバトル中、このユニットの{SHIELD}5000。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "RR",
+    "img": "gfc03_044",
+    "base_score": 163
+  }
+}

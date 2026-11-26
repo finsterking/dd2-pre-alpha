@@ -1,0 +1,63 @@
+{
+  "code": "G-TCB02/029",
+  "id": 23329,
+  "base": "EB03/004",
+  "ability_table": "BT09",
+  "name": "Dazzling Mutant Deity, Waspy Tail",
+  "name_jp": "眩惑怪神 ワスピーテイル",
+  "reading_jp": "眩惑怪神 ワスピーテイル",
+  "flavor": "",
+  "illustrator": "めろん22",
+  "art": "../../art/printed/G-TCB02_029_en.png",
+  "art_jp": "../../art/printed/G-TCB02_029_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 23,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 3,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:31406#1",
+      "_note": "Super mod row G-TCB02/029#1 (their card 31406), imported as is; remapped steps[1].conditions[0].filter = 907, steps[1].conditions[0].filter_value = 26, steps[2].conditions[0].filter = 907, steps[2].conditions[0].filter_value = 100",
+      "set": {
+        "steps[1].conditions[0].filter": 907,
+        "steps[1].conditions[0].filter_value": 26,
+        "steps[2].conditions[0].filter": 907,
+        "steps[2].conditions[0].filter_value": 100
+      },
+      "text": "{AUTO}{{VC}}:[{SB:1} & Choose a face down card from your G zone, and turn it face up] When this unit's attack hits a vanguard, you may pay the cost. If you do, choose one of your opponent's units, and all of your opponent's rear-guards on {RC} in the same column or row as the {VC} or {RC} that unit is on cannot {STAND} during your opponent's next stand phase.",
+      "text_jp": "{AUTO}【{VC}】：[{SB:1}，Ｇゾーンから裏のカードを１枚選び、表にする]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、相手のユニットを１枚選び、そのユニットのいる{VC}か{RC}と同じ、縦列と横列の{RC}にいる相手のリアガードすべては、次の相手のスタンドフェイズ中、{STAND}できない。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Insect"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "gtcb02_029",
+    "base_score": 203
+  }
+}

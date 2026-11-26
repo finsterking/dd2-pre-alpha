@@ -1,0 +1,84 @@
+{
+  "code": "G-CB03/027",
+  "id": 22627,
+  "base": "EB02/030",
+  "ability_table": "BT09",
+  "name": "Jump on the Water! Amelie",
+  "name_jp": "水面にジャンプ！ アメリ",
+  "reading_jp": "水面にジャンプ！ アメリ",
+  "flavor": "",
+  "illustrator": "早瀬あきら",
+  "art": "../../art/printed/G-CB03_027_en.png",
+  "art_jp": "../../art/printed/G-CB03_027_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31310#0",
+      "_note": "Super mod row G-CB03/027#0 (their card 31310), imported as is; remapped triggers[0].event = 159, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0, steps = 1",
+      "clear": [
+        "steps[1].effects[0]",
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "triggers[0].event": 159,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps": 1
+      },
+      "text": "{AUTO}{{VC}/{RC}}:Harmony (When your other unit is placed in the same column as this unit, both units become in harmony until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：♪♪（他のあなたのユニットが同じ縦列に登場した時、そのターン中、双方を♪♪状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:31310#1",
+      "_note": "Super mod row G-CB03/027#1 (their card 31310), imported as is",
+      "text": "{CONT}{{RC}}{GB:1}:If this unit is in harmony, this unit gets \"{ACT}{{RC}}:[Put this unit into your soul] Draw a card, choose one of your rear-guards, and it gets {POWER}2000 until end of turn.\".",
+      "text_jp": "{CONT}【{RC}】{GB:1}：このユニットが♪♪状態なら、このユニットは『{ACT}【{RC}】：[このユニットをソウルに置く]１枚引き、あなたのリアガードを１枚選び、そのターン中、{POWER}2000。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:31310#2",
+      "_note": "Super mod hidden row G-CB03/027#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:31310#3",
+      "_note": "Super mod hidden row G-CB03/027#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "R",
+    "img": "GCB03_027EN",
+    "base_score": 243
+  }
+}

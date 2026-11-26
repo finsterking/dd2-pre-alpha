@@ -1,0 +1,57 @@
+{
+  "code": "G-BT02/064",
+  "id": 31364,
+  "base": "BT07/015",
+  "ability_table": "BT09",
+  "name": "Iron-fanged Gear Hound",
+  "name_jp": "鉄の牙のギアハウンド",
+  "reading_jp": "鉄の牙のギアハウンド",
+  "flavor": "",
+  "illustrator": "猫えモン",
+  "art": "../../art/printed/G-BT02_064_en.png",
+  "art_jp": "../../art/printed/G-BT02_064_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 13,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:5106#0",
+      "set": {
+        "triggers[0].event": 911,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "_note": "Super row 5106#0 (RC GB1: +5000 EOT) on event 911 (gbt01.c: opponent's RG put into the deck by your other card)",
+      "_close": "shortcut (gbt01.c): deck bottom only and not by this card itself; every G-BT02 deck-put is to the bottom",
+      "text": "{AUTO}{{RC}}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):When your opponent's rear-guard is put into his or her deck due to an effect from one of your cards, this unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）：あなたのカードの効果で、相手のリアガードが山札に置かれた時、そのターン中、このユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT02_064EN",
+    "base_score": 137
+  }
+}

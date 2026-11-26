@@ -1,0 +1,152 @@
+{
+  "code": "BT16/L05",
+  "id": 17975,
+  "base": "BT09/006",
+  "ability_table": "BT09",
+  "name": "Bluish Flame Liberator, Prominence Core",
+  "name_jp": "青き炎の解放者 プロミネンスコア",
+  "reading_jp": "青き炎の解放者 プロミネンスコア",
+  "flavor": "",
+  "illustrator": "萩谷薫",
+  "art": "../../art/printed/BT16_L05_en.png",
+  "art_jp": "../../art/printed/BT16_L05_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 22,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/007#0",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT04/002#1:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].conditions[2]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "BT09/047#0:steps[0].costs[1]",
+        "steps[0].selects[0]": "BT04/075#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT04/002#0:steps[0].effects[0]",
+        "steps[0].effects[2]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "keyword": 0,
+        "active_kind": 0,
+        "active_value": 0,
+        "flags": 0,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].kind": 1007,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].conditions[2].zone": "0x60001",
+        "steps[0].conditions[2].filters": 0,
+        "steps[0].conditions[2].filter": 0,
+        "steps[0].conditions[2].filter_value": 0,
+        "steps[0].conditions[2].count": 4,
+        "steps[0].conditions[2].count_compare": 1,
+        "steps[0].costs[0].zone": "0x60001",
+        "steps[0].costs[0].cost": "0x4000b",
+        "steps[0].selects[0].filter_value": 17766,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 442,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].action": 441
+      },
+      "_note": "Legion (TD14's legion_act: DZ-BT09/008#0's shape on BT09/007#0's ACT VC frame, no LB): opponent's vanguard grade 3+, 1007, four or more drop cards; four drop cards to the deck bottom; up to one Oath Liberator, Aglovale (id 17766) from the deck: 442, 441, shuffle",
+      "text": "{ACT}{{VC}}:{i:55} \"Oath Liberator, Aglovale\" (If your opponent's vanguard is grade 3 or greater, this unit may return four cards from your drop zone into your deck once, search your deck for the specified card, and Legion)",
+      "text_jp": "{ACT}【{VC}】：{i:55} 「誓いの解放者 アグロヴァル」（相手ヴァンガードがグレード３以上なら、このユニットは１度だけドロップゾーンから４枚山札に戻し、山札から指定カードを探し、双闘できる）",
+      "_hand": true
+    },
+    {
+      "from": "BT03/041#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT09/007#0:steps[0].effects[1]"
+      },
+      "set": {
+        "flags": 0,
+        "triggers[0].join": 2,
+        "triggers[0].event": 256,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter_value": 17804,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[1].join": 2,
+        "triggers[1].event": 256,
+        "triggers[1].filters": 1,
+        "triggers[1].filter": 1,
+        "triggers[1].filter_value": 17766,
+        "triggers[1].filter2": 0,
+        "triggers[1].filter2_value": 0,
+        "steps[0].conditions[0].kind": 1006,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "BT03/041#0 (VC: your unit placed on RC + trigger filters) on event 256 (placed on RC from your deck), the unit named Prominence Core or Oath Liberator, Aglovale (the two units on VC while this unit is Legion, 1006): +3000 / +1 critical EOT",
+      "text": "{AUTO}{{VC}}:When your unit with the same card name as a unit on your {VC} is placed on {RC} from your deck, if this unit is Legion, this unit gets {POWER}3000/{CRIT}1 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】：あなたの{VC}にいるユニットと同名のあなたのユニットが山札から{RC}に登場した時、このユニットが双闘しているなら、そのターン中、このユニットの{POWER}3000/{CRIT}１。",
+      "_hand": true
+    },
+    {
+      "from": "BT02/057#0",
+      "steps": {
+        "0": "EB03/014#1:0",
+        "1": "EB03/014#1:1",
+        "2": "EB03/014#1:2"
+      },
+      "entries": {
+        "steps[0].costs[1]": "BT02/057#0:steps[0].costs[0]"
+      },
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "flags": 1,
+        "steps": 3,
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].costs[0].filters": 0,
+        "steps[0].costs[0].filter": 0,
+        "steps[0].costs[0].filter_value": 0,
+        "steps[0].costs[1].cost": "0x10001",
+        "steps[0].effects[0].target_number": 4,
+        "steps[1].selects[0].filter": 2,
+        "steps[1].selects[0].filter_value": 193,
+        "steps[1].selects[0].number": "0x10002"
+      },
+      "_note": "BT02/057#0's ACT frame on VC with EB03/014#1's steps: [retire one of your rear-guards (0x10007, no clan) & CB1], look at four, up to one Liberator (part 193) to RC, the rest to the bottom; once per turn",
+      "text": "{ACT}{{VC}}:[{CB:1} & Choose one of your rear-guards, and retire it] Look at four cards from the top of your deck, search for up to one card with \"Liberator\" in its card name from among them, call it to {RC}, and put the rest on the bottom of your deck in any order. This ability cannot be used for the rest of that turn.",
+      "text_jp": "{ACT}【{VC}】：[{CB:1}，あなたのリアガードを１枚選び、退却させる]あなたの山札の上から４枚見て、カード名に「解放者」を含むカードを１枚まで探し、{RC}にコールし、残りのカードを山札の下に好きな順番で置く。そのターン中、この能力は使えなくなる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "BT16/004"
+}

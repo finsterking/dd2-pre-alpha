@@ -1,0 +1,76 @@
+{
+  "code": "G-CB04/010",
+  "id": 23460,
+  "base": "BT07/014",
+  "ability_table": "BT09",
+  "name": "Diaperno Idea-drone",
+  "name_jp": "強行突破の理想巨兵",
+  "reading_jp": "強行突破の理想巨兵",
+  "flavor": "",
+  "illustrator": "石田バル",
+  "art": "../../art/printed/G-CB04_010_en.png",
+  "art_jp": "../../art/printed/G-CB04_010_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 11,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14620#0",
+      "_note": "Super mod row G-CB04/010#0 (their card 14620), imported as is; grant of row 1 until end of that battle restored",
+      "_close": "exact",
+      "text": "{AUTO}{{RC}}:[{CB:1} & Bind the top card of your deck face up] When this unit attacks a vanguard, if you have a <<Gear Colossus>> vanguard, you may pay the cost. If you do, until end of that battle, this unit gets {POWER}2000, and \"{AUTO}{{RC}}:When this unit's attack hits, search your deck for up to two cards, choose a card from among them, bind it face up, put the remaining cards into your drop zone, and shuffle your deck. If the card bound with this effect is a <<Zodiac Time Beast>>, {CC:1}.\".",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}，山札の上から１枚を表でバインドする]このユニットがヴァンガードにアタックした時、あなたの〈ギアコロッサス〉のヴァンガードがいるなら、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}2000し、『{AUTO}【{RC}】：このユニットのアタックがヒットした時、山札から２枚まで探し、その中から１枚選び、表でバインドし、残りのカードをドロップゾーンに置き、山札をシャッフルする。この効果でバインドされたカードが〈十二支刻獣〉なら、{CC:1}。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:14620#1",
+      "steps": {
+        "2": "DZ-BT04/041#1:1"
+      },
+      "set": {
+        "steps": 3,
+        "steps[2].conditions_count": 1,
+        "steps[2].conditions[0].kind": 5,
+        "steps[2].conditions[0].zone": "0x4b0001",
+        "steps[2].conditions[0].filters": 1,
+        "steps[2].conditions[0].filter": 7,
+        "steps[2].conditions[0].filter_value": 34,
+        "steps[2].conditions[0].filter2": 0,
+        "steps[2].conditions[0].filter2_value": 0,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].conditions[0].count_compare": 0
+      },
+      "_note": "Super row 14620#1 (granted): deck up to two revealed, one bound, rest to drop, shuffle; bound card a Zodiac Time Beast (kind 5 on 0x4B0001, race 34) -> CC1 (DZ-BT04/041 step)",
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Colossus"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GCB04_010EN",
+    "base_score": 137
+  }
+}

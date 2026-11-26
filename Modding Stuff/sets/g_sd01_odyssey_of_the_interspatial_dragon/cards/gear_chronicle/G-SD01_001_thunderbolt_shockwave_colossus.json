@@ -1,0 +1,93 @@
+{
+  "code": "G-SD01/001",
+  "id": 22491,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Thunderbolt Shockwave Colossus",
+  "name_jp": "Thunderbolt Shockwave Colossus",
+  "reading_jp": "Thunderbolt Shockwave Colossus",
+  "flavor": "",
+  "illustrator": "汐山このむ",
+  "art": "../../art/printed/G-SD01_001_en.png",
+  "art_jp": "../../art/printed/G-SD01_001_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 11,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "(This card cannot be in your main deck)",
+      "text_jp": "(This card cannot be in your main deck)",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_note": "the Stride rule's text; its row (kind 8, cost 0x3001b, DZ-BT06/005#0) is on paragraph #0, as on retail DZ-BT06/005",
+      "_close": "exact: Stride works from the #0 row (engine gunits.c, user-confirmed 2026-10-30 on G-TD01/001)",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "[Stride](Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] [Stride] this card on your {VC} from face down.",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_close": "exact: Stride reminder text row (no effect), as G-TD01/001",
+      "text": "(When this card strides, it gains the power and card name of one heart. At the end of the turn, return it face up)",
+      "text_jp": "(When this card strides, it gains the power and card name of one heart. At the end of the turn, return it face up)",
+      "_hand": true
+    },
+    {
+      "from": "super:15297#2",
+      "set": {
+        "circle_count": 1,
+        "circle": 23,
+        "triggers[0].event": 955,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].selects[0].zone": "0x470006",
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].effects[0].action": 957
+      },
+      "_note": "Super row 15297#2 (G zone, CB1 may): on event 955 choose up to one OTHER G zone card (0x470006: low 6 = other than this card, exe query flag 0x61d; the low qualifiers ignore the zone high), turn it face down (957). 2026-11-25 c2-builder (g-engine data-only list): was 0x470002 (face up, could pick this card)",
+      "_close": "exact in effect: other than this card (low 6); a face-down card is also offered and turning it face down changes nothing (= choosing none). No 'face up AND other' low exists; event 955 / 957 G test engine",
+      "text": "{AUTO}:[{CB:1}] When this unit is put into the G zone from {VC}, you may pay the cost. If you do, choose up to one other face up card from your G zone, and turn it face down.",
+      "text_jp": "{AUTO}:[{CB:1}] When this unit is put into the G zone from {VC}, you may pay the cost. If you do, choose up to one other face up card from your G zone, and turn it face down.",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Colossus"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "SD",
+    "img": "gsd01_001",
+    "base_score": 139
+  }
+}

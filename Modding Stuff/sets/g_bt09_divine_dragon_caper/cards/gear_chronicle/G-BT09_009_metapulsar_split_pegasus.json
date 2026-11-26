@@ -1,0 +1,74 @@
+{
+  "code": "G-BT09/009",
+  "id": 22829,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Metapulsar, Split Pegasus",
+  "name_jp": "超刻獣 スプリット・ペガサス",
+  "reading_jp": "超刻獣 スプリット・ペガサス",
+  "flavor": "",
+  "illustrator": "タカヤマトシアキ",
+  "art": "../../art/printed/G-BT09_009_en.png",
+  "art_jp": "../../art/printed/G-BT09_009_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 13,
+    "race2": 34,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:14748#1",
+      "_note": "Super mod row G-BT09/009#1 (their card 14748), imported as is",
+      "text": "{CONT}G zone:During your turn, if this card is face up, all <<Zodiac Time Beast>> units in your front row get {POWER}1000.",
+      "text_jp": "{CONT}【Ｇゾーン】：あなたのターン中、このカードが表なら、あなたの前列の〈十二支刻獣〉のユニットすべての{POWER}1000。",
+      "_hand": true
+    },
+    {
+      "from": "super:14748#2",
+      "set": {
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[0].zone": "0x360006",
+        "steps[2].conditions[0].kind": 5,
+        "steps[2].conditions[0].zone": "0x360006",
+        "steps[2].selects[0].zone": "0x501a0",
+        "steps[2].selects[0].grade_compare": 5
+      },
+      "_note": "Super row 14748#2: return a grade 1+ rear-guard to the deck, call up to two Zodiac Time Beast one grade lower (0xE9)",
+      "_close": "exact (zone low 0x1A0, gc1.c gfix round 2)",
+      "text": "{ACT}{{VC}}{1/TURN}:[{CB:1} & Choose a face down card from your G zone, and turn it face up] If you have a <<Zodiac Time Beast>> heart card, choose one of your grade 1 or greater rear-guards, return it to your deck, search for up to two <<Zodiac Time Beast>> with grade -1 than that unit from your deck, call them to separate {RC}, and shuffle your deck.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{CB:1}，あなたのＧゾーンから裏のカードを１枚選び、表にする]あなたの〈十二支刻獣〉のハーツカードがあるなら、あなたのグレード１以上のリアガードを１枚選び、山札に戻し、山札からそのカードのグレード－１の〈十二支刻獣〉を２枚まで探し、別々の{RC}にコールし、山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Beast",
+      "Zodiac Time Beast"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GBT09_009EN",
+    "base_score": 139
+  }
+}

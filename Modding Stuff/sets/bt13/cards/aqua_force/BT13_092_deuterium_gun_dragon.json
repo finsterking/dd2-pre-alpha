@@ -1,0 +1,55 @@
+{
+  "code": "BT13/092",
+  "id": 14922,
+  "base": "BT09/026",
+  "ability_table": "BT09",
+  "name": "Deuterium Gun Dragon",
+  "name_jp": "デューテリウムガン・ドラゴン",
+  "reading_jp": "デューテリウムガン・ドラゴン",
+  "flavor": "",
+  "illustrator": "ぽん吉",
+  "art": "../../art/printed/BT13_092_en.png",
+  "art_jp": "../../art/printed/BT13_092_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 50,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "TD07/006#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 22,
+        "steps[0].conditions[1].count": 2,
+        "steps[0].conditions[1].count_compare": 5
+      },
+      "_note": "TD07/006#0 (third battle or more) with exactly the second battle (compare 5)",
+      "text": "{AUTO}{{VC}/{RC}}:When this unit attacks, if you have an <<Aqua Force>> vanguard, and it is the second battle of that turn, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：このユニットがアタックした時、あなたの《アクアフォース》のヴァンガードがいて、そのターンで２回目のバトル中なら、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dragonman"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT13_092EN",
+    "base_score": 209
+  }
+}

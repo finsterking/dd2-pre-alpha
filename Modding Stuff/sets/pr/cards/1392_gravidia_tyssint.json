@@ -1,0 +1,91 @@
+{
+  "code": "D-PR/1392",
+  "id": 13682,
+  "base": "DZ-BT01/097",
+  "name": "Gravidia Tyssint",
+  "name_jp": "グラビディア・ティーシント",
+  "reading_jp": "グラビディア・ティーシント",
+  "flavor": "",
+  "flavor_jp": "星は遥かに在りて。其を手繰り――いざ、この地へ。",
+  "illustrator": "IWAO",
+  "art": "art/D-PR_989EN.png",
+  "art_jp": "art/D-PR_1392_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Brandt Gate",
+    "grade": 2,
+    "power": 10000,
+    "shield": 5000,
+    "rarity": 17,
+    "race": 6,
+    "race2": 0,
+    "skill": 2,
+    "persona": 0,
+    "attack": "Meteorite"
+  },
+  "copies": 4,
+  "_worker": "C_de_ds_bg",
+  "_printings": [
+    "D-PR/1393"
+  ],
+  "abilities": [
+    {
+      "from": "D-BT10/009#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 256
+      },
+      "_note": "Hanada Halfway D-BT10/009#0 (placed on RC, vanguard with \"X\", COST [CB1], draw) with new part 256 \"Gravidia\" (グラビディア).",
+      "text": "{AUTO}:When this unit is placed on {RC}, if you have a vanguard with \"Gravidia\" in its card name, {COST}[{CB:1}], and draw a card.",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時、あなたのヴァンガードが「グラビディア」を含むなら、{COST}[{CB:1}]することで、１枚引く。"
+    },
+    {
+      "from": "D-BT08/073#0",
+      "entries": {
+        "steps[0].conditions[0]": "D-PR/1036#0:steps[0].conditions[0]",
+        "steps[0].effects[1]": "D-PR/707#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "steps[0].conditions[0].filter_value": 67,
+        "steps[0].effects[0].amount": 5000,
+        "steps[0].effects[1].amount": 2
+      },
+      "_note": "Silberkes D-BT08/073#0 frame (AUTO RC, event 3), cost removed: grade 3 or greater vanguard with \"Nordlinger\" (67) -> POWER+5000 until end of that battle, and Cerrgaon D-PR/707's 'at the end of that battle' delayed ability (action 25, duration 2) -> hidden helper #2.",
+      "text": "{AUTO}{{RC}}:When this unit attacks, if you have a grade 3 or greater vanguard with \"Nordlinger\" in its card name, this unit gets {POWER}5000 until end of that battle, at the end of that battle, {COST}[{EB:3} & retire this unit], choose a unit card with \"Gravidia\" in its different card name from this card from your drop, and put it into hand.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがアタックした時、あなたのヴァンガードが「ネルトリンガー」を含むグレード３以上なら、そのバトル中、このユニットの{POWER}5000し、そのバトル終了時、{COST}[{EB:3}，このユニットを退却させる]ことで、あなたのドロップから、このカードと別名の「グラビディア」を含むユニットカードを１枚選び、手札に加える。"
+    },
+    {
+      "from": "D-PR/707#1",
+      "entries": {
+        "steps[0].costs[0]": "D-PR/1081#0:steps[0].costs[0]",
+        "steps[0].costs[1]": "D-PR/707#1:steps[0].costs[0]",
+        "steps[0].selects[0]": "D-PR/1071#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "D-PR/707#1:steps[1].effects[0]"
+      },
+      "clear": [
+        "steps[1]"
+      ],
+      "set": {
+        "steps": 1,
+        "steps[0].selects[0].filters": 3,
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 256,
+        "steps[0].selects[0].filter2": 10,
+        "steps[0].selects[0].filter2_value": 1,
+        "steps[0].selects[0].filter3": 3,
+        "steps[0].selects[0].filter3_value": 13682,
+        "steps[0].selects[0].chooser": 0
+      },
+      "_note": "hidden helper of #1 (Cerrgaon D-PR/707#1: kind 0, event 16 = the delayed 'at the end of that battle'): COST [EB3 & retire this unit] (0x30024 + 0x10007 on 0x210000), choose a unit card (10 = 1) with \"Gravidia\" (256) and a different card name from this card (filter 3 = own id 13682) from your drop (zone 0x60001, choose one), put it into hand (action 10)."
+    }
+  ],
+  "name_parts": {
+    "256": {
+      "en": "Gravidia",
+      "jp": "グラビディア"
+    }
+  },
+  "_status": "exact"
+}

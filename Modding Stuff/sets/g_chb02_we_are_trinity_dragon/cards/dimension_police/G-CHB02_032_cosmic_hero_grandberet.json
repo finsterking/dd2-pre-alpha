@@ -1,0 +1,79 @@
+{
+  "code": "G-CHB02/032",
+  "id": 24282,
+  "base": "BT08/044",
+  "ability_table": "BT09",
+  "name": "Cosmic Hero, Grandberet",
+  "name_jp": "宇宙勇機 グランベレー",
+  "reading_jp": "宇宙勇機 グランベレー",
+  "flavor": "",
+  "illustrator": "谷裕司",
+  "art": "../../art/printed/G-CHB02_032_en.png",
+  "art_jp": "../../art/printed/G-CHB02_032_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15495#0",
+      "_note": "Super mod row G-CHB02/032#0 (their card 15495), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "Burst-{AUTO}{{RC}}{GB:1}:{CB:1} At the beginning of your main phase, if your vanguard's {i:11} is 10000 or greater, you may pay the cost. If you do, until end of turn, this unit gets {POWER}4000, then, if your vanguard's {i:11} is 30000 or greater, this unit gets {POWER}4000.",
+      "text_jp": "超爆-{AUTO}【{RC}】{GB:1}：[{CB:1}]あなたのメインフェイズ開始時、あなたのヴァンガードのパワーが10000以上なら、コストを払ってよい。払ったら、そのターン中、このユニットの{POWER}4000し、さらに、あなたのヴァンガードのパワーが30000以上なら、このユニットの{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "super:15495#1",
+      "_note": "Super mod row G-CHB02/032#1 (their card 15495), imported as is; remapped steps[0].selects[1].filter = 8, steps[0].selects[1].filter_value = 58",
+      "set": {
+        "steps[0].selects[1].filter": 8,
+        "steps[0].selects[1].filter_value": 58
+      },
+      "text": "{ACT}{{RC}}:[{SB:1}] Choose one of your vanguards with the burst ability, and increase its {i:11} by this unit's {i:11} until end of turn. Retire this unit.",
+      "text_jp": "{ACT}【{RC}】：[{SB:1}]あなたの超爆能力を持つヴァンガードを１枚選び、そのターン中、パワーを増やす。増やす数値は、このユニットのパワーである。このユニットを退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 58
+      },
+      "_close": "exact",
+      "_note": "Burst marker row: keyword 58 (filter 8 = 58 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCHB02_032EN",
+    "base_score": 208
+  }
+}

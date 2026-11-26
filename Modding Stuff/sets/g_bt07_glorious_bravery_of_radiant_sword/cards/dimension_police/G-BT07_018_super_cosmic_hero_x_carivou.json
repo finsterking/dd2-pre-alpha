@@ -1,0 +1,91 @@
+{
+  "code": "G-BT07/018",
+  "id": 23018,
+  "base": "BT08/001",
+  "ability_table": "BT09",
+  "name": "Super Cosmic Hero, X-carivou",
+  "name_jp": "超宇宙勇機 エクスカリヴー",
+  "reading_jp": "超宇宙勇機 エクスカリヴー",
+  "flavor": "",
+  "illustrator": "DaisukeIzuka",
+  "art": "../../art/printed/G-BT07_018_en.png",
+  "art_jp": "../../art/printed/G-BT07_018_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31164#0",
+      "_note": "Super mod row G-BT07/018#0 (their card 31164), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "{i:60}(Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "{i:60}（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンの表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:31164#1",
+      "set": {
+        "steps[0].conditions_count": 0,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].cond_kind": "0x1000a",
+        "steps[0].effects[0].cond_zone": "0x20000e",
+        "steps[0].effects[0].cond_count": 30000,
+        "steps[1].conditions_count": 0,
+        "steps[1].conditions[0].kind": 0,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 0
+      },
+      "_note": "Super row 31164#1: GC placed; shield +10000 EOB only if the attacker has 30000+ (entry condition); then discard a hand card (step 1 cost, you may) -> a vanguard +4000 EOT",
+      "_close": "exact if the exe offers a later step's cost as optional (checker to probe)",
+      "text": "{AUTO}:When this unit is placed on {GC}, if your opponent's attacking unit's {i:11} is 30000 or greater, this unit gets {SHIELD}10000 until end of that battle. Then, choose a card from your hand, and you may discard it. If you do, choose one of your vanguards, and it gets {POWER}4000 until end of turn.",
+      "text_jp": "{AUTO}：このユニットが{GC}に登場した時、相手のアタックしているユニットのパワーが30000以上なら、そのバトル中、このユニットの{SHIELD}10000。さらに、手札から１枚選び、捨ててよい。捨てたら、あなたのヴァンガードを１枚選び、そのターン中、{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT07_018EN",
+    "base_score": 188
+  }
+}

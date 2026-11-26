@@ -1,0 +1,47 @@
+{
+  "code": "D-PR/1033",
+  "id": 18141,
+  "base": "DZ-BT01/066",
+  "name": "Love and Berry: Fashionable Witches 20th Anniversary Cafe",
+  "name_jp": "オシャレ魔女 ラブ and ベリー 20th Anniversary Cafe",
+  "reading_jp": "オシャレマジョ ラブ アンド ベリー トゥエンティースアニバーサリーカフェ",
+  "flavor": "",
+  "flavor_jp": "",
+  "illustrator": "©SEGA",
+  "art": "art/D-PR_1033_jp.png",
+  "art_jp": "art/D-PR_1033_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Keter Sanctuary",
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 0,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 1,
+    "persona": 0,
+    "attack": "HeartMeteorite"
+  },
+  "copies": 4,
+  "_collab": "loveberry",
+  "_card_kind": "Normal Unit",
+  "abilities": [
+    {
+      "from": "DZ-BT01/066#0",
+      "_note": "Sentinel row of the base Bringer of Protection, Cethlan (the sentinel flag for the deck limit is the base's master +0x54 = 1)",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者"
+    },
+    {
+      "from": "DZ-BT01/066#1",
+      "_note": "the standard perfect guard AUTO of the base (same JP text); EN = the game's own wording of DZ-BT01/066 (the dump's EN text stops after \"[CONT]:Sentinel\")",
+      "text": "{AUTO}:When this unit is put on {GC}, choose one of your units, and it cannot be hit until end of that battle. If your hand has two or more cards, choose a card from hand, and discard it.",
+      "text_jp": "{AUTO}：このユニットが{GC}に置かれた時、あなたのユニットを１枚選び、そのバトル中、ヒットされない。あなたの手札が２枚以上なら、手札から１枚選び、捨てる。"
+    }
+  ],
+  "_status": "exact",
+  "_verified": "LB 2026-11-13: the dump's JP text (card_text_ja: {CONT}: 守護者 / {AUTO}: このユニットが(G)に置かれた時、あなたのユニットを１枚選び、そのバトル中、ヒットされない。あなたの手札が２枚以上なら、手札から１枚選び、捨てる。) is word for word the JP text of the base DZ-BT01/066 #1 in the game; rows #0 (Sentinel, keyword 1) and #1 (choose one of your units, action 13 \"cannot be hit\" until end of that battle; if your hand has two or more cards, discard one) are the base's. Stats as the dump: grade 1, power 6000, shield 0, Boost, no race, Keter Sanctuary.",
+  "_engine": "none (plain game data)",
+  "_test": "A normal perfect guard (counts toward the four sentinels of a deck); it is not a <Fashionable Witch>, so it cannot be ridden while you have the crest."
+}

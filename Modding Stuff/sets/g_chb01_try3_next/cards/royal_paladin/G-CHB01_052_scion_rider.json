@@ -1,0 +1,67 @@
+{
+  "code": "G-CHB01/052",
+  "id": 24152,
+  "base": "BT01/012",
+  "ability_table": "BT09",
+  "name": "Scion Rider",
+  "name_jp": "サイオン・ライダー",
+  "reading_jp": "サイオン・ライダー",
+  "flavor": "",
+  "illustrator": "サカヤギ",
+  "art": "../../art/printed/G-CHB01_052_en.png",
+  "art_jp": "../../art/printed/G-CHB01_052_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 35,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 1
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14941#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "triggers[0].event": 25,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter2": 18,
+        "triggers[0].filter2_value": 3,
+        "triggers[0].filter_value": 0,
+        "steps[0].conditions[0].zone": "0x20009",
+        "steps[0].conditions[0].filter_value": 143,
+        "steps[0].conditions[0].grade": 3,
+        "steps[0].conditions[0].grade_compare": 5
+      },
+      "_note": "Super row 14941#0 on event 25 + your vanguard Alfred grade 3: [this unit into soul] CC2",
+      "_close": "exact",
+      "text": "{AUTO}{{RC}}:[Put this unit into your soul] When your grade 3 vanguard with \"Alfred\" in its card name attacks, you may pay the cost. If you do, {CC:2}。",
+      "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]あなたの「アルフレッド」を含むグレード３のヴァンガードがアタックした時、コストを払ってよい。払ったら、{CC:2}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Sylph"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Critical",
+    "rar": "C",
+    "img": "GCHB01_052EN",
+    "base_score": 243
+  }
+}

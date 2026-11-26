@@ -1,0 +1,67 @@
+{
+  "code": "G-BT07/036",
+  "id": 23036,
+  "base": "BT08/001",
+  "ability_table": "BT09",
+  "name": "Great Cosmic Hero, Grandmantle",
+  "name_jp": "大宇宙勇機 グランマントル",
+  "reading_jp": "大宇宙勇機 グランマントル",
+  "flavor": "",
+  "illustrator": "谷裕司",
+  "art": "../../art/printed/G-BT07_036_en.png",
+  "art_jp": "../../art/printed/G-BT07_036_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31181#0",
+      "_note": "Super mod row G-BT07/036#0 (their card 31181), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "Burst-{ACT}{{RC}}{1/TURN}{GB:1}:{CB:1} If your vanguard's {i:11} is 15000 or greater, this unit gets {POWER}4000 until end of turn. If your vanguard's {i:11} is 35000 or greater, choose one of your vanguards, and it gets {POWER}4000 until end of turn.",
+      "text_jp": "超爆-{ACT}【{RC}】{1/TURN}{GB:1}：[{CB:1}]あなたのヴァンガードのパワーが15000以上なら、そのターン中、このユニットの{POWER}4000。あなたのヴァンガードのパワーが35000以上なら、あなたのヴァンガードを１枚選び、そのターン中、{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "super:31181#1",
+      "_note": "Super mod row G-BT07/036#1 (their card 31181), imported as is; remapped steps[1].selects[0].filter = 8, steps[1].selects[0].filter_value = 58",
+      "set": {
+        "steps[1].selects[0].filter": 8,
+        "steps[1].selects[0].filter_value": 58
+      },
+      "text": "{AUTO}:[{CB:1} & {SB:1}] When this unit is placed on {VC}, you may pay the cost. If you do, look at five cards from the top of your deck, search for up to one card with the burst ability from among them, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}：[{CB:1}，{SB:1}]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、山札の上から５枚見て、超爆能力を持つカードを１枚まで探し、相手に見せ、手札に加え、山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT07_036EN",
+    "base_score": 208
+  }
+}

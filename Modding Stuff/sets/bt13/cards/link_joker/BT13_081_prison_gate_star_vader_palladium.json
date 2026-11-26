@@ -1,0 +1,72 @@
+{
+  "code": "BT13/081",
+  "id": 14911,
+  "base": "BT09/034",
+  "ability_table": "BT09",
+  "name": "Prison Gate Star-vader, Palladium",
+  "name_jp": "獄門の星輝兵 パラジウム",
+  "reading_jp": "獄門の星輝兵 パラジウム",
+  "flavor": "",
+  "illustrator": "りりんら",
+  "art": "../../art/printed/BT13_081_en.png",
+  "art_jp": "../../art/printed/BT13_081_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 28,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/010#0",
+      "steps": {
+        "1": "BT04/010#0:0"
+      },
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].costs[1]": "BT02/048#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "D-SS09/001#0:steps[0].effects[0]",
+        "steps[1].selects[0]": "DZ-BT03/035#1:steps[1].selects[0]",
+        "steps[1].effects[0]": "D-SS04/001#1:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[1].conditions[0]"
+      ],
+      "set": {
+        "flags": "0x10000",
+        "steps": 2,
+        "triggers[0].event": "0x10100f2",
+        "steps[0].conditions[0].filter_value": 15,
+        "steps[0].effects[0].target": "0x2e0000",
+        "steps[1].selects[0].chooser": 0
+      },
+      "_note": "event 242 on RC, marker 0x101 (the card is the opponent's), Link Joker vanguard, [CB1 & soul]; step 0 remembers every unit unlocked for this card that can still be reached (action 174 on 0x2e0000, engine 10.6.94), step 1: you choose one of them (zone 0x3F), it is locked again. As donor DZ-LBT02.3.0 (2026-11-13): condition 1062 removed ('do as much as you can': offered even when Chaos Breaker retired the unit first; paying then only puts this unit into soul). Until 0.1.15 the engine locked the oldest unlocked unit without asking (user 2026-11-07)",
+      "_close": "the choice is the player's per activation (see BT13/007#0)",
+      "text": "{AUTO}{{RC}}:[{CB:1} & Put this unit into your soul] During your opponent's end phase, when an opponent's locked card is unlocked, if you have a <<Link Joker>> vanguard, you may pay the cost. If you do, lock that unit. (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}，このユニットをソウルに置く]相手のエンドフェイズ中、相手の呪縛カードが解呪された時、あなたの《リンクジョーカー》のヴァンガードがいるなら、コストを払ってよい。払ったら、そのユニットを呪縛する。（呪縛されたカードは、裏向きになり何もできない。持ち主の次のターンの終わりに表に戻る）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyberoid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT13_081EN",
+    "base_score": 139
+  }
+}

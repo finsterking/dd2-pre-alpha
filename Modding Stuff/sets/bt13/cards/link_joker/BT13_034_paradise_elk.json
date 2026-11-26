@@ -1,0 +1,53 @@
+{
+  "code": "BT13/034",
+  "id": 14864,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Paradise Elk",
+  "name_jp": "パラダイスエルク",
+  "reading_jp": "パラダイスエルク",
+  "flavor": "",
+  "illustrator": "Hirokorin",
+  "art": "../../art/printed/BT13_034_en.png",
+  "art_jp": "../../art/printed/BT13_034_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 26,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/018#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 15
+      },
+      "text": "{AUTO}{{VC}/{RC}}:[{CB:2}] When this unit's attack hits, if you have a <<Link Joker>> vanguard, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[{CB:2}]このユニットのアタックがヒットした時、あなたの《リンクジョーカー》のヴァンガードがいるなら、コストを払ってよい。払ったら、１枚引く。",
+      "_todo": true,
+      "_auto": "same shape as BT02/018#0: <<Nova Grappler>>-><<Link Joker>> at steps[0].conditions[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT13_034EN",
+    "base_score": 139
+  }
+}

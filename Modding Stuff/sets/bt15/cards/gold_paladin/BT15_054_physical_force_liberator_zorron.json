@@ -1,0 +1,58 @@
+{
+  "code": "BT15/054",
+  "id": 17654,
+  "base": "BT09/037",
+  "ability_table": "BT09",
+  "name": "Physical Force Liberator, Zorron",
+  "name_jp": "理力の解放者 ゾロン",
+  "reading_jp": "理力の解放者 ゾロン",
+  "flavor": "There must be an answer. We just have not reached that point yet.",
+  "illustrator": "瞑丸イヌチヨ",
+  "art": "../../art/printed/BT15_054_en.png",
+  "art_jp": "../../art/printed/BT15_054_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 32,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT07/041#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/048#0:steps[0].costs[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps[2].selects[0].filter": 2,
+        "steps[2].selects[0].filter_value": 193
+      },
+      "_note": "BT07/041#0 (placed on RC from the deck, event 210, GP vanguard, [discard]: look at three, up to one GP called, rest bottom) with [put this unit into soul] and a Liberator (part 193)",
+      "text": "{AUTO}:[Put this unit into your soul] When this unit is placed on {RC} from your deck, if you have a <<Gold Paladin>> vanguard, you may pay the cost. If you do, look at three cards from the top of your deck, search for up to one card with \"Liberator\" in its card name from among them, call it to {RC}, and put the rest on the bottom of your deck in any order.",
+      "text_jp": "{AUTO}：[このユニットをソウルに置く]このユニットが山札から{RC}に登場した時、あなたの《ゴールドパラディン》のヴァンガードがいるなら、コストを払ってよい。払ったら、あなたの山札の上から３枚見て、カード名に「解放者」を含むカードを１枚まで探し、{RC}にコールし、残りのカードを山札の下に好きな順番で置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Giant"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT15_054EN",
+    "base_score": 209
+  }
+}

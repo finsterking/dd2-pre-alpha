@@ -1,0 +1,67 @@
+{
+  "code": "G-TCB02/069",
+  "id": 23369,
+  "base": "BT09/086",
+  "ability_table": "BT09",
+  "name": "Hammsuke's Classmate, Mechanical Pencil Hammy",
+  "name_jp": "はむすけの級友 シャーペンのはむみ",
+  "reading_jp": "はむすけの級友 シャーペンのはむみ",
+  "flavor": "",
+  "illustrator": "かわすみ",
+  "art": "../../art/printed/G-TCB02_069_en.png",
+  "art_jp": "../../art/printed/G-TCB02_069_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14270#0",
+      "_note": "Super mod row G-TCB02/069#0 (their card 14270), imported as is; remapped steps[0].costs[0].filter_value = 483, steps[0].selects[0].filter_value = 483; delayed row held by this card (65 on 0x210000, retail shape)",
+      "set": {
+        "steps[0].costs[0].filter_value": 483,
+        "steps[0].selects[0].filter_value": 483,
+        "steps[0].effects[2].target": "0x210000"
+      },
+      "text": "{AUTO}{{RC}}:[Choose a normal unit with \"Hammsuke\" in its card name from your drop zone, and put it on the bottom of your deck] When this unit attacks a vanguard, you may pay the cost. If you do, choose one of your other rear-guards with \"Hammsuke\" in its card name, that unit and this unit get {POWER}4000 until end of turn, and at the end of that turn, retire the unit chosen with this effect.",
+      "text_jp": "{AUTO}【{RC}】：[ドロップゾーンから「はむすけ」を含むノーマルユニットを１枚選び、山札の下に置く]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、他のあなたの「はむすけ」を含むリアガードを１枚選び、そのターン中、そのユニットとこのユニットの{POWER}4000し、そのターンの終了時、この効果で選んだユニットを退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "super:14270#1",
+      "_note": "Super mod hidden row G-TCB02/069#1 (granted); acts on 0x860000 (retail BT02/039 / BT05/012 shape)",
+      "set": {
+        "steps[0].effects[0].target": "0x860000"
+      },
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "gtcb02_069",
+    "base_score": 209
+  }
+}

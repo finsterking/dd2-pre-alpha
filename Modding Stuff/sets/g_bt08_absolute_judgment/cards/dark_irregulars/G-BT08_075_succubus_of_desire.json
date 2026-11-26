@@ -1,0 +1,78 @@
+{
+  "code": "G-BT08/075",
+  "id": 22745,
+  "base": "BT07/034",
+  "ability_table": "BT09",
+  "name": "Succubus of Desire",
+  "name_jp": "欲念のサキュバス",
+  "reading_jp": "欲念のサキュバス",
+  "flavor": "",
+  "illustrator": "斯比",
+  "art": "../../art/printed/G-BT08_075_en.png",
+  "art_jp": "../../art/printed/G-BT08_075_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 29,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14527#0",
+      "_note": "Super mod row G-BT08/075#0 (their card 14527), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[1].kind = 1000, steps[0].conditions[1].zone = 0, steps[0].conditions[1].subject = 70",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 1000,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].subject": 70
+      },
+      "text": "{CONT}{{RC}}{GB:1} Darkness (This ability is active if cards have been put into your soul during this turn):If the number of cards in your soul is six or more, this unit gets \"Boost ({i:38})\".",
+      "text_jp": "{CONT}【{RC}】{GB:1}深闇（このターン中、あなたのソウルにカードが置かれているなら有効）：あなたのソウルが６枚以上なら、このユニットは『ブースト』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:14527#1",
+      "_note": "Super mod row G-BT08/075#1 (their card 14527), imported as is",
+      "text": "{AUTO}{{RC}}:[Put this unit into your soul] When your other unit attacks, you may pay the cost. If you do, choose one of your units, and it gets {POWER}2000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]他のあなたのユニットがアタックした時、コストを払ってよい。払ったら、あなたのユニットを１枚選び、そのターン中、{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 55
+      },
+      "_close": "exact",
+      "_note": "Darkness marker row: keyword 55 (filter 8 = 55 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Succubus"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT08_075EN",
+    "base_score": 207
+  }
+}

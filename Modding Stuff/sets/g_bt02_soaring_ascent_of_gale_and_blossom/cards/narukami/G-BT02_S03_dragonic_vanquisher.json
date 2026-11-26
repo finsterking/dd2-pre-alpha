@@ -1,0 +1,49 @@
+{
+  "code": "G-BT02/S03",
+  "id": 31423,
+  "base": "BT09/008",
+  "ability_table": "BT09",
+  "name": "Dragonic Vanquisher",
+  "name_jp": "ドラゴニック・ヴァンキッシャー",
+  "reading_jp": "ドラゴニック・ヴァンキッシャー",
+  "flavor": "",
+  "illustrator": "安達洋介",
+  "art": "../../art/printed/G-BT02_S03_en.png",
+  "art_jp": "../../art/printed/G-BT02_S03_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 31,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:4860#0",
+      "_note": "Super mod row G-BT02/004#0 (their card 4860), imported as is",
+      "text": "{AUTO}{{VC}}{GB:2}(This ability is active if you have two or more face up G units in total on your {VC} or G zone):When your opponent's rear-guard is put into the drop zone due to an effect from one of your cards, this unit gets {POWER}3000/{CRIT}1 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】{GB:2}（あなたの{VC}かＧゾーンに表のＧユニットが２枚以上で有効）：あなたのカードの効果で、相手のリアガードがドロップゾーンに置かれた時、そのターン中、このユニットの{POWER}3000/{CRIT}１。",
+      "_hand": true
+    },
+    {
+      "from": "super:4860#1",
+      "_note": "Super mod row G-BT02/004#1 (their card 4860), imported as is; remapped steps[0].effects[1].target = 0x1b0000",
+      "set": {
+        "steps[0].effects[1].target": "0x1b0000"
+      },
+      "text": "{AUTO}{{VC}}:[{CB:1}] During your turn, when your G unit {i:30}, you may pay the cost. If you do, choose one of your opponent's rear-guards in the front row, retire it, and bind that card face up.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]あなたのターン中、あなたのＧユニットが{i:30}した時、コストを払ってよい。払ったら、相手の前列のリアガードを１枚選び、退却させ、そのカードを表でバインドする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT02/004"
+}

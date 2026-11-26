@@ -1,0 +1,81 @@
+{
+  "code": "G-TCB02/008",
+  "id": 23308,
+  "base": "BT09/013",
+  "ability_table": "BT09",
+  "name": "Sage-saint Professor, Bigbelly",
+  "name_jp": "聖賢博士 ビッグベリー",
+  "reading_jp": "聖賢博士 ビッグベリー",
+  "flavor": "",
+  "illustrator": "ねじ太",
+  "art": "../../art/printed/G-TCB02_008_en.png",
+  "art_jp": "../../art/printed/G-TCB02_008_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 65,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:31386#1",
+      "_note": "Super mod row G-TCB02/008#1 (their card 31386), imported as is; remapped steps[0].costs[1].filter_value = 23308, steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002, steps[0].effects[0].action = 918, steps[0].effects[0].cond_kind = 0; grant of hidden row 2 restored (its 905 step dropped: stand up to number 954 other RGs)",
+      "set": {
+        "steps[0].costs[1].filter_value": 23308,
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002",
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "_close": "exact",
+      "text": "{ACT}{{VC}}{1/TURN}{GB:2}:[{CB:1} & Choose a face down card named \"Sage-saint Professor, Bigbelly\" from your G zone, and turn it face up] Choose one of your rear-guards, and it gets {POWER}4000 for each face up card in your G zone until end of turn. Choose one of your units, and until end of turn, it gets \"{AUTO}{{VC}/{RC}}:When this unit's attack hits a vanguard, choose up to the same number of your other rear-guards as the number of face up cards in your G zone, and {STAND} them.\".",
+      "text_jp": "{ACT}【{VC}】{1/TURN}{GB:2}：[{CB:1}，Ｇゾーンから裏の「聖賢博士 ビッグベリー」を１枚選び、表にする]あなたのリアガードを１枚選び、そのターン中、Ｇゾーンの表のカード１枚につき、{POWER}4000。あなたのユニットを１枚選び、そのターン中、『{AUTO}【{VC}/{RC}】：このユニットのアタックがヴァンガードにヒットした時、他のあなたのリアガードをＧゾーンの表のカードと同じ枚数まで選び、{STAND}する。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:31386#2",
+      "steps": {
+        "0": "super:31386#2:1"
+      },
+      "set": {
+        "steps": 1,
+        "steps[0].selects[0].number": 62521345
+      },
+      "_note": "Super row 31386#2 (granted: attack hits a VG -> stand up to number 954 = face-up G zone cards of your other RGs, 0x30006)",
+      "_close": "exact (number 954, G test engine)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "gtcb02_008",
+    "base_score": 189
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "code": "BT12/066",
+  "id": 14266,
+  "base": "BT09/070",
+  "ability_table": "BT09",
+  "name": "Le Maul",
+  "name_jp": "ラ・モール",
+  "reading_jp": "ラ・モール",
+  "flavor": "",
+  "illustrator": "ToMo",
+  "art": "../../art/printed/BT12_066_en.png",
+  "art_jp": "../../art/printed/BT12_066_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 24,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "BlackBlade"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0005#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 15,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 16,
+        "steps[0].costs[0].filter_value": 15,
+        "steps[0].effects[0].amount": 4000
+      },
+      "_note": "PR/0005#0 with clan 15, [CB1] filtered to the clan, +4000",
+      "_close": "exe-checked 2026-11-07 (notes/vgsim/vgsim_exe_verify_20261107.md): a cost filter limits a Counter Blast too (cost_req_candidates 0x1402dcd80)",
+      "text": "{AUTO}{{VC}/{RC}}:[{CB:1}-<<Link Joker>>] When this unit attacks, if you have a <<Link Joker>> vanguard, you may pay the cost. If you do, this unit gets {POWER}4000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[{CB:1}-《リンクジョーカー》]このユニットがアタックした時、あなたの《リンクジョーカー》のヴァンガードがいるなら、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Golem"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT12_066EN",
+    "base_score": 139
+  }
+}

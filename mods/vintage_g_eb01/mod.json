@@ -1,0 +1,59 @@
+{
+  "schema": "dd2-set-mod/v1",
+  "id": "vintage_g_eb01",
+  "name": "Vintage G-EB01",
+  "version": "0.1.2",
+  "enabled": true,
+  "priority": 21,
+  "overlay_mode": "additive",
+  "target_exe_sha256": "e5a4d4bbecd8d403235b90e549beacaa0b1319f716b7398211070985bcf226e1",
+  "content_counts": {
+    "cards": 39,
+    "abilities": 64,
+    "packs": 0
+  },
+  "asset_root": "assets",
+  "requires": [
+    "shared"
+  ],
+  "set_id": "G-EB01",
+  "card_id_range": [
+    31241,
+    31284
+  ],
+  "fragments": {
+    "cards": "data/cards.json",
+    "abilities": "data/abilities.json"
+  },
+  "precompiled_card_rows": {
+    "file": "compiled/card_rows.bin",
+    "row_size": 172,
+    "sha256": "911a517e30c56d12390d4bd2621d455cc1394c37b36a17b55c71a26fb537a308"
+  },
+  "precompiled_ability_rows": {
+    "file": "compiled/ability_rows.bin",
+    "row_size": 7144,
+    "sha256": "6f65d0cbd13ab751c18674e6ab7a99c7015d87c354bf08886d903ffedbb0e05e"
+  },
+  "name_parts": {
+    "420": {
+      "en": "Enigman",
+      "jp": "イニグマン"
+    },
+    "421": {
+      "en": "Gallop",
+      "jp": "ギャロップ"
+    },
+    "422": {
+      "en": "Zeal",
+      "jp": "ズィール"
+    },
+    "413": {
+      "en": "Metalborg",
+      "jp": "鋼闘機"
+    }
+  },
+  "notes": [
+    "0.1.2: G-EB01 (ids 20240+N, specials 20280+nn), all rows regulation vintage; checklist in Modding Stuff/sets/g_eb01_cosmic_roar/_data/coverage.md. Installed (build --to-mods)."
+  ]
+}

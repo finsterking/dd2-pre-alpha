@@ -1,0 +1,53 @@
+{
+  "code": "EB10/010B",
+  "id": 16810,
+  "base": "EB02/005",
+  "ability_table": "BT09",
+  "name": "Duo Kelpie Jockey, Syr Darya",
+  "name_jp": "Duo 海馬騎手 シルダリヤ",
+  "reading_jp": "Duo 海馬騎手 シルダリヤ",
+  "flavor": "",
+  "illustrator": "アカバネ",
+  "art": "../../art/printed/EB10_010B_en.png",
+  "art_jp": "../../art/printed/EB10_010B_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT05/014#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 407
+      },
+      "text": "{AUTO}{{RC}}:When this unit attacks, if you have a vanguard with \"Duo\" in its card name, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがアタックした時、あなたのカード名に「Duo」を含むヴァンガードがいるなら、そのバトル中、このユニットの{POWER}3000。",
+      "_todo": true,
+      "_auto": "same shape as BT05/014#0: \"Blaster\"->\"Duo\" at steps[0].conditions[0].filter_value"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "EB10_010EN-B",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "card_id": 900001,
+    "ability_index": 0,
+    "kind": "act",
+    "zones": ["vanguard"],
+    "backend": "vm",
+    "program": [
+      { "op": "cost.soul_blast", "args": { "amount": 1 } },
+      {
+        "op": "select.units",
+        "id": "chosen",
+        "args": {
+          "owner": "self",
+          "zone": "rearguard",
+          "max": { "value": "opponent.vanguard.grade" }
+        }
+      },
+      { "op": "state.add", "args": { "targets": "chosen", "state": "mental_pollution", "lifetime": "turn" } },
+      { "op": "unit.modify_power", "args": { "targets": "chosen", "amount": 5000, "lifetime": "turn" } }
+    ]
+  }
+]

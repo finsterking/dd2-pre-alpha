@@ -1,0 +1,86 @@
+{
+  "code": "D-PR/1404",
+  "id": 13688,
+  "base": "DZ-BT08/017",
+  "name": "Rainy Day, Shaerra",
+  "name_jp": "寄せ合う肩 シェアラ",
+  "reading_jp": "レイニー・デイ シェアラ",
+  "flavor": "You forgot your umbrella, didn't you?\nC'mon, let's go home together.",
+  "flavor_jp": "傘、忘れちゃったんでしょ。ほら、一緒に帰ろ？",
+  "illustrator": "サクミチ",
+  "art": "art/D-PR_1001EN.png",
+  "art_jp": "art/D-PR_1404_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Lyrical Monasterio",
+    "grade": 2,
+    "power": 10000,
+    "shield": 5000,
+    "rarity": 17,
+    "race": 57,
+    "race2": 0,
+    "skill": 2,
+    "persona": 0,
+    "attack": "Sound2"
+  },
+  "copies": 4,
+  "_worker": "D_ks_st_lm",
+  "_printings": [
+    "D-PR/1405"
+  ],
+  "abilities": [
+    {
+      "from": "DZ-SS01/FFR08#0",
+      "text": "{CONT}{{RC}/Hand}:During your turn, if you have a grade 3 or greater vanguard with \"Lilfa\" in its card name, this card gets grade 1/{POWER}5000.",
+      "text_jp": "{CONT}【{RC}/手札】：あなたのターン中、あなたのヴァンガードが「リルファ」を含むグレード３以上なら、このカードのグレード１/{POWER}5000。",
+      "set": {
+        "circle_count": 2,
+        "circle": "0x60002",
+        "circle2": 0,
+        "steps[0].conditions[0].zone": "0x20009",
+        "steps[0].conditions[0].filter_value": 40,
+        "steps[0].conditions[0].grade": 3,
+        "steps[0].conditions[0].grade_compare": 1,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[1].amount": 5000
+      },
+      "_note": "DZ-SS01/FFR08#0 (CONT {RC}/Hand/Trigger Zone: during your turn, Bastion vanguard -> this card 0x230000 action 99 grade +N and action 1 power, duration 0x80000 during your turn) with circles {RC}/Hand only (circle 0x60002), condition = grade 3+ vanguard with \"Lilfa\" (zone 0x20009, part 40), grade +1 / +5000. Converter fix: the \"+\" of grade +1 was lost (EN and JP), now the game's plus sign U+E070 as in DZ-SS01/FFR08 / DZ-BT10/024."
+    },
+    {
+      "from": "D-BT13/006#0",
+      "text": "{AUTO}:When this unit is placed on {RC}, if you have a vanguard with \"Lilfa\" in its card name, {COST}[{CB:1}], look at the top seven cards of your deck, choose up to one grade 2 or greater unit card with a different card name from this unit from among them, call it to {RC}, and shuffle the deck.",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時、あなたのヴァンガードが「リルファ」を含むなら、{COST}[{CB:1}]することで、あなたの山札を上から７枚見て、このユニットと別名のグレード２以上のユニットカードを１枚まで選び、{RC}にコールし、山札をシャッフルする。",
+      "steps": {
+        "1": "DZ-LBT01/052#0:1"
+      },
+      "clear": [
+        "steps[2]"
+      ],
+      "set": {
+        "steps[0].conditions[0].filter_value": 40,
+        "steps[0].effects[0].target_number": 7
+      },
+      "_note": "Lindalkia D-BT13/006#0 (event 2; vanguard with \"X\" (part 40 Lilfa); COST [CB1]; look at the top N, here 7) + step 1 = Avnias DZ-LBT01/052#0:1 (choose up to one looked card: zone 0x1a005d = different name from this unit, grade >= 2 (filter 0x10012), unit card; call it (number mode 2), shuffle). Lindalkia step 2 removed."
+    },
+    {
+      "from": "DZ-LBT01/068#0",
+      "text": "{AUTO}{{RC}}:At the end of the battle this unit attacked, if you have a grade 3 or greater vanguard with \"Lilfa\" in its card name, {COST}[{i:9} up to two cards], choose up to the same number of your rear-guards as the number of cards {i:9} for this cost, and return them to hand.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがアタックしたバトル終了時、あなたのヴァンガードが「リルファ」を含むグレード３以上なら、{COST}[２枚まで{i:9}する]ことで、あなたのリアガードを、このコストで{i:9}されたカードと同じ枚数まで選び、手札に戻す。",
+      "set": {
+        "steps[0].conditions[0].filter_value": 40,
+        "steps[0].costs[0].cost": "0x20002",
+        "steps[0].costs[0].zone": 0,
+        "steps[0].costs[0].place": 60,
+        "steps[0].selects[0].zone": "0x30001",
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].selects[0].number": "0x640001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].action": 28
+      },
+      "_note": "Marielis DZ-LBT01/068#0 (event 11 end of the battle this unit attacked, {RC}, grade 3+ vanguard with part 40 Lilfa) with COST = Soul Blast 2 (0x20002) + engine cost place 60 (one or more, up to 2); choose up to N of your rear-guards, N = dynamic 100 (cards paid for costs[0]), select number (100<<16)|1 + chooser 256 as D-BT01/067; action 28 return to hand. Converter fix: the \"[\" after {COST} was lost."
+    }
+  ],
+  "_status": "approx: #2 \"Soul Blast up to two\" is paid as one or two cards (engine cost place 60); paying zero (which would do nothing) = declining the cost"
+}

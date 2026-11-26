@@ -1,0 +1,60 @@
+{
+  "code": "BT12/026",
+  "id": 14226,
+  "base": "BT08/097",
+  "ability_table": "BT09",
+  "name": "Homing Eradicator, Rochishin",
+  "name_jp": "追撃の抹消者 ロチシン",
+  "reading_jp": "追撃の抹消者 ロチシン",
+  "flavor": "",
+  "illustrator": "瞑丸イヌチヨ",
+  "art": "../../art/printed/BT12_026_en.png",
+  "art_jp": "../../art/printed/BT12_026_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 50,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0,
+    "attack": "ThunderBlade"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/005#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "triggers[0].event": 328,
+        "steps[0].conditions[0].filter_value": 194,
+        "steps[0].effects[0].amount": 5000
+      },
+      "text": "{AUTO}{{RC}}:When your opponent's rear-guard is put into the drop zone due to an effect from one of your cards, if you have a vanguard with \"Eradicator\" in its card name, this unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：あなたのカードの効果で、相手のリアガードがドロップゾーンに置かれた時、あなたのカード名に「抹消者」を含むヴァンガードがいるなら、そのターン中、このユニットの{POWER}5000。",
+      "_note": "the recipe of our rechecked BT11/039#0 / BT10/035#0 (same text, +3000) with +5000: BT02/005#0 on RC, event 328 = 'your opponent's rear-guard is retired by your card's ability' (any turn, real DZ-BT02/086#1; 437 is the same check limited to your turn), condition 'a vanguard with \"Eradicator\"' (kind 5 zone 0x20001 filter 2 = 194)"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dragonman"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT12_026EN",
+    "base_score": 208
+  }
+}

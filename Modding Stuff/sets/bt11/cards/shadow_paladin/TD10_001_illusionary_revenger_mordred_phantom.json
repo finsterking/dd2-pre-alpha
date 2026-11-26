@@ -1,0 +1,86 @@
+{
+  "code": "TD10/001",
+  "id": 13501,
+  "base": "BT05/004",
+  "ability_table": "BT09",
+  "name": "Illusionary Revenger, Mordred Phantom",
+  "name_jp": "幽幻の撃退者 モルドレッド・ファントム",
+  "reading_jp": "幽幻の撃退者 モルドレッド・ファントム",
+  "flavor": "",
+  "illustrator": "萩谷薫",
+  "art": "../../art/printed/TD10_001_en.png",
+  "art_jp": "../../art/printed/TD10_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 7,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "BigSlash_Dark"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB01/034#2",
+      "steps": {
+        "1": "TD05/001#1:0"
+      },
+      "entries": {
+        "steps[0].costs[0]": "TD05/001#1:steps[0].costs[0]",
+        "steps[1].effects[2]": "D-SS04/001#1:steps[1].effects[0]"
+      },
+      "clear": [
+        "steps[0].effects[1]",
+        "steps[1].costs[0]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "triggers[0].filter_value": 5,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].effects[0].amount": 10000,
+        "steps[1].selects[0].filter_value": 5,
+        "steps[1].effects[2].target": "0x6b0000"
+      },
+      "_note": "Break Ride template (EB01/034#2, as TD09/001): rode upon by a <<Shadow Paladin>> (trigger filter 16 = 5), LB4; step 0 = [CB1] (TD05/001#1 cost entry, 0x10001) + your vanguard +10000 EOT; step 1 = TD05/001#1's search: grade 2 or less <<Shadow Paladin>> (filter 16 = 5, grade 2 compare 2) from deck to RC, shuffle, +5000 EOT on it (D-SS04/001#1 step 1 effect)",
+      "text": "{AUTO}{LB:4}(This ability is active if you have four or more damage):[{CB:1}] When a <<Shadow Paladin>> rides this unit, you may pay the cost. If you do, choose your vanguard, and until end of turn, that unit gets {POWER}10000 and search your deck for up to one grade 2 or less <<Shadow Paladin>>, call it to {RC}, shuffle your deck, and that unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:1}]《シャドウパラディン》がこのユニットにライドした時、コストを払ってよい。払ったら、あなたのヴァンガードを1枚選び、そのターン中、{POWER}10000し、あなたの山札からグレード２以下の《シャドウパラディン》を1枚まで探し、{RC}にコールし、その山札をシャッフルし、そのターン中、そのユニットの{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "BT04/018#1",
+      "text": "{AUTO}{{VC}}:When this unit attacks a vanguard, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}2000。",
+      "_todo": true,
+      "_preview": "same text as BT04/018#1"
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "TD10_001EN",
+    "base_score": 203
+  }
+}

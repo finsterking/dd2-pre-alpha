@@ -1,0 +1,68 @@
+{
+  "code": "G-BT05/095",
+  "id": 22095,
+  "base": "BT07/014",
+  "ability_table": "BT09",
+  "name": "Lost City Dragon",
+  "name_jp": "ロストシティ・ドラゴン",
+  "reading_jp": "ロストシティ・ドラゴン",
+  "flavor": "",
+  "illustrator": "Eel",
+  "art": "../../art/printed/G-BT05_095_en.png",
+  "art_jp": "../../art/printed/G-BT05_095_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 12,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:8144#0",
+      "steps": {
+        "1": "D-PR/676#0:1"
+      },
+      "set": {
+        "steps": 2,
+        "steps[0].effects[0].action": 41,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].amount2": 0,
+        "steps[1].conditions_count": 0,
+        "steps[1].selects[0].zone": "0x500ee",
+        "steps[1].selects[0].chooser": 257,
+        "steps[1].effects_count": 2,
+        "steps[1].effects[1].action": 12,
+        "steps[1].effects[1].target": 14,
+        "steps[1].effects[1].amount": 0,
+        "steps[1].effects[1].duration": 0
+      },
+      "_note": "Super row 8144#0 (their 904) -> attacker to the opponent's deck (41) + the opponent calls up to one card a grade lower from their deck (0xEE, D-PR/676#0 step 1), shuffles (G-BT07/010 shape)",
+      "_close": "exact (G test engine zone low 0xEE)",
+      "text": "{AUTO}{GB:1}:{CB:1} When this unit intercepts ({i:37}), you may pay the cost. If you do, choose up to one of your opponent's attacking rear-guards, your opponent returns that unit to his or her deck, searches his or her deck for up to one card a grade less than that card, calls it to {RC}, and shuffles his or her deck. (Your opponent can choose not to find a card if there is none he or she wishes to call)",
+      "text_jp": "{AUTO}{GB:1}：[{CB:1}]このユニットがインターセプトした時、コストを払ってよい。払ったら、相手のアタックしているリアガードを１枚まで選び、相手はそのユニットを自分の山札に戻し、その山札からそのカードのグレード－１のカードを１枚まで探し、{RC}にコールし、その山札をシャッフルする。（コールしたいカードがない時は見つからなかったことにできる）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Dragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT05_095EN",
+    "base_score": 137
+  }
+}

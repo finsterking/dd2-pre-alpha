@@ -1,0 +1,75 @@
+{
+  "code": "G-BT10/094",
+  "id": 25194,
+  "base": "BT09/034",
+  "ability_table": "BT09",
+  "name": "Furious Puncher",
+  "name_jp": "フュリアス・パンチャー",
+  "reading_jp": "フュリアス・パンチャー",
+  "flavor": "",
+  "illustrator": "DESIGN: 伊藤彰 ILLUST: ToMo",
+  "art": "../../art/printed/G-BT10_094_en.png",
+  "art_jp": "../../art/printed/G-BT10_094_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15755#0",
+      "_note": "Super mod row G-BT10/094#0 (their card 15755), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "Rush‐{AUTO}{{RC}}{GB:1}:When this unit {STAND} due to the effect of your card, choose one of your other units, and it gets {POWER}5000 until end of turn.",
+      "text_jp": "闘魂-{AUTO}【{RC}】{GB:1}：あなたのカードの効果で、このユニットが{STAND}した時、他のあなたのユニットを１枚選び、そのターン中、{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "super:15755#1",
+      "_note": "Super mod row G-BT10/094#1 (their card 15755), imported as is",
+      "text": "{ACT}{{RC}}{GB:1}:[Retire this unit] Choose one of your rear-guards, and {STAND} it.",
+      "text_jp": "{ACT}【{RC}】{GB:1}：[このユニットを退却させる]あなたのリアガードを１枚選び、{STAND}する。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 51
+      },
+      "_close": "exact",
+      "_note": "Rush marker row: keyword 51 (filter 8 = 51 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT10_094EN",
+    "base_score": 209
+  }
+}

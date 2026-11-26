@@ -1,0 +1,75 @@
+{
+  "code": "BT15/035",
+  "id": 17635,
+  "base": "BT09/018",
+  "ability_table": "BT09",
+  "name": "Nightmare Doll, Carroll",
+  "name_jp": "ナイトメアドール きゃろる",
+  "reading_jp": "ナイトメアドール きゃろる",
+  "flavor": "Ah, a nightmare. Tremble at its horror, a happy nightmare.",
+  "illustrator": "ことぶきつかさ",
+  "art": "../../art/printed/BT15_035_en.png",
+  "art_jp": "../../art/printed/BT15_035_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 64,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT07/004#0",
+      "entries": {
+        "steps[0].costs[1]": "BT03/002#1:steps[0].costs[1]"
+      },
+      "set": {
+        "flags": 1,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[1].filter_value": 18,
+        "steps[0].costs[1].cost": "0x20004",
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 16,
+        "steps[0].selects[0].filter_value": 18,
+        "steps[0].selects[0].filter2": 0,
+        "steps[0].selects[0].filter2_value": 0,
+        "steps[0].selects[0].filter3": 0,
+        "steps[0].selects[0].filter3_value": 0,
+        "steps[0].selects[0].number": "0x20002",
+        "steps[0].selects[0].chooser": 0
+      },
+      "_note": "BT07/004#0 (ACT VC LB4: Pale Moon cards from the soul to separate RCs) with [CB1 & two of your Pale Moon rear-guards into soul] (cost 0x20004, BT03/002#1's type), two Pale Moon from the soul called, once per turn",
+      "text": "{ACT}{{VC}}{LB:4} (This ability is active if you have four or more damage):[{CB:1} & Choose two of your <<Pale Moon>> rear-guards, and put them into your soul] Choose two <<Pale Moon>> from your soul, and call them to separate {RC}. This ability cannot be used for the rest of that turn.",
+      "text_jp": "{ACT}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:1}，あなたの《ペイルムーン》のリアガードを２枚選び、ソウルに置く]あなたのソウルから《ペイルムーン》を２枚選び、別々の{RC}にコールする。そのターン中、この能力は使えなくなる。",
+      "_hand": true
+    },
+    {
+      "from": "BT07/013#1",
+      "_note": "BT07/013#1 (Sword Magician, Sarah) copied whole: the same text ({AUTO}(VC) boosted by a <<Pale Moon>> -> +3000 until end of that battle; event 54 + clan 18). Recheck 2026-11-15: was BT02/009#1 + clan 18 (byte-identical result), now exact",
+      "text": "{AUTO}{{VC}}:When this unit is boosted ({i:38}) by a <<Pale Moon>>, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットが《ペイルムーン》に{i:38}（ブースト）された時、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Workeroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT15_035EN",
+    "base_score": 209
+  }
+}

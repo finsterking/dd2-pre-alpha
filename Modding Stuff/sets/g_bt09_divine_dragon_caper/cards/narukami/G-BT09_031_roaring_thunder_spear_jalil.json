@@ -1,0 +1,67 @@
+{
+  "code": "G-BT09/031",
+  "id": 22851,
+  "base": "BT09/008",
+  "ability_table": "BT09",
+  "name": "Roaring Thunder Spear, Jalil",
+  "name_jp": "響き渡る雷槍 ジャリル",
+  "reading_jp": "響き渡る雷槍 ジャリル",
+  "flavor": "",
+  "illustrator": "田島 幸枝",
+  "art": "../../art/printed/G-BT09_031_en.png",
+  "art_jp": "../../art/printed/G-BT09_031_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14770#0",
+      "_note": "Super mod row G-BT09/031#0 (their card 14770), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{CONT}{{VC}}{GB:1} Thunderstrike 2 (Active when your opponent's bind zone has two or more cards):During your turn, this unit gets {POWER}4000, and all of your opponent's units cannot intercept ({i:37}).",
+      "text_jp": "{CONT}【{VC}】{GB:1}雷激２（相手のバインドゾーンが２枚以上で有効）：あなたのターン中、このユニットの{POWER}4000し、相手のユニットすべてはインターセプトできない。",
+      "_hand": true
+    },
+    {
+      "from": "super:14770#1",
+      "_note": "Super mod row G-BT09/031#1 (their card 14770), imported as is; remapped steps[1].selects[0].filter = 8, steps[1].selects[0].filter_value = 64",
+      "set": {
+        "steps[1].selects[0].filter": 8,
+        "steps[1].selects[0].filter_value": 64
+      },
+      "text": "{AUTO}:[{CB:1} & {SB:1}] When this unit is placed on {VC}, you may pay the cost. If you do, look at five cards from the top of your deck, search for up to one card with the thunderstrike ability from among them, reveal it, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}：[{CB:1}，{SB:1}]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、あなたの山札の上から５枚見て、雷激能力を持つカードを１枚まで探し、公開し、手札に加え、山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT09_031EN",
+    "base_score": 209
+  }
+}

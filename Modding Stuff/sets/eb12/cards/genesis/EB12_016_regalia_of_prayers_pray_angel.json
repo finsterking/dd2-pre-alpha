@@ -1,0 +1,81 @@
+{
+  "code": "EB12/016",
+  "id": 9716,
+  "base": "BT09/038",
+  "ability_table": "BT09",
+  "name": "Regalia of Prayers, Pray Angel",
+  "name_jp": "祈りの神器 プレイ・エンジェル",
+  "reading_jp": "祈りの神器 プレイ・エンジェル",
+  "flavor": "",
+  "illustrator": "てるみぃ",
+  "art": "../../art/printed/EB12_016_en.png",
+  "art_jp": "../../art/printed/EB12_016_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 9,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT02/048#0",
+      "entries": {
+        "steps[1].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[1].effects[0]": "BT09/092#0:steps[0].effects[0]",
+        "steps[1].effects[1]": "BT03/055#0:steps[0].effects[0]"
+      },
+      "set": {
+        "steps[1].conditions[0].kind": 1093,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].filters": 0,
+        "steps[1].conditions[0].filter": 0,
+        "steps[1].conditions[0].filter_value": 0,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 0,
+        "steps[1].selects[0].zone": "0x20001",
+        "steps[1].selects[0].number": "0x10001",
+        "steps[1].selects[0].chooser": 0,
+        "steps[1].effects_count": 2,
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].amount": 5000,
+        "steps[1].effects[0].duration": 1,
+        "steps[1].effects[1].target": 1,
+        "steps[1].effects[1].action": 7,
+        "steps[1].effects[1].amount": 3
+      },
+      "_note": "BT02/048#0 (ACT RC [put this unit into your soul], step 1 condition / select / effect) with condition 1013 (your vanguard is Legion): your vanguard chosen, +5000 EOT, SC3",
+      "text": "{ACT}{{RC}}:[Put this unit into your soul] If your vanguard is Legion, {SC:3}, choose your vanguard, and that unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】：[このユニットをソウルに置く]あなたのヴァンガードが双闘しているなら、{SC:3}し、あなたのヴァンガードを１枚選び、そのターン中、{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "EB12_016EN",
+    "base_score": 139
+  }
+}

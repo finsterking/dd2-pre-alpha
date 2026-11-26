@@ -1,0 +1,102 @@
+{
+  "code": "BT11/006",
+  "id": 13206,
+  "base": "BT09/008",
+  "ability_table": "BT09",
+  "name": "Eradicator, Sweep Command Dragon",
+  "name_jp": "抹消者 スイープコマンド・ドラゴン",
+  "reading_jp": "抹消者 スイープコマンド・ドラゴン",
+  "flavor": "",
+  "illustrator": "touge666",
+  "art": "../../art/printed/BT11_006_en.png",
+  "art_jp": "../../art/printed/BT11_006_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 31,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "BigThunderBolt_Blue"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0087#0",
+      "entries": {
+        "steps[0].costs[1]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "BT09/012#1:steps[0].effects[0]",
+        "steps[0].effects[1]": "PR/0087#0:steps[0].effects[0]",
+        "steps[0].effects[2]": "BT09/007#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": "0x10000",
+        "circle_count": 1,
+        "circle": 1,
+        "triggers[0].join": 1,
+        "triggers[0].event": 328,
+        "triggers[1].event": 0,
+        "triggers[1].join": 0,
+        "steps[0].costs[1].cost": "0x20002",
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[2].amount": 5000
+      },
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:2} & {SB:2}] When your opponent's rear-guard is put into the drop zone due to an effect from one of your cards, you may pay the cost. If you do, draw a card, choose one of your opponent's rear-guards in the front row, and retire it, and this unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:2}，{SB:2}]あなたのカードの効果で、相手のリアガードがドロップゾーンに置かれた時、コストを払ってよい。払ったら、１枚引き、相手の前列のリアガードを１枚選び、退却させ、そのターン中、このユニットの{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "PR/0087#0",
+      "set": {
+        "steps[0].costs[0].zone": "0x30001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 194,
+        "steps[0].costs[0].cost": "0x10004",
+        "flags": "0x10000",
+        "triggers[0].join": 1,
+        "triggers[1].event": 0,
+        "triggers[1].join": 0
+      },
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "_note": "PR/0087#0 with the cost 'put one of your rear-guards with \"Eradicator\" into your soul' (zone 0x30001, filter 2 = 194, cost type 4 as BT09/081#1); placed on VC only; no vanguard check",
+      "text": "{AUTO}:[Choose one of your rear-guards with \"Eradicator\" in its card name, and put it into your soul] When this unit is placed on your {VC}, you may pay the cost. If you do, choose one of your opponent's rear-guards in the front row, and retire it.",
+      "text_jp": "{AUTO}：[あなたのカード名に「抹消者」を含むリアガードを１枚選び、ソウルに置く]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、相手の前列のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Thunder Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "BT11_006EN",
+    "base_score": 209
+  }
+}

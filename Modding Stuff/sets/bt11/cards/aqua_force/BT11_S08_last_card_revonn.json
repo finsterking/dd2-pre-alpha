@@ -1,0 +1,77 @@
+{
+  "code": "BT11/S08",
+  "id": 13408,
+  "base": "BT09/002",
+  "ability_table": "BT09",
+  "name": "Last Card, Revonn",
+  "name_jp": "終末の切り札 レヴォン",
+  "reading_jp": "終末の切り札 レヴォン",
+  "flavor": "",
+  "illustrator": "増田幹生",
+  "art": "../../art/printed/BT11_S08_en.png",
+  "art_jp": "../../art/printed/BT11_S08_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 40,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "BeamSweepStrafing_Cool"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-TD01/005#0",
+      "entries": {
+        "steps[0].effects[1]": "BT09/007#0:steps[0].effects[1]",
+        "steps[0].conditions[1]": "BT01/039#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "circle": 1,
+        "steps[0].conditions[0].zone": "0x10007",
+        "steps[0].conditions[0].count": 3,
+        "steps[0].conditions[0].count_compare": "0x10001",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 16,
+        "steps[0].conditions[0].filter_value": 22,
+        "steps[0].effects[0].amount": 3000,
+        "steps[0].effects[1].duration": 2,
+        "steps[0].conditions[1].zone": "0x10007"
+      },
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:1}] When this unit attacks a vanguard, if the number of {REST} <<Aqua Force>> in your front row is three, you may pay the cost. If you do, this unit gets {POWER}3000/{CRIT}1 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:1}]このユニットがヴァンガードにアタックした時、あなたの前列の{REST}している《アクアフォース》が３枚なら、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}3000/{CRIT}１。",
+      "_hand": true
+    },
+    {
+      "from": "BT02/057#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].effects[0].amount": 2000
+      },
+      "_note": "BT02/057#0 ([CB1] ACT +1000) on VC only, +2000",
+      "text": "{ACT}{{VC}}:[{CB:1}] This unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{ACT}【{VC}】：[{CB:1}]そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "BT11/008"
+}

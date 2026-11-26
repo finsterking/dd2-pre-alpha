@@ -1,0 +1,70 @@
+{
+  "code": "BT16/031",
+  "id": 17831,
+  "base": "BT01/044",
+  "ability_table": "BT09",
+  "name": "Grynngal Seeker",
+  "name_jp": "ぐりんがる・探索者",
+  "reading_jp": "ぐりんがる・探索者",
+  "flavor": "",
+  "illustrator": "morie",
+  "art": "../../art/printed/BT16_031_en.png",
+  "art_jp": "../../art/printed/BT16_031_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT01/059#0",
+      "entries": {
+        "steps[0].costs[0]": "BT09/047#0:steps[0].costs[1]",
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].effects[1]": "BT09/012#1:steps[0].effects[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "circle_count": 1,
+        "circle": 2,
+        "triggers[0].event": 30,
+        "steps[0].costs[0].zone": "0x40001",
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x1000a",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 17445,
+        "steps[0].conditions[0].count": 1,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps[0].effects[1].amount": 1
+      },
+      "_note": "BT01/059#0 (a damage card face up) on RC, event 30, [put a card from your hand on the bottom of your deck (cost 0xB on the hand)] (may pay), a unit named Blaster Blade Seeker in this unit's column (kind 7 on 0x1000a): draw + face up",
+      "text": "{AUTO}{{RC}}:[Choose a card from your hand, and put it on the bottom of your deck] When an attack hits a vanguard during the battle that this unit boosted ({i:38}), if you have a unit named \"Blaster Blade Seeker\" in the same column as this unit, you may pay the cost. If you do, draw a card, choose a card in your damage zone, and turn it face up.",
+      "text_jp": "{AUTO}【{RC}】：[あなたの手札から１枚選び、山札の下に置く]このユニットが{i:38}（ブースト）したバトル中、アタックがヴァンガードにヒットした時、このユニットと同じ縦列にあなたの「ブラスター・ブレード・探索者」がいるなら、コストを払ってよい。払ったら、１枚引き、あなたのダメージゾーンから１枚選び、表にする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT16_031EN",
+    "base_score": 203
+  }
+}

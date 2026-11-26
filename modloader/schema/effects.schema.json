@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dd2mod.local/schema/effects.schema.json",
+  "title": "Dear Days 2 semantic effect programs",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["card_id", "ability_index", "backend"],
+    "properties": {
+      "card_id": { "type": "integer", "minimum": 0 },
+      "ability_index": { "type": "integer", "minimum": 0 },
+      "kind": { "enum": ["cont", "auto", "act", "order", "rule"] },
+      "zones": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+      "backend": { "enum": ["table", "vm", "native"] },
+      "template": {
+        "type": "object",
+        "required": ["card_id", "ability_index"],
+        "properties": {
+          "card_id": { "type": "integer" },
+          "ability_index": { "type": "integer" },
+          "patches": { "type": "object" }
+        }
+      },
+      "program": { "type": "array", "items": { "$ref": "#/$defs/instruction" } },
+      "entrypoint": { "type": "string" }
+    },
+    "allOf": [
+      { "if": { "properties": { "backend": { "const": "vm" } } }, "then": { "required": ["program"] } },
+      { "if": { "properties": { "backend": { "const": "native" } } }, "then": { "required": ["entrypoint"] } }
+    ],
+    "additionalProperties": true
+  },
+  "$defs": {
+    "instruction": {
+      "type": "object",
+      "required": ["op"],
+      "properties": {
+        "op": { "type": "string", "pattern": "^[a-z][a-z0-9_.-]*$" },
+        "id": { "type": "string" },
+        "args": { "type": "object" },
+        "when": { "type": "array", "items": { "$ref": "#/$defs/instruction" } },
+        "then": { "type": "array", "items": { "$ref": "#/$defs/instruction" } },
+        "else": { "type": "array", "items": { "$ref": "#/$defs/instruction" } }
+      },
+      "additionalProperties": false
+    }
+  }
+}
+

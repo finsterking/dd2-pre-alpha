@@ -1,0 +1,141 @@
+{
+  "code": "BT17/S13",
+  "id": 12863,
+  "base": "BT06/013",
+  "ability_table": "BT09",
+  "name": "Young Pirate Noble, Pinot Noir",
+  "name_jp": "海賊貴公子 ピノ・ノワール",
+  "reading_jp": "海賊貴公子 ピノ・ノワール",
+  "flavor": "",
+  "illustrator": "りりんら",
+  "art": "../../art/printed/BT17_S13_en.png",
+  "art_jp": "../../art/printed/BT17_S13_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 20,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 4,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/007#0",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT04/002#1:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].conditions[2]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "BT09/047#0:steps[0].costs[1]",
+        "steps[0].selects[0]": "BT04/075#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT04/002#0:steps[0].effects[0]",
+        "steps[0].effects[2]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "keyword": 0,
+        "active_kind": 0,
+        "active_value": 0,
+        "flags": 0,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].kind": 1007,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].conditions[2].zone": "0x60001",
+        "steps[0].conditions[2].filters": 0,
+        "steps[0].conditions[2].filter": 0,
+        "steps[0].conditions[2].filter_value": 0,
+        "steps[0].conditions[2].count": 4,
+        "steps[0].conditions[2].count_compare": 1,
+        "steps[0].costs[0].zone": "0x60001",
+        "steps[0].costs[0].cost": "0x4000b",
+        "steps[0].selects[0].filter_value": 12752,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 442,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].action": 441
+      },
+      "_note": "Legion (TD14's legion_act: DZ-BT09/008#0's shape on BT09/007#0's ACT VC frame, no LB): opponent's vanguard grade 3+, 1007, four or more drop cards; four drop cards to the deck bottom; up to one Pirate Belle, Pinot Blanc (id 12752) from the deck: 442, 441, shuffle",
+      "text": "{ACT}{{VC}}:{i:55} \"Pirate Belle, Pinot Blanc\" (If your opponent's vanguard is grade 3 or greater, this unit may return four cards from your drop zone into your deck once, search your deck for the specified card, and Legion)",
+      "text_jp": "{ACT}【{VC}】：{i:55} 「海賊麗人 ピノ・ブラン」（相手ヴァンガードがグレード３以上なら、このユニットは１度だけドロップゾーンから４枚山札に戻し、山札から指定カードを探し、双闘できる）",
+      "_hand": true
+    },
+    {
+      "from": "BT01/033#1",
+      "entries": {
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]"
+      },
+      "set": {
+        "steps": 2,
+        "steps[1].selects[0].zone": "0x60001",
+        "steps[1].selects[0].filters": 0,
+        "steps[1].selects[0].filter": 0,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[1].selects[0].place": 0,
+        "steps[1].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x190001",
+        "steps[0].effects[0].target_number": 3,
+        "steps[0].effects[0].action": 27,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "triggers[0].join": 1,
+        "triggers[0].event": 483,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "flags": "0x10000"
+      },
+      "clear": [
+        "steps[0].selects[0]"
+      ],
+      "_note": "BT01/033#1's VC frame on event 483 (this unit Legion), may: the top three of your deck into the drop zone (action 27, D-BT01/023#0), then BT07/013#0's call step on your drop zone (0x60001)",
+      "steps": {
+        "1": "BT07/013#0:0"
+      },
+      "_close": "APPROX: the three cards are an effect step, not a cost (no retail 'top of deck into drop' cost type was found)",
+      "text": "{AUTO}{{VC}}:[Put three cards from the top of your deck into your drop zone] When this unit Legion, you may pay the cost. If you do, choose a card from your drop zone, and call it to {RC}.",
+      "text_jp": "{AUTO}【{VC}】：[あなたの山札の上から３枚をドロップゾーンに置く]このユニットが双闘した時、コストを払ってよい。払ったら、あなたのドロップゾーンから１枚選び、{RC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "EB02/008#0",
+      "entries": {
+        "steps[0].costs[0]": "BT04/001#1:steps[0].costs[1]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "circle_count": 1,
+        "circle": 1,
+        "triggers[0].event": 12,
+        "steps[0].costs[0].cost": "0x10007",
+        "steps[0].costs[0].filters": 0,
+        "steps[0].costs[0].filter": 0,
+        "steps[0].costs[0].filter_value": 0,
+        "steps[0].effects[0].amount": 5000
+      },
+      "_note": "EB02/008#0 on VC, event 12, [retire one of your rear-guards] (may pay): +5000 EOB",
+      "text": "{AUTO}{{VC}}:[Choose one of your rear-guards, and retire it] When this unit attacks a vanguard, you may pay the cost. If you do, this unit gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：[あなたのリアガードを１枚選び、退却させる]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "BT17/023"
+}

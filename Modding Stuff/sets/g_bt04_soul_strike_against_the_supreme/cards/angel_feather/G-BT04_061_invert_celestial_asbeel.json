@@ -1,0 +1,64 @@
+{
+  "code": "G-BT04/061",
+  "id": 31801,
+  "base": "BT06/058",
+  "ability_table": "BT09",
+  "name": "Invert Celestial, Asbeel",
+  "name_jp": "天変の守護天使 アスベエル",
+  "reading_jp": "天変の守護天使 アスベエル",
+  "flavor": "",
+  "illustrator": "なかざき冬",
+  "art": "../../art/printed/G-BT04_061_en.png",
+  "art_jp": "../../art/printed/G-BT04_061_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 4,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 9,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 1
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:6041#0",
+      "_note": "Super mod row G-BT04/061#0 (their card 6041), imported as is; remapped steps[0].conditions[0].filter_value = 214",
+      "set": {
+        "steps[0].conditions[0].filter_value": 214
+      },
+      "text": "{CONT}[Damage Zone]:If you have a vanguard with \"Celestial\" in its card name, this card gets \"{ACT}[Damage Zone]:[Put this face up card on the top of your deck] Shuffle your deck, reveal three cards from the top of your deck, choose a card not named \"Invert Celestial, Asbeel\" from among them, put it into your damage zone face up, and put the rest into your drop zone.\".",
+      "text_jp": "{CONT}【ダメージゾーン】：あなたのカード名に「守護天使」を含むヴァンガードがいるなら、このカードは『{ACT}【ダメージゾーン】：[表のこのカードを山札の上に置く]あなたの山札をシャッフルし、あなたの山札の上から３枚公開する。その中から「天変の守護天使 アスベエル」以外のカードを１枚選び、ダメージゾーンに表で置き、残りのカードをドロップゾーンに置く。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:6041#1",
+      "_note": "Super mod hidden row G-BT04/061#1 (granted)",
+      "set": {
+        "steps[1].selects[0].filter_value": 31801
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Critical",
+    "rar": "C",
+    "img": "GBT04_061EN",
+    "base_score": 243
+  }
+}

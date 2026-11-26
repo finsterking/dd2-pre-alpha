@@ -1,0 +1,56 @@
+{
+  "code": "EB07/027",
+  "id": 14677,
+  "base": "BT02/033",
+  "ability_table": "BT09",
+  "name": "Battle Sister, Lemonade",
+  "name_jp": "バトルシスター れもねーど",
+  "reading_jp": "バトルシスター れもねーど",
+  "flavor": "",
+  "illustrator": "パトリシア",
+  "art": "../../art/printed/EB07_027_en.png",
+  "art_jp": "../../art/printed/EB07_027_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 1,
+    "power": 5000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "AerialMagicCircle"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0100#0",
+      "set": {
+        "triggers[0].event": 2,
+        "steps[0].conditions[0].filter_value": 3,
+        "steps[0].costs[0].cost": "0x20002"
+      },
+      "_note": "PR/0100#0 placed on RC, SB2, clan 3, up to two damage face up",
+      "text": "{AUTO}:[{SB:2}] When this unit is placed on {RC}, if you have an <<Oracle Think Tank>> vanguard, you may pay the cost. If you do, choose up to two cards from your damage zone, and turn them face up.",
+      "text_jp": "{AUTO}：[{SB:2}]このユニットが{RC}に登場した時、あなたの《オラクルシンクタンク》のヴァンガードがいるなら、コストを払ってよい。払ったら、あなたのダメージゾーンから２枚まで選び、表にする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "EB07_027EN",
+    "base_score": 203
+  }
+}

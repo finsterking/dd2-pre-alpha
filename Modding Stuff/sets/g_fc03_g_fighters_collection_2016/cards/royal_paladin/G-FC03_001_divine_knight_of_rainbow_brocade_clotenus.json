@@ -1,0 +1,77 @@
+{
+  "code": "G-FC03/001",
+  "id": 22542,
+  "base": "BT03/018",
+  "ability_table": "BT09",
+  "name": "Divine Knight of Rainbow Brocade, Clotenus",
+  "name_jp": "錦虹の聖騎士 クロテニウス",
+  "reading_jp": "錦虹の聖騎士 クロテニウス",
+  "flavor": "",
+  "illustrator": "伊藤未生",
+  "art": "../../art/printed/G-FC03_001_en.png",
+  "art_jp": "../../art/printed/G-FC03_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:31099#1",
+      "set": {
+        "steps[0].effects[0].target_filter_value": 22542,
+        "steps[0].effects_count": 0,
+        "steps[1].selects[0].number": 62324738
+      },
+      "_note": "Super row 31099#1 (Brave, 1/turn, CB1 + SB1 + a G zone card face up: deck grade 2 cards (filter 22) up to number 951, call to separate RCs, shuffle, row 2 EOT); their 905 dropped",
+      "_close": "exact (number 951, G test engine)",
+      "text": "{ACT}{{VC}}{1/TURN}Brave (This ability is active when you have three or less cards in your hand):[{CB:1} & {SB:1} & Choose a face down card from your G zone, and turn it face up] Search your deck for up to the same number of grade 2 cards as the number of face up cards named \"Divine Knight of Rainbow Brocade, Clotenus\" in your G zone, call them to separate {RC}, shuffle your deck, and until end of turn, this unit gets \"{CONT}{{VC}}{GB:3}:If you have five rear-guards, this unit gets {POWER}10000/{CRIT}1.\".",
+      "text_jp": "{ACT}【{VC}】【ターン１回】勇敢（手札が３枚以下で有効）：[{CB:1}，{SB:1}，Ｇゾーンから裏のカードを１枚選び、表にする]山札からグレード２のカードをＧゾーンの表の「錦虹の聖騎士 クロテニウス」と同じ枚数まで探し、別々の{RC}にコールし、山札をシャッフルし、そのターン中、このユニットは『{CONT}【{VC}】{GB:3}：あなたのリアガードが５枚なら、このユニットの{POWER}10000/{CRIT}１。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:31099#2",
+      "_note": "Super mod hidden row G-FC03/001#2 (granted)",
+      "set": {
+        "keyword": 31,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "gfc03_001",
+    "base_score": 203
+  }
+}

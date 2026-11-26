@@ -1,0 +1,61 @@
+{
+  "code": "BT15/063",
+  "id": 17663,
+  "base": "PR/0052",
+  "ability_table": "BT09",
+  "name": "Lizard Soldier, Grom",
+  "name_jp": "リザードソルジャー グローム",
+  "reading_jp": "リザードソルジャー グローム",
+  "flavor": "Aw, too bad! The real test is coming right up!",
+  "illustrator": "ひがし",
+  "art": "../../art/printed/BT15_063_en.png",
+  "art_jp": "../../art/printed/BT15_063_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 1,
+    "power": 5000,
+    "shield": 5000,
+    "race": 50,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "entries": {
+        "steps[0].costs[0]": "PR/0005#0:steps[0].costs[0]",
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+        "steps[0].selects[0]": "BT09/011#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT02/048#0:steps[1].effects[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x20002",
+        "steps[0].conditions[0].filter_value": 8
+      },
+      "_note": "BT04/013#0 (placed on RC, [cost], may pay) with [SB2], a <<clan>> vanguard, BT09/011#0's 'up to two face down damage cards' and action 128 (turn face up)",
+      "text": "{AUTO}:[{SB:2}] When this unit is placed on {RC}, if you have a <<Kagero>> vanguard, you may pay the cost. If you do, choose up to two cards from your damage zone, and turn them face up.",
+      "text_jp": "{AUTO}：[{SB:2}]このユニットが{RC}に登場した時、あなたの《かげろう》のヴァンガードがいるなら、コストを払ってよい。払ったら、あなたのダメージゾーンから２枚まで選び、表にする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dragonman"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT15_063EN",
+    "base_score": 200
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "code": "G-TCB01/025",
+  "id": 22235,
+  "base": "BT01/068",
+  "ability_table": "BT09",
+  "name": "Shura Stealth Dragon, Murasamecongo",
+  "name_jp": "修羅忍竜 ムラサメコンゴウ",
+  "reading_jp": "修羅忍竜 ムラサメコンゴウ",
+  "flavor": "",
+  "illustrator": "TODEE",
+  "art": "../../art/printed/G-TCB01_025_en.png",
+  "art_jp": "../../art/printed/G-TCB01_025_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 2,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26091#0",
+      "set": {
+        "steps[0].conditions[0].filter": 2,
+        "steps[0].conditions[0].filter_value": 429,
+        "steps[0].selects[0].filter_value": 429,
+        "steps[0].conditions[0].kind": 7,
+        "steps[2].conditions[0].kind": 1080,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].filters": 0,
+        "steps[2].conditions[0].filter": 0,
+        "steps[2].conditions[0].filter_value": 0,
+        "steps[2].conditions[0].count": 1,
+        "steps[2].conditions[0].count_compare": 1
+      },
+      "_note": "Super row 26091#0; 'if a card was put' = condition 1080 (this ability put a card into the drop)",
+      "_close": "exact (condition 1080, G test engine)",
+      "text": "{AUTO}:[{SB:1} & Choose a card from your hand, and discard it] When this unit is placed on {RC}, if you have two or more cards with \"Shura Stealth Dragon\" in its original card name on your {VC}, you may pay the cost. If you do, search your deck for up to one grade 3 card with \"Shura Stealth Dragon\" in its card name, reveal it to your opponent, put it into your hand, shuffle your deck, your opponent chooses a card from his or her bind zone, and puts it into his or her drop zone. If a card was put, this unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{AUTO}：[{SB:1}，手札から１枚選び、捨てる]このユニットが{RC}に登場した時、{VC}の「修羅忍竜」を元々含むカードが２枚以上なら、コストを払ってよい。払ったら、山札から「修羅忍竜」を含むグレード３のカードを１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルし、相手は自分のバインドゾーンから１枚選び、自分のドロップゾーンに置く。置いたら、そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "gtcb01_025",
+    "base_score": 183
+  }
+}

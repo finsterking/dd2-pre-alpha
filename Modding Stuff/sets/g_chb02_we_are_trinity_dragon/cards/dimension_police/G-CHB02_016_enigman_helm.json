@@ -1,0 +1,82 @@
+{
+  "code": "G-CHB02/016",
+  "id": 24266,
+  "base": "BT08/009",
+  "ability_table": "BT09",
+  "name": "Enigman Helm",
+  "name_jp": "イニグマン・ヘルム",
+  "reading_jp": "イニグマン・ヘルム",
+  "flavor": "",
+  "illustrator": "丸山浩",
+  "art": "../../art/printed/G-CHB02_016_en.png",
+  "art_jp": "../../art/printed/G-CHB02_016_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 6,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15387#0",
+      "_note": "Super mod row G-CHB02/016#0 (their card 15387), imported as is; remapped keyword = 16, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[1].conditions[0].kind = 7, steps[1].conditions[0].zone = 0x470002",
+      "set": {
+        "keyword": 16,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[1].conditions[0].kind": 7,
+        "steps[1].conditions[0].zone": "0x470002"
+      },
+      "text": "Burst-{AUTO}{GB:2}:When this unit is placed on {RC}, if your vanguard's {i:11} is 15000 or greater, this unit gets {POWER}4000 until end of turn. If your vanguard's {i:11} is 30000 or greater, choose one of your vanguards, and until end of turn, it gets \"{AUTO}{{VC}}:[Choose one of your rear-guards with the burst ability, and put it into your soul] When your opponent's unit is put on {GC}, you may pay the cost. If you do, your opponent chooses one of his or her grade 3 or less guardians, and retires it.\".",
+      "text_jp": "超爆-{AUTO}{GB:2}：このユニットが{RC}に登場した時、あなたのヴァンガードのパワーが15000以上なら、そのターン中、このユニットの{POWER}4000。あなたのヴァンガードのパワーが30000以上なら、あなたのヴァンガードを１枚選び、そのターン中、『{AUTO}【{VC}】：[あなたの超爆能力を持つリアガードを１枚選び、ソウルに置く]相手のユニットが{GC}に置かれた時、コストを払ってよい。払ったら、相手は自分のグレード３以下のガーディアンを１枚選び、退却させる。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:15387#1",
+      "_note": "Super mod hidden row G-CHB02/016#1 (granted)",
+      "set": {
+        "steps[0].costs[0].filter": 8,
+        "steps[0].costs[0].filter_value": 58
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 58
+      },
+      "_close": "exact",
+      "_note": "Burst marker row: keyword 58 (filter 8 = 58 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Alien"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GCHB02_016EN",
+    "base_score": 208
+  }
+}

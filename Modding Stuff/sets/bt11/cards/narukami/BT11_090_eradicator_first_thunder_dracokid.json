@@ -1,0 +1,78 @@
+{
+  "code": "BT11/090",
+  "id": 13290,
+  "base": "BT06/041",
+  "ability_table": "BT09",
+  "name": "Eradicator, First Thunder Dracokid",
+  "name_jp": "抹消者 ファーストサンダー・ドラコキッド",
+  "reading_jp": "抹消者 ファーストサンダー・ドラコキッド",
+  "flavor": "",
+  "illustrator": "ショースケ",
+  "art": "../../art/printed/BT11_090_en.png",
+  "art_jp": "../../art/printed/BT11_090_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 31,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "ThunderBreath"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "EB03/015#0",
+      "entries": {
+        "steps[0].conditions[0]": "D-BT06/031#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "BT02/048#0:steps[0].costs[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "circle_count": 1,
+        "circle": 2,
+        "triggers[0].event": 328,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].conditions[0].filter_value": 194,
+        "steps[0].effects[0].target_number": 10,
+        "steps[1].selects[0].filters": 1,
+        "steps[1].selects[0].filter": 1,
+        "steps[1].selects[0].filter_value": 13206,
+        "steps[1].selects[0].filter2": 0,
+        "steps[1].selects[0].filter2_value": 0,
+        "steps[1].effects[0].action": 132
+      },
+      "text": "{AUTO}{{RC}}:[Put this unit into your soul] When your opponent's rear-guard is put into the drop zone due to an effect from one of your cards, if you have a grade 3 or greater vanguard with \"Eradicator\" in its card name, you may pay the cost. If you do, look at up to ten cards from the top of your deck, search for up to one card named \"Eradicator, Sweep Command Dragon\" from among them, ride it, and shuffle your deck.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]あなたのカードの効果で、相手のリアガードがドロップゾーンに置かれた時、あなたのグレード３以上のカード名に「抹消者」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、あなたの山札の上から10枚まで見て、「抹消者 スイープコマンド・ドラゴン」を１枚まで探し、ライドし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Thunder Dragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT11_090EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "code": "G-BT07/081",
+  "id": 23081,
+  "base": "BT08/026",
+  "ability_table": "BT09",
+  "name": "Cosmic Hero, Grandhop",
+  "name_jp": "宇宙勇機 グランホープ",
+  "reading_jp": "宇宙勇機 グランホープ",
+  "flavor": "",
+  "illustrator": "谷裕司",
+  "art": "../../art/printed/G-BT07_081_en.png",
+  "art_jp": "../../art/printed/G-BT07_081_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "_note": "Forerunner (BT09/028#0, event 330)",
+      "_close": "exact",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:31224#1",
+      "_note": "Super mod row G-BT07/081#1 (their card 31224), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0; CC1 moved to its own step 4 (retail DZ-BT04/041 #1 step 1)",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps": 5,
+        "steps[3].effects_count": 1,
+        "steps[4].conditions_count": 1,
+        "steps[4].conditions[0].kind": 80
+      },
+      "steps": {
+        "4": "DZ-BT04/041#1:1"
+      },
+      "text": "Burst-{ACT}{{RC}}{GB:1}:[{REST} this unit] If your vanguard's {i:11} is 25000 or greater, choose one of your units, and it gets {POWER}4000 until end of turn. If your vanguard's {i:11} is 35000 or greater, you may put this unit into your soul. If you do, draw a card, and {CC:1}.",
+      "text_jp": "超爆-{ACT}【{RC}】{GB:1}：[このユニットを{REST}する]あなたのヴァンガードのパワーが25000以上なら、あなたのユニットを１枚選び、そのターン中、{POWER}4000。あなたのヴァンガードのパワーが35000以上なら、このユニットをソウルに置いてよい。置いたら、１枚引き、{CC:1}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT07_081EN",
+    "base_score": 208
+  }
+}

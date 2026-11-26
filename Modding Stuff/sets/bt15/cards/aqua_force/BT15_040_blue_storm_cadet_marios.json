@@ -1,0 +1,79 @@
+{
+  "code": "BT15/040",
+  "id": 17640,
+  "base": "BT09/028",
+  "ability_table": "BT09",
+  "name": "Blue Storm Cadet, Marios",
+  "name_jp": "蒼嵐候補生 マリオス",
+  "reading_jp": "蒼嵐候補生 マリオス",
+  "flavor": "The small oath of the boy, shall become the whirlpool of fate.",
+  "illustrator": "竜徹",
+  "art": "../../art/printed/BT15_040_en.png",
+  "art_jp": "../../art/printed/BT15_040_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 1,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "EB02/015#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "TD07/002#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 2,
+        "triggers[0].event": 30,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].conditions[0].filter_value": 22,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].count": 3,
+        "steps[0].conditions[1].count_compare": 1,
+        "steps[0].effects[0].target_number": 5,
+        "steps[1].selects[0].filters": 1,
+        "steps[1].selects[0].filter": 2,
+        "steps[1].selects[0].filter_value": 60,
+        "steps[1].selects[0].filter2": 0,
+        "steps[1].selects[0].filter2_value": 0
+      },
+      "_note": "EB02/015#0 (look at seven, a named card to the hand, shuffle) on RC, event 30, Aqua Force vanguard and third battle or more: look at five, up to one card with Maelstrom (retail part 60) revealed to the hand",
+      "text": "{AUTO}{{RC}}:When an attack hits a vanguard during the battle this unit boosted ({i:38}), if you have an <<Aqua Force>> vanguard, and if it is the third battle of that turn or more, look at five cards from the top of your deck, search for up to one card with \"Maelstrom\" in its card name from among them, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}【{RC}】：このユニットが{i:38}（ブースト）したバトル中、アタックがヴァンガードにヒットした時、あなたの《アクアフォース》のヴァンガードがいて、そのターンで３回目以降のバトル中なら、あなたの山札の上から５枚見て、カード名に「メイルストローム」を含むカードを１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Aquaroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT15_040EN",
+    "base_score": 209
+  }
+}

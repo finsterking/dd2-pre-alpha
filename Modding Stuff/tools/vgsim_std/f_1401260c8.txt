@@ -1,0 +1,87 @@
+; sub_140126060  0x140126060-0x14012615c  (252 bytes)
+  140126060  mov qword ptr [rsp + 8], rbx
+  140126065  mov qword ptr [rsp + 0x10], rsi
+  14012606a  push rdi
+  14012606b  sub rsp, 0x20
+  14012606f  movdqa xmm0, xmmword ptr [rip + 0x628379]            ; 0x14074e3f0
+  140126077  movzx edi, r9w
+  14012607b  mov r9d, 0xffffffff
+  140126081  mov dword ptr [rsp + 0x10], 0x40006
+  140126089  movzx esi, r8w
+  14012608d  mov dword ptr [rsp + 0x14], 0x50003
+  140126095  movzx r10d, dx
+  140126099  mov r11d, r9d
+  14012609c  movzx ebx, cx
+  14012609f  lea rdx, [rsp]
+  1401260a3  movdqu xmmword ptr [rsp], xmm0
+  1401260a8  xor r8d, r8d
+  1401260ab  nop dword ptr [rax + rax]
+loc_1401260b0:
+  1401260b0  xor ecx, ecx
+  1401260b2  xor eax, eax
+loc_1401260b4:
+  1401260b4  cmp r10w, word ptr [rdx + rax*2]
+  1401260b9  je loc_1401260c8
+  1401260bb  inc ecx
+  1401260bd  inc rax
+  1401260c0  cmp rax, 2
+  1401260c4  jl loc_1401260b4
+  1401260c6  jmp loc_1401260ce
+loc_1401260c8:
+  1401260c8  mov r9d, r8d
+  1401260cb  mov r11d, ecx
+loc_1401260ce:
+  1401260ce  cmp r9d, -1
+  1401260d2  je loc_1401260da
+  1401260d4  cmp r11d, -1
+  1401260d8  jne loc_1401260f3
+loc_1401260da:
+  1401260da  inc r8d
+  1401260dd  add rdx, 8
+  1401260e1  cmp r8d, 3
+  1401260e5  jb loc_1401260b0
+  1401260e7  cmp r9d, -1
+  1401260eb  je loc_140126138
+  1401260ed  cmp r11d, -1
+  1401260f1  je loc_140126138
+loc_1401260f3:
+  1401260f3  movsxd rax, r9d
+  1401260f6  lea rdx, [rsp]
+  1401260fa  inc r11d
+  1401260fd  lea rdx, [rdx + rax*8]
+  140126101  cmp r11d, 4
+  140126105  jge loc_140126138
+  140126107  movsxd rax, r11d
+  14012610a  nop word ptr [rax + rax]
+loc_140126110:
+  140126110  cmp rax, 2
+  140126114  jl loc_140126121
+  140126116  xor ecx, ecx
+  140126118  cmp bx, 1
+  14012611c  setne cl
+  14012611f  jmp loc_140126124
+loc_140126121:
+  140126121  movzx ecx, bx
+loc_140126124:
+  140126124  cmp si, cx
+  140126127  jne loc_14012612f
+  140126129  cmp di, word ptr [rdx + rax*2]
+  14012612d  je loc_14012614a
+loc_14012612f:
+  14012612f  inc rax
+  140126132  cmp rax, 4
+  140126136  jl loc_140126110
+loc_140126138:
+  140126138  xor al, al
+  14012613a  mov rbx, qword ptr [rsp + 0x30]
+  14012613f  mov rsi, qword ptr [rsp + 0x38]
+  140126144  add rsp, 0x20
+  140126148  pop rdi
+  140126149  ret
+loc_14012614a:
+  14012614a  mov rbx, qword ptr [rsp + 0x30]
+  14012614f  mov al, 1
+  140126151  mov rsi, qword ptr [rsp + 0x38]
+  140126156  add rsp, 0x20
+  14012615a  pop rdi
+  14012615b  ret

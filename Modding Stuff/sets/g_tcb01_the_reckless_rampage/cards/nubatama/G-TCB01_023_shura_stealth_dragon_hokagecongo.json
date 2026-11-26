@@ -1,0 +1,126 @@
+{
+  "code": "G-TCB01/023",
+  "id": 22233,
+  "base": "BT01/035",
+  "ability_table": "BT09",
+  "name": "Shura Stealth Dragon, Hokagecongo",
+  "name_jp": "修羅忍竜 ホカゲコンゴウ",
+  "reading_jp": "修羅忍竜 ホカゲコンゴウ",
+  "flavor": "",
+  "illustrator": "TODEE",
+  "art": "../../art/printed/G-TCB01_023_en.png",
+  "art_jp": "../../art/printed/G-TCB01_023_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/007#0",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT04/002#1:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].conditions[2]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "BT09/047#0:steps[0].costs[1]",
+        "steps[0].selects[0]": "BT04/075#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT04/002#0:steps[0].effects[0]",
+        "steps[0].effects[2]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "keyword": 0,
+        "active_kind": 0,
+        "active_value": 0,
+        "flags": 0,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].kind": 1007,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].conditions[2].zone": "0x60001",
+        "steps[0].conditions[2].filters": 0,
+        "steps[0].conditions[2].filter": 0,
+        "steps[0].conditions[2].filter_value": 0,
+        "steps[0].conditions[2].count": 4,
+        "steps[0].conditions[2].count_compare": 1,
+        "steps[0].costs[0].zone": "0x60001",
+        "steps[0].costs[0].cost": "0x4000b",
+        "steps[0].selects[0].filter_value": 32078,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].selects[0].filters": 2,
+        "steps[0].selects[0].filter": "0x20001",
+        "steps[0].selects[0].filter2": 1,
+        "steps[0].selects[0].filter2_value": 22235,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 442,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].action": 441
+      },
+      "_note": "Legion (TD14's legion_act: DZ-BT09/008#0's shape on BT09/007#0's ACT VC frame, no LB): opponent's vanguard grade 3+, 1007, four or more drop cards; four drop cards to the deck bottom; up to one Shura Stealth Dragon, Daranicongo or Shura Stealth Dragon, Murasamecongo (id 32078 / 22235) from the deck: 442, 441, shuffle",
+      "text": "{ACT}{{VC}}:{i:55} \"Shura Stealth Dragon, Daranicongo\" or \"Shura Stealth Dragon, Murasamecongo\"",
+      "text_jp": "{ACT}【{VC}】：{i:55} 「修羅忍竜 ダラニコンゴウ」か「修羅忍竜 ムラサメコンゴウ」",
+      "_hand": true
+    },
+    {
+      "from": "super:26089#1",
+      "_note": "Super mod row G-TCB01/023#1 (their card 26089), imported as is; remapped triggers[0].event = 483, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0",
+      "set": {
+        "triggers[0].event": 483,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "text": "{AUTO}{{VC}}:[{CB:1}] When this unit Legion, you may pay the cost. If you do, bind all of your opponent's rear-guards face up, your opponent chooses a card from his or her hand at random, binds it face down, and at the end of that turn, your opponent puts the cards bound with this effect into his or her hand.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]このユニットが双闘した時、コストを払ってよい。払ったら、相手のリアガードを表ですべてバインドし、相手は自分の手札からランダムに１枚選び、裏でバインドし、そのターンの終了時、相手はこの効果でバインドされたカードを自分の手札に加える。",
+      "_hand": true
+    },
+    {
+      "from": "super:26089#2",
+      "_note": "Super mod row G-TCB01/023#2 (their card 26089), imported as is",
+      "text": "{ACT}{{VC}}:[{SB:1}] If you have another unit in your middle column, this unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{ACT}【{VC}】：[{SB:1}]中央列に他のあなたのユニットがいるなら、そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:26089#3",
+      "_note": "Super mod hidden row G-TCB01/023#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "gtcb01_023",
+    "base_score": 183
+  }
+}

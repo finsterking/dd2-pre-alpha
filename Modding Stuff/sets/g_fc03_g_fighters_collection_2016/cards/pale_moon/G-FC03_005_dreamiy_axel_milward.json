@@ -1,0 +1,83 @@
+{
+  "code": "G-FC03/005",
+  "id": 22546,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Dreamiy Axel, Milward",
+  "name_jp": "夢踊る彩翼 ミルワード",
+  "reading_jp": "夢踊る彩翼 ミルワード",
+  "flavor": "",
+  "illustrator": "麻谷知世",
+  "art": "../../art/printed/G-FC03_005_en.png",
+  "art_jp": "../../art/printed/G-FC03_005_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 65,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:31103#1",
+      "steps": {
+        "1": "super:31103#1:2"
+      },
+      "set": {
+        "steps[1].effects[0].target_filter_value": 22546,
+        "steps": 2,
+        "steps[1].selects[0].number": 62324737,
+        "steps[0].effects[2].target": "0x210000"
+      },
+      "_note": "Super row 31103#1 (Magia, GB2, SB1 + G card face up: up to two soul cards called +4000, to soul at end of turn; then 951 of your units get row 3 EOT); their 905 step dropped",
+      "_close": "exact (number 951, G test engine); end-of-turn row held on 'this unit' (0x21), inferred from retail G units",
+      "text": "Magia-{ACT}{{VC}}{1/TURN}{GB:2}:[{SB:1} & Choose a face down card from your G zone, and turn it face up] Choose up to two cards from your soul, call them to separate {RC}, they get {POWER}4000 until end of turn, and at the end of that turn, put the units called with this effect into your soul. Choose the same number of your units as the number of face up cards named \"Dreamiy Axel, Milward\" in your G zone, and until end of turn, they get \"{AUTO}{{VC}/{RC}}:When this unit's attack hits a vanguard, choose up to one card from your soul, and call it to a {RC} with a unit.\".",
+      "text_jp": "奇術-{ACT}【{VC}】【ターン１回】{GB:2}：[{SB:1}，Ｇゾーンから裏のカードを１枚選び、表にする]ソウルから２枚まで選び、別々の{RC}にコールし、そのターン中、{POWER}4000し、そのターンの終了時、この効果でコールされたユニットをソウルに置く。あなたのユニットをＧゾーンの表の「夢踊る彩翼 ミルワード」と同じ枚数選び、そのターン中、『{AUTO}【{VC}/{RC}】：このユニットのアタックがヴァンガードにヒットした時、ソウルから１枚まで選び、ユニットのいる{RC}にコールする。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:31103#2",
+      "_note": "Super mod hidden row G-FC03/005#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:31103#3",
+      "_note": "Super mod hidden row G-FC03/005#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "gfc03_005",
+    "base_score": 209
+  }
+}

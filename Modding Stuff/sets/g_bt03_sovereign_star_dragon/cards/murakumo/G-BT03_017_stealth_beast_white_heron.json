@@ -1,0 +1,60 @@
+{
+  "code": "G-BT03/017",
+  "id": 31547,
+  "base": "BT05/013",
+  "ability_table": "BT09",
+  "name": "Stealth Beast, White Heron",
+  "name_jp": "忍獣 ホワイトヘロン",
+  "reading_jp": "忍獣 ホワイトヘロン",
+  "flavor": "",
+  "illustrator": "碧風羽",
+  "art": "../../art/printed/G-BT03_017_en.png",
+  "art_jp": "../../art/printed/G-BT03_017_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 65,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:5454#0",
+      "_note": "Super mod row G-BT03/017#0 (their card 5454), imported as is",
+      "text": "{CONT}:Sentinel(You may only have up to four cards with \"{CONT}:Sentinel\" in a deck.)",
+      "text_jp": "{CONT}：守護者（守護者はデッキに４枚までしか入れることができない）",
+      "_hand": true
+    },
+    {
+      "from": "super:5454#1",
+      "_note": "Super mod row G-BT03/017#1 (their card 5454), imported as is; remapped steps[1].conditions[0].filter_value = 31547",
+      "set": {
+        "steps[1].conditions[0].filter_value": 31547
+      },
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose one of your vanguards that is being attacked, and that unit cannot be hit until end of that battle. Then, if there is a card named \"Stealth Beast, White Heron\" in your drop zone, choose a card from your damage zone, and turn it face up.",
+      "text_jp": "{AUTO}：[あなたの手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされているヴァンガードを１枚選び、そのバトル中、そのユニットは、ヒットされない。さらに、あなたのドロップゾーンに「忍獣 ホワイトへロン」があるなら、あなたのダメージゾーンから１枚選び、表にする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT03_017EN",
+    "base_score": 203
+  }
+}

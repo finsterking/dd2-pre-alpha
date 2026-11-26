@@ -1,0 +1,123 @@
+{
+  "code": "G-BT06/029",
+  "id": 22349,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Ultimate Raizer Glory-hand",
+  "name_jp": "アルティメットライザー・GH",
+  "reading_jp": "アルティメットライザー・GH",
+  "flavor": "",
+  "illustrator": "汐山このむ",
+  "art": "../../art/printed/G-BT06_029_en.png",
+  "art_jp": "../../art/printed/G-BT06_029_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/007#0",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT04/002#1:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].conditions[2]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "BT09/047#0:steps[0].costs[1]",
+        "steps[0].selects[0]": "BT04/075#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT04/002#0:steps[0].effects[0]",
+        "steps[0].effects[2]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "keyword": 0,
+        "active_kind": 0,
+        "active_value": 0,
+        "flags": 0,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].kind": 1007,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].conditions[2].zone": "0x60001",
+        "steps[0].conditions[2].filters": 0,
+        "steps[0].conditions[2].filter": 0,
+        "steps[0].conditions[2].filter_value": 0,
+        "steps[0].conditions[2].count": 4,
+        "steps[0].conditions[2].count_compare": 1,
+        "steps[0].costs[0].zone": "0x60001",
+        "steps[0].costs[0].cost": "0x4000b",
+        "steps[0].selects[0].filter_value": 12736,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].selects[0].filters": 2,
+        "steps[0].selects[0].filter": "0x20001",
+        "steps[0].selects[0].filter2": 1,
+        "steps[0].selects[0].filter2_value": 22350,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 442,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].action": 441
+      },
+      "_note": "Legion (TD14's legion_act: DZ-BT09/008#0's shape on BT09/007#0's ACT VC frame, no LB): opponent's vanguard grade 3+, 1007, four or more drop cards; four drop cards to the deck bottom; up to one Ultimate Raizer Dual-flare or Ultimate Raizer Speed-star (id 12736 / 22350) from the deck: 442, 441, shuffle",
+      "text": "{ACT}{{VC}}:{i:55} \"Ultimate Raizer Dual-flare\" or \"Ultimate Raizer Speed-star\"",
+      "text_jp": "{ACT}【{VC}】：{i:55} 「アルティメットライザー・DF」か「アルティメットライザー・SS」",
+      "_hand": true
+    },
+    {
+      "from": "super:26332#1",
+      "set": {
+        "triggers[0].filter_value": 415,
+        "steps[0].conditions[0].kind": 1006,
+        "steps[0].conditions[1].kind": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0
+      },
+      "_note": "Super row 26332#1 without cond 1074: event 33 (your other unit stood by an ability) + part Raizer, this unit in Legion (1006)",
+      "_close": "exact: event 33 = stood by an ability (only your own cards stand your units)",
+      "text": "{AUTO}{{VC}}:When your other unit with \"Raizer\" in its card name {STAND} due to an effect from one of your cards, if this unit is Legion, the unit that {STAND} gets {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】：あなたのカードの効果で、他のあなたの「ライザー」を含むユニットが{STAND}した時、このユニットが双闘しているなら、そのターン中、その{STAND}したユニットの{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "super:26332#2",
+      "_note": "Super mod row G-BT06/029#2 (their card 26332), imported as is; remapped steps[0].conditions[0].kind = 1006",
+      "set": {
+        "steps[0].conditions[0].kind": 1006
+      },
+      "text": "{ACT}{{VC}}:[{SB:1}] If you have another unit in your middle column, this unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{ACT}【{VC}】：[{SB:1}]中央列に他のあなたのユニットがいるなら、そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT06_029EN",
+    "base_score": 209
+  }
+}

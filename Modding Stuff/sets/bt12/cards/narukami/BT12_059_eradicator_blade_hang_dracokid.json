@@ -1,0 +1,77 @@
+{
+  "code": "BT12/059",
+  "id": 14259,
+  "base": "BT06/041",
+  "ability_table": "BT09",
+  "name": "Eradicator, Blade Hang Dracokid",
+  "name_jp": "抹消者 ブレイドハング・ドラコキッド",
+  "reading_jp": "抹消者 ブレイドハング・ドラコキッド",
+  "flavor": "",
+  "illustrator": "パトリシア",
+  "art": "../../art/printed/BT12_059_en.png",
+  "art_jp": "../../art/printed/BT12_059_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 31,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Slash_Thunder"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT02/005#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/048#0:steps[0].costs[0]",
+        "steps[0].selects[0]": "EB01/034#2:steps[0].selects[0]",
+        "steps[0].effects[0]": "EB01/034#2:steps[0].effects[0]",
+        "steps[0].effects[1]": "EB01/034#2:steps[0].effects[1]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "circle_count": 1,
+        "circle": 2,
+        "triggers[0].event": 328,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 194,
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 253,
+        "steps[0].effects[0].amount": 3000
+      },
+      "text": "{AUTO}{{RC}}:[Put this unit into your soul] When your opponent's rear-guard is put into the drop zone due to an effect from one of your cards with \"Eradicator\" in its card name, choose your vanguard with \"Vowing\" in its card name, and that unit gets {POWER}3000/{CRIT}1 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]あなたのカード名に「抹消者」を含むカードの効果で、相手のリアガードがドロップゾーンに置かれた時、コストを払ってよい。払ったら、あなたのカード名に「ボーイング」を含むヴァンガードを１枚選び、そのターン中、{POWER}3000/{CRIT}１。",
+      "_note": "BT02/005#0 on RC, you may pay [put this unit into your soul] (BT02/048#0); event 328 (opponent's rear-guard retired by your card's ability, any turn, as BT11/039) with trigger filter name part 194 \"Eradicator\": 328 is fired with fire_event_source(..., src = the card whose ability did it) at 0x140338dfa, the same src as events 435/437 beside it, and its handler 0x1402d7a30 runs trigger_filter_apply on that src list exactly like 435's 0x1402d79a0, whose real user DZ-BT07/030#1 filters the SOURCE ('by the ability of your vanguard with \"Triumph Dragon\"') the same way; then choose your vanguard with \"Vowing\" (name part 253) +3000/+1 crit until end of turn (EB01/034#2)",
+      "_close": "trigger filter on event 328's source card: code-verified 2026-11-03, untested in game"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Thunder Dragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT12_059EN",
+    "base_score": 203
+  }
+}

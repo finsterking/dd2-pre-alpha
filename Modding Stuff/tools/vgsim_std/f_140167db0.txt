@@ -1,0 +1,21 @@
+; sub_140167db0  0x140167db0-0x140167de9  (57 bytes, bounds guessed: no .pdata entry)
+  140167db0  cmp byte ptr [rcx + 0x2a0], 0
+  140167db7  jne loc_140167de3
+  140167db9  cmp byte ptr [rcx + 0x2a1], 0
+  140167dc0  jne loc_140167ddd
+  140167dc2  cmp byte ptr [rcx + 0x2a2], 0
+  140167dc9  je loc_140167dda
+  140167dcb  movzx eax, byte ptr [rcx + 0x2a2]
+  140167dd2  neg al
+  140167dd4  sbb eax, eax
+  140167dd6  and eax, 3
+  140167dd9  ret
+loc_140167dda:
+  140167dda  xor eax, eax
+  140167ddc  ret
+loc_140167ddd:
+  140167ddd  mov eax, 2
+  140167de2  ret
+loc_140167de3:
+  140167de3  mov eax, 1
+  140167de8  ret

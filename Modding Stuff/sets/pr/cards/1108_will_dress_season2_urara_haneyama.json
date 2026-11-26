@@ -1,0 +1,55 @@
+{
+  "code": "D-PR/1108",
+  "id": 13628,
+  "base": "D-BT03/054",
+  "texture_base": "DZ-SD05/014",
+  "_base": "base = the card it is also regarded as (D-BT03/054 Aspiring Maiden, Alana: Stoicheia critical trigger, power 4000, shield 15000, the same printed ability, its attack animation); stats as printed (no race); texture_base = DZ-SD05/014 (a trigger of the same nation and type with 2NBF faces) because the base has DD1 LTXF faces",
+  "name": "will+Dress Season2, Urara Haneyama",
+  "name_jp": "will+Dress Season2 羽根山ウララ",
+  "reading_jp": "ウィルドレス シーズン2 ハネヤマウララ",
+  "flavor": "",
+  "flavor_jp": "",
+  "illustrator": "©VANGUARD will+Dress　Character Design ©2021-2023　CLAMP・ST illust:Kinema citrus",
+  "art": "art/D-PR_796EN.png",
+  "art_jp": "art/D-PR_1108_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Stoicheia",
+    "grade": 0,
+    "power": 4000,
+    "shield": 15000,
+    "rarity": 17,
+    "race": 0,
+    "race2": 0,
+    "skill": 1,
+    "persona": 0,
+    "trigger": 1,
+    "attack": "FlowerGarden"
+  },
+  "copies": 4,
+  "_worker": "B_triggers",
+  "_printings": [
+    "D-PR/1109"
+  ],
+  "abilities": [
+    {
+      "from": "D-SS05/032#0",
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "steps[0].effects[0].amount": 1953
+      },
+      "text": "{CONT}:This card is also regarded as \"Aspiring Maiden, Alana\".",
+      "text_jp": "{CONT}：このカードは「憧憬の乙女 アラナ」としても扱う。",
+      "_note": "Crossing Illumirays D-SS05/032#0 (\"{CONT}: During this fight, this card is also regarded as \"Truehearted Ruby\" and \"Everlasting Sapphire\"\": the only real circle-less \"also regarded as\", this card 0x230000, action 236, amount = card id) with its second name cleared and amount = 1953 = Aspiring Maiden, Alana (D-BT03/054). Circle-less = everywhere, as printed (the unit versions D-BT10/011#0, DZ-BT03/001#0 are {VC} only). EN: the converter dropped everything but the quoted name (\"Aspiring Maiden, Alana\"); written like the official D-PR/1114 text."
+    },
+    {
+      "from": "D-BT03/054#0",
+      "text": "{AUTO}{{RC}}:At the end of the battle this unit boosted, {COST}[put this unit into your soul], choose one of your units, and it gets {POWER}2000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがブーストしたバトル終了時、{COST}[このユニットをソウルに置く]ことで、あなたのユニットを１枚選び、そのターン中、{POWER}2000。",
+      "_note": "Aspiring Maiden, Alana's own row D-BT03/054#0 unchanged (the same printed ability): AUTO {RC}, event 21 end of the battle this unit boosted, cost put this unit into soul (0x10004 on 0x210000), select one of your units, +2000 until end of turn."
+    }
+  ],
+  "_status": "exact"
+}

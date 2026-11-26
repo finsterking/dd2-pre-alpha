@@ -1,0 +1,95 @@
+{
+  "code": "G-BT08/024",
+  "id": 22694,
+  "base": "BT01/002",
+  "ability_table": "BT09",
+  "name": "Knight of Flight, Danius",
+  "name_jp": "飛揚の騎士 ダニウス",
+  "reading_jp": "飛揚の騎士 ダニウス",
+  "flavor": "",
+  "illustrator": "桂福蔵",
+  "art": "../../art/printed/G-BT08_024_en.png",
+  "art_jp": "../../art/printed/G-BT08_024_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14477#0",
+      "set": {
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].cond_kind": 0,
+        "steps[0].effects[0].cond_filters": 1,
+        "steps[0].effects[0].cond_filter": 8,
+        "steps[0].effects[0].cond_filter_value": 57
+      },
+      "_note": "Super row 14477#0: CONT RC during your turn, +1000 per other unit (0x10006) with brave (filter 8 = 57, marker rows) via action 918 (G test engine)",
+      "_close": "exact (918 CONT, G test engine)",
+      "text": "{CONT}{{RC}}:During your turn, this unit gets {POWER}1000 for each of your other units with the brave ability.",
+      "text_jp": "{CONT}【{RC}】：あなたのターン中、他のあなたの勇敢能力を持つユニット１枚につき、このユニットの{POWER}1000。",
+      "_hand": true
+    },
+    {
+      "from": "super:14477#1",
+      "_note": "Super mod row G-BT08/024#1 (their card 14477), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{ACT}{{RC}}{1/TURN}{GB:1} Brave (This ability is active when you have three or less cards in your hand):[{CB:1}] Until end of turn, this unit gets {POWER}2000, and \"{AUTO}{{RC}}:At the end of your turn, choose one of your other rear-guards with the brave ability, and you may return it to your hand.\".",
+      "text_jp": "{ACT}【{RC}】{1/TURN}{GB:1}勇敢（手札が３枚以下で有効）：[{CB:1}]そのターン中、このユニットの{POWER}2000し、『{AUTO}【{RC}】：あなたのターンの終了時、勇敢能力を持つ他のあなたのリアガードを１枚選び、手札に戻してよい。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:14477#2",
+      "_note": "Super mod hidden row G-BT08/024#2 (granted)",
+      "set": {
+        "steps[0].selects[0].filter": 8,
+        "steps[0].selects[0].filter_value": 57
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 57
+      },
+      "_close": "exact",
+      "_note": "Brave marker row: keyword 57 (filter 8 = 57 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT08_024EN",
+    "base_score": 203
+  }
+}

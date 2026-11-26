@@ -1,0 +1,48 @@
+{
+  "code": "D-PR/1418",
+  "id": 13691,
+  "base": "DZ-BT08/003",
+  "name": "Aumont Daiginjo Extra Dry 19",
+  "name_jp": "王紋 大吟醸 極辛19",
+  "reading_jp": "オウモン ダイギンジョウ ゴクカラ19",
+  "flavor": "",
+  "flavor_jp": "アルコール分19度の大辛口大吟醸。辛口派の方はそのままで。<br/>他にもロック、ハイボールと、自由な飲み方で楽しめます。",
+  "illustrator": "©Aumont Sake Brewery Inc. All Right Reserved.",
+  "art": "art/D-PR_1418_jp.png",
+  "art_jp": "art/D-PR_1418_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": 0,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "rarity": 17,
+    "race": 0,
+    "race2": 0,
+    "skill": 1,
+    "persona": 0,
+    "sentinel": 1,
+    "attack": "ChemicalExplosion"
+  },
+  "copies": 4,
+  "_worker": "D_ks_st_lm",
+  "_printings": [
+    "D-PR/1419"
+  ],
+  "abilities": [
+    {
+      "from": "DZ-BT01/054#0",
+      "text": "{CONT}:Sentinel (You may only have up to four cards with \"{CONT}:Sentinel\" in a deck)",
+      "text_jp": "{CONT}：守護者（守護者を持つカードはデッキに合計４枚まで入れられる）",
+      "_note": "Monju DZ-BT01/054#0 unchanged: circle-less CONT with keyword 1 (Sentinel), no steps."
+    },
+    {
+      "from": "DZ-BT01/054#1",
+      "text": "{AUTO}:When this unit is put on {GC}, choose one of your units, and it cannot be hit until end of that battle. If your hand has two or more cards, choose a card from hand, and discard it.",
+      "text_jp": "{AUTO}：このユニットが{GC}に置かれた時、あなたのユニットを１枚選び、そのバトル中、ヒットされない。あなたの手札が２枚以上なら、手札から１枚選び、捨てる。",
+      "_note": "Monju DZ-BT01/054#1 unchanged: event 6 put on GC; step 0 select one of your units (zone 0x250000) -> action 13 cannot be hit until end of that battle; step 1 if hand >= 2 (kind 7 zone 0x40001) choose 1 from hand and discard (action 27)."
+    }
+  ],
+  "_status": "exact",
+  "_sentinel_fix": "2026-11-02 (user: 2025 PR sentinels not counted as Sentinels, more than 4 allowed): master +0x54 sentinel flag set (stats \"sentinel\": 1); the base DZ-BT08/056 etc. is not a sentinel"
+}

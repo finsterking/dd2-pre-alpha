@@ -1,0 +1,79 @@
+{
+  "code": "G-CHB02/066",
+  "id": 24316,
+  "base": "BT09/085",
+  "ability_table": "BT09",
+  "name": "Go Home Toad",
+  "name_jp": "ゴーホーム・トード",
+  "reading_jp": "ゴーホーム・トード",
+  "flavor": "",
+  "illustrator": "Hirokorin",
+  "art": "../../art/printed/G-CHB02_066_en.png",
+  "art_jp": "../../art/printed/G-CHB02_066_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15529#0",
+      "set": {
+        "steps[1].conditions[0].filter_value": 467,
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002",
+        "steps[1].effects[0].action": 21,
+        "steps[1].effects[0].amount": 0
+      },
+      "_note": "Super row 15529#0: GB1 [SB1], Honorary Professor VG: back-row attack until end of turn (retail 21), retire it at the end of the turn (row #2)",
+      "_close": "exact (as G-CB04/025)",
+      "text": "{ACT}{{RC}}{GB:1}:{SB:1} If you have a vanguard with \"Honorary Professor\" in its card name, until end of turn, this unit gets \"{CONT}{{RC}}:This unit can attack a vanguard from the back row.\". At the end of that turn, retire this unit.",
+      "text_jp": "{ACT}【{RC}】{GB:1}：[{SB:1}]あなたの「特別名誉博士」を含むヴァンガードがいるなら、そのターン中、このユニットは『{CONT}【{RC}】：このユニットは後列からヴァンガードにアタックできる。』を得る。そのターンの終了時、このユニットを退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_note": "row 1: their 924 CONT, replaced by action 21 on #0 (text row)",
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:15529#2",
+      "_note": "row 2: at the end of that turn, retire this unit",
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCHB02_066EN",
+    "base_score": 209
+  }
+}

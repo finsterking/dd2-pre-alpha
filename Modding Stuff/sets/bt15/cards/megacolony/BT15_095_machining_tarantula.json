@@ -1,0 +1,64 @@
+{
+  "code": "BT15/095",
+  "id": 17695,
+  "base": "BT02/076",
+  "ability_table": "BT09",
+  "name": "Machining Tarantula",
+  "name_jp": "マシニング・タランチュラ",
+  "reading_jp": "マシニング・タランチュラ",
+  "flavor": "Suffocation or intoxication, which way do you prefer?",
+  "illustrator": "石田バル",
+  "art": "../../art/printed/BT15_095_en.png",
+  "art_jp": "../../art/printed/BT15_095_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 23,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 3,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/016#1",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "circle_count": 2,
+        "circle": "0x20001",
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 116,
+        "steps[0].conditions[0].filter_value": 23
+      },
+      "_note": "BT04/016#1 (VC: attack hits a vanguard, an opponent's rear-guard cannot stand) on VC/RC with [CB1 of a Machining card] (may pay) and a Megacolony vanguard",
+      "text": "{AUTO}{{VC}/{RC}}:[{CB:1}-card with \"Machining\" in its card name] When this unit's attack hits a vanguard, if you have a <<Megacolony>> vanguard, you may pay the cost. If you do, choose one of your opponent's rear-guards, and that unit cannot {STAND} during your opponent's next stand phase.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[{CB:1}-カード名に「マシニング」を含むカード]このユニットのアタックがヴァンガードにヒットした時、あなたの《メガコロニー》のヴァンガードがいるなら、コストを払ってよい。払ったら、相手のリアガードを１枚選び、そのユニットは、次の相手のスタンドフェイズ中、{STAND}できない。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Insect"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT15_095EN",
+    "base_score": 203
+  }
+}

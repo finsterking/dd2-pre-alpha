@@ -1,0 +1,71 @@
+{
+  "code": "G-CB04/017",
+  "id": 23467,
+  "base": "BT07/014",
+  "ability_table": "BT09",
+  "name": "Extend Magne Dragon",
+  "name_jp": "エクステンドマグネ・ドラゴン",
+  "reading_jp": "エクステンドマグネ・ドラゴン",
+  "flavor": "",
+  "illustrator": "前河悠一",
+  "art": "../../art/printed/G-CB04_017_en.png",
+  "art_jp": "../../art/printed/G-CB04_017_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 12,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14627#0",
+      "_note": "Super mod row G-CB04/017#0 (their card 14627), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{CONT}{{RC}}{GB:1}:If the number of your opponent's rear-guards is one or less, this unit gets {POWER}2000.",
+      "text_jp": "{CONT}【{RC}】{GB:1}：相手のリアガードが１枚以下なら、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:14627#1",
+      "_note": "Super mod row G-CB04/017#1 (their card 14627), imported as is; remapped triggers[0].grade = 0, triggers[0].event = 911, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0, steps[0].conditions[0].filter_value = 469",
+      "set": {
+        "triggers[0].grade": 0,
+        "triggers[0].event": 911,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].conditions[0].filter_value": 469
+      },
+      "text": "{AUTO}{{RC}}:When your opponent's rear-guard is put into his or her deck, if you have a face up card with \"Chronoscommand\" in its card name in your G zone, this unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：相手のリアガードが山札に置かれた時、あなたのＧゾーンに表の「クロノスコマンド」を含むカードがあるなら、そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Dragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCB04_017EN",
+    "base_score": 137
+  }
+}

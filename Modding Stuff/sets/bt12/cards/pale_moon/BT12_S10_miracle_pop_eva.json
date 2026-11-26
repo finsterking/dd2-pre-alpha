@@ -1,0 +1,105 @@
+{
+  "code": "BT12/S10",
+  "id": 14410,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Miracle Pop, Eva",
+  "name_jp": "ミラクルポップ・エヴァ",
+  "reading_jp": "ミラクルポップ・エヴァ",
+  "flavor": "",
+  "illustrator": "ひと和",
+  "art": "../../art/printed/BT12_S10_en.png",
+  "art_jp": "../../art/printed/BT12_S10_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 7,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "MagicCircle"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB01/034#2",
+      "entries": {
+        "steps[0].effects[1]": "BT08/039#1:steps[0].effects[1]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "triggers[0].filter_value": 18,
+        "steps[0].effects[0].amount": 10000,
+        "steps[0].effects[1].amount": 3
+      },
+      "_note": "Break Ride template, crit entry replaced by the grant (action 88) of hidden row #3",
+      "text": "{AUTO}{LB:4}(This ability is active if you have four or more damage):When a <<Pale Moon>> rides this unit, choose your vanguard, and until end of turn, that unit gets {POWER}10000 and \"{AUTO}{{VC}}:[Choose two of your <<Pale Moon>> rear-guards, and put them into your soul] When this unit attacks, you may pay the cost. If you do, choose up to two <<Pale Moon>> from your soul, and call them to separate {RC}.\".",
+      "text_jp": "{AUTO}{LB:4}（あなたのダメージが４枚以上で有効）：《ペイルムーン》がこのユニットにライドした時、あなたのヴァンガードを１枚選び、そのターン中、{POWER}10000し、『{AUTO}【{VC}】：[あなたの《ペイルムーン》のリアガードを２枚選び、ソウルに置く]このユニットがアタックした時、コストを払ってよい。払ったら、あなたのソウルから《ペイルムーン》を２枚まで選び、別々の{RC}にコールする。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "BT04/010#0",
+      "entries": {
+        "steps[0].effects[0]": "BT05/076#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT04/010#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "circle": 1,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[1].amount": 1000
+      },
+      "_note": "BT04/010#0 (attacks a vanguard) on VC: Soul Charge 1, +1000 EOB",
+      "text": "{AUTO}{{VC}}:When this unit attacks a vanguard, {SC:1}, and this unit gets {POWER}1000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットがヴァンガードにアタックした時、{SC:1}し、そのバトル中、このユニットの{POWER}1000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    },
+    {
+      "from": "BT03/003#0",
+      "clear": [
+        "steps[0].conditions[0]",
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "kind": 0,
+        "circle": 1,
+        "triggers[0].event": 3,
+        "steps[0].costs[0].zone": "0x30001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 16,
+        "steps[0].costs[0].filter_value": 18,
+        "steps[0].costs[0].cost": "0x20004",
+        "steps[0].selects[0].zone": "0x80001",
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 16,
+        "steps[0].selects[0].filter_value": 18,
+        "steps[0].selects[0].number": "0x20002",
+        "flags": "0x10000",
+        "steps[0].selects[0].chooser": 256
+      },
+      "text": "",
+      "text_jp": "",
+      "_note": "hidden kind-0 row #3 granted by #0 (action 88 amount 3, until end of turn): BT03/003#0 on VC, event 3 (this unit attacks), cost 'put two of your <<Pale Moon>> rear-guards into your soul' (zone 0x30001, clan 18, cost 0x20004); choose up to two <<Pale Moon>> from your soul (0x80001, number 0x20002, chooser 256 = up to, as real BT07/066#1 / BT09/021#1) and call them; flags 0x10000 = 'you may pay the cost' (as BT08/005#2, a vintage granted row with a cost, and our BT11/005#3)",
+      "_hidden": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "BT12/018"
+}

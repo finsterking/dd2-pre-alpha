@@ -1,0 +1,130 @@
+{
+  "code": "G-CHB02/020",
+  "id": 24270,
+  "base": "BT09/085",
+  "ability_table": "BT09",
+  "name": "Lesser Writer",
+  "name_jp": "レッサー・ライター",
+  "reading_jp": "レッサー・ライター",
+  "flavor": "",
+  "illustrator": "叶之明",
+  "art": "../../art/printed/G-CHB02_020_en.png",
+  "art_jp": "../../art/printed/G-CHB02_020_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15391#0",
+      "_note": "Super mod row G-CHB02/020#0 (their card 15391), imported as is; remapped triggers[0].event = 946, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 26, triggers[0].filter_value = 20000, steps[0].effects[0].action = 88, steps[0].effects[0].amount = __STATE3__, steps[0].effects[0].duration = 1, steps[0].effects[0].target = 0x210000, steps[0].effects_count = 2, steps[0].effects[1].index = 1, steps[0].effects[1].action = 949, steps[0].effects[1].target = 0x210000, steps[0].effects[1].amount = 0",
+      "set": {
+        "triggers[0].event": 946,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 26,
+        "triggers[0].filter_value": 20000,
+        "steps[0].effects[0].action": 88,
+        "steps[0].effects[0].amount": 5,
+        "steps[0].effects[0].duration": 1,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].action": 949,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].amount": 0
+      },
+      "text": "{AUTO}{{RC}}:Success 20000(When your rear-guard's {i:11} becomes 20000 or greater during your turn, this unit becomes successful until end of turn)",
+      "text_jp": "{AUTO}【{RC}】：達成20000（あなたのリアガードがパワー20000以上になった時、そのあなたのターン中、このユニットを達成状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:15391#1",
+      "_note": "Super mod row G-CHB02/020#1 (their card 15391), imported as is; remapped steps[0].effects[0].target_filter = 8, steps[0].effects[0].target_filter_value = 66, steps[0].effects[1].target_filter = 8, steps[0].effects[1].target_filter_value = 66, steps[0].conditions[0].kind = 7, steps[0].conditions[0].filters = 1, steps[0].conditions[0].filter = 8, steps[0].conditions[0].filter_value = 203, steps[0].conditions[0].count = 1, steps[0].conditions[0].count_compare = 1",
+      "set": {
+        "steps[0].effects[0].target_filter": 8,
+        "steps[0].effects[0].target_filter_value": 66,
+        "steps[0].effects[1].target_filter": 8,
+        "steps[0].effects[1].target_filter_value": 66,
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 8,
+        "steps[0].conditions[0].filter_value": 203,
+        "steps[0].conditions[0].count": 1,
+        "steps[0].conditions[0].count_compare": 1
+      },
+      "text": "{CONT}{{RC}}:If this unit is successful, all of your units with the success ability get {POWER}2000, and \"{CONT}{{VC}/{RC}}:Resist\".",
+      "text_jp": "{CONT}【{RC}】：このユニットが達成状態なら、あなたの達成能力を持つユニットすべての{POWER}2000し、『{CONT}【{VC}/{RC}】：抵抗』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:15391#2",
+      "_note": "Super mod row G-CHB02/020#2 (their card 15391), imported as is; remapped steps[0].effects[0].action = 88, steps[0].effects[0].amount = __STATE3__, steps[0].effects[0].duration = 1, steps[0].effects[0].target = 0x210000, steps[0].effects_count = 3, steps[0].effects[2].index = 2, steps[0].effects[2].action = 949, steps[0].effects[2].target = 0x210000, steps[0].effects[2].amount = 0",
+      "set": {
+        "steps[0].effects[0].action": 88,
+        "steps[0].effects[0].amount": 5,
+        "steps[0].effects[0].duration": 1,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects_count": 3,
+        "steps[0].effects[2].index": 2,
+        "steps[0].effects[2].action": 949,
+        "steps[0].effects[2].target": "0x210000",
+        "steps[0].effects[2].amount": 0
+      },
+      "text": "{ACT}{{RC}}{1/TURN}:[{SB:1}] This unit becomes successful until end of turn, and at the end of that turn, retire this unit.",
+      "text_jp": "{ACT}【{RC}】{1/TURN}：[{SB:1}]そのターン中、このユニットを達成状態にし、そのターンの終了時、このユニットを退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "super:15391#3",
+      "_note": "Super mod hidden row G-CHB02/020#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:15391#4",
+      "_note": "Super mod hidden row G-CHB02/020#4 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 203
+      },
+      "_note": "successful (Success, G-TCB02) marker row: keyword 203",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GCHB02_020EN",
+    "base_score": 209
+  }
+}

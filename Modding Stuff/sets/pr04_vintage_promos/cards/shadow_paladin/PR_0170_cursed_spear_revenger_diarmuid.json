@@ -1,0 +1,59 @@
+{
+  "code": "PR/0170",
+  "id": 27116,
+  "base": "BT04/001",
+  "ability_table": "BT09",
+  "name": "Cursed Spear Revenger, Diarmuid",
+  "name_jp": "呪槍の撃退者 ダーマッド",
+  "reading_jp": "呪槍の撃退者 ダーマッド",
+  "flavor": "",
+  "art": "../../art/printed/PR_0170_en.png",
+  "art_jp": "../../art/printed/PR_0170_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:2664#0",
+      "_note": "Super mod row PR/0133#0 (their card 2664), imported as is; remapped steps[0].costs[0].filter_value = 218",
+      "set": {
+        "steps[0].costs[0].filter_value": 218
+      },
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[Choose one of your rear-guards with \"Revenger\" in its card name, and retire it] When this unit attacks a vanguard, you may pay the cost. If you do, this unit gets {POWER}5000/{CRIT}1 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[あなたのカード名に「撃退者」を含むリアガードを１枚選び、退却させる]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}5000/{CRIT}１。",
+      "_hand": true
+    },
+    {
+      "from": "BT02/004#0",
+      "text": "{AUTO}{{VC}}:When this unit attacks a vanguard, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}3000。",
+      "_todo": true,
+      "_preview": "same text as BT02/004#0"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0170",
+    "base_score": 203
+  }
+}

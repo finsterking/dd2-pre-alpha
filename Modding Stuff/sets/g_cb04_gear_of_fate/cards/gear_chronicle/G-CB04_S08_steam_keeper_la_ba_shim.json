@@ -1,0 +1,70 @@
+{
+  "code": "G-CB04/S08",
+  "id": 23538,
+  "base": "BT02/010",
+  "ability_table": "BT09",
+  "name": "Steam Keeper, La-ba'shim",
+  "name_jp": "スチームキーパー ラバシム",
+  "reading_jp": "スチームキーパー ラバシム",
+  "flavor": "",
+  "illustrator": "篠丸峰山",
+  "art": "../../art/printed/G-CB04_S08_en.png",
+  "art_jp": "../../art/printed/G-CB04_S08_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 14,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14622#0",
+      "_note": "Super mod row G-CB04/012#0 (their card 14622), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:14622#1",
+      "_note": "Super mod row G-CB04/012#1 (their card 14622), imported as is",
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose one of your vanguards that is being attacked, and that unit cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}：[手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされているヴァンガードを１枚選び、そのバトル中、そのユニットはヒットされない。",
+      "_hand": true
+    },
+    {
+      "from": "super:14622#2",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "triggers[0].event": 210,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 915,
+        "triggers[0].filter_value": 0,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "steps[0].conditions[1].zone": 0
+      },
+      "_note": "Super row 14622#2 on event 210 + trigger filter 915 value 0 (placed by a time leap, from the deck), their 1074 dropped",
+      "_close": "exact (test engine filter 915, item 15; shortcut: the time-leap card's other abilities that turn count too)",
+      "text": "{AUTO}{GB:1}:[Choose a card from your hand, and discard it] When this unit is placed on {RC} from your deck due to time leap, you may pay the cost. If you do, return this unit to your hand.",
+      "text_jp": "{AUTO}{GB:1}：[手札から１枚選び、捨てる]タイムリープで、このユニットが山札から{RC}に登場した時、コストを払ってよい。払ったら、このユニットを手札に戻す。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-CB04/012"
+}

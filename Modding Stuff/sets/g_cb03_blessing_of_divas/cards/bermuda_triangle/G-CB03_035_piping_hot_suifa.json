@@ -1,0 +1,83 @@
+{
+  "code": "G-CB03/035",
+  "id": 22635,
+  "base": "EB02/004",
+  "ability_table": "BT09",
+  "name": "Piping Hot, Suifa",
+  "name_jp": "熱々娘 スイファ",
+  "reading_jp": "熱々娘 スイファ",
+  "flavor": "",
+  "illustrator": "ふーみ",
+  "art": "../../art/printed/G-CB03_035_en.png",
+  "art_jp": "../../art/printed/G-CB03_035_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31320#0",
+      "_note": "Super mod row G-CB03/035#0 (their card 31320), imported as is",
+      "text": "{CONT}{{RC}}:Your unit named \"Velvet Voice, Raindear\" in the same column as this unit gets {POWER}1000.",
+      "text_jp": "{CONT}【{RC}】：このユニットと同じ縦列にいるあなたの「ベルベットボイス レインディア」の{POWER}1000。",
+      "_hand": true
+    },
+    {
+      "from": "super:31320#1",
+      "_note": "Super mod row G-CB03/035#1 (their card 31320), imported as is; remapped steps[0].conditions[0].filter_value = 478; grant of row #2 kept (2026-11-21)",
+      "set": {
+        "steps[0].conditions[0].filter_value": 478
+      },
+      "_close": "exact if the granted row (until end of that battle) still hears that battle's end (checker to probe)",
+      "text": "{AUTO}{{RC}} in the back row:When your drive check reveals a grade 3 card, if you have a vanguard with \"Raindear\" in its card name, until end of that battle, this unit gets \"{AUTO}{{RC}}:At the end of the battle, move this unit to an open {RC} in the same column as this unit, {STAND} it, and this unit gets {POWER}4000 until end of turn.\".",
+      "text_jp": "{AUTO}【後列の{RC}】：あなたのドライブチェックでグレード３のカードがでた時、あなたの「レインディア」を含むヴァンガードがいるなら、そのバトル中、このユニットは『{AUTO}【{RC}】：バトルの終了時、このユニットと同じ縦列のあなたの、ユニットのいない{RC}にこのユニットを移動し、{STAND}し、そのターン中、このユニットの{POWER}4000。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:31320#2",
+      "set": {
+        "triggers[0].join": 2,
+        "triggers[0].event": 129,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "triggers[1].join": 2,
+        "triggers[1].scope": 2,
+        "triggers[1].event": 318,
+        "steps[0].effects_count": 0,
+        "steps[1].selects[0].place": 3
+      },
+      "_note": "Super row 31320#2: end of the battle (129 / 318): move this unit to an open RC in its column (mode 7 + place 3), stand it, +4000 EOT",
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCB03_035EN",
+    "base_score": 203
+  }
+}

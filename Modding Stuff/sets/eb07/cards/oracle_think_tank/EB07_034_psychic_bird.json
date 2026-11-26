@@ -1,0 +1,78 @@
+{
+  "code": "EB07/034",
+  "id": 14684,
+  "base": "BT02/068",
+  "ability_table": "BT09",
+  "name": "Psychic Bird",
+  "name_jp": "サイキック・バード",
+  "reading_jp": "サイキック・バード",
+  "flavor": "",
+  "illustrator": "松島一夫",
+  "art": "../../art/printed/EB07_034_en.png",
+  "art_jp": "../../art/printed/EB07_034_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 1,
+    "attack": "WhirlWind"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/068#0",
+      "text": "{ACT}{{RC}}:[Put this unit into your soul] If you have an <<Oracle Think Tank>> vanguard, draw up to one card.",
+      "text_jp": "{ACT}【{RC}】：[このユニットをソウルに置く]あなたの《オラクルシンクタンク》のヴァンガードがいるなら、１枚まで引く。",
+      "_note": "reprint BT02/068#0 rows, except the \"you may\" Yes/No prompt (select 0x10020, empty text panel on a new card): two-option choice select 0x10004 from D-BT07/005#0 step 1 (the game's own \"you may draw\" choice) + labels; the draw keeps cond_kind 18 = option 0",
+      "entries": {
+        "steps[1].selects[0]": "D-BT07/005#0:steps[1].selects[0]"
+      }
+    }
+  ],
+  "_status": "todo",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Critical",
+    "rar": "C",
+    "img": "EB07_034EN",
+    "base_score": 999
+  },
+  "_reprint": "BT02/068",
+  "choices": [
+    {
+      "ability": 0,
+      "step": 1,
+      "options": [
+        {
+          "en": "Draw a card.",
+          "jp": "1枚引く"
+        },
+        {
+          "en": "Don't draw.",
+          "jp": "引かない"
+        }
+      ],
+      "label_ids": [
+        1714,
+        1715
+      ]
+    }
+  ],
+  "names": {
+    "zh-hans": "通灵鸟",
+    "zh-hant": "通靈鳥"
+  }
+}

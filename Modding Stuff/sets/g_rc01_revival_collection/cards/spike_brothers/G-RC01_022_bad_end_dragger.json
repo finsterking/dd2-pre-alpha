@@ -1,0 +1,125 @@
+{
+  "code": "G-RC01/022",
+  "id": 24022,
+  "base": "BT09/043",
+  "ability_table": "BT09",
+  "name": "Bad End Dragger",
+  "name_jp": "バッドエンド・ドラッガー",
+  "reading_jp": "バッドエンド・ドラッガー",
+  "flavor": "",
+  "illustrator": "前田ヒロユキ",
+  "art": "../../art/printed/G-RC01_022_en.png",
+  "art_jp": "../../art/printed/G-RC01_022_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 42,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB01/034#2",
+      "_pattern": "lb4_ride_vg_pump_grant",
+      "entries": {
+        "steps[0].effects[1]": "BT08/039#1:steps[0].effects[1]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "triggers[0].filter_value": 16,
+        "steps[0].effects[0].amount": 10000,
+        "steps[0].effects[1].amount": 3
+      },
+      "_note": "template 001#0 (EB01/034#2: event 5 rode upon + trigger clan filter 16 = 16 (Spike Brothers), LB4 header keyword 26 / active 1/4): choose your vanguard (0x20001), +10000 EOT; the crit entry is replaced by the BT08/039#1 grant entry (action 88, duration 1 = until end of turn) amount 3 = hidden row #3",
+      "_source": "BT10/019 #0 (author:bt10)",
+      "text": "{AUTO}{LB:4}:When a <<Spike Brothers>> rides this unit, choose your vanguard, and until end of turn, that unit gets {POWER}10000 and \"{AUTO}{{VC}}:When one of your <<Spike Brothers>> rear-guards attacks, that unit gets {POWER}10000 until end of that battle, and at the end of that battle, put that unit on the bottom of your deck.\".",
+      "text_jp": "{AUTO}{LB:4}（あなたのダメージが４枚以上で有効）：《スパイクブラザーズ》がこのユニットにライドした時、あなたのヴァンガードを１枚選び、そのターン中、{POWER}10000し、『{AUTO}【{VC}】：あなたの《スパイクブラザーズ》のリアガードがアタックした時、そのバトル中、{POWER}10000し、そのバトルの終了時、そのユニットを山札の下に置く。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "BT02/070#1",
+      "_pattern": "vc_boosted_by_clan_2000",
+      "set": {
+        "triggers[0].filter_value": 16,
+        "steps[0].effects[0].duration": 2
+      },
+      "_note": "BT02/070#1 (VC only, event 54 this unit is boosted, trigger filter 16 = clan of the booster) with clan 16 (Spike Brothers); duration 1 -> 2 (until end of that battle, as BT08/043#0)",
+      "_source": "BT10/019 #1 (author:bt10)",
+      "text": "{AUTO}{{VC}}:When this unit is boosted ({i:38}) by a <<Spike Brothers>>, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットが《スパイクブラザーズ》に{i:38}（ブースト）された時、そのバトル中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/006#2",
+      "_pattern": "lord",
+      "_source": "BT10/019 #2 (author:bt10)",
+      "text": "{CONT}{{VC}/{RC}}:Lord",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_hand": true
+    },
+    {
+      "from": "D-BT07/090#0",
+      "_pattern": "hidden_granted_vc_clan_rg_attacks_pump_bottom",
+      "entries": {
+        "steps[0].effects[1]": "D-BT11/086#1:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "kind": 0,
+        "circle_count": 1,
+        "circle": 1,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 16,
+        "triggers[0].filter_value": 16,
+        "steps[0].effects[0].amount": 10000,
+        "steps[0].effects[0].duration": 2,
+        "steps[0].effects[1].amount": 4
+      },
+      "_note": "hidden kind-0 row granted by #0 (action 88 amount 3), on VC: D-BT07/090#0 (event 176 your rear-guard attacks; 'that unit' = attacker 0x200000) without its first-battle condition, trigger filter 16 = 16 (tests the attacker: 176 is not a src-fired event); attacker +10000 until end of that battle; delayed 'at the end of that battle' = action 25 (D-BT11/086#1 entry, target 0x210000 kept) amount 4 = helper row #4 put on THIS unit (the vanguard holding the grant), as D-PR/406's granted row #2 puts its helper on its own holder. 2026-11-05 fix (replay 20261105-035713: Tiara/Dudley Mason stayed on RC): the old version put the helper on the attacker (target 0x200000); the delayed status stores the version of the card that ran the parent ability (status_build 0x1400b0df0: +0x44 = self record +0xC = the VG) and the trigger check 0x140313b20 gives the holder's record that version, so the attacker's 'this unit' matched no card and nothing moved.",
+      "_source": "BT10/019 hidden (author:bt10)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT11/086#2",
+      "_pattern": "hidden_end_of_battle_bottom",
+      "_note": "helper row #4 = D-BT11/086#2 (kind 0, event 16 end of that battle, action 41 bottom of deck) with the target 'this unit' -> 0x200000 = the battle's attacker (target_collect case 0x20 = battle_attacker 0x14014df00, read from the battle record like D-LBT02/024#1's 0x790000 'that boosted rear-guard' at the same close-step timing). Held by the vanguard, so 'that unit' = the rear-guard that attacked in that battle; gone from the field = nothing.",
+      "set": {
+        "steps[0].effects[0].target": "0x200000"
+      },
+      "_source": "BT10/019 hidden (author:bt10)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GRC01_022EN",
+    "base_score": 999
+  },
+  "_source": "author:bt10 BT10/019"
+}

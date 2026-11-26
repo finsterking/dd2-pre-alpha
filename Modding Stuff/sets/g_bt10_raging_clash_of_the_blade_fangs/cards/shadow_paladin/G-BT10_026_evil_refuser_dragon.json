@@ -1,0 +1,68 @@
+{
+  "code": "G-BT10/026",
+  "id": 25126,
+  "base": "BT04/011",
+  "ability_table": "BT09",
+  "name": "Evil Refuser Dragon",
+  "name_jp": "イビルリフューザー・ドラゴン",
+  "reading_jp": "イビルリフューザー・ドラゴン",
+  "flavor": "",
+  "illustrator": "HMK84",
+  "art": "../../art/printed/G-BT10_026_en.png",
+  "art_jp": "../../art/printed/G-BT10_026_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15596#0",
+      "_note": "Super mod row G-BT10/026#0 (their card 15596), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:15596#1",
+      "_note": "Super mod row G-BT10/026#1 (their card 15596), imported as is",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {GC} from hand during the battle that your vanguard was attacked, you may pay the cost. If you do, call five cards from the top of your deck to {GC}.",
+      "text_jp": "{AUTO}：[{CB:1}]あなたのヴァンガードがアタックされたバトル中、このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたの山札の上から５枚を{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:15596#2",
+      "_note": "Super mod row G-BT10/026#2 (their card 15596), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002",
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002"
+      },
+      "text": "{CONT}{{GC}}{GB:1} Ritual 3 (Active if there are three or more grade 1 cards in your drop zone):This unit gets {SHIELD}10000.",
+      "text_jp": "{CONT}【{GC}】{GB:1}儀式３（あなたのドロップゾーンにグレード１が３枚以上で有効）：このユニットの{SHIELD}10000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT10_026EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "code": "BT14/041",
+  "id": 17341,
+  "base": "BT08/011",
+  "ability_table": "BT09",
+  "name": "Maiden of Cherry Bloom",
+  "name_jp": "メイデン・オブ・チェリーブルーム",
+  "reading_jp": "メイデン・オブ・チェリーブルーム",
+  "flavor": "",
+  "illustrator": "田所哲平",
+  "art": "../../art/printed/BT14_041_en.png",
+  "art_jp": "../../art/printed/BT14_041_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/038#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].costs[1]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].selects[0]": "BT09/047#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/037#0:steps[2].effects[0]",
+        "steps[0].effects[1]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps[0].conditions[0].filter_value": 25,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[1].cost": "0x10002",
+        "steps[0].selects[0].filter_value": 17342
+      },
+      "_note": "BT06/038#0 (VC/RC hits a vanguard, clan vanguard) with [CB1 & SB1]: Maiden of Cherry Stone from the deck called at REST (action 29), shuffle",
+      "text": "{AUTO}{{VC}/{RC}}:[{CB:1} & {SB:1}] When this unit's attack hits a vanguard, if you have a <<Neo Nectar>> vanguard, you may pay the cost. If you do, search your deck for up to one card named \"Maiden of Cherry Stone\", call it to {RC} at {REST}, and shuffle your deck.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：[{CB:1}，{SB:1}]このユニットのアタックがヴァンガードにヒットした時、あなたの《ネオネクタール》のヴァンガードがいるなら、コストを払ってよい。払ったら、あなたの山札から「メイデン・オブ・チェリーストーン」を１枚まで探し、{RC}に{REST}でコールし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT14_041EN",
+    "base_score": 208
+  }
+}

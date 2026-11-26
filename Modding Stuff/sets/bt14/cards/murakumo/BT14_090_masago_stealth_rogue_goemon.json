@@ -1,0 +1,70 @@
+{
+  "code": "BT14/090",
+  "id": 17390,
+  "base": "BT05/034",
+  "ability_table": "BT09",
+  "name": "Masago Stealth Rogue, Goemon",
+  "name_jp": "真砂の忍鬼 ゴーエモン",
+  "reading_jp": "真砂の忍鬼 ゴーエモン",
+  "flavor": "",
+  "illustrator": "イシバシヨウスケ",
+  "art": "../../art/printed/BT14_090_en.png",
+  "art_jp": "../../art/printed/BT14_090_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 42,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT02/048#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+        "steps[1].selects[0]": "DZ-BT03/036#1:steps[1].selects[0]",
+        "steps[1].effects[0]": "DZ-BT03/036#1:steps[1].effects[0]"
+      },
+      "clear": [
+        "steps[1].conditions[0]"
+      ],
+      "set": {
+        "steps[0].costs[0].cost": "0x10002",
+        "steps[0].conditions[0].filter_value": 11
+      },
+      "_note": "BT02/048#0 (ACT RC, vanguard check in step 1) with [SB1]: move this unit to an open RC (DZ-BT03/036#1, action 75)",
+      "text": "{ACT}{{RC}}:[{SB:1}] If you have a <<Murakumo>> vanguard, choose one of your open {RC}, and move this unit to that circle. (The state of the card does not change)",
+      "text_jp": "{ACT}【{RC}】：[{SB:1}]あなたの《むらくも》のヴァンガードがいるなら、ユニットのいないあなたの{RC}を1つ選び、このユニットを移動する。（カードの向きは変わらない）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT14_090EN",
+    "base_score": 203
+  }
+}

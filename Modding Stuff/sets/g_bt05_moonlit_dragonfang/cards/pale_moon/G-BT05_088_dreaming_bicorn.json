@@ -1,0 +1,67 @@
+{
+  "code": "G-BT05/088",
+  "id": 22088,
+  "base": "BT09/102",
+  "ability_table": "BT09",
+  "name": "Dreaming Bicorn",
+  "name_jp": "ドリーミング・バイコーン",
+  "reading_jp": "ドリーミング・バイコーン",
+  "flavor": "",
+  "illustrator": "長崎祐子",
+  "art": "../../art/printed/G-BT05_088_en.png",
+  "art_jp": "../../art/printed/G-BT05_088_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:8137#0",
+      "_note": "Super mod row G-BT05/088#0 (their card 8137), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:8137#1",
+      "set": {
+        "triggers[0].join": 1,
+        "triggers[0].event": "0x1030394",
+        "triggers[0].scope": 0,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "_note": "Super row 8137#1 on event 916 + 0x103 (otherev.c E16: your other rear-guard into your soul, any cause)",
+      "_close": "exact: Super row 8137#1 on event 916 + 0x103 (otherev.c E16: your other rear-guard into your soul, any cause)",
+      "text": "{AUTO}{{RC}}{GB:1}:[Put this unit into your soul] When your other rear-guard is put into your soul, you may pay the cost. If you do, choose up to three of your other units, and they get {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[このユニットをソウルに置く]他のあなたのリアガードがソウルに置かれた時、コストを払ってよい。払ったら、他のあなたのユニットを３枚まで選び、そのターン中、{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT05_088EN",
+    "base_score": 209
+  }
+}

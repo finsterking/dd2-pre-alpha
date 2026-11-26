@@ -1,0 +1,62 @@
+{
+  "code": "D-PR/1261",
+  "id": 13646,
+  "base": "DZ-BT02/075",
+  "name": "Searcannon Dragon, Dinobellum",
+  "name_jp": "焦砲竜 ディノベルム",
+  "reading_jp": "ショウホウリュウ ディノベルム",
+  "flavor": "Grilled to a crisp and fully reduced. We call this \"Very, Very Well Done\".",
+  "flavor_jp": "焼き方は、こんがりじっくりベリーウェルダン。",
+  "illustrator": "カエルDX",
+  "art": "art/DZ-SS15_Re11EN.png",
+  "art_jp": "art/D-PR_1261_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Dragon Empire",
+    "grade": 0,
+    "power": 5000,
+    "shield": 5000,
+    "rarity": 17,
+    "race": 41,
+    "race2": 0,
+    "skill": 1,
+    "persona": 0,
+    "attack": "FlameRadiation"
+  },
+  "copies": 4,
+  "_worker": "C_de_ds_bg",
+  "_printings": [],
+  "abilities": [
+    {
+      "from": "D-PR/1121#1",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT08/043#1:steps[0].conditions[0]",
+        "steps[0].effects[1]": "D-BT04/056#0:steps[0].effects[0]",
+        "steps[0].effects[2]": "DZ-BT04/070#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].conditions[1]",
+        "steps[1]"
+      ],
+      "set": {
+        "flags": 1,
+        "steps": 1,
+        "triggers[0].filter_value": 255
+      },
+      "_note": "Selseera support D-PR/1121#1 frame: AUTO RC, event 150 with grade 3 in the high half ('your grade 3 or greater vanguard with X attacks') + trigger name filter -> new part 255 \"Gargrex\"; header 1/Turn. Condition kind 138 ('your units did not {STAND} by a card's ability this turn', Rekai DZ-BT08/043#1 / D-PR/1121); COST [EB3]; {STAND} this unit, POWER+5000 until end of turn, and action 65 amount 1 = Parasacannonade's delayed 'at the end of that turn, retire this unit' (helper #1).",
+      "text": "{AUTO}{{RC}}{1/TURN}:When your grade 3 or greater vanguard with \"Gargrex\" in its card name attacks, if your units did not {STAND} by a card's ability this turn, {COST}[{EB:3}], {STAND} this unit, it gets {POWER}5000 until end of turn, and at the end of that turn, retire this unit.",
+      "text_jp": "{AUTO}【{RC}】{1/TURN}：「ガルグレックス」を含むグレード３以上のあなたのヴァンガードがアタックした時、このターンにあなたのユニットがカードの能力で{STAND}していないなら、{COST}[{EB:3}]することで、このユニットを{STAND}させ、そのターン中、{POWER}5000し、そのターン終了時、このユニットを退却させる。"
+    },
+    {
+      "from": "DZ-BT04/070#1",
+      "_note": "hidden helper (kind 0, Parasacannonade DZ-BT04/070#1): at the end of that turn (event 35), retire this unit; registered by #0 effects[2] (action 65 amount 1)."
+    }
+  ],
+  "name_parts": {
+    "255": {
+      "en": "Gargrex",
+      "jp": "ガルグレックス"
+    }
+  },
+  "_status": "exact"
+}

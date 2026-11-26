@@ -1,0 +1,39 @@
+{
+  "code": "D-PR/9002",
+  "id": 13198,
+  "base": "D-PR/084",
+  "name": "Prototype Knight",
+  "name_jp": "プロトタイプナイト",
+  "reading_jp": "プロトタイプナイト",
+  "flavor": "Built from the best parts of three different knights.",
+  "flavor_jp": "三人の騎士の長所を集めて造られた。",
+  "illustrator": "純白可憐",
+  "art": "art/prototype_knight_face.webp",
+  "illust_art": "art/prototype_knight_illust.jpg",
+  "illust_crop": "408,0,1233,900",
+  "stats": {
+    "nation": "Keter Sanctuary",
+    "grade": 2,
+    "power": 10000,
+    "shield": 5000,
+    "attack": "Slash_Light"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-BT01/108#0",
+      "entries": {
+        "steps[0].effects[0]": "D-BT01/029#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "D-BT01/108#0:steps[0].effects[0]",
+        "steps[0].effects[2]": "D-LBT01/031#0:steps[0].effects[0]"
+      },
+      "set": {
+        "steps[0].effects[1].amount": 10000,
+        "steps[0].effects[1].link": 1,
+        "steps[0].effects[2].link": 2
+      },
+      "text": "{AUTO}{{RC}}:When this unit attacks, {COST}[{CB:1}], draw a card, and this unit gets {POWER}10000 and {CRIT}1 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがアタックした時、{COST}[{CB:1}]することで、１枚引き、そのターン中、このユニットの{POWER}10000/{CRIT}１。"
+    }
+  ]
+}

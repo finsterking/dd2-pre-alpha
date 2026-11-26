@@ -1,0 +1,114 @@
+{
+  "code": "BT14/S04",
+  "id": 17424,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Sunlight Goddess, Yatagarasu",
+  "name_jp": "陽光の女神 ヤタガラス",
+  "reading_jp": "陽光の女神 ヤタガラス",
+  "flavor": "",
+  "illustrator": "ひと和",
+  "art": "../../art/printed/BT14_S04_en.png",
+  "art_jp": "../../art/printed/BT14_S04_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 52,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/002#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].selects[0]": "BT01/008#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/012#1:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT01/008#1:steps[0].effects[0]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x90002",
+        "steps[0].effects[0].amount": 2,
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 16,
+        "steps[0].selects[0].filter_value": 7,
+        "steps[0].selects[0].number": "0x20001",
+        "steps[0].selects[0].chooser": 256
+      },
+      "_note": "BT09/002#0 (VC attacks a vanguard, may pay) with LB4, [SB9]: draw two, up to two Genesis rear-guards stand",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{SB:9}] When this unit attacks a vanguard, you may pay the cost. If you do, draw two cards, choose up to two of your <<Genesis>> rear-guards, and {STAND} them.",
+      "text_jp": "{AUTO}【{VC}】{LB:4}（あなたのダメージが４枚以上で有効）：[{SB:9}]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、２枚引き、あなたの《ジェネシス》のリアガードを２枚まで選び、{STAND}する。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT13/061#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].effects[0].target": "0x5f0001",
+        "steps[0].effects[0].target_filters": 1,
+        "steps[0].effects[0].target_filter": 16,
+        "steps[0].effects[0].target_filter_value": 7,
+        "steps[0].effects[0].amount": 3
+      },
+      "_note": "D-BT13/061#0 (a CONT granting a row to other cards, action 88) on VC: your Genesis guardians get hidden row #3 (put into the drop from GC -> into the soul, only in a battle where your vanguard is attacked, one per battle through engine 10.6.91 condition 1063 / action 904; every such guardian until 0.1.14)",
+      "_close": "exe-checked 2026-11-07 (notes/vgsim_exe_verify_20261107.md): CONT targets go through the query (0x5f = GC) and action 88 is status 47 AppendAutoAbility, as retail D-BT13/061#0's CONT grant",
+      "text": "{AUTO}{{VC}}:During the battle that this unit was attacked, when your <<Genesis>> guardian is put into the drop zone, put that card into your soul. This ability cannot be used for the rest of that battle. (If two or more cards are put into the drop zone at the same time, put one card into the soul)",
+      "text_jp": "{AUTO}【{VC}】：このユニットがアタックされたバトル中、あなたの《ジェネシス》のガーディアンがドロップゾーンに置かれた時、そのカードをソウルに置く。そのバトル中、この能力は使えなくなる。（２枚以上同時にドロップゾーンに置かれた時は１枚がソウルに置かれる）",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    },
+    {
+      "from": "DZ-BT06/048#1",
+      "entries": {
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "BT04/010#0:steps[0].conditions[0]",
+        "steps[0].effects[1]": "DZ-BT06/048#1:steps[0].effects[0]"
+      },
+      "set": {
+        "flags": 0,
+        "steps[0].conditions_count": 2,
+        "steps[0].effects_count": 2,
+        "steps[0].conditions[0].zone": "0x2002c",
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[1].kind": 1063,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].count": 1,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].effects[0].action": 904,
+        "steps[0].effects[0].target": "0x230000",
+        "steps[0].effects[0].amount": 1
+      },
+      "_note": "hidden row #3 granted to Genesis guardians: put into the drop from GC -> into the soul (DZ-BT06/048#1, as TD13/012's), if your vanguard is the attacked unit (zone 0x2002c) and slot 1 is not used in this battle (engine 10.6.91 oncebattle.c: condition 1063 count 1; effects[0] = action 904 amount 1 marks it, on this card (0x230000) before effects[1] moves it): one guardian per battle, as printed",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "BT14/004"
+}

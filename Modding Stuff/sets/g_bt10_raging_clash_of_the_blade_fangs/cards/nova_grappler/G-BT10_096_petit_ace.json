@@ -1,0 +1,69 @@
+{
+  "code": "G-BT10/096",
+  "id": 25196,
+  "base": "EB04/027",
+  "ability_table": "BT09",
+  "name": "Petit Ace",
+  "name_jp": "プチット・エース",
+  "reading_jp": "プチット・エース",
+  "flavor": "",
+  "illustrator": "DESIGN: 伊藤彰 ILLUST: 田所哲平",
+  "art": "../../art/printed/G-BT10_096_en.png",
+  "art_jp": "../../art/printed/G-BT10_096_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15757#0",
+      "_note": "Super mod row G-BT10/096#0 (their card 15757), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only: Super row 15757#1 flagged",
+      "_close": "INEXACT: text only (filter 9 value 0x29000000 is not a card id (a Super-only meaning: G sentinels' 0x2000002))",
+      "text": "{ACT}{{RC}}{GB:1}:[{CB:1} & Rest] this unit] Choose one of your rear-guards, {STAND} it, and if that unit has the rush ability, increase its {i:11} by this unit's {i:11} until end of turn. Retire this unit.",
+      "text_jp": "{ACT}【{RC}】{GB:1}：[{CB:1}，このユニットを{REST}する]あなたのリアガードを１枚選び、{STAND}し、そのユニットが闘魂能力を持つなら、そのターン中、パワーを増やす。増やす数値は、このユニットのパワーである。このユニットを退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "super:15757#2",
+      "_note": "Super mod row G-BT10/096#2 (their card 15757), imported as is",
+      "text": "{ACT}{{RC}}:[Choose one of your other rear-guards, and {REST} it] This unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】：[他のあなたのリアガードを１枚選び、{REST}する]そのターン中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT10_096EN",
+    "base_score": 206
+  }
+}

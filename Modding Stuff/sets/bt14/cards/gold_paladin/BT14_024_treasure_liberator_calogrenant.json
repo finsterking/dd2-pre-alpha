@@ -1,0 +1,80 @@
+{
+  "code": "BT14/024",
+  "id": 17324,
+  "base": "BT09/007",
+  "ability_table": "BT09",
+  "name": "Treasure Liberator, Calogrenant",
+  "name_jp": "秘宝の解放者 カログラナン",
+  "reading_jp": "秘宝の解放者 カログラナン",
+  "flavor": "",
+  "illustrator": "岡崎つぐお",
+  "art": "../../art/printed/BT14_024_en.png",
+  "art_jp": "../../art/printed/BT14_024_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0070#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]"
+      },
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "flags": "0x10000",
+        "triggers[0].join": 1,
+        "triggers[1].join": 0,
+        "triggers[1].event": 0,
+        "circle_count": 1,
+        "circle": 1,
+        "triggers[0].event": "0x5010d",
+        "triggers[0].grade": 3,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 16,
+        "triggers[0].filter_value": 6,
+        "steps[0].costs[0].cost": "0x10001"
+      },
+      "_note": "PR/0070#0's look-and-call on PR/0003#0's trigger (drive check grade 3 <<clan>>) with [CB1]",
+      "text": "{AUTO}{{VC}}:[{CB:1}] When this unit's drive check reveals a grade 3 <<Gold Paladin>>, you may pay the cost. If you do, look at the top card of your deck, search for up to one <<Gold Paladin>> from among them, call it to an open {RC}, and put the rest on the bottom of your deck.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]このユニットのドライブチェックでグレード３の《ゴールドパラディン》がでた時、コストを払ってよい。払ったら、あなたの山札の上から１枚見て、《ゴールドパラディン》を１枚まで探し、ユニットのいない{RC}にコールし、残りのカードを山札の下に置く。",
+      "_hand": true
+    },
+    {
+      "from": "BT02/004#0",
+      "set": {
+        "steps[0].effects[0].duration": 2
+      },
+      "_note": "BT02/004#0's row says until end of turn; this card's text says until end of that battle",
+      "text": "{AUTO}{{VC}}:When this unit attacks a vanguard, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT14_024EN",
+    "base_score": 209
+  }
+}

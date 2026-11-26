@@ -1,0 +1,74 @@
+{
+  "code": "FC02/S05",
+  "id": 32045,
+  "base": "BT09/043",
+  "ability_table": "BT09",
+  "name": "Eradicator, Vowing Sword Dragon",
+  "name_jp": "抹消者 ボーイングソード・ドラゴン",
+  "reading_jp": "イレイザー ボーイングソード・ドラゴン",
+  "flavor": "Go wild, flash of destruction! Lightning Overbreak!",
+  "illustrator": "NINNIN",
+  "art": "../../art/printed/FC02_S05_en.png",
+  "art_jp": "../../art/printed/FC02_S05_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": "Dragon Empire",
+    "clan": "Narukami",
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 31,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "ThunderBlade"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB01/034#2",
+      "_pattern": "lb4_ride_retire_front_vg_pump",
+      "steps": {
+        "1": "EB01/034#2:0"
+      },
+      "entries": {
+        "steps[0].selects[0]": "D-BT01/094#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT01/002#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].effects[1]",
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "triggers[0].filter_value": 12,
+        "steps[1].effects[0].amount": 10000
+      },
+      "text": "{AUTO}{LB:4}(This ability is active if you have four or more damage):When a <<Narukami>> rides this unit, choose one of your opponent's rear-guards in the front row, retire it, and choose your vanguard, and that unit gets {POWER}10000 until end of turn.",
+      "text_jp": "{AUTO}{LB:4}（あなたのダメージが４枚以上で有効）：《なるかみ》がこのユニットにライドした時、相手の前列のリアガードを１枚選び、退却させ、あなたのヴァンガードを１枚選び、そのターン中、{POWER}10000。"
+    },
+    {
+      "from": "BT06/089#0",
+      "_pattern": "vc_attack_opp_damage_3_2000",
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].effects[0].amount": 2000
+      },
+      "text": "{AUTO}{{VC}}:When this unit attacks, if the number of cards in your opponent's damage zone is three or more, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットがアタックした時、相手のダメージゾーンが３枚以上なら、そのバトル中、このユニットの{POWER}2000。"
+    },
+    {
+      "from": "BT09/006#2",
+      "_pattern": "lord",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）"
+    }
+  ],
+  "_status": "exact",
+  "_printing_of": "TD09/001"
+}

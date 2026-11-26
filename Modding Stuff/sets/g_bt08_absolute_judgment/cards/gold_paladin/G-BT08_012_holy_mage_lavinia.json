@@ -1,0 +1,81 @@
+{
+  "code": "G-BT08/012",
+  "id": 22682,
+  "base": "BT09/014",
+  "ability_table": "BT09",
+  "name": "Holy Mage, Lavinia",
+  "name_jp": "神聖魔道士 ラヴィニア",
+  "reading_jp": "神聖魔道士 ラヴィニア",
+  "flavor": "",
+  "illustrator": "mado*pen",
+  "art": "../../art/printed/G-BT08_012_en.png",
+  "art_jp": "../../art/printed/G-BT08_012_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 7,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14465#0",
+      "_note": "Super mod row G-BT08/012#0 (their card 14465), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:14465#1",
+      "_note": "Super mod row G-BT08/012#1 (their card 14465), imported as is",
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose one of your vanguards that is being attacked, and that unit cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}：[手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされているヴァンガードを１枚選び、そのバトル中、そのユニットは、ヒットされない。",
+      "_hand": true
+    },
+    {
+      "from": "super:14465#2",
+      "_note": "Super mod row G-BT08/012#2 (their card 14465), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[1].kind = 1000, steps[0].conditions[1].zone = 0, steps[0].conditions[1].subject = 50",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 1000,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].subject": 50
+      },
+      "text": "{AUTO}{GB:1} Unite (This ability is active if you have called two or more cards to {RC} or {GC} during this turn):[Choose one of your other rear-guards, and put it on the bottom of your deck] When this unit is placed on {RC} from your deck, you may pay the cost. If you do, at the end of that turn, return this unit to your hand.",
+      "text_jp": "{AUTO}{GB:1}結束（このターン中、あなたが{RC}か{GC}に２枚以上コールしていれば有効）：[他のあなたのリアガードを１枚選び、山札の下に置く]このユニットが山札から{RC}に登場した時、コストを払ってよい。払ったら、そのターンの終了時、このユニットを手札に戻す。",
+      "_hand": true
+    },
+    {
+      "from": "super:14465#3",
+      "_note": "Super mod hidden row G-BT08/012#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT08_012EN",
+    "base_score": 209
+  }
+}

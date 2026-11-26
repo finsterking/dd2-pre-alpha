@@ -1,0 +1,107 @@
+{
+  "code": "G-TCB02/036",
+  "id": 23336,
+  "base": "BT09/013",
+  "ability_table": "BT09",
+  "name": "Lifelong Honorary Professor, Silvest",
+  "name_jp": "終身名誉教授 シルベスト",
+  "reading_jp": "終身名誉教授 シルベスト",
+  "flavor": "",
+  "illustrator": "東雲ルリヲ",
+  "art": "../../art/printed/G-TCB02_036_en.png",
+  "art_jp": "../../art/printed/G-TCB02_036_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 55,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:31413#1",
+      "_note": "Super mod row G-TCB02/036#1 (their card 31413), imported as is; remapped triggers[0].event = 946, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 26, triggers[0].filter_value = 25000, steps[0].effects[0].action = 88, steps[0].effects[0].amount = __STATE3__, steps[0].effects[0].duration = 1, steps[0].effects[0].target = 0x210000, steps[0].effects_count = 2, steps[0].effects[1].index = 1, steps[0].effects[1].action = 949, steps[0].effects[1].target = 0x210000, steps[0].effects[1].amount = 0",
+      "set": {
+        "triggers[0].event": 946,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 26,
+        "triggers[0].filter_value": 25000,
+        "steps[0].effects[0].action": 88,
+        "steps[0].effects[0].amount": 4,
+        "steps[0].effects[0].duration": 1,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].action": 949,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].amount": 0
+      },
+      "text": "{AUTO}{{VC}}:Success 25000(When your rear-guard's {i:11} becomes 25000 or greater, this unit becomes successful until end of turn)",
+      "text_jp": "{AUTO}【{VC}】：達成25000（あなたのリアガードのパワーが25000以上になった時、そのターン中、このユニットを達成状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:31413#2",
+      "_note": "Super mod row G-TCB02/036#2 (their card 31413), imported as is",
+      "text": "{CONT}{{VC}}:If you have three or more rear-guards, this unit gets {POWER}10000, and \"{AUTO}{{VC}}:When this unit becomes successful, draw a card..\".",
+      "text_jp": "{CONT}【{VC}】：あなたのリアガードが３枚以上なら、このユニットの{POWER}10000し、『{AUTO}【{VC}】：このユニットが達成状態になった時、１枚引く。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:31413#3",
+      "_note": "Super mod hidden row G-TCB02/036#3 (granted)",
+      "set": {
+        "triggers[0].event": 947,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 203,
+        "kind": 0
+      },
+      "_note": "successful (Success, G-TCB02) marker row: keyword 203",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "gtcb02_036",
+    "base_score": 189
+  }
+}

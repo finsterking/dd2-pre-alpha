@@ -1,0 +1,87 @@
+{
+  "code": "G-TCB02/011",
+  "id": 23311,
+  "base": "BT09/009",
+  "ability_table": "BT09",
+  "name": "Dueling Dragon King, ZANGEKI",
+  "name_jp": "決闘龍王 ZANGEKI",
+  "reading_jp": "決闘龍王 ZANGEKI",
+  "flavor": "",
+  "illustrator": "前河悠一",
+  "art": "../../art/printed/G-TCB02_011_en.png",
+  "art_jp": "../../art/printed/G-TCB02_011_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31389#0",
+      "_note": "Super mod row G-TCB02/011#0 (their card 31389), imported as is; remapped triggers[0].grade = 0, triggers[0].event = 919, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0",
+      "set": {
+        "triggers[0].grade": 0,
+        "triggers[0].event": 919,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "text": "{AUTO}{{VC}}:[{CB:1}] At the beginning of your opponent's main phase, if you have a card named \"Dueling Dragon, ZANBAKU\" in your soul, you may pay the cost. If you do, choose one of your opponent's vanguards, and until end of turn, it gets \"{AUTO}{{VC}}:When this unit attacks, choose a card from your hand, and you may discard it. If you do not, this unit gets drive -2 until end of that battle.\".",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]相手のメインフェイズ開始時、あなたのソウルに「決闘龍 ZANBAKU」があるなら、コストを払ってよい。払ったら、相手のヴァンガードを１枚選び、そのターン中、『{AUTO}【{VC}】：このユニットがアタックした時、手札から１枚選び、捨ててよい。捨てないなら、そのバトル中、このユニットのドライブ－２。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:31389#1",
+      "_note": "Super mod row G-TCB02/011#1 (their card 31389), imported as is; delayed row held by this card (65 on 0x210000, retail shape)",
+      "set": {
+        "steps[2].effects[2].target": "0x210000"
+      },
+      "text": "{ACT}{{RC}}:[{CB:1} & Retire this unit] Search your deck for up to two cards named \"Dueling Dragon, ZANBAKU\", put a card from among them into your soul, call the remaining card to {RC}, shuffle your deck, and at the end of that turn, return the unit called with this effect to your hand.",
+      "text_jp": "{ACT}【{RC}】：[{CB:1}，このユニットを退却させる]山札から「決闘龍 ZANBAKU」を２枚まで探し、その中から、１枚をソウルに置き、残りのカードを{RC}にコールし、山札をシャッフルし、そのターンの終了時、この効果でコールされたユニットを手札に戻す。",
+      "_hand": true
+    },
+    {
+      "from": "super:31389#2",
+      "_note": "Super mod hidden row G-TCB02/011#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:31389#3",
+      "_note": "Super mod hidden row G-TCB02/011#3 (granted); acts on 0x6b0000 (retail BT02/039 / BT05/012 shape)",
+      "set": {
+        "steps[0].effects[0].target": "0x6b0000"
+      },
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "gtcb02_011",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "code": "G-BT08/096",
+  "id": 22766,
+  "base": "BT08/003",
+  "ability_table": "BT09",
+  "name": "Battle Maiden of the South Wind, Plume",
+  "name_jp": "南風の戦乙女 プルム",
+  "reading_jp": "南風の戦乙女 プルム",
+  "flavor": "",
+  "illustrator": "なかざき冬",
+  "art": "../../art/printed/G-BT08_096_en.png",
+  "art_jp": "../../art/printed/G-BT08_096_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 54,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14548#0",
+      "_note": "Super mod row G-BT08/096#0 (their card 14548), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{{VC}/{RC}}{GB:1}:When this unit attacks a vanguard, this unit gets {POWER}4000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】{GB:1}：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "super:14548#1",
+      "set": {
+        "triggers[0].event": 64,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter_value": 22766,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "steps[0].effects[0].action": 915,
+        "steps[0].effects[0].amount": 0
+      },
+      "_note": "Super row 14548#1 on event 64 + filter 1 Plume: this unit also regarded as the chosen unit's name EOT (gc1.c 915)",
+      "_close": "exact (gc1.c 915, G test engine)",
+      "text": "Bloom-{AUTO}{{VC}/{RC}}:When your other \"Battle Maiden of the South Wind, Plume\" is placed on {RC}, choose one of your units, and this unit is also regarded as a unit with the same card name as that unit until end of turn.",
+      "text_jp": "開花-{AUTO}【{VC}/{RC}】：他のあなたの「南風の戦乙女 プルム」が{RC}に登場した時、あなたのユニットを１枚選び、そのターン中、このユニットをそのユニットの同名カードとしても扱う。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT08_096EN",
+    "base_score": 208
+  }
+}

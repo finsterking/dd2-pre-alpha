@@ -1,0 +1,74 @@
+{
+  "code": "G-CB01/025",
+  "id": 31705,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Little Princess, Himari",
+  "name_jp": "高飛車見習い ヒマリ",
+  "reading_jp": "高飛車見習い ヒマリ",
+  "flavor": "",
+  "illustrator": "まさる.jp",
+  "art": "../../art/printed/G-CB01_025_en.png",
+  "art_jp": "../../art/printed/G-CB01_025_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:5746#0",
+      "_note": "Super mod row G-CB01/025#0 (their card 5746), imported as is; remapped steps = 1; granted row 3 -> ours 2; granted row 3 -> ours 2",
+      "clear": [
+        "steps[1].effects[0]",
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "steps": 1,
+        "steps[0].effects[0].amount": 2,
+        "steps[0].effects[1].amount": 2
+      },
+      "text": "{AUTO}{{VC}/{RC}}:Harmony (When your other unit is placed in the same column as this unit, both units become in harmony until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：♪♪（他のあなたのユニットが同じ縦列に登場した時、そのターン中、双方を♪♪状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:5746#1",
+      "_note": "Super mod row G-CB01/025#1 (their card 5746), imported as is",
+      "text": "{AUTO}{{VC}/{RC}}{1/TURN}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):[{CB:1}] When this unit's attack hits a vanguard, if this unit is in harmony, you may pay the cost. If you do, choose one of your other rear-guards, return it to your hand, choose up to one card from your hand, call it to {RC}, and that unit gets {POWER}5000 until end of turn. (Even if you do not pay the cost, this ability cannot be used for the rest of that turn.)",
+      "text_jp": "{AUTO}【{VC}/{RC}】{1/TURN}{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）：[{CB:1}]このユニットのアタックがヴァンガードにヒットした時、このユニットが♪♪状態なら、コストを払ってよい。払ったら、他のあなたのリアガードを１枚選び、手札に戻し、あなたの手札から１枚まで選び、{RC}にコールし、そのターン中、そのユニットの{POWER}5000。（コストを払わなくても、この能力は使えなくなる）",
+      "_hand": true
+    },
+    {
+      "from": "super:5746#3",
+      "_note": "Super mod hidden row G-CB01/025#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCB01_025EN",
+    "base_score": 183
+  }
+}

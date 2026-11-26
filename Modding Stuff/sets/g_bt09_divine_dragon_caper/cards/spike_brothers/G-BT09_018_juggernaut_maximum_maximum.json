@@ -1,0 +1,83 @@
+{
+  "code": "G-BT09/018",
+  "id": 22838,
+  "base": "BT01/020",
+  "ability_table": "BT09",
+  "name": "Juggernaut Maximum Maximum",
+  "name_jp": "ジャガーノート・マキシマム・マキシマム",
+  "reading_jp": "ジャガーノート・マキシマム・マキシマム",
+  "flavor": "",
+  "illustrator": "前河悠一",
+  "art": "../../art/printed/G-BT09_018_en.png",
+  "art_jp": "../../art/printed/G-BT09_018_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 32,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14757#0",
+      "_note": "Super mod row G-BT09/018#0 (their card 14757), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "{i:60}(Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "{i:60}（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンに表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[あなたの手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:14757#1",
+      "_note": "Super mod row G-BT09/018#1 (their card 14757), imported as is",
+      "text": "{AUTO}:When this unit is placed on {GC}, choose one of your grade 2 or less rear-guards, and you may have that unit get {POWER}10000 until end of turn. If you do, this unit gets {SHIELD}10000 until end of that battle, and at the end of that turn, put that rear-guard on the bottom of your deck.",
+      "text_jp": "{AUTO}：このユニットが{GC}に登場した時、あなたのグレード２以下のリアガードを１枚選び、そのターン中、{POWER}10000してよい。{POWER}10000したら、そのバトル中、このユニットの{SHIELD}10000し、そのターンの終了時、そのリアガードを山札の下に置く。",
+      "_hand": true
+    },
+    {
+      "from": "super:14757#2",
+      "_note": "Super mod hidden row G-BT09/018#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Giant"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT09_018EN",
+    "base_score": 183
+  }
+}

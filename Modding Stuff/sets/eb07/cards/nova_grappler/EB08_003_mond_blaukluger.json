@@ -1,0 +1,96 @@
+{
+  "code": "EB08/003",
+  "id": 14753,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Mond Blaukluger",
+  "name_jp": "モーント・ブラウクリューガー",
+  "reading_jp": "モーント・ブラウクリューガー",
+  "flavor": "The moon is an ever-changing presence. There will come a day when it will shine the brightest.",
+  "illustrator": "安達洋介",
+  "art": "../../art/printed/EB08_003_en.png",
+  "art_jp": "../../art/printed/EB08_003_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "BeamSlash_Red"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB01/034#2",
+      "entries": {
+        "steps[0].effects[1]": "BT08/039#1:steps[0].effects[1]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "triggers[0].filter_value": 13,
+        "steps[0].effects[0].amount": 10000,
+        "steps[0].effects[1].amount": 3
+      },
+      "_note": "EB01/034#2 LB4: vanguard +10000 and hidden row #3 until end of turn",
+      "text": "{AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):When a <<Nova Grappler>> rides this unit, choose your vanguard, and until end of turn, that unit gets {POWER}10000 and \"{AUTO}{{VC}}:[{CB:1}] When this unit attacks a vanguard, you may pay the cost. If you do, {STAND} all of your <<Nova Grappler>> rear-guards.\".",
+      "text_jp": "{AUTO}{LB:4}（あなたのダメージが４枚以上で有効）：《ノヴァグラップラー》がこのユニットにライドした時、あなたのヴァンガードを１枚選び、そのターン中、{POWER}10000し、『{AUTO}【{VC}】：[{CB:1}]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、あなたの《ノヴァグラップラー》のリアガードをすべて{STAND}する。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "BT02/009#1",
+      "set": {
+        "triggers[0].filter_value": 13,
+        "steps[0].effects[0].amount": 2000
+      },
+      "text": "{AUTO}{{VC}}:When this unit is boosted ({i:38}) by a <<Nova Grappler>>, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットが《ノヴァグラップラー》に{i:38}（ブースト）された時、そのバトル中、このユニットの{POWER}2000。",
+      "_todo": true,
+      "_auto": "same shape as BT02/009#1: <<Spike Brothers>>-><<Nova Grappler>> at triggers[0].filter_value; 3000->2000 at steps[0].effects[0].amount"
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    },
+    {
+      "from": "BT07/040#0",
+      "set": {
+        "kind": 0,
+        "triggers[0].event": 12,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].selects[0].filter_value": 13,
+        "steps[0].selects[0].number": 1
+      },
+      "_note": "hidden row #3 granted to the vanguard until end of turn",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "EB08_003EN",
+    "base_score": 209
+  },
+  "_note_rarity": "rarity 5 and flavor from the author's package DZ-BT11.2.3 (their correction of our EB08/003, 2026-11-06)"
+}

@@ -1,0 +1,55 @@
+{
+  "code": "D-PR/1116",
+  "id": 13636,
+  "base": "D-BT04/041",
+  "texture_base": "DZ-SD02/015",
+  "_base": "base = the card it is also regarded as (D-BT04/041 Rouse Wildmaster, Riley: Dark States draw trigger, power 4000, shield 5000, the same printed ability, its attack animation); stats as printed (no race); texture_base = DZ-SD02/015 (a trigger of the same nation and type with 2NBF faces) because the base has DD1 LTXF faces",
+  "name": "will+Dress Season2, Michiru Hazama",
+  "name_jp": "will+Dress Season2 廻間ミチル",
+  "reading_jp": "ウィルドレス シーズン2 ハザマミチル",
+  "flavor": "",
+  "flavor_jp": "",
+  "illustrator": "©VANGUARD will+Dress　Character Design ©2021-2023　CLAMP・ST illust:Kinema citrus",
+  "art": "art/D-PR_800EN.png",
+  "art_jp": "art/D-PR_1116_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Dark States",
+    "grade": 0,
+    "power": 4000,
+    "shield": 5000,
+    "rarity": 17,
+    "race": 0,
+    "race2": 0,
+    "skill": 1,
+    "persona": 0,
+    "trigger": 2,
+    "attack": "DarkMagic"
+  },
+  "copies": 4,
+  "_worker": "B_triggers",
+  "_printings": [
+    "D-PR/1117"
+  ],
+  "abilities": [
+    {
+      "from": "D-SS05/032#0",
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "steps[0].effects[0].amount": 2240
+      },
+      "text": "{CONT}:This card is also regarded as \"Rouse Wildmaster, Riley\".",
+      "text_jp": "{CONT}：このカードは「喚起の操獣師 ライリー」としても扱う。",
+      "_note": "Crossing Illumirays D-SS05/032#0 (\"{CONT}: During this fight, this card is also regarded as \"Truehearted Ruby\" and \"Everlasting Sapphire\"\": the only real circle-less \"also regarded as\", this card 0x230000, action 236, amount = card id) with its second name cleared and amount = 2240 = Rouse Wildmaster, Riley (D-BT04/041). Circle-less = everywhere, as printed (the unit versions D-BT10/011#0, DZ-BT03/001#0 are {VC} only). EN: the converter dropped everything but the quoted name (\"Rouse Wildmaster, Riley\"); written like the official D-PR/1114 text."
+    },
+    {
+      "from": "D-BT04/041#0",
+      "text": "{CONT}{{GC}}:If your opponent's vanguard is grade 3 or greater, this unit gets {SHIELD}5000.",
+      "text_jp": "{CONT}【{GC}】：相手のヴァンガードがグレード３以上なら、このユニットの{SHIELD}5000。",
+      "_note": "Rouse Wildmaster, Riley's own row D-BT04/041#0 unchanged (the same printed ability): CONT {GC}, condition kind 5 opponent's vanguard 0x20011 grade 3 or greater, this unit 0x210000 shield +5000."
+    }
+  ],
+  "_status": "exact"
+}

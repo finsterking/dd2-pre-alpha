@@ -1,0 +1,112 @@
+{
+  "code": "G-BT10/016",
+  "id": 25116,
+  "base": "BT02/070",
+  "ability_table": "BT09",
+  "name": "Conflagration Dragon, Gigant Flame",
+  "name_jp": "焼炎竜 ギガントフレイム",
+  "reading_jp": "焼炎竜 ギガントフレイム",
+  "flavor": "",
+  "illustrator": "full_atsushi",
+  "art": "../../art/printed/G-BT10_016_en.png",
+  "art_jp": "../../art/printed/G-BT10_016_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 10,
+    "grade": 2,
+    "power": 11000,
+    "shield": 5000,
+    "race": 41,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15586#0",
+      "_note": "Super mod row G-BT10/016#0 (their card 15586), imported as is; remapped steps[2].conditions[0].kind = 59, steps[2].conditions[0].zone = 0, steps[2].conditions[0].subject_value = 0, steps[2].conditions[0].count = 0, steps[2].conditions[0].count_compare = 0, steps[2].effects[0].action = 88, steps[2].effects[0].amount = __STATE1__, steps[2].effects_count = 2, steps[2].effects[1].index = 1, steps[2].effects[1].action = 919, steps[2].effects[1].target = 0x210000",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "steps[2].conditions[0].kind": 59,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].subject_value": 0,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].conditions[0].count_compare": 0,
+        "steps[2].effects[0].action": 88,
+        "steps[2].effects[0].amount": 3,
+        "steps[2].effects_count": 2,
+        "steps[2].effects[1].index": 1,
+        "steps[2].effects[1].action": 919,
+        "steps[2].effects[1].target": "0x210000",
+        "steps[1].selects[0].chooser": 256
+      },
+      "_close": "exact (Engorge as G-TCB01: chooser 256 = choose one or more; probe c3b_bt10_engorge_probe.py)",
+      "text": "{AUTO}{{VC}/{RC}}:Engorge (When this unit attacks, you may retire one or more of your other rear-guards. If you do, it is engorged until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：暴喰（アタック時、他のあなたのリアガードを１枚以上退却させてよい。退却させたら、そのターン中、暴喰状態になる）",
+      "_hand": true
+    },
+    {
+      "from": "super:15586#1",
+      "set": {
+        "steps[0].conditions[0].filter_value": 472,
+        "steps[0].conditions[1].filter": 8,
+        "steps[0].conditions[1].filter_value": 201
+      },
+      "_note": "Super row 15586#1: kind 6 no other Gaia vanguard (part 472) + kind 6 none of your other units with the engorged marker (filter 8 = 201) -> action 79 (cannot attack vanguards, D-BT07/052#0)",
+      "_close": "exact (action 79 retail; engorged = marker keyword 201)",
+      "text": "{CONT}{{VC}/{RC}}:If you do not have any other vanguards with \"Gaia\" in their card names, or engorged units, this unit cannot attack a vanguard.",
+      "text_jp": "{CONT}【{VC}/{RC}】：他のあなたの、「ガイア」を含むヴァンガードか暴喰状態のユニットがいないなら、このユニットはヴァンガードにアタックできない。",
+      "_hand": true
+    },
+    {
+      "from": "super:15586#2",
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002",
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].while_value": 0,
+        "steps[0].effects[0].cond_kind": 0,
+        "steps[0].effects[0].cond_filter": 8,
+        "steps[0].effects[0].cond_filter_value": 201,
+        "steps[0].effects[0].amount2": 5000
+      },
+      "_note": "Super row 15586#2: RC GB1, 918 CONT +5000 per your other unit (0x10006) with the engorged marker",
+      "_close": "exact (918 CONT, G test engine; as G-TCB01/060)",
+      "text": "{CONT}{{RC}}{GB:1}:This unit gets {POWER}5000 for each of your other engorged units.",
+      "text_jp": "{CONT}【{RC}】{GB:1}：他のあなたの暴喰状態のユニット１枚につき、このユニットの{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 201,
+        "kind": 0
+      },
+      "_note": "engorged (state 1) marker row: keyword 201",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dinodragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT10_016EN",
+    "base_score": 203
+  }
+}

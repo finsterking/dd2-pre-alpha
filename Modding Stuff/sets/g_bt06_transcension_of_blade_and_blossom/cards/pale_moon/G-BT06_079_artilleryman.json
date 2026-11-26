@@ -1,0 +1,95 @@
+{
+  "code": "G-BT06/079",
+  "id": 22399,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Artilleryman",
+  "name_jp": "アーティラリーマン",
+  "reading_jp": "アーティラリーマン",
+  "flavor": "",
+  "illustrator": "DESIGN: 伊藤彰 ILLUST: 榊原璃子",
+  "art": "../../art/printed/G-BT06_079_en.png",
+  "art_jp": "../../art/printed/G-BT06_079_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26377#0",
+      "set": {
+        "steps[0].conditions[0].kind": 1074,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "triggers[0].join": 1,
+        "triggers[0].event": 916,
+        "triggers[0].scope": 0,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].conditions_count": 0,
+        "steps[1].conditions[0].kind": 1080,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].count": 1,
+        "steps[1].conditions[0].count_compare": 1,
+        "steps[1].selects[0].zone": "0x300e5",
+        "steps[1].selects[0].grade_compare": 5
+      },
+      "_note": "Super row 26377#0 on event 916 (otherev.c E16: your rear-guard into your soul, any cause)",
+      "_close": "exact (E16 event 916 + E17 zone low 0xE5)",
+      "text": "{AUTO}{{VC}}{1/TURN}{GB:1}:When your rear-guard is put into your soul, you may put that card into your drop zone. If you do, choose up to one of your opponent's rear-guards with the same grade as that card, and retire it.",
+      "text_jp": "{AUTO}【{VC}】{1/TURN}{GB:1}：あなたのリアガードがソウルに置かれた時、そのカードをドロップゾーンに置いてよい。置いたら、そのカードのグレードと同じグレードの相手のリアガードを１枚まで選び、退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "super:26377#1",
+      "set": {
+        "triggers[0].event": 916,
+        "triggers[0].scope": 0,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].selects_count": 1,
+        "steps[0].selects[0].zone": "0x2e0000",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].effects_count": 1,
+        "steps[0].effects[0].action": 944,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].duration": 1
+      },
+      "_note": "Super row 26377#1 on event 916 (as #0): select 0 = the event card, action 944 on this unit EOT",
+      "_close": "exact (test engine action 944)",
+      "text": "{AUTO}{{VC}}{1/TURN}:When your rear-guard is put into your soul, increase this unit's {i:11} by the original {i:11} of the card put into your soul until end of turn.",
+      "text_jp": "{AUTO}【{VC}】{1/TURN}：あなたのリアガードがソウルに置かれた時、そのターン中、このユニットのパワーを増やす。増やす数値は、ソウルに置かれたカードの元々のパワーである。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT06_079EN",
+    "base_score": 209
+  }
+}

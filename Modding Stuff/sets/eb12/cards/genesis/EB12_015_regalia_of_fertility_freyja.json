@@ -1,0 +1,64 @@
+{
+  "code": "EB12/015",
+  "id": 9715,
+  "base": "BT09/029",
+  "ability_table": "BT09",
+  "name": "Regalia of Fertility, Freyja",
+  "name_jp": "豊穣の神器 フレイヤ",
+  "reading_jp": "豊穣の神器 フレイヤ",
+  "flavor": "",
+  "illustrator": "椿春雨",
+  "art": "../../art/printed/EB12_015_en.png",
+  "art_jp": "../../art/printed/EB12_015_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 52,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-LBT01/053#0",
+      "set": {
+        "triggers[0].event": 908,
+        "steps[0].effects[0].amount": 5000,
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].target": 1,
+        "steps[0].effects[1].action": 7,
+        "steps[0].effects[1].amount": 3
+      },
+      "_note": "D-LBT01/053#0 (RC: on an event, +N EOT) on event 908 (your vanguard performed Legion), +5000",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].effects[1]": "BT03/055#0:steps[0].effects[0]"
+      },
+      "text": "{AUTO}{{RC}}:[{CB:1}] When your vanguard Legion, you may pay the cost. If you do, {SC:3}, and this unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}]あなたのヴァンガードが双闘した時、コストを払ってよい。払ったら、{SC:3}し、そのターン中、このユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "EB12_015EN",
+    "base_score": 139
+  }
+}

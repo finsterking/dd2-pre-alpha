@@ -1,0 +1,127 @@
+{
+  "code": "TD14/001",
+  "id": 17441,
+  "base": "BT03/018",
+  "ability_table": "BT09",
+  "name": "Seeker, Sacred Wingal",
+  "name_jp": "探索者 セイクリッド・ういんがる",
+  "reading_jp": "探索者 セイクリッド・ういんがる",
+  "flavor": "",
+  "illustrator": "竜徹",
+  "art": "../../art/printed/TD14_001_en.png",
+  "art_jp": "../../art/printed/TD14_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 63,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/007#0",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT04/002#1:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].conditions[2]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "BT09/047#0:steps[0].costs[1]",
+        "steps[0].selects[0]": "BT04/075#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT04/002#0:steps[0].effects[0]",
+        "steps[0].effects[2]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].costs[1]"
+      ],
+      "set": {
+        "keyword": 0,
+        "active_kind": 0,
+        "active_value": 0,
+        "flags": 0,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].kind": 1007,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].conditions[2].zone": "0x60001",
+        "steps[0].conditions[2].filters": 0,
+        "steps[0].conditions[2].filter": 0,
+        "steps[0].conditions[2].filter_value": 0,
+        "steps[0].conditions[2].count": 4,
+        "steps[0].conditions[2].count_compare": 1,
+        "steps[0].costs[0].zone": "0x60001",
+        "steps[0].costs[0].cost": "0x4000b",
+        "steps[0].selects[0].filter_value": 17445,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 442,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].action": 441
+      },
+      "_note": "Legion (DZ-BT09/008#0's shape on BT09/007#0's ACT VC frame, no LB): conditions opponent's vanguard grade 3 or greater (DZ-BT04/002#1), 1007 (not performed Legion this stay on VC), four or more cards in the drop zone (kind 7 on 0x60001); cost four drop cards to the deck bottom (0x4000b on 0x60001); up to one \"Blaster Blade Seeker\" (id 17445) from the deck: 442 (record), 441 (attach as the mate), shuffle",
+      "text": "{ACT}{{VC}}:{i:55} \"Blaster Blade Seeker\" (If your opponent's vanguard is grade 3 or greater, this unit may return four cards from your drop zone into your deck once, search your deck for the specified card, and Legion)",
+      "text_jp": "{ACT}【{VC}】：{i:55} 「ブラスター・ブレード・探索者」（相手ヴァンガードがグレード３以上なら、このユニットは１度だけドロップゾーンから４枚山札に戻し、山札から指定カードを探し、双闘できる）",
+      "_hand": true
+    },
+    {
+      "from": "BT04/002#0",
+      "clear": [
+        "steps[0].conditions[0]",
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "triggers[0].join": 1,
+        "triggers[0].event": 483,
+        "triggers[1].join": 0,
+        "triggers[1].event": 0,
+        "steps[0].selects[0].filter": 2,
+        "steps[0].selects[0].filter_value": 404,
+        "steps[0].selects[0].grade": 2,
+        "steps[0].selects[0].grade_compare": 1,
+        "steps[0].selects[0].place": 1,
+        "steps[0].selects[0].number": "0x10002",
+        "steps[0].selects[0].chooser": 256
+      },
+      "_note": "BT04/002#0 (deck search, call, shuffle) on VC with event 483 (this unit performed Legion, legion.c): up to one grade 2 or greater card with Seeker (part 284) called to an open RC, shuffle",
+      "text": "{AUTO}{{VC}}:When this unit Legion, search your deck for up to one grade 2 or greater card with \"Seeker\" in its card name, call it to {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}【{VC}】：このユニットが双闘した時、あなたの山札からカード名に「探索者」を含むグレード２以上のカードを１枚まで探し、{RC}にコールし、その山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "BT04/018#1",
+      "text": "{AUTO}{{VC}}:When this unit attacks a vanguard, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}2000。",
+      "_todo": true,
+      "_preview": "same text as BT04/018#1"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Royal Beast"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "TD14_001EN",
+    "base_score": 203
+  }
+}

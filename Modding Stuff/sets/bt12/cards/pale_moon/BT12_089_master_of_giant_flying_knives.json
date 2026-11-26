@@ -1,0 +1,53 @@
+{
+  "code": "BT12/089",
+  "id": 14289,
+  "base": "BT09/018",
+  "ability_table": "BT09",
+  "name": "Master of Giant Flying Knives",
+  "name_jp": "巨大投げナイフの達人",
+  "reading_jp": "巨大投げナイフの達人",
+  "flavor": "",
+  "illustrator": "松島一夫",
+  "art": "../../art/printed/BT12_089_en.png",
+  "art_jp": "../../art/printed/BT12_089_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 32,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Thrust"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "PR/0056#0",
+      "set": {
+        "triggers[0].filter_value": 18
+      },
+      "text": "{AUTO}{{VC}/{RC}}:When your other grade 3 <<Pale Moon>> is placed on {RC}, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：他のあなたのグレード３の《ペイルムーン》が{RC}に登場した時、そのターン中、このユニットの{POWER}3000。",
+      "_note": "same shape as PR/0056#0 Dreadcharge Dragon (same text for <<Narukami>>; also PR/0063#0, PR/0108#0): VC/RC, event 120 (another of your units placed on RC) + trigger filters clan (0x10010) and grade = 3 (filter 22); <<Narukami>> 12 -> <<Pale Moon>> 18"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Giant"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT12_089EN",
+    "base_score": 209
+  }
+}

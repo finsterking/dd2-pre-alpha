@@ -1,0 +1,107 @@
+{
+  "code": "FC02/024",
+  "id": 32024,
+  "base": "BT09/002",
+  "ability_table": "BT09",
+  "name": "Blue Storm Marine General, Demetrius",
+  "name_jp": "蒼嵐水将 ディミトリウス",
+  "reading_jp": "蒼嵐水将 ディミトリウス",
+  "flavor": "",
+  "illustrator": "古賀あずさ",
+  "art": "../../art/printed/FC02_024_en.png",
+  "art_jp": "../../art/printed/FC02_024_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 1,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "entries": {
+        "steps[0].effects[0]": "BT09/092#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT08/039#1:steps[0].effects[1]"
+      },
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "flags": "0x10000",
+        "triggers[0].event": 5,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 16,
+        "triggers[0].filter_value": 22,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].selects[0].zone": "0x20001",
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].amount": 10000,
+        "steps[0].effects[0].duration": 1,
+        "steps[0].effects[1].amount": 2
+      },
+      "_note": "BT04/013#0 frame on event 5 (rode upon) + Aqua Force filter, LB4, [CB1] (may pay): your vanguard +10000 EOT and hidden row #2 until end of turn (fourth battle or more: draw two, retire an opponent's rear-guard)",
+      "text": "{AUTO}{LB:4}(This ability is active if you have four or more damage):[{CB:1}] When an <<Aqua Force>> rides this unit, you may pay the cost. If you do, choose your vanguard, and until end of turn, that unit gets {POWER}10000 and \"{AUTO}{{VC}}:When this unit attacks a vanguard, if it is the fourth battle of that turn or more, draw two cards, choose one of your opponent's rear-guards, and retire it.\".",
+      "text_jp": "{AUTO}{LB:4}（あなたのダメージが４枚以上で有効）：[{CB:1}]《アクアフォース》がこのユニットにライドした時、コストを払ってよい。払ったら、あなたのヴァンガードを１枚選び、そのターン中、{POWER}10000し、『{AUTO}【{VC}】：このユニットがヴァンガードにアタックした時、そのターンで４回目以降のバトル中なら、２枚引き、相手のリアガードを１枚選び、退却させる。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "BT04/018#1",
+      "text": "{AUTO}{{VC}}:When this unit attacks a vanguard, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}2000。",
+      "_todo": true,
+      "_preview": "same text as BT04/018#1"
+    },
+    {
+      "from": "TD07/005#0",
+      "entries": {
+        "steps[0].selects[0]": "BT01/002#0:steps[0].selects[0]",
+        "steps[0].effects[1]": "BT01/033#1:steps[0].effects[0]"
+      },
+      "set": {
+        "kind": 0,
+        "circle_count": 1,
+        "circle": 1,
+        "triggers[0].event": 12,
+        "steps[0].conditions[0].kind": 53,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 4,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps[0].effects[0].amount": 2
+      },
+      "_note": "hidden row #2 (granted by #0): VC attacks a vanguard (event 12), fourth battle or more: draw two, one of your opponent's rear-guards retired",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Aquaroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "-",
+    "img": "FC02_024EN",
+    "base_score": 209
+  }
+}

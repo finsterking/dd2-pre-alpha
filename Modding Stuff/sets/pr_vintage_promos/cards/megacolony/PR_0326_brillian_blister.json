@@ -1,0 +1,55 @@
+{
+  "code": "PR/0326",
+  "id": 27020,
+  "base": "BT04/062",
+  "ability_table": "BT09",
+  "name": "Brillian Blister",
+  "name_jp": "ブリリアン・ブリスター",
+  "reading_jp": "ブリリアン・ブリスター",
+  "flavor": "",
+  "illustrator": "前河悠一",
+  "art": "../../art/printed/PR_0326_en.png",
+  "art_jp": "../../art/printed/PR_0326_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 23,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 3,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26041#0",
+      "set": {
+        "steps[0].effects[0].action": 146,
+        "steps[0].effects[0].amount": 0
+      },
+      "_note": "Super 26041#0 (event 283, opponent's VG) with retail action 146 cannot stand (BT02/076#0), duration 1",
+      "_close": "INEXACT: action 146 is the retail 'cannot stand during the next stand phase' status; whether the exe also blocks a stand by effects in this turn with duration 1 is not proven",
+      "text": "{AUTO}:When this unit is placed on {GC} from hand, choose one of your opponent's vanguards, and that unit cannot {STAND} during that turn.",
+      "text_jp": "{AUTO}：このユニットが手札から{GC}に登場した時、相手のヴァンガードを１枚選び、そのターン中、そのユニットは{STAND}できない。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Insect"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "pr_0326",
+    "base_score": 203
+  }
+}

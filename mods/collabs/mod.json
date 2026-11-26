@@ -1,0 +1,78 @@
+﻿{
+    "schema":  "dd2-set-mod/v1",
+    "id":  "collabs",
+    "name":  "Collabs: Mushiking, Quintuplets, Love and Berry",
+    "version":  "1.0.1",
+    "enabled":  true,
+    "priority":  23,
+    "overlay_mode":  "additive",
+    "target_exe_sha256":  "e5a4d4bbecd8d403235b90e549beacaa0b1319f716b7398211070985bcf226e1",
+    "content_counts":  {
+                           "cards":  90,
+                           "abilities":  167,
+                           "packs":  0
+                       },
+    "asset_root":  "assets",
+    "requires":  [
+                     "shared"
+                 ],
+    "set_id":  "D-BT11",
+    "card_id_range":  [
+                          18001,
+                          18141
+                      ],
+    "fragments":  {
+                      "cards":  "data/cards.json",
+                      "abilities":  "data/abilities.json"
+                  },
+    "precompiled_card_rows":  {
+                                  "file":  "compiled/card_rows.bin",
+                                  "row_size":  172,
+                                  "sha256":  "1d5a4a5d5cd8f12260ed90960879669a5ad343b09fb93f6df25ef422109c6c17"
+                              },
+    "precompiled_ability_rows":  {
+                                     "file":  "compiled/ability_rows.bin",
+                                     "row_size":  7144,
+                                     "sha256":  "10c537485e88565d3b6d21dcd7b07a72c6c5b5735d0788dd9dbbc9834d7f5ea4"
+                                 },
+    "name_parts":  {
+                       "300":  {
+                                   "en":  "Berry",
+                                   "jp":  "ベリー"
+                               },
+                       "301":  {
+                                   "en":  "Love",
+                                   "jp":  "ラブ"
+                               }
+                   },
+    "tokens":  [
+                   {
+                       "card_id":  18020,
+                       "row":  5,
+                       "count":  1,
+                       "position":  21,
+                       "kind":  0,
+                       "note":  "D-BT11/EX20 Mushiking: King of the Beetles Machine"
+                   },
+                   {
+                       "card_id":  18071,
+                       "row":  0,
+                       "count":  1,
+                       "position":  21,
+                       "kind":  0,
+                       "note":  "D-BT12/EX31 The Quintuplets\u0027 Memories"
+                   },
+                   {
+                       "card_id":  18136,
+                       "row":  4,
+                       "count":  1,
+                       "position":  21,
+                       "kind":  0,
+                       "note":  "DZ-BT05/EX36 Love and Berry: Fashionable Witches Machine"
+                   }
+               ],
+    "notes":  [
+                  "1.0.0 (2026-11-13): donor DZ-LBT02.3.0 collabs as shipped (ids 18001-18141, labels 3000-3119, parts 300-301, crest tokens); needs engine 10.6.145+ (collab_mk / qq / lb); no shop pack",
+                  "1.0.1: ability rows of D-BT11/EX11, D-BT11/EX12, D-BT11/EX13, D-BT11/EX14, D-BT11/EX15, D-BT11/EX16, D-BT11/EX17, D-BT11/EX18, D-BT11/EX19 replaced (donor DZ-LBT02.3.1 (2026-11-13): Fern #2 = one select, name part 284 Frieren|Stark|Sein|Übel|Land|Heiter (engine 10.6.147 nameany.c); Mushiking Attack AUTO step 0 condition 1213 = resolves once)"
+              ]
+}

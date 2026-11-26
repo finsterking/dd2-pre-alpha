@@ -1,0 +1,68 @@
+{
+  "code": "G-BT03/008",
+  "id": 31538,
+  "base": "BT09/009",
+  "ability_table": "BT09",
+  "name": "Ambush Demon Stealth Dragon, Homura Raider",
+  "name_jp": "伏魔忍竜 ホムラレイダー",
+  "reading_jp": "伏魔忍竜 ホムラレイダー",
+  "flavor": "",
+  "illustrator": "touge369",
+  "art": "../../art/printed/G-BT03_008_en.png",
+  "art_jp": "../../art/printed/G-BT03_008_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:5445#1",
+      "_note": "Super mod row G-BT03/008#1 (their card 5445), imported as is; remapped steps[0].costs[1].filter_value = 31538",
+      "set": {
+        "steps[0].costs[1].filter_value": 31538
+      },
+      "text": "{ACT}{{VC}}:[{CB:2} & Choose a face down card named \"Ambush Demon Stealth Dragon, Homura Raider\" from your G zone, and turn it face up] If the number of face up cards in your G zone is two or more, until end of turn, this unit gets drive -1, and \"{AUTO}{{VC}}:At the end of the battle that this unit attacked a vanguard, choose one of your rear-guards. If you do, choose three of your rear-guards with the same card name as that unit, and you may return them to your deck. If you return three cards, {STAND} this unit. Shuffle your deck.\".",
+      "text_jp": "{ACT}【{VC}】：[{CB:2}，あなたのＧゾーンから裏の「伏魔忍竜 ホムラレイダー」を１枚選び、表にする]あなたのＧゾーンの表のカードが２枚以上なら、そのターン中、このユニットのドライブ－１し、『{AUTO}【{VC}】：このユニットがヴァンガードにアタックしたバトルの終了時、あなたのリアガードを１枚選ぶ。選んだら、そのユニットと同名のあなたのリアガードを３枚選び、山札に戻してよい。３枚戻したら、このユニットを{STAND}する。あなたの山札をシャッフルする。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:5445#2",
+      "_note": "Super mod hidden row G-BT03/008#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GBT03_008EN",
+    "base_score": 209
+  }
+}

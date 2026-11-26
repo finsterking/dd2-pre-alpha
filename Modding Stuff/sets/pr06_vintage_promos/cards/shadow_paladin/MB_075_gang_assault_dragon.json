@@ -1,0 +1,62 @@
+{
+  "code": "MB/075",
+  "id": 27337,
+  "base": "BT04/002",
+  "ability_table": "BT09",
+  "name": "Gang Assault Dragon",
+  "name_jp": "ギャングアサルト・ドラゴン",
+  "reading_jp": "ギャングアサルト・ドラゴン",
+  "flavor": "",
+  "illustrator": "前河悠一",
+  "art": "../../art/printed/MB_075_en.png",
+  "art_jp": "../../art/printed/MB_075_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 2,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17277#0",
+      "set": {
+        "triggers[0].filter": 19,
+        "triggers[0].filter_value": 1,
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002",
+        "triggers[0].event": 64,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0
+      },
+      "_note": "Super 17277#0 (RC GB1) on event 64 + trigger filter 19 <= 1 (your grade 1 or less unit placed on RC)",
+      "_close": "ok (inferred: event 64 = another unit; this unit itself is grade 2, so 'your unit' = another)",
+      "text": "{AUTO}{{RC}}{GB:1}:When your grade 1 or less unit is placed on {RC}, that unit and this unit get {POWER}2000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：あなたのグレード１以下のユニットが{RC}に登場した時、そのターン中、そのユニットとこのユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "PR",
+    "img": "mb_075",
+    "base_score": 203
+  }
+}

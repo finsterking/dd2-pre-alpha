@@ -1,0 +1,76 @@
+{
+  "code": "G-BT08/033",
+  "id": 22703,
+  "base": "BT02/019",
+  "ability_table": "BT09",
+  "name": "Reversal Star-vader, Nobelium",
+  "name_jp": "反転の星輝兵 ノーベリウム",
+  "reading_jp": "反転の星輝兵 ノーベリウム",
+  "flavor": "",
+  "illustrator": "まるえ",
+  "art": "../../art/printed/G-BT08_033_en.png",
+  "art_jp": "../../art/printed/G-BT08_033_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 27,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14486#0",
+      "_note": "Super mod row G-BT08/033#0 (their card 14486), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:14486#1",
+      "_note": "Super mod row G-BT08/033#1 (their card 14486), imported as is; remapped steps[0].conditions[0].filter_value = 217; row 2 given to your unit being attacked (0x250000), not this guardian",
+      "set": {
+        "steps[0].conditions[0].filter_value": 217,
+        "steps[1].effects[1].target": "0x250000"
+      },
+      "_close": "exact",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {GC} from hand, if you have a vanguard with \"Star-vader\" in its card name, you may pay the cost. If you do, call five cards from the top of your deck to {GC}. At the end of that battle, if that attack did not hit, your opponent chooses one of his or her rear-guards, and locks it.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが手札から{GC}に登場した時、あなたの「星輝兵」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、山札の上から５枚を{GC}にコールする。そのバトルの終了時、そのアタックがヒットしていなかったら、相手は自分のリアガードを１枚選び、呪縛する。",
+      "_hand": true
+    },
+    {
+      "from": "super:14486#2",
+      "_note": "Super mod hidden row G-BT08/033#2 (granted)",
+      "set": {
+        "steps[0].conditions[0].kind": 1077,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Fairy"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT08_033EN",
+    "base_score": 133
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "code": "G-BT09/093",
+  "id": 22913,
+  "base": "BT09/025",
+  "ability_table": "BT09",
+  "name": "Blue Wave Marine General, Damia",
+  "name_jp": "蒼波水将 ダミア",
+  "reading_jp": "蒼波水将 ダミア",
+  "flavor": "",
+  "illustrator": "まるえ",
+  "art": "../../art/printed/G-BT09_093_en.png",
+  "art_jp": "../../art/printed/G-BT09_093_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 1,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14829#0",
+      "_note": "Super row 14829#0 on event 25 (your vanguard attacks) + Blue Wave AND grade >= 3 (filter 18): SB1, your vanguard + another RG + this unit +2000 EOT",
+      "_close": "exact",
+      "set": {
+        "triggers[0].event": 25,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 2,
+        "triggers[0].filter": "0x10002",
+        "triggers[0].filter2": 18,
+        "triggers[0].filter2_value": 3,
+        "triggers[0].filter_value": 450
+      },
+      "text": "{AUTO}{{RC}}:[{SB:1}] When your grade 3 or greater vanguard with \"Blue Wave\" in its card name attacks, you may pay the cost. If you do, choose your vanguard and your other rear-guard, those units and this unit get {POWER}2000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：[{SB:1}]あなたの「蒼波」を含むグレード３以上のヴァンガードがアタックした時、コストを払ってよい。払ったら、他のあなたの、ヴァンガードとリアガードを１枚ずつ選び、そのターン中、それらのユニットとこのユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Aquaroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT09_093EN",
+    "base_score": 209
+  }
+}

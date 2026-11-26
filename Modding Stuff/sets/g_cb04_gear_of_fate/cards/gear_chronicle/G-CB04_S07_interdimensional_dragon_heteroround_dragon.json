@@ -1,0 +1,66 @@
+{
+  "code": "G-CB04/S07",
+  "id": 23537,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Interdimensional Dragon, Heteroround Dragon",
+  "name_jp": "時空竜 ヘテロラウンド・ドラゴン",
+  "reading_jp": "時空竜 ヘテロラウンド・ドラゴン",
+  "flavor": "",
+  "illustrator": "かわすみ",
+  "art": "../../art/printed/G-CB04_S07_en.png",
+  "art_jp": "../../art/printed/G-CB04_S07_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 12,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14618#0",
+      "_note": "Super mod row G-CB04/008#0 (their card 14618), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "{i:60}(Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "{i:60}（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンの表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:14618#1",
+      "_note": "Super mod row G-CB04/008#1 (their card 14618), imported as is",
+      "text": "{AUTO}:[{SB:1}] When this unit is placed on {GC}, if you have a vanguard with \"Chronojet\" in its card name, you may pay the cost. If you do, choose one of your opponent's rear-guards. Your opponent returns that unit to his or her deck, shuffles his or her deck, looks at the top card of his or her deck, and calls it to {RC}.",
+      "text_jp": "{AUTO}：[{SB:1}]このユニットが{GC}に登場した時、あなたの「クロノジェット」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、相手のリアガードを１枚選ぶ。相手はそのユニットを自分の山札に戻し、山札をシャッフルし、山札の上から１枚を見て、{RC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-CB04/008"
+}

@@ -1,0 +1,64 @@
+{
+  "code": "G-CHB02/057",
+  "id": 24307,
+  "base": "BT08/009",
+  "ability_table": "BT09",
+  "name": "Metalborg, Blacking Barrow",
+  "name_jp": "鋼闘機 ブラッキンバロー",
+  "reading_jp": "鋼闘機 ブラッキンバロー",
+  "flavor": "",
+  "illustrator": "HMK84",
+  "art": "../../art/printed/G-CHB02_057_en.png",
+  "art_jp": "../../art/printed/G-CHB02_057_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15520#0",
+      "_note": "Super mod row G-CHB02/057#0 (their card 15520), imported as is; remapped steps[0].conditions[1].filter_value = 413, steps[0].conditions[0].kind = 1093",
+      "set": {
+        "steps[0].conditions[1].filter_value": 413,
+        "steps[0].conditions[0].kind": 1093
+      },
+      "text": "{CONT}{{RC}}:If your vanguard with \"Metalborg\" in its card name is Legion, this unit gets {POWER}2000.",
+      "text_jp": "{CONT}【{RC}】：あなたの「鋼闘機」を含むヴァンガードが双闘しているなら、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:15520#1",
+      "_note": "Super mod row G-CHB02/057#1 (their card 15520), imported as is; remapped triggers[0].filter_value = 413",
+      "set": {
+        "triggers[0].filter_value": 413
+      },
+      "text": "{AUTO}{{RC}}:[{CB:1}] When your vanguard with \"Metalborg\" in its card name attacks, you may pay the cost. If you do, choose one of your vanguards, and increase its {i:11} by this unit's {i:11} until end of turn. Put this unit into your soul.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}]あなたの「鋼闘機」を含むヴァンガードがアタックした時、コストを払ってよい。払ったら、あなたのヴァンガードを１枚選び、そのターン中、パワーを増やす。増やす数値は、このユニットのパワーである。このユニットをソウルに置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCHB02_057EN",
+    "base_score": 208
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "code": "G-TCB02/053",
+  "id": 23353,
+  "base": "BT05/060",
+  "ability_table": "BT09",
+  "name": "Stealth Beast, Drench Serpent",
+  "name_jp": "忍獣 ドレンチサーペント",
+  "reading_jp": "忍獣 ドレンチサーペント",
+  "flavor": "",
+  "illustrator": "菊屋シロウ",
+  "art": "../../art/printed/G-TCB02_053_en.png",
+  "art_jp": "../../art/printed/G-TCB02_053_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 65,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31428#0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 1077,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "triggers[0].event": 121,
+        "triggers[0].scope": 0,
+        "steps[0].conditions[2].kind": 0,
+        "steps[0].conditions[2].zone": 0,
+        "steps[0].conditions[2].filters": 0,
+        "steps[0].conditions[2].filter": 0,
+        "steps[0].conditions[2].filter_value": 0,
+        "steps[0].conditions[2].count": 0,
+        "steps[0].conditions[2].count_compare": 0
+      },
+      "_note": "Super row 31428#0 on event 121 (end of the battle this unit boosted a vanguard), their attacked-vanguard check dropped",
+      "_close": "exact",
+      "text": "Shadowstitch-{AUTO}{{RC}}{GB:1}:[Put this unit on the bottom of your deck] At the end of the battle that your unit attacked a vanguard, if this unit is boosting ({i:38}), and if that attack did not hit, you may pay the cost. If you do, {CC:1}/{SC:1}, choose one of your units, and it gets {POWER}4000 until end of turn.",
+      "text_jp": "影縫-{AUTO}【{RC}】{GB:1}：[このユニットを山札の下に置く]あなたのユニットがヴァンガードにアタックしたバトルの終了時、このユニットがブーストしていて、そのアタックがヒットしていなかったら、コストを払ってよい。払ったら、{CC:1}/{SC:1}し、あなたのユニットを１枚選び、そのターン中、{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 68
+      },
+      "_close": "exact",
+      "_note": "Shadowstitch marker row: keyword 68 (the Shadowstitch row itself carries GB)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "gtcb02_053",
+    "base_score": 243
+  }
+}

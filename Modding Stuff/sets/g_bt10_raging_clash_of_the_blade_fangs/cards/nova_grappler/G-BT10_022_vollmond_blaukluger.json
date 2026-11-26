@@ -1,0 +1,79 @@
+{
+  "code": "G-BT10/022",
+  "id": 25122,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Vollmond Blaukluger",
+  "name_jp": "フォルモーント・ブラウクリューガー",
+  "reading_jp": "フォルモーント・ブラウクリューガー",
+  "flavor": "",
+  "illustrator": "安達洋介",
+  "art": "../../art/printed/G-BT10_022_en.png",
+  "art_jp": "../../art/printed/G-BT10_022_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only: Super row 15592#0 flagged",
+      "_close": "INEXACT: text only (numbers our cards never use: event 173)",
+      "text": "{AUTO}{LB:4}:[{CB:1}] When your unit with \"Blau\" in its card name rides this unit, you may pay the cost. If you do, choose one of your vanguards, until end of turn, it gets {POWER}10000, and \"{AUTO}{{VC}}:When this unit attacks a vanguard, if the number of {STAND} rear-guards you have is three or more, until end of that battle, your opponent cannot call sentinels from hand to {GC}.\".",
+      "text_jp": "{AUTO}{LB:4}：[{CB:1}]あなたの「ブラウ」を含むユニットがこのユニットにライドした時、コストを払ってよい。払ったら、あなたのヴァンガードを１枚選び、そのターン中、{POWER}10000し、『{AUTO}【{VC}】：このユニットがヴァンガードにアタックした時、あなたの{STAND}しているリアガードが３枚以上なら、そのバトル中、相手は自分の手札から守護者を{GC}にコールできない。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:15592#1",
+      "_note": "Super mod row G-BT10/022#1 (their card 15592), imported as is; remapped triggers[0].filter_value = 260, triggers[1].filter_value = 260, steps[0].costs[0].filter_value = 260",
+      "set": {
+        "triggers[0].filter_value": 260,
+        "triggers[1].filter_value": 260,
+        "steps[0].costs[0].filter_value": 260
+      },
+      "text": "{AUTO}{{VC}}:[{SB:1}]‐card with \"Blau\" in its card name] When the attack of your unit with \"Blau\" in its card name hits a vanguard, you may pay the cost. If you do, {CC:1}.",
+      "text_jp": "{AUTO}【{VC}】：[{SB:1}-「ブラウ」を含むカード]あなたの「ブラウ」を含むユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、{CC:1}。",
+      "_hand": true
+    },
+    {
+      "from": "super:15592#2",
+      "_note": "Super mod hidden row G-BT10/022#2 (granted)",
+      "set": {
+        "steps[0].conditions[0].filter": 912,
+        "steps[0].conditions[0].filter_value": 0
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT10_022EN",
+    "base_score": 209
+  }
+}

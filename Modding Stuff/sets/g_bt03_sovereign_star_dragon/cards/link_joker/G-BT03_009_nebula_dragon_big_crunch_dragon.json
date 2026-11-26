@@ -1,0 +1,62 @@
+{
+  "code": "G-BT03/009",
+  "id": 31539,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Nebula Dragon, Big Crunch Dragon",
+  "name_jp": "星雲竜 ビッグクランチ・ドラゴン",
+  "reading_jp": "星雲竜 ビッグクランチ・ドラゴン",
+  "flavor": "",
+  "illustrator": "竜徹",
+  "art": "../../art/printed/G-BT03_009_en.png",
+  "art_jp": "../../art/printed/G-BT03_009_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 25,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:5446#1",
+      "set": {
+        "steps[0].costs[1].filter_value": 31539,
+        "steps[1].effects[0].action": 906,
+        "steps[1].effects[1].action": 242
+      },
+      "_note": "Super row 5446#1: the opponent's rear-guards in the chosen column: noted to stay locked (bt17.c 906, their 941) BEFORE the lock (242), while the target set still holds them",
+      "text": "{ACT}{{VC}}{1/TURN}:[{CB:1} & Choose a face down card named \"Nebula Dragon, Big Crunch Dragon\" from your G zone, and turn it face up] If the number of face up cards in your G zone is two or more, choose one of your opponent's rear-guards, lock all of your opponent's rear-guards in the same column as that unit, and those cards cannot be unlocked during your opponent's next end phase. (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{CB:1}，あなたのＧゾーンから裏の「星雲竜 ビッグクランチ・ドラゴン」を１枚選び、表にする]あなたのＧゾーンの表のカードが２枚以上なら、相手のリアガードを１枚選び、そのユニットと同じ縦列にいる相手のリアガードをすべて呪縛し、そのカードは、次の相手のエンドフェイズ中、解呪されない。（呪縛されたカードは、裏向きになり何もできない。持ち主のターンの終わりに表に戻る）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GBT03_009EN",
+    "base_score": 139
+  }
+}

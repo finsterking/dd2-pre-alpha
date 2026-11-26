@@ -1,0 +1,107 @@
+{
+  "code": "D-PR/1439",
+  "id": 13694,
+  "base": "D-PR/676",
+  "name": "Sparkling Megatrick of the Crescent Moon",
+  "name_jp": "弧月煌めく大奇術",
+  "reading_jp": "コゲツキラメクダイキジュツ",
+  "flavor": "",
+  "flavor_jp": "此れより演ずるは、誰もが夢想だにしない一大奇術！",
+  "illustrator": "叶之明",
+  "art": "art/D-PR_1017EN.png",
+  "art_jp": "art/D-PR_1439_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Dark States",
+    "grade": 3,
+    "power": 0,
+    "shield": 0,
+    "rarity": 17,
+    "race": 0,
+    "race2": 0,
+    "skill": 0,
+    "persona": 0
+  },
+  "copies": 4,
+  "_worker": "C_de_ds_bg",
+  "_printings": [
+    "D-PR/1440"
+  ],
+  "abilities": [
+    {
+      "from": "D-PR/676#0",
+      "entries": {
+        "steps[0].selects[0]": "DZ-BT02/066#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "DZ-BT01/010#1:steps[0].effects[2]",
+        "steps[1].conditions[0]": "D-BT05/029#1:steps[0].conditions[0]",
+        "steps[1].effects[0]": "DZ-BT03/089#0:steps[0].effects[0]",
+        "steps[2].conditions[0]": "D-BT05/029#1:steps[0].conditions[0]",
+        "steps[2].selects[0]": "D-BT13/015#0:steps[1].selects[0]",
+        "steps[2].effects[0]": "D-PR/518#0:steps[0].effects[0]",
+        "steps[2].effects[1]": "D-BT13/015#0:steps[1].effects[1]",
+        "steps[2].effects[2]": "D-BT05/029#1:steps[0].effects[0]",
+        "steps[3].conditions[0]": "D-BT05/029#1:steps[0].conditions[0]",
+        "steps[3].selects[0]": "D-BT11/049#0:steps[0].selects[0]",
+        "steps[3].effects[0]": "D-BT11/049#0:steps[0].effects[0]",
+        "steps[3].effects[1]": "D-BT11/049#0:steps[0].effects[1]",
+        "steps[4].effects[0]": "D-PR/1128#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[0].costs[0]",
+        "steps[1].selects[0]",
+        "steps[1].effects[1]",
+        "steps[1].effects[2]"
+      ],
+      "set": {
+        "steps": 5,
+        "steps[0].conditions[0].filter_value": 703,
+        "steps[0].effects[0].target": "0x230000",
+        "steps[0].effects[0].action": 502,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[1].conditions[0].kind": 1124,
+        "steps[1].conditions[0].count": 0,
+        "steps[2].conditions[0].kind": 1124,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].effects[2].target": "0x20001",
+        "steps[3].conditions[0].kind": 1124,
+        "steps[3].conditions[0].count": 1,
+        "steps[3].selects[0].zone": "0x80001"
+      },
+      "_note": "Normal order (Footprints Marking Passage of Time D-PR/676#0 frame). Step 0: play condition 'you have a \"Masked Magician, Harri\" crest' (zone 0x480001 kind 5 filter 1 = 703, as D-PR/676 / Masquerade Bunny DZ-SS02/009), no cost; choice select 0x10004 (labels 1504/1505) and engine action 502 (remember the pick; target this card). Option 0 (engine condition 1124 count 0, steps 1-2): look at the top seven, choose up to one, put it into soul (action 22), shuffle, your vanguard (0x20001) +5000 until end of turn. Option 1 (1124 count 1, step 3): choose a card from your soul (zone 0x80001, mode 2), call it, the called card (0x1f0000) +5000 until end of turn (Storm Feather Owl D-BT11/049). Step 4: bind this card (High Five! D-PR/1128#0), unconditionally. The bind is done LAST (same end state: nothing in the options looks at the bind zone or this card) because 1124 matches 502's record by the card's version, which changes when the card moves: binding first would make 1124 fall back to the game's choice list, which option 0's look overwrites. 1124 instead of kind 18 for the same reason. 'Can be played from drop' = hidden CONT #2 (D-PR/1128#1).",
+      "text": "This card can be played from drop, and play this if you have a \"Masked Magician, Harri\" crest!\nBind this card, and perform one of the following.\n･Look at the top seven cards of your deck, choose up to one card from among them, put it into soul, shuffle the deck, and your vanguard gets {POWER}5000 until end of turn.\n･Choose a card from your soul, call it to {RC}, and it gets {POWER}5000 until end of turn.",
+      "text_jp": "このカードはドロップからでもプレイでき、あなたが「仮面の奇術師 ハリー」のクレストを持つならプレイできる！\nこのカードをバインドし、以下を１つ行う。\n・あなたの山札を上から７枚見て、１枚まで選び、ソウルに置き、山札をシャッフルし、そのターン中、あなたのヴァンガードの{POWER}5000。\n・あなたのソウルから１枚選び、{RC}にコールし、そのターン中、{POWER}5000。"
+    },
+    {
+      "from": "D-PR/676#1",
+      "_note": "identical to D-PR/676#1 (event 187 'discarded from hand while paying the cost for Stride'; choose one of your vanguards or hearts, zone 0x760001; action 157 amount 1 until end of turn = the next [CB] cost of that card's abilities reduced by 1).",
+      "text": "{AUTO}:When this card is discarded from hand while paying the cost for {i:30}, choose one of your vanguards or hearts, and until end of turn, reduce the next {i:8} cost you pay for that card's ability by (1).",
+      "text_jp": "{AUTO}：このカードが{i:30}のコストを払う際に手札から捨てられた時、あなたの、ヴァンガードかハーツを１枚選び、そのターン中、次にそのカードの能力のコストで払う{i:8}は(1)減る。"
+    },
+    {
+      "from": "D-PR/1128#1",
+      "_note": "no text: 'This card can be played from drop' (CONT, target 0x230000 action 178), as D-PR/1128 / D-PR/9003."
+    }
+  ],
+  "choices": [
+    {
+      "ability": 0,
+      "step": 0,
+      "label_ids": [
+        1504,
+        1505
+      ],
+      "options": [
+        {
+          "en": "Look at the top seven cards, put up to one into soul,\nand your vanguard gets {POWER}5000.",
+          "jp": "山札の上から７枚見て、１枚までソウルに置き、\nヴァンガードの{POWER}5000。"
+        },
+        {
+          "en": "Call a card from your soul to {RC},\nand it gets {POWER}5000.",
+          "jp": "ソウルから１枚選び、{RC}にコールし、\n{POWER}5000。"
+        }
+      ]
+    }
+  ],
+  "_status": "exact (engine v10.6.30: action 502 / condition 1124)"
+}

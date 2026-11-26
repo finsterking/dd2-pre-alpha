@@ -1,0 +1,81 @@
+{
+  "code": "BT16/052",
+  "id": 17852,
+  "base": "BT01/074",
+  "ability_table": "BT09",
+  "name": "Frozen Ogle",
+  "name_jp": "フローズン・オーグル",
+  "reading_jp": "フローズン・オーグル",
+  "flavor": "",
+  "illustrator": "瞑丸イヌチヨ",
+  "art": "../../art/printed/BT16_052_en.png",
+  "art_jp": "../../art/printed/BT16_052_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 10,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/002#0",
+      "clear": [],
+      "set": {
+        "triggers[0].join": 1,
+        "triggers[0].event": 123,
+        "triggers[1].join": 0,
+        "triggers[1].event": 0,
+        "steps[0].selects[0].number": "0x10002",
+        "steps[0].selects[0].place": 1,
+        "steps[0].selects[0].grade": 0,
+        "steps[0].selects[0].grade_compare": 0,
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "circle_count": 1,
+        "circle": 2,
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].conditions[0].kind": 1066,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "_note": "BT04/002#0 (deck search, call, shuffle) on event 123: [CB1 & put this unit into your soul] (may pay), condition 1066 (your vanguard performed Legion this turn), a card called to an open RC",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].costs[1]": "BT02/048#0:steps[0].costs[0]",
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "text": "{AUTO}{{RC}}:[{CB:1} & Put this unit into your soul] During the turn when your vanguard Legion, at the end of the battle that this unit attacked a vanguard, you may pay the cost. If you do, search your deck for a card, call it to an open {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}，このユニットをソウルに置く]あなたのヴァンガードが双闘したターン中、このユニットがヴァンガードにアタックしたバトルの終了時、コストを払ってよい。払ったら、あなたの山札から１枚探し、ユニットのいない{RC}にコールし、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Ogre"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT16_052EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "code": "BT17/S07",
+  "id": 12857,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Ultimate Raizer Dual-flare",
+  "name_jp": "アルティメットライザー・DF",
+  "reading_jp": "アルティメットライザー・DF",
+  "flavor": "",
+  "illustrator": "汐山このむ",
+  "art": "../../art/printed/BT17_S07_en.png",
+  "art_jp": "../../art/printed/BT17_S07_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-LBT01/053#0",
+      "entries": {
+        "steps[0].effects[0]": "PR/0079#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT09/007#0:steps[0].effects[0]",
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "steps[0].effects[1].amount": 5000,
+        "triggers[0].join": 1,
+        "triggers[0].event": 25,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "flags": 1,
+        "steps[0].conditions[0].kind": 1066,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "clear": [],
+      "_note": "D-LBT01/053#0's RC frame on event 25 (your vanguard attacks, D-BT01/026#0), 1066, once per turn: STAND this unit, +5000 EOT",
+      "text": "{AUTO}{{RC}}:During the turn that your vanguard Legion, when your vanguard attacks, {STAND} this unit, and this unit gets {POWER}5000 until end of turn. This ability cannot be used for the rest of that turn.",
+      "text_jp": "{AUTO}【{RC}】：あなたのヴァンガードが双闘したターン中、あなたのヴァンガードがアタックした時、このユニットを{STAND}し、そのターン中、このユニットの{POWER}5000。そのターン中、この能力は使えなくなる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "BT17/036"
+}

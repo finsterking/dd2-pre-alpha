@@ -1,0 +1,64 @@
+{
+  "code": "G-EB01/012",
+  "id": 31252,
+  "base": "BT08/009",
+  "ability_table": "BT09",
+  "name": "Cosmic Hero, Grandsub",
+  "name_jp": "宇宙勇機 グランサブ",
+  "reading_jp": "宇宙勇機 グランサブ",
+  "flavor": "",
+  "illustrator": "Kotakan",
+  "art": "../../art/printed/G-EB01_012_en.png",
+  "art_jp": "../../art/printed/G-EB01_012_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:5169#0",
+      "set": {
+        "triggers[0].event": 912,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "_note": "Super row 5169#0 (RC 1/turn GB1: power 13000+ -> a vanguard +4000 and a granted hit row EOT) on event 912 (this unit's power increased by your card's effect, gpower.c)",
+      "text": "{AUTO}{{RC}}{1/TURN}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):When this unit's {i:11} is increased due to an effect from one of your cards, if this unit's {i:11} is 13000 or greater, choose one of your vanguards, until end of turn, it gets {POWER}4000, and \"{AUTO}VC:When this unit's attack hits a vanguard, your opponent chooses one of his or her rear-guards, and retires it.\". (It does not activate from increases due to boosting or guarding)",
+      "text_jp": "{AUTO}【{RC}】{1/TURN}{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）：あなたのカードの効果で、このユニットのパワーが増加した時、このユニットのパワーが13000以上なら、あなたのヴァンガードを１枚選び、そのターン中、{POWER}4000し、『{AUTO}【{VC}】：このユニットのアタックがヴァンガードにヒットした時、相手は自分のリアガードを１枚選び、退却させる。』を与える。（ブーストとガードによる増加では発動しない）",
+      "_hand": true
+    },
+    {
+      "from": "super:5169#1",
+      "_note": "Super mod hidden row G-EB01/012#1 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "geb01_012",
+    "base_score": 208
+  }
+}

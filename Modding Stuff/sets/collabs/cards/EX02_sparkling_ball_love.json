@@ -1,0 +1,136 @@
+{
+  "code": "DZ-BT05/EX02",
+  "id": 18102,
+  "base": "DZ-BT05/095",
+  "name": "Sparkling Ball, Love",
+  "name_jp": "キラキラぶとうかい　ラブ",
+  "reading_jp": "キラキラブトウカイ　ラブ",
+  "flavor": "",
+  "flavor_jp": "",
+  "illustrator": "©SEGA",
+  "art": "art/DZ-BT05_EX02_jp.png",
+  "art_jp": "art/DZ-BT05_EX02_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Keter Sanctuary",
+    "grade": 3,
+    "power": 13000,
+    "shield": 0,
+    "race": 83,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "persona": 1,
+    "attack": "HeartMeteorite"
+  },
+  "copies": 4,
+  "_collab": "loveberry",
+  "_card_kind": "Normal Unit",
+  "_written": {
+    "hair_makeup": {
+      "code": "DZ-BT05/EX16",
+      "id": 18116,
+      "name": "Pretty Long Rolls"
+    },
+    "dress_up": {
+      "code": "DZ-BT05/EX20",
+      "id": 18120,
+      "name": "Cutie Pink Dress"
+    },
+    "footwear": {
+      "code": "DZ-BT05/EX32",
+      "id": 18132,
+      "name": "Pink Ribbon Heels"
+    }
+  },
+  "abilities": [
+    {
+      "from": "DZ-BT08/007#0",
+      "steps": {
+        "1": "DZ-BT08/007#0:0"
+      },
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT05/031#0:steps[0].conditions[1]",
+        "steps[1].conditions[0]": "DZ-BT05/031#0:steps[0].conditions[1]"
+      },
+      "set": {
+        "steps[0].conditions[0].zone": "0x490001",
+        "steps[0].conditions[0].filters": 3,
+        "steps[0].conditions[0].filter": "0x20001",
+        "steps[0].conditions[0].filter_value": 18116,
+        "steps[0].conditions[0].filter2": "0x20001",
+        "steps[0].conditions[0].filter2_value": 18120,
+        "steps[0].conditions[0].filter3": 1,
+        "steps[0].conditions[0].filter3_value": 18132,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0,
+        "steps[0].conditions[0].kind": 72,
+        "steps[0].conditions[0].count": 1,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps[1].conditions[0].zone": "0x490001",
+        "steps[1].conditions[0].filters": 3,
+        "steps[1].conditions[0].filter": "0x20001",
+        "steps[1].conditions[0].filter_value": 18116,
+        "steps[1].conditions[0].filter2": "0x20001",
+        "steps[1].conditions[0].filter2_value": 18120,
+        "steps[1].conditions[0].filter3": 1,
+        "steps[1].conditions[0].filter3_value": 18132,
+        "steps[1].conditions[0].grade": 0,
+        "steps[1].conditions[0].grade_compare": 0,
+        "steps[1].conditions[0].kind": 72,
+        "steps[1].conditions[0].count": 2,
+        "steps[1].conditions[0].count_compare": 1,
+        "steps": 2,
+        "steps[0].effects[0].action": 23,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].duration": 0,
+        "steps[1].effects[0].duration": 0
+      },
+      "text": "{CONT}:This card gets all of the following based on how many different Fashion Magic Cards in your order zone match this card.\n･One or more different cards - {CONT}{{VC}}:This unit gets drive 1.\n･Two or more different cards - {CONT}{{VC}}:This unit gets {POWER}5000. (Active on opponent's turn too)\n･Three or more different cards - {AUTO}{{VC}}:At the end of the battle this unit attacked, {COST}[{CB:1}], {STAND} all of your front row rear-guards, and if your opponent's vanguard is grade 3 or greater, the units {STAND} by this effect get {POWER}10000 until end of turn.",
+      "text_jp": "{CONT}：あなたのオーダーゾーンにある、このカードに書かれているオシャレまほうカードと同名のカードの種類により、このカードは以下すべてを得る。\n・１種類以上‐{CONT}【{VC}】：このユニットのドライブ１。\n・２種類以上‐{CONT}【{VC}】：このユニットの{POWER}5000。(相手ターンも有効)\n・３種類以上‐{AUTO}【{VC}】：このユニットがアタックしたバトル終了時、{COST}[{CB:1}]することで、あなたの前列のリアガードすべてを{STAND}させ、相手のヴァンガードがグレード３以上なら、そのターン中、この効果で{STAND}したユニットの{POWER}10000。",
+      "_note": "Printed as ONE bulleted {CONT} (\"this card gets all of the following\"): row #0 carries the whole text and is itself one of the bullets, row #1 is the text-only list of the written cards, the other bullets are text-less rows after it. Every bullet is an innate row with the printed condition in its own step 0 (a false step-0 condition = the card does not have that ability: an AUTO does not trigger, a CONT step does not apply), the layout the real Nilberis DZ-BT02/011#1 uses and that needs no grant status. #0 = the first two bullets, both {CONT}{VC} (CONT steps are independent): step 0 [1 or more] drive +1 (action 23 amount 1, as the CONT of D-BT10/011#1), step 1 [2 or more] {POWER}+5000, both turns (duration 0). Tier condition = the game's \"N or more cards with different card names\" count (kind 72, as \"your order zone has three or more different set orders\" DZ-BT05/031#0) on your order zone (0x490001) with the three written cards as name filters joined with OR (filter 1 | 0x20000, as D-BT02/065#0): Pretty Long Rolls 18116, Cutie Pink Dress 18120, Pink Ribbon Heels 18132."
+    },
+    {
+      "from": "DZ-BT07/081#1",
+      "_note": "text-only row: the three Fashion Magic Cards written on this card (printed as banners in the picture; JP list head / EN list tail). Ids in \"_written\" and registry.json \"fashion_magic_written\".",
+      "text": "Hair & Makeup Card: Pretty Long Rolls\nDress Up Card: Cutie Pink Dress\nFootwear Card: Pink Ribbon Heels",
+      "text_jp": "ヘア＆メイクアップカード：プリティたてロール\nドレスアップカード：キューティピンクドレス\nフットウェアカード：ピンクリボンヒール"
+    },
+    {
+      "from": "DZ-BT08/007#1",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT05/031#0:steps[0].conditions[1]",
+        "steps[0].effects[0]": "D-BT02/DSR01#1:steps[0].effects[0]",
+        "steps[1].conditions[0]": "DZ-BT07/048#1:steps[0].conditions[0]",
+        "steps[1].effects[0]": "D-BT12/020#0:steps[1].effects[0]"
+      },
+      "clear": [
+        "steps[0].costs[1]",
+        "steps[0].selects[0]",
+        "steps[0].effects[1]",
+        "steps[1].selects[0]",
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "steps[0].conditions[0].zone": "0x490001",
+        "steps[0].conditions[0].filters": 3,
+        "steps[0].conditions[0].filter": "0x20001",
+        "steps[0].conditions[0].filter_value": 18116,
+        "steps[0].conditions[0].filter2": "0x20001",
+        "steps[0].conditions[0].filter2_value": 18120,
+        "steps[0].conditions[0].filter3": 1,
+        "steps[0].conditions[0].filter3_value": 18132,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0,
+        "steps[0].conditions[0].kind": 72,
+        "steps[0].conditions[0].count": 3,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps[1].effects[0].amount": 10000
+      },
+      "_note": "third bullet, text-less innate {AUTO}{VC} (Crozard DZ-BT08/007#1 frame: event 11, COST CB1). Step 0: {STAND} all of your front row rear-guards (target 0x30007 action 17, Bruce D-BT02/DSR01#1). Step 1: if your opponent's vanguard is grade 3 or greater (kind 5 zone 0x20011, Synell DZ-BT07/048#1), \"the units {STAND} by this effect\" = the game's own target zone 0x570000 (the units this ability stood: store kind 0x13, as D-BT12/020#0 \"If you {STAND} two units, they get {POWER}5000\") get {POWER}10000 until end of turn. A front row rear-guard that was already {STAND} is not stood by the effect and gets nothing."
+    }
+  ],
+  "_status": "exact",
+  "_engine": "none (plain game data)",
+  "_test": "1 different written card in the order zone -> twin drive becomes 3 checks; 2 -> +5000 on both turns; 3 -> at the end of the battle this unit attacked pay CB1: every front row rear-guard stands; against a grade 3+ vanguard only the rear-guards that were at REST (really stood by it) show +10000 until end of turn, a rear-guard that had not attacked yet gets nothing."
+}

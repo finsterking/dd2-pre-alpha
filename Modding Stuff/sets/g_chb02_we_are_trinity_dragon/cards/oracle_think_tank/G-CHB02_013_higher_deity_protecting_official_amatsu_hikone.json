@@ -1,0 +1,82 @@
+{
+  "code": "G-CHB02/013",
+  "id": 24263,
+  "base": "BT01/019",
+  "ability_table": "BT09",
+  "name": "Higher Deity Protecting Official, Amatsu-hikone",
+  "name_jp": "神明護官 アマツヒコネ",
+  "reading_jp": "神明護官 アマツヒコネ",
+  "flavor": "",
+  "illustrator": "伊藤未生",
+  "art": "../../art/printed/G-CHB02_013_en.png",
+  "art_jp": "../../art/printed/G-CHB02_013_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15384#0",
+      "_note": "Super mod row G-CHB02/013#0 (their card 15384), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:15384#1",
+      "_note": "Super mod row G-CHB02/013#1 (their card 15384), imported as is",
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose one of your units that is being attacked, and it cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}：[あなたの手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされているユニットを１枚選び、そのバトル中、ヒットされない。",
+      "_hand": true
+    },
+    {
+      "from": "super:15384#2",
+      "_note": "Super mod row G-CHB02/013#2 (their card 15384), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}(Drop zone){GB:1} Oracle (Active when you have five or more cards in your hand):[{CB:1}] At the end of your turn, you may pay the cost. If you do, return this card to your hand, choose a card at random from your hand, and bind it face down.",
+      "text_jp": "{AUTO}【ドロップゾーン】{GB:1}神託（あなたの手札が５枚以上で有効）：[{CB:1}]あなたのターンの終了時、コストを払ってよい。払ったら、このカードをあなたの手札に戻し、手札からランダムに１枚選び、裏でバインドする。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 61
+      },
+      "_close": "exact",
+      "_note": "Oracle marker row: keyword 61 (filter 8 = 61 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GCHB02_013EN",
+    "base_score": 203
+  }
+}

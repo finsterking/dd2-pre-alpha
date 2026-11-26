@@ -1,0 +1,88 @@
+{
+  "code": "D-BT11/EX13",
+  "id": 18013,
+  "base": "D-BT11/047",
+  "name": "Rolling Driver",
+  "name_jp": "ローリングドライバー",
+  "reading_jp": "ローリングドライバー",
+  "flavor": "Throws the opponent up into the air, then catches it in mid-air and slams it into the ground head first.",
+  "flavor_jp": "",
+  "illustrator": "©SEGA",
+  "art": "art/D-BT13_EX13_en.png",
+  "art_jp": "art/D-BT11_EX13_jp.png",
+  "illust_art": "art/D-BT13_EX13_en.png",
+  "illust_crop": "80,56,270,270",
+  "stats": {
+    "nation": "Stoicheia",
+    "grade": 3,
+    "power": 0,
+    "shield": 0,
+    "race": 81,
+    "race2": 0,
+    "rarity": 2,
+    "persona": 0
+  },
+  "copies": 4,
+  "_collab": "mushiking",
+  "_card_kind": "Set Order",
+  "_en_print": "D-BT13/EX13EN",
+  "_note": "Attack set order. Its ability is not triggered by itself: the crest EX20 #3 \"uses\" it ({REST} it as a cost when a <Mushi> attacks). The crest forbids playing set orders, but without the crest this is an ordinary set order: give it the bare play row too (DZ-BT07/081#0). Bullet values: registry.json \"mushi_attack_cards\".",
+  "abilities": [
+    {
+      "from": "D-BT07/073#1",
+      "entries": {
+        "steps[0].conditions[0]": "D-BT07/073#1:steps[1].conditions[0]",
+        "steps[0].effects[0]": "D-BT11/033#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "D-BT11/033#0:steps[0].effects[0]",
+        "steps[1].conditions[0]": "D-BT07/073#1:steps[1].conditions[0]",
+        "steps[1].costs[0]": "DZ-BT01/001#0:steps[0].costs[0]",
+        "steps[1].effects[0]": "D-BT11/033#0:steps[0].effects[0]",
+        "steps[2].conditions[0]": "D-BT07/073#1:steps[1].conditions[0]",
+        "steps[2].conditions[1]": "D-BT07/073#1:steps[1].conditions[0]",
+        "steps[2].costs[0]": "D-BT03/104#0:steps[0].costs[0]",
+        "steps[2].effects[0]": "DZ-BT01/010#1:steps[0].effects[2]"
+      },
+      "clear": [
+        "steps[0].selects[0]",
+        "steps[1].selects[0]"
+      ],
+      "set": {
+        "keyword": 0,
+        "triggers[0].event": 650,
+        "steps[0].effects[0].target": "0x200000",
+        "steps[0].effects[0].cond_kind": 1210,
+        "steps[0].effects[0].cond_count": 20,
+        "steps[0].effects[1].target": "0x200000",
+        "steps[0].effects[1].cond_kind": 1211,
+        "steps[0].effects[1].cond_count": 81,
+        "steps[1].conditions[0].kind": 1212,
+        "steps[1].conditions[0].count": 18013,
+        "steps[1].conditions[0].count_compare": 0,
+        "steps[1].effects[0].target": "0x200000",
+        "steps[1].effects[0].action": 3,
+        "steps[1].effects[0].amount": 1,
+        "steps[2].conditions[0].kind": 1212,
+        "steps[2].conditions[0].count": 18013,
+        "steps[2].conditions[0].count_compare": 65536,
+        "steps[2].conditions[1].kind": 208,
+        "steps[2].conditions[1].count": 0,
+        "steps[2].conditions[1].count_compare": 0,
+        "steps[2].costs[0].filter_value": 18013,
+        "steps[2].effects[0].target": "0x200000",
+        "steps[0].conditions[0].kind": 1213,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "_note": "Operate-shaped AUTO {Order Zone} (Freischutz D-BT07/073#1, circle 8) without the Operate keyword, trigger = engine event 650 \"this Attack is used\", fired only by the crest EX20 #3 (action 591) at the card it {REST}ed. step 0 (no step condition, so the AUTO always resolves): {POWER}5000 until end of turn on the attacking unit (target 0x200000 = the battle's attacker) once per bullet that holds, each effect with its own cond_kind: engine 1210 = the attacker's printed Skill >= cond_count, 1211 = its Finishing Attack is race cond_count; step 1 (condition 1212 = Super Finishing Attack \"Rolling Driver\") optional {COST}[{CB:1}] -> the attacking unit gets {CRIT}1 until end of turn (action 3); step 2 (1212 AND kind 208 \"a Counter Blast was paid in this ability\") optional {COST}[discard a \"Rolling Driver\" from hand] -> it gets drive +1 until end of turn (action 23, Rezael DZ-BT01/010#1) v10.6.98 (user 2026-11-13: the Attack cards resolved twice): step 0 has the engine condition 1213 \"this card's use is waiting\" (set by action 591, taken by the first effect of this ability), so one use resolves this AUTO once.",
+      "text": "Attack-{AUTO}{Order Zone}:When this Attack is used, perform all of the following according to the attacking unit.\n･Skill20 or greater-That attacking unit gets {POWER}5000 until end of turn.\n･Finishing Attack is Throwing-That attacking unit gets {POWER}5000 until end of turn.\n･Super Finishing Attack is “Rolling Driver”-{COST}[{CB:1}], and that attacking unit gets {CRIT}1 until end of turn. Then, {COST}[discard a \"Rolling Driver\" from hand], and that attacking unit gets drive 1 until end of turn.",
+      "text_jp": "わざ－{AUTO}【オーダーゾーン】：このわざが使われた時、アタックしているユニットにより以下すべてを行う。\n・テクニック20以上‐そのターン中、そのアタックしているユニットの{POWER}5000。\n・必殺わざがナゲ‐そのターン中、そのアタックしているユニットの{POWER}5000。\n・超必殺わざが“ローリングドライバー”‐{COST}[{CB:1}]することで、そのターン中、そのアタックしているユニットの{CRIT}１。さらに{COST}[手札から「ローリングドライバー」を１枚捨てる]ことで、そのターン中、そのアタックしているユニットのドライブ１。"
+    },
+    {
+      "from": "DZ-BT07/081#0",
+      "_note": "the bare set order play row (kind 4, no steps, no text) every real set order has (Moon Gate DZ-BT07/081#0): without the crest this is an ordinary set order that can be played; with the crest EX20 its status 550 forbids playing it"
+    }
+  ],
+  "_status": "exact",
+  "_engine": "event 650, conditions 1210 / 1211 / 1212 / 1213 (DLL v10.6.98 (collab_mk.c)); used through the crest EX20 (action 591)",
+  "_test": "Hercules (EX03) attacks, rest Rolling Driver: +5000 twice, [CB1] = critical 2, then discard a Rolling Driver = one more drive check (as a vanguard). Each use resolves ONCE: one set of cost prompts, the power / effect applied once per bullet."
+}

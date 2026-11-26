@@ -1,0 +1,79 @@
+{
+  "code": "G-BT08/032",
+  "id": 22702,
+  "base": "BT09/071",
+  "ability_table": "BT09",
+  "name": "Punishment Deletor, Gieron",
+  "name_jp": "処刑する根絶者 ギヱロン",
+  "reading_jp": "処刑する根絶者 ギヱロン",
+  "flavor": "",
+  "illustrator": "funbolt",
+  "art": "../../art/printed/G-BT08_032_en.png",
+  "art_jp": "../../art/printed/G-BT08_032_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 2,
+    "power": 7000,
+    "shield": 5000,
+    "race": 6,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14485#0",
+      "set": {
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].cond_kind": 0,
+        "steps[0].effects[0].cond_filters": 1,
+        "steps[0].effects[0].cond_filter": 911,
+        "steps[0].effects[0].cond_filter_value": 1
+      },
+      "_note": "Super row 14485#0: CONT RC +1000 per face-down card (filter 911) in the opponent's bind zone (0x9000e) via action 918 (G test engine)",
+      "_close": "exact (918 CONT + filter 911, G test engine)",
+      "text": "{CONT}{{RC}}:This unit gets {POWER}1000 for each face down card in your opponent's bind zone.",
+      "text_jp": "{CONT}【{RC}】：相手のバインドゾーンの裏のカード１枚につき、このユニットの{POWER}1000。",
+      "_hand": true
+    },
+    {
+      "from": "super:14485#1",
+      "set": {
+        "triggers[0].filter_value": 406,
+        "steps[0].conditions[0].zone": "0x25000e",
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0,
+        "steps[0].conditions[0].subject_value": 0,
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 907,
+        "steps[0].conditions[0].filter_value": 2,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[0].kind": 5
+      },
+      "_note": "Super row 14485#1: end of the battle your Deletor vanguard attacked a vanguard: the opponent binds a card from their drop face down (243)",
+      "_close": "exact",
+      "text": "{AUTO}{{RC}}:At the end of the battle that your vanguard with \"Deletor\" in its card name attacked a vanguard, your opponent chooses a card from his or her drop zone, and binds it face down (vanish delete).",
+      "text_jp": "{AUTO}【{RC}】：あなたの「根絶者」を含むヴァンガードがヴァンガードにアタックしたバトルの終了時、相手は自分のドロップゾーンから１枚選び、裏でバインドする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Alien"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT08_032EN",
+    "base_score": 139
+  }
+}

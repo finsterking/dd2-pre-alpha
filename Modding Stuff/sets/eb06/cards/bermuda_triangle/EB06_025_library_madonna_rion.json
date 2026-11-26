@@ -1,0 +1,61 @@
+{
+  "code": "EB06/025",
+  "id": 17485,
+  "base": "BT02/075",
+  "ability_table": "BT09",
+  "name": "Library Madonna, Rion",
+  "name_jp": "ライブラリーマドンナ リオン",
+  "reading_jp": "ライブラリーマドンナ リオン",
+  "flavor": "",
+  "illustrator": "穂里みきね",
+  "art": "../../art/printed/EB06_025_en.png",
+  "art_jp": "../../art/printed/EB06_025_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT07/048#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 21
+      },
+      "_note": "BT07/048#0 (same text, Great Nature) with Bermuda Triangle; hidden row #1 = BT07/048#1 (action 65 amount 1)",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {VC} or {RC}, if you have a <<Bermuda Triangle>> vanguard, you may pay the cost. If you do, put the top card of your deck into your damage zone, and at the end of that turn, choose a card from your damage zone, return it to your deck, and shuffle your deck.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{VC}か{RC}に登場した時、あなたの《バミューダ△》のヴァンガードがいるなら、コストを払ってよい。払ったら、あなたの山札の上から１枚をダメージゾーンに置き、そのターンの終了時、あなたのダメージゾーンから１枚選び、山札に戻し、その山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "BT07/048#1",
+      "_note": "hidden row #1: at the end of the turn a damage card back to the deck, shuffle",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "EB06_025EN",
+    "base_score": 203
+  }
+}

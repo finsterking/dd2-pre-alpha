@@ -1,0 +1,103 @@
+{
+  "code": "EB06/003",
+  "id": 17463,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "PR♥ISM-Image, Vert",
+  "name_jp": "PR♥ISM-I ヴェール",
+  "reading_jp": "PR♥ISM-I ヴェール",
+  "flavor": "",
+  "illustrator": "たにはらなつき",
+  "art": "../../art/printed/EB06_003_en.png",
+  "art_jp": "../../art/printed/EB06_003_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB01/034#2",
+      "steps": {
+        "1": "EB01/034#2:0"
+      },
+      "entries": {
+        "steps[0].effects[0]": "BT09/012#1:steps[0].effects[0]",
+        "steps[0].selects[0]": "EB02/005#0:steps[0].selects[0]",
+        "steps[0].effects[1]": "EB02/005#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "steps": 2,
+        "triggers[0].filter_value": 21,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].selects[0].filter_value": 21,
+        "steps[0].selects[0].number": "0x20001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[1].effects[0].amount": 10000
+      },
+      "_note": "EB01/034#2 (a <<clan>> rides this unit) with LB4: step 0 draw + up to two of your other Bermuda rear-guards back to the hand, step 1 choose your vanguard +10000 until end of turn",
+      "text": "{AUTO}{LB:4}(This ability is active if you have four or more damage):When a <<Bermuda Triangle>> rides this unit, draw a card, choose up to two of your <<Bermuda Triangle>> rear-guards, return them to your hand, choose your vanguard, and that unit gets {POWER}10000 until end of turn.",
+      "text_jp": "{AUTO}{LB:4}（あなたのダメージが４枚以上で有効）：《バミューダ△》がこのユニットにライドした時、１枚引き、あなたの《バミューダ△》のリアガードを２枚まで選び、手札に戻し、あなたのヴァンガードを１枚選び、そのターン中、{POWER}10000。",
+      "_hand": true
+    },
+    {
+      "from": "BT07/083#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "steps[0].conditions[0].zone": "0x30001",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 16,
+        "steps[0].conditions[0].filter_value": 21,
+        "steps[0].conditions[0].count": 4,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps[0].effects[0].action": 1,
+        "steps[0].effects[0].amount": 2000,
+        "steps[0].effects[0].amount2": 0
+      },
+      "_note": "BT07/083#0 (CONT, during your turn) on VC with four or more Bermuda rear-guards -> +2000 (as BT14's gp_count)",
+      "text": "{CONT}{{VC}}:During your turn, if the number of <<Bermuda Triangle>> rear-guards you have is four or more, this unit gets {POWER}2000.",
+      "text_jp": "{CONT}【{VC}】：あなたのターン中、あなたの《バミューダ△》のリアガードが４枚以上なら、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "BT09/002#2",
+      "_note": "Lord (BT09/002#2)",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "EB06_003EN",
+    "base_score": 183
+  }
+}

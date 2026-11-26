@@ -1,0 +1,66 @@
+{
+  "code": "G-FC02/007",
+  "id": 22157,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Interdimensional Dragon, Chronoscommand Revolution",
+  "name_jp": "時空竜 クロノスコマンド・レヴォリューション",
+  "reading_jp": "時空竜 クロノスコマンド・レヴォリューション",
+  "flavor": "",
+  "illustrator": "DaisukeIzuka",
+  "art": "../../art/printed/G-FC02_007_en.png",
+  "art_jp": "../../art/printed/G-FC02_007_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 12,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:25931#1",
+      "set": {
+        "steps[0].costs[1].filter_value": 22157,
+        "steps[1].conditions[0].filter_value": 31101,
+        "steps[2].conditions[0].filter_value": 31101,
+        "steps[3].conditions[0].filter_value": 31101,
+        "steps[2].selects[0].filter": 913,
+        "steps[2].selects[0].filter_value": 0
+      },
+      "_note": "Super row 25931#1: the opponent's rear-guards to the deck bottom; with 'Chronoscommand Dragon' face up you choose up to two RGs and the others (filter 913 value 0) go to the deck bottom, else all of yours",
+      "_close": "exact (filter 913, G test engine)",
+      "text": "{AUTO}{GB:2}:[{CB:1} & Choose a face down card named \"Interdimensional Dragon, Chronoscommand Revolution\" from your G zone, and turn it face up] When this unit is placed on {VC}, you may pay the cost. If you do, your opponent puts all of his or her rear-guards on the bottom of his or her deck in any order. Then, if you have a face up card named \"Interdimensional Dragon, Chronoscommand Dragon\" in your G zone, choose up to two of your rear-guards, and put all of your rear-guards other than those units on the bottom of your deck in any order, and if you do not, put all of your rear-guards on the bottom of your deck in any order.",
+      "text_jp": "{AUTO}{GB:2}：[{CB:1}，Ｇゾーンから裏の「時空竜 クロノスコマンド・レヴォリューション」を１枚選び、表にする]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、相手は自分のリアガードをすべて山札の下に好きな順番で置く。さらに、Ｇゾーンの表の「時空竜 クロノスコマンド・ドラゴン」があるなら、あなたは自分のリアガードを２枚まで選び、そのユニット以外のあなたのリアガードをすべて山札の下に好きな順番で置き、ないなら、あなたは自分のリアガードをすべて山札の下に好きな順番で置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "gfc02_007",
+    "base_score": 139
+  }
+}

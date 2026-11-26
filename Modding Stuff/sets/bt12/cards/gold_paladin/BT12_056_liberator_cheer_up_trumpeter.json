@@ -1,0 +1,88 @@
+{
+  "code": "BT12/056",
+  "id": 14256,
+  "base": "BT09/038",
+  "ability_table": "BT09",
+  "name": "Liberator, Cheer Up Trumpeter",
+  "name_jp": "解放者 チアーアップ・トランペッター",
+  "reading_jp": "解放者 チアーアップ・トランペッター",
+  "flavor": "",
+  "illustrator": "齋藤タヶオ",
+  "art": "../../art/printed/BT12_056_en.png",
+  "art_jp": "../../art/printed/BT12_056_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 9,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0,
+    "attack": "Sound1"
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT09/028#0",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_todo": true,
+      "_preview": "same text as BT09/028#0"
+    },
+    {
+      "from": "BT02/048#0",
+      "entries": {
+        "steps[1].selects[0]": "EB01/034#2:steps[0].selects[0]",
+        "steps[1].effects[0]": "BT08/039#1:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[1].conditions[0]"
+      ],
+      "set": {
+        "steps[1].selects[0].filters": 1,
+        "steps[1].selects[0].filter": 2,
+        "steps[1].selects[0].filter_value": 193,
+        "steps[1].effects[0].amount": 2
+      },
+      "_note": "BT02/048#0 (ACT RC [soul]); step 1: your vanguard with Liberator gets hidden row #2 (action 88)",
+      "text": "{ACT}{{RC}}:[Put this unit into your soul] Choose your vanguard with \"Liberator\" in its card name, and until end of turn, that unit gets \"{AUTO}{{VC}}:When your <<Gold Paladin>> is placed on {RC} from your deck, this unit gets {POWER}3000 until end of turn\".",
+      "text_jp": "{ACT}【{RC}】：[このユニットをソウルに置く]あなたのカード名に「解放者」を含むヴァンガードを１枚選び、そのターン中、『{AUTO}【{VC}】：あなたの《ゴールドパラディン》が山札から{RC}に登場した時、そのターン中、このユニットの{POWER}3000。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "BT03/041#0",
+      "entries": {
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]"
+      },
+      "set": {
+        "kind": 0,
+        "flags": 0,
+        "triggers[0].filter_value": 6,
+        "steps[0].effects[0].amount": 3000,
+        "triggers[0].event": 256
+      },
+      "text": "",
+      "text_jp": "",
+      "_note": "hidden row (no printed text) granted to the vanguard: VC, event 256 (your other unit placed on {RC} from your deck, real D-BT12/082#0) + trigger filter 16 = 6 (same dispatcher case as event 64, clan filter real on BT03/041#0), +3000 until end of turn",
+      "_hidden": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT12_056EN",
+    "base_score": 209
+  }
+}

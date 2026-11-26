@@ -1,0 +1,66 @@
+{
+  "code": "BT15/051",
+  "id": 17651,
+  "base": "BT09/036",
+  "ability_table": "BT09",
+  "name": "History Liberator, Merron",
+  "name_jp": "歴史の解放者 メロン",
+  "reading_jp": "歴史の解放者 メロン",
+  "flavor": "Learn from history, read the currents, and dictate heaven's will.",
+  "illustrator": "種田和宏",
+  "art": "../../art/printed/BT15_051_en.png",
+  "art_jp": "../../art/printed/BT15_051_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 32,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB02/015#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "triggers[0].event": 210,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].conditions[0].filter_value": 6,
+        "steps[0].effects[0].target_number": 5,
+        "steps[1].selects[0].filters": 2,
+        "steps[1].selects[0].filter": "0x10010",
+        "steps[1].selects[0].filter_value": 6,
+        "steps[1].selects[0].filter2": 18,
+        "steps[1].selects[0].filter2_value": 3
+      },
+      "_note": "EB02/015#0 (look, a card revealed to the hand, shuffle) on event 210 (placed on RC from your deck, as real BT07/041#0 / EB03/028#0) with a GP vanguard: look at five, up to one grade 3 or greater Gold Paladin (filters clan AND grade >=). The printed EN card (art/bt15/printed) and the JP text (山札から(R)に登場した時) both say 'from your deck'; the EN API text copied into `text` leaves it out",
+      "text": "{AUTO}: When this unit is placed on {RC} from your deck, if you have a <<Gold Paladin>> vanguard, look at five cards from the top of your deck, search for up to one grade 3 or greater <<Gold Paladin>> from among them, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}：このユニットが山札から{RC}に登場した時、あなたの《ゴールドパラディン》のヴァンガードがいるなら、あなたの山札の上から５枚見て、グレード３以上の《ゴールドパラディン》を１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Giant"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT15_051EN",
+    "base_score": 209
+  }
+}

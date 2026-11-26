@@ -1,0 +1,56 @@
+{
+  "code": "EB11/020",
+  "id": 9520,
+  "base": "BT04/002",
+  "ability_table": "BT09",
+  "name": "Witch of Godly-speed, Emel",
+  "name_jp": "神速の魔女 エメル",
+  "reading_jp": "神速の魔女 エメル",
+  "flavor": "",
+  "illustrator": "チェロキー",
+  "art": "../../art/printed/EB11_020_en.png",
+  "art_jp": "../../art/printed/EB11_020_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT03/019#0",
+      "set": {
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 2,
+        "steps[0].conditions[0].count": 2,
+        "steps[0].conditions[0].count_compare": 1
+      },
+      "_note": "BT03/019#0 (VC/RC: attacks, the opponent's rear-guards counted (kind 7 on 0x3000e), +3000 EOB) counting their grade 0 rear-guards, two or more",
+      "text": "{AUTO}{{VC}/{RC}}:When this unit attacks, if the number of grade 0 rear-guards your opponent has is two or more, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：このユニットがアタックした時、相手のグレード０のリアガードが２枚以上なら、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "EB11_020EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "code": "G-EB01/009",
+  "id": 31249,
+  "base": "BT08/001",
+  "ability_table": "BT09",
+  "name": "Enigman Tornado",
+  "name_jp": "イニグマン・トルネード",
+  "reading_jp": "イニグマン・トルネード",
+  "flavor": "",
+  "illustrator": "DaisukeIzuka",
+  "art": "../../art/printed/G-EB01_009_en.png",
+  "art_jp": "../../art/printed/G-EB01_009_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 6,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:5166#0",
+      "_note": "Super mod row G-EB01/009#0 (their card 5166), imported as is",
+      "text": "{AUTO}{{VC}}:At the beginning of your attack step, if this unit's {i:11} is 19000 or greater, until end of that battle, this unit gets \"{AUTO}{{VC}}:[{CB:1} & {SB:1} & Choose two cards from your hand, and discard them] When this unit's attack hits a vanguard, you may pay the cost. If you do, choose a card named \"Enigman Storm\" from your soul, ride it as {STAND}, choose one of your vanguards, and it gets {POWER}10000 until end of turn.\".",
+      "text_jp": "{AUTO}【{VC}】：あなたのアタックステップ開始時、このユニットのパワーが19000以上なら、そのバトル中、このユニットは『{AUTO}【{VC}】：[{CB:1}，{SB:1}，あなたの手札から２枚選び、捨てる]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、あなたのソウルから「イニグマン・ストーム」を１枚選び、{STAND}でライドし、あなたのヴァンガードを１枚選び、そのターン中、{POWER}10000。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:5166#1",
+      "_note": "Super mod row G-EB01/009#1 (their card 5166), imported as is; remapped steps[0].costs[0].filter_value = 420",
+      "set": {
+        "steps[0].costs[0].filter_value": 420
+      },
+      "text": "{ACT}{{VC}}:[Choose a card with \"Enigman\" in its card name from your hand, and put it into your soul] This unit gets {POWER}4000 until end of turn.",
+      "text_jp": "{ACT}【{VC}】：[あなたの手札からカード名に「イニグマン」を含むカードを１枚選び、ソウルに置く]そのターン中、このユニットの{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "super:5166#2",
+      "_note": "Super mod hidden row G-EB01/009#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Alien"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "geb01_009",
+    "base_score": 208
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "code": "D-PR/1271",
+  "id": 13649,
+  "base": "DZ-BT08/006",
+  "name": "Stab Magician, Knilfade",
+  "name_jp": "刺衝の奇術師 ニルフェード",
+  "reading_jp": "スタブ・マジシャン ニルフェード",
+  "flavor": "The blade cast forth surpasses sound and bathes\nin thunderous applause.",
+  "flavor_jp": "放つ刃は音を超え、万雷の喝采を浴びるのだ。",
+  "illustrator": "祀花よう子",
+  "art": "art/D-PR_908EN.png",
+  "art_jp": "art/D-PR_1271_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": "Dark States",
+    "grade": 1,
+    "power": 8000,
+    "shield": 5000,
+    "rarity": 17,
+    "race": 7,
+    "race2": 0,
+    "skill": 1,
+    "persona": 0,
+    "attack": "Thrust"
+  },
+  "copies": 4,
+  "_worker": "C_de_ds_bg",
+  "_printings": [
+    "D-PR/1272"
+  ],
+  "abilities": [
+    {
+      "from": "DZ-SS11/022#0",
+      "entries": {
+        "steps[0].conditions[0]": "D-PR/518#0:steps[0].conditions[0]",
+        "steps[0].effects[0]": "DZ-BT06/021#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "DZ-SS11/022#0:steps[0].effects[1]"
+      },
+      "set": {
+        "steps[0].effects[0].amount": 18
+      },
+      "_note": "Corvoll DZ-SS11/022#0 frame (CONT, no circle, 'this card gets all of the following'). Condition: you have a vanguard with only <<Pale Moon>> for its clan (kind 85 count 18, Tougue D-PR/518). Effects: this card is only from <<Pale Moon>> (action 318 amount 18, as Kasin DZ-BT06/021 for Narukami) and gets the hidden AUTO #2 (action 88 amount 2 on 0x230000). The draw AUTO #1 is NOT granted (2026-11-01 fix, user: it never triggered): the AUTO trigger check walks the LIVE card's ability handles (trigger_check_card 0x140314d10), and a CONT grant is dropped when its card changes zone and only comes back at the next CONT update, so a granted 'when this card is put into soul from hand' AUTO is gone when event 264 fires. #1 is an innate AUTO carrying the Pale Moon condition itself (as Driveout Dragon DZ-BT11/034#2).",
+      "text": "{CONT}:If you have a vanguard with only 《Pale Moon》 for its clan, this card is only from 《Pale Moon》, and it gets all of the following.\n･{AUTO}:When this card is put into soul from hand by your card's ability, if you have a grade 3 or greater vanguard with \"Luquier\" in its card name, {COST}[{CB:1}], and draw a card.\n･{AUTO}{Soul}:When your rear-guard is put into soul for the cost of a vanguard's ability, if your opponent's vanguard is grade 3 or greater, and you do not have a rear-guard with the same card name as this card, {COST}[{SB:2} cards other than this card], call this card to {RC}, and it gets {POWER}5000 until end of turn. If you persona rode this turn, it gets {POWER}10000 instead of 5000.",
+      "text_jp": "{CONT}：あなたのヴァンガードのクランが《ペイルムーン》のみなら、このカードは、《ペイルムーン》のみに属し、以下すべてを得る。\n・{AUTO}：このカードがあなたのカードの能力で手札からソウルに置かれた時、あなたのヴァンガードが「ルキエ」を含むグレード３以上なら、{COST}[{CB:1}]することで、１枚引く。\n・{AUTO}【ソウル】：あなたのリアガードがヴァンガードの能力のコストでソウルに置かれた時、相手のヴァンガードのグレードが３以上で、このカードと同名のあなたのリアガードがいないなら、{COST}[このカード以外を{SB:2}]することで、このカードを{RC}にコールし、そのターン中、{POWER}5000。このターンにあなたがペルソナライドしているなら、5000ではなく10000。"
+    },
+    {
+      "from": "D-BT10/009#0",
+      "entries": {
+        "steps[0].conditions[0]": "D-BT05/029#1:steps[0].conditions[0]",
+        "steps[0].conditions[1]": "D-PR/1036#0:steps[0].conditions[0]",
+        "steps[0].conditions[2]": "D-PR/518#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "kind": 2,
+        "triggers[0].event": 264,
+        "steps[0].conditions_count": 3,
+        "steps[0].conditions[0].kind": 1103,
+        "steps[0].conditions[0].subject": 30,
+        "steps[0].conditions[0].subject_value": 0,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].conditions[1].filter_value": 55
+      },
+      "_note": "innate AUTO, no circle (kind 2, like Faxuan D-BT11/069#0; NOT granted by #0, see #0's note): Hanada Halfway D-BT10/009#0 frame (COST [CB1], draw a card) with event 264 (fired by FightActPutSoul state 5, 0x140335af7, for every card put into soul from RC or hand, whatever the source - the dispatcher case is plain 'this card', so a cost of your rear-guard's ability (Silver Thorn, Rising Dragon) counts too) and three conditions: engine 1103 subject 30 (THIS card has no 'put into soul from RC' record this turn, history type 30 SelfCardPutSoulFromRearguard, written before event 264 fires; excludes the RC half of event 264), grade 3 or greater vanguard with \"Luquier\" (55, zone 0x20009, Variance Ray Dragon D-PR/1036) and vanguard with only <<Pale Moon>> for its clan (#0's condition, Tougue D-PR/518#0)."
+    },
+    {
+      "from": "DZ-BT08/026#0",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT03/011#0:steps[1].conditions[0]",
+        "steps[0].conditions[1]": "DZ-BT08/026#0:steps[0].conditions[0]",
+        "steps[0].effects[1]": "D-BT11/049#0:steps[0].effects[1]",
+        "steps[0].effects[2]": "D-BT11/049#0:steps[0].effects[1]"
+      },
+      "set": {
+        "kind": 0,
+        "triggers[0].event": 97,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "steps[0].conditions[0].count_compare": "0x10000",
+        "steps[0].costs[0].cost": "0x20002",
+        "steps[0].effects[2].cond_kind": 218
+      },
+      "_note": "hidden AUTO {Soul} granted by #0: Whiteout Wulberus DZ-BT08/026#0 frame (soul circle; no rear-guard with the same card name as this card = kind 6 zone 0x30055; COST [SB N cards other than this card] = cost zone 6, here 0x20002; call this card, select 0x230000 mode 2). Event 97 'your other rear-guard is put into your soul by your vanguard's ability during your turn' (Bubetsuu D-BT04/005). Conditions: opponent's vanguard grade 3+ (zone 0x20011) AND no same-name rear-guard. Effects: call, the called card (0x1f0000, Storm Feather Owl D-BT11/049) +5000 until end of turn, and +5000 more if you persona rode this turn (cond_kind 218, Magnolia Patriarch DZ-BT08/013#1) = +10000 instead of +5000. APPROX: event 97 is 'by your vanguard's ability during your turn' (cost or effect), the text 'for the cost of a vanguard's ability' (any turn, either vanguard); the game has no 'put into soul for a cost' event."
+    }
+  ],
+  "_status": "near exact: #1 innate AUTO (hand -> soul by any card's ability or cost; misses only if this card was also put into soul from RC earlier the same turn); #2 granted AUTO triggers when your rear-guard is put into soul by your vanguard's ability during your turn (event 97), cost or not"
+}

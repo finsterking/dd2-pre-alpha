@@ -1,0 +1,75 @@
+{
+  "code": "G-TCB01/024",
+  "id": 22234,
+  "base": "BT01/035",
+  "ability_table": "BT09",
+  "name": "Stealth Dragon, Kegareshinmyo",
+  "name_jp": "忍竜 ケガレシンミョウ",
+  "reading_jp": "忍竜 ケガレシンミョウ",
+  "flavor": "",
+  "illustrator": "koji",
+  "art": "../../art/printed/G-TCB01_024_en.png",
+  "art_jp": "../../art/printed/G-TCB01_024_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:26090#0",
+      "_note": "Super mod row G-TCB01/024#0 (their card 26090), imported as is; remapped triggers[0].grade = 0, triggers[0].event = 914, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0",
+      "set": {
+        "triggers[0].grade": 0,
+        "triggers[0].event": 914,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "text": "{AUTO}{{RC}}:Afterimage (When your opponent puts a bound card into his or her hand, if your hand has six or less cards, you may return this unit to your hand)",
+      "text_jp": "{AUTO}【{RC}】：残影（バインドされているカードが相手の手札に加えられた時、あなたの手札が６枚以下なら、このユニットを手札に戻してよい）",
+      "_hand": true
+    },
+    {
+      "from": "super:26090#1",
+      "_note": "Super mod row G-TCB01/024#1 (their card 26090), imported as is",
+      "text": "{AUTO}{GB:1}:When this unit is placed on {RC}, choose up to one of your other units, and it gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}{GB:1}：このユニットが{RC}に登場した時、他のあなたのユニットを１枚まで選び、そのターン中、{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "super:26090#2",
+      "_note": "Super mod row G-TCB01/024#2 (their card 26090), imported as is; remapped steps[1].selects[0].filter = 8, steps[1].selects[0].filter_value = 65",
+      "set": {
+        "steps[1].selects[0].filter": 8,
+        "steps[1].selects[0].filter_value": 65
+      },
+      "text": "{AUTO}:[{CB:1} & {SB:1}] When this unit is placed on {VC}, you may pay the cost. If you do, look at five cards from the top of your deck, search for up to one card with the afterimage ability from among them, reveal it to your opponent, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}：[{CB:1}，{SB:1}]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、山札の上から５枚見て、残影能力を持つカードを１枚まで探し、相手に見せ、手札に加え、その山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "gtcb01_024",
+    "base_score": 183
+  }
+}

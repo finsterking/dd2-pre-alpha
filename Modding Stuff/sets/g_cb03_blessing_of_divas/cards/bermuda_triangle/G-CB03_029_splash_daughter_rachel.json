@@ -1,0 +1,82 @@
+{
+  "code": "G-CB03/029",
+  "id": 22629,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Splash Daughter, Rachel",
+  "name_jp": "水滴の愛娘 レイチェル",
+  "reading_jp": "水滴の愛娘 レイチェル",
+  "flavor": "",
+  "illustrator": "mado*pen",
+  "art": "../../art/printed/G-CB03_029_en.png",
+  "art_jp": "../../art/printed/G-CB03_029_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31312#0",
+      "_note": "Super mod row G-CB03/029#0 (their card 31312), imported as is; remapped triggers[0].event = 159, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0, steps = 1",
+      "clear": [
+        "steps[1].effects[0]",
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "triggers[0].event": 159,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps": 1
+      },
+      "text": "{AUTO}{{VC}/{RC}}:Harmony (When your other unit is placed in the same column as this unit, both units become in harmony until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：♪♪（他のあなたのユニットが同じ縦列に登場した時、そのターン中、双方を♪♪状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:31312#1",
+      "_note": "Super mod row G-CB03/029#1 (their card 31312), imported as is; remapped triggers[0].event = 159, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0",
+      "set": {
+        "triggers[0].event": 159,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "text": "{AUTO}{{VC}}:[{CB:2}] When this unit becomes in harmony, you may pay the cost. If you do, choose up to one of your rear-guards, return it to your hand, and this unit gets {POWER}6000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:2}]このユニットが♪♪状態になった時、コストを払ってよい。払ったら、あなたのリアガードを１枚まで選び、手札に戻し、そのターン中、このユニットの{POWER}6000。",
+      "_hand": true
+    },
+    {
+      "from": "super:31312#2",
+      "_note": "Super mod hidden row G-CB03/029#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCB03_029EN",
+    "base_score": 203
+  }
+}

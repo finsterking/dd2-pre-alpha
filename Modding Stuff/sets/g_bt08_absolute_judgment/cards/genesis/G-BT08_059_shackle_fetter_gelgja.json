@@ -1,0 +1,61 @@
+{
+  "code": "G-BT08/059",
+  "id": 22729,
+  "base": "BT09/030",
+  "ability_table": "BT09",
+  "name": "Shackle Fetter, Gelgja",
+  "name_jp": "枷の戒め ゲルギャ",
+  "reading_jp": "枷の戒め ゲルギャ",
+  "flavor": "",
+  "illustrator": "Eclosion",
+  "art": "../../art/printed/G-BT08_059_en.png",
+  "art_jp": "../../art/printed/G-BT08_059_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 52,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14511#0",
+      "_note": "Super mod row G-BT08/059#0 (their card 14511), imported as is",
+      "text": "{AUTO}:Revelation-{RC}(When this unit is placed on the specified circle, look at the top card of your deck, and you may put that card into your soul. If you do, {REST} one of your rear-guards)",
+      "text_jp": "{AUTO}：天啓-{RC}（指定サークルに登場時、山札の上を見て、そのカードをソウルに置いてよい。置いたら、あなたのリアガードを１枚{REST}する）",
+      "_hand": true
+    },
+    {
+      "from": "super:14511#1",
+      "_note": "Super mod row G-BT08/059#1 (their card 14511), imported as is; remapped steps[1].conditions[0].filter_value = 447, steps[2].conditions[0].filter_value = 447",
+      "set": {
+        "steps[1].conditions[0].filter_value": 447,
+        "steps[2].conditions[0].filter_value": 447
+      },
+      "text": "{ACT}(Soul):[Put this card on the bottom of your deck] Choose one of your rear-guards, {STAND} it, and it gets {POWER}3000 until end of turn. If you have a vanguard with \"Fenrir\" in its card name, {SC:2}, choose one of your units, and it gets {POWER}3000 until end of turn.",
+      "text_jp": "{ACT}【ソウル】：[このカードを山札の下に置く]あなたのリアガードを１枚選び、{STAND}し、そのターン中、{POWER}3000。あなたの「フェンリル」を含むヴァンガードがいるなら、{SC:2}し、あなたのユニットを１枚選び、そのターン中、{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT08_059EN",
+    "base_score": 139
+  }
+}

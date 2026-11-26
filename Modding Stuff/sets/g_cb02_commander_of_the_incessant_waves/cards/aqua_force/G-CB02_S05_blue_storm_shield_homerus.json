@@ -1,0 +1,59 @@
+{
+  "code": "G-CB02/S05",
+  "id": 21155,
+  "base": "BT08/019",
+  "ability_table": "BT09",
+  "name": "Blue Storm Shield, Homerus",
+  "name_jp": "蒼嵐の盾 ホメロス",
+  "reading_jp": "蒼嵐の盾 ホメロス",
+  "flavor": "",
+  "illustrator": "碧風羽",
+  "art": "../../art/printed/G-CB02_S05_en.png",
+  "art_jp": "../../art/printed/G-CB02_S05_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 1,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:7263#0",
+      "_note": "Super mod row G-CB02/011#0 (their card 7263), imported as is",
+      "text": "{CONT}:Sentinel(You may only have up to four cards with \"{CONT}:Sentinel\" in a deck.)",
+      "text_jp": "{CONT}：守護者（守護者はデッキに４枚までしか入れることができない）",
+      "_hand": true
+    },
+    {
+      "from": "super:7263#1",
+      "_note": "Super mod row G-CB02/011#1 (their card 7263), imported as is; remapped steps[0].conditions[0].filter_value = 401",
+      "set": {
+        "steps[0].conditions[0].filter_value": 401
+      },
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, if you have a vanguard with \"Blue Storm\" in its card name, you may pay the cost. If you do, choose up to one of your units that is being attacked, and that unit cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}：[あなたの手札から１枚選び、捨てる]このユニットが{GC}に登場した時、あなたのカード名に「蒼嵐」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、あなたのアタックされているユニットを１枚まで選び、そのバトル中、そのユニットは、ヒットされない。",
+      "_hand": true
+    },
+    {
+      "from": "super:7263#2",
+      "_note": "Super mod row G-CB02/011#2 (their card 7263), imported as is; remapped steps[0].conditions[1].filter_value = 401",
+      "set": {
+        "steps[0].conditions[1].filter_value": 401
+      },
+      "text": "{AUTO}{{RC}}Wave-3rd time or more (This ability is active during the specified battles of each turn):[{SB:1}] At the end of the battle that this unit boosted ({i:38}), if you have a vanguard with \"Blue Storm\" in its card name, you may pay the cost. If you do, return this unit to your hand.",
+      "text_jp": "{AUTO}【{RC}】連波-３回目以降（各ターンの指定されたバトルで有効）：[{SB:1}]このユニットが{i:38}（ブースト）したバトルの終了時、あなたのカード名に「蒼嵐」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、このユニットを手札に戻す。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-CB02/011"
+}

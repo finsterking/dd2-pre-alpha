@@ -1,0 +1,64 @@
+{
+  "code": "G-BT04/102",
+  "id": 31842,
+  "base": "BT08/014",
+  "ability_table": "BT09",
+  "name": "Hollyhock Knight",
+  "name_jp": "ホリーホックナイト",
+  "reading_jp": "ホリーホックナイト",
+  "flavor": "",
+  "illustrator": "モレシャン",
+  "art": "../../art/printed/G-BT04_102_en.png",
+  "art_jp": "../../art/printed/G-BT04_102_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/020#0",
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "circle": 2,
+        "steps[0].effects_count": 1,
+        "steps[0].conditions_count": 2,
+        "steps[0].conditions[0].kind": 1013,
+        "steps[0].conditions[1].index": 1,
+        "steps[0].conditions[1].kind": 1011,
+        "steps[0].effects[0].amount2": 2000,
+        "steps[0].effects[0].replace": 910,
+        "steps[0].effects[0].replace_value": 0
+      },
+      "_note": "BT04/020#0 shape: CONT RC, your turn (1011) + your vanguard is Legion (1013): +2000 per rear-guard with a VC unit's name (action 56 + gc1.c filter 910)",
+      "text": "{CONT}{{RC}}:During your turn, if your vanguard is Legion, this unit gets {POWER}2000 for each of your rear-guards with the same card name as a unit on your {VC}.",
+      "text_jp": "{CONT}【{RC}】：あなたのターン中、あなたのヴァンガードが双闘しているなら、あなたの {VC}にいるユニットと同名のリアガード１枚につき、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT04_102EN",
+    "base_score": 208
+  }
+}

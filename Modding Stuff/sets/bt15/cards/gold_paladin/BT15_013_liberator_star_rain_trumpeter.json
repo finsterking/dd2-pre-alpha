@@ -1,0 +1,62 @@
+{
+  "code": "BT15/013",
+  "id": 17613,
+  "base": "BT09/036",
+  "ability_table": "BT09",
+  "name": "Liberator, Star Rain Trumpeter",
+  "name_jp": "解放者 スターレイン・トランペッター",
+  "reading_jp": "解放者 スターレイン・トランペッター",
+  "flavor": "The real star will always show up later! Ta-da!",
+  "illustrator": "竜徹",
+  "art": "../../art/printed/BT15_013_en.png",
+  "art_jp": "../../art/printed/BT15_013_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 9,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB03/028#0",
+      "entries": {
+        "steps[0].costs[0]": "BT05/022#0:steps[0].costs[0]",
+        "steps[0].effects[0]": "BT04/002#0:steps[0].effects[1]",
+        "steps[0].effects[1]": "EB03/028#0:steps[0].effects[0]"
+      },
+      "set": {
+        "triggers[0].event": 2,
+        "steps[0].costs[0].zone": "0x300001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 263
+      },
+      "_note": "EB03/028#0 (look at the top card, up to one GP to an open RC, rest bottom; GP vanguard, may pay) on event 2 with the cost 'a Blaster Blade Liberator from your drop zone or soul (zone 0x30) on top of your deck' (type 0xA, BT05/022#0) and the printed shuffle first",
+      "text": "{AUTO}:[Choose a card named \"Blaster Blade Liberator\" from your drop zone or soul, and put it on the top of your deck] When this unit is placed on {RC}, if you have a <<Gold Paladin>> vanguard, you may pay the cost. If you do, shuffle your deck, look at the top card of your deck, search for up to one <<Gold Paladin>> from among them, call it to an open {RC}, and put the rest on the bottom of your deck.",
+      "text_jp": "{AUTO}：[あなたの、ドロップゾーンかソウルから「ブラスター・ブレード・解放者」を１枚選び、山札の上に置く]このユニットが{RC}に登場した時、あなたの《ゴールドパラディン》のヴァンガードがいるなら、コストを払ってよい。払ったら、あなたの山札をシャッフルし、その山札の上から１枚見て、《ゴールドパラディン》を１枚まで探し、ユニットのいない{RC}にコールし、残りのカードを山札の下に置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "BT15_013EN",
+    "base_score": 209
+  }
+}

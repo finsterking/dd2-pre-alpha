@@ -1,0 +1,68 @@
+{
+  "code": "D-PR/573",
+  "id": 18080,
+  "base": "D-PR/662",
+  "name": "The Quintessential Quintuplets",
+  "name_jp": "五等分の花嫁",
+  "reading_jp": "ゴトウブンノハナヨメ",
+  "flavor": "",
+  "flavor_jp": "",
+  "illustrator": "©春場ねぎ・講談社／映画「五等分の花嫁」製作委員会",
+  "art": "art/D-PR_291_en.png",
+  "art_jp": "art/D-PR_573_jp.png",
+  "illust_crop": "58,6,292,270",
+  "stats": {
+    "nation": 0,
+    "grade": 0,
+    "power": 6000,
+    "shield": 5000,
+    "race": 82,
+    "race2": 0,
+    "rarity": 17,
+    "skill": 1,
+    "persona": 0,
+    "attack": "HeartMeteorite"
+  },
+  "copies": 4,
+  "_collab": "quintuplets",
+  "_card_kind": "Normal Unit",
+  "_en_print": "D-PR/291EN",
+  "abilities": [
+    {
+      "from": "DZ-BT01/094#0",
+      "entries": {
+        "steps[0].conditions[0]": "DZ-BT01/094#0:steps[0].conditions[0]",
+        "steps[0].effects[0]": "DZ-BT01/094#0:steps[0].effects[0]"
+      },
+      "set": {
+        "kind": 2,
+        "circle_count": 0,
+        "circle": 0,
+        "circle2": 0,
+        "keyword": 0,
+        "flags": 0,
+        "steps": 1,
+        "triggers[0].event": 327853,
+        "triggers[0].grade": 1,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 7,
+        "triggers[0].filter_value": 82,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[0].join": 1,
+        "steps[0].conditions_count": 1,
+        "steps[0].costs_count": 0,
+        "steps[0].selects_count": 0,
+        "steps[0].effects_count": 1
+      },
+      "_note": "Tonia DZ-BT01/094#0 (rode upon, went second, draw) with Boulder Axe Dragon DZ-BT01/079#0's trigger \"rode upon by a grade N card\" (event 173, grade = 1) + filter race 82 on the riding unit",
+      "text": "{AUTO}:When this unit is rode upon by a grade 1 <Quintuplet>, if you went second, draw a card.",
+      "text_jp": "{AUTO}：このユニットがグレード１の〈五つ子〉にライドされた時、あなたが後攻なら、１枚引く。"
+    }
+  ],
+  "_status": "exact",
+  "_engine": "none (game values only)",
+  "_test": [
+    "rode upon by a grade 1 of another race: no draw"
+  ]
+}

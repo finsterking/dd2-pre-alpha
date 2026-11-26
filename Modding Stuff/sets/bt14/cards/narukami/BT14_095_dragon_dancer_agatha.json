@@ -1,0 +1,66 @@
+{
+  "code": "BT14/095",
+  "id": 17395,
+  "base": "BT09/097",
+  "ability_table": "BT09",
+  "name": "Dragon Dancer, Agatha",
+  "name_jp": "ドラゴンダンサー アガタ",
+  "reading_jp": "ドラゴンダンサー アガタ",
+  "flavor": "",
+  "illustrator": "伊藤未生",
+  "art": "../../art/printed/BT14_095_en.png",
+  "art_jp": "../../art/printed/BT14_095_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/005#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT04/010#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].selects[0]": "BT09/092#0:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT09/092#0:steps[0].effects[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "circle_count": 1,
+        "circle": 2,
+        "triggers[0].event": 328,
+        "steps[0].conditions[0].filter_value": 12,
+        "steps[0].costs[0].cost": "0x10002",
+        "steps[0].selects[0].filter_value": 12,
+        "steps[0].selects[0].chooser": 0
+      },
+      "_note": "BT02/005#0 on RC, event 328, Narukami vanguard, [SB1]: another Narukami +3000 EOT",
+      "text": "{AUTO}{{RC}}:[{SB:1}] When your opponent's rear-guard is put into the drop zone due to an effect from one of your cards, if you have a <<Narukami>> vanguard, you may pay the cost. If you do, choose one of your other <<Narukami>>, and that unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：[{SB:1}]あなたのカードの効果で、相手のリアガードがドロップゾーンに置かれた時、あなたの《なるかみ》のヴァンガードがいるなら、コストを払ってよい。払ったら、他のあなたの《なるかみ》を１枚選び、そのターン中、{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT14_095EN",
+    "base_score": 209
+  }
+}

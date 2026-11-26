@@ -1,0 +1,59 @@
+{
+  "code": "EB06/019",
+  "id": 17479,
+  "base": "EB02/006",
+  "ability_table": "BT09",
+  "name": "PR♥ISM-Image, Rosa",
+  "name_jp": "PR♥ISM-I ローザ",
+  "reading_jp": "PR♥ISM-I ローザ",
+  "flavor": "",
+  "illustrator": "たにはらなつき",
+  "art": "../../art/printed/EB06_019_en.png",
+  "art_jp": "../../art/printed/EB06_019_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT08/040#2",
+      "set": {
+        "steps[0].conditions[0].zone": "0x290001",
+        "steps[0].conditions[0].filters": 2,
+        "steps[0].conditions[0].filter": 16,
+        "steps[0].conditions[0].filter_value": 21,
+        "steps[0].conditions[0].filter2": 8,
+        "steps[0].conditions[0].filter2_value": 26,
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "BT08/040#2 (attacks -> +N EOB if) with: you have a Bermuda vanguard or rear-guard (zone 0x29 VC+RC) with a Limit Break ability (filter 8 keyword 26), +3000",
+      "text": "{AUTO}{{VC}/{RC}}:When this unit attacks, if you have a <<Bermuda Triangle>> vanguard or rear-guard with {LB:4}, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：このユニットがアタックした時、あなたの{LB:4}を持つ《バミューダ△》の、ヴァンガードかリアガードがいるなら、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "EB06_019EN",
+    "base_score": 203
+  }
+}

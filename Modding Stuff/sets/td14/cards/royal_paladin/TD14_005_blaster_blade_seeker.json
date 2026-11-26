@@ -1,0 +1,65 @@
+{
+  "code": "TD14/005",
+  "id": 17445,
+  "base": "BT01/002",
+  "ability_table": "BT09",
+  "name": "Blaster Blade Seeker",
+  "name_jp": "ブラスター・ブレード・探索者",
+  "reading_jp": "ブラスター・ブレード・探索者",
+  "flavor": "",
+  "illustrator": "DESIGN: 伊藤彰 ILLUST: 竜徹",
+  "art": "../../art/printed/TD14_005_en.png",
+  "art_jp": "../../art/printed/TD14_005_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]",
+        "steps[0].selects[0]": "BT04/005#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT01/033#1:steps[0].effects[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].conditions[0].filter_value": 404,
+        "steps[0].selects[0].grade": 2,
+        "steps[0].selects[0].grade_compare": 1,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 0
+      },
+      "_note": "BT04/013#0 (placed on RC, [cost], may pay) with [CB1], a vanguard with Seeker (part 284): one of the opponent's grade 2 or greater rear-guards (BT04/005#1's select with grade >= 2) retired",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {RC}, if you have a vanguard with \"Seeker\" in its card name, you may pay the cost. If you do, choose one of your opponent's grade 2 or greater rear-guards, and retire it.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{RC}に登場した時、あなたのカード名に「探索者」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、相手のグレード２以上のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "TD14_005EN",
+    "base_score": 203
+  }
+}

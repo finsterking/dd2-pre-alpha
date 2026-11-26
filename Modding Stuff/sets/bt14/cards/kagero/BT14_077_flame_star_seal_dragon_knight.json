@@ -1,0 +1,66 @@
+{
+  "code": "BT14/077",
+  "id": 17377,
+  "base": "BT01/014",
+  "ability_table": "BT09",
+  "name": "Flame Star Seal Dragon Knight",
+  "name_jp": "炎星の封竜騎士",
+  "reading_jp": "炎星の封竜騎士",
+  "flavor": "",
+  "illustrator": "三好載克",
+  "art": "../../art/printed/BT14_077_en.png",
+  "art_jp": "../../art/printed/BT14_077_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 60,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT02/048#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]",
+        "steps[1].effects[0]": "BT02/006#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[1].selects[0]",
+        "steps[1].conditions[0]"
+      ],
+      "set": {
+        "circle_count": 2,
+        "circle": "0x20001",
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].conditions[0].filter_value": 215,
+        "steps[1].effects[0].duration": 1
+      },
+      "_note": "BT02/048#0 (ACT, vanguard check in step 1) on VC/RC with [CB1]: BT02/006#0's 'opponent's units cannot intercept' until end of turn",
+      "text": "{ACT}{{VC}/{RC}}:[{CB:1}] If you have a vanguard with \"Seal Dragon\" in its card name, all of your opponent's rear-guards cannot intercept ({i:37}) until end of turn.",
+      "text_jp": "{ACT}【{VC}/{RC}】：[{CB:1}]あなたのカード名に「封竜」を含むヴァンガードがいるなら、そのターン中、相手のリアガードすべては{i:37}（インターセプト）できない。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Flame Dragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT14_077EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "code": "EB10/003W",
+  "id": 16903,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Duo True Sister, Meer",
+  "name_jp": "Duo 理想の妹 メーア",
+  "reading_jp": "Duo 理想の妹 メーア",
+  "flavor": "",
+  "illustrator": "藤真拓哉",
+  "art": "../../art/printed/EB10_003W_en.png",
+  "art_jp": "../../art/printed/EB10_003W_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT04/013#0",
+      "entries": {
+        "steps[0].effects[0]": "BT09/092#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT08/039#1:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "set": {
+        "keyword": 26,
+        "active_kind": 1,
+        "active_value": 4,
+        "triggers[0].event": 5,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 16,
+        "triggers[0].filter_value": 21,
+        "steps[0].selects[0].zone": "0x20001",
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 1,
+        "steps[0].effects[0].amount": 10000,
+        "steps[0].effects[0].duration": 1,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].action": 88,
+        "steps[0].effects[1].amount": 3,
+        "steps[0].effects[1].duration": 1
+      },
+      "_note": "FC02's pacifica_ride (PR/0116EN): event 5 (rode upon) + Bermuda Triangle filter, LB4: your vanguard +10000 EOT and hidden row #3 granted to it until end of turn (action 88)",
+      "text": "{AUTO}{LB:4}(This ability is active if you have four or more damage):When a <<Bermuda Triangle>> rides this unit, choose your vanguard, and until end of turn, that unit gets {POWER}10000 and \"{AUTO}{{VC}}:[{CB:1}] When this unit attacks a vanguard, you may pay the cost. If you do, return all your <<Bermuda Triangle>> rear-guards to your hand, and choose up to two <<Bermuda Triangle>> from your hand, and call them to separate {RC}.\".",
+      "text_jp": "{AUTO}{LB:4}（あなたのダメージが４枚以上で有効）：《バミューダ△》がこのユニットにライドした時、あなたのヴァンガードを１枚選び、そのターン中、{POWER}10000し、『{AUTO}【{VC}】：[{CB:1}]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、あなたの《バミューダ△》のリアガードを手札にすべて戻し、あなたの手札から《バミューダ△》を２枚まで選び、別々の{RC}にコールする。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "EB02/001#0",
+      "set": {
+        "steps[0].effects[0].amount": 2000
+      },
+      "text": "{CONT}{{VC}}:During your turn, if the number of <<Bermuda Triangle>> rear-guards you have is four or more, this unit gets {POWER}2000.",
+      "text_jp": "{CONT}【{VC}】：あなたのターン中、あなたの《バミューダ△》のリアガードが４枚以上なら、このユニットの{POWER}2000。",
+      "_todo": true,
+      "_auto": "same shape as EB02/001#0: 3000->2000 at steps[0].effects[0].amount"
+    },
+    {
+      "from": "BT09/002#2",
+      "text": "{CONT}{{VC}/{RC}}:Lord (If you have a unit without a same clan as this unit, this unit cannot attack)",
+      "text_jp": "{CONT}【{VC}/{RC}】：盟主（共通するクランがないあなたのユニットがいるとアタックできない）",
+      "_todo": true,
+      "_preview": "same text as BT09/002#2"
+    },
+    {
+      "from": "BT04/018#1",
+      "steps": {
+        "1": "D-LBT04/007#1:0"
+      },
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].selects[0]": "EB02/003#1:steps[0].selects[0]",
+        "steps[0].effects[0]": "BT02/020#0:steps[0].effects[0]"
+      },
+      "clear": [
+        "steps[1].costs[0]"
+      ],
+      "set": {
+        "flags": "0x10000",
+        "kind": 0,
+        "steps": 2,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[1].selects[0].filter": 16,
+        "steps[1].selects[0].filter_value": 21
+      },
+      "_note": "hidden row #3 (granted by #0 until end of turn): VC, attacks a vanguard (BT04/018#1, event 12), [CB1] (may pay): all your Bermuda Triangle rear-guards back to hand (EB02/003#1's select, 28); step 1 = D-LBT04/007#1's hand call without its cost: up to two Bermuda Triangle units from your hand called to open RCs (place 1 = separate)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "EB10/003B"
+}

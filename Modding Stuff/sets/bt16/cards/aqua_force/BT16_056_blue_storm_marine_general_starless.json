@@ -1,0 +1,69 @@
+{
+  "code": "BT16/056",
+  "id": 17856,
+  "base": "BT09/025",
+  "ability_table": "BT09",
+  "name": "Blue Storm Marine General, Starless",
+  "name_jp": "蒼嵐水将 スターレス",
+  "reading_jp": "蒼嵐水将 スターレス",
+  "flavor": "",
+  "illustrator": "竜徹",
+  "art": "../../art/printed/BT16_056_en.png",
+  "art_jp": "../../art/printed/BT16_056_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 1,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT08/007#0",
+      "set": {
+        "steps[0].conditions[0].kind": 1093,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "BT08/007#0 (RC: attacks a vanguard, first battle: +N EOB and at the close step exchange with a rear-guard in this column, action 25) with condition 1013 (your vanguard is Legion) instead of the clan, +3000",
+      "_close": "APPROX: the exchange partner keeps BT08/007#1's Aqua Force filter (hidden row #1)",
+      "text": "{AUTO}{{RC}}:When this unit attacks a vanguard, if your vanguard is Legion, and it is the first battle of that turn, this gets {POWER}3000 until end of that battle, and at the end of that battle, choose another of your rear-guards in the same column as this unit, and exchange positions with this unit. (The state of the card does not change)",
+      "text_jp": "{AUTO}【{RC}】：このユニットがヴァンガードにアタックした時、あなたのヴァンガードが双闘していて、そのターンで１回目のバトル中なら、そのバトル中、このユニットの{POWER}3000し、そのバトルの終了時、他のこのユニットと同じ縦列にいるあなたのリアガードを１枚選び、このユニットと位置を交換する。（カードの向きは変わらない）",
+      "_hand": true
+    },
+    {
+      "from": "BT08/007#1",
+      "_note": "hidden row #1 (scheduled by #0, action 25, at the close step of that battle): BT08/007#1 = choose another of your Aqua Force rear-guards in this unit's column (0x3000b), exchange with this unit (action 182)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Aquaroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "BT16_056EN",
+    "base_score": 209
+  }
+}

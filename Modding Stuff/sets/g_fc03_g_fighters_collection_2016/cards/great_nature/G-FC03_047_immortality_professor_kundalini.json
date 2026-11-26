@@ -1,0 +1,90 @@
+{
+  "code": "G-FC03/047",
+  "id": 22588,
+  "base": "BT09/013",
+  "ability_table": "BT09",
+  "name": "Immortality Professor, Kundalini",
+  "name_jp": "永世教授 クンダリーニ",
+  "reading_jp": "永世教授 クンダリーニ",
+  "flavor": "",
+  "illustrator": "かわすみ",
+  "art": "../../art/printed/G-FC03_047_en.png",
+  "art_jp": "../../art/printed/G-FC03_047_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 63,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31141#0",
+      "_note": "Super mod row G-FC03/047#0 (their card 31141), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "{i:60}(Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "{i:60}（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンの表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:31141#1",
+      "set": {
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].target_filters": 0,
+        "steps[1].effects[0].target_filter": 0,
+        "steps[1].effects[0].target_filter_value": 0
+      },
+      "_note": "Super row 31141#1 (placed on GC: one of your RGs; you may give it row 2 (retire + CC1 at the end of each turn) EOT, then this unit shield +5000 EOB)",
+      "_close": "exact",
+      "text": "{AUTO}:When this unit is placed on {GC}, choose one of your rear-guards, and you may have it get \"{AUTO}{{RC}}:At the end of each turn, retire this unit, and {CC:1}.\" until end of turn. If you do, this unit gets {SHIELD}5000 until end of that battle.",
+      "text_jp": "{AUTO}：このユニットが{GC}に登場した時、あなたのリアガードを１枚選び、そのターン中、『{AUTO}【{RC}】：各ターンの終了時、このユニットを退却させ、{CC:1}。』を与えてよい。与えたら、そのバトル中、このユニットの{SHIELD}5000。",
+      "_hand": true
+    },
+    {
+      "from": "super:31141#2",
+      "_note": "Super mod hidden row G-FC03/047#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Royal Beast"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "RR",
+    "img": "gfc03_047",
+    "base_score": 169
+  }
+}

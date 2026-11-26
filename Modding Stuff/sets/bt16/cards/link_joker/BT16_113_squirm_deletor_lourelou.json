@@ -1,0 +1,132 @@
+{
+  "code": "BT16/113",
+  "id": 17913,
+  "base": "BT09/031",
+  "ability_table": "BT09",
+  "name": "Squirm Deletor, Lourelou",
+  "name_jp": "蠢く根絶者 ルルヱルル",
+  "reading_jp": "蠢く根絶者 ルルヱルル",
+  "flavor": "",
+  "illustrator": "種田和宏",
+  "art": "../../art/printed/BT16_113_en.png",
+  "art_jp": "../../art/printed/BT16_113_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 6,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT01/008#1",
+      "entries": {
+        "steps[0].effects[0]": "BT01/004#1:steps[0].effects[1]",
+        "steps[0].effects[1]": "BT01/004#1:steps[0].effects[1]"
+      },
+      "clear": [
+        "steps[0].selects[0]"
+      ],
+      "set": {
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].effects[0].amount": 2,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].action": 904,
+        "steps[0].effects[1].amount": 2,
+        "steps[0].effects[1].duration": 0
+      },
+      "_note": "BT01/008#1 (VC: drive check reveals a grade 3) without the clan filter: grants hidden row #2 to this unit (until end of turn, the longest the game allows after the close step) and marks battle slot 2 (action 904, oncebattle.c); the hidden row needs condition 1070 (engine 10.6.138: that slot was marked in the CURRENT battle), so it only works in the battle of the drive check",
+      "_close": "exact: 'until end of that battle' = granted for the turn, but usable only in this battle (slot 2 / 1070)",
+      "text": "{AUTO}{{VC}}:When this unit's drive check reveals a grade 3 card, until end of that battle this unit gets \"{AUTO}{{VC}}:[Choose one of your grade 3 rear-guards with \"Deletor\" in its card name, and retire it] At the end of the battle that this unit attacked, you may pay the cost. If you do, delete all of your opponent's vanguards.\". (The deleted unit is turned face down, its power becomes 0 and it loses all text. It turns face up at end of the owner's turn)",
+      "text_jp": "{AUTO}{{VC}}:When this unit's drive check reveals a grade 3 card, until end of that battle this unit gets \"{AUTO}{{VC}}:[Choose one of your grade 3 rear-guards with \"Deletor\" in its card name, and retire it] At the end of the battle that this unit attacked, you may pay the cost. If you do, delete all of your opponent's vanguards.\". (The deleted unit is turned face down, its power becomes 0 and it loses all text. It turns face up at end of the owner's turn)",
+      "_hand": true
+    },
+    {
+      "from": "BT02/004#0",
+      "text": "{AUTO}{{VC}}:When this unit attacks a vanguard, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}{{VC}}:When this unit attacks a vanguard, this unit gets {POWER}3000 until end of that battle.",
+      "_todo": true,
+      "_preview": "same text as BT02/004#0"
+    },
+    {
+      "from": "DZ-BT06/098#1",
+      "entries": {
+        "steps[0].costs[0]": "BT04/001#1:steps[0].costs[1]",
+        "steps[1].effects[0]": "BT09/007#0:steps[0].effects[0]",
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].effects[0]": "BT09/007#0:steps[0].effects[0]",
+        "steps[0].effects[1]": "BT09/007#0:steps[0].effects[0]",
+        "steps[0].effects[2]": "BT09/007#0:steps[0].effects[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps": 2,
+        "circle_count": 1,
+        "circle": 1,
+        "triggers[0].event": 11,
+        "steps[0].conditions[0].kind": 1070,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 2,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].costs[0].filters": 2,
+        "steps[0].costs[0].filter": "0x10010",
+        "steps[0].costs[0].filter_value": 15,
+        "steps[0].costs[0].filter2": 2,
+        "steps[0].costs[0].filter2_value": 406,
+        "steps[0].costs[0].cost": "0x10007",
+        "steps[0].costs[0].zone": "0x30009",
+        "steps[0].costs[0].grade": 3,
+        "steps[0].costs[0].grade_compare": 5,
+        "steps[0].effects[0].target": "0x2000e",
+        "steps[0].effects[0].action": 203,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 4,
+        "steps[0].effects[1].target": "0x2000e",
+        "steps[0].effects[1].action": 197,
+        "steps[0].effects[1].amount": 0,
+        "steps[0].effects[1].duration": 4,
+        "steps[0].effects[2].target": "0x2000e",
+        "steps[0].effects[2].action": 300,
+        "steps[0].effects[2].amount": 0,
+        "steps[0].effects[2].duration": 4,
+        "steps[1].effects[0].target": "0x2000e",
+        "steps[1].effects[0].action": 905,
+        "steps[1].effects[0].amount": 0,
+        "steps[1].effects[0].duration": 4
+      },
+      "_note": "hidden row #2 (granted by #0): VC, end of the battle this unit attacked (event 11), [retire one of your grade 3 Deletor rear-guards] (may pay): delete = step with the game's own statuses on your opponent's vanguards (0x2000e) until the end of their next turn (duration 4): 203 ChangeBasePower 0, 197 LostContAbility, 300 LostAutoAbility; next step action 905 (engine delete.c, not installed: notes them as deleted for condition 1065 and fires event 909)",
+      "_close": "exact (engine delete.c): 905 / 1065 / 909 since 10.6.95; face down + no ACT use since 10.6.110-111, still viewable since 10.6.131 (vgsim bt16_mirror mirrors the numbers and the ACT lock)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Alien"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "BT16_113EN",
+    "base_score": 139
+  }
+}
