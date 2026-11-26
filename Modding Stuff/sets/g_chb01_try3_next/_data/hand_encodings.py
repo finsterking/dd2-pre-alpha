@@ -313,6 +313,23 @@ OWN["G-CHB01/071"] = {1: {"from": "super:14960#1",
             **at("steps[1].effects[2]", target=1, action=12, amount=0, duration=0)},
     "_note": "Super row 14960#1: [CB1 Musketeer & this into soul] look at four, up to one Musketeer to RC, +3000 on it if 2+ of "
              "your units share its name (entry cond 7 on 0x1001f), shuffle", "_close": "exact"}}
+# 'placed on RC due to the effect of your card' = their cond 802 count 10, which the importer maps to gc1.c 1074 (a card's previous
+# position was RC: never true for these): the game's events 223 (this unit placed on RC by your card's ability) / 220 (your other
+# unit placed on RC by a card's ability) instead, condition cleared
+_BY_EFFECT = {"012": (1, "14901#1", 223, ("steps[0].conditions[1]", "steps[1].conditions[1]")),
+              "028": (0, "14917#0", 223, ("steps[0].conditions[2]",)),
+              "023": (0, "14912#0", 220, ("steps[0].conditions[1]",))}
+for _n, (_i, _k, _ev, _slots) in _BY_EFFECT.items():
+    _set = {"triggers[0].event": _ev}
+    for _s in _slots:
+        _set.update(at(_s, kind=0, zone=0, count=0, count_compare=0))
+    if _n in ("012", "028"):
+        _set.update({k.replace("{s}", s): 416 for s in ("0", "1") for k in ("steps[{s}].conditions[0].filter_value",)}
+                    if _n == "012" else {"steps[0].conditions[1].filter_value": 416})
+    OWN.setdefault(f"G-CHB01/{_n}", {})[_i] = {"from": f"super:{_k}", "set": _set,
+        "_note": f"Super row {_k} on event {_ev} (placed on RC by your card's ability); their 802 (mapped to 1074) cleared",
+        "_close": f"exact (retail event {_ev})" if _ev == 223 else "exact (retail event 220: 'a card's ability' = any card; "
+                  "an opponent's card placing your unit counts too, rare)"}
 # Keyword markers (as G-BT06): 'a card with the brave / bloom ability' (filter 8 = 57 / 52: 001, 003, 005, 006, 044, 045, 047,
 # 049) reads the header keyword; the importer leaves GB in that slot, so each card printing the keyword gets a no-effect marker
 for _kw, _name, _nums in ((57, "Brave", ("001", "005", "011", "012", "013", "024", "028", "043", "044", "049")),

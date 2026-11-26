@@ -37,6 +37,9 @@ def main():
         code = code_en.replace("EN-", "-")[:-2] if code_en.endswith(("EN-B", "EN-W")) else code_en[:-2]
         code = code_en[:-4] + code_en[-1] if code_en.endswith(("EN-B", "EN-W")) else code
         file_code = code.replace("/", "_").replace(":", "")      # Re:01 -> Re01 (Windows file names)
+        if x["n"] not in mains:                                 # a Re: reprint of a vintage game card: the game has it (as G-CB03)
+            print(f"  skipped {code}: {x['n']} is not a G-set card")
+            continue
         path, main = mains[x["n"]]
         spec = {**main, "code": code, "id": VARIANT_IDS[code_en] if code_en in VARIANT_IDS else ID_BASE + int(m.group(2)) + (SR_OFFSET if m.group(1) in ("SR", "Re:") else 0), "illustrator": x.get("ill") or main["illustrator"],
                 "art": f"../../art/printed/{file_code}_en.png", "art_jp": f"../../art/printed/{file_code}_jp.png",

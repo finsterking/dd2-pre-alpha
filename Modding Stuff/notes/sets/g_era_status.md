@@ -48,7 +48,7 @@ audit (audit_lines.py + audit_verdicts.json); build = test build version in outp
 | G-TD09 | True Zodiac Time Beasts | trial deck | sets/g_td09_true_zodiac_time_beasts | 23561-23579 | yes (+ printed deck prem-P9-G-TD09, 50 + 2 G) | yes | yes 2026-11-19: Time Leap 002 #1 / 011 #0, 011 #1 (event 195), 002 #0 (918 per-zone CONT), 014 #1 (zone low 0xE7, trigger 139 + 0x103 INEXACT) | yes | - | - | 22 ok / 1 INEXACT (0.1.1 records 21:28, 2026-11-19: 014 #1 trigger also counts calls from hand) | 0.1.1 (output/test_mods/vintage_g_td09): 900 fights 0 crashes, negatives 6 / 0 failed, never completed 0 (014 #1 completes), coverage 22/23 (vgsim EVENTS has no name for 139) | no |
 | C2 (G 2016) | G-BT05 ... G-TD10 (builder B owns 23000-23999; builder A: 22542-22999) | | | 22000-23999 | | | | | | | | | no |
 | C3 (G 2017) | G-RC01 ... G-BT13 | | | 24000-25999 **RESERVED for C3 2026-11-25** (free: g_ids_free.py + author's DZ-BT12.3.2 package, top id 32100) | | | | | | | | | no |
-| C3 builder A (c2-builder session) | G-RC01 -> G-CHB01 + G-CHB02 -> G-CHB03 + G-LD03 -> G-CB05 + G-TD14 -> G-BT12 | | | 24000-24999 | | | | | | | | | started 2026-11-25 |
+| C3 builder A (c2-builder session) | G-RC01 -> G-CHB01 + G-CHB02 -> G-CHB03 + G-LD03 -> G-CB05 + G-TD14 -> G-BT12 | | | 24000-24999 | | | | | | | | | started 2026-11-25; G-RC01 0.1.1 DONE 2026-11-26; G-CHB01 0.1.2 fought (audit open); G-CHB02 building |
 | C3 builder B (c2-checker session) | G-TD11 + G-TD12 -> G-BT10 -> G-FC04 -> G-BT11 + G-TD13 -> G-CB06 + G-TD15 -> G-BT13 (after Ultimate Stride) | | | 25000-25999 | | | | | | | | | started 2026-11-25; G-TD11 0.1.2 + G-TD12 0.1.1 DONE 2026-11-26; G-BT10 blocked (name parts) |
 | C3 keywords (g-engine) | Engorge re-proven (gate OPEN) -> keyword sweep: Dominate (G-BT11/12, G-TD13, reuse standard rows) + rush ability (G-BT10) -> Harmony recheck (G-CB05 / CB06) -> Afterimage (G-BT12) -> Ultimate Stride + Zeroth (G-BT13) | | | engine numbers: g-engine only | | | | | | | | | P7 + gunits stopgap first |
 | C4 (G 2018) | G-EB02 ... G-CB07 | | | 26000-26999 | | | | | | | | | no |
@@ -128,6 +128,14 @@ g_ids_free.py reads references/donor_* only (newest there: DZ-BT12.2.1): also ch
   256 (retired every other RG), fixed in BT10. g-engine FIXED its sets (markers -> kind 0: TCB01 10 rows, TCB02 12, FC03 1).
   STILL OPEN: the sets/g_bt01 template STATE_ROWS (every new C3 set copies it) -> c2-checker (pending send); vintage_pr's
   marker rows -> bug-desk (pending send; installed-side, so rebuild only, install needs the user's yes).
+- **Part block CLEAR 2026-11-26:** G-BT10 0.1.6 has nothing in 488-501 (Garmore 502, builder A's Swordsman of Light 503 /
+  Wakahirume 504); builder A confirms no test mod of theirs uses 488-501.
+- **NEW BLOCKER: name_parts red for EVERY set** (48 findings, all retail / author cards: D-TB06 15, D-TB02 12, DZ-BT09 6). Cause
+  (builder A): `output/test_mods/author_3_4_alone` (bug-desk's 3.4 test) sits in test_mods, so check_name_parts reads it.
+  c2-checker also saw uncommitted edits to tools/vgsim/carddb.py + tools/mod_pipeline/check_name_parts.py. Fix (pending send):
+  bug-desk moves author_3_4_alone out of output/test_mods and confirms name_parts = 0 findings with no set.
+- **Builder A 2026-11-26:** G-RC01 0.1.1 DONE (notes/sets/g_rc01_revival_collection_20261126.md). G-CHB01 0.1.2: 4200 fights 0
+  crashes, 195/195, negatives 0 failed, text gate 0; audit review open. G-CHB02 0.1.0 building + fighting.
 - **g-engine 2026-11-26 (after handoff):** **P7 PUSHED** (BT05/007 + S05: choose the opponent's open RC, they place a hand card
   there face down + locked; flag GC1_P7): engine_g_test self test 0 failed, dinput8 sha1 0937ca7e1dccccd07d11f71c304ae1ce715e31df;
   vgsim pushed; main suite 910 tests, same 6 standing failures, 0 errors; BT05 0.1.12: 7200 fights 0 crashes, 218/218,
