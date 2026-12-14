@@ -28,7 +28,7 @@ from . import decklists
 
 OUT = cdb.RUNS / "hunt"   # resumable per-deck results: one per pool
 MINE = cdb.RUNS / "hunt_mine"                 # the player's own decks (DD2 deck library), hunt --mine
-MODS = cdb.GAME / "mods"
+MODS = cdb.MODS_ROOT
 PLAYABLE = {cdb.T_UNIT, cdb.T_TRIGGER, cdb.T_ORDER, cdb.T_BLITZ, cdb.T_SET_ORDER, cdb.T_BASE_ORDER}
 TYPE_NAMES = {3: "token", 9: "Prison set order", 10: "World set order", 22: "G unit", 28: "marker",
               29: "ride deck crest", 31: "token set order", 38: "Lunarite order", 39: "Blessing order"}
@@ -517,6 +517,12 @@ def quiet_checks(g, probe):
         if len(pl.damage) >= lim or not pl.deck:
             raise AssertionError(f"rule check missed: player {i} has {len(pl.damage)} damage / {len(pl.deck)} deck cards "
                                  "and the fight goes on")
+    for i, pl in enumerate(g.p):   # 2026-12-11 Yasuie Gouma G-BT10/008: G units on RC go to the G zone face up at the end of the
+        for rc, u in pl.circles.items():   # turn (card reminder text); the exe returns only the VC G unit, so the card's own row must
+            if rc != "VC" and u is not None and g.card(u).type == cdb.T_G and 0 < g.inst[u].placed < g.turn:
+                k = probe.key(g.inst[u].cid, 0)              # on the G unit that stayed (its #0), not on whatever resolved last
+                probe.c[k]["INVARIANT: a G unit called to RC on an earlier turn is still on RC"] += 1
+                probe.sample(k, "inv", g)
     for u, ins in g.inst.items():
         stale = [m for m in ins.mods if m[2] == -1 or 0 < m[2] < g.turn]
         left = ins.zone in OFF_PLAY and [m for m in ins.mods if m[0] in ("power", "shield", "crit", "drive")]

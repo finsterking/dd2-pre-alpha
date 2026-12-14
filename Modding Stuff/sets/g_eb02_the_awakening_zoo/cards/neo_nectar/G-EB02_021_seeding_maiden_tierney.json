@@ -1,0 +1,79 @@
+{
+  "code": "G-EB02/021",
+  "id": 26021,
+  "base": "BT05/011",
+  "ability_table": "BT09",
+  "name": "Seeding Maiden, Tierney",
+  "name_jp": "播種の乙女 ティアニー",
+  "reading_jp": "播種の乙女 ティアニー",
+  "flavor": "",
+  "illustrator": "叶之明",
+  "art": "../../art/printed/G-EB02_021_en.png",
+  "art_jp": "../../art/printed/G-EB02_021_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 54,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17190#0",
+      "_note": "Super mod row G-EB02/021#0 (their card 17190), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:17190#1",
+      "_note": "Super mod row G-EB02/021#1 (their card 17190), imported as is; remapped steps[0].selects[0].filter_value = 426",
+      "set": {
+        "steps[0].selects[0].filter_value": 426
+      },
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose one of your units with \"Ranunculus\" in its card name, and it cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}：[あなたの手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたの「ラナンキュラス」を含むユニットを１枚選び、そのバトル中、ヒットされない。",
+      "_hand": true
+    },
+    {
+      "from": "super:17190#2",
+      "set": {
+        "steps[0].selects[0].filter": 8,
+        "steps[0].selects[0].filter_value": 52,
+        "triggers[0].event": 428,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter_value": 26021,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0
+      },
+      "_note": "Bloom (keyword 52) [AUTO](Drop zone, circle 9) [bind this card face up] 'when your unit with the same card name as this unit is placed on GC' = retail event 428 (your card is put on GC by you) + trigger filter 1 = this card's name (their timing 764 sub-event 16 + filter 9 0x2000080). You may pay: choose a card with the bloom ability (8 = 52) from your drop zone, return it to your hand (10)",
+      "_close": "exact",
+      "text": "Bloom-{AUTO}(Drop zone):[Bind this card face up] When your unit with the same card name as this unit is placed on {GC}, you may pay the cost. If you do, choose a card with the bloom ability from your drop zone, and return it to your hand.",
+      "text_jp": "開花-{AUTO}【ドロップゾーン】：[このカードを表でバインドする]このカードと同名のあなたのユニットが{GC}に登場した時、コストを払ってよい。払ったら、あなたのドロップゾーンから開花能力を持つカードを１枚選び、手札に戻す。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "geb02_021",
+    "base_score": 203
+  }
+}

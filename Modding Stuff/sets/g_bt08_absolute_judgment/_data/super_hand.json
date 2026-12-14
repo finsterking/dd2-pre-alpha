@@ -1341,7 +1341,7 @@
   },
   "1": {
    "from": "super:14492#1",
-   "_note": "Super mod row G-BT08/039#1 (their card 14492), imported as is; remapped steps[0].conditions[1].filter = 8, steps[0].conditions[1].filter_value = 30, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[1].conditions[0].kind = 7, steps[1].conditions[0].zone = 0x470002",
+   "_note": "Super mod row G-BT08/039#1 (their card 14492), imported as is; remapped steps[0].conditions[1].filter = 8, steps[0].conditions[1].filter_value = 30, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[1].conditions[0].kind = 7, steps[1].conditions[0].zone = 0x470002; GB gate -> condition 1095 (the game's GB count, VC G unit included; card-fixer 2026-12-05)",
    "set": {
     "steps[0].conditions[1].filter": 8,
     "steps[0].conditions[1].filter_value": 30,
@@ -1349,7 +1349,7 @@
     "steps[0].conditions[0].kind": 0,
     "steps[0].conditions[0].count": 0,
     "steps[0].conditions[0].count_compare": 0,
-    "steps[1].conditions[0].kind": 7,
+    "steps[1].conditions[0].kind": 1095,
     "steps[1].conditions[0].zone": "0x470002"
    }
   },
@@ -1513,14 +1513,26 @@
  "G-BT08/048": {
   "0": {
    "from": "super:14501#0",
-   "_note": "Super mod row G-BT08/048#0 (their card 14501), imported as is; remapped steps[0].conditions[2].filter = 8, steps[0].conditions[2].filter_value = 57, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+   "_note": "Super mod row G-BT08/048#0 (their card 14501), imported as is; remapped steps[0].conditions[2].filter = 8, steps[0].conditions[2].filter_value = 57, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0; card-fixer 2026-12-06: boosted-unit filter moved from step-0 condition 2 (0x2B, never filtered by the exe) to triggers[0]",
    "set": {
-    "steps[0].conditions[2].filter": 8,
-    "steps[0].conditions[2].filter_value": 57,
+    "steps[0].conditions[2].filter": 0,
+    "steps[0].conditions[2].filter_value": 0,
     "keyword": 15,
     "steps[0].conditions[0].kind": 0,
     "steps[0].conditions[0].count": 0,
-    "steps[0].conditions[0].count_compare": 0
+    "steps[0].conditions[0].count_compare": 0,
+    "triggers[0].filters": 1,
+    "triggers[0].filter": 8,
+    "triggers[0].filter_value": 57,
+    "steps[0].conditions[2].kind": 0,
+    "steps[0].conditions[2].zone": 0,
+    "steps[0].conditions[2].filters": 0,
+    "steps[0].conditions[2].filter2": 0,
+    "steps[0].conditions[2].filter2_value": 0,
+    "steps[0].conditions[2].count": 0,
+    "steps[0].conditions[2].count_compare": 0,
+    "steps[0].conditions[2].grade": 0,
+    "steps[0].conditions[2].grade_compare": 0
    }
   }
  },
@@ -1637,12 +1649,24 @@
  "G-BT08/058": {
   "0": {
    "from": "super:14510#0",
-   "_note": "Super mod row G-BT08/058#0 (their card 14510), imported as is; remapped steps[0].conditions[0].filter = 8, steps[0].conditions[0].filter_value = 69, steps[0].conditions[0].filter2 = 907, steps[0].conditions[0].filter2_value = 124",
+   "_note": "Super mod row G-BT08/058#0 (their card 14510), imported as is; remapped steps[0].conditions[0].filter = 8, steps[0].conditions[0].filter_value = 69, steps[0].conditions[0].filter2 = 907, steps[0].conditions[0].filter2_value = 124; card-fixer 2026-12-06: boosted-unit filter moved from step-0 condition 0 (0x2B, never filtered by the exe) to triggers[0]",
    "set": {
-    "steps[0].conditions[0].filter": 8,
-    "steps[0].conditions[0].filter_value": 69,
-    "steps[0].conditions[0].filter2": 907,
-    "steps[0].conditions[0].filter2_value": 124
+    "steps[0].conditions[0].filter": 0,
+    "steps[0].conditions[0].filter_value": 0,
+    "steps[0].conditions[0].filter2": 0,
+    "steps[0].conditions[0].filter2_value": 0,
+    "triggers[0].filters": 2,
+    "triggers[0].filter": 8,
+    "triggers[0].filter_value": 69,
+    "triggers[0].filter2": 907,
+    "triggers[0].filter2_value": 124,
+    "steps[0].conditions[0].kind": 0,
+    "steps[0].conditions[0].zone": 0,
+    "steps[0].conditions[0].filters": 0,
+    "steps[0].conditions[0].count": 0,
+    "steps[0].conditions[0].count_compare": 0,
+    "steps[0].conditions[0].grade": 0,
+    "steps[0].conditions[0].grade_compare": 0
    }
   }
  },
@@ -1941,9 +1965,9 @@
   },
   "1": {
    "from": "super:14532#1",
-   "_note": "Super mod row G-BT08/080#1 (their card 14532), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002, steps[0].conditions[1].kind = 1074, steps[0].conditions[1].count = 0, steps[0].conditions[1].count_compare = 0",
+   "_note": "Super mod row G-BT08/080#1 (their card 14532), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002, steps[0].conditions[1].kind = 1074, steps[0].conditions[1].count = 0, steps[0].conditions[1].count_compare = 0; GB gate -> condition 1095 (the game's GB count, VC G unit included; card-fixer 2026-12-05)",
    "set": {
-    "steps[0].conditions[0].kind": 7,
+    "steps[0].conditions[0].kind": 1095,
     "steps[0].conditions[0].zone": "0x470002",
     "steps[0].conditions[1].kind": 1074,
     "steps[0].conditions[1].count": 0,
@@ -2569,9 +2593,9 @@
  "G-BT08/S25": {
   "1": {
    "from": "super:14581#1",
-   "_note": "Super mod row G-BT08/S25#1 (their card 14581), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002",
+   "_note": "Super mod row G-BT08/S25#1 (their card 14581), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002; GB gate -> condition 1095 (the game's GB count, VC G unit included; card-fixer 2026-12-05)",
    "set": {
-    "steps[0].conditions[0].kind": 7,
+    "steps[0].conditions[0].kind": 1095,
     "steps[0].conditions[0].zone": "0x470002"
    }
   }

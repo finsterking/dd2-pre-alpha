@@ -1,0 +1,89 @@
+{
+  "code": "G-BT14/044",
+  "id": 26444,
+  "base": "BT07/005",
+  "ability_table": "BT09",
+  "name": "Accumulated Attachment, Druj Nasu",
+  "name_jp": "降り積もりし愛執 ドルジ・ナス",
+  "reading_jp": "降り積もりし愛執 ドルジ・ナス",
+  "flavor": "",
+  "illustrator": "やまだ六角",
+  "art": "../../art/printed/G-BT14_044_en.png",
+  "art_jp": "../../art/printed/G-BT14_044_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 29,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17563#0",
+      "_note": "Super mod row G-BT14/044#0 (their card 17563), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "[G Guardian](Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "【Ｇガーディアン】（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンに表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[あなたの手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:17563#1",
+      "_note": "Super mod row G-BT14/044#1 (their card 17563), imported as is",
+      "text": "{CONT}{{GC}}:If the number of cards in your soul is eight or more, this unit gets {SHIELD}10000.",
+      "text_jp": "{CONT}【{GC}】：あなたのソウルが８枚以上なら、このユニットの{SHIELD}10000。",
+      "_hand": true
+    },
+    {
+      "from": "super:17563#2",
+      "_note": "Super mod row G-BT14/044#2 (their card 17563), imported as is; remapped steps[0].selects[0].filter2 = 8, steps[0].selects[0].filter2_value = 55, steps[1].conditions[0].kind = 235, steps[1].conditions[0].zone = 0, steps[1].conditions[0].subject_value = 0",
+      "set": {
+        "steps[0].selects[0].filter2": 8,
+        "steps[0].selects[0].filter2_value": 55,
+        "steps[1].conditions[0].kind": 235,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].subject_value": 0
+      },
+      "text": "{AUTO}:When this unit is placed on {GC}, choose one of your grade 1 or greater rear-guards with the darkness ability, and you may put it into your soul. If you do, draw a card.",
+      "text_jp": "{AUTO}：このユニットが{GC}に登場した時、あなたの深闇能力を持つグレード１以上のリアガードを１枚選び、ソウルに置いてよい。置いたら、１枚引く。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Succubus"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "R",
+    "img": "GBT14_044EN",
+    "base_score": 187
+  }
+}

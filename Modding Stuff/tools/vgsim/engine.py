@@ -32,6 +32,13 @@ from . import interp as ip
 FRONT = ip.FRONT
 BACK = ip.BACK
 RCS = ip.RCS
+KALEB_TETSUGAI, KALEB_TD01 = 28, range(27901, 27921)   # Kaleb's GS-TD01 (private DLC): also <<Tetsugai>> (engine kaleb_clan.c)
+KALEB_XACCESS = {27918, 27938}                    # Kaleb's GS-TD01/018 / GS-TD02/018: X-Access (engine kaleb_xaccess.c)
+KALEB_GORDER = {27920, 27940}                  # Kaleb's G Orders GS-TD01/020 / GS-TD02/020 (engine kaleb_clan.c, 2026-12-11)
+KX_EV_ACCESS, KX_EV_PLACED = 2798, 2799           # 2798 to the X-Access card; 2799 your G unit placed on your circles in the
+#                                                    Stride step (a Stride or an X-Access; X-Access is NOT a Stride: no 186)
+KALEB_KEEPER, KALEB_POINTS_MAX = 27924, 5          # Kaleb's GS-TD02/004 Tap The Hyper in your order zone = your point keeper
+#                                                    (engine kaleb_points.c; shortcut: one keeper, the count is per player)
 CIRCLES = ("VC",) + RCS
 BEHIND = {"FL": "BL", "VC": "BC", "FR": "BR"}
 COLUMNS = {"L": ("FL", "BL"), "R": ("FR", "BR")}
@@ -42,73 +49,14 @@ PERSONA_POWER = 10000
 # At the beginning of your ride phase, EC3. ACT 1/Turn: [EB7], draw a card." Its AUTOs work only in the crest zone
 # (11.4.4), so the ride-phase charge starts the turn after the first ride. Vintage fights have no crest.
 ENERGY_CAP, ENERGY_CHARGE, CREST_DRAW_COST = 10, 3, 7
-# PRIVATE Buddyfight test model (2026-11-14, test mod dz_tb_buddyfight only; notes/sets/dz_tb_buddyfight_engine_design_*):
-# the Super mod's "Gauge Zone" crest replaces the Energy Generator for a deck whose ride deck holds it. "When you ride,
-# [put a <Flag> from soul into the order zone], put this card into the crest zone, and put the top two cards of your deck
-# into gauge. When it is put into the crest zone, or at the beginning of your ride phase, [put a card from hand into
-# gauge], and draw a card." Gauge = the exe's kind-2 gauge (action 314; zone high 0xF0), what the import maps their 0xF2 to.
 from . import game_features as _gf   # private rules run only when the installed engine has them (VGSIM_PRIVATE=1: all)
-GAUGE_ZONE_CODE, FLAG_RACE, BF_GAUGE_KIND = "D-PR/1326", 169, 2
-BF_BSOUL_KIND = 6   # engine 10.6.172: Buddy Soul = kind-6 gauges linked to the unit (action 641 amount 6, zone low 0xE8)
-# PRIVATE Buddyfight model, design step 2: "Call Cost [A & B]" (printed paragraph, no row; only Buddyfight test cards print
-# it) is paid on a NORMAL call from hand. Parsed from the card text by _call_cost. Shortcuts: calls by abilities are free;
-# Buddy Soul parts (step 3) take the card out of the game ("removed") instead of under the unit; "on top of a unit with X"
-# calls over that unit (it is removed the same way).
-_NUM = {"a": 1, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5}
-# step 5 (Arms / Items): retail Deity Arms already play (category 7 orders are armed on resolution, Game.arm). Added: a
-# Buddyfight Item ("If a new Item is armed, put this card into drop") replaces any other such Item, and two PRIVATE event
-# numbers (no exe has them; import_super maps the Super's 485 / 492 onto them): fired to the attacking vanguard's Arms.
-BF_EV_ARMED_ATTACKS, BF_EV_ARMED_BATTLE_END = 920, 921   # engine 10.6.170 buddyfight.c (were private 4485 / 4492)   # "when the unit armed with this card attacks" / "at the end of
-def _bf_header_ids(name):
-    """an id array of the engine header mods/shared/native/donor_bt10_111/bf_buddy_ids.h (written by import_super.py)"""
-    h = cdb.GAME / "mods" / "shared" / "native" / "donor_bt10_111" / "bf_buddy_ids.h"
-    txt = h.read_text(encoding="ascii") if h.exists() else ""
-    m = re.search(name + r"\[[A-Z_]+\] = \{([^}]*)\}", txt)
-    return frozenset(int(x) for x in re.findall(r"\d+", m.group(1))) if m else frozenset()
-
-
-def bf_buddy_ids():
-    """Buddy Monster ids = the engine's table (buddyfight.c filter 920): Buddyfight units of neither race 166 <Buddyfighter>
-    nor 169 <Flag>"""
-    global _BF_BUDDIES
-    if _BF_BUDDIES is None:
-        _BF_BUDDIES = _bf_header_ids("g_bf_buddy_ids")
-    return _BF_BUDDIES
-
-
-def bf_set_keys():
-    """filter 921's id sets (buddyfight.c, 10.6.178): set << 16 | card id, made by import_super.set_keys"""
-    global _BF_SET_KEYS
-    if _BF_SET_KEYS is None:
-        _BF_SET_KEYS = _bf_header_ids("g_bf_set_keys")
-    return _BF_SET_KEYS
-
-
-_BF_SET_KEYS = None
-
-
-def bf_soulguard_ids():
-    """[Soulguard] unit ids = the engine's table (buddyfight.c Soulguard, 10.6.172)"""
-    global _BF_SOULGUARD
-    if _BF_SOULGUARD is None:
-        _BF_SOULGUARD = _bf_header_ids("g_bf_soulguard_ids")
-    return _BF_SOULGUARD
-
-
-_BF_SOULGUARD = None
-_BF_BUDDIES = None
-BF_GC_TEXT = "can be called to {GC} as a trigger unit"   # step 6: an order card called from hand to GC as a guardian (its
-#                                                          own imported CONT row gives the 15000 shield there)
-BF_ITEM_TEXT = "If a new Item is armed"                    # the battle the unit armed with this card attacked"
-# step 3: Buddy Soul = cards under a unit (zone "bsoul", Inst.pos = the holder). They go to the drop when the holder leaves the
-# field. [Soulguard] (printed keyword, CONT text): "When this unit would leave a {RC}, you can put a card from this unit's
-# Buddy Soul into drop to have it stay" -- vgsim applies it to retires only (shortcut: bounce / bind not covered).
-# step 4: a deck's ride-deck cards listed AFTER the Gauge Zone are its Buddy Monsters (the Super decks' 5th ride card). At
-# Stand Up a Flag vanguard ("you become a Buddyfighter!") puts them into the order zone (shortcut: quietly, no order-zone
-# AUTOs fire). Buddy Call = the Gauge Zone's "{ACT}[1/Fight]: if your vanguard is grade 3 or greater, choose a buddy monster
-# from your order zone, call it to {RC}, and {CC:1}" -> the move ("buddy_call", uid, circle).
 MAIN_ACTION_CAP = 60          # safety valve against endless swaps by a random player
 TURN_CAP = 120                # a fight longer than this is a draw ("turn limit")
+# Stride select reopened after a declined / unpaid Stride cost, per turn. INFERRED from 20261204-164553 #95-#195: the CPU
+# picked Ishtar and declined its cost 50 times, the 51st open was answered pass with NO FightLuaUpdate_Stride call
+# (I:\Dear Days 2 Author\vgdd2_ai_debug.log 2026-12-04: 50 Stride calls, depth 84 -> 182, no Lua error) -> something
+# outside the Lua ends it after 50; not found in the request-22 case 0x140148d0c / think vf51 0x14013fb50 (not traced further)
+STRIDE_RETURNS = 50
 CIRCLE_CODES = {1: ("VC",), 2: RCS, 3: ("GC",), 4: ("FL", "FR"), 5: ("BL", "BC", "BR"), 10: ("BC",), 15: ("FL",),
                 16: ("FR",)}
 # circle_check 0x140312ca0: header codes 6..19 compare the card's place (card+0x10): 6 hand (9), 7 soul (0xa), 8 order
@@ -125,7 +73,9 @@ LB4_ENABLERS_158 = {31265, 31386, 31397, 31578, 31608, 31624,
 
 def lb4_enablers():
     from . import interp as _ip
-    return (LB4_ENABLERS | LB4_ENABLERS_150 | (LB4_ENABLERS_158 if _ip.engine_at_least(158) else set())
+    from . import game_features as _gfm
+    s52 = {24672, 24678} if _gfm.engine_piece(_gfm.LORETTA_S52_MARK) else set()   # G-CB05/S52B / S52W Loretta (2026-12-07)
+    return (LB4_ENABLERS | LB4_ENABLERS_150 | s52 | (LB4_ENABLERS_158 if _ip.engine_at_least(158) else set())
             if _ip.engine_at_least(150) else LB4_ENABLERS)
 
 
@@ -156,6 +106,8 @@ OPP_EVENTS = {242, 590}
 UNIT_STATUS_ACTIONS = {54: "back_intercept", 93: "drive_check", 118: "no_opp_retire", 72: "triple_drive",
                        63: "cannot_boost", 79: "cant_attack_vg", 298: "cannot_retire", 300: "lost_auto",
                        197: "lost_cont", 512: "lost_auto",
+                       52: "cant_attack",         # status 24 CannotAttack given by an effect for a duration (the generic status
+                       #                            case 0x1402f60dc; CONT rows: cont_flags). g-gaps 2026-11-29 (Stark)
                        410: "not_affected", 324: "cant_intercept",   # status 176: no move from RC to GC
                        383: "no_damage",          # status 210 NoDamage: damage step 0x1400d256e skips the attacker's damage
                        385: "all_units",          # status 211 AllBattle: battles all the opponent's units (0x14014dfba)
@@ -249,7 +201,7 @@ SRC_YOUR_EVENTS |= {348, 403, 362}
 # is already the heart; retail DZ-BT06/FFR17 Chronojet's "[AUTO](VC) when your G unit strides" (event 186) is on that grade 3
 # and works in the game: for these two events the heart's VC rows count as on VC (2026-11-13, G-BT01 Susanoo / Victor /
 # Blademaster, G-TD Chronojet). shortcut: the heart is treated as on VC only here, not for any other check.
-HEART_ON_VC_EVENTS = {186, 300}
+HEART_ON_VC_EVENTS = {186, 300, 2799}   # 2799 (kaleb_xaccess.c) is re-fired at 186's moment: the heart hears it as it hears 186
 SRC_YOUR_EVENTS |= {174, 437}           # retreat_events 0x140338e0d / eac (2026-11-13, G-BT01): case 0x1402d5625 (174: this unit's
                                         # column + sub_1402d86f0) / 0x1402d621e (437: your turn + sub_1402d86f0)
 # sub_1402d86f0 = the running effect's source is YOUR card, sub_1402d8590 = it is your OPPONENT's (player card 99999:
@@ -258,10 +210,22 @@ SRC_YOUR_EVENTS |= {174, 437}           # retreat_events 0x140338e0d / eac (2026
 SRC_ANY_EVENTS = {177, 191, 367}
 SRC_OPP_EVENTS = {355, 323}
 SELF_EVENTS |= {177, 355, 413}
+SELF_EVENTS |= {2798}                               # kaleb_xaccess.c: to the X-Access card itself
+EVENT_GATES.setdefault(2799, {"base": "yours", "turn": None, "phase": None})   # kaleb_xaccess.c: player-wide, yours
 # mod engine events (README table): 470 / 477 / 552 / 582 / 610 this card; 482 / 580 / 540 matched like the game's 301 /
 # 431 (the source is your card on VC)
-SELF_EVENTS |= {945, 947, 948, 950, 954, 955, 961}   # gc1.c (G test, G-BT07): this card is put into the drop zone from the damage zone
-SELF_EVENTS |= {470, 477, 552, 582, 610, 912, 915}   # 915: gc1.c (test build), this unit becomes engorged      # 912: gpower.c (10.6.158 test build), this unit's power increased
+SELF_EVENTS |= {1963}   # gc1.c G guardian package: this card discarded for a G guardian's call cost (filters on the source)
+SELF_EVENTS |= {945, 947, 948, 1950, 1954, 1955, 1961}
+SELF_EVENTS |= {1005, 1976}   # author's vgr_flip.c 1005 "this unit rebirths" (flipped); gc1.c 1976 Neon Gyze's trigger power replaced
+# the author's flip pairs (vgr_flip.c g_vgrb_pairs {front, back} + ours from make_addon_engine.FLIP_PAIRS): the FRONT id carries the
+# rows of both faces (conditions 1555 / 1556), action 975 shows the back on a circle, anywhere else it is the front again
+FLIP_PAIRS = {11105: 11106, 26400: 26401}
+FLIP_BACK = {b: f for f, b in FLIP_PAIRS.items()}
+# gunits.c gu_zeroth_name[]: every Zeroth Dragon print -> its name group (Gyze's "five different types")
+ZEROTH_NAME = {25801: 1, 26622: 1, 25802: 2, 26625: 2, 26701: 2, 26402: 3, 26621: 3, 26403: 4, 26624: 4, 26001: 5, 26626: 5,
+               26201: 6, 26623: 6}
+NEON_GYZE, GYZE = 26400, 26401   # gc1.c (G test, G-BT07): this card is put into the drop zone from the damage zone
+SELF_EVENTS |= {470, 477, 552, 582, 610, 912, 915, 1967}   # 1967: gc1.c g-gaps-9, this card into the G zone face up   # 915: gc1.c (test build), this unit becomes engorged      # 912: gpower.c (10.6.158 test build), this unit's power increased
 SRC_VC_EVENTS |= {482, 580, 540}
 SRC_VC_HOLDER_EVENTS = {378}            # the source is your card on VC, the holder is NOT the event card
 SELF_EVENTS |= {482, 580, 540}
@@ -361,7 +325,6 @@ FSUB_GRADE |= SOURCE_FIRED - {7, 41, 147, 164, 361, 54, 43}
 ZONES = ("deck", "hand", "drop", "soul", "damage", "removed", "bind", "ride_deck", "order_zone", "trigger", "gc",
          "looked", "order_area", "legion", "prison",   # prison: the OPPONENT's cards this player imprisoned (ePosition 24)
          "dress", "gzone", "heart",
-         "bsoul",   # PRIVATE Buddyfight model (step 3): Buddy Soul cards; pos = the unit / order card they are under
          "attached", "crests",
          "gauge",
          "arms",
@@ -440,6 +403,7 @@ class Player:
         self.went_first = False
         self.persona_turn = 0      # turn of this player's persona ride (front row +10000 that turn)
         self.no_persona_turn = 0
+        self.trig_all_turn = None                           # gc1.c 1975 (Ultima): the turn this player's triggers go to all units
         self.last_order_alch = False
         self.orders_played = 0
         self.vanguard_damage = 0   # pending damage (13.6)
@@ -459,10 +423,6 @@ class Player:
         self.regalis_used = False
         self.energy = 0            # standard: charged by the Energy Generator crest (ENERGY_*); vintage: always 0
         self.crest = False         # the Energy Generator is in the crest zone (from the player's first ride)
-        self.gauge_crest = False   # PRIVATE Buddyfight model: the crest is the Gauge Zone (GAUGE_ZONE_CODE), no energy
-        self.buddies = []          # ... its Buddy Monsters (step 4)
-        self.buddyfighter = False
-        self.buddy_called = False
         self.charged_turn = 0
         self.crest_draw_used = False
         self.placed_by_ability = set()   # units an ability placed on RC this turn (Hakusui&Remred's option)
@@ -501,14 +461,24 @@ class Trig:
 # gunits.c gu_heart_row_off (2026-11-22, tools/addon/patch_legion_heart_pick_auto_20261122.py): AUTO rows of a heart that is a
 # D-Legion leader or mate do not work, so the hidden heart-pick row (g_grants.LEGION_HEART_ROW, 186 -> 948) never triggers: the
 # game's select could not pick a heart and the player was stuck. The rule pick (higher original power, tie = leader) stands.
+# 2026-12-04 (bench_heart, 1.8.44-T, Super FIX44-1 port): the hidden heart-pick row (action 1948 in step 0 effect 0) works again
+# for a HUMAN player when the modelled DLL has the card-list hook (gunits.c gu_hp_list_cb, self-test line HEART_PICK_MARK): the
+# player chooses 1 of the 2 hearts. A CPU keeps the rule pick (its row stays off); every other Legion heart AUTO row stays off.
 LEGION_HEART_AUTO_OFF = True
 LEGION_HEART_CHECK_SKIP = True   # gunits.c gu_lg_check_cb (2026-11-22): a heart Legion mate is skipped by the rule check
+
+
+def heart_pick_row(a):
+    """gunits.c gu_heart_pick_row: the hidden Legion heart-pick row = action 1948 in step 0 effect 0"""
+    return bool(a.st) and bool(a.st[0]["effects"]) and a.st[0]["effects"][0].get("action") == 1948
 
 
 class Game:
     def __init__(self, db, deck0, deck1, seed=0, first=None, log=True, trace=False):
         self.db = db["cards"] if "cards" in db else db      # {card id: Card}
+        self._flip_backs()
         self.parts = db.get("name_parts", {}) if "cards" in db else {}
+        self.choice_rows = db.get("choice_rows") if "cards" in db else None   # author pool: installed fight_ability_select rows
         # exfmt.c (engine 10.6.130): an EXTREME deck = a Vintage record that holds a Standard card. A fight with one in it
         # runs at regulation 1 (Standard rules); each deck is still set up by its own record (Player.deck_info.reg).
         extreme = ip.engine_at_least(130) and any(self.is_extreme(d) for d in (deck0, deck1))
@@ -519,6 +489,8 @@ class Game:
         # vintrules.c (engine 10.6.144): Options > Vintage Rules NEW = a Vintage fight takes the Standard guard grade and
         # trigger clan branches (the janken choice is not modelled: vgsim picks the first player itself). OLD by default.
         self.vintage_new = False
+        # the fighter's D Skill per player (replay header dskill; Story fights): {player: skill id}. Only id 1 is modelled
+        self.dskill = {}
         self.rng = random.Random(seed)
         self.inst = {}
         self.next_uid = 1
@@ -526,6 +498,8 @@ class Game:
         self.turn = 0
         self.tp = 0
         self.extra_turns = []      # players with an additional turn queued (action 910: the game's TURN_DATA queue, FIFO)
+        self.skip_ride_turns = set()   # turns whose ride phase is skipped (gc1.c 1977: queued node +0x29 -> game +0x33F1)
+        self.heritage = {}         # gc1.c 1977 / condition 1097: player -> (card, the additional turn's number)
         self.first = self.rng.randrange(2) if first is None else first
         self.phase = "setup"
         self.pending = None        # (player, kind, ctx)
@@ -545,6 +519,8 @@ class Game:
         self.main_actions = 0
         self._cc = None
         self._in_cont = False
+        self.gguard_pick = set()      # players whose G guardians come through the guard pick (a human on DD2_GGUARD_PICK)
+        self._gguard_open = set()
         self.log_lines = [] if log else None
         # trace (viewer.py): one step per log line, each with the state after it; every decision with the step it
         # was made at; every card id a uid ever had (tokens are erased from inst)
@@ -555,16 +531,13 @@ class Game:
         self.bound_by = {}         # holder uid -> cards its effects bound (zone 0x89)
         self.dz12_notes = {}       # dzbt12_e2.c / e4.c / e5.c (author's 10.6.114): "call_soul" / "ride_carry" = the frame of
         #                            action 650 / 651, "no_bind" = [(player, card name, turn)] of action 672
-        self.bf_only_order = {}    # buddyfight.c 10.6.178 action 927: player -> (turn, order id)
-        self.bf_order_cut = {}     # buddyfight.c 10.6.180 action 933: player -> (turn, gauges off the next order)
-        self.bf_dmg_cut = {}       # buddyfight.c 10.6.181 action 938: player -> last turn of the ability damage cut
         self.last_place = {}       # dzbt12_e5.c filter 206: uid -> (turn, from your drop, source card id) of its latest placement
         self.time_leaped = {0: [], 1: []}   # tleap.c (ours, 10.6.158): each player's cards action 914 remembered (filter 905)
         self.soul_drop_turn = {0: -1, 1: -1}   # gc1.c 1075: the turn a card of this player last went soul -> drop
         self.lb5_as_4 = {0: [], 1: []}   # gc1.c 916: units whose 'LB5 becomes LB4 while on the field' was used
         self.ride_vc_turn = {0: -100, 1: -100}   # gc1.c 1081 (G-BT06/104): the turn a unit was last placed on this player's VC
         #                                          in their own ride phase (ride + stride step: game+0x33E0 == 3)
-        self.gz_gunits = set()     # gc1.c 946: cards action 946 put face up into a G zone (Generation Break counts them)
+        self.gz_gunits = set()     # gc1.c 946: cards action 1946 put face up into a G zone (Generation Break counts them)
         self._cont_pre = {}        # statuses of the previous CONT pass (cont_flags_during)
         self._cont_pre_p = [{}, {}]  # player flags of the previous CONT pass
         self._zone_cont_cache = {}  # card id -> has a CONT working off the field
@@ -681,7 +654,9 @@ class Game:
                                  ("R" if ins.rested else "") + ("T" if ins.token else "")]
             out.append({"c": circ, "h": list(pl.hand), "dm": [[u, int(self.inst[u].face_down)] for u in pl.damage],
                         "dr": list(pl.drop), "so": list(pl.soul), "gc": [[u, self.shield(u)] for u in pl.gc],
-                        "dk": len(pl.deck), "oz": list(pl.order_zone), "bi": list(pl.bind), "rm": list(pl.removed),
+                        "dk": len(pl.deck), "dl": pl.deck[::-1],            # the deck, top card first (viewer)
+                        "gz": [[u, int(self.inst[u].face_down)] for u in pl.gzone],   # G zone (1 = face down)
+                        "oz": list(pl.order_zone), "bi": list(pl.bind), "rm": list(pl.removed),
                         "lk": list(pl.looked), "tz": list(pl.trigger), "rd": len(pl.ride_deck),
                         "mk": sorted(p for p, m in pl.markers.items() if m),
                         "pr": int(pl.persona_turn == self.turn and self.turn > 0),
@@ -797,7 +772,7 @@ class Game:
             self._noplay_cache[cid] = hit
         if hit:
             return True
-        ins = self.inst[uid]                                # a CONT with conditions (2026-11-15, Buddyfight "only one in the
+        ins = self.inst[uid]                                # a CONT with conditions (2026-11-15, "only one in the
         for ab in (self.db[cid].abilities if cid in self.db else ()):   # order zone" rows: in hand, circle 6) is evaluated now
             if ab.kind != 1 or not ab.st or not ab.st[0]["conditions"] or not self._zone_ok(ab, uid):
                 continue
@@ -1067,31 +1042,30 @@ class Game:
         elif c.type == cdb.T_G and base < 0:                  # a G unit: the heart's power + N (printed -N-1)
             h = self.heart_of(uid) if i.zone == "circle" else None
             base = (self.power(h, battle_bonus=False) if h is not None else 0) + (-base - 1)
-        p = base + self._mods(uid, "power") + self.cont(uid).get("power", 0)
+        locked = self.has_status(uid, "power_lock")
+        p = base if locked else base + self._mods(uid, "power") + self.cont(uid).get("power", 0)
         pos = self.pos_of(uid)
         if pos in RCS and self.flag(uid, "vg_triggers") and self.vg(i.owner) is not None:
             p += self._mods(self.vg(i.owner), "trig_power")   # status 504: the trigger power its vanguard got
-        if pos == "VC" and self.p[i.owner].attached:      # 6.9.3.5: + the power of each attached unit
+        if pos == "VC" and self.p[i.owner].attached and not locked:      # 6.9.3.5: + the power of each attached unit
             p += sum(self.power(a, battle_bonus=False) for a in self.attached_to(uid))
         pl = self.p[i.owner]
-        if pos is not None and pl.persona_turn == self.turn and self.turn:
+        if not locked and pos is not None and pl.persona_turn == self.turn and self.turn:
             if pos in FRONT or self.cont_player(i.owner).get("persona_back"):
                 pp = self.pstatus(i.owner, "persona_power")   # status 82 ChangePersonaRidePower (action 162)
                 p += pp[0] if pp is not None and pp[0] else PERSONA_POWER   # persona ride: front row (6.3.8), 160: back too
-        if pos in RCS and pl.effects and uid in pl.placed_by_ability:
+        if not locked and pos in RCS and pl.effects and uid in pl.placed_by_ability:
             p += sum(e[1] for e in pl.effects if e[0] == "ability_rg_power")   # Hakusui&Remred's player effect
         b = self.battle
         if pos == "VC" and pl.legion and b is not None and b.attacker == uid:
             p += sum(self.power(m, battle_bonus=False) for m in pl.legion)   # Legion: leader + the mate's LIVE power
             #                                                     while it attacks (status_value_hook: card_power(mate))
         if battle_bonus and b is not None:
-            if uid == b.attacker and b.booster is not None and self.pos_of(b.booster) == BEHIND.get(b.atk_pos) \
+            if not locked and uid == b.attacker and b.booster is not None and self.pos_of(b.booster) == BEHIND.get(b.atk_pos) \
                     and self.pos_of(uid) == b.atk_pos:
                 p += self.power(b.booster, battle_bonus=False)          # boost (10.4.1.12)
-            if uid == b.attacker:
+            if not locked and uid == b.attacker:
                 p += sum(self.power(x, battle_bonus=False) for x in b.extra_boosters if self.pos_of(x) in RCS)
-                p += sum(self.power(x, battle_bonus=False) for x in getattr(b, "link", ()) if self.pos_of(x) in RCS)   # PRIVATE
-                #                                         Buddyfight model (step 6): Link Attack totals the linked units' power
             if uid in b.target_uids():
                 p += sum(self.shield(gd) for gd, t in b.guard_of.items() if t == uid and gd in pl.gc)  # 6.2.4
         return p
@@ -1114,17 +1088,33 @@ class Game:
                 + max(0, self.cont(uid).get("drive", 0))
         return base + self._mods(uid, "drive") + self.cont(uid).get("drive", 0)
 
-    def add_mod(self, uid, stat, amount, until, src=None):
-        succ = stat == "power" and amount > 0 and ip.g_test() and self.pos_of(uid) in RCS   # gc1.c Success (G-TCB02): the
+    def add_mod(self, uid, stat, amount, until, src=None, append_act=True):
+        # append_act=False: a trigger effect's power, not a status-append act: the Success hook never sees it (INFERRED,
+        # 20261205-111835 #71-#72: two drive-check +5000 took Greybelly 13000 -> 23000, the game raised no Success 946)
+        # vt109 (card-fixer 2026-12-05) also sees trigger power (163818 #67: "got a [Power] increase from a trigger
+        # effect" -> event 946); vt107 did not (111835 #71-#72)
+        succ = stat == "power" and amount > 0 and (append_act or _gf.engine_piece(_gf.SUCCESS_TRIGGER_MARK))             and ip.g_test() and self.pos_of(uid) in RCS   # gc1.c Success: the
         before = self.power(uid) if succ else None          # power before the status-append act
         self.inst[uid].mods.append([stat, amount, until])
         self._cc = None
         if succ and self.power(uid) > before:               # event 946 "your rear-guard's power becomes N or greater":
-            self._succ_before = before                      # the trigger's filter 26 (or grade) N, before < N, after >= N
+            # vt109's hook reads one raise late (engine log of 163818: "31319 power 13000 -> 17000 (event 946)" then "no
+            # raise seen (power 13000 -> 13000)" for Bigbelly's +4000 on a 9000 Tiger; a drive +5000 13000 -> 18000 logged
+            # as 18000 -> 23000 and fired Success 20000): before = the true power after, the raise counted twice while
+            # the event is dispatched. vt107 compared the true before / after.
+            late = _gf.engine_piece(_gf.SUCCESS_TRIGGER_MARK) and not _gf.engine_piece(_gf.SUCCESS_FIXED_MARK)   # vt111 fixed
+            self._succ_before = self.power(uid) if late else before   # the trigger's filter 26 (or grade) N:
+            tmp = [stat, amount, until] if late else None              # before < N, after >= N
+            if tmp:
+                self.inst[uid].mods.append(tmp)
+                self._cc = None
             try:
                 self.fire(946, uid, player=self.inst[uid].owner)
             finally:
                 self._succ_before = None
+                if tmp:
+                    self.inst[uid].mods.remove(tmp)
+                    self._cc = None
         if self._res_frame is not None:                     # FightActAppendAdditional 0x14032bc3f: a store record 0x27
             self._res_frame.ctx.setdefault("status_values", []).append(amount)   # with the status value (condition 124)
         if stat == "power" and amount > 0 and (ip.g_test() or ip.engine_at_least(198)):   # gpower.c (installed 10.6.198): event 912 "this unit's power
@@ -1163,9 +1153,13 @@ class Game:
             return False
         if kw > 34:                                          # 0x140319200 `cmp ebx, 0x22; ja`: never active (2026-11-26, Rescue
             #                                                  keyword 56 dead in game); opened as keyword 0 by his ms3_kw_active
-            #                                                  (45, 10.6.198) and our hunk there (46-99 / 200-255: Super marks)
-            return (kw == 45 and _gf.has("kw45_strike_shot")) or \
-                ((46 <= kw <= 99 or 200 <= kw <= 255) and _gf.has("kw_gate_open"))
+            #                                                  (45, 10.6.198), his dzbt13_e1.c (46 [Fantome Skill], 10.6.213) and
+            #                                                  our hunk there (KW_OPEN 50-99 / 146-255: Super marks, Harmony 146,
+            #                                                  its marker 147; 47-49 and 100-145 closed, 2026-11-27 g-engine-2)
+            # shortcut: KW_OPEN mirrored by hand from make_addon_engine (g-engine-2); a change there must change this line
+            return (kw == 45 and _gf.has("kw45_strike_shot")) or (kw == 46 and _gf.has("kw46_fantome")) or \
+                (kw == 47 and _gf.has("kw47_rebirth")) or \
+                ((50 <= kw <= 99 or 146 <= kw <= 255) and _gf.has("kw_gate_open"))
         if kw in (15, 16, 31, 29):
             if uid is not None and uid in self.inst and self.has_status(uid, "gbreak_on"):
                 return True                                  # status 187 EnableGBreak (action 341) on this unit
@@ -1203,79 +1197,23 @@ class Game:
         pl = self.p[i]
         n = sum(1 for u in pl.gzone if not self.inst[u].face_down and (self.card(u).type == cdb.T_G
                                                                        or (ip.g_test() and u in self.gz_gunits)))
+        if _gf.engine_piece(_gf.KALEB_GORDER_GB_MARK):       # kaleb_clan.c (Kaleb 2026-12-10): a G Order is not a unit, face up
+            n -= sum(1 for u in pl.gzone if not self.inst[u].face_down and self.inst[u].cid in KALEB_GORDER)   # it is no G unit
         #                                                         gc1.c 946 (test build): 'regarded as a G unit' (G-BT06/104)
         v = self.vg(i)
+        if _gf.engine_piece(_gf.KALEB_XACCESS_GB_MARK):      # kaleb_xaccess.c (Kaleb 2026-12-10): X-Access units on your RC count
+            n += sum(1 for c in RCS if pl.circles[c] is not None and self.inst[pl.circles[c]].cid in KALEB_XACCESS)
         return n + (1 if v is not None and self.card(v).type == cdb.T_G else 0)
 
     def ritual_count(self, i):
         """Grade 1 cards in the drop zone (0x14016a1d0: query zone 7, criterion 1 compare 5 value 1)."""
         return sum(1 for u in self.p[i].drop if self.grade(u) == 1)
 
-    def _bf_discard_stay(self, uid):
-        """buddyfight.c 10.6.180 (id set 31, DZ-TB01/013 / 030): in its owner's opponent's turn, a unit on an RC that
-        would leave stays when its owner has a card in hand; event 934 to it, its hidden AUTO discards a card"""
-        ins = self.inst[uid]
-        if not _gf.has("bf_discard_stay") or ins.zone != "circle" or ins.pos not in RCS or self.tp == ins.owner                 or not self.p[ins.owner].hand or (31 << 16 | ins.cid) not in bf_set_keys():
-            return False
-        self.log(f"    {self.name(uid)} stays on the RC (its owner discards a card)")
-        self.fire(934, uid, holders=[uid])
-        return True
-
-    def _bf_bsoul_zero_scan(self):
-        """buddyfight.c 10.6.181 (event 940, id set 36): after each event, an order-zone card of set 36 whose Buddy Soul went
-        from some cards to none gets event 940 (this card)"""
-        seen = self.__dict__.setdefault("_bf_bz", {})
-        for i in (0, 1):
-            for c in list(self.p[i].order_zone):
-                if (36 << 16 | self.inst[c].cid) not in bf_set_keys():
-                    continue
-                n = sum(1 for x in self.p[i].gauge if self.inst[x].gauge_on == c and self.inst[x].gauge_kind == BF_BSOUL_KIND)
-                if seen.get(c, 0) > 0 and n == 0:
-                    seen[c] = 0
-                    self.fire(940, c, holders=[c])
-                seen[c] = n
-
-    def _bf_bsoul3_stay(self, uid):
-        """buddyfight.c 10.6.181 (id set 34, DZ-TB03/010 #4): on the back center RC with three or more Buddy Soul cards the
-        unit stays; three of them are unlinked (the gauge rule drops them; the card returns them to the deck: APPROX)"""
-        ins = self.inst[uid]
-        if not _gf.has("bf_bsoul3_stay") or ins.zone != "circle" or ins.pos != "BC" or (34 << 16 | ins.cid) not in bf_set_keys():
-            return False
-        bs = [x for x in self.p[ins.owner].gauge if self.inst[x].gauge_on == uid and self.inst[x].gauge_kind == BF_BSOUL_KIND]
-        if len(bs) < 3:
-            return False
-        for x in bs[:3]:
-            self.inst[x].gauge_on = None
-        self.log(f"    {self.name(uid)} stays on the RC (three Buddy Soul cards go)")
-        return True
-
-    def _bf_drop_bind_stay(self, uid):
-        """buddyfight.c 10.6.181 (id sets 32 / 33, DZ-TB03/043): a set-33 unit on an RC that would leave stays while its
-        owner's drop has a set-32 card; event 936 to that card, its hidden AUTO binds it"""
-        ins = self.inst[uid]
-        if not _gf.has("bf_drop_bind") or ins.zone != "circle" or ins.pos not in RCS or (33 << 16 | ins.cid) not in bf_set_keys():
-            return False
-        d = next((x for x in self.p[ins.owner].drop if (32 << 16 | self.inst[x].cid) in bf_set_keys()), None)
-        if d is None:
-            return False
-        self.log(f"    {self.name(uid)} stays on the RC ({self.name(d)} in the drop is bound)")
-        self.fire(936, d, holders=[d])
-        return True
-
-    def has_soulguard(self, uid):
-        """[Soulguard]: printed (bf_soulguard_ids) or, since engine 10.6.178, given by a card of id set 30 in its Buddy Soul
-        (buddyfight.c bf_gets_soulguard: 'if this card is in your rear-guard's Buddy Soul, that unit gets [Soulguard]')"""
-        if self.inst[uid].cid in bf_soulguard_ids():
-            return True
-        return _gf.has("bf_id_sets") and any(
-            self.inst[x].gauge_on == uid and self.inst[x].gauge_kind == BF_BSOUL_KIND and (30 << 16 | self.inst[x].cid) in bf_set_keys()
-            for x in self.p[self.inst[uid].owner].gauge)
-
     def _zone_cont(self, cid):
         """The card has a CONT that names a zone off the field (hand, soul, drop, trigger zone, bind, damage)."""
         hit = self._zone_cont_cache.get(cid)
         if hit is None:
-            hit = cid in self.db and any(ab.kind == 1 and set(ab.circles) & {6, 7, 9, 11, 12, 17, 19}   # 17: gauge zone
+            hit = cid in self.db and any(ab.kind == 1 and set(ab.circles) & {6, 7, 9, 11, 12, 13, 14, 17, 19}   # 17: gauge zone; 13 / 14 deck / ride deck
                                          for ab in self.db[cid].abilities)
             self._zone_cont_cache[cid] = hit
         return hit
@@ -1297,21 +1235,40 @@ class Game:
                 return True
             elif code == 23 and ins.zone == "gzone" and not ins.face_down and ip.g_test():
                 return True                                   # gc1.c circle 23 (test build): face up in the G zone
+            elif code == 24 and ins.zone == "gzone" and ins.face_down and _gf.engine_piece(_gf.GZ_DOWN_MARK):
+                return True                                   # circle_hook 24: face down in the G zone, any copy, any turn
             elif code == 22 and ins.zone == "gzone" and ins.face_down:
+                if self.tp == ins.owner or not self.gguard_available(ins.owner):   # gunits.c gunit_first_face_down: circle 22
+                    continue                                  # opens for the NON-turn player while gb_available only (a
+                #                                               G guard), never in its owner's turn (Neon Gyze #4, 2026-12-07)
                 first = next(x for x in self.p[ins.owner].gzone if self.inst[x].face_down and self.inst[x].cid == ins.cid)
                 if first == uid:
                     return True
         return False
 
+    def grant_alive(self, u, cid, idx):
+        """INFERRED 2026-12-05 (vt107 recordings 085416 #111 Nadel #3, 165938 #166 Kundalini #2; Accend #4 on an unmoved VC
+        did start): an AUTO row given by action 88 never starts once the GIVER left the place it gave from (moved RC to RC,
+        or left the GC). The exe site was not traced."""
+        gf_ = self.__dict__.get("grant_from", {}).get((u, cid, idx))
+        if gf_ is None:
+            return True
+        giver, zone, pos = gf_
+        gi = self.inst.get(giver)
+        return gi is not None and gi.zone == zone and gi.pos == pos
+
     def _cont(self):
-        key = (self.phase, self.tp, self.battle.attacker if self.battle is not None else None)
+        b_ = self.battle                                   # (booster: Baldareid-type "during the battle this unit boosted")
+        key = (self.phase, self.tp, b_.attacker if b_ is not None else None, getattr(b_, "booster", None))
         if self._cc is not None and getattr(self, "_cc_key", None) == key:   # CONT durations read phase / battle
             return self._cc
         self._cc_key = key
         self._cont_pre, self._cont_pre_p = {}, [{}, {}]
         umods, uflags, pflags = self._cont_pass()
         if any("friend" in fl for fl in uflags.values()) or any(p.get("dark_night") or p.get("abyssal") for p in pflags) \
-                or any(isinstance(x, tuple) and x[0] == "grant" for fl in uflags.values() for x in fl):   # rows a CONT gives
+                or any(isinstance(x, tuple) and x[0] == "grant" for fl in uflags.values() for x in fl) \
+                or any(isinstance(x, str) and x.startswith("clan") for fl in uflags.values() for x in fl):   # rows a CONT
+            #                                                 gives; "also a <<clan>>" (Lord's clan lists, 102152 #65)
             self._cont_pre, self._cont_pre_p = uflags, pflags  # statuses other CONTs read (84 "Friends", 26 / 27 the
             umods, uflags, pflags = self._cont_pass()          # World): one more pass with the first pass's visible
         self._cont_pre, self._cont_pre_p = {}, [{}, {}]
@@ -1337,9 +1294,14 @@ class Game:
                 holders += pl.legion                        # Legion mate: cont_collect 0x140326f10 takes every card of the
                 #                                             fighter and the VC check passes for VC[1] (record_in_zone)
                 holders += pl.crests                       # crest cards (FightActGetCrest): their rows have no zone tag
-                holders += [u for z in (pl.hand, pl.soul, pl.trigger, pl.drop, pl.bind, pl.damage) for u in z
+                holders += [u for z in (pl.hand, pl.soul, pl.trigger, pl.drop, pl.bind, pl.damage, pl.deck, pl.ride_deck) for u in z
                             if self._zone_cont(self.inst[u].cid) and u not in holders]
                 holders += [u for u in pl.gauge if self._zone_cont(self.inst[u].cid)]   # "{CONT}{Gauge Zone}"   # "{CONT}{Soul}" etc.
+                holders += [u for u in pl.gzone if any(ab.kind == 1 and set(ab.circles) & {22, 23, 24}   # G zone CONTs:
+                                                       for ab in self.card(u).abilities)]   # 23 face up (G-BT09/009 Split Pegasus),
+                #   22 / 24 face down (G-BT11/001 Gancelot, G-EB03/019 Gaoield); _zone_ok decides. cont_collect 0x140326f10 walks the
+                #   fighter's whole card array (+0x448), so a CONT works wherever its circle opens: the deck (13, "{CONT}(Deck)"
+                #   grade / name rows: G-BT11/050 Starius, G-BT06/025 Selim ...) and the ride deck (14) too
                 for uid in holders:
                     if self.has_status(uid, "lost_cont"):    # status LostContAbility (action 197, from an effect)
                         continue
@@ -1349,6 +1311,12 @@ class Game:
                                 continue                 # a CONT without a zone tag works on the field (and as an
                             #                              originalDress: "this card's outerDress get ...")
                             if not self._zone_ok(ab, uid) or not self._gates_ok(ab, i, uid):
+                                continue
+                            hc_ = getattr(ab, "hard_cont", None)   # hardcoded.py CONT (a native card): {stat: amount}
+                            if hc_ is not None:
+                                for k_, v_ in (hc_(self, uid) or {}).items():
+                                    d_ = umods.setdefault(uid, {})
+                                    d_[k_] = d_.get(k_, 0) + v_
                                 continue
                             self._apply_cont(ab, giver, i, uid, umods, uflags, pflags)
                 for cid, idx, _until, holder in pl.granted:
@@ -1432,27 +1400,43 @@ class Game:
                     if self.battle is not None and self.battle.attacker == holder:   # attacks, no grade == amount to GC
                         pflags[1 - owner].setdefault("no_gc_grades", set()).add(e.get("amount", 0))
                     continue
-                if a == 945 and ip.g_test():               # G test gc1.c: status 590 on that player card (CONT): all of
+                if a == 1945 and ip.g_test():               # G test gc1.c: status 590 on that player card (CONT): all of
                     side = 1 - owner if (e.get("target", 0) & 0xFFFF) in ip.OPP_LOWS else owner   # its trigger effects
                     pflags[side]["null_triggers"] = True   # are nullified (eb09_nullify_card)
                     continue
-                if a == 951 and ip.g_test():               # gc1.c 2026-11-20 status 591 on that player card (CONT, G-BT07/010
+                if a == 1951 and ip.g_test():               # gc1.c 2026-11-20 status 591 on that player card (CONT, G-BT07/010
                     side = 1 - owner if (e.get("target", 0) & 0xFFFF) in ip.OPP_LOWS else owner   # Chronofang): Stride-cost
                     pflags[side]["cf_stride"] = True       # discards grade +3, bound face up (ip.stride_grade / pay_entry)
                     continue
-                if a in (955, 956) and ip.g_test():        # gc1.c gfix E2 (2026-11-21): statuses 592 / 593 on that player card:
+                if a in (1955, 1956, 1971) and ip.g_test():  # gc1.c gfix E2 (2026-11-21): statuses 592 / 593 on that player card:
                     side = 1 - owner if (e.get("target", 0) & 0xFFFF) in ip.OPP_LOWS else owner   # Stride-cost discards
-                    pflags[side]["stride_p2" if a == 955 else "stride_p3_blaster"] = True   # +2 / +3 (956: Blaster G unit)
+                    pflags[side][{1955: "stride_p2", 1956: "stride_p3_blaster", 1971: "stride_p2_taroutachi"}[a]] = True
+                    continue                             # +2 / +3 (956: Blaster G unit) / +2 (1971 touken: Taroutachi G unit)
+                if a == 1972 and ip.g_test():              # gc1.c g-gaps P2: status 623 on that player card: an alternative
+                    side = 1 - owner if (e.get("target", 0) & 0xFFFF) in ip.OPP_LOWS else owner   # Stride cost (the offering
+                    pflags[side].setdefault("alt_stride", []).append(   # card's hidden row `amount`, G-unit pair)
+                        (holder, e.get("amount", 0), e.get("replace", 0), e.get("replace_value", 0)))
+                    continue
+                if a == 2792 and _gf.engine_piece(_gf.KALEB_POINTS_MARK):   # kaleb_points.c: CONT stat (amount & 0xFF: 1 power /
+                    stat_ = e.get("amount", 0) & 0xFF                          # 2 shield / 3 crit) + amount2 per your Point Counter
+                    if 1 <= stat_ <= 3:
+                        for t in ts:
+                            if isinstance(t, int):
+                                d = umods.setdefault(t, {})
+                                k_ = {1: "power", 2: "shield", 3: "crit"}[stat_]
+                                d[k_] = d.get(k_, 0) + e.get("amount2", 0) * self.kaleb_points(owner)
                     continue
                 if a == 918 and ip.g_test():               # gc1.c (G test, 2026-11-19): per card in a zone, in a CONT: (cards
                     stat_, per_ = e.get("amount", 0) & 0xFF, (e.get("amount", 0) >> 8) & 0xFF   # the effect's own condition
-                    if 1 <= stat_ <= 3:                    # selector finds / per) x amount2, status of action 1 / 2 / 3
+                    if 1 <= stat_ <= 3 or (stat_ == 23 and _gf.engine_piece(_gf.PZ_DRIVE_MARK)):   # selector finds / per) x
+                        #   amount2, status of action 1 / 2 / 3 / 23 (23 = drive: engines up to vt125 gave nothing, so The Purge's
+                        #   drive -3 stood alone = drive 0, user 2026-12-07)
                         n = ip.per_zone_count(self, ip.Frame(ab, owner, holder, self.inst[holder].cid if holder in self.inst
                                                              else 0, "cont"), e) // max(per_, 1)
                         for t in ts:
                             if isinstance(t, int):
                                 d = umods.setdefault(t, {})
-                                k_ = {1: "power", 2: "shield", 3: "crit"}[stat_]
+                                k_ = {1: "power", 2: "shield", 3: "crit", 23: "drive"}[stat_]   # 23: G-BT13/003 (g-gaps-7)
                                 d[k_] = d.get(k_, 0) + e.get("amount2", 0) * n
                     continue
                 if a in (56, 80, 269, 288, 315, 334, 293, 295, 349, 387, 309, 404, 405, 126, 82, 253, 117, 228, 364, 384, 283, 317) or a in PER_X_EXE:   # power per counted card ("for each ...")
@@ -1511,14 +1495,17 @@ class Game:
                         d[stat] = d.get(stat, 0) + amt
                     elif a == 203:                          # status 103 ChangeBasePower
                         umods.setdefault(t, {})["base_power"] = e.get("amount", 0)
+                    elif a == 13:                           # status 7 CannotHit in a CONT (D-BT09/037 "all of your rear-guards
+                        uflags.setdefault(t, set()).add("cant_be_hit")   # cannot be hit", D-BT10/016, D-LBT02/017; the
+                        #                                 2026-12-07 G hunt counted 854 skipped: vgsim applied 13 as an effect only)
                     elif a == 292:                          # CannotNormalRide on this card (PR/0092 {CONT}{Hand})
                         uflags.setdefault(t, set()).add("no_normal_ride")
                     elif a in (52, 58, 21, 178, 179, 36):
                         uflags.setdefault(t, set()).add({52: "cant_attack", 58: "multi", 21: "back_attack",
                                                          36: "column_battle",   # status 20 AllBattleVerticalUnit
                                                          178: "from_drop", 179: "bottom_instead"}[a])
-                    elif a in (966, 967) and ip.g_test():   # gc1.c P3 (G test, GC1_P3): status 620 / 621 = its OWNER's
-                        uflags.setdefault(t, set()).add("owner_resist" if a == 966 else "trigger_resist")   # effects / trigger effects
+                    elif a in (1969, 1970) and ip.g_test():   # gc1.c P3 (G test, GC1_P3; was 966 / 967 = pr04.c's): status 620 / 621 = its OWNER's
+                        uflags.setdefault(t, set()).add("owner_resist" if a == 1969 else "trigger_resist")   # effects / trigger effects
                     elif a == 270:                          # Restraint, unless it lost it this turn (action 271)
                         if not self.has_status(t, "no_restraint") and "no_restraint" not in uflags.get(t, ()):
                             uflags.setdefault(t, set()).add("cant_attack")
@@ -1551,7 +1538,7 @@ class Game:
                     elif a == 382:                          # this card is also a <<clan amount>>
                         uflags.setdefault(t, set()).add(f"clan{e.get('amount', 0)}")
                     elif a in (231, 343, 189, 389, 414, 260, 191, 399,   # card rules, applied in any zone by card_rule
-                               206, 246, 318):              # ... by stride_grade / _only_name / only_clan
+                               206, 246, 318, 1973):        # ... by stride_grade / _only_name / only_clan (1973 g-gaps-5)
                         pass
                     elif a in (211, 68, 252):               # statuses 105 SelfVanguardAbilityCostRetreatNum / (68) /
                         # 127 SelfVanguardAbilityCostPutSoulNum: counts as `amount` cards for that cost (ip.cost_weight)
@@ -1583,7 +1570,10 @@ class Game:
                         uflags.setdefault(t, set()).add(("count_as", e.get("amount", 0) or 1))
                     elif a == 376:                          # status 207 CannotMoveOtherCircle
                         uflags.setdefault(t, set()).add("unmovable")
-                    elif a == 961 and ip.g_test():          # gc1.c gfix-engine-3: status 594, not put into your deck by your
+                    elif a == 1974 and ip.g_test():          # gc1.c g-text-only 2026-12-07: status 625 kind `amount`: 4 = cannot
+                        uflags.setdefault(t, set()).add(("no_move", e.get("amount", 0)))   # be locked, 5 = cannot be put into
+                        #                                     the soul (Super 935; Game.lock / Game.move drop the card, any cause)
+                    elif a == 1961 and ip.g_test():          # gc1.c gfix-engine-3: status 594, not put into your deck by your
                         uflags.setdefault(t, set()).add(("deck_immune", e.get("replace", 0), e.get("replace_value", 0)))
                         #                                     cards matching the pair (G-CB04/040; interp._deck_ok)
                     elif a == 119:                          # status 59 CannotNormalCall (effect dispatcher 0x1402f6049): the
@@ -1591,11 +1581,19 @@ class Game:
                         #                                     retail D-BT04/092; can_call)
                     elif a in (18, 88, 363):                # gives a hidden row while the CONT holds (363 = status 154
                         #                                     AppendStartupAbility: an ACT row)
+                        row = self.ability_of(giver, e.get("amount", 0))
+                        if a == 18 and row is not None and row.events:
+                            continue                        # 18 = status 11 AppendContAbility (action_status_table
+                            #                                 0x140802920): an AUTO row given so never triggers (88 = 47
+                            #                                 AppendAutoAbility; replay 090037 #179 Cruising Dragon, bug 4)
                         uflags.setdefault(t, set()).add(("grant", giver, e.get("amount", 0)))
                     elif a == 417:                          # status 233 CanPlayOrderNotPayCost: read as a card rule by
                         pass                                # _order_cost (card_rule), nothing to keep here
-                    elif a == 193:                          # status 95 TreatNormalUnit on an order in hand / GC (Buddyfight
-                        pass                                # "called to GC" rows): read by Game.gc_order for the guard
+                    elif a == 193:                          # status 95 TreatNormalUnit on an order in hand / GC
+                        pass                                # ("called to GC" rows): read by Game.gc_order for the guard
+                    elif a == 188 and isinstance(t, int) and t in self.inst:   # status 6 Drive in a CONT: the drive becomes
+                        d = umods.setdefault(t, {})         # N (as the AUTO 188; G-LD03/002's granted 'Twin Drive' row)
+                        d["drive"] = d.get("drive", 0) + e.get("amount", 0) - self.card(t).drive
                     else:
                         self.unknown("cont action", a)
 
@@ -1711,26 +1709,21 @@ class Game:
         """Move a card to a zone of its owner. zone: hand drop soul damage removed bind deck_bottom deck_top
         order_zone trigger gc looked order_area circle(pos). Tokens that leave the field are erased (15)."""
         ins = self.inst[uid]
-        if ins.zone == "circle" and ins.pos in RCS and zone in ("hand", "bind", "deck_top", "deck_bottom", "drop", "damage") \
-                and self._res_frame is not None and self._res_frame.owner != ins.owner and not self._cost_act() \
-                and _gf.has("bf_soulguard_leave") and self.has_soulguard(uid):
-            bs = [g for g in self.p[ins.owner].gauge if self.inst[g].gauge_on == uid and self.inst[g].gauge_kind == BF_BSOUL_KIND]
-            if bs:                                          # buddyfight.c 10.6.174: move_allowed refuses the opponent's
-                self.inst[bs[0]].gauge_on = None            # bind / deck / hand / drop / damage move of a [Soulguard] unit
-                self.log(f"    {self.name(uid)} Soulguard: a Buddy Soul card goes, it stays on the RC")
-                return
-        if ins.zone == "circle" and ins.pos in RCS and zone in ("hand", "bind", "deck_top", "deck_bottom", "drop", "damage")                 and self._res_frame is not None and self._res_frame.owner != ins.owner and not self._cost_act()                 and (self._bf_discard_stay(uid) or self._bf_drop_bind_stay(uid) or self._bf_bsoul3_stay(uid)):
+        if zone == "soul" and ins.zone == "circle" and self.no_move(uid, 5):   # gc1.c 1974 / 625 kind 5 (FightActPutSoul)
+            self.log(f"    {self.name(uid)} is not put into the soul (status 625)")
             return
+        home_up = ins.cid in KALEB_XACCESS and ins.zone == "circle" and zone not in ("circle", "gzone") \
+            and _gf.engine_piece(_gf.KALEB_XACCESS_MARK)   # X-Access: "when this unit leaves the field, return it to your G zone
+        if home_up:                                        # face up" (the exe's card_valid_in_zone sends a G unit off a circle home)
+            zone = "gzone"
         prev, prev_pos = ins.zone, ins.pos
         ins.prev_zone, ins.prev_pos = prev, prev_pos
         dress = self.dress_of(uid) if prev == "circle" and zone not in ("circle", "dress") else []
         to_drop = self._dress_to_drop(uid, zone) if dress else False
         att = self.attached_to(uid) if prev == "circle" and prev_pos == "VC" and self.p[ins.owner].attached else []
-        bsoul = self.bsoul_of(uid) if prev in ("circle", "order_zone") and zone != prev and self.p[ins.owner].bsoul else []
         self._move(uid, zone, pos)
-        for b in bsoul:                                     # PRIVATE Buddyfight model: the holder left, its Buddy Soul to
-            if b in self.inst and self.inst[b].zone == "bsoul":   # the drop (Super Q12058 for order cards too)
-                self.move(b, "drop")
+        if home_up:
+            ins.face_down = False
         for a in att:                                       # 13.12: its associated unit left VC -> to an RC
             self.detach(a)
         for d in dress:                                     # a unit leaving the field: its originalDress go with it to
@@ -1760,17 +1753,19 @@ class Game:
             self.fire(944, uid, player=owner)
             self.fire(945, uid)
         if zone == "drop" and prev == "deck" and ip.g_test():   # gc1.c (G-BT08/089): this card from your deck to the drop
-            self.fire(950, uid)
+            self.fire(1950, uid)
         if zone == "damage" and ip.g_test():                  # gc1.c gfix E1 (G-BT09/046): this card put into the damage zone
-            self.fire(954, uid)
+            self.fire(1954, uid)
         if zone == "damage":                                  # gc1.c gfix round 2 condition 1088: cards into each player's damage
             t_, n_ = self.__dict__.get("dmg_turn", {}).get(owner, (None, 0))   # zone this turn (PutDamageZone mid hook)
             self.__dict__.setdefault("dmg_turn", {})[owner] = (self.turn, (n_ if t_ == self.turn else 0) + 1)
-        if zone == "soul" and ip.g_test():                    # gc1.c gfix E4 (FightActPutSoul vf38 wrapper since 2026-11-22; built only with GC1_SOUL_EVENTS_ON): your card into your
-            self.fire(958, uid, player=owner)               # soul (any cause); 959 while a keyword-69 (Revelation) row resolves
+        if zone == "soul" and _gf.engine_piece(b"event 1958"):   # only in a DLL that has the piece (the installed 1.8.41-T
+            #   has not: 20261203-085259 #87-#90 G-BT08/057 Kotonoha #1 never triggered in game; no engine/src file defines it)
+            #                                                   # gc1.c gfix E4 (FightActPutSoul vf38 wrapper since 2026-11-22; built only with GC1_SOUL_EVENTS_ON): your card into your
+            self.fire(1958, uid, player=owner)               # soul (any cause); 959 while a keyword-69 (Revelation) row resolves
             rf = self._res_frame
             if rf is not None and rf.ab is not None and rf.ab.keyword == 69:
-                self.fire(959, uid, player=owner)
+                self.fire(1959, uid, player=owner)
         if prev == "soul" and zone == "drop" and self._hist_ctx is not None and self._hist_ctx[0] & 4:
             self.hist(owner, 34, uid)                       # SoulBlast (a cost)
         if self._res_frame is not None:                     # result types of the act that moves the card
@@ -1847,9 +1842,9 @@ class Game:
             self.fire(391, uid, player=owner)               # a card is put into your damage zone
         if zone == "bind":
             self._bind_events(uid, owner, prev, from_rc)
-            if ip.g_test():                                 # gc1.c event 952: any fighter's card bound -> both players (G-BT07/101)
-                self.fire(952, uid, player=0)
-                self.fire(952, uid, player=1)
+            if ip.g_test():                                 # gc1.c event 1952: any fighter's card bound -> both players (G-BT07/101)
+                self.fire(1952, uid, player=0)
+                self.fire(1952, uid, player=1)
         if zone == "bind" and self.tp != owner and ip.engine_at_least(91):   # oppbind.c (ours, 10.6.91): during your
             self.fire(900, uid, player=1 - owner)           # turn, your opponent's card is put into the bind zone
         rf = self._res_frame
@@ -1969,6 +1964,8 @@ class Game:
             if mine and self.phase in ("main", "main_start"):
                 self.fire(281, uid, player=owner, fsub=src)
             self.fire(427, uid, player=owner, fsub=src)
+            if _gf.engine_piece(_gf.KALEB_SOUL_MARK):          # kaleb_clan.c: fire_src_hook logs 427's card (017 #1)
+                self.kaleb_soul(owner).append((self.card(uid).clan, self.inst[uid].cid in KALEB_TD01))
         if from_rc:
             if mine and self.phase in ("battle", "battle_start"):
                 self.fire(331, uid)
@@ -2042,6 +2039,14 @@ class Game:
                 n = max(n, e[1])
         return n
 
+    def guard_diff(self, i):
+        """Status 161 NotGuardianGCallEachDiffGradeLowerLimit on player i: calls from hand need N different grades."""
+        n = self.cont_player(i).get("guard_diff", 0)
+        for e in self.p[i].effects:
+            if e[0] == "guard_diff":
+                n = max(n, e[1])
+        return n
+
     def _src(self):
         """The effect source of the act running now (the card whose ability pays a cost / resolves an effect)."""
         f = self._res_frame
@@ -2073,6 +2078,11 @@ class Game:
         src = self._src()
         if self._cost_act():
             self.fire(131, uid, fsub=src)                   # discarded for the cost of your vanguard's ability
+            rf = self._res_frame                            # gc1.c G guardian package (g-engine-2 2026-11-27): event 1963
+            if (src is not None and rf is not None and rf.ab is not None and 22 in rf.ab.circles
+                    and _gf.engine_piece(_gf.GC1_GGUARD_MARK)
+                    and not any(a.kind == 8 for a in self.card(src).abilities)):   # a G guardian's circle-22 call row paid
+                self.fire(1963, uid, player=owner, fsub=src)  # with this hand card; source = the G guardian (filter 1 on it)
         if src is not None:                                 # discard_act: by an ability 280 (this, your turn) / 384
             self.fire(280, uid)                             # (by your vanguard's ability, your turn); 348 (by your
             if self.tp == owner:                            # card's ability, your turn)
@@ -2090,7 +2100,10 @@ class Game:
         if self.tp == owner:
             self.fire(22, uid)
             self.fire(363, uid, player=owner)
-            ph = {"ride": 132, "main_start": 377, "main": 377, "battle_start": 79, "battle": 79}.get(self.phase)
+            ph = {3: 132, 4: 377, 5: 79}.get(PHASE_NO.get(self.phase))   # by the exe's phase number (game+0x33e0):
+            #   the stride step is phase 3 too (20261203-082827 #9-#11: the ride deck cost discard of Sickle Blade of
+            #   Inquest triggered its "discarded from hand during your ride phase" AUTO in game; vgsim rides in its
+            #   "stride_step" and fired nothing)
             if ph is not None:
                 self.fire(ph, uid)
 
@@ -2103,13 +2116,17 @@ class Game:
 
     def _move(self, uid, zone, pos=None):
         ins = self.inst[uid]
+        if ins.cid in FLIP_BACK and zone not in ("circle", "gc"):   # vgr_flip.c revert (zone_insert): the front face again
+            ins.cid = FLIP_BACK[ins.cid]
         was_field = ins.zone in ("circle", "gc")
         self._remove_from_zones(uid)
         self._cc = None
         pl = self.p[ins.owner]
-        if ins.token and zone not in ("circle",):
-            del self.inst[uid]                     # a token outside the field is erased
-            return
+        if ins.token and zone not in ("circle", "order_zone") and not (zone == "hand" and self.card(uid).type == 7):
+            # (a TICKET from the pool, type 7 = DZ-BT07/T04 Persona Shield, stays in the hand: 164137 #53-#54 hand +1)
+            del self.inst[uid]                     # a token outside the field is erased (the order zone keeps the
+            return                                 # tokens FightActPutOrderZone puts there: action 84 from the token
+            #                                        pool, 171055 #18 the game used that token's ACT)
         if not (was_field and zone == "circle"):
             ins.reset()
         if zone == "circle":
@@ -2149,7 +2166,7 @@ class Game:
         if ctx and ctx[1] is not None and ctx[1][0] == i:   # = the deck's player -> "your deck shuffled by your card's effect"
             from .game_features import has as _gf
             if _gf("p4_shuffle_hist"):
-                self.hist(i, 370, flags=3)
+                self.hist(i, 1370, flags=3)
         if len(self.p[i].deck) > 1:                  # the exe's shuffles 0x140136ff0 / 0x1401370d0 run card reset 0x1401178c0
             for u in self.p[i].deck:                 # on every deck card (count > 1): version +1, so a chosen deck card's
                 if u in self.inst:                   # record is purged at the next select (gfix-engine-5, 2026-11-22)
@@ -2224,7 +2241,8 @@ class Game:
 
     def dominated_attack(self, atk, by):
         """FightActDominate + the attack request 291 (rules 7.39): player `by` uses the opponent's unit `atk`, which
-        attacks its own side's other unit. shortcut: resolved at once with no guard step and no attack events; `by`
+        attacks its own side's other unit. shortcut: resolved at once with no guard step; of the attack events only 302
+        fires (to `by`), and its triggers resolve after this battle (a battle-long power boost never changes the hit); `by`
         takes the vanguard when the attack would hit it, else the strongest rear-guard it hits, else the vanguard.
         History 64 / 65 SelfDominateUnitAttackNum / HitNum (per-X actions 293 / 295)."""
         side = self.inst[atk].owner
@@ -2241,7 +2259,8 @@ class Game:
             return None
         self.inst[atk].rested = True
         self.hist(by, 64, atk, 0)
-        hit = pw >= self.power(target, battle_bonus=False)
+        self.fire(302, atk, player=by)                      # a unit dominated by you attacks (D-SS09/002#1; shortcut: its
+        hit = pw >= self.power(target, battle_bonus=False)   # triggers resolve after this at-once battle)
         self.log(f"  dominated {self.name(atk)} attacks {self.name(target)}: {pw} vs "
                  f"{self.power(target, battle_bonus=False)} ({'hit' if hit else 'no hit'})")
         if hit:
@@ -2283,10 +2302,8 @@ class Game:
             return False
         pl = self.p[i]
         kw = {a.keyword for a in self.card(uid).abilities if a.keyword in (3, 4)}
-        item = _gf.has("bf_items") and BF_ITEM_TEXT in (self.card(uid).text or "")   # PRIVATE Buddyfight (step 5): one Item
         for o in list(pl.arms):
-            if o != uid and (kw & {a.keyword for a in self.card(o).abilities}
-                             or item and BF_ITEM_TEXT in (self.card(o).text or "")):
+            if o != uid and kw & {a.keyword for a in self.card(o).abilities}:
                 self.move(o, "drop")
         self._remove_from_zones(uid)
         self.inst[uid].reset()
@@ -2337,56 +2354,19 @@ class Game:
                         return True
         return False
 
-    def _gauge_zone_enter(self, i, gz):
-        """PRIVATE Buddyfight model: the Gauge Zone's ride-deck AUTO (see GAUGE_ZONE_CODE). Without a <Flag> in the soul
-        the cost cannot be paid and nothing happens (no Energy Generator either: one ride deck crest)."""
-        pl = self.p[i]
-        flag = next((u for u in pl.soul if FLAG_RACE in (self.card(u).races or ())), None)
-        if flag is None:
-            return
-        self.move(flag, "order_zone")
-        pl.ride_deck.remove(gz)
-        self.inst[gz].zone = "crests"
-        pl.crests.append(gz)
-        pl.crest = pl.gauge_crest = True
-        pl.charged_turn = self.turn                         # its ride-phase AUTO starts next turn (crest zone only)
-        self.log(f"  {self.pname(i)}'s Gauge Zone enters the crest zone ({self.name(flag)} to the order zone)")
-        for _ in range(2):
-            if pl.deck:
-                self.put_gauge(pl.deck[-1], BF_GAUGE_KIND)
-        self._gauge_zone_hand(i)
-
-    def _gauge_zone_hand(self, i):
-        """'[put a card from hand into gauge face down], and draw a card' (optional cost; always worth it: +1 gauge)."""
-        pl = self.p[i]
-        if not pl.hand or not pl.deck:
-            return
-        # shortcut: the lowest-grade card leaves the hand (no player choice), upgrade to a pending choice if the AI should pick
-        u = min(pl.hand, key=lambda x: (self.card(x).grade, self.card(x).id))
-        self.put_gauge(u, BF_GAUGE_KIND)
-        self.draw(i, 1)
-        self.log(f"  {self.pname(i)} Gauge Zone: a hand card into gauge, draws 1 (gauge {len(self.gauges(i, BF_GAUGE_KIND))})")
-
     def _gauge_rule(self):
         """The exe's check-timing rule sub_1400d5df0 (oracle `gaugerule`, 2026-11-14): a gauge card whose unit (link list
         +0x3C / +0x48) left the field (zones 1-7) and the order zone, or that has no unit at all, goes to the drop. Kind 2
-        (action 314) is linked to the ability's own card, so a gauge put by a card outside the field / order zone (the Gauge
-        Zone crest, a played order once it is in the drop) is gone at the next check timing, unless the installed engine has
-        the gauge keep (bf_gauge_keep, 10.6.169: a kind 2 gauge linked to a crest-zone card stays; an unlinked one still goes;
-        bf_gauge_keep_all, 10.6.178: every kind 2 gauge of a player with the Gauge Zone crest stays, linked or not).
+        (action 314) is linked to the ability's own card, so a gauge put by a card outside the field / order zone (a played
+        order once it is in the drop) is gone at the next check timing.
         shortcut: ownerless gauges of other kinds are kept although the exe drops them too (222's ctor passes no owner
         until 223 links it; vgsim leaves `gauge_on` None for 222 / 348 / 366): model those owners before trusting it."""
         for i, pl in enumerate(self.p):
-            bf_player = any(self.card(c).code == GAUGE_ZONE_CODE for c in pl.crests)   # the Gauge Zone in the crest zone
             for u in list(pl.gauge):
                 ins = self.inst[u]
                 h = ins.gauge_on
-                if ins.gauge_kind == BF_GAUGE_KIND and bf_player and _gf.has("bf_gauge_keep_all"):
-                    continue                                # engine 10.6.178: a Buddyfighter's kind 2 gauge stays
-                if ins.gauge_kind == BF_GAUGE_KIND and h in self.inst and self.inst[h].zone == "crests"                         and _gf.has("bf_gauge_keep"):
-                    continue                                # engine 10.6.169 buddyfight.c: linked to a crest -> kept
                 if h is None:
-                    if ins.gauge_kind not in (BF_GAUGE_KIND, BF_BSOUL_KIND):   # (the exe drops every kind; see shortcut)
+                    if ins.gauge_kind not in (2, 6):        # (the exe drops every kind; see shortcut)
                         continue
                 elif h in self.inst and self.inst[h].zone in ("circle", "gc", "order_zone"):
                     continue
@@ -2396,8 +2376,8 @@ class Game:
     def _order_zone_rule(self):
         """rule_illegal_order 0x1400d7290 (rule check state 7, CR 13.11): a card in the order AREA (place 0x17: its list is
         sub_140133b60(fighter, 0x17), orders while they resolve) whose live kind (card +0, card_unit_kind_is 0x140117ee0) is
-        not 2 = order goes to the drop. The order ZONE (0x11) is not checked: units live there (retail Meteorites, D-PR/633;
-        the Buddyfight Flag and Buddy Monster). shortcut: status 0x5f ("treat as a unit") on an order is not read."""
+        not 2 = order goes to the drop. The order ZONE (0x11) is not checked: units live there (retail Meteorites, D-PR/633).
+        shortcut: status 0x5f ("treat as a unit") on an order is not read."""
         for i, pl in enumerate(self.p):
             for u in list(pl.order_area):
                 if self.card(u).is_order:
@@ -2408,31 +2388,17 @@ class Game:
     def gc_order(self, c):
         """an order that may guard: mod 1.0.2+ rows give it status 95 TreatNormalUnit in hand / on GC during the
         opponent's battle phase (CONT action 193 on this card, circles 3 + 6, condition 245; the exe's guard test
-        sub_1401329f0 then sees a unit); older builds: the PRIVATE text rule (bf_gc_orders)"""
-        if any(a.kind == 1 and 6 in a.circles and any(e[0] == 193 and e[1] == 0x230000 for st in a.steps for e in st["effects"])
-               for a in c.abilities):
-            return True
-        return BF_GC_TEXT in (c.text or "") and _gf.has("bf_gc_orders")
-
-    def _gz_rows(self):
-        """the Gauge Zone setup has exe rows, not just text: 1.0.1-1.0.5 the Gauge Zone's own row #1 on event 246; 1.0.6+ the
-        <Flag>'s hidden rows ("rode upon" event 5), because the game makes no ability objects for the Gauge Zone token"""
-        if getattr(self, "_gz_rows_c", None) is None:
-            self._gz_rows_c = any((c.code == GAUGE_ZONE_CODE and 246 in self._evmap(c.id))
-                                  or (169 in (c.races or ()) and 5 in self._evmap(c.id)) for c in self.db.values())
-        return self._gz_rows_c
+        sub_1401329f0 then sees a unit)"""
+        return any(a.kind == 1 and 6 in a.circles and any(e[0] == 193 and e[1] == 0x230000 for st in a.steps for e in st["effects"])
+                   for a in c.abilities)
 
     def put_crest(self, uid):
-        """FightActGetCrest (0x1402fbe20) on a card target: the card itself into its owner's crest zone (the Gauge Zone's
-        row #1 targets this card in the ride deck, as the Energy Generator's own AUTO does)"""
+        """FightActGetCrest (0x1402fbe20) on a card target: the card itself into its owner's crest zone (as the Energy
+        Generator's own AUTO does)"""
         ins = self.inst[uid]
         if ins.zone == "crests":
             return
         self.move(uid, "crests")
-        pl = self.p[ins.owner]
-        if self.card(uid).code == GAUGE_ZONE_CODE:
-            pl.crest = pl.gauge_crest = True
-            pl.charged_turn = self.turn
         self._cc = None
         self.result(0x35, uid)
         self.log(f"    {self.pname(ins.owner)} puts {self.name(uid)} into the crest zone")
@@ -2480,20 +2446,6 @@ class Game:
             self.log(f"    {self.name(uid)} cannot be retired by the opponent's effects")
             return
         owner, was_rc, was_gc = ins.owner, self.pos_of(uid) in RCS, ins.zone == "gc"
-        bs = [g for g in self.p[owner].gauge if self.inst[g].gauge_on == uid and self.inst[g].gauge_kind == BF_BSOUL_KIND] \
-            if was_rc and not placing and not self._cost_act() and _gf.has("bf_soulguard") \
-            and self.has_soulguard(uid) else []
-        if bs:                                              # buddyfight.c 10.6.172 [Soulguard]: retire_allowed refuses it,
-            self.inst[bs[0]].gauge_on = None                # one Buddy Soul (kind-6) gauge is unlinked (the gauge rule drops
-            self.log(f"    {self.name(uid)} Soulguard: a Buddy Soul card goes, it stays on the RC")   # it); not for a cost
-            return
-        if was_rc and not placing and not self._cost_act() and (self._bf_discard_stay(uid) or self._bf_drop_bind_stay(uid) or self._bf_bsoul3_stay(uid)):
-            return
-        if was_rc and not placing and _gf.has("bf_buddy_soul") and "[Soulguard]" in (self.card(uid).text or "") \
-                and self.bsoul_of(uid):   # PRIVATE (step 3)
-            self.move(self.bsoul_of(uid)[0], "drop")        # (step 3): "you can" is always taken
-            self.log(f"    {self.name(uid)} Soulguard: a Buddy Soul card to the drop, it stays on the RC")
-            return
         if (was_rc or was_gc) and self.grade(uid) % 2 == 0 and self.pstatus(owner, "retire_even_to_soul") is not None:
             self.log(f"    {self.name(uid)} is put into soul instead of being retired")   # status 73 (action 153): an even
             self.move(uid, "soul")                          # grade unit retired from RC / GC goes to the soul instead
@@ -2501,6 +2453,11 @@ class Game:
         hollow = self.has_status(uid, "hollow")
         pos0 = self.pos_of(uid)
         field_grants = self._cont_granted(uid) if was_gc else ()   # rows a CONT gave it on GC (the game checks a card
+        if was_gc:                                                 # + rows it gave ITSELF on GC (88): retail DZ-BT06/048 #0
+            gf_ = self.__dict__.get("grant_from", {})              # gives itself #1 "when retired from GC" (event 47), 7 retail
+            field_grants = list(field_grants) + [(c_, i_) for c_, i_, _u in ins.granted   # cards; grant_alive had dropped it
+                                                 if gf_.get((uid, c_, i_), (None,))[0] == uid]   # (the giver left the GC).
+            #   INFERRED from the retail shape; a row ANOTHER guardian gave it keeps the grant_alive rule (Kundalini)
         rc_grants = [(c_, i_) for c_, i_, _u in ins.granted] if was_rc else []   # rows given to it on RC until end of turn:
         if was_rc:                                                 # that just left the field as it was there)
             self.fire(144, uid)
@@ -2515,6 +2472,7 @@ class Game:
         if was_rc:                                          # FightActRetreat sub_1403389e0, the rest of its RC list
             src = self._src()                               # (gates: data/exe_event_gates.json)
             self.fire(71, uid, player=1 - owner, left=pos0)   # your opponent's rear-guard retired during your turn
+            self.fire(226, uid, player=1 - owner, left=pos0)  # 0x140338c5b (g-gaps-9): ... in this unit's column, your turn
             for pl_ in (owner, 1 - owner):                  # 0x140338c60 / c70: 319 to both players
                 self.fire(319, uid, player=pl_, left=pos0)
             if self._batch_closed:                          # retirebatch.c: a batch = every 415 between two ability
@@ -2543,8 +2501,8 @@ class Game:
                 #   fired before 144 in the exe, so a row GIVEN on RC hears it: G-BT06/019 #3, 2026-11-19)
             if src is not None:                             # 0x140338dd2 / dc2 / df5 / e3b
                 self.fire(177, uid)
-                if ip.g_test():                             # gc1.c event 953: 177 re-fired to the other player (G-BT07/068 #1)
-                    self.fire(953, uid, player=1 - owner)
+                if ip.g_test():                             # gc1.c event 1953: 177 re-fired to the other player (G-BT07/068 #1)
+                    self.fire(1953, uid, player=1 - owner)
                 self.fire(355, uid, fsub=src)
                 self.fire(323, uid, fsub=src, player=owner)
                 self.fire(367, uid, fsub=src)
@@ -2577,11 +2535,67 @@ class Game:
             if self._src() is not None:
                 self.fire(482, uid, fsub=self._src())       # dzbt10_e1.c: retired from GC by an ability (case 301)
 
+    def kaleb_keeper(self, i):
+        """kaleb_points.c: how many GS-TD02/004 player i has in the order zone (put there when rode upon by a grade 1)"""
+        return sum(1 for u in self.p[i].order_zone if u in self.inst and self.inst[u].cid == KALEB_KEEPER)
+
+    def kaleb_points_cap(self, i):
+        """up to five Point Counters on each keeper (Kaleb 2026-12-12); engines before KALEB_KEEPERS_MARK: five in all"""
+        k = self.kaleb_keeper(i)
+        return KALEB_POINTS_MAX * (k if _gf.engine_piece(_gf.KALEB_KEEPERS_MARK) else min(k, 1))
+
+    def kaleb_soul(self, i):
+        """kaleb_clan.c soul log: (printed clan, Tetsugai) of each card put into player i's soul by an effect since action 2793"""
+        return self.__dict__.setdefault("ksoul", [[], []])[i]
+
+    def kaleb_tetsugai_clans(self, i):
+        """kaleb_clan.c number 2794: the different printed clans among player i's <<Tetsugai>> units (VC + RC)"""
+        return len({self.card(u).clan for u in self.units(i) if self.inst[u].cid in KALEB_TD01})
+
+    def kaleb_unit_clans(self, i):
+        """kaleb_clan.c condition 2794: the different clans among player i's units (VC + RC), key = printed clan + Tetsugai"""
+        return len({(self.card(u).clan, self.inst[u].cid in KALEB_TD01) for u in self.units(i)})
+
+    def kaleb_gorder_released(self, i):
+        """kaleb_clan.c condition 2795: both vanguards grade 3+ and player i played no G Order this turn (action 2795)"""
+        vgs = [self.vg(p) for p in (0, 1)]
+        return all(v is not None and self.grade(v) >= 3 for v in vgs) and \
+            self.__dict__.setdefault("kgorder", [None, None])[i] != self.turn
+
+    def kaleb_gorder_mark(self, i):
+        self.__dict__.setdefault("kgorder", [None, None])[i] = self.turn
+        self._cc = None                                      # the CONT that gives TD01/020's ACT reads condition 2795
+        self.log(f"  {self.pname(i)} played a G Order this turn")
+
+    def kaleb_points(self, i):
+        return self.__dict__.setdefault("kpoints", [0, 0])[i]
+
+    def kaleb_add_points(self, i, n):
+        """+n Point Counters (n < 0 removes), kept between 0 and 5 x keepers; none without a point keeper. Returns the change."""
+        pts = self.__dict__.setdefault("kpoints", [0, 0])
+        if n > 0 and not self.kaleb_keeper(i):
+            return 0
+        before = pts[i]
+        pts[i] = max(0, pts[i] + n)
+        if n > 0:
+            pts[i] = min(pts[i], max(before, self.kaleb_points_cap(i)))   # kp_add: an add never lowers the count
+        if pts[i] != before:
+            self._cc = None                                  # CONTs per Point Counter (action 2792) read the new count
+            self.log(f"  {self.pname(i)} Point Counters {before} -> {pts[i]}")
+        return pts[i] - before
+
     def extra_clans(self, uid):
         """Clans a card also has by a CONT ("This card is also a <<X>>", action 382)."""
-        if self._in_cont or self.only_clan(uid) is not None:
+        if self._in_cont:                                   # other CONTs (Lord) read the first pass's statuses
+            flags = self._cont_pre.get(uid, ())
+        elif self.only_clan(uid) is not None:
             return ()
-        return tuple(int(x[4:]) for x in self.cont_flags(uid) if isinstance(x, str) and x.startswith("clan"))
+        else:
+            flags = self.cont_flags(uid)
+        out = tuple(int(x[4:]) for x in flags if isinstance(x, str) and x.startswith("clan"))
+        if not out and self.inst[uid].cid in KALEB_TD01 and _gf.engine_piece(_gf.KALEB_CLAN_MARK):
+            out = (KALEB_TETSUGAI,)                         # kaleb_clan.c: card_clan_list's 2nd entry, in every zone
+        return out
 
     def only_clan(self, uid):
         """Status 174 TreatOnlySpecifyClan (action 318, target 0x23 this card): "this card is only from <<amount>>"
@@ -2704,10 +2718,8 @@ class Game:
         self.inst[mate].zone = "legion"
         self._cc = None
         self.log(f"  {self.pname(i)} Legion: {self.name(self.vg(i))} with {self.name(mate)}")
-        self.fire(1, mate)                                  # dl_mate_placed (engine v9.1): vanguard_placed_events
-        self.fire(119, mate, player=i)                      # 0x140315b80(mate, leader, ride 0) for the mate, then 483
-        self.fire(230, mate, player=i)
-        self._vc_placed_events(i, mate, None, "deck")
+        self._vc_placed_events(i, mate, None, "deck")       # dl_mate_placed (engine v9.1): vanguard_placed_events
+        #                                                     0x140315b80(mate, leader, ride 0) for the mate, then 483
         self.fire(483, self.vg(i))
 
     def scout(self, i, uid):
@@ -2728,9 +2740,9 @@ class Game:
         (sub_14011a2a0). shortcut: the booster's rest is not read (not FightActRest's attack case), no 346 there."""
         if uid in self.inst and self.pos_of(uid) in RCS:
             self.fire(346, uid, player=self.inst[uid].owner)
-            src = self._src()                               # gc1.c gfix event 961: this unit rests while an ability of its
+            src = self._src()                               # gc1.c gfix event 1961: this unit rests while an ability of its
             if ip.g_test() and src is not None and src in self.inst and self.inst[src].owner == self.inst[uid].owner:
-                self.fire(961, uid)                         # owner resolves (G-BT08/061 Van)
+                self.fire(1961, uid)                         # owner resolves (G-BT08/061 Van)
 
     def queue_effect_damage(self, i):
         """An ability's damage (action 26, after its step: case 0x1402f5463 only adds to the pending damage): one damage
@@ -2791,6 +2803,9 @@ class Game:
             return False
         if v[1] == 0:
             return True
+        if v[1] == 930:                                     # gc1.c filter 930 = NOT race V (2026-12-08, G-BT14/001 Gyze):
+            return _gf.engine_piece(_gf.RACE_NOT_MARK) and not ip.filter_ok(self, uid, 7, v[2], record=True)   # an engine
+            #                                                 without it answers the game's default (false): nothing refused
         self.unknown("rc_call_ban pair", v[1])
         return False
 
@@ -2834,7 +2849,7 @@ class Game:
             elif src_ is not None and src_ in self.cont_player(i).get("call_over_to_hand", ()) and not self.inst[old].token:
                 self.move(old, "hand")                      # status 194 (0x1403381e0: an entry whose source is the
             else:                                           # calling ability's card): to hand instead of the drop
-                self.retire(old, placing=True)              # (Soulguard cannot keep a unit called over)
+                self.retire(old, placing=True)
         fr_ = self._res_frame                               # ours, status 510 (action 490): a unit your opponent calls
         if origin == "prison" and fr_ is not None and fr_.cid == 99999 \
                 and any(x[0] == "prison_call_silent" for x in self.p[1 - i].effects):   # with your Prison's ability
@@ -3031,13 +3046,55 @@ class Game:
         if src is not None:
             self.fire(365, uid, fsub=src)
 
+    def _flip_backs(self):
+        """the back face of a flip pair answers name / grade / power / type from its own spec but carries the FRONT's rows
+        (the exe instantiates the printed front id's rows at fight start; vgr_flip.c). Gyze's back has no built row: made here."""
+        import dataclasses
+        f = self.db.get(NEON_GYZE)
+        if f is not None and (GYZE not in self.db or self.db[GYZE].abilities is not f.abilities):
+            b = self.db.get(GYZE)
+            self.db[GYZE] = dataclasses.replace(b if b is not None else f, id=GYZE, abilities=f.abilities,
+                                                **({} if b is not None else dict(name="Dragon Deity of Destruction, Gyze", grade=4,
+                                                                                  power=30000, shield=0, type=cdb.T_G, code="G-BT14B/001")))
+
+    def flip(self, uid, src=None):
+        """the author's action 975: a FRONT face on a circle shows its BACK id in place (statuses / rest kept), then 1005 to
+        its owner (and 1007 when the source is on that owner's VC)"""
+        ins = self.inst.get(uid)
+        if ins is None or ins.zone not in ("circle", "gc") or ins.cid not in FLIP_PAIRS:
+            return False
+        ins.cid = FLIP_PAIRS[ins.cid]
+        self._cc = None
+        self.log(f"    {self.name(uid)}: flipped to its back face")
+        self.fire(1005, uid, player=ins.owner)
+        if src is not None and src in self.inst and self.pos_of(src) == "VC" and self.inst[src].owner == ins.owner:
+            self.fire(1007, uid, player=ins.owner)
+        return True
+
+    def gyze_ready(self, i):
+        """gunits.c Gyze gate (condition 1096 on the Stride row): your vanguard is grade 3 and five different Zeroth Dragons are
+        in your bind zone (by-id name groups, ZEROTH_NAME)"""
+        v = self.vg(i)
+        return (v is not None and self.grade(v) == 3
+                and len({ZEROTH_NAME[self.inst[u].cid] for u in self.p[i].bind if self.inst[u].cid in ZEROTH_NAME}) >= 5)
+
+    def no_move(self, uid, kind):
+        """gc1.c 1974 / status 625 (G test): the card holds a live 'cannot be locked (4) / put into the soul (5)' CONT. The
+        engine cuts it out of FightActLock / FightActPutSoul's records in state 0, whatever the cause (shortcut: costs too)."""
+        return uid in self.inst and ("no_move", kind) in self.cont_flags(uid) and _gf.engine_piece(_gf.NO_MOVE_MARK)
+
     def lock(self, uid, by):
         """Lock (7.30): the card turns face down and stands; it is a new card with no information."""
+        if self.no_move(uid, 4):
+            self.log(f"    {self.name(uid)} is not locked (status 625)")
+            return False
         ins = self.inst[uid]
         ins.reset()
         ins.locked = True
         self._cc = None
         self.stats["locks"] += 1
+        if ip.g_test() and ins.pos in RCS:                  # gc1.c g-gaps 2026-11-29: bt12_e1.c's lock detour writes store
+            self.result(ip.RES_LOCK, uid)                   # kind 951 per card locked on RC (condition 1094 type 951)
         self.log(f"    locks {self.name(uid)} ({self.pname(ins.owner)} {ins.pos})")
         if ins.owner != by and ins.pos in RCS:
             self.fire(590, uid, player=by)
@@ -3099,26 +3156,15 @@ class Game:
         if self.phase == "ride":
             pl.ride_phase_vg_turn = self.turn
             self.hist(i, 41, new)                           # RidePhaseEntryVanguard
-        gz = next((u for u in pl.ride_deck if self.card(u).code == GAUGE_ZONE_CODE), None)
-        if gz is not None and not pl.crest and not self._gz_rows() and _gf.has("bf_gauge_zone"):
-            self._gauge_zone_enter(i, gz)                   # PRIVATE model of a text-only Gauge Zone (mod before 1.0.1)
-        elif pl.deck_info.reg == cdb.STANDARD and not pl.crest and not (gz is not None and _gf.has("bf_no_energy_generator")):
-            pl.crest = True                         # Energy Generator: "When you ride, put this card into the crest zone"
-            self.log(f"  {self.pname(i)}'s Energy Generator enters the crest zone")
-            if not pl.went_first:
-                self.energy_charge(i, ENERGY_CHARGE)  # "and if you went second, EC3"
-        self.fire(246, new, player=i)                       # fire_event_source 0x14033b21a: the rider's cards, ride deck
-        #                                                     too (the Energy Generator's own AUTO; the Gauge Zone's row #1)
-        self.fire(4, new, fsub=old)
-        self.fire(1, new)
-        if self.has_status(new, "malwyrm"):
-            self.fire(387, new)                             # vanguard_placed_events 0x140315c75: a Malwyrm on VC
-        self.fire(119, new, player=i)                       # your unit is placed on VC
-        self.fire(230, new, player=i)                       # your grade N unit is placed on VC (drop / soul AUTOs)
-        self.fire(591, new, player=i)                       # mod: ... in the same column as this unit
-        if old is not None:                                 # the ride act 0x14033aee0 (subject = the old vanguard,
-            g_new = self.grade(new)                         # source = the new one): 85 / 101 by a grade 2 / 3 unit, 5,
-            if g_new == 2:                                  # 453 during your battle phase, 173 (grade compare)
+        # EVENT ORDER = the exe's (2026-12-02, replay 20261201-164137 #7-#9: the game's waiting list held Pypis=Mulchie's
+        # "rode upon" (5) before Tiglatt's "placed" (4) and the Energy Generator LAST). FightActRide vf38 0x14033be60 calls
+        # ride_act_history 0x14033acc0 (-> vanguard_placed_events 0x140315b80 with ride = 1: 184 145 282 277 387, then
+        # 1 42 119 230 ...) at 0x14033c17a and THEN the ride act 0x14033aee0 at 0x14033c187: 85 / 101 (by a grade 2 / 3
+        # unit), 330 (same-clan ride, vgsim folds it into 5), 5, 453, 173, 4, 257 (ride phase, 0x14033b1b9), 246 (0x14033b21a)
+        self._vc_placed_events(i, new, old, origin, old_unison, ride=True)
+        if old is not None:                                 # subject = the old vanguard (r14), source = the new one
+            g_new = self.grade(new)
+            if g_new == 2:
                 self.fire(85, old, fsub=new)
             elif g_new == 3:
                 self.fire(101, old, fsub=new)
@@ -3126,24 +3172,46 @@ class Game:
             if self.phase in ("battle", "battle_start") and self.tp == i:
                 self.fire(453, old, fsub=new)
             self.fire(173, old, fsub=new)
-        if self.phase == "ride":
-            self.fire(117, new, player=i)
-        self._vc_placed_events(i, new, old, origin, old_unison)
+        self.fire(4, new, fsub=old)                         # 0x14033b1aa: subject = the new vanguard
+        if PHASE_NO.get(self.phase) == 3:
+            self.fire(257, new, fsub=old)                   # 0x14033b1ea: game+0x33e0 == 3 (ride phase), owner of the new
+        if pl.deck_info.reg == cdb.STANDARD and not pl.crest:
+            from . import hardcoded as _hc              # Energy Generator: "When you ride, put this card into the crest zone,
+            if _hc.ENERGY_GENERATOR in self.db and not getattr(pl, "eg_waiting", False):   # and if you went second, EC3":
+                pl.eg_waiting = True                    # an AUTO in the waiting list with the other ride AUTOs (the player
+                self.standby.append({"player": i, "holder": new, "ab": _hc.ENERGY_GENERATOR_ENTER,   # orders them;
+                                     "cid": _hc.ENERGY_GENERATOR, "ctx": {}})   # replay 20261201-171055 #7-#8); event 246 =
+            elif not getattr(pl, "eg_waiting", False):  # the ride act's LAST event -> after every other ride AUTO
+                pl.crest = True
+                self.log(f"  {self.pname(i)}'s Energy Generator enters the crest zone")
+                if not pl.went_first:
+                    self.energy_charge(i, ENERGY_CHARGE)
+        self.fire(246, new, player=i)                       # fire_event_source 0x14033b21a: the rider's cards, ride deck
+        #                                                     too (the Energy Generator's own AUTO; the Gauge Zone's row #1)
 
-    def _vc_placed_events(self, i, new, old, origin, old_unison=False):
-        """vanguard_placed_events 0x140315b80 (a ride passes ride = 1), the rest of its list: by riding, 145 and (new
-        grade >= 3) 184 with the OLD vanguard as the event card (grade compare on it), 282 this unit (the old vanguard as
-        the filter / grade card), 277 from a unit in the {i:35} state; 42, 321 (your battle phase), 379 from the deck,
-        404 (your turn), 371 (battle phase), 82 grade >= 3, 426, 341 (your ride phase), 116 / 159 column. Not mirrored:
-        387 (state test 0x1401189f0), 422 (sub_1402d6a40), 135 / 136 / 179 (placed by the {i:28} ability), 214."""
-        if old is not None and old in self.inst:
-            self.fire(145, old, player=i)
+    def _vc_placed_events(self, i, new, old, origin, old_unison=False, ride=False):
+        """vanguard_placed_events 0x140315b80 (card, record, ride), in the exe's order (2026-12-02 dump): ride = 1 first
+        184 (new grade >= 3) and 145 with the OLD vanguard as the event card (grade compare on it), 282 this unit (the old
+        vanguard as the filter / grade card), 277 from a unit in the {i:35} state, 387 a Malwyrm (card_is_malwyrm
+        0x1401189f0); then 1, 42, 119 (+ the engine's 591 right after it: markers.c firecore_hook), 230, 321 (your battle
+        phase), 379 from the deck, 404 (your turn), 371 (battle phase), 82 grade >= 3, 426, 117 (game+0x33e0 == 3, the ride
+        phase: ride / stride step), 341 (your ride phase), 135 / 136 / 179 (placed by the {i:28} ability), 116 / 159 column.
+        Not mirrored: 422 (sub_1402d6a40), 214. Stride (0x1400f59bb) and the Legion mate (dl_mate_placed) pass ride = 0."""
+        if ride and old is not None and old in self.inst:
             if self.grade(new) >= 3:
                 self.fire(184, old, player=i)
+            self.fire(145, old, player=i)
             self.fire(282, new, fsub=old)
             if old_unison:                                  # (read before the old vanguard left VC)
                 self.fire(277, new)
+        if ride and self.has_status(new, "malwyrm"):
+            self.fire(387, new)                             # 0x140315c75: a Malwyrm on VC
+        self.fire(1, new)
         self.fire(42, new, player=i)
+        self.fire(119, new, player=i)                       # your unit is placed on VC
+        if self.pos_of(new) == "VC":
+            self.fire(591, new, player=i)                   # mod (bt12_e1.c): after 119 for a card on VC only
+        self.fire(230, new, player=i)                       # your grade N unit is placed on VC (drop / soul AUTOs)
         if self.tp == i and self.phase in ("battle", "battle_start"):
             self.fire(321, new, player=i)
         if origin in ("deck", "looked"):
@@ -3159,16 +3227,18 @@ class Game:
         if ip.g_test() and self.tp == i and PHASE_NO.get(self.phase) == 3:
             self.ride_vc_turn[i] = self.turn                # gc1.c 1081: 426 in your own ride phase (ride / stride step)
         self.fire(426, new, player=i)
-        if self.tp == i and self.phase == "ride":
+        if PHASE_NO.get(self.phase) == 3:                   # 0x140315e0b: game+0x33e0 == 3 (ride phase: ride + stride step)
+            self.fire(117, new, player=i)
+        if self.tp == i and PHASE_NO.get(self.phase) == 3:  # dispatcher 0x1402d5e75: turn player + game+0x33e0 == 3
             self.fire(341, new, player=i)
-        self.fire(116, new, player=i)
-        self.fire(159, new, player=i)
         rf = self._res_frame                                 # 0x140315ee0: the running ability has keyword 11 ({i:28},
         if rf is not None and rf.ab is not None and rf.ab.keyword == 11:   # RevolForm): 135, 136 (on VC), 179
             self.fire(135, new, player=i)
             if self.pos_of(new) == "VC":
                 self.fire(136, new, player=i)
             self.fire(179, new, player=i)
+        self.fire(116, new, player=i)                       # 0x140315f76 / 0x140315f95: the list's last two
+        self.fire(159, new, player=i)
 
     def persona_ride(self, i, by_effect=False):
         pl = self.p[i]
@@ -3188,15 +3258,11 @@ class Game:
             starter = self._new(d.starter, i)
             pl.circles["VC"] = starter
             self.inst[starter].zone, self.inst[starter].pos = "circle", "VC"
-            after_gz = False
             for cid in d.ride:
                 u = self._new(cid, i)
                 pl.ride_deck.append(u)
                 self.ride_deck_cards.add(u)                 # "a card that was in the ride deck" (q+0x62e, low 0x5b)
                 self.inst[u].zone = "ride_deck"
-                if after_gz and _gf.has("bf_buddy_call") and not self._gz_rows():
-                    pl.buddies.append(u)                    # PRIVATE Buddyfight model (step 4)
-                after_gz = after_gz or self.db[cid].code == GAUGE_ZONE_CODE
             for cid in d.main:
                 u = self._new(cid, i)
                 if self.card(u).type == cdb.T_G:            # recipes list the G deck with the main deck: G units go face down to the G zone
@@ -3211,13 +3277,6 @@ class Game:
         for i in (0, 1):
             self.log(f"{self.pname(i)}: {self.p[i].deck_info.name}, first vanguard {self.name(self.vg(i))}"
                      f"{' (goes first)' if i == self.first else ''}")
-        for i in (0, 1):                                    # PRIVATE Buddyfight model (step 4): "When you Stand Up!!,
-            pl = self.p[i]                                  # you become a Buddyfighter!"
-            if pl.buddies and "you become a Buddyfighter" in (self.card(self.vg(i)).text or ""):
-                pl.buddyfighter = True
-                for u in pl.buddies:
-                    self._move(u, "order_zone")
-                self.log(f"{self.pname(i)} raises the Flag: Buddyfighter, buddy {', '.join(self.name(u) for u in pl.buddies)}")
         self.phase = "mulligan"
         self.pending = (self.first, "mulligan", None)
 
@@ -3242,9 +3301,18 @@ class Game:
         if subject is not None and subject not in self.inst:
             return
         self._fire(event, subject, fsub, player, holders, ctx)
+        if event in (186, 2) and PHASE_NO.get(self.phase) == 3 and subject in self.inst \
+                and (event == 186 or self.inst[subject].cid in KALEB_XACCESS) and _gf.engine_piece(_gf.KALEB_XACCESS_MARK):
+            self.fire(KX_EV_PLACED, subject, player=self.inst[subject].owner)   # kaleb_xaccess.c (fire_hook): Stride / X-Access
+        if event in (24, 70) and _gf.engine_piece(_gf.KALEB_POINTS_MARK):   # kaleb_points.c: the keeper's "when your unit's
+            if event == 24:                                  # attack hits, +1" (fire_list_hook: the exe fires 24 as a list;
+                if _gf.engine_piece(_gf.KALEB_HIT_MARK):     # engines before KALEB_HIT_MARK never counted it) / "at the end
+                    self.kaleb_add_points(self.inst[subject].owner, 1)   # of your turn, remove all" (70 = your end phase)
+            else:
+                self.kaleb_add_points(self.tp if player is None else player, -10 ** 6)
         b = self.battle
-        if event == 428 and b is not None and ip.g_test() and b.attacker in self.inst and subject in self.inst                 and self.inst[b.attacker].owner != self.inst[subject].owner:   # gc1.c gfix event 960: 428 re-fired to the
-            self._fire(960, subject, None, None, [b.attacker], ctx)          # other player, heard by the attacker only
+        if event == 428 and b is not None and ip.g_test() and b.attacker in self.inst and subject in self.inst                 and self.inst[b.attacker].owner != self.inst[subject].owner:   # gc1.c gfix event 1960: 428 re-fired to the
+            self._fire(1960, subject, None, None, [b.attacker], ctx)          # other player, heard by the attacker only
         if b is not None and subject is not None and subject == b.attacker and event in MATE_REFIRE                 and self.pos_of(subject) == "VC" and ip.engine_at_least(MATE_REFIRE[event]):
             for m in list(self.p[self.inst[subject].owner].legion):   # engine fire_hook / fire_src_hook / fire_list_hook:
                 if m in self.inst and not (event == 50 and self.grade(m) < 3) and not (   # the attacker's event again
@@ -3252,11 +3320,9 @@ class Game:
                     self._fire(event, m, fsub, player, holders, ctx)            # (dl_fire_for_mate, dl_site_mate)
 
     def _fire(self, event, subject, fsub, player, holders, ctx):
-        if event != 940 and _gf.has("bf_bsoul_zero"):
-            self._bf_bsoul_zero_scan()
         if holders is not None:
             holders = [h for h in holders if h in self.inst]
-        elif event in SELF_EVENTS:
+        elif event in SELF_EVENTS and not (event == 915 and ip.g_test()):   # 915 + 0x103 (g-gaps-9): your OTHER units hear it
             holders = [subject] if subject is not None else []
         else:
             if player is None:
@@ -3268,7 +3334,17 @@ class Game:
             holders = holders + pl.legion                    # 0x1403135c0 walks every record of a circle, VC[1] = the
             #                                                  Legion mate too; the v10.6.9 gate lets an active mate through
             if event == 311 and player != self.tp and self.gguard_available(player):   # gunits.c: non-turn player only
-                holders = holders + pl.gzone                 # circle 22 rows (G guardians, gunits.c: only while gb_available)
+                if player in self.gguard_pick:               # engine DD2_GGUARD_PICK, a human fighter: circle 22 opens only
+                    holders = holders + [u for u in pl.gzone if u in self._gguard_open]   # for the G guardian picked
+                else:                                        # in the guard select; a CPU gets all of them (311 re-fire
+                    holders = holders + pl.gzone             # before its guard select, "G guard: CPU side ... offered")
+            elif event == 58 and ip.g_test():
+                holders = holders + pl.gzone                 # event_core_walk 0x140313200 walks the G zone (place 0x12): a circle-23
+                #   row hears "beginning of your main phase" (G-BT14/005 Heritage #2). shortcut: 58 / 941 / 311 only, the exe
+                #   walks the G zone for every event; add events here when a G-zone row needs one
+            elif event == 476:
+                holders = holders + pl.gzone                 # event_core_walk walks the G zone: Kaleb's GS-TD02/020 Counter Sweep
+                #                                              (circle 24, face down) hears "the beginning of your drive step"
             elif event == 941:
                 holders = holders + pl.gzone                 # gc1.c circle 23 (G-zone AUTO, G-BT06/104): only 941 here,
                 #                                              the G guardians' circle 22 has no gu_gguard_open in vgsim
@@ -3283,7 +3359,7 @@ class Game:
                 cands += [(a, ins.cid) for a in self._evmap(ins.cid).get(330, ())]   # forerunner = same clan rides
             for cid, idx, _u in ins.granted:
                 a = self.ability_of(cid, idx)
-                if a is not None and any(e & 0xFFFF == event for e in a.events):
+                if a is not None and any(e & 0xFFFF == event for e in a.events) and self.grant_alive(h, cid, idx):
                     cands.append((a, cid))                   # a given ability belongs to the card that gave it
             for cid, idx in self._cont_granted(h) + [x for x in ctx.get("field_grants", ()) if h == subject]:
                 a = self.ability_of(cid, idx)
@@ -3314,7 +3390,7 @@ class Game:
             if not self.flag(other, "friend"):               # has status 0x3e GetFriend (a "Friend")
                 return False
             pairs = [p for p in pairs if p[0] != 12]
-        return all(ip.filter_ok(self, other, *p) for p in pairs)
+        return all(ip.filter_ok(self, other, *p, record=True) for p in pairs)
 
     def _fenrir_veto(self, a, cid, holder, owner):
         """gc1.c gfix-engine-4 (G test, vt61): G-BT08/001 Fenrir (id 22671) as its owner's vanguard with Generation Break 2 ->
@@ -3346,8 +3422,9 @@ class Game:
         if getattr(self, "_silent_call", None) == holder:
             return "called by the Prison's ability (action 490)"
         lh = getattr(self.p[owner], "legion_hearted", None)
-        if a.kind == 2 and LEGION_HEART_AUTO_OFF and ins.zone == "heart" and lh and holder in (lh[0], *lh[1]):
-            return "AUTO of a Legion pair's heart (gunits.c gu_heart_row_off stopgap)"   # the heart-pick row never asks
+        if a.kind == 2 and LEGION_HEART_AUTO_OFF and ins.zone == "heart" and lh and holder in (lh[0], *lh[1]) \
+                and not (heart_pick_row(a) and self.heart_pick_by_player(owner)):
+            return "AUTO of a Legion pair's heart (gunits.c gu_heart_row_off stopgap)"   # the heart-pick row asks only a human
         trigs = [t for t in a.trig if t["event"] & 0xFFFF == event or (event == 5 and t["event"] & 0xFFFF == 330)]
         if not trigs:
             return None
@@ -3357,14 +3434,19 @@ class Game:
         if 630 <= tev <= 639:                                # ours (README): never matched by an event
             return "an extra trigger effect row (event 630)"
         if not self._zone_ok(a, holder) and not (tev in HEART_ON_VC_EVENTS and ins.zone == "heart" and
-                                                 any("VC" in CIRCLE_CODES.get(c, ()) for c in a.circles)):
+                                                 any("VC" in CIRCLE_CODES.get(c, ()) for c in a.circles))                 and not (tev in (5, 330) and holder == subject and
+                         any("VC" in CIRCLE_CODES.get(c, ()) for c in a.circles)):
+            # (rode upon: the game's VC-circle row hears it after the old vanguard went to the soul - user game 2026-12-07,
+            #  G-BT14/001 Neon Gyze #0 circle 1 + event 5 ran action 946; INFERRED: its zone test reads the record's VC)
             return "not in its zone"
         if not self._gates_ok(a, owner, holder):
             return "gate (Limit Break / vanguard)"
         if (cid, a.index) in ins.once and a.flags & 1:
             return '1/Turn used'
         other = fsub if fsub is not None else subject
-        if tev == 330 and (fsub is None or self.card(fsub).clan != self.card(holder).clan):
+        if tev == 330 and (fsub is None or self.card(fsub).clan != self.card(holder).clan and not (
+                self.inst[fsub].cid in KALEB_TD01 and self.inst[holder].cid in KALEB_TD01
+                and _gf.engine_piece(_gf.KALEB_FORERUNNER_MARK))):   # kaleb_clan.c: two <<Tetsugai>> are the same clan
             return 'forerunner: not the same clan'
         if other is not None and other in self.inst:         # each trigger record on its own (the ability triggers off the
             trig = next((t for t in trigs if self._trig_filters_ok(t, other)), None)   # first that passes)
@@ -3373,6 +3455,8 @@ class Game:
             hi = (trig["event"] >> 16) & 0xFFFF
             if tev == 949 and other == holder:               # gc1.c: your OTHER rear-guard becomes charging
                 return "not another card"
+            if tev == 915 and ip.g_test() and (other == holder) == (hi == 0x103):   # disp_hook: 915 = this card; + 0x103
+                return "not another card" if hi == 0x103 else "not this unit"   # = your other unit (g-gaps-9, G-BT13/079)
             if tev == 946:                                   # gc1.c Success: N = the trigger's filter 26 value, else its grade
                 pairs = [(trig.get("filter", 0) & 0xFFFF, trig.get("filter_value", 0)),
                          (trig.get("filter2", 0) & 0xFFFF, trig.get("filter2_value", 0))][:trig.get("filters", 0)]
@@ -3441,6 +3525,12 @@ class Game:
                 lc = {"L": "R", "R": "L", "C": "C"}.get(lc)                                         # mirrored, as 319)
             if col is None or col != lc:
                 return "not retired from this unit's column"
+        if tev == 226:                                       # case 0x1402d5d74 (g-gaps-9; D-BT10/016, G-BT13/077): the holder's
+            col, lc = ip.COLUMN.get(self.pos_of(holder)), ip.COLUMN.get(ctx.get("left"))   # owner is the turn player and the
+            if subject is not None and subject in self.inst and self.inst[subject].owner != owner:   # record's RC (+0x10, the
+                lc = {"L": "R", "R": "L", "C": "C"}.get(lc)                                         # one it left) is in this
+            if self.tp != owner or col is None or col != lc:                                         # unit's column
+                return "not retired from this unit's column in your turn"
         if tev == 437 and self.tp != owner:                  # case 0x1402d621e: the holder's owner is the turn player
             return "not your turn"
         if tev == 204 and (self.tp != owner or not ctx.get("rg")):   # case 0x1402d5d0a: your turn, a card of the list was
@@ -3493,7 +3583,9 @@ class Game:
             self.col_note[owner] = (self.turn, left)
         if hi == m_col:                                      # mod engine marker (bt17.c): the opponent's card, on / from an
             left = ctx.get("left") or (self.pos_of(subject) if subject in self.inst else None)   # RC in this unit's column
-            col = ip.COLUMN.get(self.pos_of(holder))
+            col = {"L": "R", "R": "L", "C": "C"}.get(ip.COLUMN.get(self.pos_of(holder)))   # the game's column test
+            #   0x140126260 (e5_same_column): your left column faces the opponent's RIGHT (replays: 092501 #45-#47 an
+            #   opponent's FR retire did NOT trigger BT17/011 Neoflame on FR; 142903 #98-#104 FR / BR retires did, Neoflame on FL)
             if subject is None or self.inst[subject].owner == owner or col is None or left not in RCS or ip.COLUMN.get(left) != col:
                 return "not the opponent's card from this unit's column"
         if hi == 0x101:                                      # mod engine marker: the event card is the opponent's
@@ -3527,7 +3619,9 @@ class Game:
                              "ctx": {"subject": subject, "fsub": fsub, "event": tev,
                                      # the trigger record's position (+0x10) / owner at event time: gc1.c filter 917
                                      # reads the record, not where the card is when the ability resolves
-                                     "subject_pos": self.pos_of(subject) if subject in self.inst else None,
+                                     "subject_pos": ctx.get("left") or (self.pos_of(subject) if subject in self.inst else None),
+                                     # g-gaps-9: a retire event's record is built BEFORE the move (+0x10 = the RC it left:
+                                     # the exe's own 226 column test reads it, 0x1402d5d9a) -> "left" when the fire gives it
                                      "subject_owner": self.inst[subject].owner if subject in self.inst else None,
                                      # the trigger records' source (conditions 55 / 125 / 201 / 1026): the effect
                                      # running when the event fired, and whether its card was on VC
@@ -3544,6 +3638,41 @@ class Game:
         mine = [k for k, s in enumerate(self.standby) if s["player"] == self.tp]
         return mine or list(range(len(self.standby)))
 
+    def _standby_live(self, k):
+        s = self.standby[k]
+        ab = s["ab"]
+        if getattr(ab, "hard", None) is not None:           # a hand-written ability: its own check if it has one
+            live = getattr(ab.hard, "live", None)
+            return live(self, s) if live else True
+        if not ab.st or ip.look_back(ab.st[0]):
+            return True
+        ctx = dict(s["ctx"])
+        if self.battle is not None:                         # as _start_standby
+            ctx.setdefault("attacker", self.battle.attacker)
+            if self.battle.booster is not None:
+                ctx.setdefault("boosted", self.battle.attacker)
+        f = ip.Frame(ab, s["player"], s["holder"], s["cid"], "auto", ctx)
+        try:
+            return ip.conditions_ok(self, f, ab.st[0]["conditions"]) and \
+                all(ip.cost_payable(self, f, e) for e in ab.st[0]["costs"] if ip.entry_cond_ok(self, f, e))
+            #   an unpayable step-0 cost is not offered either (090037 #72: the CPU, no Heal in hand, got no G guard list)
+        finally:
+            self._cc = None                                 # (a probe must not leave a CONT cache built mid-check)
+
+    def _standby_silent(self, k):
+        """A row that only does action 207 (FightActUnstride: a G guardian's "end of that battle -> G zone face up", event
+        47, the author's textless 3rd row of every G guardian). INFERRED from the recordings (2026-12-02): none of the 9 G
+        guardians recorded ever began that row (no .vgx A line for any #2, while their #0 / #1 did; the only event-47 rows
+        that began are text AUTOs: G-BT12/019 #2 action 5, DZ-BT06/037 #0 action 22), and the game never
+        listed it (090037 #148: the CPU was not asked request 16 for Ice Barrier Dragon #2) -> vgsim starts it unasked,
+        before any list, and keeps it out of the waiting-AUTO choice."""
+        ab = self.standby[k]["ab"]
+        st = getattr(ab, "st", None)
+        if getattr(ab, "hard", None) is not None or not st or len(st) != 1:
+            return False
+        s0 = st[0]
+        return not s0.get("costs") and not s0.get("selects") and [e.get("action") for e in s0.get("effects") or []] == [207]
+
     def _standby_label(self, k):
         s = self.standby[k]
         return f"{self.db[s['cid']].code}#{s['ab'].index}"
@@ -3558,6 +3687,7 @@ class Game:
             if b.booster is not None:
                 ctx.setdefault("boosted", b.attacker)
         f = ip.Frame(s["ab"], s["player"], s["holder"], s["cid"], "auto", ctx)
+        f.standby_src = (k, s)                              # (oracle: a declined cost puts it back in the list, interp)
         self.frames.append(f)
         if self.probe is not None:
             self.probe.started(self, f)
@@ -3572,7 +3702,21 @@ class Game:
         self.return_looked(f.owner)
         if f.kind == "stride" and not f.ctx.get("cancelled") and not f.ctx.get("unpayable") \
                 and f.holder in self.inst and self.zone_of(f.holder) == "gzone":
-            self.stride(f.owner, f.holder)
+            if self.inst[f.holder].cid in KALEB_XACCESS and _gf.engine_piece(_gf.KALEB_XACCESS_MARK):
+                self.inst[f.holder].face_down = False        # kaleb_xaccess.c: state 5 (FightActStride) skipped; the card turns
+                self.log(f"  {self.name(f.holder)}: X-Access (not a Stride)")   # face up and its own row (2798) calls it
+                self.fire(KX_EV_ACCESS, f.holder)            # to a front row RC in the step's check timing
+            else:
+                self.stride(f.owner, f.holder)
+        elif f.kind == "stride" and self.phase == "main_start" and self.tp == f.owner:
+            back = getattr(self, "_stride_back", {})          # cost declined / not paid: the game opens the Stride select
+            # no FREEZE at the cap, strict or not: in 164553 the step closed after 50 returns (#195), no hang. INFERRED a
+            # game-side cap (the exe site was not traced, see STRIDE_RETURNS)
+            if back.get(self.turn, 0) < STRIDE_RETURNS:       # again (090037 #82-#90: the CPU picked, declined, picked)
+                back[self.turn] = back.get(self.turn, 0) + 1  # 50 returns per turn: 20261204-164553 #95-#195 = 51 opens
+                self._stride_back = back                      # (50 x pick Ishtar + cost 0x1e, then pass); was 10 (#117 stop)
+                self.p[f.owner].strode_turn = f.ctx.get("prev_strode")
+                self.phase = "stride_step"
         if f.kind == "order":
             uid = f.holder
             if self.zone_of(uid) == "order_area":
@@ -3654,118 +3798,6 @@ class Game:
             return v is not None and self.grade(v) == 3 and cdb.has_name_part(self.card(v), part, self.parts)
         return True
 
-    def bsoul_of(self, uid):
-        if uid not in self.inst:
-            return []
-        return [u for u in self.p[self.inst[uid].owner].bsoul if self.inst[u].pos == uid]
-
-    def put_bsoul(self, card, holder):
-        """card -> holder's Buddy Soul (PRIVATE Buddyfight model)"""
-        self._move(card, "bsoul")
-        self.inst[card].pos = holder
-        self.log(f"    {self.name(card)} goes into {self.name(holder)}'s Buddy Soul")
-
-    def _call_cost(self, cid):
-        """[option] for a card printing "Call Cost [...]"; option = list of parts: ("gauge", n) / ("retire",) /
-        ("over", name) / ("deck_top",) / ("drop",) / ("deck_or_drop",) / ("free", text). None: no Call Cost."""
-        if not _gf.has("bf_call_cost"):
-            return None                                     # the installed game calls these for free
-        cache = self.__dict__.setdefault("_cc_cache", {})
-        if cid not in cache:
-            m = re.search(r"Call Cost \[([^\]]*)\]", self.db[cid].text or "") if cid in self.db else None
-            opts = None
-            if m:
-                opts = []
-                for alt in re.split(r" or (?=retire|pay)", m.group(1), flags=re.I):   # not "one or more"
-                    parts = []
-                    for part in alt.split(" & "):
-                        p = part.strip().lower()
-                        g = re.fullmatch(r"pay (a|one|two|three|four|five) gauges?", p)
-                        on = re.search(r'on top of a unit with "([^"]+)"', part)
-                        if g:
-                            parts.append(("gauge", _NUM[g.group(1)]))
-                        elif p == "retire a rear-guard":
-                            parts.append(("retire",))
-                        elif on:
-                            parts.append(("over", on.group(1)))
-                        elif p.startswith("put the top card of the deck or a card from drop"):
-                            parts.append(("deck_or_drop",))
-                        elif p.startswith("put the top card of the deck"):
-                            parts.append(("deck_top",))
-                        elif p.startswith("put a card from drop"):
-                            parts.append(("drop",))
-                        elif "from your {rc} into this card's buddy soul" in p:      # named units from your RCs
-                            parts.append(("rg_names", re.findall(r'"([^"]+)"', part)))
-                        elif "rear-guards into this card's buddy soul" in p:         # "one or more, up to three <X>"
-                            parts.append(("rgs", 1))      # shortcut: one rear-guard, its race not checked
-                        else:
-                            parts.append(("free", part.strip()))     # shortcut: unmodelled part (Buddy Soul of rear-guards)
-                    opts.append(parts)
-            cache[cid] = opts
-        return cache[cid]
-
-    def _call_cost_payable(self, i, uid, pos):
-        """the first Call Cost option player i can pay to call uid to pos (None if none); [] = no Call Cost"""
-        opts = self._call_cost(self.inst[uid].cid)
-        if opts is None:
-            return []
-        pl = self.p[i]
-        for opt in opts:
-            ok = True
-            for part in opt:
-                if part[0] == "gauge":
-                    ok &= len(self.gauges(i, BF_GAUGE_KIND)) >= part[1]
-                elif part[0] == "retire":
-                    ok &= any(u is not None for c, u in pl.circles.items() if c in RCS and c != pos)
-                elif part[0] == "over":
-                    u = pl.circles.get(pos)
-                    ok &= u is not None and part[1] in self.card(u).name
-                elif part[0] == "deck_top":
-                    ok &= bool(pl.deck)
-                elif part[0] == "rg_names":
-                    rgs = [self.card(u).name for c, u in pl.circles.items() if c in RCS and u is not None]
-                    ok &= all(any(n in name for name in rgs) for n in part[1])
-                elif part[0] == "rgs":
-                    ok &= any(u is not None for c, u in pl.circles.items() if c in RCS and c != pos)
-                elif part[0] == "drop":
-                    ok &= bool(pl.drop)
-                elif part[0] == "deck_or_drop":
-                    ok &= bool(pl.deck or pl.drop)
-            if ok:
-                return opt
-        return None
-
-    def _pay_call_cost(self, i, uid, pos, opt):
-        pl = self.p[i]
-        for part in opt:
-            if part[0] == "gauge":
-                for g in self.gauges(i, BF_GAUGE_KIND)[:part[1]]:
-                    self.move(g, "drop")
-            elif part[0] == "retire":
-                rg = min((u for c, u in pl.circles.items() if c in RCS and c != pos and u is not None),
-                         key=self.power)
-                self.retire(rg)
-            elif part[0] == "over":                         # the unit called over goes under the new one (its own Buddy
-                old = pl.circles[pos]                       # Soul goes to the drop as it leaves the field)
-                self.move(old, "drop")
-                self.put_bsoul(old, uid)
-            elif part[0] == "rg_names":
-                for n in part[1]:
-                    u = next((u for c, u in pl.circles.items() if c in RCS and u is not None and n in self.card(u).name), None)
-                    if u is not None:
-                        self.move(u, "drop")
-                        self.put_bsoul(u, uid)
-            elif part[0] == "rgs":
-                u = min((u for c, u in pl.circles.items() if c in RCS and c != pos and u is not None), key=self.power)
-                self.move(u, "drop")
-                self.put_bsoul(u, uid)
-            elif part[0] in ("deck_top", "deck_or_drop") and pl.deck:
-                self.put_bsoul(pl.deck[-1], uid)
-            elif part[0] in ("drop", "deck_or_drop") and pl.drop:
-                self.put_bsoul(pl.drop[-1], uid)
-        self.log(f"  {self.pname(i)} pays the Call Cost of {self.name(uid)}: "
-                 + " & ".join(p[0] if len(p) == 1 else f"{p[0]} {p[1]}" for p in opt))
-
     def can_call(self, i, uid, normal=False):
         """343 CannotCallSelfVanguardNameNoSub: only with a vanguard that has name part N (to RC or GC)."""
         part = self.card_rule(self.inst[uid].cid, 343)
@@ -3791,8 +3823,6 @@ class Game:
         free = self.pstatus(i, "no_ride_deck_cost")       # status 76: that card rides from the ride deck without the
         if pl.ride_deck:                                   # discard; ride deck: exactly +1, cost discard 1 (6.3.3.2.2)
             for r in pl.ride_deck:
-                if r in pl.buddies:                         # a Buddy Monster is not ridden (step 4)
-                    continue
                 if self.grade(r) == g + 1 and self.can_ride(i, r):
                     if free is not None and ip.filter_ok(self, r, free[1], free[2]):
                         moves.append(("ride_deck", r, None))
@@ -3806,6 +3836,8 @@ class Game:
 
     def _main_moves(self, i):
         if self.main_actions >= MAIN_ACTION_CAP:
+            if __import__("os").environ.get("VGSIM_STRICT") == "1":   # the game has no cap: an endless main phase = a freeze
+                raise RuntimeError(f"FREEZE: player {i + 1} made {MAIN_ACTION_CAP} main-phase actions on turn {self.turn}")
             return [("end",)]
         pl = self.p[i]
         g = self.vg_grade(i)
@@ -3815,7 +3847,7 @@ class Game:
             if c.is_unit and self.grade(u) <= g and self.can_call(i, u, normal=True):
                 tree = self._card_has_action(c, 277)        # status 146: normal call only to RCs with a Dragontree marker
                 moves += [("call", u, pos) for pos in RCS if not self._locked_at(i, pos)
-                          and (not tree or pl.markers.get(pos)) and self._call_cost_payable(i, u, pos) is not None]
+                          and (not tree or pl.markers.get(pos))]
                 moves += self.dress_moves(i, u)
             elif c.is_order and c.order_kind != 2 and self._order_ok(i, u):   # every order but Blitz (guard step)
                 moves.append(("order", u))
@@ -3843,9 +3875,6 @@ class Game:
         moves += self._act_moves(i)
         if pl.crest and pl.energy >= CREST_DRAW_COST and not pl.crest_draw_used:
             moves.append(("crest_draw",))         # Energy Generator ACT 1/Turn: [EB7], draw a card
-        if pl.gauge_crest and not pl.buddy_called and g >= 3:   # PRIVATE Buddyfight model (step 4): Buddy Call 1/Fight
-            moves += [("buddy_call", u, pos) for u in pl.order_zone if u in pl.buddies
-                      for pos in RCS if not self._locked_at(i, pos)]
         return moves + [("end",)]
 
     def _alch_partners(self, i, a):
@@ -3872,7 +3901,7 @@ class Game:
         kind-4 row resolves as a frame; FightActAbilityPlayOrder sub_1403243a0 events."""
         pl = self.p[i]
         c = self.card(uid)
-        ab = next(a for a in c.abilities if a.kind == 4)
+        ab = next(a for a in list(c.abilities) + hardcoded.for_card(c) if a.kind == 4)
         flags = set(self.cont_flags(uid))
         self.move(uid, "order_area")
         pl.orders_played += 1
@@ -3907,8 +3936,6 @@ class Game:
         if c.order_kind == 1:
             self.fire(98, uid, player=i)
             self.fire(236, uid, player=i)
-            if _gf.has("bf_tm_events"):                     # buddyfight.c 10.6.178: event 932 "your opponent plays a
-                self.fire(932, uid, player=1 - i)           # normal order" (after the game's 98)
         if c.order_kind == 2 and self.battle is not None:   # a blitz order: a type-2 record in the battle history
             self.battle.blitz.append((i, uid))              # (sub_1400c7c80 -> game+0x6b0+0xd28, condition 221)
         if self.probe is not None:
@@ -3931,14 +3958,14 @@ class Game:
             return False
         if self.pstatus(i, "only_codex") is not None and c.category != 0x15:   # status 173: only Codex orders
             return False
-        only = getattr(self, "bf_only_order", {}).get(i)   # buddyfight.c 10.6.178 action 927: only that order this turn
-        if only and only[0] == self.turn and only[1] and c.id != only[1]:
-            return False
         if self.pstatus(i, "no_orders") is not None or self._cannot_play(u):   # statuses CannotPlayOrder (344) /
             return False                                                       # CannotPlay (191, this card)
-        rows = [a for a in c.abilities if a.kind == 4]
+        rows = [a for a in list(c.abilities) + hardcoded.for_card(c) if a.kind == 4]
         if not rows:
             return False
+        pf = getattr(getattr(rows[0], "hard", None), "playable", None)   # a hand-written order's own play check
+        if pf is not None:
+            return pf(self, i, u)
         if any(a.keyword == 17 for a in rows) and pl.regalis_used:   # Regalis Piece: once per fight (14.56)
             return False
         return self._playable(rows[0], i, u)
@@ -3995,7 +4022,7 @@ class Game:
             if u is None or self.inst[u].rested or self.inst[u].locked:
                 continue
             flags = self.cont_flags(u)
-            if "cant_attack" in flags:
+            if "cant_attack" in flags or self.has_status(u, "cant_attack"):
                 continue
             only_vc = False
             if a in BACK and "back_attack" not in flags:
@@ -4029,12 +4056,21 @@ class Game:
                 tlist = [t for t in tlist if t not in ("VC", "ALL")]
             if "no_attack_rg" in flags:
                 tlist = [t for t in tlist if t in ("VC", "ALL")]
+            n254 = max((s_[0][1] for s_ in self.inst[u].status if isinstance(s_[0], tuple) and s_[0][0] == "vc_and_rcs"),
+                       default=0)                       # status 128 (action 254): the attacker CHOOSES up to n RCs too
+            rc_opts = [c for c in RCS if op.circles[c] is not None and not self.inst[op.circles[c]].locked]
             for t in tlist:
                 if only_vc and t != "VC":
                     continue
                 moves.append(("attack", a, t, False))
                 if can_boost:
                     moves.append(("attack", a, t, True))
+                if t == "VC" and n254:                  # 163818 #133: the answer named BL + VC (the chooser's pick, not
+                    for k in range(1, min(n254, len(rc_opts)) + 1):   # front row first): explicit picks as a 5th field
+                        for rcs in itertools.combinations(rc_opts, k):
+                            moves.append(("attack", a, t, False, rcs))
+                            if can_boost:
+                                moves.append(("attack", a, t, True, rcs))
         return moves + [("end",)]
 
     def _also_battled(self, i, attacker, apos, tpos):
@@ -4080,7 +4116,7 @@ class Game:
             if self.reg == cdb.VINTAGE and not self.vintage_new and c.grade > self.vg_grade(i):
                 continue            # guard_candidates_reg 0x14012b41a: Vintage fights keep the old grade <= vanguard rule
             if self.card(u).is_unit and self.can_call(i, u) or (not c.is_unit and self.gc_order(c)):
-                moves += [("guard", u, p) for p, _ in tg] if multi else [("guard", u)]   # (PRIVATE Buddyfight: orders)
+                moves += [("guard", u, p) for p, _ in tg] if multi else [("guard", u)]
         limit = self.guard_min(i)
         if limit > 1:                                       # status 22: hand guardians only two or more at the same time
             called = getattr(b, "hand_guards", {}).get(i, 0)
@@ -4088,7 +4124,7 @@ class Game:
                 moves = [m for m in moves if m[0] != "guard"]
             elif 0 < called < limit:
                 return [m for m in moves if m[0] == "guard"] or [("done",)]
-        diff = max([x[1] for x in pl.effects if x[0] == "guard_diff"], default=0)
+        diff = self.guard_diff(i)
         gs = getattr(b, "hand_guard_cards", {}).get(i, [])
         if diff > 1 and len(gs) < diff and not any(self.card(u).sentinel for u in gs):
             # status 161 (guard confirm 0x14016bfc1): without a Sentinel among them, the cards called from hand must be
@@ -4109,6 +4145,13 @@ class Game:
         if self.pstatus(i, "no_blitz") is None:             # 10.5.1.2.5: a blitz order from hand (order limit, grade)
             moves += [("blitz", u) for u in pl.hand if self.card(u).is_order and self.card(u).order_kind == 2
                       and self._order_ok(i, u)]
+        if i in self.gguard_pick and self.gguard_available(i):   # DD2_GGUARD_PICK: the first face-down copy of each G
+            seen = set()                                    # guardian joins the guard pick (gunit_first_face_down)
+            for u in pl.gzone:
+                c = self.card(u)
+                if self.inst[u].face_down and c.id not in seen and not any(a.kind == 8 for a in c.abilities):
+                    seen.add(c.id)
+                    moves.append(("gguard", u))
         return moves + [("done",)]
 
     def _trigger_moves(self, i):
@@ -4116,8 +4159,11 @@ class Game:
         c = self.card(t.uid)
         units = self.units(i)
         k = c.trigger_kind
-        if k in (cdb.TR_CRIT, cdb.TR_STAND):
+        if k == cdb.TR_CRIT:
             return [("trigger", a, b) for a in units for b in units]
+        if k == cdb.TR_STAND:                               # the game's stand pick = a rear-guard, NULL with none
+            rgs = [u for u in units if self.pos_of(u) in RCS] or [None]   # (request 14: 225644 #73, 002627 #16)
+            return [("trigger", a, b) for a in rgs for b in units]
         if k == cdb.TR_HEAL:
             pl, op = self.p[i], self.p[1 - i]
             heal = pl.damage if pl.damage and len(pl.damage) >= len(op.damage) else [None]
@@ -4148,6 +4194,9 @@ class Game:
     def _do_auto_order(self, i, move, ctx):
         """The player chose which of their waiting AUTO abilities resolves next (11.9.3)."""
         self._start_standby(move[1])
+        # the pick is the request 16 answer = "use it" (interp: no 2nd "optional" yes/no); an oracle "none" (no_relist:
+        # each started only to be declined) is no pick
+        self.frames[-1].from_list = not getattr(self, "no_relist", False)
 
     def _do_mulligan(self, i, move, ctx):
         back = list(move[1])
@@ -4235,26 +4284,120 @@ class Game:
                        if self.inst[u].face_down and sum(a.kind == 8 for a in self.card(u).abilities) >= 2]
             return out
         for u in pl.gzone:
-            if self.inst[u].face_down and any(a.kind == 8 for a in self.card(u).abilities):
+            if self.inst[u].face_down and any(a.kind == 8 for a in self.card(u).abilities) and not self._ult_withheld(i, u) \
+                    and self._stride_kind_ok(u):
                 out.append(("stride", u))
         return out
 
+    def _stride_kind_ok(self, u):
+        """FightActStride state 0 (0x1400f5607): a card that is not a G unit (0x140119440(card, 4)) ends the Stride; gunits.c
+        answers yes for Neon Gyze (26400) there (GYZE_MARK)"""
+        c = self.card(u)
+        return c.type == cdb.T_G or (self.inst[u].cid == NEON_GYZE and _gf.engine_piece(_gf.GYZE_MARK))
+
+    def _ult_withheld(self, i, u):
+        """gunits.c GU_ULTIMATE (G test, Ultimate Stride, G-BT13/001 / 002): the card's first kind-8 row whose step-0 condition 0 is
+        kind 7 on 0x470002 (face-up G zone cards) >= N is not offered with fewer face-up G zone cards (the exe reads no other
+        kind-8 condition)."""
+        if not ip.g_test():
+            return False
+        ab = next((a for a in self.card(u).abilities if a.kind == 8), None)
+        c = (ab.st[0].get("conditions") or [None])[0] if ab is not None and ab.st else None
+        if c and c.get("kind") == 1096:                    # g-text-only 2026-12-07: Gyze (gunits.c gu_gyze_ready)
+            return not (_gf.engine_piece(_gf.GYZE_MARK) and _gf.engine_piece(_gf.GYZE_COND_MARK)
+                        and _gf.engine_piece(_gf.GYZE_LIST_MARK) and self.gyze_ready(i))
+            #   (vt135, user game: the exe's G zone card query (matcher 0x14011ce50) never returns the normal unit Neon Gyze;
+            #   gunits.c adds it after the query, GYZE_LIST_MARK)
+            #   user game 2026-12-08: the exe's Stride list filter (0x1401289eb) asks the row's can-activate, which reads step-0
+            #   conditions (FightTableAbility vf 0x98 -> vf 0xE8); until gc1.c answered 1096 it was false -> never offered
+        if not c or c.get("kind") != 7 or c.get("zone") != 0x470002 or c.get("count_compare") != 1 or c.get("count", 0) < 1:
+            return False
+        return sum(1 for x in self.p[i].gzone if not self.inst[x].face_down) < c["count"]
+
+    def _heartblaze_row(self, i, ab):
+        """engine v10.2 costs_payable_hook (vgdd2_engine.c hb_layout / hb_set / hb_payable): a Stride step 0 in the Heartblaze
+        layout [marker 0x10012, discard (18 / 0), remove card 8818 from 0x3300F1 (18 / 1)] becomes the plain discard while the
+        player has no Heartblaze in hand / drop or a clan-less vanguard (every G unit on I: carries it, 2026-12-01). The
+        engine's P2 offer (gc1_p2_stride_cost) sees that plain layout on its next call, so vgsim applies this first."""
+        cs = ab.st[0]["costs"] if ab.st else []
+        if not (len(cs) == 3 and cs[0].get("cost") == 0x10012 and cs[1].get("cond_kind") == 18 and not cs[1].get("cond_count")
+                and cs[2].get("cost") == 0x10021 and cs[2].get("zone") == 0x3300F1 and cs[2].get("filter_value") == 8818
+                and cs[2].get("cond_kind") == 18 and cs[2].get("cond_count") == 1):
+            return ab
+        hb = self.db.get(8818)
+        v = self.vg(i)
+        payable = hb is not None and v is not None and self.card(v).clan != 0 and any(
+            self.card(x).name == hb.name for x in self.p[i].hand + self.p[i].drop)
+        if payable:
+            return ab
+        ab = copy.copy(ab)
+        ab.st = [dict(ab.st[0], costs=[dict(cs[1], cond_kind=0, cond_count=0)])] + list(ab.st[1:])
+        ab.hb_plain = True                                 # the plain Heartblaze layout (P2 reads it, _alt_stride_row)
+        return ab
+
+    def _alt_stride_row(self, i, u, ab):
+        """gc1.c g-gaps P2 (G test): while a 1972 CONT (status 623) of player i is active and its G-unit pair (0 = any) matches
+        u, a Stride row whose step 0 holds ONE plain cost entry gets the game's alternative-cost layout [marker 0x10012, the
+        discard (entry condition 18 count 0), the offering card's hidden row step 0 cost 0 (18 count 1)]: the cost-option path
+        of interp.run then offers paying it instead of the discard. shortcut: the first matching offer only (as the engine)."""
+        if not ip.g_test() or not ab.st or len(ab.st[0]["costs"]) != 1 or ab.st[0]["costs"][0].get("cond_kind", 0):
+            return ab
+        if getattr(ab, "hb_plain", False) and not _gf.engine_piece(_gf.P2_HB_MARK):   # card-fixer 2026-12-05: up to vt107 the
+            return ab                                      # engine skipped Heartblaze-layout rows (Chronojet Z never offered)
+        if not _gf.engine_piece(_gf.P2_TABLE_MARK):        # user game 2026-12-07 (vt125): the offer's ability object was never
+            return ab                                      # usable in game (no cost prompt); fixed by the ability-table fallback
+        for holder, idx, ty, val in self.cont_player(i).get("alt_stride", []):
+            rows = self.card(holder).abilities if holder in self.inst else []
+            if not 0 <= idx < len(rows) or not rows[idx].st or not rows[idx].st[0]["costs"]:
+                continue
+            if ty == 15:                                    # record filter 15 = HAS the name part (as 594); select filter 15 is
+                if not cdb.has_name_part(self.card(u), val, self.parts):   # "without" (filter_ok). 1 / 8 are the same in both
+                    continue                                # tables (record_filter_pairs 0x1400b1e20 cases 1 / 8: name / keyword)
+            elif ty and not ip.filter_ok(self, u, ty, val):
+                continue
+            cid = self.inst[u].cid
+            disc = dict(ab.st[0]["costs"][0], cond_kind=18, cond_count=0)
+            alt = dict(rows[idx].st[0]["costs"][0], cond_kind=18, cond_count=1, card=cid)
+            if _gf.engine_piece(_gf.P2_OWNER_KEY_MARK):    # g-gaps-9 fix: owner key (ability +4, step +8) = the Stride row's; vt99
+                alt.update(ability=disc.get("ability", 0), step=disc.get("step", 0))   # keeps the hidden row's (interp.run)
+            ab = copy.copy(ab)
+            ab.st = [dict(ab.st[0], costs=[{"card": cid, "cost": 0x10012}, disc, alt])] + list(ab.st[1:])
+            return ab
+        return ab
+
     def _do_stride(self, i, move, ctx):
-        self.phase = "main_start"
+        cont = self.cont_player(i).get("free_stride") if move[0] == "stride" else None   # a CONT's 168 (Tirua G-TD14/003 #1,
+        #   Gaoield G-EB03/019 #1), read in the stride step as the exe's cost check is; it sits in the same status list and every
+        #   CONT pass rebuilds it, so it is never used up. shortcut: one CONT 168 per player (pflags keeps the last), fine while
+        #   no two such CONTs meet
         if move[0] != "stride":
+            self.phase = "main_start"
             return
+        #   a Stride resolves inside the Stride step (game+0x33e0 == 3, so 117 / 341 fire on the placement: G-BT14/001 Neon Gyze
+        #   #5); the next _phase_stride_step finds strode_turn == turn and moves on to main_start (2026-12-08)
         u = move[1]
         nth = move[2] if len(move) > 2 else 0               # E22: the n-th kind-8 row (0x140115710(card, 8, n))
         ab = [a for a in self.card(u).abilities if a.kind == 8][nth]
+        ab = self._alt_stride_row(i, u, self._heartblaze_row(i, ab))
+        prev_strode = getattr(self.p[i], "strode_turn", None)
         self.p[i].strode_turn = self.turn
         f = ip.Frame(ab, i, u, self.inst[u].cid, "stride")
-        free = next((x for x in self.p[i].effects if x[0] == "free_stride"), None)
-        if free is not None:                                # status 168 CanNextStrideWithoutPayingCost (action 312): this
-            self.p[i].effects.remove(free)                  # stride pays nothing, and the status is used up
+        f.ctx["prev_strode"] = prev_strode
+        piece = _gf.engine_piece(_gf.FS_CARD_MARK)
+
+        def matches(st):                                    # (amount, replace, replace_value)
+            return not st[1] or (piece and ip.filter_ok(self, u, st[1], st[2], record=True))
+        free = any(x[0] == "free_stride" and matches(x[1]) for x in self.p[i].effects) or (cont is not None and matches(cont))
+        #   the exe asks status 168 with NO card (0x140112a30(.., 0xA8, NULL, 1) at 0x1402df2ea / 0x140322d75 / 0x1401465f3 /
+        #   0x14012b373): a status that kept the effect's filter (replace / replace_value) never matches, the cost is paid (user
+        #   2026-12-07, G-BT13/073 High Flame "Overlord"); gc1.c FS_CARD_MARK passes the striding G unit there (record_filter_pairs)
+        if free:                                            # status 168 CanNextStrideWithoutPayingCost (action 312): this
+            self.p[i].effects[:] = [x for x in self.p[i].effects if x[0] != "free_stride"]   # stride pays nothing; the use-up
+            #                                                 0x140112c50(list, 0xA8) deletes every 168, not only the matching one
             f.prepaid = True
             self.hist(i, 72, u, 0)                          # NotPayStrideCost
         self.log(f"{self.pname(i)} plays the stride skill of {self.card(u).short()}"
-                 + (" without paying its cost" if free is not None else ""), frame=f, cards=[u])
+                 + (" without paying its cost" if free else ""), frame=f, cards=[u])
         self.frames.append(f)
         if self.probe is not None:                          # like AUTO / ACT / order frames (hunt reports read "started")
             self.probe.started(self, f)
@@ -4296,11 +4439,9 @@ class Game:
         self.hist(i, 69, g)                                 # Stride
         self.log(f"  {self.pname(i)} strides {self.card(g).short()} (heart {self.card(v).short()})")
         self._attach_rule()                                 # the heart is no vanguard (13.12)
-        self.fire(1, g)
-        self.fire(119, g, player=i)
-        self.fire(230, g, player=i)
-        self._vc_placed_events(i, g, None, "gzone")
-        if self.card(g).type == cdb.T_G:                    # FightActStride 0x1400f5550: a G unit strode -> 186 / 300
+        self._vc_placed_events(i, g, None, "gzone")         # stride_act_update 0x1400f59bb: ride = 0 (1, 42, 119, 230 ...)
+        if self.card(g).type == cdb.T_G:                    # FightActStride 0x1400f5550: a G unit strode -> 186 / 300 (gunits.c lets
+            #                                                 Neon Gyze through state 0 only; state 3 still asks the real kind)
             self.fire(186, g, player=i)
             self.fire(300, g, player=i)
 
@@ -4316,6 +4457,11 @@ class Game:
         down = sum(1 for u in gz if self.inst[u].face_down and guardian(u))
         return down > 0 and up <= 3
 
+    def heart_pick_by_player(self, i):
+        """gunits.c (2026-12-04): player i chooses the Legion heart (the hidden 1948 row works) = a human (not in cpu_players) and
+        the modelled DLL has the card-list hook; else the rule pick (gu_lg_hearts: higher original power, tie = the leader)"""
+        return i not in getattr(self, "cpu_players", ()) and _gf.engine_piece(_gf.HEART_PICK_MARK)
+
     def heart_of(self, g):
         pl = self.p[self.inst[g].owner]
         hs = [h for h in pl.heart if self.inst[h].pos == g and self.card(h).type != cdb.T_G]
@@ -4327,6 +4473,9 @@ class Game:
         pl = self.p[i]
         g = pl.circles["VC"]
         if g is None or self.card(g).type != cdb.T_G:
+            return
+        if self.inst[g].cid == GYZE and _gf.engine_piece(_gf.T1B_MARK):   # gc1.c: Gyze's Unstride act is killed in state 0
+            self.log(f"  {self.pname(i)}'s {self.card(g).short()} does not return to the G zone")
             return
         hearts = [h for h in pl.heart if self.inst[h].pos == g]
         if not hearts:
@@ -4354,8 +4503,9 @@ class Game:
         pl.heart_pick = pl.legion_hearted = None
         self._cc = None
         self.log(f"  {self.pname(i)}'s {self.card(g).short()} returns to the G zone")
-        if ip.g_test():                                     # gc1.c gfix E3: event 955 = this card put into the G zone from VC
-            self.fire(955, g)
+        if ip.g_test():                                     # gc1.c gfix E3: event 1955 = this card put into the G zone from VC
+            self.fire(1955, g)
+            self.fire(1967, g)                              # g-gaps-9: + 1967 into the G zone face up (same unstride hook)
 
     def _persona_by_ride(self, old, new):
         """A normal ride from hand is a persona ride (6.3.8) when both have Persona Ride and share a name; the old
@@ -4397,15 +4547,7 @@ class Game:
         if move[0] == "end":
             self.phase = "battle_start"
             return
-        if move[0] == "buddy_call":                         # PRIVATE Buddyfight model (step 4)
-            pl.buddy_called = True
-            self.log(f"{self.pname(i)} Buddy Call!")
-            self.call(move[1], move[2])
-            self.counter_charge(i, 1)
-        elif move[0] == "call":
-            cc = self._call_cost_payable(self.inst[move[1]].owner, move[1], move[2])
-            if cc:                                          # PRIVATE Buddyfight model: the Call Cost of a normal call
-                self._pay_call_cost(self.inst[move[1]].owner, move[1], move[2], cc)
+        if move[0] == "call":
             self.call(move[1], move[2])
         elif move[0] in ("overdress", "xoverdress"):
             self.overdress(i, move[1], [move[2]] if move[0] == "overdress" else list(move[2]),
@@ -4416,7 +4558,7 @@ class Game:
             pl.circles[a], pl.circles[b] = ub, ua
             for u, p in ((ua, b), (ub, a)):
                 if u is not None:
-                    self.inst[u].pos = p
+                    self.inst[u].pos = p   # FightActExchange 0x1400e8f20: no zone_change_status_reset, statuses stay
             self._cc = None
             self.log(f"{self.pname(i)} swaps {a}/{b}")
         elif move[0] == "order":
@@ -4447,7 +4589,7 @@ class Game:
         if move[0] == "end":
             self.phase = "end"
             return
-        _, apos, tpos, boost = move
+        _, apos, tpos, boost = move[:4]
         pl, op = self.p[i], self.p[1 - i]
         attacker = pl.circles[apos]
         if tpos == "ALL":                                   # status 28 / 58 front row; 211 every unit (0x14014df60)
@@ -4459,9 +4601,10 @@ class Game:
             targets = self._also_battled(i, attacker, apos, tpos) + [(tpos, op.circles[tpos])]
             n254 = max((s[0][1] for s in self.inst[attacker].status if isinstance(s[0], tuple) and s[0][0] == "vc_and_rcs"),
                        default=0)                           # status 128 (action 254, retail D-BT11/002): `amount` opponent
-            if tpos == "VC" and n254:                       # RCs battled too (front row first: the chooser's likely pick)
-                extra = [(c, op.circles[c]) for c in RCS if op.circles[c] is not None and not self.inst[op.circles[c]].locked
-                         and all(c != t for t, _u in targets)][:n254]
+            if tpos == "VC" and n254:                       # RCs battled too: the chosen ones (move[4]), else front row first
+                picked = move[4] if len(move) > 4 else None
+                extra = [(c, op.circles[c]) for c in (picked if picked is not None else RCS) if op.circles[c] is not None
+                         and not self.inst[op.circles[c]].locked and all(c != t for t, _u in targets)][:n254]
                 targets = extra + targets
                 self.stats["multi_attacks"] += 1
         self.inst[attacker].rested = True           # rest -> "when attacks" (10.4.1)
@@ -4489,12 +4632,6 @@ class Game:
                  + (f", boosted by {self.name(b.booster)}" if b.booster else "")
                  + f": {self.power(attacker)} vs {', '.join(str(self.power(u)) for _, u in targets)}")
         self.fire(3, attacker)
-        if apos == "VC" and _gf.has("bf_tm_events"):        # buddyfight.c 10.6.178: event 929 "your opponent's vanguard
-            self.fire(929, attacker, player=1 - i)          # attacks" to the other player (event card = the attacker)
-        bs_ = [x for x in self.p[i].gauge if self.inst[x].gauge_on == attacker and self.inst[x].gauge_kind == BF_BSOUL_KIND]
-        if ((apos == "VC" and self.p[i].arms) or bs_) and _gf.has("bf_arms_events"):   # buddyfight.c 10.6.170: event 920 to
-            # every card linked to the attacker: its Arms and (DZ-TB03/086 #1) the kind-6 gauges of its Buddy Soul
-            self.fire(BF_EV_ARMED_ATTACKS, attacker, holders=(list(self.p[i].arms) if apos == "VC" else []) + bs_)
         self._attack_events(i, attacker, apos, b)
         if any(p == "VC" for p, _ in targets):
             self.fire(12, attacker)
@@ -4557,11 +4694,12 @@ class Game:
 
     def _attack_events(self, i, atk, apos, b):
         """attack_declared_events 0x1400cdad0 (FightBtlAttackStep), the attacker as the event card, to its owner unless
-        said: 15 / 374 to both players, 302, 420 (not mirrored: placed by this unit's ability this turn); a vanguard
+        said: 15 / 374 to both players, 420 (not mirrored: placed by this unit's ability this turn); a vanguard
         attacker 25, 150, 178, 340 (not mirrored: placed from deck this turn), 50 grade >= 3, 452 with {i:34}; a
         rear-guard 62 from the back row, 83, 176; grade 0: 36 (and 55 on RC); 86 from the back row; back center 358,
         286, 381, 455; boosted 118 (the booster list) else 149 and 278 in the {i:35} state; 63, 46, 80, 434; 239 center
-        column."""
+        column. 302 (a unit dominated by you attacks; exe 0x1402d65f9 gates on the dominated bit) is not here: a dominated
+        attack never comes through this path, dominated_attack fires it."""
         self.fire(hardcoded.EV_UNIT_ACTS, atk, player=0)    # vgsim-private: a unit attacks or boosts (Levidras)
         self.fire(hardcoded.EV_UNIT_ACTS, atk, player=1)
         if self.has_status(atk, "malwyrm"):
@@ -4572,7 +4710,6 @@ class Game:
         o = 1 - i
         for p in (i, o):
             self.fire(15, atk, player=p)
-        self.fire(302, atk, player=i)
         for p in (i, o):
             self.fire(374, atk, player=p)
         gr = self.grade(atk)
@@ -4685,6 +4822,12 @@ class Game:
                      + (f" for {self.name(tgt)}" if len(b.targets) > 1 else ""))
             self.fire(6, uid)
             self.fire(428, uid)                              # 0x1403160fd: the card's owner is the act's player
+        elif move[0] == "gguard":                           # "a G zone card in the pick -> no guard now, that G guardian's
+            self._gguard_open = {move[1]}                   # row next": 311 again with only its row open, then the select
+            try:
+                self.fire(311, None, player=i)
+            finally:
+                self._gguard_open = set()
         elif move[0] == "blitz":
             self.play_order(i, move[1])
         elif move[0] == "intercept":
@@ -4727,6 +4870,13 @@ class Game:
         pl = self.p[i]
         if not pl.deck:
             return False
+        rig = self.__dict__.get("rig")                      # oracle only: the game's EASY-deck trigger handicap (retail,
+        if rig and rig.get(i) and self.card(pl.deck[-1]).trigger_kind:   # engine replay.c v10.6.94: 0x140136050 + request 30
+            swap = rig[i].pop(0)                            # before a TRIGGER is checked; the answer's card swaps it away).
+            if swap is not None and swap in pl.deck:        # shortcut: the two cards change places in the deck (INFERRED)
+                j = pl.deck.index(swap)
+                pl.deck[-1], pl.deck[j] = pl.deck[j], pl.deck[-1]
+                self.log(f"  (trigger handicap: {self.name(pl.deck[j])} swapped for {self.name(swap)})")
         uid = pl.deck.pop()
         self.inst[uid].reset()
         pl.trigger.append(uid)
@@ -4771,7 +4921,7 @@ class Game:
             self.log("    trigger effect nullified (action 907, bt17.c)")
             self.trig.done = True
             return True
-        if ip.g_test() and self.cont_player(i).get("null_triggers"):   # G test gc1.c action 945 / status 590
+        if ip.g_test() and self.cont_player(i).get("null_triggers"):   # G test gc1.c action 1945 / status 590
             self.log("    trigger effect nullified (status 590, gc1.c)")
             self.trig.done = True
             return True
@@ -4836,16 +4986,39 @@ class Game:
         if c.trigger_kind == cdb.TR_FRONT:
             amount = c.trigger_power
             for u in self.front_units(i):
-                self.add_mod(u, "power", amount, self.turn)
+                self.add_mod(u, "power", amount, self.turn, append_act=False)
             self.log(f"    front trigger: front row +{amount}")
             self._trigger_done()
             return True
+        t = self.trig
+        if c.trigger_kind == cdb.TR_OVER and not getattr(t, "over_pre", False):
+            # the exe removes it and draws FIRST, then (drive check) its additional effect, and asks the +100M unit LAST
+            # (replays 20261201-171055 #61-#62: Valnout's select, then request 12; 164137 #36: the hand +1 before request 12)
+            t.over_pre = True
+            self.move(t.uid, "removed")             # remove from the game, draw (11.10.2.7)
+            n = self.draw(i, 1)
+            self.log(f"    over trigger: removed from the game, draws {n}")
+            text = next((x for x in c.abilities if x.kind == 5), None)
+            if src == "drive" and text is not None:  # its text only from a drive check
+                self.frames.append(ip.Frame(text, i, t.uid, c.id, "trigger_text"))
+                key = (c.code, text.index)
+                self.stats["abilities"][key] = self.stats["abilities"].get(key, 0) + 1
+                t.wait_fx = True                    # _phase_battle comes back here once it has resolved
+                return True
         moves = self._trigger_moves(i)
-        if len(moves) == 1:
-            self._resolve_trigger(i, moves[0])
+        if len(moves) == 1 and not getattr(self, "ask_single", False):   # oracle: the game asks the trigger's targets
+            self._resolve_trigger(i, moves[0])                         # even with one choice (20261201-152204 #25: the
+            #                                                            CPU's critical, its vanguard the only unit)
         else:
             self.pending = (i, "trigger", {"src": src})
         return True
+
+    def _trig_all(self, i, chosen):
+        """gc1.c 1975 (Ultima, G test): this turn player i's trigger [Power] / [Critical] statuses are copied to every other
+        unit of theirs (the exe's status-list append detour); otherwise just the chosen unit."""
+        if chosen is None or getattr(self.p[i], "trig_all_turn", None) != self.turn or not _gf.engine_piece(_gf.TRIG_ALL_MARK):
+            return [chosen] if chosen is not None else []
+        return [chosen] + [u for u in self.units(i) if u != chosen]
 
     def _resolve_trigger(self, i, move):
         t = self.trig
@@ -4853,22 +5026,16 @@ class Game:
         k = c.trigger_kind
         _, a, b = move
         amount = c.trigger_power
-        if k == cdb.TR_OVER:
-            self.move(t.uid, "removed")             # remove from the game, draw, +100M (11.10.2.7)
-            n = self.draw(i, 1)
+        if k == cdb.TR_OVER:                        # removed + drawn + its text already (_trigger_effects)
             self.add_mod(b, "power", cdb.OVER_POWER, self.turn)
-            self.log(f"    over trigger: removed from the game, draws {n}, {self.name(b)} +100M")
-            text = next((x for x in c.abilities if x.kind == 5), None)
-            if t.src == "drive" and text is not None:  # its text only from a drive check
-                self.frames.append(ip.Frame(text, i, t.uid, c.id, "trigger_text"))
-                key = (c.code, text.index)
-                self.stats["abilities"][key] = self.stats["abilities"].get(key, 0) + 1
+            self.log(f"    over trigger: {self.name(b)} +100M")
         else:
             if k == cdb.TR_CRIT and ip.g_test() and a in self.inst and self.inst[a].owner == i and self.flag(a, "trigger_resist"):
                 self.log(f"    {self.name(a)} is not affected by the trigger effect (P3 status 621)")   # gc1.c P3 (GC1_P3)
             elif k == cdb.TR_CRIT:
-                self.add_mod(a, "crit_t", 1, self.turn)       # a trigger's status (source 3: condition 90 skips it)
-                self.log(f"    critical +1 -> {self.name(a)}")
+                for a_ in self._trig_all(i, a):
+                    self.add_mod(a_, "crit_t", 1, self.turn)  # a trigger's status (source 3: condition 90 skips it)
+                    self.log(f"    critical +1 -> {self.name(a_)}")
             elif k == cdb.TR_DRAW:
                 n = self.draw(i, 1)
                 self.log(f"    draws {n}")
@@ -4892,9 +5059,19 @@ class Game:
             if ip.g_test() and b in self.inst and self.inst[b].owner == i and self.flag(b, "trigger_resist"):
                 self.log(f"    {self.name(b)} is not affected by the trigger effect (P3 status 621)")   # gc1.c P3: the exe
                 amount = 0                                    # purges it from the effect's targets (0x140117d60), it can be chosen
-            self.add_mod(b, "power", amount, self.turn, src=t.uid)
-            self.add_mod(b, "trig_power", amount, self.turn)  # a note, not a stat: what action 458's units copy
-            self.log(f"    power +{amount} -> {self.name(b)}")
+            neon = next((u for u in self.p[i].gzone if self.inst[u].cid == NEON_GYZE), None)
+            if neon is not None and _gf.engine_piece(_gf.T1B_MARK):   # gc1.c 1976: Neon Gyze in your G zone replaces the [Power]
+                self.log(f"    the trigger's power is replaced (Neon Gyze in {self.pname(i)}'s G zone)")
+                if _gf.engine_piece(_gf.T1B_KEY_MARK):        # vt125 keyed 1976 on the status's granting card, which a trigger
+                    self.fire(1976, neon, player=i)           # status does not have: power dropped, 1976 never fired (user game
+                else:                                         # 2026-12-07); fixed engines key it on the trigger zone card
+                    self.log("    (engine without the trigger-zone key: event 1976 never fires, nothing is bound)")
+                self._trigger_done()
+                return
+            for b_ in self._trig_all(i, b):
+                self.add_mod(b_, "power", amount, self.turn, src=t.uid, append_act=False)
+                self.add_mod(b_, "trig_power", amount, self.turn)   # a note, not a stat: what action 458's units copy
+                self.log(f"    power +{amount} -> {self.name(b_)}")
         self._trigger_done()
 
     # ------------------------------------------------------------------ automatic driver
@@ -4941,9 +5118,25 @@ class Game:
                 continue                                    # AUTOs resolve (the game calls them at once; 2026-11-18:
                 #                                             a sentinel's discard took the 2nd planned guardian)
             if self.standby:
+                quiet = next((k for k in range(len(self.standby)) if self._standby_silent(k)), None)
+                if quiet is not None:                       # the G guardian's textless return row: never in the game's
+                    self._start_standby(quiet)              # waiting list (see _standby_silent)
+                    continue
                 opts = self._standby_options()
-                if len(opts) == 1:
-                    self._start_standby(opts[0])
+                if len(opts) > 1:                           # the exe's waiting-AUTO list shows only AUTOs whose step-0
+                    live = [k for k in opts if self._standby_live(k)]   # conditions hold NOW (oracle 2026-12-01, replay
+                    if not live:                            # the exe asks request 16 once ONE entry passes (0x14031ce00
+                        opts = opts[:1]                     # loop) and then lists them ALL, failing ones too (171055 #8
+                    #                                         Madoi, 164137 #8 La-era + Pypis, 082827 #9-#12 Falstather);
+                    #                                         none passes: no request, they start (and end) unasked
+                    # 20261201-102152 #22: two Blaze rows with "more rear-guards" false were
+                    #                                         never offered); the others wait (Ascend Grave's "when this BLAZING
+                    #                                         unit attacks" after Blaze); none live: they start (and end) unasked
+                if len(opts) == 1 and not (getattr(self, "ask_single", False) and self._standby_live(opts[0])):
+                    self._start_standby(opts[0])            # oracle (ask_single): FightActAbilityAutoAbility 0x14031ce00
+                    #                                         asks request 16 as soon as ONE entry passes, a lone one too
+                    #                                         (20261201-142441 #12 / 161532 #12-#13: the CPU's draw AUTO
+                    #                                         after the Energy Generator was asked, ints [0])
                 else:                               # several at once: their player picks the order
                     player = self.standby[opts[0]]["player"]
                     self.pending = (player, "auto_order",
@@ -4996,7 +5189,19 @@ class Game:
             self.inst[u].rested = False
         n = self.draw(i, 1)                         # draw phase (9.3)
         self.log(f"{self.pname(i)} draws {n}")
-        self.phase = "g_assist"
+        if self.dskill.get(i) == 1 and len(pl.damage) >= 5 and not getattr(pl, "dskill_used", False):
+            pl.dskill_used = True                   # D Skill 1, INFERRED from the 8 Story replays 2026-12-13 (slot 0 hand
+            u = self._dskill_take(i)                # +2 at the first own turn begun with 5 damage, +1 after: 232202 T11,
+            self.shuffle(i)                         # 233502 T9, 001113 T6 / T8, 002627 T12 / T14); stream A moves there
+            if u is not None:                       # = the deck is shuffled
+                self.move(u, "hand")
+            self.log(f"{self.pname(i)} D Skill: {self.name(u) if u is not None else 'nothing'} -> hand, shuffles")
+        self.phase = "main_start" if self.turn in self.skip_ride_turns else "g_assist"   # 0x1400d8ecc: game +0x33F1 set ->
+        #   phase 4 (main) after the draw, no ride phase (G assist, ride, Stride step, event 9) - gc1.c 1977 (Heritage)
+
+    def _dskill_take(self, i):
+        """the deck card D Skill 1 puts into the hand (placeholder rule, replaced below once settled)"""
+        return self.p[i].deck[-1] if self.p[i].deck else None
 
     def _phase_g_assist(self):
         """G assist step (9.5): players without a ride deck whose vanguard is below grade 3 and who hold no unit
@@ -5025,11 +5230,7 @@ class Game:
                 return
         if pl.crest and pl.charged_turn != self.turn:   # "At the beginning of your ride phase, EC3"
             pl.charged_turn = self.turn
-            if pl.gauge_crest:
-                if not self._gz_rows():                 # (its row #3 on event 9 does it when the card has rows)
-                    self._gauge_zone_hand(i)            # (Gauge Zone instead: a hand card into gauge, draw)
-            else:
-                self.energy_charge(i, ENERGY_CHARGE)
+            self.energy_charge(i, ENERGY_CHARGE)
         if pl.ride_start_grade_turn != self.turn:
             pl.ride_start_grade_turn, pl.ride_start_grade = self.turn, self.vg_grade(i)
         moves = self._ride_moves(i)
@@ -5105,6 +5306,8 @@ class Game:
                 self.fire(476, None, player=i)              # mod engine: at the beginning of your drive step
                 if drives:
                     self.log(f"  drive: {drives} check(s)")
+                if self.standby:                             # drive_hook: state 1's check timing resolves 476's AUTOs
+                    return                                   # before the first drive check (Kaleb's GS-TD02/020, 2026-12-11)
             if self.trig is not None:
                 if not self.trig.done:
                     if getattr(self.trig, "wait_fx", False):   # the event-630 effect has resolved
@@ -5129,7 +5332,7 @@ class Game:
                 if not atk_ok or u not in self.inst or self.pos_of(u) != p:
                     b.hits[u] = False
                     continue
-                b.hits[u] = atk_p >= self.power(u) and not self.has_status(u, "cant_be_hit")   # 10.7.1.2
+                b.hits[u] = atk_p >= self.power(u) and not self.flag(u, "cant_be_hit")   # 10.7.1.2
                 self.log(f"  {atk_p} vs {self.power(u)} ({self.name(u)}): " + ("HIT" if b.hits[u] else "no hit"))
                 if b.hits[u] and p == "VC" and not self.flag(b.attacker, "no_damage"):   # status 210 (0x1400d256e)
                     self.p[d].vanguard_damage += self.crit(b.attacker)
@@ -5165,7 +5368,8 @@ class Game:
                     for u, h in b.hits.items():                        # history 10 SelfVanguardHit, one per unit hit
                         if h:                                          # (rear-guards too; 0x1400d1724)
                             self.p[i].history.append((ip.HIST_VG_HIT, self.inst[u].cid))
-                    self.fire(40, b.attacker, player=i)                # your vanguard's attack hits
+                            self.fire(40, b.attacker, player=i)        # your vanguard's attack hits: once PER unit hit
+                            #   (163818 #140-#143: VC hit Duckbill + Bigbelly, Slash Buster #1 / Kokon #0 began twice)
                 if vg_hit:
                     self.fire(14, b.attacker)
                     for u_, h_ in b.hits.items():                      # 0x1400d150c: per vanguard hit, with that unit as
@@ -5192,8 +5396,6 @@ class Game:
             return
         if b.stage == "close":                      # "end of that battle" abilities (10.8)
             self._close_events(i, b)
-            if b.attacker in self.inst and self.pos_of(b.attacker) == "VC" and self.p[i].arms and _gf.has("bf_arms_events"):
-                self.fire(BF_EV_ARMED_BATTLE_END, b.attacker, holders=list(self.p[i].arms))
             for dl in [x for x in self.delayed if x["when"] == "battle"]:
                 self.delayed.remove(dl)
                 self._fire_delayed(dl)
@@ -5215,12 +5417,12 @@ class Game:
             self._battle_return = None
 
     def _close_events(self, i, b):
-        """close_step_events 0x1400cffd0, on the attacker's record (its circle when it attacked): a rear-guard
+        """close_step_events 0x1400cffd0, on the attacker's record (its circle when it attacked), then 16 to both players: a rear-guard
         attacker 130 (back center), 357 (back row), 221 / 318; 11, 94; a vanguard attacker 129 / 158. Per attacked unit:
         a vanguard 37 / 123 (+ 167 if hit), a rear-guard 49; 290 (attacker on RC; to the opponent, the attacked unit as
         the event card, the attacker as source); not hit: 304 (to the opponent) and 305 (attacker on VC); 417 (to the
         opponent, attacker as source), 299 (the attacked unit as source). Per booster: 121 (attacker on VC) / 160
-        (on RC), 21; boosted: 107 / 347 (the booster as filter card). Not mirrored: 10 / 66 / 67 / 142 / 270 / 413 / 16
+        (on RC), 21; boosted: 107 / 347 (the booster as filter card). Not mirrored: 270
         (helpers unread)."""
         atk = b.attacker
         alive = atk in self.inst
@@ -5248,7 +5450,7 @@ class Game:
             if on_rc:
                 self.fire(221, atk, player=i)
                 self.fire(318, atk, player=i)
-        if alive and b.targets and not any(b.hits.get(u, False) for _, u in b.targets) and _gf.has("bf_tm_events"):
+        if alive and b.targets and not any(b.hits.get(u, False) for _, u in b.targets) and _gf.has("qq_nohit_667"):
             self.fire(667, atk, player=i)                   # collab_qq.c event 667: the attack of your unit did not hit
         for p, u in b.targets:
             hit = b.hits.get(u, False)
@@ -5283,13 +5485,22 @@ class Game:
                 self.fire(413, bst, fsub=atk)               # 0x1400d069c, with 21
             self.fire(107, atk, fsub=bst)
             self.fire(347, atk, fsub=bst)
+        for p in (0, 1):                                    # close_step_events 0x1400d089f / 0x1400d08df: event 16 with an
+            self.fire(16, None, player=p)                   # empty card ref to fighter g+0x690 then g+0x698 (2026-12-01:
+            #                                                 Ziegenburg G-BT11/006 #3 resolved in game; vgsim never fired 16)
 
     def _fire_delayed(self, dl):
         ab = self.ability_of(dl["cid"], dl["index"])
         if ab is None:
             return
         held = dl.get("held", ())
-        moved = [u for u, z, pos in held if (self.zone_of(u), self.pos_of(u)) != (z, pos)]
+        # a move keeps statuses 15 / 35 (zone_change_status_reset 0x140168ad0): a holder still runs the row wherever the
+        # event walk reaches it (111835 #78: Stationery Hero's end-of-turn row ran from the soul); the removed zone /
+        # trigger zone are not walked. Soul and deck are proven (231205 #24: Evil Ferret BT05/034 #2, its ACT cost put it on
+        # the deck bottom, still ran); the other zones are INFERRED from fire()'s holder walk. A card moved by the SAME resolution is the stale case, dropped when it was scheduled.
+        walked = ("circle", "hand", "drop", "soul", "gc", "order_zone", "bind", "damage", "crests", "gauge", "arms",
+                  "ride_deck", "legion", "deck")
+        moved = [u for u, z, pos in held if u not in self.inst or self.zone_of(u) not in walked]
         if moved and len(moved) == len(held):                                   # 2026-11-15: the game drops it (BT13/048 Gadriel in game 2026-11-12; donor
             frame = ip.Frame(ab, dl["owner"], dl["holder"], dl["cid"], "delayed", {})   # recheck of BT15/069 / 071, retail
             self.log(f"  {self.name(dl['holder'])}: delayed row not run, its card moved ({', '.join(self.name(u) for u in moved)})")
@@ -5300,10 +5511,16 @@ class Game:
         # (ability_is_original 0x140118e30: "a delayed ability held by a status 0xF/0x23 of its card"), so the event walk runs
         # it as that card's ability: "this unit" (0x210000) = the target, as a given row; a player / no-card target keeps
         # the scheduler (Super-shape rows G-TCB02/019 / 022 / 044, G-BT09/018 / 035)
-        holders = [u for u, _z, _p in held if u in self.inst and u not in moved] or [dl["holder"]]   # a moved target lost its
-        #                                                 status (its copy is dropped); the others still run
+        holders = [u for u, _z, _p in held if u in self.inst and u not in moved]   # a moved target lost its status (its copy
+        #                                                 is dropped); the others still run
+        if not holders:
+            if dl.get("cards", False):                  # 2026-11-29: a card target that held no card (nothing called) put
+                self.log(f"  {self.name(dl['holder'])}: delayed row not run, its target held no card")   # no status
+                return                                  # anywhere; it fell back to the scheduler (G-BT13 Genma on VC
+            holders = [dl["holder"]]                    # returned itself to hand, 311 crashes)
         for h in holders:
-            self.standby.append({"player": dl["owner"], "holder": h, "ab": ab, "cid": dl["cid"], "ctx": dict(dl["ctx"])})
+            self.standby.append({"player": dl["owner"], "holder": h, "ab": ab, "cid": dl["cid"],
+                                 "ctx": dict(dl["ctx"], delayed_row=True, scheduler=dl["holder"])})
 
     def _still_in_battle(self):
         b = self.battle
@@ -5337,11 +5554,9 @@ class Game:
             if u is not None and self.inst[u].locked:
                 if self.keep_locked_cards.get(u) == self.turn:
                     continue                                # bt17.c action 906: this chosen card stays locked
-                ins = self.inst[u]
-                ins.reset()                         # unlock (7.31): face up, stand, a new card
-                self._cc = None
-                self.log(f"  {self.name(u)} is unlocked")
-                self.fire(242, u, player=1 - i)
+                # unlock (7.31): the exe's end_phase_unlock (0x1400daacc) builds the same FightActUnlock as an effect
+                # (vf38 0x1400eae30: 242 to both, 233 to the owner, 231), g-engine RE 2026-11-27: was 242 only here
+                self.unlock(u)
         for dl in [x for x in self.delayed if x["when"] == "turn" and x["turn"] <= self.turn]:
             self.delayed.remove(dl)
             self._fire_delayed(dl)

@@ -1,0 +1,55 @@
+{
+  "code": "G-BT14/097",
+  "id": 26497,
+  "base": "BT09/101",
+  "ability_table": "BT09",
+  "name": "Pulsar, Spring Rabbit",
+  "name_jp": "刻獣 スプリング・ラビット",
+  "reading_jp": "刻獣 スプリング・ラビット",
+  "flavor": "",
+  "illustrator": "佐久間さのすけ",
+  "art": "../../art/printed/G-BT14_097_en.png",
+  "art_jp": "../../art/printed/G-BT14_097_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 13,
+    "race2": 127,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17616#0",
+      "_note": "Super mod row G-BT14/097#0 (their card 17616), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002; GB gate -> condition 1095 (the game's GB count, VC G unit included; card-fixer 2026-12-05)",
+      "set": {
+        "steps[0].conditions[0].kind": 1095,
+        "steps[0].conditions[0].zone": "0x470002"
+      },
+      "text": "{AUTO}{GB:1}:[{SB:1} & Choose one of your other <<Zodiac Time Beast>> on your {RC}, and bind it face up] When this unit is placed on {RC}, you may pay the cost. If you do, draw a card, and {SC:1}.",
+      "text_jp": "{AUTO}{GB:1}：[{SB:1}，あなたの他の{RC}の〈十二支刻獣〉を１枚選び、表でバインドする]このユニットが{RC}に登場した時、コストを払ってよい。払ったら、１枚引き、{SC:1}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Beast",
+      "Zodiac Time Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT14_097EN",
+    "base_score": 139
+  }
+}

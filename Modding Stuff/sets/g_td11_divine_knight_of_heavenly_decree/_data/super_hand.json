@@ -72,12 +72,24 @@
  "G-TD11/009": {
   "0": {
    "from": "super:14993#0",
-   "_note": "Super mod row G-TD11/009#0 (their card 14993), imported as is; remapped steps[0].conditions[0].filter = 8, steps[0].conditions[0].filter_value = 57, steps[0].selects[0].filter = 8, steps[0].selects[0].filter_value = 57",
+   "_note": "Super mod row G-TD11/009#0 (their card 14993), imported as is; remapped steps[0].conditions[0].filter = 8, steps[0].conditions[0].filter_value = 57, steps[0].selects[0].filter = 8, steps[0].selects[0].filter_value = 57; card-fixer 2026-12-06: boosted-unit filter moved from step-0 condition 0 (0x2B, never filtered by the exe) to triggers[0]",
    "set": {
-    "steps[0].conditions[0].filter": 8,
-    "steps[0].conditions[0].filter_value": 57,
+    "steps[0].conditions[0].filter": 0,
+    "steps[0].conditions[0].filter_value": 0,
     "steps[0].selects[0].filter": 8,
-    "steps[0].selects[0].filter_value": 57
+    "steps[0].selects[0].filter_value": 57,
+    "triggers[0].filters": 1,
+    "triggers[0].filter": 8,
+    "triggers[0].filter_value": 57,
+    "steps[0].conditions[0].kind": 0,
+    "steps[0].conditions[0].zone": 0,
+    "steps[0].conditions[0].filters": 0,
+    "steps[0].conditions[0].filter2": 0,
+    "steps[0].conditions[0].filter2_value": 0,
+    "steps[0].conditions[0].count": 0,
+    "steps[0].conditions[0].count_compare": 0,
+    "steps[0].conditions[0].grade": 0,
+    "steps[0].conditions[0].grade_compare": 0
    }
   }
  },

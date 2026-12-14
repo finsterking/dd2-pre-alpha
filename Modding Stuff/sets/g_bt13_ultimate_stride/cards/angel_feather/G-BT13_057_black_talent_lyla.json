@@ -1,0 +1,68 @@
+{
+  "code": "G-BT13/057",
+  "id": 25857,
+  "base": "BT09/078",
+  "ability_table": "BT09",
+  "name": "Black Talent, Lyla",
+  "name_jp": "黒衣の才腕 ライーラ",
+  "reading_jp": "黒衣の才腕 ライーラ",
+  "flavor": "",
+  "illustrator": "uni",
+  "art": "../../art/printed/G-BT13_057_en.png",
+  "art_jp": "../../art/printed/G-BT13_057_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 4,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 9,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only: Super row 17099#0 flagged",
+      "_close": "INEXACT: text only (numbers our cards never use: cond 1341)",
+      "text": "{CONT}{{RC}}:During the turn that your card is put into the drop zone from your damage zone, this unit gets {POWER}6000.",
+      "text_jp": "{CONT}【{RC}】：あなたのカードがダメージゾーンからドロップゾーンに置かれたターン中、このユニットの{POWER}6000。",
+      "_hand": true
+    },
+    {
+      "from": "super:17099#1",
+      "_note": "Super mod row G-BT13/057#1 (their card 17099), imported as is; remapped triggers[0].filter = 908, triggers[0].filter_value = 4096, steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002; GB gate -> condition 1095 (the game's GB count, VC G unit included; card-fixer 2026-12-05)",
+      "set": {
+        "triggers[0].filter": 908,
+        "triggers[0].filter_value": 4096,
+        "steps[0].conditions[0].kind": 1095,
+        "steps[0].conditions[0].zone": "0x470002"
+      },
+      "text": "Rescue 1-{AUTO}{GB:2}:{SB:1} When this unit is placed on {RC} from your damage zone, you may pay the cost. If you do, choose a card from your damage zone, heal it, choose one of your vanguards, and deal one damage. (Perform a damage check. Triggers will also activate)",
+      "text_jp": "救援１-{AUTO}{GB:2}：[{SB:1}]このユニットがダメージゾーンから{RC}に登場した時、コストを払ってよい。払ったら、あなたのダメージゾーンから１枚選び、回復し、あなたのヴァンガードを１枚選び、１ダメージ。（ダメージチェックを行う。トリガーも発動する）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT13_057EN",
+    "base_score": 209
+  }
+}

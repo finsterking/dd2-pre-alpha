@@ -41,7 +41,7 @@ def main():
                      "220+ are this project's; renumber when handing the set to the original author."]
     (out / "mod.json").write_bytes((json.dumps(info, indent=2, ensure_ascii=False) + "\n").replace("\n", "\r\n")
                                    .encode("utf-8"))
-    target = GAME / "mods" / MOD_ID
+    target = GAME / "Modding Stuff" / "source" / "mods" / MOD_ID
     if target.exists():
         shutil.rmtree(target)
     shutil.copytree(out, target)

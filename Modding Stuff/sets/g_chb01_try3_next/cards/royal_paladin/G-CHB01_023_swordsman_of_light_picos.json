@@ -28,12 +28,15 @@
   "abilities": [
     {
       "from": "super:14912#0",
-      "_note": "Super mod row G-CHB01/023#0 (their card 14912), imported as is; remapped steps[0].conditions[1].kind = 1074, steps[0].conditions[1].count = 0, steps[0].conditions[1].count_compare = 0",
       "set": {
-        "steps[0].conditions[1].kind": 1074,
+        "steps[0].conditions[1].kind": 0,
         "steps[0].conditions[1].count": 0,
-        "steps[0].conditions[1].count_compare": 0
+        "steps[0].conditions[1].count_compare": 0,
+        "triggers[0].event": 220,
+        "steps[0].conditions[1].zone": 0
       },
+      "_note": "Super row 14912#0 on event 220 (placed on RC by your card's ability); their 802 (mapped to 1074) cleared",
+      "_close": "exact (retail event 220: 'a card's ability' = any card; an opponent's card placing your unit counts too, rare)",
       "text": "{AUTO}{{RC}}{GB:1}:When your other unit is placed on {RC} due to the effect of your card, if you have a vanguard with \"Alfred\" in its card name, this unit gets {POWER}5000 until end of turn.",
       "text_jp": "{AUTO}【{RC}】{GB:1}：あなたのカードの効果で、他のあなたのユニットが{RC}に登場した時、あなたの「アルフレッド」を含むヴァンガードがいるなら、そのターン中、このユニットの{POWER}5000。",
       "_hand": true

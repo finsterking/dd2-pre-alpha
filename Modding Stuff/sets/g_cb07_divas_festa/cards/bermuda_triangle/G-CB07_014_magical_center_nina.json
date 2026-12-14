@@ -1,0 +1,115 @@
+{
+  "code": "G-CB07/014",
+  "id": 26714,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Magical Center, Nina",
+  "name_jp": "魔法の主演 ニナ",
+  "reading_jp": "魔法の主演 ニナ",
+  "flavor": "",
+  "illustrator": "伊東ライフ",
+  "art": "../../art/printed/G-CB07_014_en.png",
+  "art_jp": "../../art/printed/G-CB07_014_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17677#0",
+      "clear": [
+        "steps[1].effects[0]",
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "steps": 1,
+        "keyword": 146,
+        "triggers[0].event": 159,
+        "triggers[0].scope": 1,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "steps[0].effects[0].amount": 3,
+        "steps[0].effects[1].amount": 3
+      },
+      "_note": "Harmony, Super row 17677#0: when your other unit is placed in this unit's column (event 159), this unit (0x210000) and that unit (0x2E0000) get hidden row 3 (action 18, the keyword-147 'in harmony' marker) until end of turn; their action 1065 (a signal, as G-CB01's 993) is dropped; header keyword 146 = 'has the harmony ability' (filter 8 = 146 reads it)",
+      "text": "{AUTO}{{VC}/{RC}}:Harmony (When your other unit is placed in the same column as this unit, both units become in harmony until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：♪♪（あなたの他のユニットが同じ縦列に登場した時、そのターン中、双方を♪♪状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:17677#1",
+      "_note": "Super mod row G-CB07/014#1 (their card 17677), imported as is; remapped triggers[0].event = 159, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0, steps[1].effects[1].target = 0x1f0000",
+      "set": {
+        "triggers[0].event": 159,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[1].effects[1].target": "0x1f0000",
+        "steps[1].selects[0].number": 65538
+      },
+      "text": "{AUTO}{{VC}}{1/TURN}:[{SB:1}] When this unit becomes in harmony, or when your G unit {i:30}, you may pay the cost. If you do, draw a card, choose a card from your hand, call it to {RC}, and until end of turn, it gets \"{AUTO}{{RC}}{1/TURN}:When this unit becomes in harmony, {CC:1}.\".",
+      "text_jp": "{AUTO}【{VC}】{1/TURN}：[{SB:1}]このユニットが♪♪状態になった時か、あなたのＧユニットが{i:30}した時、コストを払ってよい。払ったら、１枚引き、あなたの手札から１枚選び、{RC}にコールし、そのターン中、『{AUTO}【{RC}】{1/TURN}：このユニットが♪♪状態になった時、{CC:1}。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:17677#2",
+      "_note": "Super mod row G-CB07/014#2 (their card 17677), imported as is",
+      "text": "{CONT}{{VC}/{RC}}{GB:2}:When this unit is in harmony, this unit gets {POWER}5000.",
+      "text_jp": "{CONT}【{VC}/{RC}】{GB:2}：このユニットが♪♪状態なら、このユニットの{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "super:17677#3",
+      "set": {
+        "keyword": 147
+      },
+      "_note": "hidden 'in harmony' marker row: keyword 147 (the Super's 47, moved 2026-11-27 with G-CB01 / 03 / 05)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:17677#4",
+      "_note": "Super mod hidden row G-CB07/014#4 (granted)",
+      "set": {
+        "triggers[0].event": 159,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GCB07_014EN",
+    "base_score": 183
+  }
+}

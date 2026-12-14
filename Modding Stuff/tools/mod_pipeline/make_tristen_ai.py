@@ -6,7 +6,7 @@ Writes Modding Stuff/packs/cpus/tristen_ai/ = the author's data/packs/cpus/trist
 recipe), the card table fan_var.lua (our fight_ai_var_0099) and Ren's ren_var.lua, from the SAME sources the game files are
 built from (ai_debug.WRAPPER + ai_training.patch_block; Chrono: retail 0098 + its block), with the texts make_upstream_cpus.py /
 make_upstream_fan_cpus.py wrote for the PRs. Plus packs/cpus/tristen_ai_index.json:
-  - per AI: file, recipe, character, base AI, the sha256 of the compiled file it was checked against (the loader cache's
+  - per AI: file, recipe, character, base AI, the sha256 of the compiled file it was checked against (own_cpu_ai's
     fight_ai_6NNN.bla = what the add-on ships), and its state against the AUTHOR's copy of the same file name:
     "same" (code equal, comments aside) / "ours differs" (= PR candidate; the author's copy stays the one HIS CPU runs) /
     "ours only".
@@ -35,7 +35,6 @@ import make_upstream_fan_cpus as mufc  # noqa: E402
 
 OUT = WORK / "packs" / "cpus" / "tristen_ai"
 INDEX = WORK / "packs" / "cpus" / "tristen_ai_index.json"
-LIVE_AI = GAME / "modloader" / "cache" / "overrides" / "lua" / "fight_ai"    # what addon_fighters.export_cpu ships
 AUTHOR_REPO = WORK / "authors_repo" / "VGDD2-Fan-Mod"                       # his cpus.py (script_bytes)
 DEFAULT_AUTHOR = Path(r"I:\Dear Days 2 Author Package\Tester Pack\Install - DZ-BT12.2.3 + Tester Pack 1.8.17")
 # recipe -> (file stem, who): the author's names where he ships the file (chrono / ren / kai_691 / misaki_* / reverse_kai_290)
@@ -45,9 +44,16 @@ NAMES = {247: ("chrono", "Chrono Shindou"), 170: ("ren", "Ren Suzugamori"), 691:
          248: ("matt_248", "Matt"), 249: ("harvey_249", "Harvey"), 293: ("harvey_293", "Harvey"),
          294: ("tristen_294", "Tristen"), 295: ("hao_295", "Hao"),
          720: ("leon_720", "Leon Soryu"), 721: ("leon_721", "Leon Soryu"), 722: ("leon_722", "Leon Soryu"),
-         297: ("tristen_297", "Tristen")}
-# RP decks of add-on-only cards (addon_fighters.RP_EXTRA): never in our modloader game, so their compiled file is own_ai.py's
-RP_ONLY = {297}
+         297: ("tristen_297", "Tristen"),
+         **{r: (f"{w.lower()}_{r}", w) for w, rs in (("Tristen", range(723, 726)), ("Matt", range(726, 730)),
+                                                    ("Hao", range(730, 734))) for r in rs},   # 1.8.41 deck trainer
+         # 2026-12-13 vintage NPCs: the user's real decks as extra CPU FIGHT decks (story NPCs 742-755) + new CPU decks
+         **{r: (f"{w.lower()}_{r}", w) for r, w in ((742, "Yuki"), (743, "Rasen"), (744, "Gosetsu"), (745, "Kanji"),
+            (746, "Tatsuki"), (747, "Masaru"), (748, "Mika"), (749, "Doshi"), (750, "Kana"), (751, "Yui"), (752, "Haru"),
+            (753, "Otowa"), (754, "Gaku"), (755, "Roh"))},
+         734: ("kenji_734", "Kenji Mitsusada"), 735: ("kamui_735", "Kamui Katsuragi"), 736: ("katsumi_736", "Katsumi Morikawa"),
+         737: ("rekka_737", "Rekka Tatsunagi"), 738: ("ibuki_738", "Kouji Ibuki"), 739: ("aichi_739", "Aichi Sendou"),
+         740: ("aichi_740", "Aichi Sendou"), 741: ("misaki_741", "Misaki Tokura")}
 VAR = "fan_var.lua"
 
 
@@ -143,11 +149,11 @@ def main():
     index, bad = {"about": __doc__.split("\n\n")[0], "author_copy": str(their_dir) if their_dir else None, "ai": {}}, []
     for recipe, (logic, var) in sorted(files.items()):
         n = own_ai.number(recipe)
-        src_dir = own_ai.OUT if recipe in RP_ONLY else LIVE_AI     # what the add-on ships for this AI
+        src_dir = own_ai.OUT     # 2026-12-02: the own_cpu_ai source itself (quick_install copied it into the loader cache, now gone)
         game_file = src_dir / f"fight_ai_{n:04d}.bla"
         game_var = src_dir / f"fight_ai_var_{n:04d}.bla"
         if not game_file.exists():
-            bad.append(f"AI {n}: {game_file} missing (own_ai.py build + quick_install first)")
+            bad.append(f"AI {n}: {game_file} missing (own_ai.py build first)")
             continue
         mine = stripped(game_file.read_bytes(), b"b")
         modes = [m for m in ("true", "false") if stripped(body(built[f"{n}:{m}"]), b"t") == mine]

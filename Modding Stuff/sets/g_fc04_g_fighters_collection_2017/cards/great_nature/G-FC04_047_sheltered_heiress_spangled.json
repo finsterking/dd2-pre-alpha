@@ -1,0 +1,88 @@
+{
+  "code": "G-FC04/047",
+  "id": 25347,
+  "base": "BT09/013",
+  "ability_table": "BT09",
+  "name": "Sheltered Heiress, Spangled",
+  "name_jp": "箱入りの令嬢 スパングルド",
+  "reading_jp": "箱入りの令嬢 スパングルド",
+  "flavor": "",
+  "illustrator": "霜月友",
+  "art": "../../art/printed/G-FC04_047_en.png",
+  "art_jp": "../../art/printed/G-FC04_047_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16131#0",
+      "_note": "Super mod row G-FC04/047#0 (their card 16131), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "[G Guardian](Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "【Ｇガーディアン】（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンに表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[あなたの手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only (2026-12-07 night gc-grant review): it was super:16131#1; its effect gives the guardians' 'retired from GC -> draw' with action 88 from the GC: a G guardian's / guardian's action-88 grant to another unit dies once the guardian leaves the GC (replay 165938 Kundalini G-FC03/047; vgsim Engine.grant_alive) and guardians leave at the retire stage; retail never grants from the GC to another unit (all GC grants target the guardian itself, DZ-BT06/048)",
+      "_close": "INEXACT: text only (a GC -> other unit grant cannot fire in game; parked)",
+      "text": "{AUTO}{GB:1}:[{CB:1} & Choose a face down G guardian from your G zone, and turn it face up] When this unit is placed on {GC}, you may pay the cost. If you do, choose any number of your grade 3 or less guardians, and until end of that battle, they get \"{AUTO}:When this unit is retired from {GC}, draw a card.\".",
+      "text_jp": "{AUTO}{GB:1}：[{CB:1}，あなたのＧゾーンから裏の【Ｇガーディアン】を１枚選び、表にする]このユニットが{GC}に登場した時、コストを払ってよい。払ったら、あなたのグレード３以下のガーディアンを好きな枚数選び、そのバトル中、『{AUTO}：このユニットが{GC}から退却した時、１枚引く。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:16131#2",
+      "_note": "Super mod hidden row G-FC04/047#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "RRR",
+    "img": "gfc04_047",
+    "base_score": 169
+  }
+}

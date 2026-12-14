@@ -36,8 +36,8 @@ import apply_zero_vomap as zv  # noqa: E402
 
 GAME = HERE.parents[2]
 WORK = HERE.parents[1]
-EX = GAME / "mods" / "ex_fighters"
-SKINS = GAME / "mods" / "skins"
+EX = GAME / "Modding Stuff" / "source" / "mods" / "ex_fighters"
+SKINS = GAME / "Modding Stuff" / "source" / "mods" / "skins"
 STRIPPED = EX / "assets.lpkg.skins"
 OUTFIT_PREFIX = "skins/reverse/"     # outfit 1; engine skins.c reads skins.tsv: outfit, fighter, full, stem, outfit's full hash
 # normal set key, Reverse set key (build_ex_fighters.FIGHTERS); Misaki 57 / 96 and Kai 49 / 61 live in mod fighters: not in the trial
@@ -153,7 +153,7 @@ def build():
         rv = {tuple(make_mod.path_hash(p.lower())): d for p, d in art.items()}
         if cross:      # the redirect runs on the path hash, so the outfit's file is found even where the port has none
             if fighters_index is None:
-                fighters_index = {(a, b) for a, b, *_ in read_index(GAME / "mods" / "fighters" / "assets.lpkg")[2]}
+                fighters_index = {(a, b) for a, b, *_ in read_index(GAME / "Modding Stuff" / "source" / "mods" / "fighters" / "assets.lpkg")[2]}
             missing = [p for p in art if tuple(make_mod.path_hash(p.lower())) not in fighters_index]
             if missing:
                 print(number, "outfit only (mod fighters has none):", missing)
@@ -216,7 +216,7 @@ def build():
     if sum(1 for row in rows if row[0] == "1") > ENGINE_ROWS:
         sys.exit(f"{len(rows)} file rows: more than the engine reads ({ENGINE_ROWS}, skins.c SK_MAX_ROWS)")
     # engine 10.6.157: the deck Fighter list (by number) shows these last, as build_ex_fighters.friends_last does for the navigator
-    friends = json.loads((GAME / "mods" / "dd2_rp_fighters" / "data" / "characters.json").read_text(encoding="utf-8-sig"))["specs"]
+    friends = json.loads((GAME / "Modding Stuff" / "source" / "mods" / "dd2_rp_fighters" / "data" / "characters.json").read_text(encoding="utf-8-sig"))["specs"]
     rows += [f"l\t{s['id']}\n" for s in friends]
     rows += voice_rows()
     (SKINS / "skins.tsv").write_text("".join(rows), encoding="ascii", newline="\n")

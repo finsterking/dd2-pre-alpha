@@ -60,7 +60,7 @@ def main():
     if b"vgdd2.exe" in subprocess.run(["tasklist"], capture_output=True).stdout.lower():
         raise SystemExit("Close the game first.")
     pack = HERE.parent / "pack"
-    cards = GAME / "mods" / MOD_ID / "data" / "cards.json"
+    cards = GAME / "Modding Stuff" / "source" / "mods" / MOD_ID / "data" / "cards.json"
     with tempfile.TemporaryDirectory(prefix="pr06_pack_") as assets:
         only = Path(assets) / "cards_of_pack.json"
         only.write_text(json.dumps([c for c in json.loads(cards.read_text(encoding="utf-8-sig"))

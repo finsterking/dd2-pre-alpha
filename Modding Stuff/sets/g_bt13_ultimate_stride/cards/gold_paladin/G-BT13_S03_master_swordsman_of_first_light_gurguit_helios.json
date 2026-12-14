@@ -1,0 +1,70 @@
+{
+  "code": "G-BT13/S03",
+  "id": 25923,
+  "base": "BT09/006",
+  "ability_table": "BT09",
+  "name": "Master Swordsman of First Light, Gurguit Helios",
+  "name_jp": "暁天剣聖 グルグウィント・ヘリオス",
+  "reading_jp": "暁天剣聖 グルグウィント・ヘリオス",
+  "flavor": "",
+  "illustrator": "えびら",
+  "art": "../../art/printed/G-BT13_S03_en.png",
+  "art_jp": "../../art/printed/G-BT13_S03_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:17049#1",
+      "_note": "Super mod row G-BT13/007#1 (their card 17049), imported as is; remapped steps[0].costs[0].filter = 911, steps[0].costs[0].filter_value = 0, steps[0].conditions[0].kind = 1000, steps[0].conditions[0].zone = 0, steps[0].conditions[0].subject = 50",
+      "set": {
+        "steps[0].costs[0].filter": 911,
+        "steps[0].costs[0].filter_value": 0,
+        "steps[0].conditions[0].kind": 1000,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].subject": 50
+      },
+      "text": "{ACT}{{VC}}{1/TURN}Unite (Active if you have called two or more cards during this turn):[Choose a face down card with the same card name as this unit from your G zone, and turn it face up] This unit gets drive +1.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}結束（このターンにあなたがユニットを２枚以上コールしていれば有効）：[あなたのＧゾーンからこのユニットと同名の裏のカードを１枚選び、表にする]このユニットのドライブ＋１。",
+      "_hand": true
+    },
+    {
+      "from": "super:17049#2",
+      "_note": "Super mod row G-BT13/007#2 (their card 17049), imported as is; remapped keyword = 31, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].effects[0].action = 918, steps[0].effects[0].amount = 1, steps[0].effects[0].while_value = 0, steps[0].effects[0].cond_kind = 0",
+      "set": {
+        "keyword": 31,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].while_value": 0,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "{CONT}{{VC}}{GB:3}:This unit gets {POWER}5000 for each of your rear-guards, and your opponent cannot call grade 1 or greater cards from hand to {GC} during the battle that this unit attacked.",
+      "text_jp": "{CONT}【{VC}】{GB:3}：あなたのリアガード１枚につき、このユニットの{POWER}5000し、このユニットがアタックしたバトルでは、相手は自分の手札からグレード１以上のカードを{GC}にコールできない。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT13/007"
+}

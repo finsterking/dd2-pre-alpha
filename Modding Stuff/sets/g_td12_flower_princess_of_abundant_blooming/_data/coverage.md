@@ -42,7 +42,7 @@ hand: 19, exact: 1
 ## G-TD12/013 Augury Maiden, Ida (neo_nectar, G0)
 - [hand] #0 {AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})
 - [hand] #1 {ACT}{{RC}}{GB:1}(Active if you have one or more face up G units in total on your {VC} or G zone):[{CB:1} & Put this unit into your soul] Choose a card from you
-- [hand] #2 {ACT}{{RC}}:[{REST} this unit] Choose two of your units, and until end of turn, those units will be regarded as having each other's card names.  -- INEXACT: text only (needs a g-engine piece: two chosen units each also carry the other's card name until end of turn; Super used their action 908)
+- [hand] #2 {ACT}{{RC}}:[{REST} this unit] Choose two of your units, and until end of turn, those units will be regarded as having each other's card names.  -- INEXACT: text only (action 915 crashed the game; needs an engine piece)
 
 ## G-TD12/017 Color Pixy, Quitterie (neo_nectar, G0)
 - [exact] #0 (You may only have up to four cards with "{i:4}HEAL" in a deck.)

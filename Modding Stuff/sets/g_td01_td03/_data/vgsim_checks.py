@@ -1,8 +1,8 @@
-"""vgsim card checks for G-TD01..03 (mods/vintage_g_td01_td03, not installed), written to Modding Stuff/output/vgsim/g_td01_td03_vgsim/:
+"""vgsim card checks for G-TD01..03 (mods/vintage_g_td01_td02 + vintage_g_td03, not installed), written to Modding Stuff/output/vgsim/g_td01_td03_vgsim/:
 scenario.json (every ability forced on a board that meets its conditions), negatives.json (must-NOT-fire checks),
-row_checks.json (bugreport.row_checks: the row's own shape against its text). Needs VGSIM_EXTRA_MODS=vintage_g_td01_td03.
+row_checks.json (bugreport.row_checks: the row's own shape against its text). Needs VGSIM_EXTRA_MODS=vintage_g_td01_td02,vintage_g_td03.
 
-cd "Modding Stuff/tools" && VGSIM_EXTRA_MODS=vintage_g_td01_td03 python -E -X utf8 ../sets/g_td01_td03/_data/vgsim_checks.py [scenario|negatives|rows ...]
+cd "Modding Stuff/tools" && VGSIM_EXTRA_MODS=vintage_g_td01_td02,vintage_g_td03 python -E -X utf8 ../sets/g_td01_td03/_data/vgsim_checks.py [scenario|negatives|rows ...]
 """
 import collections
 import json
@@ -14,7 +14,7 @@ WORK = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(WORK / "tools"))
 from vgsim import bugreport, carddb as cdb, scenario as sc  # noqa: E402
 
-assert "vintage_g_td01_td03" in os.environ.get("VGSIM_EXTRA_MODS", ""), "set VGSIM_EXTRA_MODS=vintage_g_td01_td03"
+assert "vintage_g_td01_td02" in os.environ.get("VGSIM_EXTRA_MODS", ""), "set VGSIM_EXTRA_MODS=vintage_g_td01_td02,vintage_g_td03 (G-TD03 is its own mod)"
 OUT = WORK / "output" / "vgsim" / "g_td01_td03_vgsim"
 OUT.mkdir(parents=True, exist_ok=True)
 ONLY = r"^G-TD0[123]/"

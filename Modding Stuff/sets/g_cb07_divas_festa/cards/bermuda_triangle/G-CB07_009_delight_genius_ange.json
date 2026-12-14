@@ -1,0 +1,101 @@
+{
+  "code": "G-CB07/009",
+  "id": 26709,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Delight Genius, Ange",
+  "name_jp": "ディライトジーニアス アンジュ",
+  "reading_jp": "ディライトジーニアス アンジュ",
+  "flavor": "",
+  "illustrator": "ひと和",
+  "art": "../../art/printed/G-CB07_009_en.png",
+  "art_jp": "../../art/printed/G-CB07_009_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17672#0",
+      "set": {
+        "steps[2].selects[0].filter": 8,
+        "steps[2].selects[0].filter_value": 16,
+        "steps[0].selects[0].zone": "0x30015",
+        "steps[1].conditions[0].kind": 1094,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].subject": 0,
+        "steps[1].conditions[0].subject_value": 0,
+        "steps[1].conditions[0].count": 1052929,
+        "steps[1].conditions[0].count_compare": 1,
+        "steps[1].conditions[0].filters": 0,
+        "steps[1].conditions[0].filter": 0,
+        "steps[1].conditions[0].filter_value": 0,
+        "steps[2].conditions[0].kind": 1094,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].subject": 0,
+        "steps[2].conditions[0].subject_value": 0,
+        "steps[2].conditions[0].count": 4353,
+        "steps[2].conditions[0].count_compare": 1,
+        "steps[2].conditions[0].filters": 0,
+        "steps[2].conditions[0].filter": 0,
+        "steps[2].conditions[0].filter_value": 0
+      },
+      "_note": "Super row 17672#0: placed on VC (1) or your G unit Strides (186), cost SB1: up to two rear-guards of either player (0x30015) back to hand (28); 1094: one or more of the OPPONENT's cards returned (type 0x11, side 1) -> draw; 1094: one or more of YOUR cards returned (side 0) -> up to one card with GB2 (filter 8 = 16) from the deck, reveal + hand (11), shuffle",
+      "_close": "near: locked cards on a circle cannot be chosen (the printed text says 'cards in a circle')",
+      "text": "{AUTO}{{VC}}:[{SB:1}] When this unit is placed on {VC}, or when your G unit {i:30}, you may pay the cost. If you do, choose up to two cards in any player's circle other than {VC}, and return them to hand. If one or more of your opponent's cards were returned, you draw a card. If one or more of your cards were returned, search your deck for up to one card with {GB:2}, reveal it, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}【{VC}】：[{SB:1}]このユニットが{VC}に登場した時か、あなたのＧユニットが{i:30}した時、コストを払ってよい。払ったら、{VC}以外のいずれかのサークルのカードを２枚まで選び、手札に戻す。相手のカードを１枚以上戻したら、あなたは１枚引く。あなたのカードを１枚以上戻したら、山札から{GB:2}を持つカードを１枚まで探し、公開し、手札に加え、山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "super:17672#1",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "kind": 2,
+        "keyword": 16,
+        "flags": "0x10000",
+        "triggers[0].event": 1988,
+        "steps": 2,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 1996,
+        "steps[1].selects_count": 1,
+        "steps[1].selects[0].zone": "0x3f0000",
+        "steps[1].selects[0].number": "0x50002",
+        "steps[1].selects[0].chooser": 256,
+        "steps[1].effects_count": 1,
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].action": 4
+      },
+      "_note": "2026-12-07 F6 flow: the CONT is played as a VC AUTO (GB2 = keyword 16, optional) on gx_flow.c event 1988 'your cards were discarded from hand for your Stride cost' (discard_hook: a cost discard while the resolving row is a Stride row, kind 8). Step 0: gx_flow.c 1996 remembers those cards (dispatched as 174 with them as targets, the ones still in your drop zone); step 1: up to five of them (zone 0x3F = remembered, select mode 2 = choose a circle and call, retail D-SS09/001 #0) are called to RC.",
+      "_close": "INEXACT (shortcut): the cards are discarded first and called from the drop zone after the Stride (discard and drop events happen; 'placed from the drop' instead of 'from hand'). Checked by the tools, not seen in game",
+      "_hand": true,
+      "text": "{CONT}{{VC}}{GB:2}:When you would discard cards from hand for the cost of {i:30}, you may call those cards to {RC} instead.",
+      "text_jp": "{CONT}【{VC}】{GB:2}：あなたが{i:30}のコストで手札を捨てる際、かわりに{RC}にコールしてよい。"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GCB07_009EN",
+    "base_score": 183
+  }
+}

@@ -46,7 +46,7 @@ import modtool  # noqa: E402
 import tbb  # noqa: E402
 import voice_level  # noqa: E402
 
-MOD = GAME / "mods" / "fighters"
+MOD = GAME / "Modding Stuff" / "source" / "mods" / "fighters"
 RES = MOD / "resources"
 NUMBER = 57
 RP_MOD = "dd2_rp_fighters"
@@ -418,11 +418,11 @@ def start_rp_mod():
     """A chained mod (CHAIN): its resources start as the tables of the mod before it, so they are always those plus its fighters."""
     import build_presets as bp
     base, title, priority = CHAIN[MOD.name]
-    info = json.loads((GAME / "mods" / "fighters" / "mod.json").read_text(encoding="utf-8-sig"))
+    info = json.loads((GAME / "Modding Stuff" / "source" / "mods" / "fighters" / "mod.json").read_text(encoding="utf-8-sig"))
     for logical in bp.FIGHTERS_ORDER:
         target = RES / logical
         target.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(GAME / "mods" / base / "resources" / logical, target)
+        shutil.copyfile(GAME / "Modding Stuff" / "source" / "mods" / base / "resources" / logical, target)
     old = MOD / "mod.json"
     version = json.loads(old.read_text(encoding="utf-8-sig"))["version"] if old.exists() else "0.1.0"
     mod = {k: info[k] for k in ("schema", "overlay_mode", "target_exe_sha256", "asset_root", "roles")}
@@ -462,7 +462,7 @@ def main():
         folder = WORK / "sets" / "fighters" / key
         NUMBER = spec.get("number", 57)
         if spec.get("mod") and files is None:
-            MOD = GAME / "mods" / spec["mod"]
+            MOD = GAME / "Modding Stuff" / "source" / "mods" / spec["mod"]
             RES = MOD / "resources"
             RES.mkdir(parents=True, exist_ok=True)
             start_rp_mod()

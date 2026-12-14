@@ -1,0 +1,58 @@
+{
+  "code": "G-EB02/044",
+  "id": 26044,
+  "base": "EB03/004",
+  "ability_table": "BT09",
+  "name": "Lethargy Mutant, Silk Sleeper",
+  "name_jp": "昏睡怪人 シルクスリーパー",
+  "reading_jp": "昏睡怪人 シルクスリーパー",
+  "flavor": "",
+  "illustrator": "天城 望",
+  "art": "../../art/printed/G-EB02_044_en.png",
+  "art_jp": "../../art/printed/G-EB02_044_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 23,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 3,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17213#0",
+      "set": {
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].action": 1984,
+        "steps[0].conditions[0].zone": 0
+      },
+      "_note": "F4 rules 2026-12-07 (piece): Super row 17213#0 = CONT on VC / RC, keyword 15 (GB1), their 1313 -> gx_rules.c 1984 on this unit = status 629; the stand phase's stand list (mid hook 0x14012c5a1) keeps only the first of the opponent's cards in this unit's column (the game's column test)",
+      "_close": "INEXACT: no choice: the first card of the game's stand list stands (the owner should choose). Checked by the tools, not seen in game",
+      "text": "{CONT}{{VC}/{RC}}{GB:1}:While your opponent's units in the same column as this unit {STAND} during your opponent's stand phase, only one card among them can {STAND}.",
+      "text_jp": "{CONT}【{VC}/{RC}】{GB:1}：相手はスタンドフェイズにこのユニットと同じ縦列のユニットを{STAND}する際、その中から１枚しか{STAND}できない。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Insect"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "geb02_044",
+    "base_score": 203
+  }
+}

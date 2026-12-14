@@ -17,7 +17,7 @@ GAME = HERE.parents[1]
 sys.path.insert(0, str(HERE / "deck_import"))
 import decklog_import as dl  # noqa: E402
 
-OUT = GAME / "mods/shared/native/donor_bt10_111/name_part_mod_jp.h"
+OUT = GAME / "Modding Stuff/engine/src/name_part_mod_jp.h"
 # spellings that the mods' notes had wrong or that retail cards write differently: checked below
 FIXES: dict[str, str] = {}
 
@@ -40,7 +40,7 @@ def main():
         for f in glob.glob(str(Path(package) / "data" / "cards" / "*.json")):
             for v in (json.loads(Path(f).read_text(encoding="utf-8")).get("name_parts") or {}).values():
                 parts[v["en"]] = demojibake(v["jp"])
-    for f in (GAME / "mods").glob("*/mod.json"):
+    for f in (GAME / "Modding Stuff" / "source" / "mods").glob("*/mod.json"):
         for v in (json.loads(f.read_text(encoding="utf-8-sig")).get("name_parts") or {}).values():
             parts[v["en"]] = demojibake(v["jp"])
     parts.update(FIXES)

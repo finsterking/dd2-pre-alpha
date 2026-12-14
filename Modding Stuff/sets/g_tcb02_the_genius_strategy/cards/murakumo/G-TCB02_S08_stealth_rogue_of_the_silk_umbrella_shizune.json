@@ -42,13 +42,13 @@
     },
     {
       "from": "super:31390#2",
-      "_note": "Super mod row G-TCB02/012#2 (their card 31390), imported as is; remapped triggers[0].filter = 8, triggers[0].filter_value = 68, triggers[1].filter = 8, triggers[1].filter_value = 68, steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002",
+      "_note": "Super mod row G-TCB02/012#2 (their card 31390), imported as is; remapped triggers[0].filter = 8, triggers[0].filter_value = 68, triggers[1].filter = 8, triggers[1].filter_value = 68, steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002; GB gate -> condition 1095 (the game's GB count, VC G unit included; card-fixer 2026-12-05)",
       "set": {
         "triggers[0].filter": 8,
         "triggers[0].filter_value": 68,
         "triggers[1].filter": 8,
         "triggers[1].filter_value": 68,
-        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].kind": 1095,
         "steps[0].conditions[0].zone": "0x470002"
       },
       "text": "{AUTO}{{RC}}{GB:1}:{SB:1} When the attack of your unit with the shadowstitch ability hits a vanguard, you may pay the cost. If you do, return this unit to hand.",

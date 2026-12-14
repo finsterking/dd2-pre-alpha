@@ -18,8 +18,8 @@ import make_ai_table as ai  # noqa: E402
 import modtool  # noqa: E402
 import tbb  # noqa: E402
 
-TABLES = GAME / "mods" / "shared" / "resources" / "table" / "common" / "deck_recipe"
-ACHIEVEMENT = GAME / "mods" / "dd2_rp_fighters" / "resources" / "table" / "achievement" / "achievement.tbb"
+TABLES = GAME / "Modding Stuff" / "source" / "mods" / "shared" / "resources" / "table" / "common" / "deck_recipe"
+ACHIEVEMENT = GAME / "Modding Stuff" / "source" / "mods" / "dd2_rp_fighters" / "resources" / "table" / "achievement" / "achievement.tbb"
 CHARACTER, AI, COLUMN = 60, 99, 9
 RECIPE, DECK, NATION, SLEEVE, KEY = 295, "hao_shojodoji", 1, 1, "DZ-BT03/001"               # nation 1 = Dragon Empire
 RIDE = ("D-BT08/060", "D-BT08/058", "D-BT08/055", "DZ-BT03/001")                            # G0 first vanguard .. G3

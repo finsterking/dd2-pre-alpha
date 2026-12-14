@@ -1,0 +1,80 @@
+{
+  "code": "G-BT13/041",
+  "id": 25841,
+  "base": "BT09/009",
+  "ability_table": "BT09",
+  "name": "Sweetly Smiling Ice Petal, Shirayuki",
+  "name_jp": "艶然氷華 シラユキ",
+  "reading_jp": "艶然氷華 シラユキ",
+  "flavor": "",
+  "illustrator": "伊咲ウタ",
+  "art": "../../art/printed/G-BT13_041_en.png",
+  "art_jp": "../../art/printed/G-BT13_041_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 20,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:17083#1",
+      "_note": "Super mod row G-BT13/041#1 (their card 17083), imported as is; remapped steps[0].costs[1].filter_value = 430, steps[1].conditions[0].filter_value = 430, steps[1].effects[0].cond_filter_value = 430, steps[1].conditions[0].kind = 5, steps[1].conditions[0].zone = 0x360006, steps[1].effects[0].action = 918, steps[1].effects[0].cond_kind = 0",
+      "set": {
+        "steps[0].costs[1].filter_value": 430,
+        "steps[1].conditions[0].filter_value": 430,
+        "steps[1].effects[0].cond_filter_value": 430,
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[0].zone": "0x360006",
+        "steps[1].effects[0].action": 918,
+        "steps[1].effects[0].cond_kind": 0
+      },
+      "text": "{ACT}{{VC}}{1/TURN}:[{CB:1} & Choose a face down card with \"Shirayuki\" in its card name from your G zone, and turn it face up] If you have a heart card with \"Shirayuki\" in its card name, choose one of your opponent's units, and it gets {i:11}5000 until end of turn for each face up card in your G zone with \"Shirayuki\" in its card name. (The value may even be negative)",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{CB:1}，あなたのＧゾーンから裏の「シラユキ」を含むカードを１枚選び、表にする]あなたの「シラユキ」を含むハーツカードがあるなら、相手のユニットを１枚選び、あなたのＧゾーンの表の「シラユキ」を含むカード１枚につき、そのターン中、{i:11}5000。（マイナスの値にもなる）",
+      "_hand": true
+    },
+    {
+      "from": "super:17083#2",
+      "_note": "Super mod row G-BT13/041#2 (their card 17083), imported as is; remapped steps[0].effects[0].target_filter_value = 430, keyword = 31, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "steps[0].effects[0].target_filter_value": 430,
+        "keyword": 31,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{CONT}{{VC}}{GB:3}:All of your rear-guards with \"Shirayuki\" in their card names can attack from the back row.",
+      "text_jp": "{CONT}【{VC}】{GB:3}：あなたの「シラユキ」を含むリアガードすべては後列からアタックできる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Ghost"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT13_041EN",
+    "base_score": 209
+  }
+}

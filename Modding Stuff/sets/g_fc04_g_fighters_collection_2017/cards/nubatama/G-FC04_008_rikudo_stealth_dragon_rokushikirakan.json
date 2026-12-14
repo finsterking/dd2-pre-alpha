@@ -1,0 +1,86 @@
+{
+  "code": "G-FC04/008",
+  "id": 25308,
+  "base": "BT01/035",
+  "ability_table": "BT09",
+  "name": "Rikudo Stealth Dragon, Rokushikirakan",
+  "name_jp": "六道忍竜 ロクシキラカン",
+  "reading_jp": "六道忍竜 ロクシキラカン",
+  "flavor": "",
+  "illustrator": "NINNIN",
+  "art": "../../art/printed/G-FC04_008_en.png",
+  "art_jp": "../../art/printed/G-FC04_008_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:15978#1",
+      "set": {
+        "keyword": 29,
+        "active_value": 8,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "triggers[0].event": 466,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 908,
+        "triggers[0].filter_value": 512
+      },
+      "_note": "Retail event 466 'your opponent's unit moves to GC' (guardian placed events sub_140315fd0: fired per guardian with fire_event 0x140316119 to the OTHER player, r15w = 0x140126e60(owner); no source, so the trigger filters test the guardian, as DZ-SS11/009 #2) + gc1.c trigger filter 908 mask 0x200 = its previous position (+0x12) is 9 (hand): G guardians (18), interceptors (2-6) and calls from the deck (8) do not count. GB8 = keyword 29 + active_value 8 (as G-FC04/001 #1). Retail alternative cost layout in step 0 (0x10012, CB1 option 0 / SB1 option 1) + the card's 'choices' row; your opponent chooses two from their hand and discards (select 0x40018 number 0x20001 chooser 1 + action 27, retail BT01/035 #1)",
+      "_close": "exact (checked by the tools, not seen in game)",
+      "text": "{AUTO}{{VC}}{GB:8}:When your opponent's unit is placed on {GC} from hand, you may {CB:1} or {SB:1}. If you do, your opponent chooses two cards from his or her hand, and discards them.",
+      "text_jp": "{AUTO}【{VC}】{GB:8}：相手のユニットが手札から{GC}に登場した時、あなたは、{CB:1}するか{SB:1}してよい。そうしたら、相手は自分の手札から２枚選び、捨てる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "gfc04_008",
+    "base_score": 183
+  },
+  "choices": [
+    {
+      "ability": 1,
+      "step": 0,
+      "options": [
+        {
+          "en": "Counter Blast 1.",
+          "jp": "{CB:1}"
+        },
+        {
+          "en": "Soul Blast 1.",
+          "jp": "{SB:1}"
+        }
+      ]
+    }
+  ]
+}

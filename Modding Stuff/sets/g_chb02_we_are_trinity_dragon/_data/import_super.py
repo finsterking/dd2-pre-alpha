@@ -47,21 +47,278 @@ TEXT_ROW = {"from": "D-BT05/039#1", "set": {"keyword": 0}}
 # it at end of turn and when the card moves), checked with condition 7 + filter 8 (has a row with keyword 200 + N). Charging's
 # marker IS the rule "at the end of its battle, put this unit on the bottom of your deck" (D-LBT03/001#1 without its draw:
 # this unit attacked / boosted / was attacked), so any unit made charging leaves at the end of its battle.
-STATE_ROWS = {1: {"from": "D-BT05/039#1", "set": {"keyword": 201}, "_note": "engorged (state 1) marker row: keyword 201"},
+STATE_ROWS = {1: {"from": "D-BT05/039#1", "set": {"keyword": 201, "kind": 0}, "_note": "engorged (state 1) marker row: keyword 201"},
               2: {"from": "D-LBT03/001#1", "clear": ["steps[0].effects[0]"],
                   "set": {"keyword": 202, "triggers[0].join": 3, "triggers[0].event": 299, "triggers[1].join": 2,
                           "triggers[1].event": 21, "triggers[2].join": 2, "triggers[2].event": 417},
                   "_note": "charging (state 2) marker row: keyword 202, end of its battle -> deck bottom (D-LBT03/001#1)"},
-              3: {"from": "D-BT05/039#1", "set": {"keyword": 203}, "_note": "successful (Success, G-TCB02) marker row: keyword 203"}}
+              3: {"from": "D-BT05/039#1", "set": {"keyword": 203, "kind": 0}, "_note": "successful (Success, G-TCB02) marker row: keyword 203"}}
+# 2026-11-26 (c3-builder-b's BT10 probe, g-engine): the 1 / 3 markers were kind 1 = an always-on CONT, so "engorged" / "successful"
+# was always true; granted-only marker rows are kind 0 (as charging's D-LBT03/001#1). Dominate (Nubatama, C3) needs no map: the
+# Super's Dominate rows already use the exe's own keyword 21 + actions 290 (FightActDominate) / 291 (attack request), retail
+# D-SS09/001 #1 (notes/sets/g_keywords_basics.md "C3 keyword sweep"); only their target_filter 9 0x29000001 ("the card chosen in
+# step 1", G-BT11/008 / S06) and their 905 count helper get flagged as usual.
 RESULT_808 = {15: 59, 4: 45, 41: 28}   # their 808 "this ability's <action> results >= 1" -> ours: retired / called / put into deck
 G_GUARD_RETURN = {"from": "BT01/073#0", "set": {"circle_count": 1, "circle": 9, "steps[0].effects[0].action": 207},
                   "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)"}
 STRIDE_GRADE_ROW = {"from": "DZ-SS02/009#0", "_note": "retail Masquerade Bunny's CONT hand row (action 206 amount 3): grade +2 while paying for Stride (their action 833)", "_close": "exact: grade 1 + 2 = the retail row's 'as a grade 3'"}
 AUTO_KNOWN = {("cond", 382), ("cond", 733), ("cond", 393), ("cond", 717), ("cond", 699), ("cond", 802), ("event", 499), ("action", 816), ("action", 993), ("cond", 732), ("action", 832), ("cond", 803), ("cond", 804), ("cond", 813), ("cond", 376), ("cond", 805), ("cond", 809), ("action", 905), ("action", 903), ("action", 912), ("action", 941),
-              ("action", 916), ("cond", 806), ("cond", 808), ("action", 929), ("cond", 812)}   # 929 / 812: Success   # 732 / 832: G guardians (G_GUARD below); 916 / 806 / 808: STATES
+              ("action", 916), ("cond", 806), ("cond", 808), ("action", 929), ("cond", 812), ("action", 833)}   # 833: map_833   # 929 / 812: Success   # 732 / 832: G guardians (G_GUARD below); 916 / 806 / 808: STATES
 THEIR_STRIDE = {("cond", 748), ("action", 848), ("action", 950), ("action", 951)}
 KIND = {"{AUTO}": 2, "{CONT}": 1, "{ACT}": 3}
 ID_FILTERS, PART_FILTERS = {1, 3, 9}, {2, 15}
+
+
+COND_802_HINT = {10: "placed by your card's effect (events 223 / 220)", 11: "by time leap (filter 915)", 13: "successful",
+                 14: "successful"}   # c3-builder-a 2026-11-26: their 802 is a family keyed by count; only 5 is our 1074
+
+
+def map_802(count):
+    """their condition 802 sub-condition `count` -> (our condition, None) or (None, why it is flagged). Only count 5 ("from RC",
+    G-BT05 with event 128) is gc1.c 1074; the other ~20 counts mean other things (g-engine 2026-11-26)."""
+    if count == 5:
+        return 1074, None
+    return None, f"cond 802 sub-condition {count}: no mapping" + (f" ({COND_802_HINT[count]})" if count in COND_802_HINT else "")
+
+
+CHOSEN_KEEP = {1, 2, 3, 17, 65, 88}   # actions that leave the chosen card where it is (power, critical, stand, schedule, grant)
+
+
+def chosen_step_filter(f, key, val):
+    """their filter 9 0x290000NN ("a card chosen in step N") / 0x298000NN (NOT chosen) at flat key -> our filter 913 value
+    (0x100 = IS, 0 = NOT, both list 0) or None (flag). Our game keeps per-select lists that the next select overwrites and
+    purges of moved cards (chosen_lists_purge_moved), so the map is only taken where list 0 still holds step N's pick:
+    step N has exactly one select; no select between it and the use; a select use only if nothing chosen moved since."""
+    hi, n = (val >> 8) & 0xFFFF, val & 0xFF
+    m = re.match(r"steps\[(\d+)\]\.(conditions|selects|effects)\[(\d+)\]\.", key)
+    if val >> 24 != 0x29 or hi not in (0, 0x8000) or not m:
+        return None
+    cur, part, i = int(m.group(1)), m.group(2), int(m.group(3))
+    nsel = lambda k: f.get(f"steps[{k}].selects_count", 0)
+    if n >= f.get("steps", 0) or nsel(n) != 1 or n > cur or (n == cur and part != "effects"):
+        return None
+    if any(nsel(k) for k in range(n + 1, cur)) or (cur > n and nsel(cur) and (part == "effects" or (part == "selects" and i > 0))):
+        return None                                  # a later select overwrote list 0
+    if part == "selects" and any(f.get(f"steps[{k}].effects[{j}].target") in (0x1B0000, 0x1C0000)
+                                 and f.get(f"steps[{k}].effects[{j}].action") not in CHOSEN_KEEP
+                                 for k in range(n, cur) for j in range(f.get(f"steps[{k}].effects_count", 0))):
+        return None                                  # the select's purge drops a chosen card that moved
+    return 0x100 if hi == 0 else 0
+
+
+def map_833(f, key, grade):
+    """their action 833 ("this card gets grade +N while paying the cost for Stride"; amount2 1 = "as grade N") at key -> (retail
+    action 206 amount = the ABSOLUTE grade it counts as, None) or (None, why it is flagged). g-engine 2026-11-26: every 833 was
+    the grade-1 +2 row, dropping conditions and other amounts (CHB01/027 +1, CB06/027 'as grade 3' ...)."""
+    b = key[:-len("action")]
+    if not f.get("kind"):                            # the decoder leaves kind 0 (a granted row) out
+        return None, "granted 'grade while paying the Stride cost': retail 206 counts as an absolute grade, which can't follow each card it is given to (engine piece)"
+    if f.get(b + "replace"):
+        return None, "833 limited to some G units (their replace filter): retail 206 has no such limit, by hand"
+    n = f.get(b + "amount", 0)
+    return (n if f.get(b + "amount2") else grade + n), None
+
+
+def stride_grade_plain(f, grade):
+    """the one shape STRIDE_GRADE_ROW (retail 'as a grade 3') is exact for: a printed CONT, no condition, grade 1 +2"""
+    effs = [k for k, v in f.items() if k.endswith(".action") and v == 833]
+    return (grade == 1 and f.get("kind") == 1 and len(effs) == 1 and not f.get("steps[0].conditions_count")
+            and map_833(f, effs[0], grade) == (3, None) and not f.get(effs[0][:-len("action")] + "amount2"))
+
+
+def map_905_gzone(f, key, id_map=None, part_map=None):
+    """their 905 'store a count' on target 0x470002 (face-up G zone) at flat key: the count of step `amount`'s select. ->
+    ({set fields}, [entries to clear], None) or (None, None, why). Data step (g-engine 2026-11-26): no filter, no x2
+    (replace_value) / +N (while_value) -> our number 954 (gc1.c: G zone query, face-up flag = 'the number of face up cards in
+    your G zone'; hand-proven in G-BT08 x2, G-CB03, G-CHB02) as that select's count word; the 905 is dropped (it must be at the
+    tail of its step's effects, so the clear keeps the count right)."""
+    b = key[:-len(".action")]
+    zone = f.get(b + ".target", 0)
+    if not zone >> 16 or f.get(b + ".amount", 0) >> 16:
+        return None, None, "not a zone count shape"
+    if f.get(b + ".amount2", 0) not in (0, 1):         # c3-builder-b 2026-11-27 G-BT10/049: amount2 -9 = "the lowest grade among
+        # them" for that select, not a count (-5 / -6 / -8 / -13 likewise: 12 C3 uses) -> flagged
+        return None, None, f"905 on zone {zone:#x} with amount2 {f.get(b + '.amount2')}: a select mode, not a count, by hand"
+    s_, place, why = _905_slot(f, b)
+    if why:
+        return None, None, why
+    num = f"steps[{s_}].selects[0].number"
+    x2, plus = f.get(b + ".replace_value", 0), f.get(b + ".while_value", 0)
+    if x2 or plus:                                     # gc1.c GC1_GZ_COUNTS (2026-11-27): 963 = two for each face-up G zone card,
+        n_ = {(2, 0): 963, (0, 1): 964}.get((x2, plus))   # 964 = that number + 1; G zone, no filter only
+        if n_ is None or zone != 0x470002 or f.get(b + ".target_filters"):
+            return None, None, f"905 G zone count x{x2} +{plus} (or filtered / another zone): no number, by hand"
+        return {num: (n_ << 16) | (f.get(num, 0) & 0xFFFF)}, [b], None
+    if not f.get(b + ".target_filters") and zone == 0x470002:
+        return {num: (954 << 16) | (f.get(num, 0) & 0xFFFF)}, [b], None
+    sets_c, why_c = _count_condition(f, b, s_, zone, id_map, part_map)
+    if why_c:
+        return None, None, why_c
+    sets_c[num] = ((958 + s_) << 16) | (f.get(num, 0) & 0xFFFF)
+    return sets_c, [b], None
+
+
+def _count_condition(f, b, s_, zone, id_map, part_map):
+    """(a) a count of the cards in `zone` passing the entry's one filter = number 958+step on an always-true condition 0 of that
+    step (kind 7, the zone + the filter, count 0, compare >=); only where the step has no condition yet -> ({sets}, None)"""
+    n_f = f.get(b + ".target_filters", 0)
+    if n_f > 1 or f.get(f"steps[{s_}].conditions_count", 0):
+        return None, "count with two filters, or the step already has a condition, by hand"
+    c_ = f"steps[{s_}].conditions[0]"
+    out = {f"steps[{s_}].conditions_count": 1, c_ + ".kind": 7, c_ + ".zone": zone, c_ + ".filters": n_f, c_ + ".count": 0,
+           c_ + ".count_compare": 1}
+    if n_f:
+        t_, v_ = f.get(b + ".target_filter", 0) & 0xFFFF, f.get(b + ".target_filter_value", 0)
+        if t_ == 9 and v_ >> 24 == 0x27 and 0 < v_ & 0xFFFFFF < 0x100:
+            t_, v_ = 8, v_ & 0xFF                      # "has the <keyword> ability" = our filter 8 (as remap)
+        elif t_ == 1 and id_map is not None and id_map(v_):
+            v_ = id_map(v_)                            # a named card: our card id
+        elif t_ == 2 and part_map is not None and part_map(v_):
+            v_ = part_map(v_)                          # "<part> in its card name": our name part
+        else:
+            return None, f"count with filter {t_} {v_:#x}: no mapping, by hand"
+        out.update({c_ + ".filter": t_, c_ + ".filter_value": v_})
+    return out, None
+
+
+def map_938_count(f, key, id_map=None, part_map=None):
+    """their 938 'store the number of cards in a zone' (amount = slot S, target = the zone + one filter) read by step S's effect
+    target_number S (G-CB05/015: look at the same number of top cards as your harmony units) -> target_number 958+S on an
+    always-true condition 0 of step S; the 938 is dropped. Any other 938 shape -> flagged (our own 938 is Buddyfight's damage
+    cut, so a Super 938 must never pass as known). ({sets}, [clear], None) or (None, None, why)."""
+    b = key[:-len(".action")]
+    zone, s_ = f.get(b + ".target", 0), f.get(b + ".amount", 0)
+    if not zone >> 16 or not 0 < s_ < f.get("steps", 0) or f.get(b + ".amount2"):
+        return None, None, "their 938 (a count store) in another shape: by hand"
+    m = re.match(r"steps\[(\d+)\]\.effects\[(\d+)\]$", b)
+    k, j = int(m.group(1)), int(m.group(2))
+    if any(f.get(f"steps[{k}].effects[{x}].action") != 938 for x in range(j + 1, f.get(f"steps[{k}].effects_count", 0))):
+        return None, None, "their 938 is not at the tail of its step's effects: by hand"
+    readers = [x for x in range(f.get(f"steps[{s_}].effects_count", 0)) if f.get(f"steps[{s_}].effects[{x}].target_number") == s_]
+    if not readers:
+        return None, None, f"their 938 slot {s_}: no effect of step {s_} reads it, by hand"
+    sets_c, why_c = _count_condition(f, b, s_, zone, id_map, part_map)
+    if why_c:
+        return None, None, why_c
+    for x in readers:
+        sets_c[f"steps[{s_}].effects[{x}].target_number"] = 958 + s_
+    return sets_c, [b], None
+
+
+def map_912_called(f, b):
+    """their 912 (AUTO / ACT) 'stat x amount2 per result of action 4' (amount = stat | (4 << 8), cond_zone 1, cond_grade 4,
+    cond_kind 0x10007; G-BT11/003 "+2000 for each unit called") -> gc1.c 918 counting zone 0x1F0000 (the units this ability
+    called) = {sets}, or None for another shape (piece 2, 2026-11-26)"""
+    amt = f.get(b + ".amount", 0)
+    if not (amt & 0xFF in (1, 2, 3) and amt >> 8 == 4 and f.get(b + ".cond_zone") == 1 and f.get(b + ".cond_kind", 0) == 0x10007
+            and not f.get(b + ".cond_filters")):
+        return None
+    if f.get(b + ".cond_grade") == 4:                  # per unit this ability called
+        return {b + ".action": 918, b + ".amount": amt & 0xFF, b + ".cond_zone": 0x1F0000, b + ".cond_grade": 0, b + ".cond_kind": 0}
+    if f.get(b + ".cond_grade") == 20:                 # per card this ability put into the drop (G-CHB03/017) = number 956 (store
+        # type 4 PutDrop); only when no action 20 of the row hits a circle (there it is a retire, result type 8)
+        hits_circle = any(v == 20 and (f.get(k[:-len("action")] + "target", 0) >> 16) in (1, 2, 3, 0x1B, 0x1C)
+                          for k, v in f.items() if k.endswith(".action"))
+        if not hits_circle:
+            return {b + ".action": 918, b + ".amount": amt & 0xFF, b + ".cond_zone": 0, b + ".cond_grade": 0, b + ".cond_kind": 0,
+                    b + ".cond_count": 956}
+    return None
+
+
+def vc_or_soul_zones(f):
+    """their "if you have <X> on your {VC} or in your soul": condition i = kind 5 on 0x20001 (vanguard only) with the OR flag
+    (count_compare high half 2) + condition i+1 = kind 5 on 0x80001 (soul), the same filter -> condition i's zone key, to set to
+    0x360006 (the VC circle incl. a heart under a G unit; c3-builder-a probe G-BT12/050, 2026-11-27). [keys]"""
+    out = []
+    for k in range(5):
+        for i in range(2):
+            c0, c1 = f"steps[{k}].conditions[{i}]", f"steps[{k}].conditions[{i + 1}]"
+            if (f.get(c0 + ".kind") == 5 and f.get(c0 + ".zone") == 0x20001 and (f.get(c0 + ".count_compare", 0) >> 16) == 2
+                    and f.get(c1 + ".kind") == 5 and f.get(c1 + ".zone") == 0x80001
+                    and (f.get(c0 + ".filter"), f.get(c0 + ".filter_value")) == (f.get(c1 + ".filter"), f.get(c1 + ".filter_value"))):
+                out.append(c0 + ".zone")
+    return out
+
+
+def stride_effect_keys(f):
+    """their action 950 "Stride the chosen card" (target 0x1B0000, its step's one select on the face-down G zone 0x470003) ->
+    the effect keys to turn into gunits.c action 1968 (GU_STRIDE_EFFECT, 2026-11-27: G-CHB02/019, S11, 061, G-CB05/007, S07).
+    Our own action 1950 is gc1.c's power per retire: a Super 950 is never kept as is. [keys]"""
+    out = []
+    for k, v in f.items():
+        m = re.match(r"steps\[(\d+)\]\.effects\[\d+\]\.action$", k)
+        if v == 950 and m and f.get(k[:-len("action")] + "target") == 0x1B0000:
+            st = m.group(1)
+            if f.get(f"steps[{st}].selects_count") == 1 and f.get(f"steps[{st}].selects[0].zone", 0) >> 16 == 0x47:
+                out.append(k)
+    return out
+
+
+def stride_effect_only(f):
+    """True when every Super 950 of the row is the Stride-by-an-effect shape (and the row has no other of their Stride numbers)"""
+    n950 = sum(1 for k, v in f.items() if k.endswith(".action") and v == 950)
+    other = any(k.endswith(".action") and v in (848, 951) or (k.endswith(".kind") and ".conditions[" in k and v == 748)
+                for k, v in f.items())
+    return n950 > 0 and not other and len(stride_effect_keys(f)) == n950
+
+
+def _905_slot(f, b):
+    """(step the 905 feeds, None, None) when step `amount & 0xFFFF` has exactly one select and the 905 sits at the tail of its own
+    step's effects (a clear blanks the entry and fixes the count); else (None, None, why)"""
+    m = re.match(r"steps\[(\d+)\]\.effects\[(\d+)\]$", b)
+    s_ = f.get(b + ".amount", 0) & 0xFFFF
+    if not m or not 0 <= s_ < f.get("steps", 0) or f.get(f"steps[{s_}].selects_count", 0) != 1:
+        return None, None, f"905 count for step {s_}: that step has no single select, by hand"
+    k, j = int(m.group(1)), int(m.group(2))
+    if any(f.get(f"steps[{k}].effects[{x}].action") != 905 for x in range(j + 1, f.get(f"steps[{k}].effects_count", 0))):
+        return None, None, "905 count is not at the tail of its step's effects, by hand"
+    return s_, None, None
+
+
+def map_905_results(f, key):
+    """their 905 'store this ability's result count' (amount (0x20 << 16) | step, amount2 = the action counted) -> that step's
+    select count (g-engine 2026-11-26, piece 2; bench probe bench_genginee/probes/probe_called_counts_20261126.py):
+      action 4 (call)   -> number 958+step on the step's condition 0 = kind 5 on zone 0x1F0000 (the units this ability called;
+                           at least one, as their 808 'called >= 1'); the step may hold only that 808 as a condition
+      action 15 (retire) -> number 952 (your cards retired) / 955 (your opponent's), by the zone of the select that chose them
+    ({sets}, [clear], None) or (None, None, why)."""
+    b = key[:-len(".action")]
+    amt, act = f.get(b + ".amount", 0), f.get(b + ".amount2", 0)
+    if amt >> 16 != 0x20 or f.get(b + ".target") not in (1, 0x260001):
+        return None, None, "not the result-count shape"
+    s_, place, why = _905_slot(f, b)
+    if why:
+        return None, None, why
+    num = f"steps[{s_}].selects[0].number"
+    mode = f.get(num, 0) & 0xFFFF
+    if act == 4:
+        c_ = f"steps[{s_}].conditions[0]"
+        n_c = f.get(f"steps[{s_}].conditions_count", 0)
+        if n_c > 1 or (n_c == 1 and (f.get(c_ + ".kind"), f.get(c_ + ".subject_value"), f.get(c_ + ".count"),
+                                     f.get(c_ + ".count_compare")) != (808, 4, 1, 1)):
+            return None, None, "905 called count: the step has another condition, by hand"
+        return {num: ((958 + s_) << 16) | mode, f"steps[{s_}].conditions_count": 1, c_ + ".kind": 5, c_ + ".zone": 0x1F0000,
+                c_ + ".subject_value": 0, c_ + ".count": 0, c_ + ".count_compare": 0, c_ + ".filters": 0}, [b], None
+    if act == 15:
+        k = int(re.match(r"steps\[(\d+)\]", b).group(1))
+        lows = {f.get(f"steps[{k}].selects[{i}].zone", 0) & 0xFFFF for i in range(f.get(f"steps[{k}].selects_count", 0))}
+        if lows == {0x0001}:
+            return {num: (952 << 16) | mode}, [b], None
+        if lows == {0x000E}:
+            return {num: (955 << 16) | mode}, [b], None
+        return None, None, "905 retired count: whose cards were retired is not clear, by hand"
+    return None, None, f"905 count of action {act}: no number, by hand"
+
+
+def hidden_slots(n_printed, idxs, flagged):
+    """their hidden row numbers -> ours: printed rows first, then the imported hidden rows in order. A flagged row is left out
+    and the later ones close up (2026-11-26 CHB02/009: rows after a flagged one were dropped un-cleared, so their grants and
+    the STATE marker row pointed at the same slot)."""
+    out = {}
+    for i in sorted(idxs):
+        if i not in flagged:
+            out[i] = n_printed + len(out)
+    return out
 
 
 def para_kind(text):
@@ -105,6 +362,13 @@ def main():
     for code, p in specs.items():
         our_new[code.upper()] = json.loads(p.read_text(encoding="utf-8"))["id"]
     g_ids = {c.id for c in sup["cards"].values() if c.code.upper().startswith("G-")}
+
+    def id_of_(v_):                              # their card id -> ours (as the filter remap below), or None
+        c_ = sup["cards"].get(v_)
+        return c_ and (our_new.get(c_.code.upper()) or our_by_code.get(c_.code.upper()) or our_by_name.get(c_.name))
+
+    def part_of_(v_):                            # their name part -> ours by its Japanese text, or None
+        return our_part.get(sup["name_parts"].get(v_, {}).get("jp"))
 
     def remap(row):
         """(set fields, problems) for one Super row"""
@@ -209,9 +473,9 @@ def main():
                     else:
                         sets[key], sets[vk] = (v & 0xFFFF0000) | 2, mine
                 elif t == 9 and val == 0x18000000 and ".conditions[" in key and f.get(key.rsplit(".", 1)[0] + ".kind") == 5:
-                    # their "your vanguard is [Legion]" (kind 5 on 0x20001) -> condition 1006 (this unit, a VC row) / 1013 (G-CB04)
+                    # their "your vanguard is [Legion]" (kind 5 on 0x20001) -> condition 1006 (this unit, a VC row) / 1093 (G-CB04; 1013 = the author's Bomb GC since his 10.6.185, 2026-12-07)
                     b_ = key.rsplit(".", 1)[0]
-                    sets.update({b_ + ".kind": 1006 if f.get("circle") == 1 else 1013, b_ + ".zone": 0, b_ + ".filters": 0,
+                    sets.update({b_ + ".kind": 1006 if f.get("circle") == 1 else 1093, b_ + ".zone": 0, b_ + ".filters": 0,
                                  key: 0, vk: 0})
                 elif t == 9 and isinstance(val, int) and val >> 24 == 0x30:
                     # their "with the Legion ability" -> gc1.c filter 909 (gc1_legion_ids.h; test build) (G-CB02/019, G-EB01/011)
@@ -222,6 +486,14 @@ def main():
                 elif t == 9 and isinstance(val, int) and (val >> 24) in (2, 4) and val & 0xFFFFFF and not (val & 0xFFFFFF) >> 7:
                     # their position mask (bit n = ePosition n, the same numbering as ours): gc1.c filter 907 (test build) (G-CMB01/022)
                     sets[key], sets[vk] = (v & 0xFFFF0000) | 907, val & 0xFFFFFF
+                elif t == 9 and isinstance(val, int) and val >> 24 == 0x29:
+                    # their "a card chosen in step N" / NOT -> gc1.c filter 913 (| 0x100 = IS, GC1_913_IS; test build) where list 0
+                    # provably still holds step N's pick (chosen_step_filter); else by hand
+                    m_ = chosen_step_filter(f, key, val)
+                    if m_ is None:
+                        bad.append(f"filter 9 {val:#x} (a card chosen in an earlier step) in {key.rsplit('.', 1)[0]}: shape not provable, by hand")
+                    else:
+                        sets[key], sets[vk] = (v & 0xFFFF0000) | 913, m_
                 elif t in ID_FILTERS and isinstance(val, int) and val and val not in sup["cards"] and not (ev499 and key in ("triggers[0].filter", "triggers[0].filter2")):
                     bad.append(f"filter {t} value {val:#x} is not a card id (a Super-only meaning: G sentinels' 0x2000002)")
                 elif t in ID_FILTERS and isinstance(val, int) and val in sup["cards"]:
@@ -299,6 +571,13 @@ def main():
                 prev = f"{base}[{j - 1}]"
                 if j and f.get(prev + ".action") == 15:
                     sets[key[:-len("action")] + "target"] = hex(f.get(prev + ".target", 0))
+        for key in stride_effect_keys(f):        # their 950 "Stride the chosen G zone card" -> gunits.c 968 (test build)
+            sets.update({key: 1968, key[:-len("action")] + "amount": 0})
+        for key in vc_or_soul_zones(f):          # "<X> on your VC or in your soul": the VC circle incl. a heart (0x360006)
+            sets[key] = "0x360006"
+        for key, v in f.items():                 # an effect's own condition 802 (G-BT08/037, 082): never mapped, flagged
+            if key.endswith(".cond_kind") and v == 802:
+                bad.append(f"effect {map_802(f.get(key[:-len('kind')] + 'count', 0))[1]}")
         for key, v in f.items():
             if key.endswith(".kind") and ".conditions[" in key and v in AUTO_CONDS:
                 base = key[:-len(".kind")]
@@ -330,8 +609,12 @@ def main():
                         sets.update({key: 6, base + ".zone": "0x100E4", base + ".count": 0, base + ".count_compare": 0})
                     else:
                         bad.append(f"cond 813 zone {f.get(base + '.zone', 0):#x}: not Dark Device, no mapping")
-                elif v == 802:   # their "from RC" (with event 128: put into your bind zone from RC) -> gc1.c 1074 (test build)
-                    sets.update({key: 1074, base + ".count": 0, base + ".count_compare": 0})
+                elif v == 802:   # their sub-condition family: count 5 "from RC" (event 128) -> gc1.c 1074 (test build); others flagged
+                    ours_, why_ = map_802(f.get(base + ".count", 0))
+                    if ours_:
+                        sets.update({key: ours_, base + ".count": 0, base + ".count_compare": 0})
+                    else:
+                        bad.append(why_)
                 elif v == 699:   # GB N (G-BT05): the header keyword when its slot is free, else "N face-up cards in your G zone"
                     n = f.get(base + ".count", 1)
                     if f.get("keyword", 0) not in EXE_KEYWORDS | KEEP_KEYWORDS and sets.get("keyword") is None:
@@ -339,7 +622,7 @@ def main():
                         if n not in GB_KEYWORD:
                             sets["active_value"] = n
                     else:
-                        sets.update({key: 7, base + ".zone": "0x470002"})
+                        sets.update({key: 1095})   # card-fixer 2026-12-05: our GB count condition (kind 7 on 0x470002 missed the VC G unit)
                 else:
                     sets[key] = 1006 if f.get("circle") == 1 else 1093
         # G_GUARD (G-BT07 on, 2026-11-17): their call row (circle 22, event 446, cond 732 = both vanguards grade 3+ and 3 or less
@@ -352,6 +635,14 @@ def main():
                     sets[key] = 299
                 if key.endswith(".kind") and ".conditions[" in key and v == 732:
                     sets.setdefault("__clear__", []).append(key[:-len(".kind")])
+        for key, v in f.items():                 # their 833 grade while paying the Stride cost -> retail 206 (absolute grade)
+            if key.endswith(".action") and v == 833:
+                card_ = sup["cards"].get(f.get("card_id"))
+                n_, why_ = map_833(f, key, card_.grade) if card_ else (None, "833 on a row with no Super card id: by hand")
+                if why_:
+                    bad.append(why_)
+                else:
+                    sets.update({key: 206, key[:-len("action")] + "amount": n_, key[:-len("action")] + "amount2": 0})
         for key, v in f.items():                 # PER_ZONE: their 912 = stat `amount` x amount2 per card of the effect's cond_zone
             if key.endswith(".action") and v == 941:   # their "that locked card stays locked in its owner's next end phase"
                 sets[key] = 906                          # = bt17.c action 906 (installed engine)
@@ -368,21 +659,23 @@ def main():
                         bad.append(f"action 912 in a CONT: amount {stat_} per {per_} cond_kind {f.get(b_ + '.cond_kind', 0):#x}: no mapping")
                 elif f.get(b_ + ".amount", 0) in (1, 2, 3) and f.get(b_ + ".cond_kind", 0) == 0x10007 and not f.get(b_ + ".cond_count"):
                     sets.update({key: 918, b_ + ".cond_kind": 0})
+                elif map_912_called(f, b_):              # piece 2: "for each unit called" -> 918 on zone 0x1F0000
+                    sets.update(map_912_called(f, b_))
                 else:
                     bad.append(f"action 912 amount {f.get(b_ + '.amount', 0):#x} cond_kind {f.get(b_ + '.cond_kind', 0):#x}: no mapping")
         for key, v in f.items():                 # STATES (see STATE_ROWS)
             if key.endswith(".action") and v == 916:
                 sets[key] = 88
                 sets[key[:-len("action")] + "amount"] = f"__STATE{f.get(key[:-len('action')] + 'amount')}__"
-                if f.get(key[:-len("action")] + "amount") == 2:   # charging: + gc1.c action 949 amount 2 (events 948 / 949) on the same target
+                if f.get(key[:-len("action")] + "amount") == 2:   # charging: + gc1.c action 1949 amount 2 (events 948 / 949) on the same target
                     st_ = key.split(".effects[")[0]
                     k_ = f.get(st_ + ".effects_count", 1)
                     if k_ < 3:
-                        sets.update({st_ + ".effects_count": k_ + 1, f"{st_}.effects[{k_}].index": k_, f"{st_}.effects[{k_}].action": 949,
+                        sets.update({st_ + ".effects_count": k_ + 1, f"{st_}.effects[{k_}].index": k_, f"{st_}.effects[{k_}].action": 1949,
                                      f"{st_}.effects[{k_}].amount": 2,
                                      f"{st_}.effects[{k_}].target": hex(f.get(key[:-len("action")] + "target", 0x210000))})
                     else:
-                        bad.append("charging row with three effects: no slot for action 949")
+                        bad.append("charging row with three effects: no slot for action 1949")
                 if f.get(key[:-len("action")] + "amount") == 1:   # engorged: + gc1.c action 919 (count + event 915) in the next slot
                     st_ = key.split(".effects[")[0]
                     k_ = f.get(st_ + ".effects_count", 1)
@@ -391,6 +684,11 @@ def main():
                                      f"{st_}.effects[{k_}].action": 919, f"{st_}.effects[{k_}].target": "0x210000"})
                     else:
                         bad.append("engorge row with three effects: no slot for action 919")
+                    # c3-builder-b 2026-11-26: the Super's G-BT10 Engorge rows lack chooser 256 on the "any number" retire
+                    # select (its G-TCB01 rows have it) -> without it EVERY other rear-guard is retired (probe c3b_bt10_engorge_probe.py)
+                    for k2, v2 in f.items():
+                        if k2.endswith(".number") and ".selects[" in k2 and v2 == -65535 and not f.get(k2[:-len("number")] + "chooser"):
+                            sets[k2[:-len("number")] + "chooser"] = 256
             if key.endswith(".action") and v == 929:     # Success: becomes successful -> marker row 3 EOT + gc1.c 949 (event 947)
                 b_ = key[:-len(".action")]
                 sets.update({key: 88, b_ + ".amount": "__STATE3__", b_ + ".duration": 1, b_ + ".target": "0x210000"})
@@ -398,9 +696,9 @@ def main():
                 k_ = f.get(st_ + ".effects_count", 1)
                 if k_ < 3:
                     sets.update({st_ + ".effects_count": k_ + 1, f"{st_}.effects[{k_}].index": k_,
-                                 f"{st_}.effects[{k_}].action": 949, f"{st_}.effects[{k_}].target": "0x210000", f"{st_}.effects[{k_}].amount": 0})   # 949 amount 0 = successful (2 = charging)
+                                 f"{st_}.effects[{k_}].action": 1949, f"{st_}.effects[{k_}].target": "0x210000", f"{st_}.effects[{k_}].amount": 0})   # 949 amount 0 = successful (2 = charging)
                 else:
-                    bad.append("success row with three effects: no slot for action 949")
+                    bad.append("success row with three effects: no slot for action 1949")
             if key.endswith(".kind") and ".conditions[" in key and v == 812:   # "this unit is successful" -> has marker kw 203
                 b_ = key[:-len(".kind")]
                 sets.update({key: 7, b_ + ".filters": 1, b_ + ".filter": 8, b_ + ".filter_value": 203,
@@ -409,15 +707,37 @@ def main():
                 b_ = key[:-len(".action")]
                 if f.get(b_ + ".target") == 0x260001 and f.get(b_ + ".amount") == 1 and f.get(b_ + ".amount2") == -1:
                     sets.setdefault("__clear__", []).append(b_)
+                elif f.get(b_ + ".target", 0) >> 16 and f.get(b_ + ".target") != 0x260001 and not f.get(b_ + ".amount", 0) >> 16:
+                    # a zone count: face-up G zone -> number 954; filtered or another zone -> 958+ (map_905_gzone)
+                    s9_, c9_, why9_ = map_905_gzone(f, key, id_of_, part_of_)
+                    if why9_:
+                        bad.append(why9_)
+                    else:
+                        sets.update(s9_)
+                        sets.setdefault("__clear__", []).extend(c9_)
+                elif f.get(b_ + ".amount", 0) >> 16 == 0x20:   # "this ability's result count" (units called / retired)
+                    s9_, c9_, why9_ = map_905_results(f, key)
+                    if why9_:
+                        bad.append(why9_)
+                    else:
+                        sets.update(s9_)
+                        sets.setdefault("__clear__", []).extend(c9_)
                 else:
                     bad.append(f"action 905 amount {f.get(b_ + '.amount')} / {f.get(b_ + '.amount2')}: no mapping")
+            if key.endswith(".action") and v == 938:     # their count store (our 938 = Buddyfight damage cut: never as is)
+                s9_, c9_, why9_ = map_938_count(f, key, id_of_, part_of_)
+                if why9_:
+                    bad.append(why9_)
+                else:
+                    sets.update(s9_)
+                    sets.setdefault("__clear__", []).extend(c9_)
             if key.endswith(".kind") and ".conditions[" in key and v in (806, 808):
                 base = key[:-len(".kind")]
                 sv, n, cmp_ = f.get(base + ".subject_value", 0), f.get(base + ".count", 0), f.get(base + ".count_compare", 0)
                 if v == 806 and sv in STATE_ROWS and (n, cmp_) == (1, 5):
                     sets.update({key: 7, base + ".filters": 1, base + ".filter": 8, base + ".filter_value": 200 + sv,
                                  base + ".subject_value": 0})
-                elif v == 808 and sv in RESULT_808 and (n, cmp_) == (1, 1) and not f.get(base + ".filter"):
+                elif v == 808 and sv in RESULT_808 and (n, cmp_) == (1, 1) and not f.get(base + ".filter") and key not in sets:   # (a 905 count map may own it)
                     sets.update({key: RESULT_808[sv], base + ".zone": 0, base + ".subject_value": 0, base + ".count": 0,
                                  base + ".count_compare": 0})
                 else:
@@ -436,7 +756,8 @@ def main():
         sc = max(cands, key=lambda c: (c.name == spec["name"], len(c.abilities), -c.id))
         for _a in sc.abilities:          # every raw row of the card: a hand entry may need one the match skipped (G-BT06/042 #2)
             rows.setdefault(f"{sc.id}#{_a.index}", _a.raw.hex())
-        theirs = [a for a in sc.abilities if a.kind in (1, 2, 3) and not (values(a) & THEIR_STRIDE)]
+        theirs = [a for a in sc.abilities if a.kind in (1, 2, 3) and (not (values(a) & THEIR_STRIDE)
+                                                                    or stride_effect_only(abilities.decode(a.raw)))]   # 950 -> 968
         _paras = [para_kind(a["text"]) for a in spec["abilities"]]
         _empty = [a for a in theirs if a.kind == 1 and not any(st["effects"] for st in a.st)]
         if _empty and sum(1 for a in theirs if a.kind == 1) - len(_empty) == _paras.count(1):   # their empty CONT markers
@@ -474,10 +795,10 @@ def main():
                 a = pool[k].pop(0)
                 used_idx.add(a.index)
                 vals = values(a)
-                if ("action", 833) in vals:
+                if ("action", 833) in vals and stride_grade_plain(abilities.decode(a.raw), sc.grade):
                     hand.setdefault(code, {})[str(i)] = dict(STRIDE_GRADE_ROW)
                     why["auto: stride grade +2"] += 1
-                    continue
+                    continue                     # any other 833 row: imported below, remap turns 833 into 206 (map_833)
                 if ("action", 817) in vals or ("action", 818) in vals:
                     lb4 = ("action", 818) in vals
                     hand.setdefault(code, {})[str(i)] = {**TEXT_ROW, "_close": "text", "_note": "text only: " + (
@@ -521,20 +842,24 @@ def main():
             if any(("action", 832) in values(a) for a in theirs):
                 hand.setdefault("_g_guard", []).append(code)          # G_GUARD_RETURN goes after its hidden rows (below)
             hidden = [a for a in sc.abilities if a.index >= len(spec["abilities"]) and a.index not in used_idx and a.kind == 0]
-            moved = {}                                   # their row number -> ours, for the granting effects
             skipped_hidden = set()                       # their hidden rows not imported: the effects granting them go
-            for n, a in enumerate(sorted(hidden, key=lambda a: a.index)):
-                at = len(spec["abilities"]) + n
+            done = []
+            for a in sorted(hidden, key=lambda a: a.index):
                 sets, bad = remap(a.raw)
                 unknown = sorted(x for x in values(a) - known if x not in AUTO_KNOWN)
                 if unknown:
                     bad.append("numbers our cards never use: " + ", ".join(f"{t} {x}" for t, x in unknown))
+                done.append((a, sets, bad))
                 if bad:
-                    report.append(f"{code} hidden row {a.index} (ours would be {at}): " + "; ".join(bad))
-                    why["hidden flagged"] += 1
                     skipped_hidden.add(a.index)
+            slots = hidden_slots(len(spec["abilities"]), [a.index for a in hidden], skipped_hidden)
+            moved = {i: at for i, at in slots.items() if i != at}   # their row number -> ours, for the granting effects
+            for a, sets, bad in done:
+                if bad:
+                    report.append(f"{code} hidden row {a.index}: " + "; ".join(bad))
+                    why["hidden flagged"] += 1
                     rows[f"{sc.id}#{a.index}"] = a.raw.hex()   # flagged too: a hand entry may start from it (Time Leap)
-                    break
+                    continue
                 key = f"{sc.id}#{a.index}"
                 rows[key] = a.raw.hex()
                 enc = {"from": f"super:{key}", "_note": f"Super mod hidden row {sc.code}#{a.index} (granted)"}
@@ -544,8 +869,6 @@ def main():
                     enc["set"] = sets
                 hand.setdefault("_hidden", {}).setdefault(code, []).append(enc)
                 why["hidden imported"] += 1
-                if a.index != at:
-                    moved[a.index] = at
             for i, enc in hand.get(code, {}).items():         # printed rows granting a skipped hidden row: that effect cleared
                 fr = str(enc.get("from", ""))
                 if skipped_hidden and fr.startswith("super:") and fr[6:] in rows:
@@ -564,7 +887,7 @@ def main():
                             if row_no in moved:
                                 enc.setdefault("set", {})[amt] = moved[row_no]
                                 enc["_note"] += f"; granted row {row_no} -> ours {moved[row_no]}"
-    (HERE / "super_rows.json").write_text(json.dumps(rows) + "\n", encoding="utf-8")
+    (HERE / "super_rows.json").write_text(json.dumps(__import__("author_kw").fix_rows(rows)) + "\n", encoding="utf-8")
     (HERE / "super_import_report.md").write_text(
         "# G-CHB02 from the Super mod's rows\n\n" + ", ".join(f"{k}: {v}" for k, v in why.most_common()) + "\n\n"
         + "\n".join(f"- {r}" for r in report) + "\n", encoding="utf-8")
@@ -583,7 +906,7 @@ def main():
     for code in hand.pop("_g_guard", []):       # G guardians: back to the G zone face up after the battle (gguard_test shape)
         hand.setdefault("_hidden", {}).setdefault(code, []).append(G_GUARD_RETURN)
     # written after the STATES / G guardian passes (2026-11-17: written before them, their changes were lost)
-    (HERE / "super_hand.json").write_text(json.dumps(hand, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (HERE / "super_hand.json").write_text(json.dumps(__import__("author_kw").fix_hand(hand), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(", ".join(f"{k}: {v}" for k, v in why.most_common()), f"| {len(hand) - ('_hidden' in hand)} cards with drafts")
 
 

@@ -1,0 +1,93 @@
+{
+  "code": "G-BT13/079",
+  "id": 25879,
+  "base": "BT08/030",
+  "ability_table": "BT09",
+  "name": "Savage Ranger",
+  "name_jp": "サベイジ・レンジャー",
+  "reading_jp": "サベイジ・レンジャー",
+  "flavor": "",
+  "illustrator": "乾珠妃",
+  "art": "../../art/printed/G-BT13_079_en.png",
+  "art_jp": "../../art/printed/G-BT13_079_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 10,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17121#0",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "steps[1].selects[0].filter": 8,
+        "steps[1].selects[0].filter_value": 62,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[1].effects[0].action": 88,
+        "steps[1].effects[0].amount": 1,
+        "steps[1].effects_count": 2,
+        "steps[1].effects[1].index": 1,
+        "steps[1].effects[1].action": 919,
+        "steps[1].effects[1].target": "0x1b0000",
+        "triggers[0].event": "0x1030393",
+        "triggers[0].scope": 0,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 907,
+        "triggers[0].filter_value": "0x2",
+        "steps[0].effects[1].action": 6,
+        "steps[0].effects[1].target": 1,
+        "steps[0].effects[1].amount": 2,
+        "steps[1].selects[0].filters": 1,
+        "steps[1].selects[0].number": "0x20001",
+        "steps[1].selects[0].chooser": 256,
+        "steps[1].effects[0].duration": 1
+      },
+      "_note": "Super 17121#0 on gc1.c 915 + 0x103 (your other unit) + filter 907 0x2 (on VC), GB1 keyword; CC2 (printed; theirs SC2); up to two units with Engorge get marker row 1 (keyword 201) EOT + 919 (event 915)",
+      "_close": "exact (test engine: 915 + 0x103 dispatch g-gaps-9)",
+      "text": "{AUTO}{{RC}}{GB:1}:[{SB:2} & Retire this unit] When your vanguard becomes engorged, you may pay the cost. If you do, draw a card, {CC:2}, choose up to two of your units with the engorged ability, and they become engorged until end of turn.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[{SB:2}，このユニットを退却させる]あなたのヴァンガードが暴喰状態になった時、コストを払ってよい。払ったら、１枚引き、{CC:2}し、あなたの暴喰能力を持つユニットを２枚まで選び、そのターン中、暴喰状態にする。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 201,
+        "kind": 0
+      },
+      "_note": "engorged (state 1) marker row: keyword 201",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT13_079EN",
+    "base_score": 208
+  }
+}

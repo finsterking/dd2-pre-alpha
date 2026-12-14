@@ -1,0 +1,87 @@
+{
+  "code": "G-CB07/033",
+  "id": 26733,
+  "base": "EB02/032",
+  "ability_table": "BT09",
+  "name": "Little Pride, Honoka",
+  "name_jp": "幼き自信家 ホノカ",
+  "reading_jp": "幼き自信家 ホノカ",
+  "flavor": "",
+  "illustrator": "木村樹祟",
+  "art": "../../art/printed/G-CB07_033_en.png",
+  "art_jp": "../../art/printed/G-CB07_033_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 2,
+    "trigger": 1
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17699#0",
+      "steps": {
+        "2": "super:17699#0:3"
+      },
+      "set": {
+        "steps[2].conditions[0].filter": 0,
+        "steps[2].conditions[0].filter_value": 0,
+        "steps": 3,
+        "steps[1].selects_count": 2,
+        "steps[1].selects[1].zone": 1,
+        "steps[1].selects[1].number": "0x10004",
+        "steps[1].selects[1].chooser": 0,
+        "steps[1].effects_count": 3,
+        "steps[1].effects[1].cond_kind": 18,
+        "steps[1].effects[1].cond_count": 0,
+        "steps[1].effects[1].target": "0x1b0000",
+        "steps[1].effects[1].action": 10,
+        "steps[1].effects[2].cond_kind": 18,
+        "steps[1].effects[2].cond_count": 1,
+        "steps[1].effects[2].target": "0x1b0000",
+        "steps[1].effects[2].action": 22
+      },
+      "_note": "Super row 17699#0, ACT from hand or soul: cost this card into the drop zone; vanguard with Coral (134): look at five; ONE step: select 0 = up to one looked-at Coral card, select 1 = the hand / soul choice (mode 4); reveal it (8), option 0 -> hand (10), option 1 -> soul (22), both on select 0 (0x1B0000) - no earlier-step reference needed; then shuffle (their step 3)",
+      "text": "{ACT}Hand/Soul:[Put this card into your drop zone] If you have a vanguard with \"Coral\" in its card name, look at five cards from the top of your deck, reveal up to one card with \"Coral\" in its card name from among them, put it into your hand or soul, and shuffle your deck.",
+      "text_jp": "{ACT}【手札/ソウル】：[このカードをドロップゾーンに置く]あなたの「コーラル」を含むヴァンガードがいるなら、あなたの山札の上から５枚見て、「コーラル」を含むカードを１枚まで公開し、手札に加えるかソウルに置き、山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Critical",
+    "rar": "R",
+    "img": "GCB07_033EN",
+    "base_score": 243
+  },
+  "choices": [
+    {
+      "ability": 0,
+      "step": 1,
+      "options": [
+        {
+          "en": "Put it into your hand.",
+          "jp": "手札に加える"
+        },
+        {
+          "en": "Put it into your soul.",
+          "jp": "ソウルに置く"
+        }
+      ]
+    }
+  ]
+}

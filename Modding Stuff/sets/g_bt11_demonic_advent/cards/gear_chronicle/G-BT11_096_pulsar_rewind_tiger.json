@@ -1,0 +1,86 @@
+{
+  "code": "G-BT11/096",
+  "id": 25596,
+  "base": "BT07/015",
+  "ability_table": "BT09",
+  "name": "Pulsar, Rewind Tiger",
+  "name_jp": "刻獣 リワインド・タイガー",
+  "reading_jp": "刻獣 リワインド・タイガー",
+  "flavor": "",
+  "illustrator": "HMK84",
+  "art": "../../art/printed/G-BT11_096_en.png",
+  "art_jp": "../../art/printed/G-BT11_096_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 13,
+    "race2": 127,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16369#0",
+      "steps": {
+        "2": "super:16369#0:1"
+      },
+      "set": {
+        "steps[1].conditions[0].filter": 0,
+        "steps[1].conditions[0].filter_value": 0,
+        "steps": 3,
+        "steps[0].selects_count": 0,
+        "steps[0].effects[0].target": "0x190001",
+        "steps[0].effects[0].target_number": 1,
+        "steps[0].effects[0].action": 9,
+        "steps[0].effects[0].amount": 0,
+        "steps[1].conditions_count": 0,
+        "steps[1].costs_count": 0,
+        "steps[1].selects_count": 1,
+        "steps[1].selects[0].index": 0,
+        "steps[1].selects[0].zone": "0x1a0000",
+        "steps[1].selects[0].number": "0x10001",
+        "steps[1].effects_count": 1,
+        "steps[1].effects[0].index": 0,
+        "steps[1].effects[0].action": 49,
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].amount": 0,
+        "steps[1].effects[0].duration": 0,
+        "steps[2].conditions[0].zone": "0x1b0000",
+        "steps[2].conditions[0].filters": 1,
+        "steps[2].conditions[0].filter": 7,
+        "steps[2].conditions[0].filter_value": 127,
+        "steps[2].conditions[0].filter2": 0,
+        "steps[2].conditions[0].filter2_value": 0
+      },
+      "clear": [
+        "steps[0].selects[0]"
+      ],
+      "_note": "Super row 16369#0: bind the top card face up as look (9) + choose from the looked-at cards (0x1A) + bind (49); if it (0x1b) is a Zodiac Time Beast, their step 1 (now step 2)",
+      "_close": "exact",
+      "text": "{AUTO}:[{CB:1} & Choose one of your other <<Zodiac Time Beast>> rear-guards, and {REST} it] When this unit is placed on {RC}, you may pay the cost. If you do, bind the top card of your deck face up, and if that card is a <<Zodiac Time Beast>>, draw a card, and this unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{AUTO}：[{CB:1}，あなたの他の〈十二支刻獣〉のリアガードを１枚選び、{REST}する]このユニットが{RC}に登場した時、コストを払ってよい。払ったら、あなたの山札の上から１枚を表でバインドし、そのカードが〈十二支刻獣〉なら、１枚引き、そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Beast",
+      "Zodiac Time Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT11_096EN",
+    "base_score": 137
+  }
+}

@@ -28,7 +28,7 @@ def main():
     if b"vgdd2.exe" in tasks.lower():
         raise SystemExit("Close the game first.")
     t0 = time.time()
-    info = json.loads((GAME / "mods" / "vintage_bt11" / "mod.json").read_text(encoding="utf-8-sig"))
+    info = json.loads((GAME / "Modding Stuff" / "source" / "mods" / "vintage_bt11" / "mod.json").read_text(encoding="utf-8-sig"))
     major, minor, patch = (int(x) for x in info["version"].split("."))
     version = f"{major}.{minor}.{patch + 1}"
     run("apply_hand.py")

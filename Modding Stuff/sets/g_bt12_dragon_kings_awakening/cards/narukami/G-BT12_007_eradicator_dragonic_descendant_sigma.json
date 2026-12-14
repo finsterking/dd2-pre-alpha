@@ -1,0 +1,73 @@
+{
+  "code": "G-BT12/007",
+  "id": 24757,
+  "base": "BT09/008",
+  "ability_table": "BT09",
+  "name": "Eradicator, Dragonic Descendant \"Sigma\"",
+  "name_jp": "抹消者 ドラゴニック・ディセンダント “Σ”",
+  "reading_jp": "抹消者 ドラゴニック・ディセンダント “Σ”",
+  "flavor": "",
+  "illustrator": "DaisukeIzuka",
+  "art": "../../art/printed/G-BT12_007_en.png",
+  "art_jp": "../../art/printed/G-BT12_007_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 31,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16809#0",
+      "_note": "Super mod row G-BT12/007#0 (their card 16809), imported as is; remapped triggers[0].filter = 2, triggers[0].filter_value = 194, steps[0].costs[0].filter_value = 194",
+      "set": {
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 194,
+        "steps[0].costs[0].filter_value": 194
+      },
+      "text": "{AUTO}{{VC}}:[{CB:1}-card with \"Eradicator\" in its card name] When your G unit with \"Eradicator\" in its original card name {i:30}, you may pay the cost. If you do, choose one of your vanguards, and until end of turn, it gets {POWER}10000, and \"{AUTO}{{VC}}:When this unit {STAND}, it gets drive +1.\".",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}-「抹消者」を含むカード]あなたの「抹消者」を元々含むＧユニットが{i:30}した時、コストを払ってよい。払ったら、あなたのヴァンガードを１枚選び、そのターン中、{POWER}10000し、『{AUTO}【{VC}】：このユニットが{STAND}した時、ドライブ＋１。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:16809#1",
+      "_note": "Super mod row G-BT12/007#1 (their card 16809), imported as is",
+      "set": {
+        "steps[0].conditions[0].kind": 1077
+      },
+      "text": "{AUTO}{{RC}}{1/TURN}{GB:1}:[{CB:1} & Choose a card from your hand, and discard it] At the end of the battle that this unit attacked a vanguard, if the attack did not hit, you may pay the cost. If you do, {STAND} this unit.",
+      "text_jp": "{AUTO}【{RC}】{1/TURN}{GB:1}：[{CB:1}，あなたの手札から１枚選び、捨てる]このユニットがヴァンガードにアタックしたバトルの終了時、アタックがヒットしていなかったら、コストを払ってよい。払ったら、このユニットを{STAND}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:16809#2",
+      "_note": "Super mod hidden row G-BT12/007#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Thunder Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GBT12_007EN",
+    "base_score": 209
+  }
+}

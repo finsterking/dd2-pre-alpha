@@ -177,7 +177,7 @@ hand: 116, exact: 7
 - [hand] #0 {AUTO}:[{CB:1}] When this unit is placed in the left column of the front row, if you have a vanguard with "Dueling Dragon" in its card name, you may pay the cos
 
 ## G-TCB02/045 Stealth Dragon, Dual Weapon (murakumo, G2)
-- [hand] #0 Shadowstitch-{AUTO}{{RC}}:[Retire this unit] At the end of the battle that this unit attacked a vanguard, if that attack did not hit, you may pay the cost. If y
+- [hand] #0 Shadowstitch-{AUTO}{{RC}}:[Retire this unit] At the end of the battle that this unit attacked a vanguard, if that attack did not hit, you may pay the cost. If y  -- exact (action 88 grants EOT deck-bottom to called unit; self retired as cost)
 
 ## G-TCB02/046 Stealth Fiend, Awakohime (murakumo, G2)
 - [hand] #0 Shadowstitch-{AUTO}{{RC}}{GB:1}:[Choose a rear-guard that is boosting ({i:38}) this unit, and put it on the bottom of your deck] At the end of the battle that t  -- exact

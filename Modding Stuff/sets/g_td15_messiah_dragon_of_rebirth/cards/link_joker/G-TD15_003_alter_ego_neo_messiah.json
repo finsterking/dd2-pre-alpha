@@ -1,0 +1,70 @@
+{
+  "code": "G-TD15/003",
+  "id": 24729,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Alter Ego Neo Messiah",
+  "name_jp": "オルターエゴ・ネオ・メサイア",
+  "reading_jp": "オルターエゴ・ネオ・メサイア",
+  "flavor": "",
+  "illustrator": "百瀬寿",
+  "art": "../../art/printed/G-TD15_003_en.png",
+  "art_jp": "../../art/printed/G-TD15_003_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 62,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17028#0",
+      "set": {
+        "steps[0].selects[0].number": "0x10002"
+      },
+      "_note": "Super row 17028#0: your Messiah G unit Strides (186, race 62): up to one hand card to RC (mode 2), then up to one rear-guard of each fighter is locked (242)",
+      "_close": "exact",
+      "text": "{AUTO}{{VC}}:When your <<Messiah>> G unit {i:30}, choose up to one card from your hand, call it to {RC}, choose up to one of each fighter's rear-guards, and lock them. (The locked card is turned face down, and cannot do anything. It is unlocked and turns face up at end of the owner's turn)",
+      "text_jp": "{AUTO}【{VC}】：あなたの〈メサイア〉のＧユニットが{i:30}した時、手札から１枚まで選び、{RC}にコールし、すべてのファイターのリアガードをそれぞれ１枚まで選び、呪縛する。",
+      "_hand": true
+    },
+    {
+      "from": "super:17028#1",
+      "set": {
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 65536,
+        "steps[0].conditions[1].kind": 1265,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0
+      },
+      "_note": "Event 70 (beginning of your end phase), VC, GB2 = header keyword 16 (the exe's GB gate 0x140169670 counts the VC G unit + face-up G zone = the text's 'two or more face up G units in total'). gx_events.c condition 1265: a locked card was unlocked this turn by an effect of your card (an ability-store record of type 0x1E Unlock with a source card of yours, seen by hist_append_hook; the end-of-turn rule unlock has no source). SB1: draw two",
+      "_close": "exact (checked by the tools, not seen in game)",
+      "text": "{AUTO}{{VC}}{GB:2}(Active if you have two or more face up G units in total on your {VC} or G zone):[{SB:1}] At the end of your turn, if a locked card was unlocked during that turn due to the effect of your card, you may pay the cost. If you do, draw two cards.",
+      "text_jp": "{AUTO}【{VC}】{GB:2}：[{SB:1}]あなたのターンの終了時、あなたのカードの効果で、そのターンに呪縛カードを解呪していたら、コストを払ってよい。払ったら、２枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Messiah"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD15_003EN",
+    "base_score": 139
+  }
+}

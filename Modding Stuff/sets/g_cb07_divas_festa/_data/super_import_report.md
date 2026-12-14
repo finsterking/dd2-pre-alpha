@@ -1,0 +1,52 @@
+# G-CB07 from the Super mod's rows
+
+imported: 75, flagged: 43, hidden imported: 17, hidden flagged: 5
+
+- G-CB07/002 hidden row 3: numbers our cards never use: action 1000
+- G-CB07/003 #1 School Student Council President, Alk: 17666#1: numbers our cards never use: action 1065
+- G-CB07/004 #1 Splendid Fortune, Shizuku: 17667#1: numbers our cards never use: action 1047
+- G-CB07/005 #1 Duo Amazing Sister, Meer: 17668#1: count with two filters, or the step already has a condition, by hand; numbers our cards never use: action 1049
+- G-CB07/006 #1 Brand-New-PR♥ISM, Shining Garnet: 17669#1: numbers our cards never use: action 1054
+- G-CB07/008 #0 Spirited Star, Trois: 17671#0: name part 783 (Top Idol, Rivierre / トップアイドル リヴィエール) not in ours; cond 808 subject_value 1029 count 1 cmp 1: no mapping; numbers our cards never use: action 1029, action 1046
+- G-CB07/009 #0 Delight Genius, Ange: 17672#0: filter 9 0x2902001c (a card chosen in an earlier step) in steps[1].conditions[0]: shape not provable, by hand; filter 9 0x2902001c (a card chosen in an earlier step) in steps[2].conditions[0]: shape not provable, by hand
+- G-CB07/009 #1 Delight Genius, Ange: 17672#1: numbers our cards never use: action 1036
+- G-CB07/010 #0 Velvet Voice, Raindear: 17673#0: event 499 with filter 9 0x780002fe: no mapping (EV499; sub-event 0); filter 9 value 0x780002fe is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-CB07/010 hidden row 2: numbers our cards never use: event 269
+- G-CB07/012 #2 Luxury Wave, Elly: 17675#2: event 499 with filter 9 0x7800030e: no mapping (EV499; sub-event 0); filter 9 value 0x7800030e is not a card id (a Super-only meaning: G sentinels' 0x2000002); numbers our cards never use: action 1033
+- G-CB07/013 #1 Brand-New-PR♥ISM, Glister Emeral: 17676#1: numbers our cards never use: action 1039
+- G-CB07/013 hidden row 2: cond 808 subject_value 28 count 2 cmp 1: no mapping
+- G-CB07/014 #0 Magical Center, Nina: 17677#0: numbers our cards never use: action 1065
+- G-CB07/015 #0 Attractive Glow, Sandy: 17678#0: numbers our cards never use: action 1053
+- G-CB07/019 #2 Brand-New-PR♥ISM, Flash Sapphire: 17683#2: numbers our cards never use: action 819
+- G-CB07/024 #0 Gift of Effort, Shandee: 17689#0: numbers our cards never use: action 1065
+- G-CB07/025 #0 Maturity Talent, Salena: 17690#0: name part 784 (Mermaid Idol, Rivierre / マーメイドアイドル リヴィエール) not in ours; name part 782 (Super Idol, Rivierre / スーパーアイドル リヴィエール) not in ours; numbers our cards never use: action 1029
+- G-CB07/029 #0 Immaculate Symbol, Fria: 17695#0: name part 784 (Mermaid Idol, Rivierre / マーメイドアイドル リヴィエール) not in ours; numbers our cards never use: action 1029
+- G-CB07/031 #0 Chouchou, Schera: 17697#0: event 499 with filter 9 0x780002fc: no mapping (EV499; sub-event 11); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-CB07/033 #0 Little Pride, Honoka: 17699#0: filter 9 0x29000001 (a card chosen in an earlier step) in steps[2].effects[0]: shape not provable, by hand; filter 9 0x29000001 (a card chosen in an earlier step) in steps[2].effects[1]: shape not provable, by hand
+- G-CB07/034 #1 Epochal Model, Shibuki: 17700#1: filter 9 value 0x78000313 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-CB07/035 #1 Chouchou, Verne: 17701#1: event 499 with filter 9 0x780002fc: no mapping (EV499; sub-event 11); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-CB07/036 #0 Chouchou, Lucille: 17702#0: numbers our cards never use: cond 1041
+- G-CB07/039 #0 Trend Leader, Felucca: 17705#0: numbers our cards never use: action 1055, action 1056
+- G-CB07/040 #1 Chouchou, Sonia: 17706#1: numbers our cards never use: action 936
+- G-CB07/041 #0 Novel Dress, Akari: 17707#0: numbers our cards never use: action 1065
+- G-CB07/041 #1 Novel Dress, Akari: 17707#1: event 499 with filter 9 0x78000310: no mapping (EV499; sub-event 0); filter 9 value 0x78000310 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-CB07/042 #0 Powerful Song, Lacol: 17708#0: numbers our cards never use: action 1025
+- G-CB07/043 #1 Seedling Voice, Lauris: 17709#1: numbers our cards never use: action 1065
+- G-CB07/043 #2 Seedling Voice, Lauris: 17709#2: event 499 with filter 9 0x7800031c: no mapping (EV499; sub-event 0); filter 9 value 0x7800031c is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-CB07/045B #1 Duo Minimum Truth, Rhone: 17711#1: event 499 with filter 9 0x780002fd: no mapping (EV499; sub-event 0); filter 9 value 0x780002fd is not a card id (a Super-only meaning: G sentinels' 0x2000002); cond 808 subject_value 28 count 1 cmp 1: no mapping; cond 808 subject_value 28 count 1 cmp 1: no mapping
+- G-CB07/045W #1 Duo Minimum Truth, Rhone: 17712#1: event 499 with filter 9 0x780002fd: no mapping (EV499; sub-event 0); filter 9 value 0x780002fd is not a card id (a Super-only meaning: G sentinels' 0x2000002); cond 808 subject_value 28 count 1 cmp 1: no mapping; cond 808 subject_value 28 count 1 cmp 1: no mapping
+- G-CB07/046 #1 Restful Music, Rumie: 17713#1: numbers our cards never use: event 269
+- G-CB07/050 #0 Popping Melody, Layla: 17717#0: numbers our cards never use: action 1024
+- G-CB07/Re:01 #0 Superb New Student, Shizuku: 17718#0: numbers our cards never use: action 1065
+- G-CB07/S01 hidden row 3: numbers our cards never use: action 1000
+- G-CB07/S02 #1 School Student Council President, Alk: 17720#1: numbers our cards never use: action 1065
+- G-CB07/S03 #1 Splendid Fortune, Shizuku: 17721#1: numbers our cards never use: action 1047
+- G-CB07/S04 #1 Duo Amazing Sister, Meer: 17722#1: count with two filters, or the step already has a condition, by hand; numbers our cards never use: action 1049
+- G-CB07/S05 #1 Brand-New-PR♥ISM, Shining Garnet: 17723#1: numbers our cards never use: action 1054
+- G-CB07/S07 #0 Spirited Star, Trois: 17725#0: name part 783 (Top Idol, Rivierre / トップアイドル リヴィエール) not in ours; cond 808 subject_value 1029 count 1 cmp 1: no mapping; numbers our cards never use: action 1029, action 1046
+- G-CB07/S08 #0 Delight Genius, Ange: 17726#0: filter 9 0x2902001c (a card chosen in an earlier step) in steps[1].conditions[0]: shape not provable, by hand; filter 9 0x2902001c (a card chosen in an earlier step) in steps[2].conditions[0]: shape not provable, by hand
+- G-CB07/S08 #1 Delight Genius, Ange: 17726#1: numbers our cards never use: action 1036
+- G-CB07/S09 #0 Velvet Voice, Raindear: 17727#0: event 499 with filter 9 0x780002fe: no mapping (EV499; sub-event 0); filter 9 value 0x780002fe is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-CB07/S09 hidden row 2: numbers our cards never use: event 269
+- G-CB07/S10 #2 Luxury Wave, Elly: 17728#2: event 499 with filter 9 0x7800030e: no mapping (EV499; sub-event 0); filter 9 value 0x7800030e is not a card id (a Super-only meaning: G sentinels' 0x2000002); numbers our cards never use: action 1033
+- G-CB07/S11 #0 Attractive Glow, Sandy: 17729#0: numbers our cards never use: action 1053

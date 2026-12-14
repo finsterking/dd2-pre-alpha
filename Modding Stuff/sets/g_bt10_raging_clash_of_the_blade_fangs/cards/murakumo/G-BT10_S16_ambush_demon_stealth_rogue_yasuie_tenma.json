@@ -35,10 +35,10 @@
     },
     {
       "from": "super:31382#1",
-      "_note": "Super mod row G-TCB02/004#1 (their card 31382), imported as is; remapped steps[0].costs[0].filter_value = 23304, steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002; grant of hidden row 2 restored",
+      "_note": "Super mod row G-TCB02/004#1 (their card 31382), imported as is; remapped steps[0].costs[0].filter_value = 23304, steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002; GB gate -> condition 1095 (the game's GB count, VC G unit included; card-fixer 2026-12-05); grant of hidden row 2 restored",
       "set": {
         "steps[0].costs[0].filter_value": 23304,
-        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].kind": 1095,
         "steps[0].conditions[0].zone": "0x470002"
       },
       "_close": "exact",
@@ -64,6 +64,18 @@
       },
       "_note": "Super row 31382#2 (granted Shadowstitch: end of the battle your unit attacked a VG (37), not hit (1077), CB1): their 909 -> remember the attacker (174 on the event card 0x2E) + row 3's search on 0x5007F (same name as the unit chosen before, BT08/028#1), call, shuffle",
       "_close": "ok (inferred: event 37's event card = the attacker)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT13/067#1",
+      "set": {
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "2026-12-11: retail D-BT13/067#1 (RC, end of your turn, this unit) with 207: a G unit on RC goes to the G zone face up (gc1.c 207 off VC); the reminder text of Yasuie Gouma G-BT10/008 #1",
+      "_close": "exact (checked by the tools: vgsim test_yasuie_gouma_home_20261211; not seen in game)",
       "text": "",
       "text_jp": "",
       "_hidden": true,

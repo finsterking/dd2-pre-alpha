@@ -1,0 +1,71 @@
+{
+  "code": "G-TB02/004",
+  "id": 27704,
+  "base": "BT09/002",
+  "ability_table": "BT09",
+  "name": "Ichigo Hitofuri Toku",
+  "name_jp": "一期一振 特",
+  "reading_jp": "一期一振 特",
+  "flavor": "",
+  "illustrator": "(C)2015-2016 DMM GAMES/Nitroplus",
+  "art": "../../art/printed/G-TB02_004_en.png",
+  "art_jp": "../../art/printed/G-TB02_004_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 16,
+    "clan": 27,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 45,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:14675#1",
+      "_note": "Super mod row G-TB02/004#1 (their card 14675), imported as is; remapped steps[0].conditions[0].filter_value = 523, steps[1].conditions[0].filter_value = 27704",
+      "set": {
+        "steps[0].conditions[0].filter_value": 523,
+        "steps[1].conditions[0].filter_value": 27704
+      },
+      "text": "{CONT}{{VC}}:If you have two or more rear-guards with \"Toushirou\" in their card names, this unit gets {POWER}10000. Then, if you have two or more face up \"Ichigo Hitofuri Toku\" in your G zone, this unit gets {CRIT}1.",
+      "text_jp": "{CONT}【{VC}】：あなたの「藤四郎」を含むリアガードが２枚以上なら、このユニットの{POWER}10000。さらに、あなたのＧゾーンの表の「一期一振 特」が２枚以上なら、このユニットの{CRIT}１。",
+      "_hand": true
+    },
+    {
+      "from": "super:14675#2",
+      "_note": "Super mod row G-TB02/004#2 (their card 14675), imported as is; remapped steps[0].selects[0].filter_value = 523",
+      "set": {
+        "steps[0].selects[0].filter_value": 523
+      },
+      "text": "{ACT}{{VC}}{1/TURN}:[{CB:1} & Choose a face down card from your G zone, and turn it face up] Choose any number of your rear-guards with \"Toushirou\" in its card name, and they get {POWER}6000 until end of turn.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{CB:1}，Ｇゾーンから裏のカードを１枚選び、表にする]あなたの「藤四郎」を含むリアガードを好きな枚数選び、そのターン中、{POWER}6000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Touken Danshi - Tachi"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GTB02_004EN",
+    "base_score": 109
+  }
+}

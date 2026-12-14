@@ -166,6 +166,146 @@ def _with_remaps(own):
                 out[code][i] = e
     return out
 
+# 2026-11-26 c3-builder-b: 001 Draganger, Ogma #1 Ritual 5 (keyword 22, active 1/5 = the Super row's own header, standard
+# D-PR/1038). Their 909 "per retired, the opponent drops a card" -> G-FC03/010's step 1 (super:31108#1:1: chooser 1, number
+# 952 = your cards this resolution retired) on zone 0x7D0018 (0x7D = RC + hand, low 0x18 = the opponent's, they choose) with
+# action 20 (put into drop: a rear-guard is retired, a hand card is put into the drop); their 808 "3+" -> 1082 (ALL cards this
+# resolution retired, both sides = "rear-guards put into the drop zone by both fighters"; hand cards are not counted)
+OWN["G-BT10/001"] = {1: {"from": "super:15569#1", "steps": {"1": "super:31108#1:1", "2": "super:15569#1:1"},
+                         "set": {"steps": 3, "steps[0].effects_count": 1,
+                                 "steps[1].selects[0].zone": "0x7d0018", "steps[1].selects[0].number": (952 << 16) | 1,
+                                 "steps[1].effects[0].action": 20,
+                                 "steps[2].conditions[0].kind": 1082, "steps[2].conditions[0].subject_value": 0},
+                         "_note": "Super row 15569#1 (ACT VC 1/turn, Ritual 5 = keyword 22 1/5, CB1 + SB1 + G card face up: retire "
+                                  "up to five grade 1 RGs; the opponent puts that many cards from hand / RC into the drop (952, "
+                                  "zone 0x7D0018, action 20); 3+ rear-guards retired in total (1082) -> draw 1)",
+                         "_close": "exact (keyword 22 1/5; 952 / 1082 G test engine, FC03/010 shape; zone 0x7D0018 RC + hand "
+                                   "probed in vgsim, not yet in game)"}}
+# 007 Gaia Dynast #2 "when your rear-guard is retired by this unit": their 802 was imported as 1074 (THIS card's previous
+# position = RC: never true for a VC unit, cancelled 3784 / 3784 in 0.1.4). The row is VC only, so "by this unit" = "by your
+# vanguard's ability" = the exe's own condition 55 (event records flags 0xd) on event 415 (your rear-guard is retired)
+OWN["G-BT10/007"] = {2: {"from": "super:15577#2",
+                         "set": {"steps[0].conditions[1].kind": 55, "steps[0].conditions[1].count": 0,
+                                 "steps[0].conditions[1].count_compare": 0},
+                         "_note": "Super row 15577#2 (VC GB3, your rear-guard retired (415) by your vanguard's ability (cond 55), "
+                                  "may CB1: call that card (event card 0x2E) to RC, it and this unit +3000 EOT)",
+                         "_close": "exact (cond 55 = by your vanguard's ability; the row works on VC only = this unit)"}}
+# 054 / 076 "when this unit is placed on RC due to the effect of a card": their 802 was imported as 1074 (previous position
+# RC: never true on a placement, cancelled 269 / 177 in 0.1.4) -> the exe's condition 125 (the event was caused by your card's
+# ability: a call from hand has no source). 011 #1 "retired from RC for the effect or cost of your card": event 144 + 1074 kept,
+# + 125 in slot 2 (an opponent's retire has their source)
+_BY_CARD = {"kind": 125, "count": 0, "count_compare": 0}
+OWN["G-BT10/054"] = {0: {"from": "super:15716#0", "set": {f"steps[0].conditions[1].{k}": v for k, v in _BY_CARD.items()},
+                         "_note": "Super row 15716#0 (GB1, placed on RC (event 2) by a card's effect (cond 125): may +2000 and "
+                                  "Boost EOT)", "_close": "exact (cond 125 = caused by your card's ability)"}}
+OWN["G-BT10/076"] = {0: {"from": "super:15738#0",   # their row has no GB check (054's twin has it): GB1 as 054 in slot 0
+                         "set": {"steps[0].conditions_count": 2, "steps[0].conditions[0].kind": 7,
+                                 "steps[0].conditions[0].zone": "0x470002", "steps[0].conditions[0].count": 1,
+                                 "steps[0].conditions[0].count_compare": 1, "steps[0].conditions[1].index": 1,
+                                 **{f"steps[0].conditions[1].{k}": v for k, v in _BY_CARD.items()}},
+                         "_note": "Super row 15738#0 (GB1, placed on RC (event 2) by a card's effect (cond 125): may +2000 and "
+                                  "Boost EOT)", "_close": "exact (cond 125 = caused by your card's ability)"}}
+OWN["G-BT10/011"] = {1: {"from": "super:15581#1",   # their 802 count 9 (slot 0) = "for the effect or cost of your card" -> 125
+                         "set": {**{f"steps[0].conditions[0].{k}": v for k, v in _BY_CARD.items()}},
+                         "_note": "Super row 15581#1 (retired from RC (144) by your card's effect or cost (125), a "
+                                  "vanguard with Luard (part 124): draw 1)", "_close": "exact (cond 125: an effect or a cost of your card)"}}
+# 024 Hallborn: their 2nd trigger is their own event 499 (sub-event "retired from GC"): no native event for "your unit is
+# retired from GC" (333 = the opponent's, 47 / 482 = this unit), so the row keeps its 415 half (your grade 2 rear-guard with
+# Brave retired: filter 22 = 2, filter 8 = 57 Brave marker) and the 499 trigger is emptied (bt15 / bt16 shape)
+OWN["G-BT10/024"] = {0: {"from": "super:15594#0",
+                         "set": {"triggers[0].join": 1, "triggers[0].filter2": 8, "triggers[0].filter2_value": 57,
+                                 **{f"triggers[1].{k}": 0 for k in ("join", "event", "grade", "filters", "filter",
+                                                                    "filter_value", "filter2", "filter2_value")},
+                                 "steps[0].conditions[0].kind": 7, "steps[0].conditions[0].zone": "0x470002"},
+                         "_note": "Super row 15594#0 (RC GB1, SB1 + retire this: your grade 2 rear-guard with Brave retired "
+                                  "(415) -> return it to hand)",
+                         "_close": "INEXACT: 'or GC' is missing (their event 499 sub-event; no native 'your unit retired from "
+                                   "GC' event, g-engine)"}}
+# text-only pass (0.1.7): 027 #1 Unite "put into your G zone from VC" = test event 1955 (as G-CHB02/003 #2) + Unite cond
+# 1000 subject 50 >= 2 (as 012 #0); 056 retired from GC = event 47 + GB1 + "no card into your damage zone this turn" =
+# 1088 == 0 (their 370 zone 0x5f0001 cmp 5); 068 #1 = event 367 (retired from RC by a card's effect during your turn) + 125
+OWN["G-BT10/027"] = {1: {"from": "super:15597#1",
+                         "set": {"triggers[0].event": 1955, "triggers[0].grade": 0, "triggers[0].filters": 0,
+                                 "triggers[0].filter": 0, "triggers[0].filter_value": 0,
+                                 "steps[0].conditions[0].kind": 1000, "steps[0].conditions[0].zone": 0,
+                                 "steps[0].conditions[0].subject": 50, "steps[0].conditions[0].count": 2,
+                                 "steps[0].conditions[0].count_compare": 1},
+                         "_note": "Super row 15597#1 (Unite: into the G zone from VC (955), 2+ calls this turn: CC1 + SC1)",
+                         "_close": "exact (test engine event 1955; Unite = history 50 >= 2 as 012 #0)"}}
+OWN["G-BT10/056"] = {0: {"from": "super:15718#0",
+                         "set": {"steps[0].conditions[0].kind": 7, "steps[0].conditions[0].zone": "0x470002",
+                                 "steps[0].conditions[1].kind": 1088, "steps[0].conditions[1].zone": 0,
+                                 "steps[0].conditions[1].count": 0, "steps[0].conditions[1].count_compare": 5},
+                         "_note": "Super row 15718#0 (GB1, put into the drop from GC (47), no card into your damage zone this "
+                                  "turn (1088 == 0), may SB1: draw)", "_close": "exact (test engine condition 1088)"}}
+OWN["G-BT10/068"] = {1: {"from": "super:15730#1", "clear": ["steps[0].conditions[1]"],
+                         "set": {"triggers[0].event": 367, "steps[0].conditions_count": 1,
+                                 "steps[0].conditions[0].kind": 125, "steps[0].conditions[0].count": 0,
+                                 "steps[0].conditions[0].count_compare": 0},
+                         "_note": "Super row 15730#1 (retired from RC by your card's effect during your turn (367 + 125), CB1: "
+                                  "look at 3, an Ancient Dragon called to an open RC, the rest to the deck bottom)",
+                         "_close": "INEXACT: retired for a COST is missed (367 = by an effect) and the source's 'Ancient "
+                                   "Dragon' name is not checked (no condition with filters on any source; 1026 = vanguard only)"}}
+# 042 #1 Bloom (VC, a G unit): the importer's filter 1 = 25142 ("same name as card 25142") compares the G unit's PRINTED
+# name only; on RC a unit can only share its heart's name (never triggered in 0.1.4 fights; 0.1.8 probe: heart copy called,
+# nothing). The row is VC only, so "same card name as this unit" = gc1.c filter 910 (a name of the unit on your VC)
+OWN["G-BT10/042"] = {1: {"from": "super:15704#1",
+                         "set": {"triggers[0].event": 64, "triggers[0].grade": 0, "triggers[0].filters": 1,
+                                 "triggers[0].filter": 910, "triggers[0].filter_value": 0,
+                                 "triggers[0].filter2": 0, "triggers[0].filter2_value": 0},
+                         "_note": "Super row 15704#1 (Bloom, VC: your other unit sharing this unit's name (filter 910 = a name "
+                                  "of your vanguard, heart included) placed on RC (64): it and this unit +8000 EOT)",
+                         "_close": "exact (test engine filter 910 as a trigger filter; probe c3b_bt10_017_probe.py)"}}
+# 802 re-audit (commander / g-engine 2026-11-26): the Super's 802 is a family (5 = previous position RC = 1074, 9 = for the
+# effect or cost of your card, 10 = by your card's effect (+ subject pair on the source), 15 = by this unit, 16 = engorged).
+# 032 #0 count 9 -> 125; 074 #0 step 0 count 9 -> 125, step 1 count 10 + source filter 8 = 62 ("retired due to the effect of
+# engorge") -> 1026 (by your vanguard's ability + filter pairs on the source): exact for a vanguard's Engorge only
+OWN["G-BT10/032"] = {0: {"from": "super:15694#0",
+                         "set": {"steps[0].conditions[0].kind": 7, "steps[0].conditions[0].zone": "0x470002",
+                                 **{f"steps[0].conditions[1].{k}": v for k, v in _BY_CARD.items()},
+                                 "steps[0].conditions[1].zone": 0},
+                         "_note": "Super row 15694#0 (RC 1/turn GB1: your rear-guard retired (415) by your card's effect or "
+                                  "cost (125): may bind it face up)", "_close": "exact (802 count 9 = cond 125)"}}
+OWN["G-BT10/074"] = {0: {"from": "super:15736#0",
+                         "set": {**{f"steps[0].conditions[0].{k}": v for k, v in _BY_CARD.items()},
+                                 "steps[1].conditions[0].kind": 1026, "steps[1].conditions[0].zone": 0,
+                                 "steps[1].conditions[0].subject": 0, "steps[1].conditions[0].subject_value": 0,
+                                 "steps[1].conditions[0].filters": 1, "steps[1].conditions[0].filter": 8,
+                                 "steps[1].conditions[0].filter_value": 62, "steps[1].conditions[0].count": 0,
+                                 "steps[1].conditions[0].count_compare": 0},
+                         "_note": "Super row 15736#0 (GB1, retired from RC (144) by your card's effect or cost (125), may CB1: "
+                                  "to hand; by Engorge (1026: your vanguard's ability, source with an Engorge row) -> CC1)",
+                         "_close": "INEXACT: the CC1 half checks a VANGUARD's Engorge only (1026); a rear-guard's Engorge "
+                                   "(Desperado / Savage Head on RC) gives no CC (no condition with filters on any source)"}}
+# 043 #0 Nicola Bloom on RC / GC (0.1.10): their 499 sub-event 16 -> two triggers (join 2 each, as 024's Super row): 64 (another
+# of your units placed on RC) and 910 (otherev.c: a unit placed on GC from your hand, fired to all your cards), each with
+# filter 1 = 25143 (same name as this card); the select's filter 9 (Super-only) -> zone 0x130001 (your RC + GC)
+OWN["G-BT10/043"] = {0: {"from": "super:15705#0",
+                         "set": {"triggers[0].join": 2, "triggers[0].event": 64, "triggers[0].grade": 0,
+                                 "triggers[0].filters": 1, "triggers[0].filter": 1, "triggers[0].filter_value": 25143,
+                                 "triggers[1].join": 2, "triggers[1].event": 910, "triggers[1].filters": 1,
+                                 "triggers[1].filter": 1, "triggers[1].filter_value": 25143,
+                                 "steps[0].selects[0].zone": "0x130001", "steps[0].selects[0].filters": 1,
+                                 "steps[0].selects[0].filter2": 0, "steps[0].selects[0].filter2_value": 0},
+                         "_note": "Super row 15705#0 (Bloom RC/GC GB1: another Nicola placed on RC (64) or on GC from hand "
+                                  "(910): up to two Nicola on your RC / GC +4000 / +5000 shield EOT)",
+                         "_close": "INEXACT: GC = placed from HAND only (910; intercepts and GC calls from the deck miss) and "
+                                   "Nicola itself guarding from hand also triggers it (no 'other than this' trigger filter)"}}
+# 049 #0 Fergus (0.1.11 re-import, template map_905_results): number 959 = what step 1's condition 0 finds = EVERY revealed card
+# (no grade test), i.e. "up to 3 to hand"; the text takes ONE card of the lowest grade -> exactly one (0x10001), INEXACT
+OWN["G-BT10/049"] = {0: {"from": "super:15711#0", "clear": ["steps[0].effects[1]"],   # their 905 helper (as the importer)
+                         "set": {"steps[1].selects[0].number": "0x10001"},
+                         "_note": "Super row 15711#0 (placed on RC, discard a grade 1 or less: reveal 3, one to hand, the rest "
+                                  "to the drop)",
+                         "_close": "INEXACT: 'one of the cards with the LOWEST grade' is not checked (any revealed card; their "
+                                   "905 amount2 -9 = lowest grade, no piece; the template's 959 took every revealed card)"}}
+# 013 #2 Unite on GC: Unite = condition 1000 subject 50 (EntryRearguard history >= 2) as 012 #0, which works for RC calls;
+# placed on GC happens on the opponent's turn, where a guard from hand writes no 50 record (vgsim _do_guard; exe unknown)
+OWN["G-BT10/013"] = {2: {"from": "super:15583#2",
+                         "_note": "Super row 15583#2 (Unite, placed on GC, may put a RG on the deck bottom: +15000 shield)",
+                         "_close": "INEXACT: Unite counts EntryRearguard (history 50) only and a guard writes none (exe: "
+                                   "FightActCallGuardian / PutGuardian / Intercept write no record, g-engine 2026-11-26; vgsim "
+                                   "matches), so it cannot be true on GC: waits for a GC-call count piece"}}
 # 2026-11-26 c3-builder-b (G-BT10 0.1.1): Engorge cluster (engorged = hidden marker row keyword 201, importer STATES)
 ENGORGED_MARKER = {"from": "D-BT05/039#1", "set": {"keyword": 201, "kind": 0}, "_note": "engorged (state 1) marker row: keyword 201",
                    "_close": "exact"}
@@ -199,11 +339,22 @@ OWN.update({
                                  "(gc1.c reads the effect's targets; only 0x210000 is proven, G-TCB01)"}},
     # Rusher Erasmo #1: "when this unit is engorged and retired from RC": the marker row is gone once the card leaves RC, and
     # no condition reads "was engorged when it left"; the row fires on every retire from RC
-    "G-BT10/064": {1: {"from": "super:15726#1",
-                       "_note": "Super row 15726#1 (their cond 802 count 16 -> gc1.c 1074 'from RC'); the engorged part is lost",
+    "G-BT10/064": {1: {"from": "super:15726#1", "set": {"steps[0].conditions_count": 0},   # their 802 count 16 = "engorged" (no
+                       # piece); 0.1.10 template flags it, the old 1074 'from RC' was redundant with event 144 (retired from RC)
+                       "_note": "Super row 15726#1 (retired from RC, event 144; their cond 802 count 16 'was engorged' dropped)",
                        "_close": "INEXACT: fires on any retire from RC; 'engorged' needs a g-engine piece (the state at the "
                                  "moment the unit left RC, e.g. 1078 count kept on the card's last instance)"}},
 })
+
+# g-gaps 2026-11-30 (helper h-bt1x, lead g-gaps-4): hand rows proven by forced tests (vgsim tests/test_g_gaps_bt10_20261129.py;
+# report bench_ggaps/rows/g_bt10_raging_clash_of_the_blade_fangs_report.md). 002#1 held: its 1094 0x0204 counts the cost's discard, exe record unread.
+import g_gaps_rows as _GG   # noqa: E402
+_GG_UNPROVEN = set()   # g-gaps-7 2026-11-30: 002#1 proven (exe: discard cost -> FightActDiscard 0x14031f150 writes type 2, 0x14033175a)
+for _c, _e in _GG.ROWS.items():
+    OWN.setdefault(_c, {}).update({_i: _r for _i, _r in _e.items() if f"{_c}#{_i}" not in _GG_UNPROVEN})
+for _t, _b in getattr(_GG, "TWINS", {}).items():
+    if _b in _GG.ROWS:
+        OWN.setdefault(_t, {}).update({_i: _r for _i, _r in _GG.ROWS[_b].items() if f"{_b}#{_i}" not in _GG_UNPROVEN})
 
 HAND = {}
 for src in (_super(), _auto_legion(), _g_units(), _with_remaps(OWN)):
@@ -217,13 +368,91 @@ for _c, _i in (("G-BT10/007", 1), ("G-BT10/015", 0), ("G-BT10/016", 0), ("G-BT10
     HAND[_c][_i] = {**_e, "set": {**_e.get("set", {}), "steps[1].selects[0].chooser": 256},
                     "_close": "exact (Engorge as G-TCB01: chooser 256 = choose one or more; probe c3b_bt10_engorge_probe.py)"}
 
+# Counter Charge (0.1.8 probe: 027 "Counter Charge 0"): the Super's CC = action 6 on target 1, no select -> flips nothing
+# (G-BT07 0.1.6 finding). Retail shape (DZ-BT01/013 #1, all 226 retail CC rows): select 0x70003 (face-down damage) number
+# (N << 16) | 1 + action 6 on 0x1b0000, ALONE in its step. Shared steps: the CC moves to a new last step, the other effect
+# into slot 0 (G-BT07 _CC_SPLIT). key -> (CC step, N, kept slot-0 effect or None = CC was the last effect)
+_CC_ALONE = {"15592#1": (0, 1), "15695#1": (1, 1), "15712#1": (0, 1), "15736#0": (1, 1), "15756#0": (0, 2)}
+_SHIELD5K = dict(index=0, action=2, target="0x210000", amount=5000, duration=2)
+_SC1_0 = dict(index=0, action=7, target=1, amount=1, duration=0)
+_CC_SPLIT = {"15591#1": (0, 2, _SHIELD5K), "15780#1": (0, 2, _SHIELD5K), "15597#1": (0, 1, _SC1_0),
+             "15706#0": (0, 1, _SC1_0), "15577#3": (0, 1, None), "15773#3": (0, 1, None)}
+_SUPER_STEPS = {"15591#1": 1, "15780#1": 1, "15597#1": 1, "15706#0": 2, "15577#3": 1, "15773#3": 1}
+for _encs in HAND.values():
+    for _i, _e in list(_encs.items()):
+        _k = str(_e.get("from", ""))[6:]
+        _set = dict(_e.get("set", {}))
+        if _k in _CC_ALONE:
+            _s, _n = _CC_ALONE[_k]
+            _set.update({**at(f"steps[{_s}].selects[0]", index=0, zone="0x70003", number=hex((_n << 16) | 1)),
+                         f"steps[{_s}].selects_count": 1,
+                         **at(f"steps[{_s}].effects[0]", target="0x1b0000", amount=0)})
+        elif _k in _CC_SPLIT:
+            _s, _n, _keep = _CC_SPLIT[_k]
+            _new = _SUPER_STEPS[_k]
+            _set.update({"steps": _new + 1, f"steps[{_s}].effects_count": 1,
+                         f"steps[{_new}].conditions_count": 0, f"steps[{_new}].costs_count": 0,
+                         f"steps[{_new}].selects_count": 1, f"steps[{_new}].effects_count": 1,
+                         **at(f"steps[{_new}].selects[0]", index=0, zone="0x70003", number=hex((_n << 16) | 1)),
+                         **at(f"steps[{_new}].effects[0]", index=0, action=6, target="0x1b0000", amount=0)})
+            if _keep:
+                _set.update(at(f"steps[{_s}].effects[0]", **_keep))
+        else:
+            continue
+        _encs[_i] = {**_e, "set": _set,
+                     "_note": _e.get("_note", "") + "; CC in the retail shape (select 0x70003 + action 6 on 0x1b, alone in its step)"}
+
 HIDDEN = _super_hidden()
+HIDDEN["G-BT10/077"] = [_GG.HIDDEN["G-BT10/077"][2]]   # g-gaps: the helper's row 2 (row-indexed) = first hidden row after #0 / #1
 HIDDEN["G-BT10/066"] = [dict(ENGORGED_MARKER)]          # row 1: the marker 066 grants
 # Keyword markers (G-BT06 lesson): cards printing a keyword whose row holds GB (or is text only) so filter 8 missed them;
 # a no-effect kind-1 row carries the keyword (Rush 51: 040 / 091 / 096 #1 read it; Unite 59; Bloom 52)
-for _kw, _name, _codes in ((51, "Rush", ("009", "090", "094", "100")), (59, "Unite", ("027",)), (52, "Bloom", ("043",))):
+# 046 (0.1.8 probe): Brave on its GB1 CONT row (header 15) -> 024 Hallborn's filter 8 = 57 never saw the set's grade 2 Brave
+for _kw, _name, _codes in ((51, "Rush", ("009", "090", "094", "100")), (59, "Unite", ("027",)), (52, "Bloom", ("043",)),
+                           (57, "Brave", ("046",))):
     for _c in _codes:
         HIDDEN.setdefault(f"G-BT10/{_c}", []).append(
             {"from": "D-BT05/039#1", "set": {"keyword": _kw}, "_close": "exact",
              "_note": f"{_name} marker row: keyword {_kw} (filter 8 = {_kw} reads it)"})
+# 2026-12-09 (vgsim delayed-self-move): 082 Hitodama Handler #1 puts itself into soul as cost and calls Hyakki Vogue "Reverse";
+# Super's action 65 held #2 on this card (0x230000), which already left RC. Grant #2 onto the called unit (0x6b0000) with
+# event 70 scope 2 on RC acting on "this unit" (0x210000).
+HAND["G-BT10/082"][1] = {**HAND["G-BT10/082"][1],
+                         "set": {**HAND["G-BT10/082"][1].get("set", {}),
+                                 "steps[1].effects[0].action": 88, "steps[1].effects[0].target": "0x6b0000",
+                                 "steps[1].effects[0].duration": 1},
+                         "_note": HAND["G-BT10/082"][1].get("_note", "") + "; grant #2 to called unit (88 on 0x6b0000)",
+                         "_close": "exact (action 88 grants EOT deck-bottom to called unit; self moved as cost)"}
+HIDDEN["G-BT10/082"][0] = {**HIDDEN["G-BT10/082"][0],
+                           "set": {**HIDDEN["G-BT10/082"][0].get("set", {}),
+                                   "kind": 0, "circle_count": 1, "circle": 2,
+                                   "triggers[0].event": 70, "triggers[0].scope": 2,
+                                   "steps[0].effects[0].target": "0x210000"},
+                           "_note": HIDDEN["G-BT10/082"][0].get("_note", "") + "; granted EOT row on RC acting on self (0x210000)",
+                           "_close": "exact"}
+# Restore direct-card fixes (Teruka Resist stage_teruka_resist.py + stage_gc_grant.py) so apply_hand preserves them:
+HAND["G-BT10/014"][1] = {**HAND["G-BT10/014"][1],
+                         "set": {**HAND["G-BT10/014"][1].get("set", {}),
+                                 **{f"steps[0].effects[1].{k}": 0 for k in ("action", "target", "amount", "duration", "cond_kind", "cond_count")}},
+                         "_note": HAND["G-BT10/014"][1].get("_note", "") + " | 2026-12-07 night gc-grant review: steps[0].effects[1] (88) emptied",
+                         "_close": "INEXACT: the two rear-guards' 'retired -> hand' is not built (a GC -> other unit grant cannot fire in game; parked); the rest exact"}
+HAND["G-BT10/036"][2] = {"from": "D-BT05/039#1", "set": {"keyword": 0}, "_fallback": True,
+                         "_note": "text only (2026-12-07 night gc-grant review): it was super:15698#2; its effect gives the other guardians' 'retired from GC -> deck bottom' (CONT grant) with action 88 from the GC",
+                         "_close": "INEXACT: text only (a GC -> other unit grant cannot fire in game; parked)"}
+HIDDEN["G-BT10/083"][0] = {**HIDDEN["G-BT10/083"][0],
+                           "set": {**HIDDEN["G-BT10/083"][0].get("set", {}), "steps[0].effects[0].action": 14},
+                           "_note": "Super mod hidden row G-BT10/083#3 (granted by #1, action 18): '{CONT}{RC}: Resist' = action 14 on this unit (status 8 CannotChoice)",
+                           "_close": "exact (checked by the tools: vgsim row_reach + test_c2_keywords Resist; not seen in game)"}
 STATS = {}
+
+# 2026-12-11 user bug (1.8.54-T): Yasuie Gouma (G-BT10/008 #1) calls face-up "Yasuie" G units to RC, and they stayed there: the exe's
+# end phase (FightEndPhase 0x1400dac20 state 3) unstrides only the VC G unit. Every Yasuie G unit (Gouma 008/S06, Tenma TCB02/004,
+# S01 + BT10/S16, Genma BT13/010/S06) gets this hidden row LAST (no row index moves): retail D-BT13/067#1 (RC, end of your turn,
+# this unit) with action 207 = gc1.c gc1_unstride_207_effect, a G unit off the VC -> its G zone face up (no 1946 GB tally).
+# vgsim test_yasuie_gouma_home_20261211.
+GUNIT_HOME = {"from": "D-BT13/067#1", "set": {"steps[0].effects[0].action": 207},
+              "_note": "2026-12-11: retail D-BT13/067#1 (RC, end of your turn, this unit) with 207: a G unit on RC goes to the G zone "
+                       "face up (gc1.c 207 off VC); the reminder text of Yasuie Gouma G-BT10/008 #1",
+              "_close": "exact (checked by the tools: vgsim test_yasuie_gouma_home_20261211; not seen in game)"}
+for _c in ('G-BT10/008', 'G-BT10/S06', 'G-BT10/S16'):
+    HIDDEN[_c] = list(HIDDEN.get(_c) or []) + [dict(GUNIT_HOME)]

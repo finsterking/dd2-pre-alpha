@@ -1,4 +1,4 @@
-"""g-engine P3 (2026-11-26, gc1.c GC1_P3): actions 966 / 967 -> status 620 / 621. The exe's choose test 0x140117d60 runs only in
+"""g-engine P3 (2026-11-26, gc1.c GC1_P3): actions 1969 / 970 (were 966 / 967 until 2026-11-27: pr04.c owns 966) -> status 620 / 621. The exe's choose test 0x140117d60 runs only in
 the effect executor's target purge (query flag 0x606 has no writer): the unit can be chosen and the effect does nothing to it."""
 import unittest
 from unittest import mock
@@ -9,7 +9,7 @@ from vgsim.tests.test_gfix_engine4_20261121 import _game, _unit, setUpModule  # 
 
 
 class OwnerResist620(unittest.TestCase):
-    @ti.covers(("action", 966))
+    @ti.covers(("action", 1969))
     def test_owner_effects_purged_opponent_not(self):
         g = _game()
         u = _unit(g, 0, 1)
@@ -25,7 +25,7 @@ class OwnerResist620(unittest.TestCase):
 class TriggerResist621(unittest.TestCase):
     """status 621: a trigger effect of the unit's owner gives it nothing (critical and power); another unit still gets them."""
 
-    @ti.covers(("action", 967))
+    @ti.covers(("action", 1970))
     def test_critical_trigger_gives_nothing(self):
         from vgsim import carddb as cdb
         from vgsim.engine import Trig

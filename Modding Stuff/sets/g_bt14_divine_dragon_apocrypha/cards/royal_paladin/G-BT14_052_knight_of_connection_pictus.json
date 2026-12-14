@@ -1,0 +1,77 @@
+{
+  "code": "G-BT14/052",
+  "id": 26452,
+  "base": "BT03/018",
+  "ability_table": "BT09",
+  "name": "Knight of Connection, Pictus",
+  "name_jp": "連接の騎士 ピクトス",
+  "reading_jp": "連接の騎士 ピクトス",
+  "flavor": "",
+  "illustrator": "ミヤジマハル",
+  "art": "../../art/printed/G-BT14_052_en.png",
+  "art_jp": "../../art/printed/G-BT14_052_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17571#0",
+      "set": {
+        "steps[0].selects[0].filter_value": 416,
+        "triggers[1].join": 2,
+        "triggers[1].scope": 1,
+        "steps[1].conditions[0].kind": 269,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].effects[0].action": 132,
+        "steps[2].conditions[0].zone": "0x210000",
+        "steps[2].conditions[0].filters": 1,
+        "steps[2].conditions[0].filter": 907,
+        "steps[2].conditions[0].filter_value": 124,
+        "steps[2].conditions[0].kind": 5,
+        "steps[2].conditions[0].count": 0
+      },
+      "_note": "placed on VC (1) or RC (2), [discard a card] you may pay: search for up to one Altmile card (part 416), reveal it (8); 'if this unit is placed on VC' = retail condition 269 (this card is your vanguard): ride it as {STAND} (their 1029 = retail 132); 'if this unit is placed on RC' = kind 5 on this unit + filter 907 = 0x7C: into your hand (10); shuffle (12)",
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {VC} or {RC}, you may pay the cost. If you do, search your deck for up to one card with \"Altmile\" in its card name, reveal it, if this unit is placed on {VC}, ride that card on {VC} as {STAND}, and if this unit is placed on {RC}, put it into your hand. Shuffle your deck.",
+      "text_jp": "{AUTO}：[あなたの手札から１枚選び、捨てる]このユニットが{VC}か{RC}に登場した時、コストを払ってよい。払ったら、あなたの山札から「アルトマイル」を含むカードを１枚まで探し、公開し、このユニットが{VC}に登場したなら、そのカードを{VC}に{STAND}でライドし、{RC}に登場したなら、手札に加える。山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "super:17571#1",
+      "_note": "Super mod row G-BT14/052#1 (their card 17571), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{{RC}}{GB:1} Brave (Active when you have three or less cards in your hand):At the beginning of your battle phase, this unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}勇敢（あなたの手札が３枚以下で有効）：あなたのバトルフェイズ開始時、そのターン中、このユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT14_052EN",
+    "base_score": 203
+  }
+}

@@ -1,6 +1,6 @@
 # VINTAGE-PR04 ability checklist
 
-hand: 38, exact: 11, approx: 1
+hand: 39, exact: 11
 
 ## FC01/001 Steel Spear Liberator, Bleoberis (gold_paladin, G3)
 - [hand] #0 {AUTO}{LB:4}(This ability is active if you have four or more damage):[{CB:1}] When a 《Gold Paladin》 rides this unit, you may pay the cost. If you do, look at up
@@ -22,6 +22,9 @@ hand: 38, exact: 11, approx: 1
 ## MB/004 Shine Spear Liberator, Reinet (gold_paladin, G2)
 - [hand] #0 {AUTO}{{VC}/{RC}}:[{CB:1}] When this unit's attack hits a vanguard, you may pay the cost. If you do, look at up to five cards from the top of your deck, search 
 
+## MB/005 Dimensional Robo, Kaisergrader (dimension_police, G1)
+- [hand] #0 {ACT}{{RC}}:[{CB:1} & Choose a grade 3 《Dimension Police》 from your hand, and discard it & Put this unit into your soul] If you have a "Dimensional Robo, Kaizar
+
 ## MB/007 Apprentice Idol, Karen (bermuda_triangle, G1)
 - [hand] #0 {AUTO}:[{CB:1}, {SB:1}] When this unit is returned to your hand from {RC}, if you have a 《Bermuda Triangle》 vanguard, you may pay the cost. If you do, draw a ca
 
@@ -32,8 +35,7 @@ hand: 38, exact: 11, approx: 1
 - [exact] #0 {AUTO}{{VC}/{RC}}:[{CB:1}] When this unit attacks, you may pay the cost. If you do, this unit gets {POWER}3000 until end of that battle.
 
 ## PR/0076 Epitome of Knowledge, Silvest (great_nature, G4)
-- [approx] #0 {CONT}:This card cannot be put in a deck after February 28, 2013.  -- APPROX: nothing to do in a fight; the deck builder does not enforce the date
-- [hand] #1 {AUTO}{{VC}}:When this unit attacks a vanguard, if the number of <<Great Nature>> rear-guards you have is three or more, this unit gets {POWER}10000 until end o  -- exact
+- [hand] #0 {AUTO}{{VC}}:When this unit attacks a vanguard, if the number of <<Great Nature>> rear-guards you have is three or more, this unit gets {POWER}10000 until end o  -- exact
 
 ## PR/0077EN Star-vader, Dark Band Dragon (link_joker, G3)
 - [hand] #0 {ACT}{{VC}}{LB:4}(This ability is active if you have four or more damage):[{CB:1}-card with "Star-vader" in its card name] Choose one of your opponent's rear-gu
@@ -115,5 +117,5 @@ hand: 38, exact: 11, approx: 1
 
 ## VZ/001 Blaster Blade Burst (royal_paladin, G3)
 - [hand] #0 {CONT}{{VC}}:This unit cannot be boosted ({i:38}) by your units.
-- [hand] #1 {AUTO}{{VC}}:[{CB:2}-《Royal Paladin》] When this unit attacks a vanguard, you may pay the cost. If you do, increase this unit's {i:11} by the total original {i:1  -- exact (engine pr04.c action 966; add-on engines only, from the engine build that ships pr04.c)
+- [hand] #1 {AUTO}{{VC}}:[{CB:2}-《Royal Paladin》] When this unit attacks a vanguard, you may pay the cost. If you do, increase this unit's {i:11} by the total original {i:1  -- exact (engine pr04.c action 1966; add-on engines only, from the engine build that ships pr04.c)
 - [exact] #2 {AUTO}{{VC}}:When this unit attacks a vanguard, this unit gets {POWER}3000 until end of that battle.

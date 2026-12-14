@@ -1,0 +1,64 @@
+{
+  "code": "G-FC04/001",
+  "id": 25301,
+  "base": "BT03/018",
+  "ability_table": "BT09",
+  "name": "Divine Knight of Condensed Light, Olbius Avalon",
+  "name_jp": "集光の聖騎士 オルビウス・アヴァロン",
+  "reading_jp": "集光の聖騎士 オルビウス・アヴァロン",
+  "flavor": "",
+  "illustrator": "竜徹",
+  "art": "../../art/printed/G-FC04_001_en.png",
+  "art_jp": "../../art/printed/G-FC04_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:15971#1",
+      "_note": "Super mod row G-FC04/001#1 (their card 15971), imported as is; remapped keyword = 29, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, active_value = 8",
+      "set": {
+        "keyword": 29,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "active_value": 8
+      },
+      "text": "{AUTO}{{VC}}{GB:8}:{CB:1} When this unit attacks a vanguard, you may pay the cost. If you do, search your deck for up to five cards, call them to separate {RC}, and until end of turn, they get {POWER}4000, and this unit gets {CRIT}1. Shuffle your deck.",
+      "text_jp": "{AUTO}【{VC}】{GB:8}：[{CB:1}]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、あなたの山札から５枚まで探し、別々の{RC}にコールし、そのターン中、{POWER}4000し、このユニットの{CRIT}１。山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "gfc04_001",
+    "base_score": 203
+  }
+}

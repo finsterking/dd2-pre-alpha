@@ -66,6 +66,9 @@ KEYWORD = {1: ("Sentinel (deck-building marker)", "known"),
            201: ("engorged marker row (import_super STATES: granted by action 88 until end of turn; " + LABEL + ")", "known"),
            202: ("charging marker row (import_super STATES: the end-of-battle deck-bottom rule; " + LABEL + ")", "known")}
 KIND[8] = ("stride skill (Stride Step): its cost row is paid, then the G unit strides (Game.stride)", "exe")
+for _kw in (70, 146, 147, 148, 149, 204, 205):            # 2026-12-07: header keywords above 34 the engine opens as keyword 0
+    KEYWORD.setdefault(_kw, ("open as keyword 0 (his ms3_kw_active, KW_OPEN 50-99 / 146-255; Engine._gates_ok kw_gate_open)",
+                             "known"))
 TABLES = {"kind": KIND, "keyword": KEYWORD, "event": None, "condition": ip.CONDITIONS, "cost": ip.COSTS,
           "action": ip.ACTIONS, "zone high": ip.ZONE_HI, "zone low": ip.ZONE_LO, "filter": ip.FILTERS,
           "select mode": ip.MODES, "duration": ip.DURATIONS}

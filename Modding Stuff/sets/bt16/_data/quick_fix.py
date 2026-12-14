@@ -17,7 +17,7 @@ GAME = HERE.parents[3]
 PIPE = HERE.parents[2] / "tools" / "mod_pipeline"
 PY = [sys.executable, "-E", "-X", "utf8"]
 MOD_ID = "vintage_bt16"
-MOD = GAME / "mods" / MOD_ID / "mod.json"
+MOD = GAME / "Modding Stuff" / "source" / "mods" / MOD_ID / "mod.json"
 TD16_LIST = ("TD16/001:1,TD16/002:4,TD16/003:2,TD16/004:4,TD16/005:1,TD16/006:1,TD16/007:4,TD16/008:2,TD16/009:4,TD16/010:4,"
              "TD16/011:4,TD16/012:2,TD16/013:1,TD16/014:4,TD16/015:4,TD16/016:4,TD16/017:4")   # en.cf-vanguard.com/products/td16
 PACK = {"sort": "1016", "featured": ["BT16/001", "BT16/002", "BT16/003"],
@@ -49,7 +49,7 @@ def main():
     run("build_mods.py", version)
     run("check_refs.py")              # a missing scheduled / granted row crashes the game
     pack = HERE.parent / "pack"
-    cards = GAME / "mods" / MOD_ID / "data" / "cards.json"
+    cards = GAME / "Modding Stuff" / "source" / "mods" / MOD_ID / "data" / "cards.json"
     run(str(PIPE / "add_deck.py"), "--code", "TD16", "--cards", str(cards), "--key", "TD16/001", "--first", "TD16/013",
         "--clan", "Gold Paladin", "--name-en", "[TD16] Divine Judgment of the Bluish Flames", "--name-jp", "【TD16】\\n聖裁の青き炎",
         "--desc-en", "Trial deck with Gold Paladin Liberators. (fan-made)",

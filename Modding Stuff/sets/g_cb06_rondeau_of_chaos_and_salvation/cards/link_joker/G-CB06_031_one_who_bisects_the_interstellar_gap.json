@@ -1,0 +1,66 @@
+{
+  "code": "G-CB06/031",
+  "id": 24923,
+  "base": "BT09/031",
+  "ability_table": "BT09",
+  "name": "One who Bisects the Interstellar Gap",
+  "name_jp": "星間を両断する者",
+  "reading_jp": "星間を両断する者",
+  "flavor": "",
+  "illustrator": "I☆LA",
+  "art": "../../art/printed/G-CB06_031_en.png",
+  "art_jp": "../../art/printed/G-CB06_031_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 27,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16999#0",
+      "_note": "Super mod row G-CB06/031#0 (their card 16999), imported as is; remapped steps[0].effects[0].action = 906",
+      "set": {
+        "steps[0].effects[0].action": 906
+      },
+      "text": "{AUTO}{{RC}}:[{CB:1}] When this unit's attack hits a vanguard, you may pay the cost. If you do, choose a locked card, and that card cannot be unlocked during your opponent's next end phase.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、呪縛カードを１枚選び、そのカードは次の相手のエンドフェイズに解呪できない。",
+      "_hand": true
+    },
+    {
+      "from": "super:16999#1",
+      "_note": "Super mod row G-CB06/031#1 (their card 16999), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{{VC}/{RC}}{GB:1}:When this unit attacks a vanguard, this unit gets {POWER}4000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】{GB:1}：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Fairy"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCB06_031EN",
+    "base_score": 139
+  }
+}

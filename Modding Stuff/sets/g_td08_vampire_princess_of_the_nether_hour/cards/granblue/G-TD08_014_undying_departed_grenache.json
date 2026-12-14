@@ -42,12 +42,14 @@
     },
     {
       "from": "super:12490#2",
-      "_note": "Super mod row G-TD08/014#2 (their card 12490), imported as is; remapped steps[0].conditions[0].kind = 1074, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "_note": "Super mod row G-TD08/014#2 (their card 12490), imported as is; remapped steps[0].conditions[0].kind = 1074, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0; event 412 (hollowed unit retired) for 'by the hollow ability'",
       "set": {
-        "steps[0].conditions[0].kind": 1074,
+        "steps[0].conditions[0].kind": 0,
         "steps[0].conditions[0].count": 0,
-        "steps[0].conditions[0].count_compare": 0
+        "steps[0].conditions[0].count_compare": 0,
+        "triggers[0].event": 412
       },
+      "_close": "INEXACT (shortcut): a hollowed unit retired by any other effect counts too (as G-BT06/019 #3)",
       "text": "{AUTO}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):When this unit is put into the drop zone from {RC} due to the effect of the hollow ability, {CC:2}.",
       "text_jp": "{AUTO}{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）：亡霊能力の効果で、このユニットが{RC}からドロップゾーンに置かれた時、{CC:2}。",
       "_hand": true

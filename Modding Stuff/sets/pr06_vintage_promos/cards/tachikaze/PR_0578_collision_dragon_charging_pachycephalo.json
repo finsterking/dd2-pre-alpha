@@ -28,7 +28,7 @@
   "abilities": [
     {
       "from": "super:17336#0",
-      "_note": "Super mod row PR/0578#0 (their card 17336), imported as is; remapped steps[2].conditions[0].kind = 59, steps[2].conditions[0].zone = 0, steps[2].conditions[0].subject_value = 0, steps[2].conditions[0].count = 0, steps[2].conditions[0].count_compare = 0, steps[2].effects[0].action = 88, steps[2].effects[0].amount = __STATE1__, steps[2].effects_count = 2, steps[2].effects[1].index = 1, steps[2].effects[1].action = 919, steps[2].effects[1].target = 0x210000",
+      "_note": "Super mod row PR/0578#0 (their card 17336), imported as is; remapped steps[2].conditions[0].kind = 59, steps[2].conditions[0].zone = 0, steps[2].conditions[0].subject_value = 0, steps[2].conditions[0].count = 0, steps[2].conditions[0].count_compare = 0, steps[2].effects[0].action = 88, steps[2].effects[0].amount = __STATE1__, steps[2].effects_count = 2, steps[2].effects[1].index = 1, steps[2].effects[1].action = 919, steps[2].effects[1].target = 0x210000; chooser 256 on the any-number retire (was missing)",
       "clear": [
         "steps[0].effects[0]"
       ],
@@ -43,7 +43,8 @@
         "steps[2].effects_count": 2,
         "steps[2].effects[1].index": 1,
         "steps[2].effects[1].action": 919,
-        "steps[2].effects[1].target": "0x210000"
+        "steps[2].effects[1].target": "0x210000",
+        "steps[1].selects[0].chooser": 256
       },
       "text": "{AUTO}{{VC}/{RC}}:Engorge (When this unit attacks, you may retire one or more of your other rear-guards. If you do, it is engorged until end of turn)",
       "text_jp": "{AUTO}【{VC}/{RC}】：暴喰（アタック時、他のあなたのリアガードを１枚以上退却させてよい。退却させたら、そのターン中、暴喰状態になる）",
@@ -78,7 +79,8 @@
     {
       "from": "D-BT05/039#1",
       "set": {
-        "keyword": 201
+        "keyword": 201,
+        "kind": 0
       },
       "_note": "engorged (state 1) marker row: keyword 201",
       "text": "",

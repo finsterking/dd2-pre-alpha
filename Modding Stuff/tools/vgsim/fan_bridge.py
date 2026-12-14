@@ -25,6 +25,7 @@ CARDS_FILE = cdb.GAME / "vgdd2_ai_cards.txt"
 MEM_KEYS, MEM_BYTES = 512, 1 << 20
 HIDDEN = ("deck", "hand", "ride_deck", "looked")
 HOW = {1: "public", 2: "revealed", 3: "looked", 4: "moved", 5: "own"}
+FROM_MARK = {"hand": 9, "deck": 8, "looked": 20}   # aibridge.c AI_HAND / AI_DECK / AI_LOOK
 
 _CARDS = None
 
@@ -135,16 +136,45 @@ class Notebook:
         self.g = g
         self.notes = ({}, {})                   # [observer] uid -> dict(id, side, zone, pos, sure, how, turn)
         self.last = {}                          # uid -> (zone, owner) at the last scan (moves that skip _move)
+        self.marks = ({}, {})                   # [observer] uid -> dict(kind, from, turn) (aibridge.c deck marks)
         orig = g._move
 
         def _move(uid, zone, pos=None):
             ins = g.inst.get(uid)
             before = (ins.zone, ins.pos, self.visible_all(ins)) if ins is not None else None
             r = orig(uid, zone, pos)
+            if before is not None:
+                self._mark_move(uid, ins, zone, before)
             if before is not None and uid in g.inst:
                 self.moved(g.inst[uid], before)
             return r
         g._move = _move
+
+        orig_shuffle = g.shuffle
+
+        def _shuffle(i):
+            r = orig_shuffle(i)
+            if i in (0, 1):
+                for o in (0, 1):
+                    for u in [u for u in self.marks[o] if u not in g.inst or g.inst[u].owner == i]:
+                        del self.marks[o][u]
+            return r
+        g.shuffle = _shuffle
+
+        orig_ret = g.return_looked
+
+        def _return_looked(i):
+            returned = list(g.p[i].looked) if i in (0, 1) else []
+            r = orig_ret(i)
+            if self.live() and i in (0, 1):
+                o = 1 - i
+                for u in returned:
+                    ins = g.inst.get(u)
+                    if ins is not None and ins.owner == i and ins.zone == "deck":
+                        if not self.visible(o, ins) and self.marks[o].get(u, {}).get("kind") != "hand":
+                            self.marks[o][u] = {"kind": "looked", "from": FROM_MARK["deck"], "turn": g.turn}
+            return r
+        g.return_looked = _return_looked
 
     def live(self):
         return self.g.turn >= 1                # aibridge.c: nothing before turn 1 (setup, opening hands, mulligans)
@@ -212,6 +242,42 @@ class Notebook:
                 n = self.notes[o].get(uid)
                 if not (n and n["id"] == ins.cid and n["zone"] == self.epos(ins) and n["sure"]):
                     self.put(o, ins, 5 if ins.owner == o else 1)
+
+    def _mark_move(self, uid, ins, req_zone, before):
+        """Mirror aibridge.c v10.6.300 deck marks: owner puts an unknown card onto top or bottom of own deck."""
+        if not self.live():
+            return
+        pre_zone, _ppos, pvis = before
+        for o in (0, 1):
+            self.marks[o].pop(uid, None)
+        if uid not in self.g.inst or ins.zone != "deck" or pre_zone not in FROM_MARK:
+            return
+        side = ins.owner
+        if side not in (0, 1):
+            return
+        o = 1 - side
+        if self.visible(o, ins) or pvis[o]:
+            return
+        front = req_zone != "deck_bottom"
+        kind = "bottom" if not front else ("hand" if pre_zone == "hand" else "kept")
+        self.marks[o][uid] = {"kind": kind, "from": FROM_MARK[pre_zone], "turn": self.g.turn}
+
+    def deck_marks(self, observer, rel_side=1):
+        """Deck marks `observer` holds on `rel_side`'s deck (0 = self, 1 = opp), top first (pos 0 = top)."""
+        if observer not in (0, 1) or rel_side != 1:
+            return []
+        owner = 1 - observer
+        deck = self.g.p[owner].deck
+        idx_of = {u: len(deck) - 1 - idx for idx, u in enumerate(deck)}
+        out = []
+        for u, m in list(self.marks[observer].items()):
+            ins = self.g.inst.get(u)
+            if ins is None or ins.owner != owner or ins.zone != "deck" or u not in idx_of:
+                del self.marks[observer][u]
+                continue
+            out.append({"pos": idx_of[u], "how": m["kind"], "from": m["from"], "turn": m["turn"]})
+        out.sort(key=lambda x: x["pos"])
+        return out
 
     def listing(self, o):
         self.scan(o)
@@ -286,5 +352,13 @@ def fan_table(player):
     def notes(*a):
         return to_lua(L, notebook(player.g).listing(player.me))
 
+    def deck_marks(rel=1, *a):
+        if isinstance(rel, bool) or not isinstance(rel, (int, float)) or rel != int(rel):
+            return to_lua(L, [])
+        rel_i = int(rel)
+        if rel_i not in (0, 1):
+            return to_lua(L, [])
+        return to_lua(L, notebook(player.g).deck_marks(player.me, rel_i))
+
     return {"Version": lambda *a: ENGINE_VERSION, "Log": log, "Get": get, "Set": set_, "Card": card, "Self": self_,
-            "Notes": notes, "CanUse": can_use, "Random": random_}
+            "Notes": notes, "DeckMarks": deck_marks, "CanUse": can_use, "Random": random_}

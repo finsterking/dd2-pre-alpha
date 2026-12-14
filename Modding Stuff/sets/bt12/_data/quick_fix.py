@@ -16,7 +16,7 @@ HERE = Path(__file__).resolve().parent
 GAME = HERE.parents[3]
 PIPE = HERE.parents[2] / "tools" / "mod_pipeline"
 PY = [sys.executable, "-E", "-X", "utf8"]
-MOD = GAME / "mods" / "vintage_bt12" / "mod.json"
+MOD = GAME / "Modding Stuff" / "source" / "mods" / "vintage_bt12" / "mod.json"
 
 
 def run(*cmd, cwd=HERE):

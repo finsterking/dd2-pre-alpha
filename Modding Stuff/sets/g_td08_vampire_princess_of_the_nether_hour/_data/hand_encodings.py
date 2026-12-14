@@ -174,3 +174,9 @@ for src in (_super(), _auto_legion(), _g_units(), _with_remaps(OWN)):
 
 HIDDEN = _super_hidden()
 STATS = {}
+
+# ---- 2026-11-26 g-engine (802 re-audit): their cond 802 sub 2 = "due to the effect of the hollow ability" was imported as 1074
+# (from RC) on event 144, so ANY retire from RC drew. As G-BT06/019 #3: event 412 (this hollowed unit is retired from RC), no 1074.
+HAND["G-TD08/014"][2].setdefault("set", {}).update({"triggers[0].event": 412, "steps[0].conditions[0].kind": 0})
+HAND["G-TD08/014"][2]["_note"] = HAND["G-TD08/014"][2].get("_note", "") + "; event 412 (hollowed unit retired) for 'by the hollow ability'"
+HAND["G-TD08/014"][2]["_close"] = "INEXACT (shortcut): a hollowed unit retired by any other effect counts too (as G-BT06/019 #3)"

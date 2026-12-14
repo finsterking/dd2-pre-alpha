@@ -192,15 +192,15 @@ OWN = {
     "G-CB04/028": {0: _tl["G-CB04/028"][0]},
     "G-CB04/029": {0: _tl["G-CB04/029"][0]}, "G-CB04/040": {1: _tl["G-CB04/040"][0],
                    # 040 #0 Progress Second (round 2, gfix-engine-3 19:00): CONT on RC "cannot be put into your deck by your cards with
-                   # Chronoscommand" = action 961 on this card (0x230000), replace 15 / replace_value 469 (Chronoscommand, as 025) -> status
+                   # Chronoscommand" = action 1961 on this card (0x230000), replace 15 / replace_value 469 (Chronoscommand, as 025) -> status
                    # 594 (gc1.c effect_put_deck: your cards with that part leave it out of every deck-put). Frame = 025's CONT on RC
                    0: {"from": "super:14635#0", "clear": ["steps[0].effects[1]"],
                        "set": {"keyword": 0, "steps[0].conditions_count": 0, "steps[0].effects_count": 1,
-                               **at("steps[0].effects[0]", target="0x230000", action=961, amount=0, amount2=0, duration=0,
+                               **at("steps[0].effects[0]", target="0x230000", action=1961, amount=0, amount2=0, duration=0,
                                     replace=15, replace_value=469)},
-                       "_note": "CONT RC: action 961 on this card, pair (15, part 469 Chronoscommand) -> status 594: not put into "
+                       "_note": "CONT RC: action 1961 on this card, pair (15, part 469 Chronoscommand) -> status 594: not put into "
                                 "your deck by your Chronoscommand cards' effects (gc1.c, G test engine)",
-                       "_close": "exact (G test engine action 961 / status 594); a granted / delayed row counts its holder as the "
+                       "_close": "exact (G test engine action 1961 / status 594); a granted / delayed row counts its holder as the "
                                  "source (gfix-engine-3 shortcut)"}},
     # 025 Ishme: their 924 "can attack from the back row" = retail action 21 (any back RC, D-BT04/013#1; gfix-engine E7 answer)
     "G-CB04/025": {0: {"from": "super:14635#0", "set": {"steps[0].effects[1].action": 21, "steps[0].effects[1].amount2": 0},
@@ -336,7 +336,7 @@ for _c, _note in (("G-CB04/010", "grant of row 1 until end of that battle restor
 # step, retail shape (0x70003 + action 6, DZ-BT04/041#1:1)
 HIDDEN["G-CB04/010"] = [{"from": "super:14620#1", "steps": {"2": "DZ-BT04/041#1:1"},
                          "set": {"steps": 3, "steps[2].conditions_count": 1,
-                                 **at("steps[2].conditions[0]", kind=5, zone="0x4b0001", filters=1, filter=7, filter_value=34,
+                                 **at("steps[2].conditions[0]", kind=5, zone="0x4b0001", filters=1, filter=7, filter_value=127,
                                       filter2=0, filter2_value=0, count=0, count_compare=0)},
                          "_note": "Super row 14620#1 (granted): deck up to two revealed, one bound, rest to drop, shuffle; bound "
                                   "card a Zodiac Time Beast (kind 5 on 0x4B0001, race 34) -> CC1 (DZ-BT04/041 step)",
@@ -355,14 +355,14 @@ HAND["G-CB04/041"] = {0: _with_remaps({"x": {0: {
     "_note": "Super row 14651#0 (bound from RC: 128 + 1074; Gear Colossus VG, bind >= 4; soul this): CC1 (action 6), bind >= 6 "
              "-> a bind card to hand, then a hand card bound",
     "_close": "exact (condition 1074, G test engine)"}}})["x"][0]}
-# 003 #1 Gear Groovy (gfix-engine 2026-11-21, G test engine gc1.c action 960; the user's "build it after everything" piece,
+# 003 #1 Gear Groovy (gfix-engine 2026-11-21, G test engine gc1.c action 1960; the user's "build it after everything" piece,
 # wired as the coordinator's task asks): ACT VC 1/turn GB2 [a face-down Gear Groovy face up]; heart Chronojet (step 1, kind 5
 # on 0x360006); up to two face-up <<Gear Dragon>> in your G zone (race 12); 960 notes each one's FIRST AUTO, then two 88
 # grants (this unit, until end of turn) of the placeholder row #3 give those AUTOs instead
 _GG_ROW = 3
 _gg = _with_remaps({"x": {1: {"from": "super:14613#1",
     "set": {"steps[1].selects[0].chooser": 256, "steps[1].effects_count": 3,
-            **at("steps[1].effects[0]", action=960, target="0x1b0000", amount=0, amount2=0, duration=0),
+            **at("steps[1].effects[0]", action=1960, target="0x1b0000", amount=0, amount2=0, duration=0),
             **at("steps[1].effects[1]", index=1, action=88, target="0x210000", amount=_GG_ROW, amount2=0, duration=1),
             **at("steps[1].effects[2]", index=2, action=88, target="0x210000", amount=_GG_ROW, amount2=0, duration=1)},
     "_note": "Super row 14613#1 (their 931) -> test engine 960 + two grants of row 3: this unit gets the first AUTO of up to "

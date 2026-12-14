@@ -1,0 +1,71 @@
+{
+  "code": "G-BT11/024",
+  "id": 25524,
+  "base": "BT07/014",
+  "ability_table": "BT09",
+  "name": "Pulsar, Cruising Dragon",
+  "name_jp": "刻獣 クルージング・ドラゴン",
+  "reading_jp": "刻獣 クルージング・ドラゴン",
+  "flavor": "",
+  "illustrator": "yuukoo009",
+  "art": "../../art/printed/G-BT11_024_en.png",
+  "art_jp": "../../art/printed/G-BT11_024_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 12,
+    "race2": 127,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16185#0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 1011,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].effects[1].action": 88
+      },
+      "_note": "Super row 16185#0: CONT RC GB1, your turn, Chronojet vanguard: +2000 and row #1 (CONT grant = action 18, their 88)",
+      "_close": "exact",
+      "text": "{CONT}{{RC}}{GB:1}:During your turn, if you have a vanguard with \"Chronojet\" in its card name, this unit gets {POWER}2000, and \"{AUTO}{{RC}}:[{CB:1}] When this unit attacks a vanguard, you may pay the cost. If you do, look at three cards from the top of your deck, reveal up to one <<Zodiac Time Beast>> from among them, put it into your hand, and put the rest on the bottom of your deck in any order.\".",
+      "text_jp": "{CONT}【{RC}】{GB:1}：あなたのターン中、あなたの「クロノジェット」を含むヴァンガードがいるなら、このユニットの{POWER}2000し、『{AUTO}【{RC}】：[{CB:1}]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、あなたの山札の上から３枚見て、〈十二支刻獣〉を１枚まで公開し、手札に加え、残りのカードを山札の下に好きな順番で置く。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:16185#1",
+      "_note": "Super mod hidden row G-BT11/024#1 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Dragon",
+      "Zodiac Time Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT11_024EN",
+    "base_score": 137
+  }
+}

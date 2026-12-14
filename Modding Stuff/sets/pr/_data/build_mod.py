@@ -94,7 +94,7 @@ def main():
         sys.exit("Close the game first.")
     version = sys.argv[1]
     specs()
-    info = json.loads((GAME / "mods" / "pr" / "mod.json").read_text(encoding="utf-8-sig"))
+    info = json.loads((GAME / "Modding Stuff" / "source" / "mods" / "pr" / "mod.json").read_text(encoding="utf-8-sig"))
     # the package's order: a promo can copy the row of a promo before it
     order = {c["code"]: i for i, c in enumerate(json.load(open(PACKAGE / "data" / "package.json", encoding="utf-8"))["cards"])}
     files = sorted((str(p) for p in CARDS.glob("*.json")),

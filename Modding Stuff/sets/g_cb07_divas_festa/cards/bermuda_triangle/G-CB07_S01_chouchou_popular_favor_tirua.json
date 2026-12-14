@@ -1,0 +1,87 @@
+{
+  "code": "G-CB07/S01",
+  "id": 26761,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Chouchou Popular Favor, Tirua",
+  "name_jp": "Chouchou 話題騒然 ティルア",
+  "reading_jp": "Chouchou 話題騒然 ティルア",
+  "flavor": "",
+  "illustrator": "かわすみ",
+  "art": "../../art/printed/G-CB07_S01_en.png",
+  "art_jp": "../../art/printed/G-CB07_S01_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:17665#1",
+      "_note": "Super mod row G-CB07/002#1 (their card 17665); 2026-12-07 text_row_gate cost-only fix: the grant is back. Their effect = action 18 on this unit (0x210000) giving row #3 (the CONT); duration 1 as all 21 retail ACT 0x210000 / 18 grants (BT06/006#0)",
+      "_close": "exact (the granted CONT #3 is rebuilt on retail numbers, see #3)",
+      "text": "{ACT}{{VC}}{1/TURN}:[Choose a face down card from your G zone, and turn it face up] This unit gets \"{CONT}{{VC}}:All of the units with \"Chouchou\" in their card names in your front row get {POWER}5000 for each of your open {RC}.\".",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[あなたのＧゾーンから裏のカードを１枚選び、表にする]このユニットは『{CONT}【{VC}】：あなたの、ユニットのいない{RC}１つにつき、あなたの前列の「Chouchou」を含むユニットすべての{POWER}5000。』を得る。",
+      "_hand": true,
+      "set": {
+        "steps[0].effects[0].duration": 1
+      }
+    },
+    {
+      "from": "super:17665#2",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "steps[0].conditions[0].kind": 1095,
+        "steps[0].conditions[0].zone": "0x470002",
+        "steps[1].conditions[0].kind": 61,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].subject_value": 0,
+        "triggers[0].event": 11,
+        "steps[0].conditions_count": 0
+      },
+      "_note": "Super row 17665#2: at the end of the battle this unit attacked (retail event 11, as every printed 'end of the battle' AUTO; their 16 is the DELAYED-row event, which no printed row hears), up to three rear-guards to the deck bottom (41); if this ability put three or more into the deck (retail 61, count 3, >=): {STAND} (17), drive -2 (23). Generation Break 3 = the header keyword 31 the row already has; the importer's second GB test (kind 7 on 0x470002 >= 3 = three face-up cards in the G ZONE) is dropped: it misses the G unit on VC",
+      "text": "{AUTO}{{VC}}{1/TURN}{GB:3}:At the end of the battle that this unit attacked, choose up to three of your rear-guards, and put them on the bottom of your deck in any order. If you put three cards, {STAND} this unit, and it gets drive -2.",
+      "text_jp": "{AUTO}【{VC}】{1/TURN}{GB:3}：このユニットがアタックしたバトルの終了時、あなたのリアガードを３枚まで選び、山札の下に好きな順番で置く。３枚置いたら、このユニットを{STAND}し、ドライブ－２。",
+      "_hand": true
+    },
+    {
+      "from": "DZ-BT01/049#1",
+      "set": {
+        "steps[0].effects[0].target": "0xc0007",
+        "steps[0].effects[0].target_filters": 1,
+        "steps[0].effects[0].target_filter": 2,
+        "steps[0].effects[0].target_filter_value": 506,
+        "steps[0].effects[0].action": 334,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].amount2": 5000
+      },
+      "_note": "the CONT #1 gives (Super 17665#3 rebuilt on retail numbers): the retail granted-CONT row DZ-BT01/049#1 (circle VC) with target 0xC0007 = your front row units + part 506 Chouchou, action 334 = status 1 Power, amount2 5000 per open RC (DZ-LBT01/097). Their action 1000 / part 774 are Super-only",
+      "_close": "exact (action 334 has no retail CONT use; 50 other per-X status-1 Power actions are used in retail CONTs)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-CB07/002"
+}

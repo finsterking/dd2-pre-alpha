@@ -47,7 +47,7 @@ def main():
     args = ap.parse_args()
     if not args.dry_run and b'vgdd2.exe' in subprocess.run(['tasklist'], capture_output=True).stdout.lower():
         sys.exit('Close the game first.')
-    mod_dir = os.path.join(ROOT, 'mods', args.mod)
+    mod_dir = os.path.join(ROOT, 'Modding Stuff', 'output', 'test_mods', args.mod)
     index, pack = os.path.join(mod_dir, 'assets.lpkg'), os.path.join(mod_dir, 'assets.lpkg.0')
     arc = lpkg.Archive(mod_dir, index)
     arc.pack_path = lambda n: os.path.join(mod_dir, f'assets.lpkg.{n}')

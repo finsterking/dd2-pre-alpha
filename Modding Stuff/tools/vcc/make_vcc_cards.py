@@ -20,7 +20,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..'))
 SPECS = os.path.join(ROOT, 'Modding Stuff', 'sets', 'pr', 'cards')
-MOD = os.path.join(ROOT, 'mods', 'pr')
+MOD = os.path.join(ROOT, 'Modding Stuff', 'output', 'test_mods', 'pr')
 VCCSAVE = os.path.join(os.path.dirname(__file__), 'bin', 'vccsave.dll')
 
 NATION = {0: 'NoNation', 1: 'DragonEmpire', 2: 'DarkStates', 3: 'BrandtGate',
@@ -326,7 +326,7 @@ def save_raw(out_dir, code, raw, top, report):
 
 
 def load_mod(mod):
-    d = os.path.join(ROOT, 'mods', mod)
+    d = os.path.join(ROOT, 'Modding Stuff', 'output', 'test_mods', mod)
     cards = json.load(open(os.path.join(d, 'data', 'cards.json'), encoding='utf-8'))
     cards = {c['card_number']: c for c in (cards.values() if isinstance(cards, dict) else cards)}
     raw = open(os.path.join(d, 'compiled', 'card_rows.bin'), 'rb').read()
@@ -380,7 +380,7 @@ def main_mod(vcc_dir, mod, pattern, out_dir, rarity, art_dir=None):
     sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'donor_modtool'))
     import lpkg
     import modtool
-    d = os.path.join(ROOT, 'mods', mod)
+    d = os.path.join(ROOT, 'Modding Stuff', 'output', 'test_mods', mod)
     arc = lpkg.Archive(d, os.path.join(d, 'assets.lpkg'))
     arc.pack_path = lambda n: os.path.join(d, f'assets.lpkg.{n}')
     cards, rows = load_mod(mod)

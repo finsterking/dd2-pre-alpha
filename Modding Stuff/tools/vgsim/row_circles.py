@@ -3,7 +3,7 @@
 Circle 22 = the FIRST FACE-DOWN copy in the G zone (gunits.c G guardians: the call row on event 311). Circle 23 = FACE UP in
 the G zone (gc1.c, the G-zone AUTO's circle). A circle-22 row on any other event is heard only while the card is face down,
 so a "when this card is put into the G zone (face up)" row never triggers. Caught: G-SD01/001 Thunderbolt #3 (SD01 0.1.2,
-event 955, inherited the Super row's 22): 3174 "not in its zone" in fights, thunderbolt_probe.py --c23 works.
+event 1955, inherited the Super row's 22): 3174 "not in its zone" in fights, thunderbolt_probe.py --c23 works.
 
     cd "Modding Stuff/tools" && python -E -X utf8 -m vgsim.row_circles      (VGSIM_EXTRA_MODS for the overlay)
 shortcut: event 311 is the only event allowed on circle 22; add one here when a real face-down G zone row needs it.

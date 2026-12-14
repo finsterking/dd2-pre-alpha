@@ -1,0 +1,115 @@
+{
+  "code": "G-EB02/030",
+  "id": 26030,
+  "base": "BT09/013",
+  "ability_table": "BT09",
+  "name": "Immortality Professor, Vairagya",
+  "name_jp": "永世教授 ヴァイラーギャ",
+  "reading_jp": "永世教授 ヴァイラーギャ",
+  "flavor": "",
+  "illustrator": "田島 幸枝",
+  "art": "../../art/printed/G-EB02_030_en.png",
+  "art_jp": "../../art/printed/G-EB02_030_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 55,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:17199#1",
+      "_note": "Super mod row G-EB02/030#1 (their card 17199), imported as is; remapped triggers[0].event = 946, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 26, triggers[0].filter_value = 25000, steps[0].effects[0].action = 88, steps[0].effects[0].amount = __STATE3__, steps[0].effects[0].duration = 1, steps[0].effects[0].target = 0x210000, steps[0].effects_count = 2, steps[0].effects[1].index = 1, steps[0].effects[1].action = 1949, steps[0].effects[1].target = 0x210000, steps[0].effects[1].amount = 0",
+      "set": {
+        "triggers[0].event": 946,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 26,
+        "triggers[0].filter_value": 25000,
+        "steps[0].effects[0].action": 88,
+        "steps[0].effects[0].amount": 5,
+        "steps[0].effects[0].duration": 1,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].action": 1949,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].amount": 0
+      },
+      "text": "{AUTO}{{VC}}:Success 25000(When your rear-guard's {i:11} becomes 25000 or greater, this unit becomes successful until end of turn)",
+      "text_jp": "{AUTO}【{VC}】：達成25000（あなたのリアガードがパワー25000以上になった時、そのあなたのターン中、このユニットを達成状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:17199#2",
+      "_note": "Super mod row G-EB02/030#2 (their card 17199), imported as is; remapped triggers[0].event = 947, triggers[0].grade = 0, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0",
+      "set": {
+        "triggers[0].event": 947,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "text": "{AUTO}{{VC}}:When this unit becomes successful, choose up to five of your rear-guards, and until end of turn, they get \"{CONT}{{RC}}:Resist\" and \"{AUTO}{{RC}}:At the end of your turn, retire this unit.\". If you chose three or more, draw a card.",
+      "text_jp": "{AUTO}【{VC}】：このユニットが達成状態になった時、あなたのリアガードを５枚まで選び、そのターン中、『{CONT}【{RC}】：抵抗』と『{AUTO}【{RC}】：ターンの終了時、このユニットを退却させる。』を与える。３枚以上選んだら、１枚引く。",
+      "_hand": true
+    },
+    {
+      "from": "super:17199#3",
+      "_note": "Super mod hidden row G-EB02/030#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:17199#4",
+      "_note": "Super mod hidden row G-EB02/030#4 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 203,
+        "kind": 0
+      },
+      "_note": "successful (Success, G-TCB02) marker row: keyword 203",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "geb02_030",
+    "base_score": 189
+  }
+}

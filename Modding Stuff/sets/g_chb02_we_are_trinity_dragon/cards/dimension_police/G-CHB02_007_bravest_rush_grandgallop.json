@@ -28,13 +28,13 @@
   "abilities": [
     {
       "from": "super:15378#0",
-      "_note": "Super mod row G-CHB02/007#0 (their card 15378), imported as is; remapped keyword = 31, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[1].conditions[0].kind = 7, steps[1].conditions[0].zone = 0x470002",
+      "_note": "Super mod row G-CHB02/007#0 (their card 15378), imported as is; remapped keyword = 31, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[1].conditions[0].kind = 7, steps[1].conditions[0].zone = 0x470002; GB gate -> condition 1095 (the game's GB count, VC G unit included; card-fixer 2026-12-05)",
       "set": {
         "keyword": 31,
         "steps[0].conditions[0].kind": 0,
         "steps[0].conditions[0].count": 0,
         "steps[0].conditions[0].count_compare": 0,
-        "steps[1].conditions[0].kind": 7,
+        "steps[1].conditions[0].kind": 1095,
         "steps[1].conditions[0].zone": "0x470002"
       },
       "text": "Burst-{AUTO}{{RC}}{GB:3}:When your vanguard attacks, if your vanguard's {i:11} is 30000 or greater, until end of turn, this unit gets {POWER}4000, and if your vanguard's {i:11} is 60000 or greater, this unit gets {CRIT}1.",

@@ -1,0 +1,61 @@
+{
+  "code": "G-CB05/049",
+  "id": 24599,
+  "base": "EB02/004",
+  "ability_table": "BT09",
+  "name": "Hearty Dancer, Courage",
+  "name_jp": "ハーティダンサー クラージュ",
+  "reading_jp": "ハーティダンサー クラージュ",
+  "flavor": "",
+  "illustrator": "はま",
+  "art": "../../art/printed/G-CB05_049_en.png",
+  "art_jp": "../../art/printed/G-CB05_049_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16599#0",
+      "set": {
+        "steps[1].conditions_count": 0,
+        "steps[1].selects[0].filter": 1,
+        "steps[1].selects[0].filter_value": 19121,
+        "steps[1].effects[0].action": 132
+      },
+      "clear": [
+        "steps[1].conditions[0]",
+        "steps[1].conditions[1]"
+      ],
+      "_note": "Super row 16599#0: ACT VC [a Bermuda Triangle Cadet, Riviere RC into the soul]: search a Mermaid / Super Idol, Riviere to hand, shuffle; then up to one Mermaid Idol, Riviere from hand rides as STAND (132)",
+      "_close": "INEXACT: any Mermaid Idol, Riviere in hand may be ridden (not only the one just searched; also after a Super Idol search)",
+      "text": "{ACT}{{VC}}:[Choose a \"Bermuda Triangle Cadet, Riviere\" from your {RC}, and put it into your soul] Search your deck for up to one \"Mermaid Idol, Riviere\" or \"Super Idol, Riviere\", reveal it, put it into your hand, and shuffle your deck. If the card put into your hand is \"Mermaid Idol, Riviere\", you may ride that card as {STAND}.",
+      "text_jp": "{ACT}【{VC}】：[あなたの{RC}の「バミューダ△候補生 リヴィエール」を１枚選び、ソウルに置く]あなたの山札から、「マーメイドアイドル リヴィエール」か「スーパーアイドル リヴィエール」を１枚まで探し、公開し、手札に加え、山札をシャッフルする。手札に加えられたカードが「マーメイドアイドル リヴィエール」なら、そのカードを{STAND}でライドしてよい。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCB05_049EN",
+    "base_score": 203
+  }
+}

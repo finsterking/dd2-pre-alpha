@@ -15,8 +15,8 @@ sys.path[:0] = [str(HERE.parent / "donor_modtool")]
 import tbb  # noqa: E402
 
 GAME = HERE.parents[2]
-RESOURCES = GAME / "mods" / "shared" / "resources" / "table" / "common" / "deck_recipe"
-ACHIEVEMENT = GAME / "mods" / "fighters" / "resources" / "table" / "achievement" / "achievement.tbb"
+RESOURCES = GAME / "Modding Stuff" / "source" / "mods" / "shared" / "resources" / "table" / "common" / "deck_recipe"
+ACHIEVEMENT = GAME / "Modding Stuff" / "source" / "mods" / "fighters" / "resources" / "table" / "achievement" / "achievement.tbb"
 CHARACTER, RECIPE, OLD_VINTAGE, NATION, SLEEVE, AI, KEY_CARD = 47, 247, 172, 2, 1, 98, 300
 RIDE = (303, 302, 301, 300)
 DECK = [(3, 300), (4, 2205), (3, 304), (4, 305), (2, 306), (4, 307), (4, 308), (2, 1014), (4, 310), (4, 254),

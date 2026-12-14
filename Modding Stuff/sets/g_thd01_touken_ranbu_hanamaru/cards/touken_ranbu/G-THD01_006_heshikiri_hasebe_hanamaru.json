@@ -1,0 +1,70 @@
+{
+  "code": "G-THD01/006",
+  "id": 26806,
+  "base": "BT09/002",
+  "ability_table": "BT09",
+  "name": "Heshikiri Hasebe -Hanamaru-",
+  "name_jp": "へし切長谷部 -花丸-",
+  "reading_jp": "へし切長谷部 -花丸-",
+  "flavor": "",
+  "illustrator": "©2016 アニメ「刀剣乱舞-花丸-」製作委員会",
+  "art": "../../art/printed/G-THD01_006_en.png",
+  "art_jp": "../../art/printed/G-THD01_006_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 16,
+    "clan": 27,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 43,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-BT07/090#0",
+      "set": {
+        "circle_count": 2,
+        "circle": "0x20001",
+        "triggers[0].join": 2,
+        "triggers[1].event": 25,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].amount": 3000,
+        "steps[0].effects[0].duration": 2
+      },
+      "_note": "AUTO on VC / RC: your rear-guard (176) or vanguard (25) attacks, first battle (53 == 1): this unit +3000 until end of that battle",
+      "_close": "exact (same result as the printed CONT: +3000 exactly during the first battle, boosting too)",
+      "text": "{CONT}{{VC}/{RC}}:During the first battle of your turn, this unit gets {POWER}3000.",
+      "text_jp": "{CONT}【{VC}/{RC}】：あなたのターンで１回目のバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "super:16925#1",
+      "_note": "Super mod row G-THD01/006#1 (their card 16925), imported as is; remapped steps[1].selects[0].filter_value = 531",
+      "set": {
+        "steps[1].selects[0].filter_value": 531
+      },
+      "text": "{AUTO}{{VC}}:[{CB:1}] When your G unit {i:30}, during your turn, you may pay the cost. If you do, draw a card, choose up to one card with \"Hanamaru\" in its card name from your hand, call it to {RC}, and it gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]あなたのＧユニットが{i:30}した時、コストを払ってよい。払ったら、１枚引き、あなたの手札から「花丸」を含むカードを１枚まで選び、{RC}にコールし、そのターン中、{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Touken Danshi - Uchigatana"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "",
+    "base_score": 109
+  }
+}

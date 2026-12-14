@@ -1,0 +1,42 @@
+# G-EB02 from the Super mod's rows
+
+imported: 117, flagged: 29, hidden imported: 25, hidden flagged: 3, auto: stride grade +2: 3, kind count differs: 3
+
+- G-EB02/001 hidden row 2: numbers our cards never use: action 1303
+- G-EB02/001 hidden row 3: numbers our cards never use: action 424
+- G-EB02/002 #1 Poison Sickle Mutant Deity, Overwhelm: 17171#1: numbers our cards never use: action 1300
+- G-EB02/006 #0 Evil Governor, Darkface Gredora: 17175#0: numbers our cards never use: action 1310
+- G-EB02/006 #1 Evil Governor, Darkface Gredora: 17175#1: filter 9 value 0x28000003 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-EB02/009 #0 Ranunculus of Phantasmic Blue, Ahsha: 17178#0: action 905 amount 1 / -7: no mapping
+- G-EB02/009 #1 Ranunculus of Phantasmic Blue, Ahsha: 17178#1: filter 9 0x29010000 (a card chosen in an earlier step) in steps[1].conditions[1]: shape not provable, by hand
+- G-EB02/011 #1 Oppression Mutant Deity, Machining Despot: 17180#1: count with two filters, or the step already has a condition, by hand; 905 count of action 17: no number, by hand
+- G-EB02/014 #0 Machining Snow Wing: 17183#0: event 1963: named G guardian (no name in the text) not found
+- G-EB02/016 #1 Honorary Professor, Chaverite: 17185#1: numbers our cards never use: action 979
+- G-EB02/018 #0 Automatism Koala: 17187#0: event 1963: named G guardian (no name in the text) not found
+- G-EB02/020 #1 Lantana Musketeer, Rozeeta: 17189#1: numbers our cards never use: action 936
+- G-EB02/021 #2 Seeding Maiden, Tierney: 17190#2: event 499 with filter 9 0x2000080: no mapping (EV499; sub-event 16); filter 9 value 0x2000080 is not a card id (a Super-only meaning: G sentinels' 0x2000002); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-EB02/022 #0 Anthurium Musketeer, Nikla: 17191#0: event 1963: named G guardian (no name in the text) not found
+- G-EB02/023 #1 Master Swordsman Mutant Deity, Anguish Sword: 17192#1: count with filter 9 0x28000001: no mapping, by hand
+- G-EB02/031 #1 Immortality Professor, Sankalpa: 17200#1: steps[0].effects[0].amount = 8193 is a Super G card id; steps[0].effects[1].amount = 8193 is a Super G card id; action 912 amount 0x2001 cond_kind 0x10007: no mapping; action 912 amount 0x2001 cond_kind 0x10007: no mapping
+- G-EB02/033 #1 Bootcamp Cymric: 17202#1: name part 787 (Honorary Professor / 名誉教授) not in ours
+- G-EB02/034 hidden row 2: cond 802 sub-condition 14: no mapping (successful)
+- G-EB02/037 #1 Sacred Tree Dragon, Breakweather Dragon: 17206#1: action 905 amount 1 / -7: no mapping
+- G-EB02/041 #1 Repeated Cultivation Maiden, Leslie: 17210#1: 905 on zone 0x2b0000 with amount2 -6: a select mode, not a count, by hand
+- G-EB02/044 #0 Lethargy Mutant, Silk Sleeper: 17213#0: numbers our cards never use: action 1313
+- G-EB02/046 #1 Vulgar Blister: 17215#1: numbers our cards never use: action 936
+- G-EB02/055 #1 Talented Rhinos: 17224#1: numbers our cards never use: action 914
+- G-EB02/057 #0 Matrix Code Zebra: 17226#0: numbers our cards never use: action 983
+- G-EB02/071 #0 Dragon Seed Spitter: 17240#0: numbers our cards never use: action 902
+- G-EB02/Re:01 Scissor-shot Mutant, Bombscissor: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-EB02/Re:01: old-text trigger, their first AUTO 17246#0 imported
+- G-EB02/Re:02 Application Researcher, Ponbelly: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-EB02/Re:02: old-text trigger, their first AUTO 17247#0 imported
+- G-EB02/Re:03 Flower Garden Maiden, Mylis: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-EB02/Re:03: old-text trigger, their first AUTO 17248#0 imported
+- G-EB02/S02 #0 Evil Governor, Darkface Gredora: 17250#0: numbers our cards never use: action 1310
+- G-EB02/S02 #1 Evil Governor, Darkface Gredora: 17250#1: filter 9 value 0x28000003 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-EB02/S05 #0 Ranunculus of Phantasmic Blue, Ahsha: 17253#0: action 905 amount 1 / -7: no mapping
+- G-EB02/S05 #1 Ranunculus of Phantasmic Blue, Ahsha: 17253#1: filter 9 0x29010000 (a card chosen in an earlier step) in steps[1].conditions[1]: shape not provable, by hand
+- G-EB02/S09 #1 Honorary Professor, Chaverite: 17257#1: numbers our cards never use: action 979
+- G-EB02/S11 #1 Lantana Musketeer, Rozeeta: 17259#1: numbers our cards never use: action 936
+- G-EB02/S12 #2 Seeding Maiden, Tierney: 17260#2: event 499 with filter 9 0x2000080: no mapping (EV499; sub-event 16); filter 9 value 0x2000080 is not a card id (a Super-only meaning: G sentinels' 0x2000002); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002)

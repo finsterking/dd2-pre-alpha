@@ -1,0 +1,64 @@
+{
+  "code": "G-BT12/077",
+  "id": 24827,
+  "base": "BT09/039",
+  "ability_table": "BT09",
+  "name": "Tracking Eradicator, Dokukakuji",
+  "name_jp": "追討の抹消者 ドクカクジ",
+  "reading_jp": "追討の抹消者 ドクカクジ",
+  "flavor": "",
+  "illustrator": "三好載克",
+  "art": "../../art/printed/G-BT12_077_en.png",
+  "art_jp": "../../art/printed/G-BT12_077_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 42,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16878#0",
+      "_note": "Super mod row G-BT12/077#0 (their card 16878), imported as is; remapped steps[0].conditions[0].filter_value = 194",
+      "set": {
+        "steps[0].conditions[0].filter_value": 194
+      },
+      "text": "{AUTO}{{RC}}:When this unit attacks a vanguard, if you have a vanguard with \"Eradicator\" in its card name, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがヴァンガードにアタックした時、あなたの「抹消者」を含むヴァンガードがいるなら、そのバトル中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:16878#1",
+      "_note": "Super mod row G-BT12/077#1 (their card 16878), imported as is; remapped triggers[0].filter_value = 194",
+      "set": {
+        "triggers[0].filter_value": 194,
+        "steps[0].conditions[0].kind": 1077
+      },
+      "text": "{AUTO}{{RC}}:[{CB:1}] At the end of the battle that your grade 3 or greater vanguard with \"Eradicator\" in its card name attacked, if the attack did not hit, you may pay the cost. If you do, choose one of your vanguards, and that unit and this unit get {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}]あなたの「抹消者」を含むグレード３以上のヴァンガードがアタックしたバトルの終了時、アタックがヒットしていなかったら、コストを払ってよい。払ったら、あなたのヴァンガードを１枚選び、そのターン中、そのユニットとこのユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT12_077EN",
+    "base_score": 209
+  }
+}

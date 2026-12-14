@@ -1,0 +1,85 @@
+{
+  "code": "G-CB07/011",
+  "id": 26711,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Chouchou Cradle Lullaby, Milena",
+  "name_jp": "Chouchou 安息の歌 ミレーナ",
+  "reading_jp": "Chouchou 安息の歌 ミレーナ",
+  "flavor": "",
+  "illustrator": "はねこと",
+  "art": "../../art/printed/G-CB07_011_en.png",
+  "art_jp": "../../art/printed/G-CB07_011_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17674#0",
+      "_note": "Super mod row G-CB07/011#0 (their card 17674), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "[G Guardian](Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "【Ｇガーディアン】（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンに表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[あなたの手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:17674#1",
+      "_note": "Super mod row G-CB07/011#1 (their card 17674), imported as is; remapped steps[0].costs[0].filter_value = 506; card-fixer 2026-12-06 (alpha round 2): B11 steps[0].effects[0] CC1 on the player -> select 0 of 1 face-down damage + CC on the chosen",
+      "set": {
+        "steps[0].costs[0].filter_value": 506,
+        "steps[0].selects_count": 1,
+        "steps[0].selects[0].zone": "0x70003",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].cond_kind": 0,
+        "steps[0].selects[0].cond_count": 0,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].amount": 0
+      },
+      "text": "{AUTO}:[Choose one of your rear-guards with \"Chouchou\" in its card name, and put it on the bottom of your deck] When this unit is placed on {GC}, you may pay the cost. If you do, {CC:1}, and this unit gets {SHIELD}10000 until end of that battle.",
+      "text_jp": "{AUTO}：[あなたの「Chouchou」を含むリアガードを１枚選び、山札の下に置く]このユニットが{GC}に登場した時、コストを払ってよい。払ったら、{CC:1}し、そのバトル中、このユニットの{SHIELD}10000。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "RR",
+    "img": "GCB07_011EN",
+    "base_score": 163
+  }
+}

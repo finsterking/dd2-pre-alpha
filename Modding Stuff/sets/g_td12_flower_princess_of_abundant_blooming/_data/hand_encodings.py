@@ -197,6 +197,19 @@ OWN.update({
                                  "card name until end of turn; Super used their action 908)"}},
 })
 
+# g-gaps 2026-11-30 (helper h-misc, lead g-gaps-4): hand rows proven by forced tests (vgsim tests/test_g_gaps_td12_20261129.py;
+# report bench_ggaps/rows/g_td12_flower_princess_of_abundant_blooming_report.md). 
+import g_gaps_rows as _GH   # noqa: E402
+_GH_SKIP = set()
+_GH_ONLY = ''
+for _c, _e in _GH.ROWS.items():
+    if _GH_ONLY and not _c.startswith(_GH_ONLY):
+        continue
+    OWN.setdefault(_c, {}).update({_i: _r for _i, _r in _e.items() if f"{_c}#{_i}" not in _GH_SKIP})
+for _t, _b in getattr(_GH, "TWINS", {}).items():
+    if _b in _GH.ROWS and (not _GH_ONLY or _b.startswith(_GH_ONLY)):
+        OWN.setdefault(_t, {}).update({_i: _r for _i, _r in _GH.ROWS[_b].items() if f"{_b}#{_i}" not in _GH_SKIP})
+
 HAND = {}
 for src in (_super(), _auto_legion(), _g_units(), _with_remaps(OWN)):
     for code, encs in src.items():

@@ -1,0 +1,125 @@
+{
+  "code": "G-CHB03/046",
+  "id": 24446,
+  "base": "BT01/037",
+  "ability_table": "BT09",
+  "name": "Fabian the Ghostie",
+  "name_jp": "お化けのふぁびあん",
+  "reading_jp": "お化けのふぁびあん",
+  "flavor": "",
+  "illustrator": "霜月友",
+  "art": "../../art/printed/G-CHB03_046_en.png",
+  "art_jp": "../../art/printed/G-CHB03_046_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 20,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 20,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15930#0",
+      "_note": "Super mod row G-CHB03/046#0 (their card 15930), imported as is",
+      "text": "{AUTO}:Hollow (When this unit is placed on {RC}, you may have it become hollowed. If you do, retire it at the end of turn)",
+      "text_jp": "{AUTO}：亡霊（{RC}に登場時、亡霊状態にしてよい。そうしたら、ターン終了時に退却）",
+      "_hand": true
+    },
+    {
+      "from": "super:15930#1",
+      "_note": "Super mod row G-CHB03/046#1 (their card 15930), imported as is",
+      "text": "{AUTO}{{VC}/{RC}}{GB:1}:When this unit attacks a vanguard, this unit gets {POWER}4000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】{GB:1}：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "super:15930#2",
+      "set": {
+        "triggers[0].event": 1950,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].effects_count": 0,
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].action": 4,
+        "steps[1].effects_count": 3,
+        "steps[1].effects[1].index": 1,
+        "steps[1].effects[1].target": "0x1f0000",
+        "steps[1].effects[1].action": 379,
+        "steps[1].effects[1].duration": 1,
+        "steps[1].effects[2].index": 2,
+        "steps[1].effects[2].target": "0x1f0000",
+        "steps[1].effects[2].action": 88,
+        "steps[1].effects[2].amount": 4,
+        "steps[1].effects[2].duration": 1
+      },
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "_note": "Super row 15930#2 on test event 1950 (this card put into the drop zone from the deck): [CB1] call this card, hollowed (379), row #3 scheduled; the end-of-turn retire = row #4, given to the called card",
+      "_close": "exact (test engine event 1950, retail Hollow pieces)",
+      "text": "{AUTO}:[{CB:1}] When this card is put into your drop zone from your deck, you may pay the cost. If you do, call this card to an open {RC} as hollowed.",
+      "text_jp": "{AUTO}：[{CB:1}]このカードが山札からドロップゾーンに置かれた時、コストを払ってよい。払ったら、このカードをユニットのいない{RC}に亡霊状態でコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:15930#3",
+      "_note": "Super mod hidden row G-CHB03/046#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:15930#3",
+      "set": {
+        "kind": 0,
+        "triggers[0].event": 70,
+        "triggers[0].scope": 2,
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].target": "0x210000"
+      },
+      "_note": "row 4 (given to the called card): at the end of the turn, retire this unit",
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 30
+      },
+      "_close": "exact",
+      "_note": "Hollow marker row: keyword 30 (filter 8 = 30 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Ghost"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCHB03_046EN",
+    "base_score": 203
+  }
+}

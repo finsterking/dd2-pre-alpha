@@ -1,0 +1,90 @@
+{
+  "code": "G-TB02/008",
+  "id": 27708,
+  "base": "BT09/002",
+  "ability_table": "BT09",
+  "name": "Hotarumaru Toku",
+  "name_jp": "蛍丸 特",
+  "reading_jp": "蛍丸 特",
+  "flavor": "",
+  "illustrator": "(C)2015-2016 DMM GAMES/Nitroplus",
+  "art": "../../art/printed/G-TB02_008_en.png",
+  "art_jp": "../../art/printed/G-TB02_008_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 16,
+    "clan": 27,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 44,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14679#0",
+      "set": {
+        "steps[0].conditions[0].kind": 6,
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 8,
+        "steps[0].conditions[0].filter_value": 204,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[1].conditions[0].kind": 6,
+        "steps[1].conditions[0].zone": "0x20001",
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].filter": 8,
+        "steps[1].conditions[0].filter_value": 204,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 0,
+        "steps[1].effects[0].action": 88,
+        "steps[1].effects[0].amount": 1,
+        "steps[1].effects[0].duration": 1,
+        "steps[1].effects[0].target": "0x20001",
+        "keyword": 149,
+        "steps[0].conditions[1].kind": 1095,
+        "steps[0].conditions[1].zone": "0x470002",
+        "steps[0].effects[0].target": "0x3001d",
+        "steps[0].effects[0].target_filters": 0,
+        "steps[0].effects[0].target_filter": 0,
+        "steps[0].effects[0].target_filter_value": 0
+      },
+      "_note": "Super row 14679#0: Homare (CB1, attack hits a vanguard), choose a rear-guard, stand your rear-guards in its column (zone low 0x1D), then the Homare-paid marker (row 1) to your vanguard",
+      "_close": "exact",
+      "text": "{AUTO}{{VC}/{RC}}{GB:1}(Active if you have one or more face up G units in total on your {VC} or G zone)Homare (You can only pay the cost for one Homare ability per turn):[{CB:1}] When this unit's attack hits a vanguard, you may pay the cost. If you do, choose one of your rear-guards, and {STAND} all of your rear-guards in the same column as that unit.",
+      "text_jp": "{AUTO}【{VC}/{RC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）誉（各ターン、あなたは全体で１回だけ誉のコストを払える）：[{CB:1}]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、あなたのリアガードを１枚選び、そのユニットと同じ縦列にいるあなたのリアガードすべてを{STAND}する。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 204,
+        "kind": 0
+      },
+      "_note": "Homare paid this turn marker row: keyword 204 (granted to your vanguard by the Homare row's last step)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Touken Danshi - Ootachi"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GTB02_008EN",
+    "base_score": 109
+  }
+}

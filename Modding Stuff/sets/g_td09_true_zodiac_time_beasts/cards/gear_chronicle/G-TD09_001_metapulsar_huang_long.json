@@ -18,7 +18,7 @@
     "power": 4294952295,
     "shield": 0,
     "race": 12,
-    "race2": 34,
+    "race2": 127,
     "rarity": 7,
     "skill": 4,
     "type": 22,
@@ -40,19 +40,23 @@
       },
       "_note": "the Stride rule's text; its row (kind 8, cost 0x3001b, DZ-BT06/005#0) is on paragraph #0, as on retail DZ-BT06/005",
       "_close": "exact: Stride works from the #0 row (engine gunits.c, user-confirmed 2026-10-30 on G-TD01/001)",
-      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.(When this card strides, it gains the power and card name of one heart. At the end of the turn, return it face up)",
       "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。（超越した時、ハーツ１枚のパワーとカード名を得る。このユニットは、ターンの終わりに表で戻る）",
       "_hand": true
     },
     {
-      "from": "D-BT05/039#1",
+      "from": "super:14591#2",
       "set": {
-        "keyword": 0
+        "steps[0].effects_count": 1,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 174,
+        "steps[0].effects[0].amount": 0
       },
-      "text": "(When this card strides, it gains the power and card name of one heart. At the end of the turn, return it face up)",
+      "_note": "Super row 14591#2: VC AUTO, end of the battle this unit attacked a vanguard (123), may pay CB1: choose a grade 1+ face up card of your bind zone (0x90002, filter 18 = 1), 174 remembers it; option 0 = put into hand (10), option 1 = call it to RC (0x3F select, 4). 2026-12-07 user: the paragraph was missing (no row, text 'NO DATA')",
+      "_close": "exact (retail numbers; checked by the tools, not seen in game)",
+      "text": "{AUTO}{{VC}}:[{CB:1}] At the end of the battle that this unit attacked a vanguard, you may pay the cost. If you do, choose a grade 1 or greater face up card from your bind zone, and put it into your hand or call it to {RC}.",
       "text_jp": "{AUTO}【{VC}】：[{CB:1}]このユニットがヴァンガードにアタックしたバトルの終了時、コストを払ってよい。払ったら、バインドゾーンからグレード１以上の表のカードを１枚選び、手札に加えるか{RC}にコールする。",
-      "_todo": true,
-      "_placeholder": true
+      "_hand": true
     }
   ],
   "_status": "preview",
@@ -68,5 +72,21 @@
     "rar": "TD",
     "img": "GTD09_001EN",
     "base_score": 139
-  }
+  },
+  "choices": [
+    {
+      "ability": 2,
+      "step": 1,
+      "options": [
+        {
+          "en": "Put it into your hand.",
+          "jp": "手札に加える"
+        },
+        {
+          "en": "Call it to {RC}.",
+          "jp": "{RC}にコールする"
+        }
+      ]
+    }
+  ]
 }

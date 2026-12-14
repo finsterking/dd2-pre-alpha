@@ -1,0 +1,72 @@
+{
+  "code": "G-FC04/023",
+  "id": 25323,
+  "base": "BT09/013",
+  "ability_table": "BT09",
+  "name": "Immortality Professor, Sahasrara Veera",
+  "name_jp": "永世教授 サハスラーラ・ヴィーラ",
+  "reading_jp": "永世教授 サハスラーラ・ヴィーラ",
+  "flavor": "",
+  "illustrator": "かわすみ",
+  "art": "../../art/printed/G-FC04_023_en.png",
+  "art_jp": "../../art/printed/G-FC04_023_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 65,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:15993#1",
+      "_note": "Super mod row G-FC04/023#1 (their card 15993), imported as is; remapped keyword = 29, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, active_value = 8",
+      "set": {
+        "keyword": 29,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "active_value": 8
+      },
+      "text": "{ACT}{{VC}}{GB:8}:[Choose two cards from your hand, and discard them] Choose up to five of your rear-guards, and until end of turn, they get {POWER}10000, and \"{AUTO}{{RC}}:At the end of your turn, retire this unit.\", and if the number of cards in your hand is one or less, this unit gets {POWER}40000/{CRIT}1.",
+      "text_jp": "{ACT}【{VC}】{GB:8}：[あなたの手札から２枚選び、捨てる]あなたのリアガードを５枚まで選び、そのターン中、{POWER}10000し、『{AUTO}【{RC}】：あなたのターンの終了時、このユニットを退却させる。』を与え、あなたの手札が１枚以下なら、このユニットの{POWER}40000/{CRIT}１。",
+      "_hand": true
+    },
+    {
+      "from": "super:15993#2",
+      "_note": "Super mod hidden row G-FC04/023#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "gfc04_023",
+    "base_score": 189
+  }
+}

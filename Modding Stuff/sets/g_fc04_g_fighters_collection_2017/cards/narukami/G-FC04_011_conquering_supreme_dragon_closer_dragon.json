@@ -1,0 +1,82 @@
+{
+  "code": "G-FC04/011",
+  "id": 25311,
+  "base": "BT09/008",
+  "ability_table": "BT09",
+  "name": "Conquering Supreme Dragon, Closer Dragon",
+  "name_jp": "征天覇竜 クローザー・ドラゴン",
+  "reading_jp": "征天覇竜 クローザー・ドラゴン",
+  "flavor": "",
+  "illustrator": "前河悠一",
+  "art": "../../art/printed/G-FC04_011_en.png",
+  "art_jp": "../../art/printed/G-FC04_011_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 31,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:15981#1",
+      "_note": "Super mod row G-FC04/011#1 (their card 15981), imported as is; remapped keyword = 29, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, active_value = 8",
+      "set": {
+        "keyword": 29,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "active_value": 8
+      },
+      "text": "{AUTO}{GB:8}:When this unit is placed on {VC}, retire all rear-guards of all fighters, bind all of the cards in your opponent's drop zone face up, and until end of turn, this unit gets \"{CONT}{{VC}}:All of your units get {POWER}2000 for each card in all fighters' bind zones.\".",
+      "text_jp": "{AUTO}{GB:8}：このユニットが{VC}に登場した時、すべてのファイターのリアガードすべてを退却させ、相手のドロップゾーンすべてを表でバインドし、そのターン中、このユニットは『{CONT}【{VC}】：すべてのファイターのバインドゾーン１枚につき、あなたのユニットすべての{POWER}2000。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:15981#2",
+      "_note": "Super mod hidden row G-FC04/011#2 (granted)",
+      "set": {
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].while_value": 0,
+        "steps[0].effects[0].cond_kind": 0,
+        "steps[0].effects[1].action": 918,
+        "steps[0].effects[1].amount": 1,
+        "steps[0].effects[1].while_value": 0,
+        "steps[0].effects[1].cond_kind": 0
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Thunder Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "gfc04_011",
+    "base_score": 209
+  }
+}

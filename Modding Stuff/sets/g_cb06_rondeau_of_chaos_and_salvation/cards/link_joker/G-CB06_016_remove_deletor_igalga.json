@@ -1,0 +1,85 @@
+{
+  "code": "G-CB06/016",
+  "id": 24908,
+  "base": "BT02/019",
+  "ability_table": "BT09",
+  "name": "Remove Deletor, Igalga",
+  "name_jp": "撥ね退ける根絶者 ヰガルガ",
+  "reading_jp": "撥ね退ける根絶者 ヰガルガ",
+  "flavor": "",
+  "illustrator": "TODEE",
+  "art": "../../art/printed/G-CB06_016_en.png",
+  "art_jp": "../../art/printed/G-CB06_016_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 6,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16984#0",
+      "_note": "Super mod row G-CB06/016#0 (their card 16984), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:16984#1",
+      "_note": "Super mod row G-CB06/016#1 (their card 16984), imported as is; remapped steps[0].selects[0].filter_value = 406",
+      "set": {
+        "steps[0].selects[0].filter_value": 406
+      },
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose one of your units with \"Deletor\" in its card name, and it cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}：[あなたの手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたの「根絶者」を含むユニットを１枚選び、そのバトル中、ヒットされない。",
+      "_hand": true
+    },
+    {
+      "from": "super:16984#2",
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "triggers[0].event": 909,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].selects[0].filter_value": 406,
+        "steps[0].costs_count": 1,
+        "steps[0].costs[0].cost": "0x10023",
+        "steps[0].costs[0].zone": "0x230000",
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 1,
+        "steps[0].effects[0].amount": 4000,
+        "steps[0].effects[0].duration": 1
+      },
+      "_close": "exact (vgsim probe); see G sheet T6",
+      "_note": "g-engine-3 Delete row (G-CB06/016#2), Super row 16984#2",
+      "text": "{AUTO}(Drop zone):[Bind this card face down (vanish delete)] When your opponent's vanguard is deleted, you may pay the cost. If you do, choose one of your units with \"Deletor\" in its card name, and it gets {POWER}4000 until end of turn.",
+      "text_jp": "{AUTO}【ドロップゾーン】：[このカードを裏でバインドする]相手のヴァンガードがデリートされた時、コストを払ってよい。払ったら、あなたの「根絶者」を含むユニットを１枚選び、そのターン中、{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Alien"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GCB06_016EN",
+    "base_score": 133
+  }
+}

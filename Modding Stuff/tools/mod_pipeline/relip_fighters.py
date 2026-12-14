@@ -57,10 +57,10 @@ def main():
             e = arc.by_path(f"sound/vo/vo_{char:03d}_fight/VO_{char:03d}_FIGHT_{line:03d}.wav")
             if e and line <= len(retail.sections[char - 1].rows):
                 known[hashlib.sha1(arc.read(e)).digest()] = retail.sections[char - 1].rows[line - 1]
-    packs = {m: package(GAME / "mods" / m) for m in MODS}
+    packs = {m: package(GAME / "Modding Stuff" / "source" / "mods" / m) for m in MODS}
     backup = WORK / "output" / "backups" / f"before_lipsync_{time.strftime('%Y%m%d_%H%M%S')}"
     for mod in MODS:
-        path = GAME / "mods" / mod / TABLE
+        path = GAME / "Modding Stuff" / "source" / "mods" / mod / TABLE
         table = tbb.Tbb(path.read_bytes())
         report = []
         for char in range(FIRST_FAN, len(table.sections) + 1):

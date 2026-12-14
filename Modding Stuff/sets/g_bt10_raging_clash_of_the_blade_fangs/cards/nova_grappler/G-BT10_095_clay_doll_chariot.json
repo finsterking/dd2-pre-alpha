@@ -28,7 +28,15 @@
   "abilities": [
     {
       "from": "super:15756#0",
-      "_note": "Super mod row G-BT10/095#0 (their card 15756), imported as is",
+      "_note": "Super mod row G-BT10/095#0 (their card 15756), imported as is; CC in the retail shape (select 0x70003 + action 6 on 0x1b, alone in its step)",
+      "set": {
+        "steps[0].selects[0].index": 0,
+        "steps[0].selects[0].zone": "0x70003",
+        "steps[0].selects[0].number": "0x20001",
+        "steps[0].selects_count": 1,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].amount": 0
+      },
       "text": "{AUTO}:[{SB:2}] When this unit is placed on {RC}, you may pay the cost. If you do, {CC:2}.",
       "text_jp": "{AUTO}：[{SB:2}]このユニットが{RC}に登場した時、コストを払ってよい。払ったら、{CC:2}。",
       "_hand": true

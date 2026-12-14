@@ -1,0 +1,66 @@
+{
+  "code": "G-TB02/006",
+  "id": 27706,
+  "base": "BT09/002",
+  "ability_table": "BT09",
+  "name": "Nihongou",
+  "name_jp": "日本号",
+  "reading_jp": "日本号",
+  "flavor": "",
+  "illustrator": "(C)2015-2016 DMM GAMES/Nitroplus",
+  "art": "../../art/printed/G-TB02_006_en.png",
+  "art_jp": "../../art/printed/G-TB02_006_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 16,
+    "clan": 27,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 48,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:14677#1",
+      "_note": "Super mod row G-TB02/006#1 (their card 14677), imported as is; remapped steps[0].costs[1].filter_value = 27706, keyword = 16, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].effects[0].action = 918, steps[0].effects[0].cond_kind = 0",
+      "set": {
+        "steps[0].costs[1].filter_value": 27706,
+        "keyword": 16,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "{AUTO}{{VC}}{GB:2}(Active if you have two or more face up G units in total on your {VC} or G zone):[{CB:1} & Choose a face down \"Nihongou\" from your G zone, and turn it face up] When this unit attacks, you may pay the cost. If you do, until end of that battle, this unit gets {POWER}3000 for each of your rear-guards at {STAND}, and your opponent cannot call cards with the sentinel ability from hand to {GC}.",
+      "text_jp": "{AUTO}【{VC}】{GB:2}（あなたの{VC}かＧゾーンに表のＧユニットが２枚以上で有効）：[{CB:1}，Ｇゾーンから裏の「日本号」を１枚選び、表にする]このユニットがアタックした時、コストを払ってよい。払ったら、そのバトル中、あなたの{STAND}しているリアガード１枚につき、このユニットの{POWER}3000し、相手は守護者を自分の手札から{GC}にコールできない。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Touken Danshi - Yari"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GTB02_006EN",
+    "base_score": 109
+  }
+}

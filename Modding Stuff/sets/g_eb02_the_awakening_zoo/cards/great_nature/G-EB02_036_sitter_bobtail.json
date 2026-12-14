@@ -1,0 +1,70 @@
+{
+  "code": "G-EB02/036",
+  "id": 26036,
+  "base": "BT07/012",
+  "ability_table": "BT09",
+  "name": "Sitter Bobtail",
+  "name_jp": "シッター・ボブテイル",
+  "reading_jp": "シッター・ボブテイル",
+  "flavor": "",
+  "illustrator": "いぬひろ",
+  "art": "../../art/printed/G-EB02_036_en.png",
+  "art_jp": "../../art/printed/G-EB02_036_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 55,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17205#0",
+      "_note": "Super mod row G-EB02/036#0 (their card 17205), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:17205#1",
+      "_note": "Super mod row G-EB02/036#1 (their card 17205), imported as is; remapped steps[0].selects[0].filter_value = 467",
+      "set": {
+        "steps[0].selects[0].filter_value": 467
+      },
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose one of your units with \"Honorary Professor\" in its card name, and it cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}：[あなたの手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたの「特別名誉博士」を含むユニットを１枚選び、そのバトル中、ヒットされない。",
+      "_hand": true
+    },
+    {
+      "from": "super:17205#2",
+      "_note": "Super mod row G-EB02/036#2 (their card 17205), imported as is; remapped steps[0].selects[0].filter_value = 467",
+      "set": {
+        "steps[0].selects[0].filter_value": 467
+      },
+      "text": "{AUTO}:When this unit is retired from {GC}, choose any number of cards from your soul with \"Honorary Professor\" in their card names, and put them into your hand.",
+      "text_jp": "{AUTO}：このユニットが{GC}から退却した時、あなたのソウルから「特別名誉博士」を含むカードを好きな枚数選び、手札に加える。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "geb02_036",
+    "base_score": 207
+  }
+}

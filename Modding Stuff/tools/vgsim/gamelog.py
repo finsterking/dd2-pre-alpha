@@ -16,7 +16,7 @@ END = re.compile(r"^replay: recording closed|^fight setup|^deck library: saved")
 
 
 def main(args):
-    path = Path(args.log) if args.log else cdb.GAME / "mods" / "fighters" / "native" / "vgdd2_engine.log"
+    path = Path(args.log) if args.log else cdb.AUTHOR_GAME / "vgdd2_engine.log"
     db = cdb.load_db()
     cards = db["cards"]
     lines = path.read_text(encoding="utf-8", errors="replace").splitlines()

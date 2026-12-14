@@ -1,0 +1,81 @@
+{
+  "code": "G-TD15/002",
+  "id": 24728,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Light that Seals the Tear, Lady Healer",
+  "name_jp": "綻びを閉じる光 レディヒーラー",
+  "reading_jp": "綻びを閉じる光 レディヒーラー",
+  "flavor": "",
+  "illustrator": "田所哲平",
+  "art": "../../art/printed/G-TD15_002_en.png",
+  "art_jp": "../../art/printed/G-TD15_002_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 28,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-BT05/039#1",
+      "set": {"keyword": 0},
+      "_note": "G guardian deck rule text; no Stride row",
+      "text": "(G units cannot be in your main deck. You can call when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)",
+      "text_jp": "（Ｇユニットはメインデッキに入れられない。お互いがグレード３以上で、あなたのＧゾーンの表のＧガーディアンが３枚以下なら使える）",
+      "_hand": true
+    },
+    {
+      "from": "super:17027#1",
+      "clear": ["steps[0].conditions[0]"],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "_note": "G guardian call: opponent guard step, discard Heal, call face down card to GC",
+      "text": "[G Guardian]-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "【Ｇガーディアン】-相手ターンのガードステップ-[あなたの手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:17027#2",
+      "_note": "Super mod row G-TD15/002#2 (their card 17027), imported as is",
+      "text": "{AUTO}:[{SB:1}] When this unit is placed on {GC}, if there is a locked card, you may pay the cost. If you do, this unit gets {SHIELD}5000. Then, if your vanguard is a <<Messiah>>, this unit gets {SHIELD}5000.",
+      "text_jp": "{AUTO}：[{SB:1}]このユニットが{GC}に登場した時、呪縛カードがあるなら、コストを払ってよい。払ったら、このユニットの{SHIELD}5000。さらに、あなたのヴァンガードが〈メサイア〉なら、このユニットの{SHIELD}5000。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyberoid"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD15_002EN",
+    "base_score": 119
+  }
+}

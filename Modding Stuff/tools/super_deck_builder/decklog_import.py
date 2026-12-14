@@ -166,35 +166,12 @@ class CardDB:
         for cid, name in mtbl_column0(arc.by_hash(TEXT_JP)).items():
             if cid in self.cards:
                 self.cards[cid].name_jp = name
-        self._load_registry(game / "modloader" / "cache" / "runtime" / "card_registry.bin")
-        self.disabled = self._mod_sources(game / "mods")
+        self.disabled = self._mod_sources(game / "Modding Stuff" / "source" / "mods")
         self.by_code = {c.code.upper(): c for c in self.cards.values()}
         self.by_name: dict[str, list[Card]] = {}
         for c in self.cards.values():
             for n in {fold(c.name), fold(c.name_jp)} - {""}:
                 self.by_name.setdefault(n, []).append(c)
-
-    def _load_registry(self, path: Path):
-        """Cards of the mods that are on (DCR1: header, then 172-byte master row + 9 texts each)."""
-        if not path.exists():
-            return
-        b = path.read_bytes()
-        if b[:4] != b"DCR1":
-            raise SystemExit(f"unexpected card registry {path}")
-        _ver, count, stride, texts = struct.unpack_from("<4I", b, 4)
-        cur = 52
-        for _ in range(count):
-            card = master_row(b[cur:cur + stride], mod="(mod)")
-            cur += stride
-            for t in range(texts):
-                size = struct.unpack_from("<I", b, cur)[0]
-                cur += 4
-                if size == 0xFFFFFFFF:
-                    continue
-                if t == 0:
-                    card.name = b[cur:cur + size].decode("utf-16le", "replace")
-                cur += size
-            self.cards[card.id] = card
 
     def _mod_sources(self, mods: Path) -> dict[str, str]:
         """card number -> mod id, for cards whose mod is turned off. Also gives the mods' cards that are on

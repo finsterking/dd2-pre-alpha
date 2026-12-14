@@ -53,7 +53,8 @@ def reverse_skins():
     return {character: f"Skin {skin}" for character, skin in build_skins.OUTFIT_VOICES.values()}
 # fighters outside sets/fighters that are ZERO characters too (DD1 fighters 48-50, Misaki 57 and Reverse Kai 61 in mods/fighters)
 OTHER = {"aichi sendou": [48], "toshiki kai": [49, 61], "ren suzugamori": [50], "misaki tokura": [57], "chrono shindou": [47],
-         "katsumi morikawa": [58], "taiyou asukawa": [59]}     # friends' fighters Matt / Tristen speak with Katsumi's / Taiyou's lines
+         # friends' RP fighters = ZERO characters since 2026-12-01 (user): Matt 510, Tristen 509, Hao 531, Harvey 535
+         "yuichirou kanzaki": [58], "shouma shinonome": [59], "kazuma toukairin": [60], "saori fuchitaka": [62]}
 # stride chants that name no unit ("Stride Generation!" after a speech): a row for every G unit of the fighter's CPU deck instead
 STRIDE_ANY = {"507 Taiyou Asukawa": ["Sunrise Ray Radiant Sword, Gurguit", "Golden Dragon, Spearcross Dragon", "Golden Dragon, Scourge Point Dragon",
                                      "Absolution Lion King, Mithril Ezel", "Sacred Heaven Prayer Master, Reia", "Golden Beast, Sleimy Flare",

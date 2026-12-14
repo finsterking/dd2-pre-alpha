@@ -1,0 +1,56 @@
+{
+  "code": "G-EB03/S06",
+  "id": 26306,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Star-vader, Chaos Breaker Close",
+  "name_jp": "星輝兵 カオスブレイカー・クローズ",
+  "reading_jp": "星輝兵 カオスブレイカー・クローズ",
+  "flavor": "",
+  "illustrator": "DaisukeIzuka",
+  "art": "../../art/printed/G-EB03_S06_en.png",
+  "art_jp": "../../art/printed/G-EB03_S06_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 25,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17437#0",
+      "_note": "Super mod row G-EB03/010#0 (their card 17437), imported as is; remapped triggers[1].filter = 2, triggers[1].filter_value = 217, steps[0].costs[0].filter_value = 217",
+      "set": {
+        "triggers[1].filter": 2,
+        "triggers[1].filter_value": 217,
+        "steps[0].costs[0].filter_value": 217
+      },
+      "text": "{AUTO}{{VC}}:[Choose a card with \"Star-vader\" in its card name from your hand, and discard it] When this unit is placed on {VC}, or when your G unit with \"Star-vader\" in its original card name {i:30}, you may pay the cost. If you do, {SC:1}, choose one of your opponent's rear-guards, and lock it.",
+      "text_jp": "{AUTO}【{VC}】：[あなたの手札から「星輝兵」を含むカードを１枚選び、捨てる]このユニットが{VC}に登場した時か、あなたの「星輝兵」を元々含むＧユニットが{i:30}した時、コストを払ってよい。払ったら、{SC:1}し、相手のリアガードを１枚選び、呪縛する。",
+      "_hand": true
+    },
+    {
+      "from": "super:17437#1",
+      "_note": "Super mod row G-EB03/010#1 (their card 17437), imported as is; remapped steps[0].conditions[0].filter_value = 454, steps[0].conditions[0].kind = 5, steps[0].conditions[0].zone = 0x360006",
+      "set": {
+        "steps[0].conditions[0].filter_value": 454,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x360006"
+      },
+      "text": "{AUTO}:[{SB:1}] When this card is discarded from hand, if you have a heart card with \"Chaos\" in its card name, you may pay the cost. If you do, your opponent chooses a card from his or her hand, and puts it on his or her {RC} as a locked card.",
+      "text_jp": "{AUTO}：[{SB:1}]このカードを手札から捨てた時、あなたの「カオス」を含むハーツカードがあるなら、コストを払ってよい。払ったら、相手は自分の手札から１枚選び、{RC}に呪縛カードとして置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-EB03/010"
+}

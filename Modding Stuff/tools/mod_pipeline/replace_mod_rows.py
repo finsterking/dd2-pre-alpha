@@ -27,7 +27,7 @@ def main():
     p.add_argument("--why", required=True)
     p.add_argument("codes", nargs="+")
     a = p.parse_args()
-    mod = GAME / "mods" / a.mod
+    mod = GAME / "Modding Stuff" / "source" / "mods" / a.mod
     info = json.loads((mod / "mod.json").read_text(encoding="utf-8-sig"))
     cards = json.loads((mod / "data" / "cards.json").read_text(encoding="utf-8-sig"))
     new_cards = json.loads((a.src / "data" / "cards.json").read_text(encoding="utf-8-sig"))

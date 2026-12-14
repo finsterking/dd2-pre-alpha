@@ -1,0 +1,84 @@
+{
+  "code": "G-BT11/001",
+  "id": 25501,
+  "base": "BT03/018",
+  "ability_table": "BT09",
+  "name": "Holy Divine Knight, Gancelot Peace Saver",
+  "name_jp": "神聖騎士 ガンスロッド・ピースセイバー",
+  "reading_jp": "神聖騎士 ガンスロッド・ピースセイバー",
+  "flavor": "",
+  "illustrator": "萩谷薫",
+  "art": "../../art/printed/G-BT11_001_en.png",
+  "art_jp": "../../art/printed/G-BT11_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 7,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:16160#1",
+      "_note": "Super mod row G-BT11/001#1 (their card 16160), imported as is; remapped steps[0].conditions[0].kind = 5, steps[0].conditions[0].zone = 0x360006",
+      "set": {
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x360006"
+      },
+      "text": "{AUTO}{{VC}}:When this unit attacks, if you have a heart card with \"Alfred\" or \"Blaster\" in its card name, {CC:1}, and until end of that battle, this unit gets drive +1, then, if you have a face up card in your G zone, this unit gets {CRIT}1.",
+      "text_jp": "{AUTO}【{VC}】：このユニットがアタックした時、あなたの、「アルフレッド」か「ブラスター」を含むハーツカードがあるなら、{CC:1}し、そのバトル中、このユニットのドライブ＋１し、さらに、あなたのＧゾーンに表のカードがあるなら、このユニットの{CRIT}１。",
+      "_hand": true
+    },
+    {
+      "from": "super:16160#2",
+      "set": {
+        "steps[0].effects[0].target_filter_value": 288,
+        "steps[0].conditions[0].kind": 1011,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "_note": "Super row 16160#2: CONT G zone, face up, your turn: your Blaster Blade rear-guards get row #3 (Resist, action 18)",
+      "_close": "exact",
+      "text": "{CONT}G zone:During your turn, if this card is face up, all of your rear-guards with \"Blaster Blade\" in their card names get \"{CONT}{{RC}}:Resist\".",
+      "text_jp": "{CONT}【Ｇゾーン】：あなたのターン中、このカードが表なら、あなたの「ブラスター・ブレード」を含むリアガードすべてに『{CONT}【{RC}】：抵抗』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:16160#3",
+      "_note": "Super mod hidden row G-BT11/001#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "GBT11_001EN",
+    "base_score": 203
+  }
+}

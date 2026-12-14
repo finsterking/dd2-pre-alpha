@@ -1,0 +1,85 @@
+{
+  "code": "G-BT13/S02",
+  "id": 25922,
+  "base": "BT09/005",
+  "ability_table": "BT09",
+  "name": "Black Shock, Gavrail Prim",
+  "name_jp": "黒衣の震撼 ガウリール・プリム",
+  "reading_jp": "黒衣の震撼 ガウリール・プリム",
+  "flavor": "",
+  "illustrator": "藤ちょこ",
+  "art": "../../art/printed/G-BT13_S02_en.png",
+  "art_jp": "../../art/printed/G-BT13_S02_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 4,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 9,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17048#0",
+      "_note": "Super mod row G-BT13/006#0 (their card 17048), imported as is",
+      "text": "Rescue 1-{AUTO}{{VC}}:[Choose a card from your hand, and put it into your damage zone face up] When your G unit {i:30}, you may pay the cost. If you do, choose a card from your damage zone, put it into your hand, choose a card from your damage zone, heal it, choose one of your vanguards, and deal one damage. (Perform a damage check. Triggers will also activate)",
+      "text_jp": "救援１-{AUTO}【{VC}】：[あなたの手札から１枚選び、ダメージゾーンに表で置く]あなたのＧユニットが{i:30}した時、コストを払ってよい。払ったら、あなたのダメージゾーンから１枚選び、手札に加え、ダメージゾーンから１枚選び、回復し、あなたのヴァンガードを１枚選び、１ダメージ。（ダメージチェックを行う。トリガーも発動する）",
+      "_hand": true
+    },
+    {
+      "from": "super:17048#1",
+      "set": {
+        "steps[0].effects[0].replace": 8,
+        "steps[0].effects[0].replace_value": 56,
+        "keyword": 16,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].action": 1972,
+        "steps[0].effects[0].amount": 2,
+        "steps[0].effects[0].amount2": 0
+      },
+      "_close": "exact (gc1.c P2 1972 / 623: the Stride asks which cost to pay; checked by the tools, not seen in game)",
+      "text": "{CONT}{{VC}}{GB:2}:You may pay \"{CB:1}-card with the rescue ability\" as the cost for {i:30} of your G unit with the rescue ability.",
+      "text_jp": "{CONT}【{VC}】{GB:2}：あなたは救援能力を持つＧユニットの{i:30}のコストを『{CB:1}-救援能力を持つカード』でも払える。",
+      "_hand": true
+    },
+    {
+      "from": "super:17048#2",
+      "_note": "Super mod hidden row G-BT13/006#2 (granted)",
+      "set": {
+        "steps[0].costs[0].filter": 8,
+        "steps[0].costs[0].filter_value": 56
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "choices": [
+    {
+      "ability": 2,
+      "step": 0,
+      "options": [
+        {
+          "en": "Discard cards from hand with a total\ngrade of 3 or greater.",
+          "jp": "手札からグレードの合計が3以上に\nなるようにカードを捨てる"
+        },
+        {
+          "en": "Counter Blast 1 (a card with\nthe rescue ability).",
+          "jp": "{CB:1}-救援能力を持つカード"
+        }
+      ]
+    }
+  ],
+  "_printing_of": "G-BT13/006"
+}

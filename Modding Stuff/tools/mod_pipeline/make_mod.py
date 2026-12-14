@@ -38,7 +38,7 @@ import tbb  # noqa: E402
 from lpkg import lcd1_unpack, path_hash  # noqa: E402
 
 GAME = HERE.parents[2]
-SHARED = GAME / "mods" / "shared" / "resources"
+SHARED = GAME / "Modding Stuff" / "source" / "mods" / "shared" / "resources"
 # Shared files the build reads instead of the game's: the choice table and its labels (jp, en), so
 # label numbers continue after every mod's labels and the result is the merged table (merge_shared.py).
 SHARED_OVERLAY = ("table/fight/fight_ability_select.tbb", "table/fight/fight_ability_select.mbb",

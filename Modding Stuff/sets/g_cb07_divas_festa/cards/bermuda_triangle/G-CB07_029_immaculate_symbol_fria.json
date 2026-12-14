@@ -1,0 +1,73 @@
+{
+  "code": "G-CB07/029",
+  "id": 26729,
+  "base": "EB02/004",
+  "ability_table": "BT09",
+  "name": "Immaculate Symbol, Fria",
+  "name_jp": "無垢の象徴 フリア",
+  "reading_jp": "無垢の象徴 フリア",
+  "flavor": "",
+  "illustrator": "茶山",
+  "art": "../../art/printed/G-CB07_029_en.png",
+  "art_jp": "../../art/printed/G-CB07_029_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17695#0",
+      "set": {
+        "steps[0].selects[0].filter": 1,
+        "steps[0].selects[0].filter_value": 19121,
+        "steps[0].effects[0].action": 132
+      },
+      "_note": "Super row 17695#0, ACT from hand: cost this card into the soul + discard 1; if you have a grade 0 vanguard (filter 22 = 0): up to one Mermaid Idol, Riviere (19121) from the deck, ride it (132), shuffle",
+      "text": "{ACT}(Hand):[Put this card into your soul & Choose a card from your hand, and discard it] If you have a grade 0 vanguard, search your deck for up to one \"Mermaid Idol, Riviere\", ride it on your {VC}, and shuffle your deck.",
+      "text_jp": "{ACT}【手札】：[このカードをソウルに置く，あなたの手札から１枚選び、捨てる]あなたのヴァンガードがグレード０なら、山札から「マーメイドアイドル リヴィエール」を１枚まで探し、{VC}にライドし、山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "super:17695#1",
+      "_note": "Super mod row G-CB07/029#1 (their card 17695), imported as is; remapped steps[0].effects[0].target_filter_value = 507",
+      "set": {
+        "steps[0].effects[0].target_filter_value": 507
+      },
+      "text": "{CONT}{{RC}}:All of your vanguards with \"Riviere\" in their card names get \"{CONT}{{VC}}:All of your rear-guards cannot be chosen by the effects of your opponent's cards.\".",
+      "text_jp": "{CONT}【{RC}】：あなたの「リヴィエール」を含むヴァンガードすべてに『{CONT}【{VC}】：あなたのリアガードすべては相手のカードの効果で選ばれない。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:17695#2",
+      "_note": "Super mod hidden row G-CB07/029#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCB07_029EN",
+    "base_score": 203
+  }
+}

@@ -44,7 +44,7 @@ def main():
     new_j = {e["card_id"]: e for e in json.loads((scratch / "out" / "data" / "abilities.json").read_text(encoding="utf-8-sig"))}
     by_code = {c["card_number"]: c["card_id"] for c in new_cards}
     todo = {}
-    for mod_json in sorted((GAME / "mods").glob("*/mod.json")):
+    for mod_json in sorted((GAME / "Modding Stuff" / "source" / "mods").glob("*/mod.json")):
         cj = mod_json.parent / "data" / "cards.json"
         if not cj.exists():
             continue

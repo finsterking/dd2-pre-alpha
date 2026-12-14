@@ -55,7 +55,7 @@ def main():
                                    .encode("utf-8"))
     # --test-mods (donor 2.2.4, 2026-11-22, as sets/fc02): build into Modding Stuff/output/test_mods/, no merge_shared
     test = "--test-mods" in sys.argv
-    target = (GAME / "Modding Stuff" / "output" / "test_mods" / MOD_ID) if test else (GAME / "mods" / MOD_ID)
+    target = (GAME / "Modding Stuff" / "output" / "test_mods" / MOD_ID) if test else (GAME / "Modding Stuff" / "source" / "mods" / MOD_ID)
     target.parent.mkdir(parents=True, exist_ok=True)
     if target.exists():
         shutil.rmtree(target)

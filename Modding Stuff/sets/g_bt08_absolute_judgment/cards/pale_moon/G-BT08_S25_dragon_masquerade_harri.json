@@ -35,9 +35,9 @@
     },
     {
       "from": "super:7534#1",
-      "_note": "Super mod row G-BT05/002#1 (their card 7534), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002. 2026-11-18 g_grants.py: the end-of-turn part is given to the called units (action 88 on 0x6B), not scheduled",
+      "_note": "Super mod row G-BT05/002#1 (their card 7534), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002; GB gate -> condition 1095 (the game's GB count, VC G unit included; card-fixer 2026-12-05). 2026-11-18 g_grants.py: the end-of-turn part is given to the called units (action 88 on 0x6B), not scheduled",
       "set": {
-        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].kind": 1095,
         "steps[0].conditions[0].zone": "0x470002",
         "steps[0].effects[1].action": 88,
         "steps[0].effects[1].target": "0x6b0000",

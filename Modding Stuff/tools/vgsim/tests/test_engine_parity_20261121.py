@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parents[4]               # I:\Dear Days 2 Modded
 MS = ROOT / "Modding Stuff"
 BUILDS = {                                               # name: (source folder, self test log or None)
     "g_test": (MS / "output/engines/engine_g_test", None),
-    "mainline": (ROOT / "mods/shared/native/donor_bt10_111", None),
+    "mainline": (MS / "engine/src", None),   # 2026-12-02 cut-over (was mods/shared/native/donor_bt10_111)
     # the newest add-on builds (2026-11-21: vt54 Tristen's pack / vt55 testers, the Legion heart-mate fix; were vt52 / vt53)
     "addon_vt54": (MS / "output/addon/engine_vt54/src", MS / "output/addon/engine_vt54"),   # folder = its newest selftest_*.log
     "addon_vt55": (MS / "output/addon/engine_vt55/src", MS / "output/addon/engine_vt55"),
@@ -119,7 +119,7 @@ GFIX_NEXT = [
      "gunits.c", "heart place 963",
      ["gfix-engine-5 heart place: actions 963 (attach as a heart) / 964 (other hearts to the drop) on", "ok   963: ", "ok   964: "]),
     ("action 965: only the hearts named like card `amount` go to the deck bottom (Balih G-BT04/035; gfix-engine-6)",
-     "gunits.c", "GU_ACT_HEART_BOTTOM 965",
+     "gunits.c", "GU_ACT_HEART_BOTTOM 1965",   # DZ-BT13 renumber (g-engine-2 2026-11-27): 965 -> 1965
      ["ok   965: the Balih-named heart goes to the deck bottom", "ok   965 with amount 0: nothing"]),
 ]
 if GFIX_BUILD != "addon_vt59":

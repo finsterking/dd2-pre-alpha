@@ -258,7 +258,6 @@ _DELAYED = {"G-TCB02/005": (0, "steps[1].effects[2]", "super:31383#2", "0x6b0000
             "G-TCB02/067": (1, "steps[0].effects[1]", 3, "0x860000"),
             "G-TCB02/069": (0, "steps[0].effects[2]", 1, "0x860000"),
             "G-TCB02/011": (1, "steps[2].effects[2]", 3, "0x6b0000"),
-            "G-TCB02/045": (0, "steps[1].effects[2]", 1, "0x6b0000"),
             "G-TCB02/048": (0, "steps[0].effects[2]", 1, "0x6b0000")}
 _N_PRINTED = {json.loads(_p.read_text(encoding="utf-8"))["code"]:
               sum(1 for a in json.loads(_p.read_text(encoding="utf-8"))["abilities"] if not a.get("_hidden"))
@@ -272,6 +271,21 @@ for _c, (_i, _eff, _row, _tgt) in _DELAYED.items():
             _r["set"] = {**_r.get("set", {}), "steps[0].effects[0].target": _tgt}
             _r["_note"] = _r.get("_note", "") + f"; acts on {_tgt} (retail BT02/039 / BT05/012 shape)"
             _r["_close"] = "exact"
+# 2026-12-09 (vgsim delayed-self-move): 045 Dual Weapon retires itself as cost, so 65 held on 0x210000 is lost; grant #1 onto
+# the called unit (88 on 0x6b0000) with event 70 scope 2 on RC acting on "this unit" (0x210000).
+HAND["G-TCB02/045"][0] = {**HAND["G-TCB02/045"][0],
+                          "set": {**HAND["G-TCB02/045"][0].get("set", {}),
+                                  "steps[1].effects[2].action": 88, "steps[1].effects[2].target": "0x6b0000",
+                                  "steps[1].effects[2].duration": 1},
+                          "_note": HAND["G-TCB02/045"][0].get("_note", "") + "; grant #1 to called unit (88 on 0x6b0000)",
+                          "_close": "exact (action 88 grants EOT deck-bottom to called unit; self retired as cost)"}
+HIDDEN["G-TCB02/045"][0] = {**HIDDEN["G-TCB02/045"][0],
+                            "set": {**HIDDEN["G-TCB02/045"][0].get("set", {}),
+                                    "kind": 0, "circle_count": 1, "circle": 2,
+                                    "triggers[0].event": 70, "triggers[0].scope": 2,
+                                    "steps[0].effects[0].target": "0x210000"},
+                            "_note": HIDDEN["G-TCB02/045"][0].get("_note", "") + "; granted EOT row on RC acting on self (0x210000)",
+                            "_close": "exact"}
 # 040 Coiling Duckbill = retail BT08/042 (same text, apply_preview): its #0 grants row 1 = BT08/042#1
 HIDDEN["G-TCB02/040"] = [{"from": "BT08/042#1", "_note": "retail BT08/042's granted row (draw when put into drop in your end phase)",
                           "_close": "exact"}]
@@ -409,7 +423,7 @@ HAND["G-TCB02/005"][0]["_close"] = ("INEXACT: no 'one per chosen name' cap (up t
                                     "different names' select has no retail mode without a grade-sum limit (mode 46)")
 
 # ---- 2026-11-26 g-engine P3 (G test engine, own flag GC1_P3; Tristen's pack first): "cannot be chosen by its owner's card
-# effects and costs" (action 966 -> status 620) / "cannot be chosen by trigger effects" (967 -> 621) as a HIDDEN CONT row granted
+# effects and costs" (action 1969 -> status 620) / "cannot be chosen by trigger effects" (1970 -> 621; 966 / 967 / 969 / 970 until 2026-11-27, 966 = pr04.c's) as a HIDDEN CONT row granted
 # with the game's action 18 (duration 4 = until end of the opponent's next turn, 1 = until end of turn). In this game even Resist
 # only works in the effect executor's purge (query flag 0x606 has no writer): the unit can still be chosen, the effect then does
 # nothing to it; costs are not covered.
@@ -419,30 +433,30 @@ def _p3_cont(action, circle):
                     "steps[0].costs_count": 0, "steps[0].selects_count": 0, "steps[0].effects_count": 1,
                     **at("steps[0].effects[0]", target="0x210000", action=action, amount=0, amount2=0, duration=0,
                          target_number=0, cond_kind=0, cond_zone=0)},
-            "_note": f"g-engine P3: granted CONT, action {action} (status {620 if action == 966 else 621}, GC1_P3 test engine)",
+            "_note": f"g-engine P3: granted CONT, action {action} (status {620 if action == 1969 else 621}, GC1_P3 test engine)",
             "_close": "exact (P3 status, GC1_P3)"}
 _P3R = ("INEXACT (P3, GC1_P3 test engine): {} via a granted CONT: can be chosen, the effect does nothing to it, costs not "
         "covered (the game's own Resist works the same way)")
-# 006 / S03 Darkface #1 step 1: + grant hidden row 2 (966) to the chosen opponent's rear-guards until the end of their next turn
+# 006 / S03 Darkface #1 step 1: + grant hidden row 2 (1969) to the chosen opponent's rear-guards until the end of their next turn
 HAND["G-TCB02/006"][1]["set"].update({"steps[1].effects_count": 3,
     **at("steps[1].effects[2]", index=2, target="0x1b0000", action=18, amount=2, amount2=0, duration=4, target_number=0,
          cond_kind=0, cond_zone=0)})
 HAND["G-TCB02/006"][1]["_close"] = _P3R.format("'cannot be chosen by its owner's card effects and costs'")
 for _c in ("G-TCB02/006", "G-TCB02/S03"):
-    HIDDEN[_c] = list(HIDDEN.get(_c) or []) + [_p3_cont(966, 2)]
-# 035 Rosenberg #1: + grant hidden row 4 (966; row 3 = its Dark Device marker) to the chosen rear-guard
+    HIDDEN[_c] = list(HIDDEN.get(_c) or []) + [_p3_cont(1969, 2)]
+# 035 Rosenberg #1: + grant hidden row 4 (1969; row 3 = its Dark Device marker) to the chosen rear-guard
 HAND["G-TCB02/035"][1]["set"].update({"steps[0].effects_count": 2,
     **at("steps[0].effects[1]", index=1, target="0x1b0000", action=18, amount=4, amount2=0, duration=4, target_number=0,
          cond_kind=0, cond_zone=0)})
 HAND["G-TCB02/035"][1]["_close"] = _P3R.format("'cannot be chosen by the effects and costs of its owner's cards'")
-HIDDEN["G-TCB02/035"] = list(HIDDEN.get("G-TCB02/035") or []) + [_p3_cont(966, 2)]
-# 009 / S06 Arusha #2: + grant hidden row 4 (967; row 3 = its successful marker) to THIS unit (VC) until end of turn
+HIDDEN["G-TCB02/035"] = list(HIDDEN.get("G-TCB02/035") or []) + [_p3_cont(1969, 2)]
+# 009 / S06 Arusha #2: + grant hidden row 4 (1970; row 3 = its successful marker) to THIS unit (VC) until end of turn
 for _c in ("G-TCB02/009", "G-TCB02/S06"):
     HAND[_c][2]["set"].update({"steps[0].effects_count": 2,
         **at("steps[0].effects[1]", index=1, target="0x210000", action=18, amount=4, amount2=0, duration=1, target_number=0,
              cond_kind=0, cond_zone=0)})
     HAND[_c][2]["_close"] = _P3R.format("'this unit cannot be chosen by trigger effects'")
-    HIDDEN[_c] = list(HIDDEN.get(_c) or []) + [_p3_cont(967, 1)]
+    HIDDEN[_c] = list(HIDDEN.get(_c) or []) + [_p3_cont(1970, 1)]
 
 # ---- 2026-11-26 g-engine (c3-builder-b's finding, BT10 probe): the engorged (201) / successful (203) STATE marker rows were built
 # from D-BT05/039#1 = a kind-1 CONT, so the marker sat on the card ALL the time and filter 8 = 201 / 203 was always true (every
@@ -454,3 +468,15 @@ for _c, _lst in HIDDEN.items():
         if _h.get("from") == "D-BT05/039#1" and (_h.get("set") or {}).get("keyword") in (201, 203):
             _h.setdefault("set", {})["kind"] = 0
             _nmark += 1
+
+# 2026-12-11 user bug (1.8.54-T): Yasuie Gouma (G-BT10/008 #1) calls face-up "Yasuie" G units to RC, and they stayed there: the exe's
+# end phase (FightEndPhase 0x1400dac20 state 3) unstrides only the VC G unit. Every Yasuie G unit (Gouma 008/S06, Tenma TCB02/004,
+# S01 + BT10/S16, Genma BT13/010/S06) gets this hidden row LAST (no row index moves): retail D-BT13/067#1 (RC, end of your turn,
+# this unit) with action 207 = gc1.c gc1_unstride_207_effect, a G unit off the VC -> its G zone face up (no 1946 GB tally).
+# vgsim test_yasuie_gouma_home_20261211.
+GUNIT_HOME = {"from": "D-BT13/067#1", "set": {"steps[0].effects[0].action": 207},
+              "_note": "2026-12-11: retail D-BT13/067#1 (RC, end of your turn, this unit) with 207: a G unit on RC goes to the G zone "
+                       "face up (gc1.c 207 off VC); the reminder text of Yasuie Gouma G-BT10/008 #1",
+              "_close": "exact (checked by the tools: vgsim test_yasuie_gouma_home_20261211; not seen in game)"}
+for _c in ('G-TCB02/004', 'G-TCB02/S01'):
+    HIDDEN[_c] = list(HIDDEN.get(_c) or []) + [dict(GUNIT_HOME)]

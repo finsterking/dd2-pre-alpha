@@ -1,0 +1,75 @@
+{
+  "code": "G-BT14/021",
+  "id": 26421,
+  "base": "BT09/014",
+  "ability_table": "BT09",
+  "name": "Regalia of Frost, Jotun",
+  "name_jp": "降霜の神器 ヨトゥン",
+  "reading_jp": "降霜の神器 ヨトゥン",
+  "flavor": "",
+  "illustrator": "海鵜げそ",
+  "art": "../../art/printed/G-BT14_021_en.png",
+  "art_jp": "../../art/printed/G-BT14_021_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 52,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17540#0",
+      "_note": "Super mod row G-BT14/021#0 (their card 17540), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:17540#1",
+      "_note": "Super mod row G-BT14/021#1 (their card 17540), imported as is",
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose one of your units with \"Regalia\" in its card name, and it cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}：[あなたの手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたの「神器」を含むユニットを１枚選び、そのバトル中、ヒットされない。",
+      "_hand": true
+    },
+    {
+      "from": "super:17540#2",
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002",
+        "steps[0].conditions[1].kind": 1011,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].conditions[2].filter_value": 58,
+        "steps[0].selects[0].filter": 1,
+        "steps[0].selects[0].filter_value": 26421
+      },
+      "_note": "GB1; 'When this card is put into the drop zone from your soul' (192) 'during your turn' (1011), 'if you have a vanguard with Regalia' (kind 5, 0x20001, part 58); cost: bind this card; 'choose a Regalia of Frost, Jotun from your drop zone, you may return it to your hand' = up to one card of 0x60001 with filter 1 = this card's id (same name), 10",
+      "text": "{AUTO}{GB:1}:[Bind this card face up] When this card is put into the drop zone from your soul during your turn, if you have a vanguard with \"Regalia\" in its card name, you may pay the cost. If you do, choose a \"Regalia of Frost, Jotun\" from your drop zone, and you may return it to your hand.",
+      "text_jp": "{AUTO}{GB:1}：[このカードを表でバインドする]あなたのターン中、このカードがソウルからドロップゾーンに置かれた時、あなたの「神器」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、あなたのドロップゾーンから「降霜の神器 ヨトゥン」を１枚選び、手札に戻してよい。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT14_021EN",
+    "base_score": 139
+  }
+}

@@ -262,3 +262,39 @@ HIDDEN = _super_hidden()
 for _code, _rows in HIDDEN_OWN.items():
     HIDDEN.setdefault(_code, []).extend(_rows)
 STATS = {}
+
+# bug-desk 2026-11-26 (commander): PR/0578 #0 Engorge came without chooser 256 on its any-number retire, so EVERY other
+# rear-guard was retired (same bug as G-FC03/015 #1).
+HAND["PR/0578"][0].setdefault("set", {})["steps[1].selects[0].chooser"] = 256
+HAND["PR/0578"][0]["_note"] += "; chooser 256 on the any-number retire (was missing)"
+# their cond 802 means "from RC" (our gc1.c 1074) only with count 5; these three rows hold other counts, kept as 1074 = closest:
+HAND["PR/0477"][0]["_close"] = ("INEXACT: their 802 count 1 = 'placed by a magia ability'; 1074 'from RC' is false for a unit "
+                                "placed from soul, so the second +1000 never applies")
+HAND["PR/0663"][0]["_close"] = ("INEXACT: their 802 count 9 = 'by the effect or cost of your card'; 1074 only tests 'from RC', "
+                                "so it also triggers when the opponent's card retires it")
+HIDDEN["MB/039"][1]["_close"] = ("INEXACT: their 802 count 2 = 'due to the hollow ability'; 1074 only tests 'from RC', so CC1 "
+                                 "comes on any RC -> drop of this hollowed unit this turn")
+# bug-desk 2026-11-27 (commander, after g-engine's map_833 fix): PR/0448 Gororo is a GRADE 0 "GB1: while paying the Stride cost,
+# this card gets grade 2"; the old 833 shortcut built the grade-1 template (retail 206 amount 3 = "as grade 3", no GB). Retail
+# 206 counts the absolute grade: amount 2, and header keyword 15 = Generation Break 1 (GB_KEYWORD).
+HAND["PR/0448"][0] = {"from": "DZ-SS02/009#0", "set": {"steps[0].effects[0].amount": 2, "keyword": 15},
+                      "_note": "retail Masquerade Bunny's CONT hand row, action 206 at the absolute grade 2 (grade 0 card) + GB1 keyword 15",
+                      "_close": "exact (206 = 'counts as grade N' while paying the Stride cost; GB1 by header keyword)"}
+# card-fixer 2026-12-02 (commander; vgsim-lead test_grant_shape_20261202): action 18 = AppendContAbility (status 11), so a granted
+# AUTO given by 18 never triggers in the game; the author gives every AUTO with 88 (status 47), as in the G sets (Pulsar, bug 4).
+for _c, _i, _paths in (
+        ('MB/069', 0, ['steps[2].effects[0].action']),     # Brilliant Cool Dragon, vintage_pr06 27331 #0
+        ('PR/0583', 0, ['steps[0].effects[1].action']),    # Sage of Plans, Mail, vintage_pr06 27411 #0
+        ):
+    _e = HAND[_c][_i]
+    HAND[_c][_i] = {**_e, "set": {**_e.get("set", {}), **{_p: 88 for _p in _paths}}}
+
+# card-fixer 2026-12-03 (vgsim lead 2 grade-low guard): the exe reads a selector's grade / grade_compare only through some
+# zone lows (zone_low_qualifiers 0x1400b5f50: 9, 0x11, 0x1B ...); with low 0 / 1 / 6 / 0xE the grade test is dropped.
+# "if that card is a grade 3" was true for any card: grade filter 22 (= 3) on the chosen card (retail DZ-BT01/120#0: condition 0x1b0000 + filter 0x10013)
+HAND["MB/046"][0] = {**HAND["MB/046"][0], "set": {**HAND["MB/046"][0].get("set", {}),
+    "steps[1].conditions[0].filters": 1, "steps[1].conditions[0].filter": "0x10016", "steps[1].conditions[0].filter_value": 3,
+    "steps[1].conditions[0].grade": 0, "steps[1].conditions[0].grade_compare": 0}}
+# card-fixer 2026-12-04 (Super mod FIX52-3, commander): PR/0343 Koralia searches for "Blue Storm Dragon, Maelstrom" = 16404
+# (BT08/005); the imported Super row named 16402 (BT08/003 Arboros Dragon, Sephirot)
+HAND["PR/0343"][0] = {**HAND["PR/0343"][0], "set": {**HAND["PR/0343"][0].get("set", {}), "steps[0].selects[0].filter_value": 16404}}

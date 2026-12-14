@@ -41,19 +41,19 @@ class OppRetired955(unittest.TestCase):
 
 
 class ToDamage954(unittest.TestCase):
-    """E1: event 954 = this card is put into the damage zone (G-BT09/046 Machariel #0)."""
+    """E1: event 1954 = this card is put into the damage zone (G-BT09/046 Machariel #0)."""
 
-    @ti.covers(("event", 954))
+    @ti.covers(("event", 1954))
     def test_this_card_to_damage(self):
         g = ti.game(ti.V)
         ti.main_of(g, 0)
         a = g.p[0].hand[0]
-        self.assertIn(954, E.SELF_EVENTS)
+        self.assertIn(1954, E.SELF_EVENTS)
         fired, real = _spy(g)
         with mock.patch.object(ip, "g_test", return_value=True):
             g.move(a, "damage")
         g.fire = real
-        self.assertIn((954, a, None), fired)
+        self.assertIn((1954, a, None), fired)
 
     def test_off_without_g_test(self):
         g = ti.game(ti.V)
@@ -63,13 +63,13 @@ class ToDamage954(unittest.TestCase):
         with mock.patch.object(ip, "g_test", return_value=False):
             g.move(a, "damage")
         g.fire = real
-        self.assertNotIn(954, [e for e, _, _ in fired])
+        self.assertNotIn(1954, [e for e, _, _ in fired])
 
 
 class StridePlus955(unittest.TestCase):
-    """E2: actions 955 / 956 = statuses 592 / 593 (Stride-cost discards grade +2 / +3, not bound)."""
+    """E2: actions 1955 / 1956 = statuses 592 / 593 (Stride-cost discards grade +2 / +3, not bound)."""
 
-    @ti.covers(("action", 955), ("action", 956))
+    @ti.covers(("action", 1955), ("action", 1956))
     def test_plus(self):
         g = ti.game((cdb.VINTAGE, 225, 225))
         ti.main_of(g, 0)
@@ -80,7 +80,7 @@ class StridePlus955(unittest.TestCase):
 
         def fake_card(x):
             return SimpleNamespace(name=names[x]) if x in names else real_card(x)
-        for act, plus, key in ((955, 2, "stride_p2"), (956, 3, "stride_p3_blaster")):
+        for act, plus, key in ((1955, 2, "stride_p2"), (1956, 3, "stride_p3_blaster")):
             ab = SimpleNamespace(st=[{"conditions": [], "effects": [{"action": act, "target": 0x260001, "duration": 0}]}], index=0)
             pflags = {0: {}, 1: {}}
             with mock.patch.object(ip, "g_test", return_value=True):
@@ -88,7 +88,7 @@ class StridePlus955(unittest.TestCase):
             self.assertEqual(pflags, {0: {key: True}, 1: {}})
             u = g.p[0].hand[0]
             f = ip.Frame(None, 0, gu, g.inst[gu].cid, "stride")
-            if act == 956:                                    # a non-Blaster G unit's Stride: no +3 (G-LD01/003 text)
+            if act == 1956:                                    # a non-Blaster G unit's Stride: no +3 (G-LD01/003 text)
                 with mock.patch.object(ip, "g_test", return_value=True), mock.patch.object(g, "card", side_effect=fake_card), \
                         mock.patch.object(g, "cont_player", return_value={key: True}):
                     self.assertEqual(ip.stride_grade(g, u, ip.Frame(None, 0, go, g.inst[go].cid, "stride")), g.grade(u))
@@ -102,12 +102,12 @@ class StridePlus955(unittest.TestCase):
 
 
 class GZoneFromVC955(unittest.TestCase):
-    """E3: event 955 = this card put into the G zone from VC (end-of-turn return); action 957 = turn targets face down."""
+    """E3: event 1955 = this card put into the G zone from VC (end-of-turn return); action 1957 = turn targets face down."""
 
     def _g_unit(self, g):
         return next((c.id for c in ti.DB["cards"].values() if c.type == cdb.T_G), None)
 
-    @ti.covers(("event", 955))
+    @ti.covers(("event", 1955))
     def test_return_fires_955(self):
         g = ti.game(ti.V)
         ti.main_of(g, 0)
@@ -118,13 +118,13 @@ class GZoneFromVC955(unittest.TestCase):
         g.p[0].gzone.append(gu)
         g.inst[gu].zone, g.inst[gu].face_down = "gzone", True
         g.stride(0, gu)
-        self.assertIn(955, E.SELF_EVENTS)
+        self.assertIn(1955, E.SELF_EVENTS)
         fired, real = _spy(g)
         with mock.patch.object(ip, "g_test", return_value=True):
             g._stride_end(0)
         g.fire = real
         self.assertEqual(g.zone_of(gu), "gzone")
-        self.assertIn((955, gu, None), fired)
+        self.assertIn((1955, gu, None), fired)
 
     @ti.covers(("action", 207))
     def test_207_unstrides_vc_g_unit(self):
@@ -146,7 +146,7 @@ class GZoneFromVC955(unittest.TestCase):
         self.assertFalse(g.inst[gu].face_down)
         self.assertEqual(g.vg(0), heart)
 
-    @ti.covers(("action", 957))
+    @ti.covers(("action", 1957))
     def test_face_down(self):
         g = ti.game(ti.V)
         ti.main_of(g, 0)
@@ -155,14 +155,14 @@ class GZoneFromVC955(unittest.TestCase):
         g.inst[u].face_down = False
         f = ip.Frame(None, 0, g.vg(0), g.inst[g.vg(0)].cid, "auto")
         with mock.patch.object(ip, "g_test", return_value=True), mock.patch.object(ip, "targets", return_value=[u]):
-            ip.effect(g, f, {"action": 957})
+            ip.effect(g, f, {"action": 1957})
         self.assertTrue(g.inst[u].face_down)
 
 
 class IntoSoul958(unittest.TestCase):
-    """E4: events 958 (your card into your soul, any cause) / 959 (by a keyword-69 Revelation row)."""
+    """E4: events 1958 (your card into your soul, any cause) / 1959 (by a keyword-69 Revelation row)."""
 
-    @ti.covers(("event", 958), ("event", 959))
+    @ti.covers(("event", 1958), ("event", 1959))
     def test_soul(self):
         from types import SimpleNamespace as NS
         g = ti.game(ti.V)
@@ -177,14 +177,14 @@ class IntoSoul958(unittest.TestCase):
             finally:
                 g._res_frame = None
         g.fire = real
-        self.assertIn((958, a, 0), fired)
-        self.assertNotIn((959, a, 0), fired)
-        self.assertIn((958, b, 0), fired)
-        self.assertIn((959, b, 0), fired)
+        self.assertIn((1958, a, 0), fired)
+        self.assertNotIn((1959, a, 0), fired)
+        self.assertIn((1958, b, 0), fired)
+        self.assertIn((1959, b, 0), fired)
 
 
 class GfixA(unittest.TestCase):
-    """Answers for gfix-sets-a: filter 916 (no keyword row), 917 (event card's column), event 960 (opp GC in my attack)."""
+    """Answers for gfix-sets-a: filter 916 (no keyword row), 917 (event card's column), event 1960 (opp GC in my attack)."""
 
     @ti.covers(("filter", 916))
     def test_916(self):
@@ -218,7 +218,7 @@ class GfixA(unittest.TestCase):
         finally:
             g.frames.pop()
 
-    @ti.covers(("event", 960))
+    @ti.covers(("event", 1960))
     def test_960(self):
         from types import SimpleNamespace as NS
         g = ti.game(ti.V)
@@ -233,13 +233,13 @@ class GfixA(unittest.TestCase):
         finally:
             g._fire = real
             g.battle = None
-        self.assertIn((960, gd, (atk,)), fired)
+        self.assertIn((1960, gd, (atk,)), fired)
 
 
 class GearGroovy960(unittest.TestCase):
-    """Gear Groovy: action 960 notes the chosen cards' first AUTO; the next 88 grants of that card give them."""
+    """Gear Groovy: action 1960 notes the chosen cards' first AUTO; the next 88 grants of that card give them."""
 
-    @ti.covers(("action", 960))
+    @ti.covers(("action", 1960))
     def test_copy(self):
         g = ti.game(ti.V)
         ti.main_of(g, 0)
@@ -254,7 +254,7 @@ class GearGroovy960(unittest.TestCase):
         first = next(a.index for a in donor.abilities if a.kind == 2)
         with mock.patch.object(ip, "g_test", return_value=True):
             with mock.patch.object(ip, "targets", return_value=[d]):
-                ip.effect(g, f, {"action": 960})
+                ip.effect(g, f, {"action": 1960})
             with mock.patch.object(ip, "targets", return_value=[vg]), \
                     mock.patch.object(g, "ability_of", side_effect=lambda cid, ix: (cid, ix)):
                 ip.effect(g, f, {"action": 88, "amount": 0, "duration": 1})
@@ -265,9 +265,9 @@ class GearGroovy960(unittest.TestCase):
 
 
 class RestByAbility961(unittest.TestCase):
-    """E5: event 961 = this unit rests while an ability of its owner resolves (not on an attack)."""
+    """E5: event 1961 = this unit rests while an ability of its owner resolves (not on an attack)."""
 
-    @ti.covers(("event", 961))
+    @ti.covers(("event", 1961))
     def test_961(self):
         g = ti.game(ti.V)
         ti.main_of(g, 0)
@@ -280,7 +280,7 @@ class RestByAbility961(unittest.TestCase):
             with mock.patch.object(g, "_src", return_value=g.vg(0)):
                 g.rest_events(u)
         g.fire = real
-        self.assertEqual([e for e, s, _ in fired if e == 961], [961])
+        self.assertEqual([e for e, s, _ in fired if e == 1961], [1961])
 
 
 if __name__ == "__main__":

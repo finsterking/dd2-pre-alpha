@@ -7,7 +7,7 @@ hand: 75, exact: 13, approx: 1
 - [hand] #1 {ACT}{{VC}}{1/TURN}:[{CB:1}] If you have a heart card with "Sanctuary Guard" in its card name, choose one of your grade 1 or less rear-guards, and until end of 
 
 ## G-RC01/002 Arc Saver Dragon (royal_paladin, G4)
-- [hand] #0 {AUTO}{{VC}}:[{CB:3} & {SB:3}] At the beginning of your main phase, you may pay the cost. If you do, choose up to one card each from your deck, soul, drop zone,  -- INEXACT: text only (action 905 amount 1 / -7: no mapping)
+- [hand] #0 {AUTO}{{VC}}:[{CB:3} & {SB:3}] At the beginning of your main phase, you may pay the cost. If you do, choose up to one card each from your deck, soul, drop zone,  -- near: 'separate RC' is not enforced between the four picks (each pick chooses its own circle; the same circle twice replaces the first call), and the damage-zone card is picked after the first three were called
 - [hand] #1 {CONT}:This card cannot be called to {RC}. (It cannot be superior called as well)  -- INEXACT: action 389 (status 215) stops the normal call only; a call by another card's effect (superior call) is not stopped (vgsim's exe reading, Game.can_call)
 
 ## G-RC01/003 Supremacy Black Dragon, Aurageyser Dragon (shadow_paladin, G4)
@@ -60,7 +60,7 @@ hand: 75, exact: 13, approx: 1
 
 ## G-RC01/014 Excite Battle Sister, Gelato (oracle_think_tank, G4)
 - [hand] #0 {i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} fro
-- [hand] #1 {AUTO}:[{SB:1}] When this unit is placed on {VC}, if you have a heart card with "Battle Sister" in its card name, you may pay the cost. If you do, look at the s  -- INEXACT: text only (numbers our cards never use: action 938)
+- [hand] #1 {AUTO}:[{SB:1}] When this unit is placed on {VC}, if you have a heart card with "Battle Sister" in its card name, you may pay the cost. If you do, look at the s
 
 ## G-RC01/015 Black-winged Swordbreaker (shadow_paladin, G1)
 - [hand] #0 {AUTO}:[{SB:1}] When this unit is placed on {RC} from your deck, if you have a <<Shadow Paladin>> vanguard, you may pay the cost. If you do, draw a card.
@@ -71,7 +71,7 @@ hand: 75, exact: 13, approx: 1
 - [hand] #2 {CONT}{{VC}/{RC}}:Lord
 
 ## G-RC01/017 Raven-haired Ezel (gold_paladin, G3)
-- [hand] #0 {AUTO}{LB:5}:When this unit is placed on {VC} by riding from a grade 3 or greater unit with "Ezel" in its card name, until end of turn, this unit gets {POWER}10  -- INEXACT: text only (numbers our cards never use: action 914)
+- [hand] #0 {AUTO}{LB:5}:When this unit is placed on {VC} by riding from a grade 3 or greater unit with "Ezel" in its card name, until end of turn, this unit gets {POWER}10  -- near: 'from a grade 3+ Ezel' is read as 'rode from a grade 3+' AND 'a grade 3+ Ezel is in your soul' (the ride event only tells the grade): wrong only when you ride from a non-Ezel grade 3 with another grade 3 Ezel deeper in the soul
 
 ## G-RC01/018 Great Angel, Doom Brace (genesis, G4)
 - [hand] #0 {i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} fro

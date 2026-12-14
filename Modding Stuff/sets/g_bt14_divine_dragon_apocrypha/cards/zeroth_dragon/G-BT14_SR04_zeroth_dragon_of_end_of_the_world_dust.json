@@ -1,0 +1,109 @@
+{
+  "code": "G-BT14/SR04",
+  "id": 26624,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Zeroth Dragon of End of the World, Dust",
+  "name_jp": "終焉のゼロスドラゴン ダスト",
+  "reading_jp": "終焉のゼロスドラゴン ダスト",
+  "flavor": "",
+  "illustrator": "増田幹生",
+  "art": "../../art/printed/G-BT14_SR04_en.png",
+  "art_jp": "../../art/printed/G-BT14_SR04_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 0,
+    "grade": 4,
+    "power": 4294942295,
+    "shield": 0,
+    "race": 128,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "set": {
+        "steps[0].costs[0].zone": "0x4002E",
+        "steps[0].costs[0].cost": "0x10003",
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002",
+        "steps[0].conditions[0].count": 3,
+        "steps[0].conditions[0].count_compare": 1
+      },
+      "_note": "Ultimate Stride: kind 8, cost discard 1 with the vanguard's name (0x4002E), gate 3+ face-up G zone cards (GU_ULTIMATE) | 2026-12-07: this print had the plain Stride row (no gate, grade-sum cost); copied from SR02 | 2026-12-08 (user: Ultimate Stride never offered on I:): the author's DZ-BT06/005#0 has the Heartblaze cost layout (marker 0x10012, discard 18/0, remove Heartblaze 0x3300F1 18/1); setting costs[0] left parts 1-2 = an unpayable cost, so clear them (the loader archive's copy has 1 cost, which is why vgsim / test builds never saw it)",
+      "_close": "exact: the gate and cost here; 'when it returns to the G zone, remove your G zone' = the hidden REMOVE_GZONE row (event 1955 on circle 23 + action 164 on 0x470001; g-gaps 2026-11-29)",
+      "_hand": true,
+      "text": "[Ultimate Stride](Released when the number of face up cards in your G zone is three or more! When it returns to the G zone, remove your G zone!)-Stride Step-[Choose a card with the same card name as your vanguard from your hand, and discard it] {i:30} this card on your {VC} from face down.",
+      "text_jp": "【究極超越】（あなたの表のＧゾーン３枚以上で解放！Ｇゾーンに戻る際、Ｇゾーンを除外！）-ストライドステップ-[あなたのヴァンガードと同名のカードを手札から１枚選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "clear": [
+        "steps[0].costs[1]",
+        "steps[0].costs[2]"
+      ]
+    },
+    {
+      "from": "super:17522#1",
+      "steps": {
+        "2": "super:17522#1:1"
+      },
+      "clear": [
+        "steps[1].conditions[0]",
+        "steps[1].selects[0]"
+      ],
+      "set": {
+        "triggers[0].event": 1,
+        "steps": 3,
+        "steps[0].effects[0].target": "0x18000E",
+        "steps[0].effects[0].action": 203,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].duration": 1,
+        "steps[0].effects_count": 3,
+        "steps[0].effects[1].target": "0x18000E",
+        "steps[0].effects[1].action": 197,
+        "steps[0].effects[1].amount": 0,
+        "steps[0].effects[1].duration": 1,
+        "steps[0].effects[2].target": "0x18000E",
+        "steps[0].effects[2].action": 300,
+        "steps[0].effects[2].amount": 0,
+        "steps[0].effects[2].duration": 1,
+        "steps[1].effects[0].target": "0x18000E",
+        "steps[1].effects[0].action": 205,
+        "steps[1].effects[0].amount": 1,
+        "steps[1].effects[0].duration": 1,
+        "steps[1].effects_count": 1,
+        "steps[2].conditions[0].zone": "0x7000E",
+        "steps[2].selects[0].zone": "0x2000E",
+        "steps[2].effects[0].action": 26,
+        "steps[2].effects[0].amount": 1
+      },
+      "_note": "Super row 17522#1 by hand: their 1050 = 203 (power becomes 1) + 197 / 300 (CONT / AUTO abilities lost) + 205 (grade becomes 1) on the opponent's units until end of turn; their 1026 = 26 (one damage, damage check). The Super's VC low 2 (their late rows: the opponent's) is the game's 0xE; the opponent's damage zone is 0x7000E (their 0xc0002)",
+      "_close": "exact (203 / 197 / 300 / 205 on the opponent's units + 26; forced test Dust)",
+      "text": "{AUTO}:[{CB:2}] When this unit is placed on {VC}, you may pay the cost. If you do, until end of turn, your opponent's vanguards and rear-guards lose all of their abilities, and their grade and {i:11} increase or decrease to 1. If the number of cards in your opponent's damage zone is four or less, choose one of your opponent's vanguards, and deal one damage. (Perform a damage check. Triggers will also activate)",
+      "text_jp": "{AUTO}：[{CB:2}]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、そのターン中、相手の、ヴァンガードとリアガードは能力すべてを失い、グレードとパワーを１になるまで増減させる。相手のダメージゾーンが４枚以下なら、相手のヴァンガードを１枚選び、１ダメージ。（ダメージチェックを行う。トリガーも発動する）",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 23,
+        "triggers[0].event": 1955,
+        "steps[0].effects[0].target": "0x470001",
+        "steps[0].effects[0].action": 164
+      },
+      "_note": "Ultimate Stride: when this card is put into the G zone from VC (event 1955, circle 23 = G zone), remove every card of your G zone from the game (164 on 0x470001, this card too)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT14/003"
+}

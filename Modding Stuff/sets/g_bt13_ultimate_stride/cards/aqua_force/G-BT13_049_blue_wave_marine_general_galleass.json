@@ -1,0 +1,67 @@
+{
+  "code": "G-BT13/049",
+  "id": 25849,
+  "base": "BT09/025",
+  "ability_table": "BT09",
+  "name": "Blue Wave Marine General, Galleass",
+  "name_jp": "蒼波水将 ガレアス",
+  "reading_jp": "蒼波水将 ガレアス",
+  "flavor": "",
+  "illustrator": "篠丸峰山",
+  "art": "../../art/printed/G-BT13_049_en.png",
+  "art_jp": "../../art/printed/G-BT13_049_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 1,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17091#0",
+      "_note": "Super mod row G-BT13/049#0 (their card 17091), imported as is; remapped steps[0].conditions[1].filter = 2, steps[0].conditions[1].filter_value = 450, steps[0].costs[1].filter_value = 450, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "steps[0].conditions[1].filter": 2,
+        "steps[0].conditions[1].filter_value": 450,
+        "steps[0].costs[1].filter_value": 450,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{{RC}}{1/TURN}{GB:1}:[{CB:1} & Choose a card with \"Blue Wave\" in its card name from your hand, and discard it] When this unit attacks, if you have a vanguard with \"Blue Wave\" in its original card name, you may pay the cost. If you do, until end of turn, this unit gets \"{AUTO}{{RC}}{1/TURN}:When your vanguard attacks, {STAND} this unit, and it gets {POWER}2000 until end of turn\", then, if it is the first battle of this turn, {STAND} this unit.",
+      "text_jp": "{AUTO}【{RC}】{1/TURN}{GB:1}：[{CB:1}，あなたの手札から「蒼波」を含むカードを１枚選び、捨てる]このユニットがアタックした時、あなたの「蒼波」を元々含むヴァンガードがいるなら、コストを払ってよい。払ったら、そのターン中、このユニットは『{AUTO}【{RC}】{1/TURN}：あなたのヴァンガードがアタックした時、このユニットを{STAND}し、そのターン中、{POWER}2000。』を得て、さらに、このターン１回目のバトルなら、このユニットを{STAND}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:17091#1",
+      "_note": "Super mod hidden row G-BT13/049#1 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Aquaroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT13_049EN",
+    "base_score": 209
+  }
+}

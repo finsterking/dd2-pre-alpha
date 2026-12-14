@@ -183,3 +183,14 @@ for src in (_super(), _auto_legion(), _g_units(), _with_remaps(OWN)):
 
 HIDDEN = _super_hidden()
 STATS = {}
+
+# ---- 2026-11-26 g-engine (802 re-audit): their cond 802 sub 9 = "for the effect or cost of your card" was imported as 1074 (from
+# RC) only, so event 144 also fired for an opponent's card / a battle. Exe ORs trigger entries (join 2): 199 (by your card's effect)
+# + 34 (for the cost of your card's ability); 1074 keeps "from RC".
+# card-fixer 2026-12-04 (vgsim lead 2): the exe fires 199 for a cost retire too (retreat_events 0x1403389e0 -> 0x140338d7e) and then
+# 34, so 199 + 34 triggered twice from one cost retire: 199 alone, the second trigger record emptied
+HAND["G-TD10/013"][1].setdefault("set", {}).update({"triggers[0].event": 199, "triggers[0].join": 1, "triggers[1].event": 0,
+                                                     "triggers[1].join": 0, "triggers[1].index": 0, "triggers[1].scope": 0,
+                                                     "triggers[1].filters": 0, "triggers[1].filter": 0, "triggers[1].filter_value": 0})
+HAND["G-TD10/013"][1]["_note"] = HAND["G-TD10/013"][1].get("_note", "") + "; event 199 for 'by the effect or cost of your card' (exe: costs too)"
+HAND["G-TD10/013"][1]["_close"] = "exact: event 199 (any retire by your card's ability, cost included) + condition 1074 (from RC)"

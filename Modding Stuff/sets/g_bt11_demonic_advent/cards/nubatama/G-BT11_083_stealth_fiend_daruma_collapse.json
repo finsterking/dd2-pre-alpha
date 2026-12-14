@@ -1,0 +1,74 @@
+{
+  "code": "G-BT11/083",
+  "id": 25583,
+  "base": "BT09/100",
+  "ability_table": "BT09",
+  "name": "Stealth Fiend, Daruma Collapse",
+  "name_jp": "忍妖 ダルマコラップス",
+  "reading_jp": "忍妖 ダルマコラップス",
+  "flavor": "",
+  "illustrator": "ぴよ",
+  "art": "../../art/printed/G-BT11_083_en.png",
+  "art_jp": "../../art/printed/G-BT11_083_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 20,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16358#0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 1011,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "triggers[0].event": 181,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].index": 0,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].filter2": 0,
+        "steps[0].conditions[0].filter2_value": 0,
+        "steps[0].conditions[0].subject": 0,
+        "steps[0].conditions[0].subject_value": 0,
+        "steps[0].selects[0].filter": 917,
+        "steps[0].selects[0].filter_value": 0
+      },
+      "_note": "Super row 16358#0: AUTO RC, GB1 = header keyword 15 (their 699 dropped), cost retire this unit (0x10007 on 0x21); trigger = retail 181 (your unit {STAND}s by your card's effect) + our condition 1011 (it is your turn); choose any number (-65535) of both players' units (0x10019) in the same column as the event card (our filter 917, either side; their 0x16000003): +2000 until end of turn; step 1 one or more chosen (5 on 0x1B0000): draw 1",
+      "_close": "exact for the pool: the text also counts an opponent's unit, or a stand by the opponent's card, but no card stands an opponent's unit (g-gaps-7 scan 2026-11-30, action 17 on opponent lows / chosen opponent units: 0)",
+      "text": "{AUTO}{{RC}}{GB:1}:[Retire this unit] When any players' unit {STAND} due to the effect of a card during your turn, you may pay the cost. If you do, choose any number of any players' units in the same column as that unit, and they get {POWER}2000 until end of turn. If you chose one or more cards, draw a card.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[このユニットを退却させる]あなたのターン中、カードの効果で、いずれかのユニットが{STAND}した時、コストを払ってよい。払ったら、そのユニットと同じ縦列にいるいずれかのユニットを好きな枚数選び、そのターン中、{POWER}2000。１枚以上選んだら、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Ghost"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "GBT11_083EN",
+    "base_score": 179
+  }
+}

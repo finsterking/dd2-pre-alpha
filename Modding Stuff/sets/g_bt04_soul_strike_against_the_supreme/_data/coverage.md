@@ -119,7 +119,7 @@ hand: 133, exact: 3
 
 ## G-BT04/032 Goddess of the Firmament, Dione (genesis, G4)
 - [hand] #0 {i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from
-- [hand] #1 {AUTO}{{VC}}:[{CB:1} & Soul Charge 3] When this unit's attack hits a vanguard, you may pay the cost. If you do, look at three cards from the top of your deck, s
+- [hand] #1 {AUTO}{{VC}}:[{CB:1} & Soul Charge 3] When this unit's attack hits a vanguard, you may pay the cost. If you do, look at three cards from the top of your deck, s  -- INEXACT: Soul Charge 3 is an effect after the CB1, not part of the cost (a printed cost Soul Charge needs 3+ cards in the deck)
 
 ## G-BT04/033 Mythic Snake, Jormungand (genesis, G2)
 - [hand] #0 {AUTO}{{RC}}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):When your card is put into the drop zone from
@@ -155,7 +155,7 @@ hand: 133, exact: 3
 - [hand] #1 {CONT}{Hand}:While you are paying the cost for {i:30}, this card gets grade +2.  -- exact: grade 1 + 2 = the retail row's 'as a grade 3'
 
 ## G-BT04/042 Maiden of Flower Screen (neo_nectar, G2)
-- [hand] #0 {ACT}{{RC}}{1/TURN}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):[Choose a normal unit card from your d
+- [hand] #0 {ACT}{{RC}}{1/TURN}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):[Choose a normal unit card from your d  -- INEXACT: text only (action 915 crashed the game; needs an engine piece)
 
 ## G-BT04/043 Early-flowering Maiden, Pia (neo_nectar, G1)
 - [hand] #0 {ACT}{{RC}}{1/TURN}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):[Choose two normal units from your dro

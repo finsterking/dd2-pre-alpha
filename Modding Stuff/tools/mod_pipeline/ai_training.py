@@ -28,7 +28,7 @@ sys.path[:0] = [str(TOOLS), str(TOOLS / "donor_modtool")]
 
 PATCHES = TOOLS / "vgsim" / "ai_patches"
 PLAN = PATCHES / "plan.json"
-OUT_DIR = GAME / "mods" / "shared" / "resources" / "lua" / "fight_ai"
+OUT_DIR = GAME / "Modding Stuff" / "source" / "mods" / "shared" / "resources" / "lua" / "fight_ai"
 WRITTEN = HERE / "ai_training_files.json"
 OWN = (99, 5032)                    # not retail: 0099 through ai_debug.py, 5032 belongs to Updated_Fighters
 

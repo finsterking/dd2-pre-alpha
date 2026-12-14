@@ -1,0 +1,54 @@
+{
+  "code": "G-TD13/003",
+  "id": 25703,
+  "base": "BT01/035",
+  "ability_table": "BT09",
+  "name": "Demon Stealth Rogue, Genba",
+  "name_jp": "魔忍鬼 ゲンバ",
+  "reading_jp": "魔忍鬼 ゲンバ",
+  "flavor": "",
+  "illustrator": "Maeka",
+  "art": "../../art/printed/G-TD13_003_en.png",
+  "art_jp": "../../art/printed/G-TD13_003_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 42,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16532#0",
+      "_note": "Super mod row G-TD13/003#0 (their card 16532), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002; GB gate -> condition 1095 (the game's GB count, VC G unit included; card-fixer 2026-12-05)",
+      "set": {
+        "steps[0].conditions[0].kind": 1095,
+        "steps[0].conditions[0].zone": "0x470002"
+      },
+      "text": "Dominate-{AUTO}{{VC}}{GB:1}(Active if you have one or more face up G units in total on your {VC} or G zone):[{SB:1}] At the beginning of your battle phase, you may pay the cost. If you do, choose one of your opponent's rear-guards in the front row, {STAND} and dominate it, and attack your opponent's other unit. (You may use its abilities if you pay the cost)",
+      "text_jp": "支配-{AUTO}【{VC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットがあるなら有効）：[{SB:1}]あなたのバトルフェイズ開始時、コストを払ってよい。払ったら、相手の前列のリアガードを１枚選び、{STAND}して支配し、相手の他のユニットにアタックする。（あなたがコストを払えば能力も使える）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD13_003EN",
+    "base_score": 183
+  }
+}

@@ -25,6 +25,19 @@ s = dl.build_deck(db, {"deck_id": "S", "list": [{"card_number": std.code, "name"
 assert s["first"] is None and struct.unpack_from("<I", dl.deck_record(s), dl.FIRST_VANGUARD)[0] == 0
 print("ok: first vanguard", d["first"].code)
 
+# deck name = the ride line: vintage -> its key grade 3; standard -> the ride deck's grade 3; --name still wins
+def short(n): return (n.rsplit(", ", 1)[1] if len(n) > dl.NAME_MAX and ", " in n else n)[:dl.NAME_MAX]
+assert d["title"] == short(d["key"].name), d["title"]
+g3 = next(c for c in db.cards.values() if c.regulation & 0xFFFF == 1 and c.grade == 3 and c.name)
+rd = {"deck_id": "R", "title": "Old Decklog Title", "list": [{"card_number": std.code, "name": std.name, "num": 4}],
+      "p_list": [{"card_number": g3.code, "name": g3.name, "num": 1, "slot": "grade_3"}]}
+assert dl.build_deck(db, rd, None)["title"] == short(g3.name)
+assert dl.build_deck(db, rd, "Mine")["title"] == "Mine"
+old = dl.build_deck(db, rd, None)
+lib = type("Lib", (), {"decks": [(7, dl.deck_record({**old, "title": "Old Decklog Title"}))]})()
+assert dl.named_deck(lib, old) == 7                  # Replace finds a deck imported under its Decklog title
+print("ok: ride line names:", d["key"].name, "->", d["title"], "|", g3.name, "->", short(g3.name))
+
 # a heal trigger the game lacks (DingDongDB answer given here, no network) -> plain heal triggers of the deck's nation
 dl._ddb = {"TEST/H01": {"type": "Trigger Unit", "g": 0, "trig": "Heal"}}
 reiyu = db.by_code["D-BT06/059"]

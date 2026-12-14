@@ -137,7 +137,7 @@ hand: 107
 
 ## G-FC03/034 Ambush Demon Stealth Fiend, Hougen Wing (murakumo, G4)
 - [hand] #0 {i:60}(Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard
-- [hand] #1 {AUTO}:When this unit is placed on {GC}, choose one of your grade 1 or greater rear-guards. Search your deck for up to one card with the same card name as the c  -- exact
+- [hand] #1 {AUTO}:When this unit is placed on {GC}, choose one of your grade 1 or greater rear-guards. Search your deck for up to one card with the same card name as the c  -- INEXACT: the called guardian's 'retired from GC -> deck bottom' is not built (a GC -> other unit grant cannot fire in game; parked); the rest exact
 
 ## G-FC03/035 Lightning King Spirit Emperor, Vritra (narukami, G4)
 - [hand] #0 {i:60}(Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard
@@ -189,7 +189,7 @@ hand: 107
 
 ## G-FC03/047 Immortality Professor, Kundalini (great_nature, G4)
 - [hand] #0 {i:60}(Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard
-- [hand] #1 {AUTO}:When this unit is placed on {GC}, choose one of your rear-guards, and you may have it get "{AUTO}{{RC}}:At the end of each turn, retire this unit, and {C  -- exact
+- [hand] #1 {AUTO}:When this unit is placed on {GC}, choose one of your rear-guards, and you may have it get "{AUTO}{{RC}}:At the end of each turn, retire this unit, and {C  -- INEXACT: text only (a GC -> other unit grant cannot fire in game; parked)
 
 ## G-FC03/048 Sacred Tree Dragon, Rain Breath Dragon (neo_nectar, G4)
 - [hand] #0 {i:60}(Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard

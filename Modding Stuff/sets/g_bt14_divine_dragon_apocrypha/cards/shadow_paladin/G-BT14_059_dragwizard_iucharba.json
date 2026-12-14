@@ -1,0 +1,81 @@
+{
+  "code": "G-BT14/059",
+  "id": 26459,
+  "base": "BT04/010",
+  "ability_table": "BT09",
+  "name": "Dragwizard, Iucharba",
+  "name_jp": "竜刻魔道士 イウハルバ",
+  "reading_jp": "竜刻魔道士 イウハルバ",
+  "flavor": "",
+  "illustrator": "六",
+  "art": "../../art/printed/G-BT14_059_en.png",
+  "art_jp": "../../art/printed/G-BT14_059_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17578#0",
+      "_note": "Super mod row G-BT14/059#0 (their card 17578), imported as is",
+      "text": "{CONT}{{RC}}Ritual 3 (Active if there are three or more grade 1 cards in your drop zone):During the battle that this unit boosted ({i:38}), this unit gets {POWER}3000.",
+      "text_jp": "{CONT}【{RC}】儀式３（あなたのドロップゾーンにグレード１が３枚以上で有効）：このユニットがブーストしたバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "super:17578#1",
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002",
+        "triggers[0].event": 396,
+        "triggers[0].join": 2,
+        "triggers[0].scope": 1,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 8,
+        "triggers[0].filter_value": 22,
+        "triggers[1].event": 917,
+        "triggers[1].join": 2,
+        "triggers[1].scope": 1,
+        "triggers[1].filters": 1,
+        "triggers[1].filter": 8,
+        "triggers[1].filter_value": 22,
+        "steps[0].selects_count": 1,
+        "steps[0].selects[0].zone": "0x2e0006",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 22
+      },
+      "_note": "'When your other rear-guard with the ritual ability is retired for the effect or cost of your card' = two triggers: retail 396 (your rear-guard is retired by a card's ability) and our 917 (your OTHER rear-guard is retired for the cost of your card), each with filter 8 = 22 on the retired card; 1/turn, GB1; 'you may put that retired card into your soul' = choose up to one of 0x2e0006 (the event card, not this card), 22",
+      "_close": "near: 396 also hears an opponent's ability retiring your ritual rear-guard",
+      "text": "{AUTO}{{RC}}{1/TURN}{GB:1}:When your other rear-guard with the ritual ability is retired for the effect or cost of your card, you may put that retired card into your soul.",
+      "text_jp": "{AUTO}【{RC}】{1/TURN}{GB:1}：あなたのカードの、効果かコストで、あなたの他の儀式能力を持つリアガードが退却した時、その退却したカードをソウルに置いてよい。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT14_059EN",
+    "base_score": 203
+  }
+}

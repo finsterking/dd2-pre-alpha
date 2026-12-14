@@ -1,0 +1,73 @@
+{
+  "code": "G-BT12/103",
+  "id": 24853,
+  "base": "BT05/053",
+  "ability_table": "BT09",
+  "name": "Lupinus Knight",
+  "name_jp": "ルピナスナイト",
+  "reading_jp": "ルピナスナイト",
+  "flavor": "",
+  "illustrator": "喜久屋めがね",
+  "art": "../../art/printed/G-BT12_103_en.png",
+  "art_jp": "../../art/printed/G-BT12_103_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16904#0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "triggers[0].event": 64,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter_value": 24853,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].subject": 0,
+        "steps[0].conditions[0].subject_value": 0
+      },
+      "_note": "Super row 16904#0: Bloom GB1, your other unit with this card's name placed on RC (event 64 + filter 1 own id)",
+      "_close": "INEXACT: a same-name unit placed on GC does not trigger it (event 64 = RC)",
+      "text": "Bloom-{AUTO}{{RC}}{GB:1}:When your other unit with the same card name as this unit is placed on {RC} or {GC}, until end of turn, this unit gets \"{AUTO}{{RC}}:At the end of each turn, you may return this unit to your hand.\".",
+      "text_jp": "開花-{AUTO}【{RC}】{GB:1}：このユニットと同名のあなたの他のユニットが、{RC}か{GC}に登場した時、そのターン中、このユニットは『{AUTO}【{RC}】：各ターンの終了時、このユニットを手札に戻してよい。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:16904#1",
+      "_note": "Super mod hidden row G-BT12/103#1 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "GBT12_103EN",
+    "base_score": 243
+  }
+}

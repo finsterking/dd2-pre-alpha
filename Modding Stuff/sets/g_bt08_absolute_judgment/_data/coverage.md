@@ -4,7 +4,7 @@ hand: 176, exact: 4
 
 ## G-BT08/001 Mythical Hellsky Beast, Fenrir (genesis, G4)
 - [hand] #0 {i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} fro
-- [hand] #1 {CONT}{{VC}}{GB:2}:Your rear-guards' revelation ability changes to "{AUTO}:When this unit is placed on {RC}, look at two cards from the top of your deck, search  -- exact (vt61 Fenrir veto: printed revelation rows on your RCs do not trigger; shortcut: event 959 'by Revelation' does not see this row as Revelation)
+- [hand] #1 {CONT}{{VC}}{GB:2}:Your rear-guards' revelation ability changes to "{AUTO}:When this unit is placed on {RC}, look at two cards from the top of your deck, search  -- exact (vt61 Fenrir veto: printed revelation rows on your RCs do not trigger; shortcut: event 1959 'by Revelation' does not see this row as Revelation)
 - [hand] #2 {ACT}{{VC}}:[{CB:1} & {SB:3}] You may draw a card. If you do not, put up to one card from the top of your deck into your soul, choose one of your rear-guards, a  -- INEXACT: the Soul Charge is not optional ('up to one'); exact otherwise
 
 ## G-BT08/002 One Steeped in Sin, Scharhrot (dark_irregulars, G4)
@@ -21,7 +21,7 @@ hand: 176, exact: 4
 
 ## G-BT08/005 Prehistoric Regalia, Urth (genesis, G4)
 - [hand] #0 {i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} fro
-- [hand] #1 {AUTO}:[{CB:1} & Choose a face down card named "Prehistoric Regalia, Urth" from your G zone, and turn it face up] When this unit is placed on {VC}, if you have 
+- [hand] #1 {AUTO}:[{CB:1} & Choose a face down card named "Prehistoric Regalia, Urth" from your G zone, and turn it face up] When this unit is placed on {VC}, if you have   -- exact (action 363 gives the ACT row 2 until end of turn; g-gaps-6 forced test)
 
 ## G-BT08/006 Genesis Dragon, Flageolet Messiah (link_joker, G4)
 - [hand] #0 {i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} fro
@@ -58,7 +58,7 @@ hand: 176, exact: 4
 
 ## G-BT08/014 Regalia of the Present Age, Verthandi (genesis, G3)
 - [hand] #0 {ACT}{{VC}}{1/TURN}:[{SB:3}-cards with "Regalia" in its card name] Choose up to three units in your front row, and until end of turn, they get "{AUTO}{{VC}/{RC}
-- [hand] #1 {AUTO}{{VC}}:During your turn, when your unit with "Regalia" in its original card name {i:30}, choose one of your vanguards, and until end of turn, it gets "{AU  -- exact (test engine event 958)
+- [hand] #1 {AUTO}{{VC}}:During your turn, when your unit with "Regalia" in its original card name {i:30}, choose one of your vanguards, and until end of turn, it gets "{AU  -- exact (test engine event 1958)
 
 ## G-BT08/015 Stake Fetter, Thviti (genesis, G0)
 - [hand] #0 {AUTO}{{RC}}:[Put this unit into your soul] When your vanguard attacks, if you have a vanguard with "Fenrir" in its card name, you may pay the cost. If you do, 
@@ -120,7 +120,7 @@ hand: 176, exact: 4
 ## G-BT08/030 Secret Elsie (genesis, G1)
 - [hand] #0 {CONT}:Sentinel
 - [hand] #1 {AUTO}:Revelation-{VC}(When this unit is placed on the specified circle, look at the top card of your deck, and you may put that card into your soul. If you do,
-- [hand] #2 {AUTO}:When this unit is placed from hand to {GC} during the battle that your vanguard was attacked, choose any number of cards from your soul, and put them int  -- exact (target_number 956 through resolve_number, G test engine)
+- [hand] #2 {AUTO}:When this unit is placed from hand to {GC} during the battle that your vanguard was attacked, choose any number of cards from your soul, and put them int  -- exact (target_number 956 through resolve_number, G test engine); chooser 256: the player picks how many soul cards
 
 ## G-BT08/031 Star-vader, Infinite Distarv (link_joker, G3)
 - [hand] #0 {AUTO}{{VC}}{LB:4}:When this unit's attack hits a vanguard, choose up to one of your "Star-vader, Infinite Zero Dragon" on {RC}, bind it face up, and ride that   -- INEXACT: another Infinite Zero Dragon already in your bind may be the one ridden
@@ -164,11 +164,11 @@ hand: 176, exact: 4
 - [hand] #2 {AUTO}{GB:1}:When this unit intercepts ({i:37}), if the number of cards with the hollow ability in your drop zone is four or more, this unit gets {SHIELD}5000 u
 
 ## G-BT08/041 Summer's Height Flower Maiden, Marjukka (neo_nectar, G3)
-- [hand] #0 {AUTO}{{VC}}{1/TURN}{GB:1}:{SB:1} When your rear-guard with the bloom ability is chosen by your opponent's card effect, you may pay the cost. If you do, draw a   -- exact (event 962, gc1.c gfix round 2; INFERRED by gfix-engine-2: fires on effect selects, not costs)
+- [hand] #0 {AUTO}{{VC}}{1/TURN}{GB:1}:{SB:1} When your rear-guard with the bloom ability is chosen by your opponent's card effect, you may pay the cost. If you do, draw a   -- exact (event 1962, gc1.c gfix round 2; INFERRED by gfix-engine-2: fires on effect selects, not costs)
 - [hand] #1 Bloom-{AUTO}{{VC}/{RC}}:When your other "Summer's Height Flower Maiden, Marjukka" is placed on {RC}, choose one of your other units, until end of turn, it gets 
 
 ## G-BT08/042 Warden of Arboros, Airi (neo_nectar, G2)
-- [hand] #0 {ACT}{{RC}}{1/TURN}:[{CB:1}] If you have grade 3 or greater vanguard with "Arboros" in its card name, this unit gets {POWER}2000 until end of turn. Then, choose  -- exact (gc1.c 915, G test engine)
+- [hand] #0 {ACT}{{RC}}{1/TURN}:[{CB:1}] If you have grade 3 or greater vanguard with "Arboros" in its card name, this unit gets {POWER}2000 until end of turn. Then, choose  -- INEXACT: the other rear-guard is not regarded as this unit's name (action 915 crashed the game; parked); the +2000 exact
 - [hand] #1 {AUTO}{{RC}}:[Choose a card from your drop zone, and put it on the bottom of your deck] When this unit's attack hits a vanguard, you may pay the cost. If you do
 
 ## G-BT08/043 Sunwheel Maiden, Rauni (neo_nectar, G2)
@@ -218,11 +218,11 @@ hand: 176, exact: 4
 
 ## G-BT08/056 Battle Maiden, Azusa (genesis, G3)
 - [hand] #0 {AUTO}:Revelation-{VC}/{RC}(When this unit is placed on the specified circle, look at the top card of your deck, and you may put that card into your soul. If yo
-- [hand] #1 {AUTO}{{VC}/{RC}}{GB:1}:When your card is put into your soul during your turn, this unit gets {POWER}1000 until end of turn. Then, if it was put into your soul   -- exact (test engine events 958 / 959)
+- [hand] #1 {AUTO}{{VC}/{RC}}{GB:1}:When your card is put into your soul during your turn, this unit gets {POWER}1000 until end of turn. Then, if it was put into your soul   -- INEXACT: retail 222 = put into your soul by your card's ability or cost (a ride's old vanguard may not count)
 
 ## G-BT08/057 Battle Maiden, Kotonoha (genesis, G2)
 - [hand] #0 {AUTO}:Revelation-{RC}(When this unit is placed on the specified circle, look at the top card of your deck, and you may put that card into your soul. If you do,
-- [hand] #1 {AUTO}{{RC}}:When your card is put into your soul during your turn, this unit gets {POWER}1000 until end of turn. Then, if it was put into your soul due to the   -- exact (test engine events 958 / 959)
+- [hand] #1 {AUTO}{{RC}}:When your card is put into your soul during your turn, this unit gets {POWER}1000 until end of turn. Then, if it was put into your soul due to the   -- INEXACT: retail 222 = put into your soul by your card's ability or cost (a ride's old vanguard may not count)
 
 ## G-BT08/058 Battle Maiden, Touka (genesis, G1)
 - [hand] #0 {AUTO}{{RC}}:[{CB:1} & Choose a card from your drop zone, and put it on the bottom of your deck] When an attack hits the vanguard during the battle that this un
@@ -236,7 +236,7 @@ hand: 176, exact: 4
 
 ## G-BT08/061 Fetter Creator, Van (genesis, G0)
 - [hand] #0 {AUTO}:Forerunner
-- [hand] #1 {AUTO}{{RC}}:When this unit {REST} due to the effect of your card, choose one of your units and it gets {POWER}2000 until end of turn.  -- exact (test engine event 961; shortcut: a REST paid as a cost of your ability may count)
+- [hand] #1 {AUTO}{{RC}}:When this unit {REST} due to the effect of your card, choose one of your units and it gets {POWER}2000 until end of turn.  -- exact (test engine event 1961; shortcut: a REST paid as a cost of your ability may count)
 - [hand] #2 {AUTO}{{RC}}{GB:1}:[Put this unit into your soul] When your drive check reveals a normal unit, you may pay the cost. If you do, draw a card.  -- exact
 
 ## G-BT08/064 Ringing Rabbit (genesis, G0)
@@ -307,7 +307,7 @@ hand: 176, exact: 4
 - [hand] #0 {AUTO}{GB:1}:When this unit is placed on {RC} from your soul, this unit gets {POWER}2000 until end of turn. Then, if this unit was placed due to the effect of y  -- exact (the magia half is a hidden row with trigger filter 918, G test engine)
 
 ## G-BT08/083 Novelty Introductor (pale_moon, G1)
-- [hand] #0 Magia-{AUTO}{{RC}}:[Put this unit into your soul] At the beginning of your main phase, you may pay the cost. If you do, choose a grade 2 or greater card from yo
+- [hand] #0 Magia-{AUTO}{{RC}}:[Put this unit into your soul] At the beginning of your main phase, you may pay the cost. If you do, choose a grade 2 or greater card from yo  -- exact (action 88 grants EOT soul-put to called unit; self moved as cost)
 
 ## G-BT08/084 Entertain Messenger (pale_moon, G0)
 - [hand] #0 {AUTO}:When your unit rides this unit, draw a card, choose a card from your hand, and put it into your soul.
@@ -329,7 +329,7 @@ hand: 176, exact: 4
 - [hand] #1 {AUTO}{GB:1}:When this unit is placed on {RC} from your drop zone, until end of turn, this unit gets {POWER}3000, and "{AUTO}{{RC}}:When this unit's attack hits
 
 ## G-BT08/089 Carl the Ghostie (granblue, G2)
-- [hand] #0 {AUTO}:[{CB:1}] When this card is put into your drop zone from your deck, you may pay the cost. If you do, call this card to an open {RC}.  -- exact (test engine event 950)
+- [hand] #0 {AUTO}:[{CB:1}] When this card is put into your drop zone from your deck, you may pay the cost. If you do, call this card to an open {RC}.  -- exact (test engine event 1950)
 
 ## G-BT08/090 Bale the Ghostie (granblue, G1)
 - [hand] #0 {AUTO}{GB:1}:When this unit is placed on {RC} from your drop zone, this unit gets {POWER}2000 until end of turn.
@@ -355,7 +355,7 @@ hand: 176, exact: 4
 
 ## G-BT08/096 Battle Maiden of the South Wind, Plume (neo_nectar, G3)
 - [hand] #0 {AUTO}{{VC}/{RC}}{GB:1}:When this unit attacks a vanguard, this unit gets {POWER}4000 until end of that battle.
-- [hand] #1 Bloom-{AUTO}{{VC}/{RC}}:When your other "Battle Maiden of the South Wind, Plume" is placed on {RC}, choose one of your units, and this unit is also regarded as   -- exact (gc1.c 915, G test engine)
+- [hand] #1 Bloom-{AUTO}{{VC}/{RC}}:When your other "Battle Maiden of the South Wind, Plume" is placed on {RC}, choose one of your units, and this unit is also regarded as   -- INEXACT: text only (action 915 crashed the game; needs an engine piece)
 
 ## G-BT08/097 Hydrangea Knight (neo_nectar, G2)
 - [hand] #0 Bloom-{AUTO}{{RC}}{1/TURN}:When your other "Hydrangea Knight" is placed on {RC}, until end of turn, this unit gets {POWER}3000, and "{AUTO}{{RC}}:When this unit

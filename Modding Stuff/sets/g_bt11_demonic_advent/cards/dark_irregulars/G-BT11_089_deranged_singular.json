@@ -1,0 +1,83 @@
+{
+  "code": "G-BT11/089",
+  "id": 25589,
+  "base": "BT07/087",
+  "ability_table": "BT09",
+  "name": "Deranged Singular",
+  "name_jp": "ディレンジ・シンギュラー",
+  "reading_jp": "ディレンジ・シンギュラー",
+  "flavor": "",
+  "illustrator": "にいち",
+  "art": "../../art/printed/G-BT11_089_en.png",
+  "art_jp": "../../art/printed/G-BT11_089_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16364#0",
+      "_note": "Super mod row G-BT11/089#0 (their card 16364), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:16364#1",
+      "_note": "Super mod row G-BT11/089#1 (their card 16364), imported as is; remapped steps[0].conditions[0].kind = 1000, steps[0].conditions[0].zone = 0, steps[0].conditions[0].subject = 70",
+      "set": {
+        "steps[0].conditions[0].kind": 1000,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].subject": 70
+      },
+      "text": "{AUTO}{{RC}}Darkness (Active if cards have been put into your soul during this turn):When this unit boosts ({i:38}), this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】深闇（このターン中、あなたのソウルにカードが置かれているなら有効）：このユニットがブーストした時、そのバトル中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:16364#2",
+      "set": {
+        "steps[0].effects[0].target_filters": 1,
+        "steps[0].effects[0].target_filter2": 0,
+        "steps[0].effects[0].target_filter2_value": 0,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].action": 22,
+        "steps[0].effects[1].amount": 0,
+        "steps[0].effects_count": 3,
+        "steps[0].effects[2].index": 2,
+        "steps[0].effects[2].target": 1,
+        "steps[0].effects[2].action": 5,
+        "steps[0].effects[2].amount": 2
+      },
+      "_note": "Super row 16364#2: RC, your G unit Strides (186): your grade 1+ rear-guards and this unit into the soul, draw two",
+      "_close": "exact",
+      "text": "{AUTO}{{RC}}:When your G unit {i:30}, put this unit and all of your grade 1 or greater rear-guards into your soul, and draw two cards.",
+      "text_jp": "{AUTO}【{RC}】：あなたのＧユニットが{i:30}した時、このユニットと、あなたのグレード１以上のリアガードすべてをソウルに置き、２枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT11_089EN",
+    "base_score": 207
+  }
+}

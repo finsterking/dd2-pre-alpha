@@ -20,7 +20,7 @@ OUT = os.path.join(rl.ROOT, 'Modding Stuff', 'output', 'faces', 'frieren_clean')
 
 
 def main():
-    cards = {c['card_number']: c for c in json.load(open(os.path.join(rl.ROOT, 'mods', 'dzbt11', 'data', 'cards.json'), encoding='utf-8-sig'))}
+    cards = {c['card_number']: c for c in json.load(open(os.path.join(rl.ROOT, 'Modding Stuff', 'source', 'mods', 'dzbt11', 'data', 'cards.json'), encoding='utf-8-sig'))}
     os.makedirs(os.path.join(OUT, 'landscape'), exist_ok=True)
     faces = {}
     for f in sorted(os.listdir(os.path.join(OUT, 'scans'))):

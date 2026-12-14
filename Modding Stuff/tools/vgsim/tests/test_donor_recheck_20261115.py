@@ -45,10 +45,15 @@ class BoardFile(unittest.TestCase):
 
 
 class DelayedRows(unittest.TestCase):
-    def test_moved_holder_does_not_run(self):
+    """2026-12-05 (vgsim-lead): a holder that moved AFTER the row was scheduled keeps it (zone_change_status_reset 0x140168ad0
+    keeps statuses 15 / 35; 20261205-111835 #78: Stationery Hero's end-of-turn row ran from the soul) while the event walk
+    reaches its zone; the deck is not walked. The 11-15 cases (Gadriel pattern) moved inside their own resolution: the
+    scheduling-time stale check (interp action 65 / 25) still drops those."""
+
+    def _fire(self, zone):
         g = game(V)
         u = g.p[0].deck[-1]
-        g.move(u, "soul")
+        g.move(u, zone)
         card = g.card(u)
         ab = next(iter(card.abilities), None)
         if ab is None:
@@ -56,7 +61,13 @@ class DelayedRows(unittest.TestCase):
         before = len(g.standby)
         g._fire_delayed({"owner": 0, "cid": card.id, "index": ab.index, "holder": u, "held": [(u, "circle", "FL")],
                          "when": "turn", "turn": g.turn, "ctx": {}})
-        self.assertEqual(len(g.standby), before)
+        return len(g.standby) - before
+
+    def test_moved_to_the_soul_still_runs(self):
+        self.assertEqual(self._fire("soul"), 1)
+
+    def test_moved_into_the_deck_does_not_run(self):
+        self.assertEqual(self._fire("deck_bottom"), 0)
 
 
 class TextRules(unittest.TestCase):

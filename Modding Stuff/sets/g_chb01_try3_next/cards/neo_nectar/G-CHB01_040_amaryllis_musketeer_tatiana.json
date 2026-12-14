@@ -28,7 +28,12 @@
   "abilities": [
     {
       "from": "super:14929#0",
-      "_note": "Super mod row G-CHB01/040#0 (their card 14929), imported as is",
+      "set": {
+        "steps[0].effects[0].replace": 2,
+        "steps[0].effects[0].replace_value": 167
+      },
+      "_note": "Super mod row G-CHB01/040#0: RC AUTO at the beginning of your ride phase (9), cost retire this unit, action 312 = player status 168 CanNextStrideWithoutPayingCost until end of turn, filter replace 2 = name part 167 'Musketeer' (the Super's pair). The exe asks 168 with no card (0x140112a30(.., 0xA8, NULL, 1)), so a filtered status never matched (user 2026-12-07, G-BT13/073 High Flame: retired, the Stride still cost; filter cleared for vt126); gc1.c install_gc1_free_stride passes the striding G unit at the four Stride sites (FS_CARD_MARK), so the pair works",
+      "_close": "exact with the engine's free-Stride piece (only a 'Musketeer' G unit's next Stride is free); checked by the tools, not seen in game",
       "text": "{AUTO}{{RC}}{GB:1}:[Retire this unit] At the beginning of your ride phase, if you have a vanguard with \"Musketeer\" in its card name, you may pay the cost. If you do, until end of turn, if you would {i:30} a G unit with \"Musketeer\" in its card name, you may {i:30} without paying the cost the next time you {i:30}.",
       "text_jp": "{AUTO}【{RC}】{GB:1}：[このユニットを退却させる]あなたのライドフェイズ開始時、あなたの「銃士」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、そのターン中、「銃士」を含むＧユニットに{i:30}するなら、あなたは次の{i:30}のコストを払わずに{i:30}できる。",
       "_hand": true

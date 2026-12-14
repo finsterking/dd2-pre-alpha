@@ -30,10 +30,15 @@ BADGES = [
     (57, "Legion 22000", OURS / "legion_22000.png"),
     (58, "Legion 23000", OURS / "legion_23000.png"),
     (59, "Legion 26000", OURS / "legion_26000.png"),
-    (60, "G Guardian", WORK / "sets" / "g_bt07_glorious_bravery_of_radiant_sword" / "icons" / "g_guardian.png"),   # user's picture 2026-11-21 (80x21, scaled up by add_badges)
+    (60, "G Guardian", WORK / "sets" / "g_bt07_glorious_bravery_of_radiant_sword" / "icons" / "g_guardian_hd.png"),   # 2026-11-29: the user's HD VCC picture (332x92; g_guardian.png 80x21 was scaled UP to 35 px)
+    # 1.8.30 (icons-6 2026-11-28): user's picture (66x20); G-BT13 / G-EB02 / G-EB03 001 "Ultimate {i:30}" / 【究極超越】
+    (61, "Ultimate Stride", WORK / "sets" / "g_bt13_ultimate_stride" / "icons" / "ultimate_stride_hd.png"),   # 2026-11-29: the user's HD VCC picture (353x97; ultimate_stride.png = the 66x20 one)
+    # the game has GB1-3 pictures only (U+E07C + N = sprite N + 74: N 4 = bare GB, 8 = the circled "2"): its GB3 (75x38) redrawn
+    (62, "Generation Break 4", WORK / "sets" / "g_bt07_glorious_bravery_of_radiant_sword" / "icons" / "generation_break_4_hd.png"),   # 2026-11-29: the user's VCC GB4 (208x107; all 8 kept in references/vcc_gb_icons)
+    (63, "Generation Break 8", WORK / "sets" / "g_bt07_glorious_bravery_of_radiant_sword" / "icons" / "generation_break_8_hd.png"),
 ]
 SHEET = "ui/common/cardtxticon/cardtxticon"
-OUT = GAME / "mods" / "shared" / "resources" / "ui" / "common" / "cardtxticon"
+OUT = GAME / "Modding Stuff" / "source" / "mods" / "shared" / "resources" / "ui" / "common" / "cardtxticon"
 # the vintage nations' flags for the engine's deck list tabs (donor DZ-LBT02.0.0, engine 10.6.68 deckfilter.c): pages
 # vflag01-06_mod_8888 added to icon.tpc, written as mods/shared/data/vintage_flags.tpc; build_presets.py puts it in the
 # preset's runtime folder, where only our engine reads it (10.6.90; as a resource override the title screen hung)
@@ -42,12 +47,12 @@ FLAG_FILES = {"United Sanctuary": "flag_united_sanctuary.png", "Dragon Empire": 
               "Star Gate": "flag_star_gate.png", "Dark Zone": "flag_dark_zone.png", "Magallanica": "flag_magallanica.png",
               "Zoo": "flag_zoo.png"}
 ICON_TPC = "ui/common/icon/icon.tpc"
-FLAGS_OUT = GAME / "mods" / "shared" / "data" / "vintage_flags.tpc"
+FLAGS_OUT = GAME / "Modding Stuff" / "source" / "mods" / "shared" / "data" / "vintage_flags.tpc"
 # donor DZ-LBT02.3.1 (engine 10.6.147 mainrow.c): the main menu's 8th row REPLAY draws sprites 80-82 of the main menu sheet
 # (without them the engine keeps 7 rows). Their atlas.add_menu_labels, loaded from the reference (ours is an older copy).
 MENU = WORK / "references" / "donor_dzlbt02_3_1"
 MENU_SHEET = "ui/menu/mainmenu/mainmenu"
-MENU_OUT = GAME / "mods" / "shared" / "resources" / "ui" / "menu" / "mainmenu"
+MENU_OUT = GAME / "Modding Stuff" / "source" / "mods" / "shared" / "resources" / "ui" / "menu" / "mainmenu"
 
 
 def menu_sheet(arc):

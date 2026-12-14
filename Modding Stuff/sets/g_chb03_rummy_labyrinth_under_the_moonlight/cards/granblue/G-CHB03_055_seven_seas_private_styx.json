@@ -1,0 +1,70 @@
+{
+  "code": "G-CHB03/055",
+  "id": 24455,
+  "base": "BT01/078",
+  "ability_table": "BT09",
+  "name": "Seven Seas Private, Styx",
+  "name_jp": "七海兵卒 ステュクス",
+  "reading_jp": "七海兵卒 ステュクス",
+  "flavor": "",
+  "illustrator": "松島一夫",
+  "art": "../../art/printed/G-CHB03_055_en.png",
+  "art_jp": "../../art/printed/G-CHB03_055_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 20,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 36,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15939#0",
+      "_note": "Super mod row G-CHB03/055#0 (their card 15939), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:15939#1",
+      "_note": "Super mod row G-CHB03/055#1 (their card 15939), imported as is; remapped triggers[0].filter_value = 464, steps[0].conditions[0].filter_value = 464, steps[0].selects[0].filter_value = 464",
+      "set": {
+        "triggers[0].filter_value": 464,
+        "steps[0].conditions[0].filter_value": 464,
+        "steps[0].selects[0].filter_value": 464
+      },
+      "text": "{AUTO}{{RC}}:[Put this unit into your soul] When your other unit with \"Seven Seas\" in its card name is placed on {RC} from drop zone, if you have a grade 3 or greater vanguard with \"Seven Seas\" in its card name, you may pay the cost. If you do, choose a grade 1 or greater card with \"Seven Seas\" in its card name from your drop zone, call it to {RC}, and at the end of that turn, retire that unit.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]他のあなたの「七海」を含むユニットがドロップゾーンから{RC}に登場した時、あなたの「七海」を含むグレード３以上のヴァンガードがいるなら、コストを払ってよい。払ったら、あなたのドロップゾーンから「七海」を含むグレード１以上のカードを１枚選び、{RC}にコールし、そのターンの終了時、そのユニットを退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "super:15939#2",
+      "_note": "Super mod hidden row G-CHB03/055#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Skeleton"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCHB03_055EN",
+    "base_score": 203
+  }
+}

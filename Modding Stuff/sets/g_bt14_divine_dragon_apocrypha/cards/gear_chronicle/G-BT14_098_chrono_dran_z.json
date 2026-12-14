@@ -1,0 +1,73 @@
+{
+  "code": "G-BT14/098",
+  "id": 26498,
+  "base": "BT09/102",
+  "ability_table": "BT09",
+  "name": "Chrono Dran Z",
+  "name_jp": "クロノ・ドラン・Z",
+  "reading_jp": "クロノ・ドラン・Z",
+  "flavor": "",
+  "illustrator": "DESIGN: 伊藤彰 ILLUST: 安達洋介",
+  "art": "../../art/printed/G-BT14_098_en.png",
+  "art_jp": "../../art/printed/G-BT14_098_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 12,
+    "race2": 127,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17617#0",
+      "_note": "Super mod row G-BT14/098#0 (their card 17617), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:17617#1",
+      "set": {
+        "triggers[0].event": 119,
+        "steps[1].effects[0].action": 10
+      },
+      "_close": "exact (event 119 + filters; vgsim: g2 ZTB ride binds + searches, g2 non-ZTB / g1 ZTB nothing)",
+      "text": "{AUTO}{{RC}}:[Bind this unit face up] When your grade 2 or greater <<Zodiac Time Beast>> is placed on {VC}, you may pay the cost. If you do, look at five cards from the top of your deck, reveal up to one grade 3 or 1 card from among them, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットを表でバインドする]あなたのグレード２以上の〈十二支刻獣〉が{VC}に登場した時、コストを払ってよい。払ったら、あなたの山札の上から５枚見て、グレード３か１のカードを１枚まで公開し、手札に加え、山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "super:17617#2",
+      "_note": "Super mod row G-BT14/098#2 (their card 17617), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002; GB gate -> condition 1095 (the game's GB count, VC G unit included; card-fixer 2026-12-05)",
+      "set": {
+        "steps[0].conditions[0].kind": 1095,
+        "steps[0].conditions[0].zone": "0x470002"
+      },
+      "text": "{ACT}(Bind zone){GB:1}:[Choose a card from your hand, and discard it] Put this card into your hand.",
+      "text_jp": "{ACT}【バインドゾーン】{GB:1}：[あなたの手札から１枚選び、捨てる]このカードを手札に加える。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Dragon",
+      "Zodiac Time Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT14_098EN",
+    "base_score": 139
+  }
+}

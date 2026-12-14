@@ -2,7 +2,7 @@
 
 condition 1081  no unit was placed on your opponent's VC during the ride phase of their preceding turn (426 stamped in the
                 ride phase / stride step)
-action 946      the first target into its owner's G zone face up; it counts as a G unit for Generation Break
+action 1946      the first target into its owner's G zone face up; it counts as a G unit for Generation Break
 circle 23       this card is face up in the G zone (the G-zone AUTO's circle)
 event 941       a grade 3 or greater unit is placed on your opponent's VC (82 re-fired to the other player)
 
@@ -69,14 +69,14 @@ class Twitterun(unittest.TestCase):
         from vgsim.engine import EVENT_GATES
         self.assertEqual(EVENT_GATES[941]["base"], "opponent")
 
-    @ti.covers(("action", 946), ("circle", 23))
+    @ti.covers(("action", 1946), ("circle", 23))
     def test_946_gb_and_circle_23(self):
         g = ti.game(ti.V)
         ti.main_of(g, 0)
         u = ti.put(g, 0, _card(1).id, "FL")
         gb0 = g.generation_break(0)
         f = ip.Frame(None, 0, u, g.inst[u].cid, "act")
-        ip.effect(g, f, {"action": 946, "target": 0x210000, "amount": 0, "duration": 0})
+        ip.effect(g, f, {"action": 1946, "target": 0x210000, "amount": 0, "duration": 0})
         self.assertEqual(g.inst[u].zone, "gzone")
         self.assertFalse(g.inst[u].face_down)
         self.assertIsNone(g.p[0].circles["FL"])
@@ -96,16 +96,15 @@ class Twitterun(unittest.TestCase):
         self.assertTrue(any(s.get("ab") is gz for s in g.standby))
 
     def test_946_off_without_test_engine(self):
-        self.p.stop()
-        try:
+        # g_test patched to False (c3-builder-b 2026-11-26): stopping the class mock let interp.g_test() fall back to the
+        # VGSIM_G_TEST env var, so the test failed whenever a G test shell ran the suite
+        with mock.patch.object(ip, "g_test", return_value=False):
             g = ti.game(ti.V)
             ti.main_of(g, 0)
             u = ti.put(g, 0, _card(1).id, "FL")
             f = ip.Frame(None, 0, u, g.inst[u].cid, "act")
-            ip.effect(g, f, {"action": 946, "target": 0x210000, "amount": 0, "duration": 0})
+            ip.effect(g, f, {"action": 1946, "target": 0x210000, "amount": 0, "duration": 0})
             self.assertEqual(g.inst[u].zone, "circle")
-        finally:
-            self.p.start()
 
 
 if __name__ == "__main__":

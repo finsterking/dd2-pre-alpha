@@ -1,0 +1,75 @@
+{
+  "code": "G-BT11/032",
+  "id": 25532,
+  "base": "BT01/004",
+  "ability_table": "BT09",
+  "name": "Helldeity Seal Dragon, Granitcross",
+  "name_jp": "神獄封竜 グラニットクロス",
+  "reading_jp": "神獄封竜 グラニットクロス",
+  "flavor": "",
+  "illustrator": "なかざき冬",
+  "art": "../../art/printed/G-BT11_032_en.png",
+  "art_jp": "../../art/printed/G-BT11_032_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 60,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:16193#1",
+      "_note": "Super mod row G-BT11/032#1 (their card 16193), imported as is",
+      "text": "{CONT}{{VC}}:All of your opponent's units cannot intercept ({i:37}).",
+      "text_jp": "{CONT}【{VC}】：相手のユニットすべてはインターセプトできない。",
+      "_hand": true
+    },
+    {
+      "from": "super:16193#2",
+      "set": {
+        "steps[0].conditions[0].filter_value": 215,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x360006",
+        "steps[2].conditions[0].kind": 33,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].subject_value": 0,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].conditions[0].count_compare": 0
+      },
+      "_note": "Super row 16193#2: ACT VC 1/turn, Seal Dragon heart (733 -> 5 on 0x360006): retire the opponent's grade 2 rear-guards; they may call a grade 2 from hand; if this ability called nothing (33): draw",
+      "_close": "exact",
+      "text": "{ACT}{{VC}}{1/TURN}:[{CB:1} & {SB:1}] If you have a heart card with \"Seal Dragon\" in its card name, retire all of your opponent's grade 2 rear-guards. Then, your opponent chooses a grade 2 card from his or her hand, and he or she may call it to {RC}. If he or she does not, you draw a card.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{CB:1}，{SB:1}]あなたの「封竜」を含むハーツカードがあるなら、相手のグレード２のリアガードすべてを退却させる。さらに、相手は自分の手札からグレード２のカードを１枚選び、{RC}にコールしてよい。コールしないなら、あなたは１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Flame Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT11_032EN",
+    "base_score": 203
+  }
+}

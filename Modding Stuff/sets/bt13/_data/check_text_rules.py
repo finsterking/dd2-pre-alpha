@@ -211,7 +211,7 @@ def main():
     clans = clan_ids()
     if "--retail" in sys.argv:
         return retail(clans)
-    rows = rows_of(GAME / "mods/vintage_bt13/compiled/ability_rows.bin")
+    rows = rows_of(GAME / "Modding Stuff/source/mods/vintage_bt13/compiled/ability_rows.bin")
     n = bad = 0
     for d in ("bt13", "td13"):
         for path in sorted((GAME / "Modding Stuff/sets" / d / "cards").glob("*/*.json")):

@@ -2219,11 +2219,11 @@ class AttackEvents(unittest.TestCase):
         vg = set_vg(g, 0, find(lambda c: c.is_unit and c.grade == 3 and any(a.keyword == 20 for a in c.abilities)))
         ev = self.events(g, 0, vg, "VC")
         codes = [e for e, _p, _f in ev]
-        for e in (15, 302, 374, 25, 150, 178, 50, 452, 149, 63, 46, 434):
+        for e in (15, 374, 25, 150, 178, 50, 452, 149, 63, 46, 434):
             self.assertIn(e, codes)
         self.assertIn((15, 1, None), ev)
         self.assertIn((374, 1, None), ev)
-        for e in (62, 83, 36, 55, 86, 358, 118):
+        for e in (62, 83, 36, 55, 86, 358, 118, 302):   # 302 = a DOMINATED attacker only (test_dominated_302_20261127)
             self.assertNotIn(e, codes)
         g0 = put(g, 0, find(lambda c: c.is_unit and c.grade == 0), "BC")
         bst = put(g, 0, find(lambda c: c.is_unit and c.grade == 1), "FL")

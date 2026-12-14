@@ -1,0 +1,62 @@
+{
+  "code": "G-TB02/038",
+  "id": 27738,
+  "base": "BT09/028",
+  "ability_table": "BT09",
+  "name": "Akita Toushirou Toku",
+  "name_jp": "秋田藤四郎 特",
+  "reading_jp": "秋田藤四郎 特",
+  "flavor": "",
+  "illustrator": "(C)2015-2016 DMM GAMES/Nitroplus",
+  "art": "../../art/printed/G-TB02_038_en.png",
+  "art_jp": "../../art/printed/G-TB02_038_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 16,
+    "clan": 27,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 46,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14709#0",
+      "_note": "Super mod row G-TB02/038#0 (their card 14709), imported as is",
+      "text": "{AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})",
+      "text_jp": "{AUTO}：先駆（同じクランのユニットにライドされた時、{RC}にコールできる）",
+      "_hand": true
+    },
+    {
+      "from": "super:14709#1",
+      "_note": "Super mod row G-TB02/038#1 (their card 14709), imported as is; remapped steps[1].conditions[0].filter_value = 526, steps[2].conditions[0].filter_value = 526, steps[2].selects[0].filter_value = 523",
+      "set": {
+        "steps[1].conditions[0].filter_value": 526,
+        "steps[2].conditions[0].filter_value": 526,
+        "steps[2].selects[0].filter_value": 523
+      },
+      "text": "{ACT}{{RC}}:[{CB:1} & {REST} this unit] If you have a vanguard with \"Ichigo Hitofuri\" in its card name, look at five cards from the top of your deck, search for up to one card with \"Toushirou\" in its card name from among them, call it to {RC}, and shuffle your deck.",
+      "text_jp": "{ACT}【{RC}】：[{CB:1}，このユニットを{REST}する]あなたの「一期一振」を含むヴァンガードがいるなら、山札の上から５枚見て、「藤四郎」を含むカードを１枚まで探し、{RC}にコールし、山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Touken Danshi - Tantou"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GTB02_038EN",
+    "base_score": 109
+  }
+}

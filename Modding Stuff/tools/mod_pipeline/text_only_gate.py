@@ -17,7 +17,8 @@ import re
 import sys
 
 MS = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))       # Modding Stuff
-PARKED = os.path.join(MS, "notes", "sets", "g_parked_abilities.json")
+# 1.8.30 (pack-lead-6): VGDD2_PARKED_FILE = the copy frozen at pack time, so park edits after the freeze cannot change the check
+PARKED = os.environ.get("VGDD2_PARKED_FILE") or os.path.join(MS, "notes", "sets", "g_parked_abilities.json")
 PREFIX = "G-"
 _BT17 = os.path.join(MS, "output", "addon", "engine_vt74", "src", "bt17.c")   # the shipped engine (vt74 since 2026-11-24, DZ-BT12.3.0: G-EB01..G-BT04 LB4 ids +11000 again)
 

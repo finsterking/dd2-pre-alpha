@@ -1,0 +1,92 @@
+{
+  "code": "G-FC04/021",
+  "id": 25321,
+  "base": "BT09/002",
+  "ability_table": "BT09",
+  "name": "Blue Swirl Marshal Dragon, Last Twister Dragon",
+  "name_jp": "蒼渦帥竜 ラストツイスター・ドラゴン",
+  "reading_jp": "蒼渦帥竜 ラストツイスター・ドラゴン",
+  "flavor": "",
+  "illustrator": "lack",
+  "art": "../../art/printed/G-FC04_021_en.png",
+  "art_jp": "../../art/printed/G-FC04_021_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 40,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:15991#1",
+      "_note": "Super mod row G-FC04/021#1 (their card 15991), imported as is; remapped keyword = 29, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, active_value = 8",
+      "set": {
+        "keyword": 29,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "active_value": 8
+      },
+      "text": "{ACT}{{VC}}{1/TURN}{GB:8}:{CB:1} Until end of turn, this unit gets \"{AUTO}{{VC}}Wave-2nd to 4th time:When your rear-guard attacks, that unit gets {POWER}5000 until end of that battle, and at the end of that battle, look at four cards from the top of your deck, call a card from among them to the {RC} of the unit that attacked, and if the called unit has the wave ability, that unit and this unit get {POWER}5000 until end of turn. Shuffle your deck.\".",
+      "text_jp": "{ACT}【{VC}】{1/TURN}{GB:8}：[{CB:1}]そのターン中、このユニットは『{AUTO}【{VC}】連波-２～４回目：あなたのリアガードがアタックした時、そのバトル中、そのユニットの{POWER}5000し、そのバトルの終了時、山札の上から４枚見て、１枚をアタックしたユニットのいる{RC}にコールし、コールされたユニットが連波能力を持つなら、そのターン中、そのユニットとこのユニットの{POWER}5000。山札をシャッフルする。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:15991#2",
+      "_note": "Super mod hidden row G-FC04/021#2 (granted)",
+      "set": {
+        "triggers[0].filter": 907,
+        "triggers[0].filter_value": 124
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:15991#3",
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "steps[2].conditions[0].filter": 8,
+        "steps[2].conditions[0].filter_value": 48
+      },
+      "_note": "Super hidden row 15991#3 (end of that battle: look at 4, call 1, Wave -> +5000 x2, shuffle)",
+      "_close": "INEXACT: called to any RC the player picks, not 'the RC of the unit that attacked' (their 905 place mode: no piece)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Tear Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "gfc04_021",
+    "base_score": 209
+  }
+}

@@ -1,6 +1,8 @@
 """A CPU's Stride cost stops at grade 3 (user 2026-11-25: Leon paid his whole hand, 5 cards, for one Stride; the game asks
 for one more card after every pick until no weight is above 0, lua_ai._stride_cost). Every payment of the shipped
-GoldenKnight AI must need its last card: total - highest grade < 3.
+GoldenKnight AI must need EVERY card: no paid card can stay with the rest still paying 3 (2026-12-04, RP watch pass:
+[3,2] / [1,0,2] / [1,1,1,0] payments = stride.lua's 1000/100/10 ranks under the exe's weighted draw; the old test only caught
+total - highest >= 3).
 
     cd "Modding Stuff/tools"
     VGSIM_POOL=author VGSIM_G_TEST=1 python -E -X utf8 -m unittest vgsim.tests.test_stride_cost_stop_20261125
@@ -31,7 +33,7 @@ class StrideCostStop(unittest.TestCase):
         ip.pay_entry = spy
         try:
             spec = gk_check.AI.replace("+stride+", "+" + os.environ.get("STRIDE_PATCH", "stride") + "+")
-            for k in range(6):
+            for k in range(int(os.environ.get("STRIDE_FIGHTS", "12"))):
                 seed = runner.game_seed(23, k)
                 cpu = train.make_player(spec, seed * 2 + 1, dk)
                 cpu.patch = gk_check._rows(dk) + "\n" + (cpu.patch or "")
@@ -40,7 +42,7 @@ class StrideCostStop(unittest.TestCase):
         finally:
             ip.pay_entry = pay
         cpu_paid = [p for p in paid if p]
-        self.assertTrue(cpu_paid, "no Stride was paid in 6 fights")
-        over = [p for p in cpu_paid if sum(p) - max(p) >= 3]
+        self.assertTrue(cpu_paid, "no Stride was paid")
+        over = [p for p in cpu_paid if any(sum(p) - x >= 3 for x in p)]
         self.assertFalse(over, f"{len(over)} of {len(cpu_paid)} Stride payments hold a card they did not need: {over[:5]}")
         print(f"\n{len(cpu_paid)} Stride payments, cards per payment: {sorted(len(p) for p in cpu_paid)}")

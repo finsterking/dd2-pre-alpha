@@ -28,14 +28,26 @@
   "abilities": [
     {
       "from": "super:14501#0",
-      "_note": "Super mod row G-BT08/048#0 (their card 14501), imported as is; remapped steps[0].conditions[2].filter = 8, steps[0].conditions[2].filter_value = 57, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "_note": "Super mod row G-BT08/048#0 (their card 14501), imported as is; remapped steps[0].conditions[2].filter = 8, steps[0].conditions[2].filter_value = 57, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0; card-fixer 2026-12-06: boosted-unit filter moved from step-0 condition 2 (0x2B, never filtered by the exe) to triggers[0]",
       "set": {
-        "steps[0].conditions[2].filter": 8,
-        "steps[0].conditions[2].filter_value": 57,
+        "steps[0].conditions[2].filter": 0,
+        "steps[0].conditions[2].filter_value": 0,
         "keyword": 15,
         "steps[0].conditions[0].kind": 0,
         "steps[0].conditions[0].count": 0,
-        "steps[0].conditions[0].count_compare": 0
+        "steps[0].conditions[0].count_compare": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 8,
+        "triggers[0].filter_value": 57,
+        "steps[0].conditions[2].kind": 0,
+        "steps[0].conditions[2].zone": 0,
+        "steps[0].conditions[2].filters": 0,
+        "steps[0].conditions[2].filter2": 0,
+        "steps[0].conditions[2].filter2_value": 0,
+        "steps[0].conditions[2].count": 0,
+        "steps[0].conditions[2].count_compare": 0,
+        "steps[0].conditions[2].grade": 0,
+        "steps[0].conditions[2].grade_compare": 0
       },
       "text": "{AUTO}{{RC}}{GB:1} Brave (This ability is active when you have three or less cards in your hand):When this unit boosts ({i:38}) a unit with the brave ability, until end of that battle, the boosted ({i:38}) unit gets {POWER}3000, and \"{AUTO}{{VC}/{RC}}:[{CB:1}] When this unit's attack hits a vanguard, you may pay the cost. If you do, draw a card.\".",
       "text_jp": "{AUTO}【{RC}】{GB:1}勇敢（手札が３枚以下で有効）：このユニットが勇敢能力を持つユニットをブーストした時、そのバトル中、ブーストされたユニットの{POWER}3000し、『{AUTO}【{VC}/{RC}】：[{CB:1}]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、１枚引く。』を与える。",

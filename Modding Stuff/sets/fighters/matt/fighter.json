@@ -1,22 +1,13 @@
 {
-  "_comment": "Custom Matt fighter art from user design reference. Voices: Vanguard EX Katsumi Morikawa (user request 2026-11-03).",
+  "_comment": "Matt: art, faces and voices from Vanguard ZERO (user 2026-12-01: RP fighters become ZERO characters, names kept). head_art cut 385: his pointing arm showed under the chin (re-add after zero_skin_set). 2026-12-02: source_eyes measured by hand on zero_full_body.png (auto eyes missed: glasses / open mouth drew the figure at x0.3647).",
   "name": {
     "en": "Matt",
     "jp": "マット"
   },
   "cv": {
-    "en": "",
-    "jp": ""
+    "en": "Vanguard ZERO voice",
+    "jp": "Vanguard ZERO voice"
   },
-  "color": [
-    "25201c",
-    "161615",
-    "b6aca0",
-    "151617",
-    "dbab35",
-    "f0f1f4",
-    "353338"
-  ],
   "layout_from": 1,
   "story_scale": 0.92,
   "navigator": true,
@@ -26,90 +17,169 @@
   },
   "recipes": [],
   "eyes": [
-    986,
-    300
+    1010,
+    285
   ],
   "eye_centers": [
     [
-      949,
-      310
+      973,
+      292
     ],
     [
-      1023,
-      289
+      1047,
+      278
     ]
   ],
   "mouth_center": [
-    992,
-    360
+    1022,
+    350
   ],
   "head_box": [
-    840,
-    100,
-    1170,
-    475
+    790,
+    11,
+    1276,
+    559
   ],
   "face_box": [
-    900,
-    235,
-    1110,
-    415
+    934,
+    239,
+    1101,
+    384
   ],
   "art": {
     "story_eyes": [
-      986,
-      300
+      1010,
+      285
     ],
     "status_eyes": [
-      986,
-      300
+      1010,
+      285
     ],
     "cface_eyes": [
-      986,
-      300
+      1010,
+      285
     ],
     "cutin_eyes": [
-      1024,
-      400
+      1010,
+      285
     ],
     "cutin_scale": 0.79,
     "eye_mask": [
-      900,
-      233,
-      1068,
-      344
+      923,
+      239,
+      1097,
+      319
     ],
     "mouth_mask": [
-      960,
-      335,
-      1038,
-      399
+      976,
+      319,
+      1067,
+      380
     ]
   },
   "number": 58,
   "mod": "dd2_rp_fighters",
   "vs_shift_y": 100,
   "plate_crop": [
-    607,
-    291,
-    1407,
-    577
-  ],
-  "acce_fade_x": [
-    360,
-    405
+    777,
+    310,
+    1242,
+    476
   ],
   "voice_dir": "voices/DD2",
-  "voice_source": "Vanguard EX",
+  "voice_source": "Vanguard ZERO",
+  "zero_skin": "B:\\Cardfight Vanguard\\Cardfight Vanguard Zero\\Vanguard ZERO\\Characters\\510 Yuichirou Kanzaki\\Skins\\Skin 001",
+  "head_art": {
+    "eyes": [
+      1010,
+      285
+    ],
+    "pages": [],
+    "eye_mask": [
+      919,
+      224,
+      1101,
+      317
+    ],
+    "mouth_mask": [
+      957,
+      317,
+      1063,
+      380
+    ],
+    "cut": 435,
+    "pages_before_20261202": [
+      "status_face_CHR57_8888",
+      "CHR57_8888"
+    ],
+    "_note": "2026-12-02: at the corrected figure scale the front-on ZERO head over the tilted figure left a seam / ghost at the cut line (fight face + cut-in face), so these pages come from main.png alone, as the author did for Takuto 153 (cfacefix / widestatus). Put pages_before_20261202 back to use the head art again."
+  },
+  "source": {
+    "game": "Vanguard ZERO (HD picture)",
+    "from": "I:\\Dear Days 2 Modded\\Modding Stuff\\sets\\fighters\\matt\\zero_full_body.png",
+    "faces": {
+      "closed": null,
+      "blink": null,
+      "angry": null,
+      "laugh": null,
+      "sad": null,
+      "shout": null,
+      "smile": null,
+      "surprised": null
+    },
+    "scale": 1.1858
+  },
+  "color": [
+    "453f4b",
+    "8779a2",
+    "bbb0eb",
+    "ded2c3",
+    "465b83",
+    "e8eaf2",
+    "252b39"
+  ],
+  "head_eyes": [
+    [
+      42,
+      57
+    ],
+    [
+      83,
+      56
+    ]
+  ],
+  "fight_lines": 149,
+  "ace_lines": [
+    [
+      13,
+      [
+        31534,
+        31652
+      ],
+      [
+        148
+      ]
+    ],
+    [
+      13,
+      [
+        24764,
+        24880
+      ],
+      [
+        149
+      ]
+    ]
+  ],
   "faceplate": {
     "file": "faceplate.png",
-    "source": "art_src/main.png",
-    "source_sha256": "37aea6a1fe0c2bc506f044b599a93fab63be3050451c141a8d4dbf931fdfa30f",
+    "source": "zero_full_body.png",
+    "source_sha256": "cdbf78786c333c8d28685dfc981215d331ee69d1b4208ecc8cd144df614a081a",
     "eyes": [
-      986,
-      300
+      500,
+      278
     ],
-    "scale": 0.68,
+    "scale": 0.7,
     "target": [
       190,
       60
@@ -121,5 +191,46 @@
     "outline": 3,
     "style": "DD2 CPU-list portrait",
     "generator": "make_fighter_faceplates.mjs"
+  },
+  "source_eyes": [
+    [
+      467.2,
+      283.3
+    ],
+    [
+      530.1,
+      271.0
+    ]
+  ],
+  "cutin_fit": {
+    "scale": 1.5,
+    "eyes_at": [
+      1082,
+      562
+    ]
+  },
+  "vs_fit": {
+    "base": 45,
+    "eyes": [
+      1010,
+      285
+    ],
+    "chin": [
+      1030,
+      425
+    ],
+    "_note": "2026-12-02 zero_vs_fit.py: points on main.png; base 45 = retail VS Suzune (author vsfit rule)"
+  },
+  "status_wide": true,
+  "cface_head": [
+    146,
+    61,
+    792,
+    480
+  ],
+  "story_wide": true,
+  "story_fit": {
+    "k": 1.1024,
+    "dy": 0
   }
 }

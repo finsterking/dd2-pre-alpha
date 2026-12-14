@@ -1,0 +1,61 @@
+{
+  "code": "G-BT12/068",
+  "id": 24818,
+  "base": "PR/0088",
+  "ability_table": "BT09",
+  "name": "Pedigree Knight, Tigresse",
+  "name_jp": "血統の騎士 ティグレス",
+  "reading_jp": "血統の騎士 ティグレス",
+  "flavor": "",
+  "illustrator": "パトリシア",
+  "art": "../../art/printed/G-BT12_068_en.png",
+  "art_jp": "../../art/printed/G-BT12_068_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16870#0",
+      "_note": "Super mod row G-BT12/068#0 (their card 16870), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:16870#1",
+      "_note": "Super mod row G-BT12/068#1 (their card 16870), imported as is; remapped steps[1].selects[0].filter_value = 440, steps[2].conditions[0].filter_value = 440",
+      "set": {
+        "steps[1].selects[0].filter_value": 440,
+        "steps[2].conditions[0].filter_value": 440
+      },
+      "text": "{ACT}{{RC}}:[{CB:1} & Retire this unit] Look at seven cards from the top of your deck, reveal up to one card with \"Claret Sword Dragon\" in its card name from among them, put it into your hand, and shuffle your deck. If you have a vanguard with \"Claret Sword Dragon\" in its card name, draw a card.",
+      "text_jp": "{ACT}【{RC}】：[{CB:1}，このユニットを退却させる]あなたの山札の上から７枚見て、「クラレットソード・ドラゴン」を含むカードを１枚まで公開し、手札に加え、山札をシャッフルする。あなたの「クラレットソード・ドラゴン」を含むヴァンガードがいるなら、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT12_068EN",
+    "base_score": 200
+  }
+}

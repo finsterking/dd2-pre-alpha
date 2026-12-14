@@ -17,7 +17,7 @@ GAME = HERE.parents[3]
 PIPE = HERE.parents[2] / "tools" / "mod_pipeline"
 PY = [sys.executable, "-E", "-X", "utf8"]
 MOD_ID = "vintage_bt17"
-MOD = GAME / "mods" / MOD_ID / "mod.json"
+MOD = GAME / "Modding Stuff" / "source" / "mods" / MOD_ID / "mod.json"
 TD17_LIST = ("TD17/001:1,TD17/002:4,TD17/003:2,TD17/004:4,TD17/005:1,TD17/006:1,TD17/007:4,TD17/008:2,TD17/009:4,TD17/010:4,"
              "TD17/011:4,TD17/012:2,TD17/013:1,TD17/014:4,TD17/015:4,TD17/016:4,TD17/017:4")   # TD17's count pattern (the official TD17 list was not looked up)
 PACK = {"sort": "1017", "featured": ["BT17/001", "BT17/002", "BT17/003"],
@@ -49,7 +49,7 @@ def main():
     run("build_mods.py", version)
     run("check_refs.py")              # a missing scheduled / granted row crashes the game
     pack = HERE.parent / "pack"
-    cards = GAME / "mods" / MOD_ID / "data" / "cards.json"
+    cards = GAME / "Modding Stuff" / "source" / "mods" / MOD_ID / "data" / "cards.json"
     run(str(PIPE / "add_deck.py"), "--code", "TD17", "--cards", str(cards), "--key", "TD17/001", "--first", "TD17/013",
         "--clan", "Link Joker", "--name-en", "[TD17] Will of the Locked Dragon", "--name-jp", "【TD17】\\n呪縛竜の意志",
         "--desc-en", "Trial deck with Link Joker Star-vaders. (fan-made)",

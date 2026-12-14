@@ -21,14 +21,15 @@ PARTS = {k for k, v in japanese_parts().items() if v}
 # delete.cpp: action 905, event 909, condition 1065; lock.cpp: event 590; events.cpp: re-fired events 905 906 907 910 591 580 581 582 481 610 611 612 613 614;
 # trigger markers 0x101-0x104: the high-half event values below; world.cpp 1067; filters.cpp zone high 0xF0).
 # Conditions go through one dispatcher, so cond_kind too.
-_COND = {1006, 1007, 1013, 1066, 1009, 1010, 1011, 1012, 1124, 1019, 1002, 1003, 1020, 1021, 1022, 1000, 1001, 1025, 1026, 1064, 1065, 1067, 1102, 1103, 1004, 1005, 1100, 1101, 1060, 1200, 1063, 1068, 1069, 1070, 1122, 1123, 1110, 1120, 1121, 1050, 1051, 1052, 1053, 1062, 1125, 1210, 1211, 1212, 1225, 1240}
+_COND = {1094, 1078, 1095, 1006, 1007, 1093, 1066, 1009, 1010, 1011, 1012, 1124, 1019, 1002, 1003, 1020, 1021, 1022, 1000, 1001, 1025, 1026, 1064, 1065, 1067, 1102, 1103, 1004, 1005, 1100, 1101, 1060, 1200, 1063, 1068, 1069, 1070, 1122, 1123, 1110, 1120, 1121, 1050, 1051, 1052, 1053, 1062, 1125, 1210, 1211, 1212, 1225, 1240,
+         1074, 1077}   # gc1.cpp round A (2026-12-05)
 # trigger markers: 0x110 = BT17 column (fixed data 2026-11-12, 0x1100047 / 0x110001b), 0x104 on 391 = BT13/009 Danielle. Earlier: NOT 0x1030047 / 0x103001b (BT17/011 029 L02 067 068 carry marker 0x103 for "opponent's rear-guard in this unit's column", but
 # bt17.c moved that column test to 0x110 and 0x103 now means "another card": the data and the engine disagree, so they stay off until the data is fixed)
 # 284 = the game's own "this card is discarded for the ride deck's cost" (history type 0x25, no subject block): PC needs no code
 # to use it as an effect's cond_kind (DZ-LBT02/016 prints), so neither does Switch
 CODE_MOD = {'conditions.kind': _COND, 'effects.cond_kind': _COND | {284}, 'selects.cond_kind': _COND,
-            'effects.action': {430, 441, 442, 445, 454, 458, 502, 570, 905, 904, 909, 440, 492, 503, 560, 561, 520, 900, 906, 908, 530, 450, 501, 901, 902, 903, 490, 907, 500, 511, 591, 592, 593, 594, 605, 606, 620}, 'costs.place': {60, 61, 62, 63, 72}, 'zone high': {94, 240}, 'zone low': {0xF1, 0xF9, 0xF2, 0xF3, 0xE0, 0xE2, 0xF6, 0xF7, 0xE3, 0xFD, 0xE1}, 'circle': {20, 21}, 'selects.place': set(range(20, 30)) | {31}, 'triggers.event': {900, 470, 475, 476, 477, 480, 482, 66018, 540, 542, 552, 560, 483, 908, 909, 590, 905, 906, 591, 580, 581, 582, 481, 907, 910, 610, 611, 612, 613, 614, 650, 651, 665, 666, 667, 680, 0x10F003C, 0x10101b3, 0x10100f2, 0x102014d, 0x1100047, 0x110001b, 0x1110047, 0x1040187},
-            'dynamic number': {130, 131, 132, 133, 139, 140, 141, 147, 148, 149, 160, 161, 185, 137, 197, 198, 205, 206}, 'effects.target_number': {130}, 'filter type': {100, 122, 170, 900, 901, 902, 130, 140, 105, 175, 185, 186, 187}}
+            'effects.action': {915, 919, 914, 918, 430, 441, 442, 445, 454, 458, 502, 570, 905, 904, 909, 440, 492, 503, 560, 561, 520, 900, 906, 908, 530, 450, 501, 901, 902, 903, 490, 907, 500, 511, 591, 592, 593, 594, 605, 606, 620}, 'costs.place': {60, 61, 62, 63, 72}, 'zone high': {94, 240}, 'zone low': {0xE4, 0x1A4, 0xF1, 0xF9, 0xF2, 0xF3, 0xE0, 0xE2, 0xF6, 0xF7, 0xE3, 0xFD, 0xE1}, 'circle': {20, 21, 22, 23}, 'selects.place': set(range(20, 30)) | {31}, 'triggers.event': {1955, 1967, 911, 913, 914, 915, 0x1030391, 0x1030393, 1963, 900, 470, 475, 476, 477, 480, 482, 66018, 540, 542, 552, 560, 483, 908, 909, 590, 905, 906, 591, 580, 581, 582, 481, 907, 910, 610, 611, 612, 613, 614, 650, 651, 665, 666, 667, 680, 0x10F003C, 0x10101b3, 0x10100f2, 0x102014d, 0x1100047, 0x110001b, 0x1110047, 0x1040187},
+            'dynamic number': {951, 954, 958, 959, 960, 961, 962, 963, 964, 130, 131, 132, 133, 139, 140, 141, 147, 148, 149, 160, 161, 185, 137, 197, 198, 205, 206}, 'effects.target_number': {130, 951, 954, 958, 959, 960, 961, 962, 963, 964}, 'filter type': {100, 122, 170, 900, 901, 902, 130, 140, 105, 175, 185, 186, 187, 906, 907, 908, 911, 912, 919, 905, 915, 913}}
 # our card-text badges (PC icon sheet only) -> plain text on Switch: Legion seals, D-Legion, Happy Toys, Mental Pollution
 TEXT_ICONS = {55: '[LEGION 20000]', 56: '[LEGION 21000]', 57: '[LEGION 22000]', 58: '[LEGION 23000]', 59: '[LEGION 26000]', 60: '[G GUARDIAN]', 54: '[ARMA ARMS]',
               50: '[D-Legion]', 52: '[Happy Toys]', 53: '[Mental Pollution]'}
@@ -36,7 +37,8 @@ TEXT_ICONS = {55: '[LEGION 20000]', 56: '[LEGION 21000]', 57: '[LEGION 22000]', 
 # unit kind, order type / category, race, header keyword (generic: any keyword is a marker), card kind, nation, clan,
 # trigger type, grade and power comparisons. Name parts (2 / 15 / 33) need the part to exist on Switch.
 VALUE_FILTERS = {1, 3, 4, 5, 6, 7, 8, 9, 10, 13, 16, 17, 18, 19, 20, 21, 22, 23, 26, 27, 28, 29, 30, 31, 32, 34}
-VALUE_FILTERS |= {100, 122, 170, 900, 901, 902, 130, 140, 175, 185, 186, 187}   # filters.cpp: [Mental Pollution] (value 0 / 1 / 2), see CODE_MOD 'filter type'
+VALUE_FILTERS |= {100, 122, 170, 900, 901, 902, 130, 140, 175, 185, 186, 187}
+VALUE_FILTERS |= {906, 907, 908, 911, 912, 919, 905, 915, 913}   # gc1.cpp: row (1 / 2), position masks, {REST} 0 / 1, face down   # filters.cpp: [Mental Pollution] (value 0 / 1 / 2), see CODE_MOD 'filter type'
 NAME_PART_FILTERS = {2, 15, 33}
 # zone low qualifiers with a case in the game's own switch (PC 0x1400b5f50 jump table, Switch 0x88230 table 0xdc0f34:
 # the same cases); 0x18 0x1A 0x24 0x25 0x69 fall to the default there. E.g. 0x64-0x66 locked cards, unused by retail rows.
@@ -45,7 +47,11 @@ ZONE_LOW_CASES = set(range(2, 0xA5)) - {0x18, 0x1A, 0x24, 0x25, 0x69}
 NOT_IN_CODE = {12701, 13628, 13668, 13669, 17093, 18201, 17017,   # 17017: lbt02_e5.c test helpers outside self_test
                8808, 8812,   # vgdd2_engine.c / legiondrive.c test helpers (t_info, t_ld_*) outside self_test
                8818,
-               18041, 18080, 18190, 18191}   # collab_qq.c / collab_lb.c test helpers   # DZ-BT09/018 Heartblaze: hb_* only stops 16 G units' Stride from asking about an unpayable option (UI)
+               18041, 18080, 18190, 18191,
+               1917, 1935, 1937, 1946, 9012,
+               1000, 1010, 1012, 1016, 1021, 1121, 1131, 1307, 1329, 1341, 1391, 1445, 1446, 1447, 1448, 1449, 1615, 1752, 1770, 1900, 1904, 1953, 2059, 2202, 2208, 2560, 2833, 4400, 6710, 6817, 7001, 7003, 7100, 7102, 7144, 7532, 7836, 8822, 9001, 9002, 9003, 9004, 9011, 9082, 9083, 9101, 9102, 9103, 9104, 9201, 9301, 9302, 9501, 10080, 10622, 11101, 11517, 11654, 12306, 13180, 13198, 15000,
+               22007, 22125, 22166, 22579, 24894, 24896, 24897, 24942, 24943, 24961, 26220, 26311, 31476, 24898, 24911, 24944, 26219, 31901, 31451, 22324, 22442,   # G units only NAMED by another card's Stride-cost code (gc1.c as_217 / as_406 / Blaster lists); the code card stays blocked by its action
+               17600, 18341, 21216, 21250, 21310, 24577}   # 2026-12-06 audit: constants, pack tables, fake test cards, colour / rank-only lists, comments (17600 = effcolor only)   # engine_g_test: result-type numbers / action 1946 / an art frame id, not cards (2026-12-05)   # collab_qq.c / collab_lb.c test helpers   # DZ-BT09/018 Heartblaze: hb_* only stops 16 G units' Stride from asking about an unpayable option (UI)
 HISTORY_KINDS = {1000, 1001, 1025, 1026, 1102, 1103, 1004, 1005, 1100}
 # engine record types history.cpp writes on Switch
 SWITCH_HISTORY_TYPES = {200, 201, 202, 203, 204, 220, 240, 270, 271}
@@ -65,6 +71,7 @@ NEEDS_CODE = {13697}
 # ids the Switch code mod handles itself: printings.cpp (PC prprint.c) gives these printings their source card's hard-coded abilities
 SWITCH_CODED = {13739, 13740, 13787, 13788, 13789, 13790, 13807, 13890, 13810, 13829, 13830, 17013,
                 17861, 17879, 17895, 17941, 12766, 12782, 12821, 12831,   # + bt17.cpp: the Limit Break 4 enablers (PC bt17.c)
+                31159, 31188, 31265, 31386, 31397, 31578, 31608, 31624, 31711, 31965, 31794, 31813, 31832, 22084, 22256, 22279,   # + G LB4 enablers (2026-12-06)
                 17521, 17561,   # + bt17.cpp: Nouvelle Vague's trigger nullify (PC eb09.c)
                 13690,   # + printings.cpp: D-PR/1416 Lururatye's over trigger order (PC prprint.c)
                 14229,   # + events.cpp: BT12/029 Dan Dan's granted bind (PC grantbind.c)

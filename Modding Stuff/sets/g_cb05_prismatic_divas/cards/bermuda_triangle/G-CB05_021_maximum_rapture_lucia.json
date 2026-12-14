@@ -1,0 +1,83 @@
+{
+  "code": "G-CB05/021",
+  "id": 24571,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Maximum Rapture, Lucia",
+  "name_jp": "最大級の喜び ルチア",
+  "reading_jp": "最大級の喜び ルチア",
+  "flavor": "",
+  "illustrator": "叶之明",
+  "art": "../../art/printed/G-CB05_021_en.png",
+  "art_jp": "../../art/printed/G-CB05_021_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:16569#1",
+      "_note": "Super mod row G-CB05/021#1 (their card 16569), imported as is; remapped triggers[0].event = 159, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0, steps = 1",
+      "clear": [
+        "steps[1].effects[0]",
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "triggers[0].event": 159,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps": 1
+      },
+      "text": "{AUTO}{{VC}}:Harmony (When your other unit is placed in the same column as this unit, both units become in harmony until end of turn)",
+      "text_jp": "{AUTO}【{VC}】：♪♪（あなたの他のユニットが同じ縦列に登場した時、そのターン中、双方を♪♪状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:16569#2",
+      "_note": "Super mod row G-CB05/021#2 (their card 16569), imported as is",
+      "text": "{AUTO}{{VC}}:[{SB:1} & Choose a face down card from your G zone, and turn it face up] When this unit is in harmony and attacks, you may pay the cost. If you do, choose up to one of your other units in harmony, return it to your hand, choose up to one card from your hand, and call it to {RC}",
+      "text_jp": "{AUTO}【{VC}】：[{SB:1}，あなたのＧゾーンから裏のカードを１枚選び、表にする]♪♪状態のこのユニットがアタックした時、コストを払ってよい。払ったら、あなたの他の♪♪状態のユニットを１枚まで選び、手札に戻し、手札から１枚まで選び、{RC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:16569#3",
+      "_note": "Super mod hidden row G-CB05/021#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCB05_021EN",
+    "base_score": 183
+  }
+}

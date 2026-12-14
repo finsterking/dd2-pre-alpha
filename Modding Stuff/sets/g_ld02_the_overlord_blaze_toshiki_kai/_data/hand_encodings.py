@@ -119,7 +119,7 @@ OWN = {
     "G-LD02/001": {1: {"from": "super:26418#1", "set": {"steps[0].costs[1].filter_value": 22526},
                        "_note": "Super row 26418#1 (GB2 1/turn, CB1 + turn a face-down Nouvelle Vague face up -> grant rows 2 and 3 "
                                 "until end of turn, action 18)",
-                       "_close": "exact (granted row 2: action 281; row 3: action 945, G test engine)"}},
+                       "_close": "exact (granted row 2: action 281; row 3: action 1945, G test engine)"}},
     "G-LD02/002": {1: {"from": "super:26419#1",
                        "_note": "Super row 26419#1 (VC attacks a vanguard, may turn a face-down G card face up -> grant row 2 until "
                                 "end of that battle, action 88)", "_close": "exact"}},
@@ -134,12 +134,12 @@ OWN_HIDDEN = {
                   "(grade == amount; BT02/017 uses amount 0)",
          "_close": "exact"},
         {"from": "super:26418#3", "set": {"steps[0].conditions_count": 2, "steps[0].conditions[1].kind": 1011,
-                                          "steps[0].effects[0].action": 945, "steps[0].effects[0].amount": 0,
+                                          "steps[0].effects[0].action": 1945, "steps[0].effects[0].amount": 0,
                                           "steps[0].effects[0].duration": 0},
          "_note": "granted row 3 (VC CONT): their condition kind 7 (opponent's damage zone 0x7000e >= 5) + condition 1011 (it is "
-                  "your turn) -> action 945 on the opponent (0x26000e): gc1.c test engine, status 590 on their player card = "
+                  "your turn) -> action 1945 on the opponent (0x26000e): gc1.c test engine, status 590 on their player card = "
                   "every trigger effect of theirs is nullified (eb09 trigger-check slot); the CONT update adds / removes it",
-         "_close": "exact (engine piece R2, action 945, G test engine)"}],
+         "_close": "exact (engine piece R2, action 1945, G test engine)"}],
     "G-LD02/002": [
         {"from": "super:26419#2", "steps": {"2": "super:26419#2:1"},
          "set": {"steps": 3, "steps[0].effects_count": 0,

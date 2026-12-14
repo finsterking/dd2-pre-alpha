@@ -1,9 +1,9 @@
-"""Check-mode fights for G-TD01..03 (mods/vintage_g_td01_td03, not installed): vgsim's hunt probe over the three printed trial decks
-(sets/g_td01_td03/decks) and the generated decks that hold every G-TD01..03 card (hunt.generate, gen_vintage_g_td01_td03_*), mirror
+"""Check-mode fights for G-TD01..03 (mods/vintage_g_td01_td02 + vintage_g_td03, not installed): vgsim's hunt probe over the three printed trial decks
+(sets/g_td01_td03/decks) and the generated decks that hold every G-TD01..03 card (hunt.generate, gen_vintage_g_td01_td02_* + gen_vintage_g_td03_*), mirror
 fights, greedy players, the whole state validated after every move. Results: Modding Stuff/output/vgsim/g_td01_td03_vgsim/hunt/<deck>.json
-(resumable). Needs VGSIM_EXTRA_MODS=vintage_g_td01_td03.
+(resumable). Needs VGSIM_EXTRA_MODS=vintage_g_td01_td02,vintage_g_td03.
 
-cd "Modding Stuff/tools" && VGSIM_EXTRA_MODS=vintage_g_td01_td03 python -E -X utf8 ../sets/g_td01_td03/_data/vgsim_fights.py [-n 200] [-j 6] [--only REGEX]
+cd "Modding Stuff/tools" && VGSIM_EXTRA_MODS=vintage_g_td01_td02,vintage_g_td03 python -E -X utf8 ../sets/g_td01_td03/_data/vgsim_fights.py [-n 200] [-j 6] [--only REGEX]
     [--legion]          players = greedy that always performs Legion when the ACT is offered (vgsim's greedy player
                         never uses an ACT, so no Legion happened in the plain pass) -> output/vgsim/g_td01_td03_vgsim/hunt_legion/
     [--eager KEY ...]   one more pass per ability 'cid#idx': the Legion player that also always uses / pays for that
@@ -85,12 +85,12 @@ def run_job(job):
 def decks(db):
     out = [(f"set_{p.stem}", decklists.load(p, db, cdb.VINTAGE)) for p in sorted(DECKS.glob("*.txt"))]
     gen, _unc = hunt.generate(db)
-    out += [(did, d) for did, d, _cov in gen if did.startswith("gen_vintage_g_td01_td03_")]
+    out += [(did, d) for did, d, _cov in gen if did.startswith(("gen_vintage_g_td01_td02_", "gen_vintage_g_td03_"))]
     return [(did, d) for did, d in out if not d.problems]
 
 
 def main():
-    assert "vintage_g_td01_td03" in os.environ.get("VGSIM_EXTRA_MODS", "")
+    assert "vintage_g_td01_td02" in os.environ.get("VGSIM_EXTRA_MODS", ""), "set VGSIM_EXTRA_MODS=vintage_g_td01_td02,vintage_g_td03 (G-TD03 is its own mod)"
     ap = argparse.ArgumentParser()
     ap.add_argument("-n", type=int, default=200)
     ap.add_argument("-j", type=int, default=6)

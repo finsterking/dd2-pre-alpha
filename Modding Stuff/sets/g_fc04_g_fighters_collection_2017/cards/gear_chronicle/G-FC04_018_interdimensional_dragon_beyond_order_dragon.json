@@ -1,0 +1,75 @@
+{
+  "code": "G-FC04/018",
+  "id": 25318,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Interdimensional Dragon, Beyond Order Dragon",
+  "name_jp": "時空竜 ビヨンドオーダー・ドラゴン",
+  "reading_jp": "時空竜 ビヨンドオーダー・ドラゴン",
+  "flavor": "",
+  "illustrator": "タカヤマトシアキ",
+  "art": "../../art/printed/G-FC04_018_en.png",
+  "art_jp": "../../art/printed/G-FC04_018_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 12,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:15988#1",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "keyword": 29,
+        "active_value": 8,
+        "steps[0].effects[0].action": 1994,
+        "steps[0].effects[0].amount2": 0
+      },
+      "_note": "2026-12-07 F6 flow (Super 15988#1's frame): VC ACT 1/turn, GB8 = header keyword 29 + active value 8 (import_super's GB mapping), cost CB1 + SB1 + bind the top eight of your deck face up (cost 9 x8 on 0x190001). gx_flow.c 1994: this turn, when the battle phase ends (FightBattlePhase vtable slot 36, 0x1400cd090, writes phase 6), the next phase is the main phase (4) once, so a main phase and a battle phase follow, then the end phase. 88 grants hidden row #2 (Super 15988#2: VC AUTO 'beginning of your main phase' (58): {STAND} this unit (17), drive -1 (23) until end of turn) until end of turn; 58 fires again in the new main phase (FightMainPhase state, fire 0x1400dc377).",
+      "_close": "INEXACT (shortcut): the second battle phase does not fire 'at the beginning of your battle phase' (38) when the first one had a battle (the exe fires it only for battle number 1, 0x1400d4cc6). Checked by the tools, not seen in game",
+      "text": "{ACT}{{VC}}{1/TURN}{GB:8}:[{CB:1} & {SB:1} & Bind eight cards from the top of your deck face up] After the original battle phase of this turn, you will perform an additional main phase and battle phase. Until end of turn, this unit gets \"{AUTO}{{VC}}:At the beginning of your main phase, {STAND} this unit, and it gets drive -1 until end of turn.\".(Perform the end phase after the additional phases)",
+      "text_jp": "{ACT}【{VC}】{1/TURN}{GB:8}：[{CB:1}，{SB:1}，あなたの山札の上から８枚を表でバインドする]このターンの元々のバトルフェイズの後に、あなたは追加のメインフェイズとバトルフェイズを行う。そのターン中、このユニットは『{AUTO}【{VC}】：あなたのメインフェイズ開始時、このユニットを{STAND}し、そのターン中、ドライブ－１。』を得る。（エンドフェイズは追加のフェイズの後に行う）",
+      "_hand": true
+    },
+    {
+      "from": "super:15988#2",
+      "_note": "Super mod hidden row G-FC04/018#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "gfc04_018",
+    "base_score": 139
+  }
+}

@@ -11,13 +11,14 @@ A card whose "name_jp" is its English name (DingDongDB has no Japanese name on t
 python -E -X utf8 check_name_parts.py [--all] [--installed]      reads the BUILT mods (--installed: mods/* only, no test sets); exit 1 on findings; --all also lists coincidental substrings it skipped
 """
 import json
+import os
 import re
 import sys
 from pathlib import Path
 
 WORK = Path(__file__).resolve().parents[2]
 GAME = WORK.parent
-HEADER = GAME / "mods" / "shared" / "native" / "donor_bt10_111" / "name_part_mod_jp.h"
+HEADER = GAME / "Modding Stuff" / "engine" / "src" / "name_part_mod_jp.h"
 # test sets are private (user 2026-11-14): their spellings live here, never in the shared engine header, and are checked
 # against test-mod cards only
 TEST_HEADER = WORK / "output" / "test_mods" / "_test_name_part_mod_jp.h"
@@ -27,18 +28,14 @@ KNOWN = ("DZ-BT12/042 ", "DZ-BT12/066 ", "DZ-BT12/070 ", "DZ-BT12/075 ",
          # shortcut: the add-on holds ONE Japanese text per part; FC02's Beast Tamer = ビーストテイマー, Silver Thorn cards say 獣使い
          # (different words in Japanese: a ruling, not a typo). Upgrade if a Beast Tamer check must see Emile in the add-on.
          "ADDON BT15/081 ",
-         # shortcut: same for Witch = 魔女 (EB12) vs G-BT01/065 ネビュラウィッチ (2026-11-15, only the add-on is affected; the
-         # ModLoader matches the English name). Upgrade if the add-on needs Nono in a Witch check.
-         "ADDON G-BT01/065 ",
-         # shortcut: same for G-FC02/009 MiMi / 026 CooCoo (ウィッチ, official names; 2026-11-21 gfix). Upgrade = a 2nd Japanese
-         # text ウィッチ for part 410 in the add-on's name-part table (with gfix-engine).
-         "ADDON G-FC02/009 ", "ADDON G-FC02/026 ",
-         # shortcut: same for G-BT03/067 Pharmacy Witch = ファーマシー・ウィッチ (no 魔女) and G-FC01/005 Big Bang Knuckle Turbo,
+         # 2026-11-28 (ids-sprites): the Witch ウィッチ cards (G-BT01/065, G-FC02/009 / 026, G-CHB02/052, G-BT03/067) left this
+         # list: the add-on engine's partalt.c also tries ウィッチ for 魔女 (addon_part_alt below).
+         # shortcut: G-FC01/005 Big Bang Knuckle Turbo,
          # printed ビックバンナックル (the add-on's part text is ビッグ; the ModLoader header has the ビック spelling). Tester
          # Pack 1.8.14, 2026-11-19; only the add-on is affected. KNOWN GAP: BT16/020 Big Bang Slash Buster's "a vanguard with
          # 'Big Bang Knuckle'" (part 205) does not count a strode Turbo in the add-on. Upgrade: fix Turbo's name_jp if the
          # official spelling is ビッグ (unchecked), or give the add-on a second part text.
-         "ADDON G-BT03/067 ", "ADDON G-FC01/005 ",
+         "ADDON G-FC01/005 ",
          # English-only coincidences (user 2026-11-20 "Mark them as known"): the Japanese names hold no ライジング / インフィニット /
          # クリア, so the add-on rightly leaves them out of Rising (471) / Infinite (460) / Clear (480) checks.
          "ADDON BT16/106 ", "ADDON PR/0143 ", "ADDON BT17/021 ", "ADDON EB10/026B ", "ADDON EB10/026W ", "ADDON G-FC02/038 ",
@@ -54,8 +51,21 @@ NOT_THE_PART = {m for h in (HEADER.parent / "name_part_not.h", TEST_HEADER.with_
 
 
 def c_string(s):
-    """A C wide string literal's text (\\uXXXX and \\" escapes)."""
+    """A C wide string literal's text (\\uXXXX, \\xXXXX and \\" escapes)."""
+    s = re.sub(r"\\x([0-9a-fA-F]+)", lambda m: chr(int(m.group(1), 16)), s)
     return re.sub(r"\\u([0-9a-fA-F]{4})", lambda m: chr(int(m.group(1), 16)), s).replace('\\"', '"').replace("\\\\", "\\")
+
+
+def addon_part_alt():
+    """{shipped part text: [extra Japanese spellings]} of the add-on engine's partalt.c (g-engine-3 2026-11-28, Witch 魔女 ->
+    ウィッチ): the add-on's name compares also try these. Empty while partalt.c is not in the engine source (DD2_ENGINE_SRC
+    = a bench's engine, else the main engine folder)."""
+    src = Path(os.environ.get("DD2_ENGINE_SRC") or HEADER.parent) / "partalt.c"
+    out = {}
+    if src.exists():
+        for part, alt in re.findall(r'\{L"((?:[^"\\]|\\.)*)", L"((?:[^"\\]|\\.)*)"\}', src.read_text(encoding="utf-8")):
+            out.setdefault(c_string(part), []).append(c_string(alt))
+    return out
 
 
 def header_parts(test=False):
@@ -73,7 +83,7 @@ def mod_folders():
     """mods/* and Modding Stuff/output/test_mods/* (sets built for vgsim only, kept out of mods/ so no install picks them up)"""
     test = WORK / "output" / "test_mods"
     # --installed (quick_install.py): only what an install can pick up; a test set another chat is still building must not stop it
-    return sorted((GAME / "mods").iterdir()) + (sorted(test.iterdir()) if test.exists() and "--installed" not in sys.argv else [])
+    return sorted((GAME / "Modding Stuff" / "source" / "mods").iterdir()) + (sorted(test.iterdir()) if test.exists() and "--installed" not in sys.argv else [])
 
 
 def declared_parts():
@@ -103,7 +113,7 @@ def addon_part_text():
     Deletor check matched in the add-on, while this game (English names) and vgsim said yes."""
     final, seen, conflicts = {}, {}, []
     for _label, dirs, mod, _only in addon_sets():
-        mj = GAME / "mods" / mod / "mod.json"
+        mj = GAME / "Modding Stuff" / "source" / "mods" / mod / "mod.json"
         if not mj.exists():          # 1.8.14: tester-pack-only sets stay in output/test_mods (make_tester_addon.mod_dir)
             mj = WORK / "output" / "test_mods" / mod / "mod.json"
         decl =[(k, v, mod) for k, v in ((json.loads(mj.read_text(encoding="utf-8-sig")).get("name_parts") or {}).items()
@@ -169,6 +179,7 @@ def check():
                                 "name_part_mod_jp.h")
     # the tester add-on: one Japanese text per part (no engine table there), the last set's
     addon, conflicts = addon_part_text()
+    alt = addon_part_alt()
     findings += conflicts
     addon_mods = {m: only for _l, _d, m, only in addon_sets()}
     for path, s in specs():
@@ -178,6 +189,8 @@ def check():
         for k, (jp, en, who) in addon.items():
             if k < 204 or not en or en not in name or not jp or jp in jp_name or jp_name == name:
                 continue                               # (no Japanese name at all = the NAME finding above)
+            if any(a in jp_name for a in alt.get(jp, ())):
+                continue                               # partalt.c: the add-on engine also tries this spelling
             if any(p == en and other in name for p, other in NOT_THE_PART):
                 continue
             findings.append(f"ADDON {s['code']} \"{name}\" [{jp_name}] lacks {jp} = part {k} \"{en}\" as the add-on installs it ({who})")

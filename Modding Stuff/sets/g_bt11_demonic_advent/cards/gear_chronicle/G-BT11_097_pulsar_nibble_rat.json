@@ -1,0 +1,64 @@
+{
+  "code": "G-BT11/097",
+  "id": 25597,
+  "base": "BT09/042",
+  "ability_table": "BT09",
+  "name": "Pulsar, Nibble Rat",
+  "name_jp": "刻獣 ニブル・ラット",
+  "reading_jp": "刻獣 ニブル・ラット",
+  "flavor": "",
+  "illustrator": "七片藍",
+  "art": "../../art/printed/G-BT11_097_en.png",
+  "art_jp": "../../art/printed/G-BT11_097_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 13,
+    "race2": 127,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16370#0",
+      "_note": "Super mod row G-BT11/097#0 (their card 16370), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}(Bind zone){GB:1}:[{CB:1} & Bind the top card of your deck face up] At the beginning of the guard step of the battle that your <<Gear Colossus>> was attacked, you may pay the cost. If you do, call this card to {GC}.",
+      "text_jp": "{AUTO}【バインドゾーン】{GB:1}：[{CB:1}，あなたの山札の上から１枚を表でバインドする]あなたの〈ギアコロッサス〉がアタックされたバトルのガードステップの開始時、コストを払ってよい。払ったら、このカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:16370#1",
+      "_note": "Super mod row G-BT11/097#1 (their card 16370), imported as is",
+      "text": "{ACT}(Hand):[Bind this card face up, choose one of your <<Zodiac Time Beast>> rear-guards, and {REST} it] Draw a card.",
+      "text_jp": "{ACT}【手札】：[このカードを表でバインドし、あなたの〈十二支刻獣〉のリアガードを１枚選び、{REST}する]１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Beast",
+      "Zodiac Time Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT11_097EN",
+    "base_score": 139
+  }
+}

@@ -1,6 +1,6 @@
 """Stride onto Legion: real game (engine log) vs the rule vgsim models (engine.stride / _stride_end, CR 10.27.4 / 10.27.5).
 
-vgsim's rule: the leader AND the mate become hearts of the G unit (both can be picked, action 948), the mate never leaves
+vgsim's rule: the leader AND the mate become hearts of the G unit (both can be picked, action 1948), the mate never leaves
 the field while it is a heart, and at end of turn both come back as the vanguard in Legion (the mate attached, no heart
 flag, still the leader's mate). This reads vgdd2_engine.log files from real fights and lists every Stride onto Legion
 whose log breaks that:

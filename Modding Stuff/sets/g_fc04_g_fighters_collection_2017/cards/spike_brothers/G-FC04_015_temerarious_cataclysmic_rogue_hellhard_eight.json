@@ -1,0 +1,72 @@
+{
+  "code": "G-FC04/015",
+  "id": 25315,
+  "base": "BT01/020",
+  "ability_table": "BT09",
+  "name": "Temerarious Cataclysmic Rogue, Hellhard Eight",
+  "name_jp": "暴走凶鬼 ヘルハード・エイト",
+  "reading_jp": "暴走凶鬼 ヘルハード・エイト",
+  "flavor": "",
+  "illustrator": "じんてつ",
+  "art": "../../art/printed/G-FC04_015_en.png",
+  "art_jp": "../../art/printed/G-FC04_015_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 10,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:15985#1",
+      "_note": "Super mod row G-FC04/015#1 (their card 15985), imported as is; remapped keyword = 29, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, active_value = 8",
+      "set": {
+        "keyword": 29,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "active_value": 8
+      },
+      "text": "{AUTO}{{VC}}{GB:8}:When your unit attacks, choose one of your units, and until end of turn, it gets {POWER}10000, and \"{AUTO}{{RC}}:[Choose this unit and a card from your hand, and put them into your soul] At the end of the battle that this unit attacked or boosted ({i:38}), you may pay the cost. If you do, search your deck for up to one card, call it to an open {RC}, and shuffle your deck.\".",
+      "text_jp": "{AUTO}【{VC}】{GB:8}：あなたのユニットがアタックした時、あなたのユニットを１枚選び、そのターン中、{POWER}10000し、『{AUTO}【{RC}】：[このユニットと、あなたの手札を１枚選び、ソウルに置く]このユニットが、アタックかブーストしたバトルの終了時、コストを払ってよい。払ったら、あなたの山札から１枚まで探し、ユニットのいない{RC}にコールし、山札をシャッフルする。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:15985#2",
+      "_note": "Super mod hidden row G-FC04/015#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Ogre"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "gfc04_015",
+    "base_score": 203
+  }
+}

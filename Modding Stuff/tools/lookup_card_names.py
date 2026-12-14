@@ -42,7 +42,7 @@ def wanted():
 
 def local_sources():
     known = {}
-    for f in (GAME / "mods").glob("*/data/cards.json"):
+    for f in (GAME / "Modding Stuff" / "source" / "mods").glob("*/data/cards.json"):
         for c in json.loads(f.read_text(encoding="utf-8-sig")):
             t = c.get("text") or {}
             en, jp = (t.get("en") or {}).get("name"), (t.get("jp") or {}).get("name")

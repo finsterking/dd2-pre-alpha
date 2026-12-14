@@ -28,13 +28,49 @@
   "abilities": [
     {
       "from": "super:15156#0",
-      "_note": "Super mod row PR/0379#0 (their card 15156), imported as is",
+      "_note": "2026-12-07 (as PR/0316 Bellog, text_row_gate gc-grant): GB1, when this unit intercepts (event 26: it is on GC), if your vanguard is being attacked (kind 5 on 0x2002c, retail D-BT07/076#0), THIS unit gets hidden #1 until end of that battle (88 to 0x210000, retail DZ-BT06/048#0). The Super's 88 to the chosen vanguard can never fire: an 88 grant dies once the guardian leaves the GC (replay 165938 Kundalini; vgsim Engine.grant_alive), and guardians retire before the close step's 417. That grant had been cleared, which left a vanguard select with no effect",
+      "_close": "APPROX: the effect runs when Rulen is retired from GC (retire stage), not from the vanguard at the close step; an effect that removes Rulen from GC before the damage step fires it early (no hit yet) or not at all (not retired)",
       "clear": [
-        "steps[0].effects[0]"
+        "steps[0].selects[0]"
       ],
-      "_close": "INEXACT: the granted / scheduled row is left out (its Super row was flagged)",
+      "set": {
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x2002c",
+        "steps[0].effects[0].target": "0x210000"
+      },
       "text": "{AUTO}{GB:1}(Active if you have one or more face up G units in total on your {VC} or G Zone):When this unit intercepts, choose one of your vanguards, and until end of that battle, it gets \"{AUTO}{{VC}}:At the end of the battle that this unit was attacked, if the attack did not hit, choose one of your opponent's {REST} rear-guards, and retire it.\".",
       "text_jp": "{AUTO}{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）：このユニットがインターセプトした時、あなたのヴァンガードを１枚選び、そのバトル中、『{AUTO}【{VC}】：このユニットがアタックされたバトルの終了時、アタックがヒットしていなかったら、相手の{REST}しているリアガードを１枚選び、退却させる。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:15156#1",
+      "set": {
+        "circle_count": 0,
+        "circle": 0,
+        "triggers[0].event": 47,
+        "triggers[0].scope": 1,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].kind": 1077,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 912,
+        "steps[0].selects[0].filter_value": 1
+      },
+      "_note": "row #0 gives it to Rulen itself: event 47 'put into the drop zone from GC' (scope 1, no circle: retail DZ-BT06/048#1, which runs from the drop) + gc1.c 1077 (this battle's attack did not hit) -> retire one of the opponent's REST rear-guards (filter 912 1). Mandatory, so not DZ-BT06/048#1's flags 0x10000 (optional). Same row as PR/0316 Bellog #1",
+      "_close": "APPROX (see #0): event 47 from the guardian, gc1.c 1077, filter 912",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
       "_hand": true
     }
   ],

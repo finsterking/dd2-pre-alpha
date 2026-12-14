@@ -28,10 +28,22 @@
   "abilities": [
     {
       "from": "super:15151#0",
-      "_note": "Super mod row PR/0373#0 (their card 15151), imported as is; remapped steps[0].conditions[0].filter = 8, steps[0].conditions[0].filter_value = 63",
+      "_note": "Super mod row PR/0373#0 (their card 15151), imported as is; remapped steps[0].conditions[0].filter = 8, steps[0].conditions[0].filter_value = 63; card-fixer 2026-12-06: boosted-unit filter moved from step-0 condition 0 (0x2B, never filtered by the exe) to triggers[0]",
       "set": {
-        "steps[0].conditions[0].filter": 8,
-        "steps[0].conditions[0].filter_value": 63
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 8,
+        "triggers[0].filter_value": 63,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter2": 0,
+        "steps[0].conditions[0].filter2_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0
       },
       "text": "{AUTO}{{RC}}{GB:1}:When this unit boosts ({i:38}) a rear-guard with the charge ability, the boosted ({i:38}) unit gets {POWER}5000 until end of that battle, and at the end of that battle, put that unit on the bottom of your deck.",
       "text_jp": "{AUTO}【{RC}】{GB:1}：このユニットが突撃能力を持つリアガードをブーストした時、そのバトル中、ブーストされたユニットの{POWER}5000し、そのバトルの終了時、そのユニットを山札の下に置く。",

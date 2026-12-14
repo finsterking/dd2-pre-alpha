@@ -32,7 +32,7 @@ def main():
         gone = {i for i, r in lib["ents"] if dl.deck_name(r) in names}
         if len(gone) != len(names):
             sys.exit(f"found {len(gone)} of {len(names)} names in the library")
-    saves = savedata.save_paths(0)
+    saves = savedata.save_paths(dl.SLOT)
     save = savedata.SaveFile(saves[0])
     slot = lambda s: bytes(save.body[decklib.SAVE_OFF + s * decklib.REC:decklib.SAVE_OFF + (s + 1) * decklib.REC])
     sel = struct.unpack_from("<3i", save.body, decklib.SAVE_OFF + decklib.ARRAY)

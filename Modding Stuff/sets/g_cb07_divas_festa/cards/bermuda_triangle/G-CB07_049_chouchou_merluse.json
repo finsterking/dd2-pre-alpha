@@ -1,0 +1,55 @@
+{
+  "code": "G-CB07/049",
+  "id": 26749,
+  "base": "EB02/030",
+  "ability_table": "BT09",
+  "name": "Chouchou, Merluse",
+  "name_jp": "Chouchou メルジュ",
+  "reading_jp": "Chouchou メルジュ",
+  "flavor": "",
+  "illustrator": "希",
+  "art": "../../art/printed/G-CB07_049_en.png",
+  "art_jp": "../../art/printed/G-CB07_049_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17716#0",
+      "_note": "Super mod row G-CB07/049#0 (their card 17716), imported as is; remapped triggers[0].filter_value = 506, steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002; GB gate -> condition 1095 (the game's GB count, VC G unit included; card-fixer 2026-12-05)",
+      "set": {
+        "triggers[0].filter_value": 506,
+        "steps[0].conditions[0].kind": 1095,
+        "steps[0].conditions[0].zone": "0x470002"
+      },
+      "text": "{AUTO}{{RC}}{GB:1}:[Put this unit on the bottom of your deck] When your vanguard with \"Chouchou\" in its card name attacks, you may pay the cost. If you do, choose one of your rear-guards, it gets {POWER}10000 until end of turn, and draw a card.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[このユニットを山札の下に置く]あなたの「Chouchou」を含むヴァンガードがアタックした時、コストを払ってよい。払ったら、あなたのリアガードを１枚選び、そのターン中、{POWER}10000し、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "GCB07_049EN",
+    "base_score": 243
+  }
+}

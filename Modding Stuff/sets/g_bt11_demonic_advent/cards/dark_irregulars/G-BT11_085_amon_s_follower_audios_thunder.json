@@ -1,0 +1,73 @@
+{
+  "code": "G-BT11/085",
+  "id": 25585,
+  "base": "BT07/018",
+  "ability_table": "BT09",
+  "name": "Amon's Follower, Audios Thunder",
+  "name_jp": "アモンの眷族 オディオス・サンダー",
+  "reading_jp": "アモンの眷族 オディオス・サンダー",
+  "flavor": "",
+  "illustrator": "桂福蔵",
+  "art": "../../art/printed/G-BT11_085_en.png",
+  "art_jp": "../../art/printed/G-BT11_085_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16360#0",
+      "set": {
+        "steps[1].conditions[0].filter_value": 250,
+        "steps[2].conditions[0].filter_value": 0,
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[0].zone": "0x350000",
+        "steps[1].conditions[0].grade": 0,
+        "steps[1].conditions[0].subject_value": 0,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 0,
+        "steps[2].conditions_count": 1,
+        "steps[2].conditions[0].kind": 18,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].filters": 0,
+        "steps[2].conditions[0].filter": 0,
+        "steps[2].conditions[0].grade": 0,
+        "steps[2].conditions[0].subject_value": 0,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].conditions[0].count_compare": 0
+      },
+      "clear": [
+        "steps[2].conditions[1]"
+      ],
+      "_note": "Super row 16360#0: placed on RC: SC1; an Amon card soul-charged (5 on 0x35 = this ability's SoulCharge results): may get -4000, if so SC1 and +5000 per five soul (45) EOT",
+      "_close": "exact",
+      "text": "{AUTO}:When this unit is placed on {RC}, {SC:1}. If the card [Soul-Charge] is a card with \"Amon\" in its card name, you may have this unit get {i:11}4000. If you do, {SC:1}, and this unit gets {POWER}5000 until end of turn for every five cards in your soul.",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時、{SC:1}。【ソウルチャージ】されたカードが「アモン」を含むカードなら、そのターン中、このユニットの{i:11}4000してよい。そうしたら、{SC:1}し、あなたのソウル５枚につき、そのターン中、このユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT11_085EN",
+    "base_score": 207
+  }
+}

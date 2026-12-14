@@ -1,0 +1,62 @@
+{
+  "code": "G-BT11/021",
+  "id": 25521,
+  "base": "BT07/005",
+  "ability_table": "BT09",
+  "name": "Amon's Red Eye, Forneus",
+  "name_jp": "アモンの赤眼 フォルネウス",
+  "reading_jp": "アモンの赤眼 フォルネウス",
+  "flavor": "",
+  "illustrator": "lack",
+  "art": "../../art/printed/G-BT11_021_en.png",
+  "art_jp": "../../art/printed/G-BT11_021_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 42,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:16182#1",
+      "_note": "Super mod row G-BT11/021#1 (their card 16182), imported as is; remapped steps[1].effects[1].cond_filter_value = 250, steps[0].effects[1].action = 918, steps[0].effects[1].cond_kind = 0",
+      "set": {
+        "steps[1].effects[1].cond_filter_value": 250,
+        "steps[0].effects[1].action": 918,
+        "steps[0].effects[1].cond_kind": 0
+      },
+      "text": "{ACT}{{VC}}{1/TURN}:[{CB:1} & Choose one of your rear-guards, and put it into your soul] Your opponent chooses one of his or her rear-guards, retires it, and this unit gets {POWER}5000 until end of turn for every five cards in your soul. If the number of cards in your soul is twenty or more, choose two of your opponent's rear-guards, retire them, then, if you have a heart card with \"Amon\" in its card name, this unit gets {CRIT}1 until end of turn.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{CB:1}，あなたのリアガードを１枚選び、ソウルに置く]相手は自分のリアガードを１枚選び、退却させ、あなたのソウル５枚につき、そのターン中、このユニットの{POWER}5000。あなたのソウルが20枚以上なら、相手のリアガードを２枚選び、退却させ、さらに、あなたの「アモン」を含むハーツカードがあるなら、そのターン中、このユニットの{CRIT}１。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT11_021EN",
+    "base_score": 207
+  }
+}

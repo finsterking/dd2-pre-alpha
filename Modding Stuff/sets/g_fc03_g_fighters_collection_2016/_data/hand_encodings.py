@@ -310,13 +310,13 @@ OWN.update({
                        "_note": "Super row 31112#1: opponent chooses two RGs; next step binds their RGs NOT chosen (0xe0018 + filter 913, "
                                 "G test engine); 3+ bound this ability (kind 7 on 0x4b0001) -> they put two bind cards into the drop; "
                                 "row 2 scheduled (end of turn: the bound cards to hand)", "_close": "exact (filter 913, G test engine)"}},
-    # 020 Frederick: action 947 (+1000 x soul, summed per card per turn) + condition 1083 on that sum; their 809 gate kept as
+    # 020 Frederick: action 1947 (+1000 x soul, summed per card per turn) + condition 1083 on that sum; their 809 gate kept as
     # 1083 < 10000 on step 0 (a false step-0 condition cancels the ability = 'cannot be used for the rest of that turn')
     "G-FC03/020": {1: {"from": "super:31117#1",
                        "set": {**_cond(0, 0, kind=1083, count=10000, count_compare=4),
-                               **_eff(0, 0, target="0x210000", action=947, amount=1000, duration=1),
+                               **_eff(0, 0, target="0x210000", action=1947, amount=1000, duration=1),
                                **_cond(1, 0, kind=1083, count=10000, count_compare=1)},
-                       "_note": "Super row 31117#1 (ACT VC, hand card to soul: +1000 per soul card EOT via action 947; sum >= 10000 "
+                       "_note": "Super row 31117#1 (ACT VC, hand card to soul: +1000 per soul card EOT via action 1947; sum >= 10000 "
                                 "(1083) -> front row RGs +5000 EOT; usable only while the sum < 10000)",
                        "_close": "exact (947 / 1083, G test engine)"}},
     # 024 (c2-checker: 295 crashes, the end-of-turn retire hit the VC): retail Rue BT02/039 shape = schedule on THIS card (65 on
@@ -335,7 +335,7 @@ OWN["G-FC03/042"] = {1: {"from": "super:31370#1", "set": {"steps[1].conditions[0
                          "_close": "exact"}}
 OWN["G-FC03/019"] = {1: {"from": "super:31116#1",
                          "set": {"steps[0].effects[0].amount": 2, "steps[1].selects[0].filter": 913, "steps[1].selects[0].filter_value": 0,
-                                 "steps[0].effects_count": 2, "steps[0].effects[1].index": 1, "steps[0].effects[1].action": 949,
+                                 "steps[0].effects_count": 2, "steps[0].effects[1].index": 1, "steps[0].effects[1].action": 1949,
                                  "steps[0].effects[1].amount": 2, "steps[0].effects[1].target": "0x1b0000"},   # 949: becomes charging events 948 / 949
                          "_note": "Super row 31116#1 (ACT VC 1/turn CB1): any number of your RGs with the charge ability (filter 8 = 63) "
                                   "get the charging marker row 2 (importer STATES row 2) EOT; next step up to five of your RGs NOT "
@@ -358,6 +358,15 @@ OWN_HIDDEN["G-FC03/019"] = [{"from": "D-LBT03/001#1", "clear": ["steps[0].effect
 OWN_HIDDEN["G-FC03/024"] = [{"from": "super:31121#2", "set": {"triggers[0].scope": 1, "steps[0].effects[0].target": "0x860000"},
                              "_note": "granted row 2 (scheduled, end of turn): retire 0x860000 = the unit the scheduling ability chose "
                                       "(retail BT02/039#1)", "_close": "exact"}]
+# g-gaps 2026-11-30 (helper h-rough-b, lead g-gaps-4): ROUGH rows made exact / closer, proven by forced tests (vgsim
+# tests/test_g_gaps_rough_fc03_20261129.py; report bench_ggaps/rows/g_fc03_g_fighters_collection_2016_rough_report.md). They replace the built rows.
+import g_gaps_rough_rows as _GR   # noqa: E402
+for _c, _e in _GR.ROWS.items():
+    OWN.setdefault(_c, {}).update(_e)
+for _t, _b in getattr(_GR, "TWINS", {}).items():
+    if _b in _GR.ROWS:
+        OWN.setdefault(_t, {}).update(_GR.ROWS[_b])
+
 HAND = {}
 for src in (_super(), _auto_legion(), _g_units(), _with_remaps(OWN)):
     for code, encs in src.items():
@@ -462,3 +471,50 @@ for _c, _lst in HIDDEN.items():
         if _h.get("from") == "D-BT05/039#1" and (_h.get("set") or {}).get("keyword") in (201, 203):
             _h.setdefault("set", {})["kind"] = 0
             _nmark += 1
+
+# ---- 2026-11-26 g-engine (commander; c3-builder-b's BT10 Engorge probe): 015 #1's "retire one or more" select (number -65535)
+# came without chooser 256, so EVERY other rear-guard was retired; the Super's G-TCB01 Engorge rows have it.
+HAND["G-FC03/015"][1].setdefault("set", {})["steps[1].selects[0].chooser"] = 256
+HAND["G-FC03/015"][1]["_note"] = HAND["G-FC03/015"][1].get("_note", "") + "; chooser 256 on the any-number retire (was missing)"
+
+# ---- 2026-12-11 spec-move: rows that 2026-12-07/08 sessions (the gc-grant review stage_gc_grant.py; these replace the old live grants built above) wrote into the SPECS only, so a FULL run_set
+# (apply_preview / apply_same_shape / apply_hand) undid them (G-BT06, G-CHB01, G-EB02 on 2026-12-11). Copied as they are from
+# the specs that 1.8.54-T shipped (fix_card.py --parity: same), so a full rebuild gives the same rows. Fix these rows HERE.
+HAND.setdefault("G-FC03/034", {})[1] = {'from': 'super:31129#1',
+ 'set': {'steps[1].effects[1].cond_kind': 0,
+         'steps[1].effects[1].cond_zone': 0,
+         'steps[1].effects[1].cond_grade': 0,
+         'steps[1].effects[1].cond_count': 0,
+         'steps[1].effects[1].replace_value': 0,
+         'steps[1].effects[1].amount2': 0,
+         'steps[1].effects[1].target': 0,
+         'steps[1].effects[1].action': 0,
+         'steps[1].effects[1].amount': 0,
+         'steps[1].effects[1].duration': 0,
+         'steps[1].effects[2].cond_kind': 0,
+         'steps[1].effects[2].cond_zone': 0,
+         'steps[1].effects[2].cond_grade': 0,
+         'steps[1].effects[2].cond_count': 0,
+         'steps[1].effects[2].replace_value': 0,
+         'steps[1].effects[2].amount2': 0,
+         'steps[1].effects[2].target': 1,
+         'steps[1].effects[2].action': 12,
+         'steps[1].effects[2].amount': 0,
+         'steps[1].effects[2].duration': 0},
+ '_note': 'Super row 31129#1 (placed on GC: one of your grade >= 1 RGs; deck card with its name (0x5001f) called to GC (136), '
+          'row 2 on it until end of that battle, shuffle: their grant/shuffle order swapped) | 2026-12-07 night gc-grant '
+          "review: steps[1].effects[1] (88 = the called guardian's 'retired from GC -> deck bottom') emptied (action 0): a G "
+          "guardian's / guardian's action-88 grant to another unit dies once the guardian leaves the GC (replay 165938 "
+          'Kundalini G-FC03/047; vgsim Engine.grant_alive) and guardians leave at the retire stage; retail never grants from '
+          'the GC to another unit (all GC grants target the guardian itself, DZ-BT06/048)',
+ '_close': "INEXACT: the called guardian's 'retired from GC -> deck bottom' is not built (a GC -> other unit grant cannot fire "
+           'in game; parked); the rest exact'}
+HAND.setdefault("G-FC03/047", {})[1] = {'from': 'D-BT05/039#1',
+ 'set': {'keyword': 0},
+ '_fallback': True,
+ '_note': "text only (2026-12-07 night gc-grant review): it was super:31141#1; its effect gives the rear-guard's end-of-turn "
+          "retire + CC1 (and so its +5000 reward) with action 88 from the GC: a G guardian's / guardian's action-88 grant to "
+          'another unit dies once the guardian leaves the GC (replay 165938 Kundalini G-FC03/047; vgsim Engine.grant_alive) '
+          'and guardians leave at the retire stage; retail never grants from the GC to another unit (all GC grants target the '
+          'guardian itself, DZ-BT06/048)',
+ '_close': 'INEXACT: text only (a GC -> other unit grant cannot fire in game; parked)'}

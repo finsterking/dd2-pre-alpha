@@ -1,0 +1,78 @@
+{
+  "code": "G-BT11/093",
+  "id": 25593,
+  "base": "BT03/047",
+  "ability_table": "BT09",
+  "name": "Werkatze Rekrut",
+  "name_jp": "ヴェアカッツェ・レクルト",
+  "reading_jp": "ヴェアカッツェ・レクルト",
+  "flavor": "",
+  "illustrator": "佐久間さのすけ",
+  "art": "../../art/printed/G-BT11_093_en.png",
+  "art_jp": "../../art/printed/G-BT11_093_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 65,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16366#0",
+      "_note": "Super mod row G-BT11/093#0 (their card 16366), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[1].kind = 1000, steps[0].conditions[1].zone = 0, steps[0].conditions[1].subject = 70",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 1000,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].subject": 70
+      },
+      "text": "{CONT}{{RC}}/{GC}{GB:1} Darkness (Active if cards have been put into your soul during this turn):If the number of cards in your soul is ten or more, this unit gets {POWER}5000/{SHIELD}5000.",
+      "text_jp": "{CONT}【{RC}/{GC}】{GB:1}深闇（このターン中、あなたのソウルにカードが置かれているなら有効）：あなたのソウルが10枚以上なら、このユニットの{POWER}5000/{SHIELD}5000。",
+      "_hand": true
+    },
+    {
+      "from": "super:16366#1",
+      "_note": "Super mod row G-BT11/093#1 (their card 16366), imported as is",
+      "text": "{AUTO}{{GC}}:When an attack did not hit, you may put this unit into your soul.",
+      "text_jp": "{AUTO}【{GC}】：アタックがヒットしなかった時、このユニットをソウルに置いてよい。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 55
+      },
+      "_close": "exact",
+      "_note": "Darkness marker row: keyword 55 (filter 8 = 55 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "GBT11_093EN",
+    "base_score": 243
+  }
+}

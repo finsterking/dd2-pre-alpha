@@ -1,0 +1,89 @@
+{
+  "code": "G-BT12/046",
+  "id": 24796,
+  "base": "BT05/009",
+  "ability_table": "BT09",
+  "name": "Sacred Tree Dragon, Rainbow Cycle Dragon",
+  "name_jp": "聖樹竜 レインボーサイクル・ドラゴン",
+  "reading_jp": "聖樹竜 レインボーサイクル・ドラゴン",
+  "flavor": "",
+  "illustrator": "DaisukeIzuka",
+  "art": "../../art/printed/G-BT12_046_en.png",
+  "art_jp": "../../art/printed/G-BT12_046_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 59,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16848#0",
+      "_note": "Super mod row G-BT12/046#0 (their card 16848), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "[G Guardian](Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "【Ｇガーディアン】（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンに表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[あなたの手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:16848#1",
+      "set": {
+        "circle_count": 1,
+        "circle": 23,
+        "triggers[0].event": 1967,
+        "triggers[0].scope": 0,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].costs[0].reduce": 0,
+        "steps[0].effects[0].action": 1957,
+        "steps[0].effects[0].target": "0x230000"
+      },
+      "_note": "Super 16848#1 (their sub-event 18) on gc1.c event 1967 'this card is put into the G zone face up' (any Unstride act: the end-of-turn return of the G unit AND a G guardian's return row 207; gc1_gzone_from_vc_check, fired only with DD2_GFIX), circle 23 (this card face up in the G zone), optional (flags 0x10000). Cost type 11 (put on the bottom of the deck) x2 from the drop zone, filter 4 = 1 (normal unit). gc1.c 1957 turns this card face down (card_set_face_down 0x1401196d0). Turned face up for a cost = cost 28, no Unstride act -> no 1967 (the text's exception holds by itself)",
+      "_close": "INEXACT: the cost does not check that the two normal units share a card name (the Super's reduce dword 0x4000000 is never read by the exe; no cost selector says 'same name as the other paid card'). Needs DD2_GFIX (1967)",
+      "text": "{AUTO}:[Choose two normal units with the same card name from your drop zone, and put them on the bottom of your deck in any order] When this unit is put face up into your G zone, you may pay the cost. If you do, turn this card face down. (Does not activate when this card in your G zone is turned face up for cost)",
+      "text_jp": "{AUTO}：[あなたのドロップゾーンからそれぞれ同名のノーマルユニットを２枚選び、山札の下に好きな順番で置く]このユニットがＧゾーンに表で置かれた時、コストを払ってよい。払ったら、このカードを裏にする。（コストなどでＧゾーンのこのカードを表にした時は発動しない）",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Forest Dragon"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "R",
+    "img": "GBT12_046EN",
+    "base_score": 183
+  }
+}

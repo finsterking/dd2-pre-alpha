@@ -12,10 +12,10 @@ def _unescape(s):
 
 
 def english_parts():
-    src = (GAME / 'modloader/native/dd2_modloader.cpp').read_text(encoding='utf-8')
+    src = (GAME / 'Modding Stuff/engine/loader_ref/dd2_modloader.cpp').read_text(encoding='utf-8')
     block = re.search(r'kDonorNameFragments\[\] = \{(.*?)\};', src, re.S).group(1)
     parts = {int(k): v for k, v in re.findall(r'\{(\d+), u"([^"]+)"\}', block)}
-    for line in (GAME / 'modloader/cache/runtime/name_parts.tsv').read_text(encoding='utf-8').splitlines():
+    for line in (GAME / 'Modding Stuff/source/loader_cache_frozen/runtime/name_parts.tsv').read_text(encoding='utf-8').splitlines():
         k, v = line.split('\t', 1)
         if int(k) >= 204:
             parts[int(k)] = v
@@ -23,7 +23,7 @@ def english_parts():
 
 
 def japanese_map():
-    h = (GAME / 'mods/shared/native/donor_bt10_111/name_part_mod_jp.h').read_text(encoding='utf-8')
+    h = (GAME / 'Modding Stuff/engine/src/name_part_mod_jp.h').read_text(encoding='utf-8')
     return {_unescape(en): _unescape(jp) for en, jp in re.findall(r'\{L"((?:[^"\\]|\\.)*)", L"((?:[^"\\]|\\.)*)"\}', h)}
 
 

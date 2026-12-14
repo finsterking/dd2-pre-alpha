@@ -1,0 +1,82 @@
+{
+  "code": "G-BT11/042",
+  "id": 25542,
+  "base": "BT07/018",
+  "ability_table": "BT09",
+  "name": "Brennen Vampir",
+  "name_jp": "ブレンネン・ヴァンピーア",
+  "reading_jp": "ブレンネン・ヴァンピーア",
+  "flavor": "",
+  "illustrator": "白井秀実",
+  "art": "../../art/printed/G-BT11_042_en.png",
+  "art_jp": "../../art/printed/G-BT11_042_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 4,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16317#0",
+      "_note": "Super mod row G-BT11/042#0 (their card 16317), imported as is; remapped steps[0].conditions[2].filter_value = 443, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[1].kind = 1000, steps[0].conditions[1].zone = 0, steps[0].conditions[1].subject = 70, steps[0].effects[0].action = 918, steps[0].effects[0].cond_kind = 0",
+      "set": {
+        "steps[0].conditions[2].filter_value": 443,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 1000,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].subject": 70,
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "{AUTO}{{RC}}{GB:1} Darkness (Active if cards have been put into your soul during this turn):[{CB:1}] When this unit attacks a vanguard, if you have a vanguard with \"Scharhrot\" in its card name, you may pay the cost. If you do, this unit gets {POWER}1000 until end of that battle for each card in your soul. At the end of that battle, put this unit into your soul, and draw a card.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}深闇（このターン中、あなたのソウルにカードが置かれているなら有効）：[{CB:1}]このユニットがヴァンガードにアタックした時、あなたの「シャルハロート」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、あなたのソウル１枚につき、そのバトル中、このユニットの{POWER}1000。そのバトルの終了時、このユニットをソウルに置き、１枚引く。",
+      "_hand": true
+    },
+    {
+      "from": "super:16317#1",
+      "_note": "Super mod hidden row G-BT11/042#1 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 55
+      },
+      "_close": "exact",
+      "_note": "Darkness marker row: keyword 55 (filter 8 = 55 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Vampire"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT11_042EN",
+    "base_score": 207
+  }
+}

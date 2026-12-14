@@ -1,4 +1,4 @@
-"""gfix-engine-6 (2026-11-22): gunits.c action 965 (G-BT04/035 Balih's granted ACT): after 963, the hearts named like card
+"""gfix-engine-6 (2026-11-22): gunits.c action 1965 (G-BT04/035 Balih's granted ACT): after 963, the hearts named like card
 <amount> go to the deck bottom (the game's action 41); other hearts stay."""
 import unittest
 from unittest import mock
@@ -27,11 +27,11 @@ class HeartBottom965(unittest.TestCase):
         new = _unit(g, 0, 3)
         f = ip.Frame(None, 0, gu, g_unit, 1)
         with mock.patch.object(ip, "g_test", return_value=True), mock.patch.object(ip, "targets", return_value=[new]):
-            ip.effect(g, f, {"action": 963, "target": 0x1b0000})
-            ip.effect(g, f, {"action": 965, "target": 0, "amount": amount_of(g, old_vg)})
+            ip.effect(g, f, {"action": 1963, "target": 0x1b0000})
+            ip.effect(g, f, {"action": 1965, "target": 0, "amount": amount_of(g, old_vg)})
         return g, gu, old_vg, new, f
 
-    @ti.covers(("action", 965))
+    @ti.covers(("action", 1965))
     def test_named_heart_to_deck_bottom(self):
         g, gu, old_vg, new, f = self._run(lambda g, u: g.inst[u].cid)
         self.assertEqual(g.heart_of(gu), new)
@@ -166,6 +166,7 @@ class LegionHeartAutoOff(unittest.TestCase):
             why = [g._trigger_check(row, g.inst[u].cid, u, 186, None, None, {}) for u in (leader, mate)]
             return why, g.heart_of(gu), rule_pick
 
+    @ti.covers(("action", 948))
     def test_heart_pick_row_never_triggers(self):
         why, heart, rule_pick = self._check(True)
         self.assertTrue(all(w and "Legion pair's heart" in w for w in why))

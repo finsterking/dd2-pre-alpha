@@ -239,6 +239,14 @@ HAND["G-BT02/008"][0] = {**HAND["G-BT02/008"][0], "set": {**HAND["G-BT02/008"][0
 _h008 = list(HIDDEN["G-BT02/008"])
 _h008[0] = {**_h008[0], "set": {**_h008[0].get("set", {}), **_EOT, "steps[0].effects[1].target": "0x210000"},
             "_note": "Super row 4864#2 given to the chosen unit: end of turn, its owner draws 1, retire this unit"}
+# 2026-11-26 (C3 builder A, commander): row 3 'an attack by a unit in the same column as this unit hits': their condition kind 5
+# on 0x20000b (the attacker + low 0xb) never restricted the column (vgsim negative check on the G-CHB02/S24 copy) -> kind 5 on this
+# unit with gc1.c filter 917 (same column as the event card = the attacker, either side; test engine)
+_h008[1] = {**_h008[1], "set": {**_h008[1].get("set", {}), **at("steps[0].conditions[1]", zone="0x210000", filters=1, filter=917,
+                                                                  filter_value=0)},
+            "_note": "Super row 4864#3 (given by #1): your unit's attack hits a vanguard (event 307), this unit in the attacker's "
+                     "column (kind 5 on 0x210000, filter 917), attacker power 20000+: draw",
+            "_close": "exact (test engine filter 917)"}
 HIDDEN["G-BT02/008"] = _h008
 
 # ---- 2026-11-22 gfix-sets-a (gfix-engine-5 23:xx, gfix_engine5_pieces_20261122.md): 012 Kaiser Crimson #1 ROUGH (S10 by make_sp)

@@ -1,0 +1,62 @@
+{
+  "code": "G-CB05/S08",
+  "id": 24628,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Legendary Idol, Riviere",
+  "name_jp": "レジェンダリーアイドル リヴィエール",
+  "reading_jp": "レジェンダリーアイドル リヴィエール",
+  "flavor": "",
+  "illustrator": "はま",
+  "art": "../../art/printed/G-CB05_S08_en.png",
+  "art_jp": "../../art/printed/G-CB05_S08_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:16554#1",
+      "_note": "Super mod row G-CB05/008#1 (their card 16554), imported as is; remapped steps[0].costs[1].filter_value = 24558, steps[0].effects[0].target_filter_value = 507, steps[1].conditions_count = 1, steps[1].conditions[0].kind = 7, steps[1].conditions[0].zone = 524289, steps[1].conditions[0].filters = 1, steps[1].conditions[0].count = 0, steps[1].conditions[0].count_compare = 1, steps[1].conditions[0].filter = 2, steps[1].conditions[0].filter_value = 507, steps[1].selects[0].number = 62849025",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "steps[0].costs[1].filter_value": 24558,
+        "steps[0].effects[0].target_filter_value": 507,
+        "steps[1].conditions_count": 1,
+        "steps[1].conditions[0].kind": 7,
+        "steps[1].conditions[0].zone": 524289,
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 1,
+        "steps[1].conditions[0].filter": 2,
+        "steps[1].conditions[0].filter_value": 507,
+        "steps[1].selects[0].number": 62849025
+      },
+      "text": "{ACT}{{VC}}{1/TURN}:[{CB:1} & Choose a face down card with the same card name as this unit from your G zone, and turn it face up] Choose up to the same number of your rear-guards as the number of cards in your soul with \"Riviere\" in their card names, and they get {POWER}5000 until end of turn. If you have three or more face up cards in your G zone, draw a card, and this unit gets {POWER}10000/{CRIT}1 until end of turn.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{CB:1}，あなたのＧゾーンからこのユニットと同名の裏のカードを１枚選び、表にする]あなたのリアガードを、ソウルの「リヴィエール」を含むカードと同じ枚数まで選び、そのターン中、{POWER}5000。あなたのＧゾーンに表のカードが３枚以上なら、１枚引き、そのターン中、このユニットの{POWER}10000/{CRIT}１。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-CB05/008"
+}

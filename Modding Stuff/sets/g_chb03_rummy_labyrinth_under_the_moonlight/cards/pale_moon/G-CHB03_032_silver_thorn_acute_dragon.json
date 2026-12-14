@@ -1,0 +1,63 @@
+{
+  "code": "G-CHB03/032",
+  "id": 24432,
+  "base": "BT07/014",
+  "ability_table": "BT09",
+  "name": "Silver Thorn, Acute Dragon",
+  "name_jp": "銀の茨 アキュート・ドラゴン",
+  "reading_jp": "銀の茨 アキュート・ドラゴン",
+  "flavor": "",
+  "illustrator": "Lazur",
+  "art": "../../art/printed/G-CHB03_032_en.png",
+  "art_jp": "../../art/printed/G-CHB03_032_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 2,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15917#0",
+      "_note": "Super mod row G-CHB03/032#0 (their card 15917), imported as is",
+      "text": "{AUTO}{GB:1}:When this unit is placed on {RC}, if you have a vanguard with \"Luquier\" in its card name, this unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{AUTO}{GB:1}：このユニットが{RC}に登場した時、あなたの「ルキエ」を含むヴァンガードがいるなら、そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:15917#1",
+      "_note": "Super mod row G-CHB03/032#1 (their card 15917), imported as is; remapped triggers[0].event = 443, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0",
+      "set": {
+        "triggers[0].event": 443,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "text": "{AUTO}{{RC}}{GB:1}:When your other unit is placed on {RC} from soul, if you have a vanguard with \"Luquier\" in its card name, this unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：他のあなたのユニットがソウルから{RC}に登場した時、あなたの「ルキエ」を含むヴァンガードがいるなら、そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCHB03_032EN",
+    "base_score": 207
+  }
+}

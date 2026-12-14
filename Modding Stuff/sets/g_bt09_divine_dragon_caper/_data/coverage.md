@@ -4,7 +4,7 @@ hand: 163, exact: 7
 
 ## G-BT09/001 Conquering Supreme Dragon, Dragonic Vanquisher "VMAX" (narukami, G4)
 - [hand] #0 {i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} fro
-- [hand] #1 {AUTO}{{VC}}{GB:3} Thunderstrike 5:{CB:2} At the end of the battle that this unit attacked a vanguard, if your opponent has no rear-guards, you may pay the cost
+- [hand] #1 {AUTO}{{VC}}{GB:3} Thunderstrike 5:{CB:2} At the end of the battle that this unit attacked a vanguard, if your opponent has no rear-guards, you may pay the cost  -- exact (GB3 = the G unit on VC + 2 face-up G zone cards)
 - [hand] #2 {CONT}{{VC}}:When this unit attacks a vanguard, choose one of your opponent's {RC} for each face up card with "Vanquisher" in its card name in your G zone, and   -- INEXACT: the count is read when this unit is placed on VC (not at each attack), and caps at four RCs
 
 ## G-BT09/002 Storm of Lament, Wailing Thavas (aqua_force, G4)
@@ -102,7 +102,7 @@ hand: 163, exact: 7
 - [hand] #1 {ACT}(Damage zone):[{CB:1}] If you have a vanguard with "Celestial" in its card name, and a card in your damage zone with the same card name as your card in {VC
 
 ## G-BT09/024 Absorb Celestial, Bahariya (angel_feather, G1)
-- [hand] #0 {AUTO}(Damage zone):[{SB:1}-card with "Celestial" in its card name & Put this card into your drop zone from face up] At the beginning of your ride phase, if you  -- exact (test engine action 955)
+- [hand] #0 {AUTO}(Damage zone):[{SB:1}-card with "Celestial" in its card name & Put this card into your drop zone from face up] At the beginning of your ride phase, if you  -- exact (test engine action 1955)
 
 ## G-BT09/025 Black Mirage, Hageete (angel_feather, G1)
 - [hand] #0 Rescue 2‐{ACT}{{RC}}{1/TURN}{GB:1}:[{CB:1} & Rest this unit] If you have five cards in your damage zone, choose two cards from your damage zone, heal them, choo  -- exact (Rescue keyword 56)
@@ -119,7 +119,7 @@ hand: 163, exact: 7
 
 ## G-BT09/029 Abyssal Owl (shadow_paladin, G1)
 - [hand] #0 {AUTO}:When this unit is placed on {RC} from hand, look at 7 cards from the top of your deck, search for up to one card with "Luard" in its card name from among  -- INEXACT: the discard is a later-step cost (if it cannot be paid the step is skipped)
-- [hand] #1 {AUTO}Ritual 3 (Active if there are three or more grade 1 cards in your drop zone):When this unit is retired from {RC} for the effect or cost of your card with 
+- [hand] #1 {AUTO}Ritual 3 (Active if there are three or more grade 1 cards in your drop zone):When this unit is retired from {RC} for the effect or cost of your card with   -- exact: event 199 (any retire by your card's ability, cost included) + condition 1074 (from RC)
 
 ## G-BT09/030 Pole Star Eradicator, Zuitan (narukami, G3)
 - [hand] #0 {AUTO}{{RC}}:[{CB:1}] When your vanguard with "Descendant" in its card name attacks, you may pay the cost. If you do, this unit gets {POWER}5000 until end of tu
@@ -140,7 +140,7 @@ hand: 163, exact: 7
 ## G-BT09/034 Ascetic Dracokid (narukami, G0)
 - [hand] #0 {AUTO}:Forerunner
 - [hand] #1 {AUTO}{{RC}}Thunderstrike 1 (Active when your opponent's bind zone has one or more cards):When this unit boosts ({i:38}), this unit gets {POWER}2000 until end o
-- [hand] #2 {AUTO}{{RC}}{GB:1}:[Retire this unit] When any players' rear-guard other than this unit is retired from {RC} due to card effects during your turn, you may pay t  -- exact (test engine event 953; shortcut: an opponent's rear-guard put into the drop by a non-retire effect counts)
+- [hand] #2 {AUTO}{{RC}}{GB:1}:[Retire this unit] When any players' rear-guard other than this unit is retired from {RC} due to card effects during your turn, you may pay t  -- exact (test engine event 1953; shortcut: an opponent's rear-guard put into the drop by a non-retire effect counts)
 
 ## G-BT09/035 Dudley Turborappler (spike_brothers, G3)
 - [hand] #0 {AUTO}{{VC}}{1/TURN}{GB:1}:When a unit with "Dudley" in its card name is placed on {RC} during your turn's battle phase, this unit gets {POWER}5000 until end of
@@ -184,7 +184,7 @@ hand: 163, exact: 7
 - [hand] #0 {AUTO}{{VC}/{RC}}{1/TURN}{GB:1}:[{CB:1} & {SB:1}] When your card is put into the drop zone from your damage zone due to the effect of your rescue ability, you m  -- exact (test engine 944 / 914)
 
 ## G-BT09/046 Artistic Celestial Machariel (angel_feather, G2)
-- [hand] #0 {AUTO}:When this card is put into the damage zone, if you have a vanguard with "Celestial" in its card name, you may put this card into your drop zone from face  -- exact (test engine event 954)
+- [hand] #0 {AUTO}:When this card is put into the damage zone, if you have a vanguard with "Celestial" in its card name, you may put this card into your drop zone from face  -- exact (test engine event 1954)
 
 ## G-BT09/047 Black Relief, Aratoron (angel_feather, G2)
 - [hand] #0 {AUTO}{{RC}}{GB:1}:{CB:1} When your card is put into the drop zone from your damage zone due to the effect of your rescue ability, you may pay the cost. If you   -- exact (test engine 944 / 914)
@@ -226,7 +226,7 @@ hand: 163, exact: 7
 - [hand] #0 {ACT}{{RC}}:[{REST} this unit] Reveal five cards from the top of your deck, choose one "Revenger, Raging Form Dragon" from among them, put it into your hand, an
 
 ## G-BT09/060 Leadbau (shadow_paladin, G1)
-- [hand] #0 {AUTO}:[Choose a card from your hand, and discard it] When this unit is retired from {RC} for the effect or cost of your card, you may pay the cost. If you do, 
+- [hand] #0 {AUTO}:[Choose a card from your hand, and discard it] When this unit is retired from {RC} for the effect or cost of your card, you may pay the cost. If you do,   -- exact: event 199 (any retire by your card's ability, cost included) + condition 1074 (from RC)
 
 ## G-BT09/061 Commanding Knight, Gnesa (shadow_paladin, G0)
 - [hand] #0 {AUTO}:Forerunner
@@ -287,7 +287,7 @@ hand: 163, exact: 7
 
 ## G-BT09/079 Mayhem Tiger (spike_brothers, G2)
 - [hand] #0 {AUTO}:Charge (During the turn this unit is placed on {RC} due to an effect, you may have it become charging. If you do, put it on the bottom of your deck at th
-- [hand] #1 {AUTO}{{RC}}{GB:1}:{SB:1} When your opponent put a unit on {GC} during the battle that this unit attacked a vanguard, if this unit is charging, you may pay the   -- exact (test engine event 960)
+- [hand] #1 {AUTO}{{RC}}{GB:1}:{SB:1} When your opponent put a unit on {GC} during the battle that this unit attacked a vanguard, if this unit is charging, you may pay the   -- exact (test engine event 1960)
 
 ## G-BT09/080 Airforce Eliza (spike_brothers, G1)
 - [hand] #0 {AUTO}:Charge (During the turn this unit is placed on {RC} due to an effect, you may have it become charging. If you do, put it on the bottom of your deck at th
@@ -367,5 +367,5 @@ hand: 163, exact: 7
 
 ## G-BT09/104 Light Elemental, Honoly (cray_elemental, G1)
 - [hand] #0 {CONT}{{RC}}:All rear-guards cannot attack the vanguard in the 5th or more battle of that turn unless {CB:1} is paid. (You must pay when you attack)  -- INEXACT: the CB1 payment is not offered (a 5th+ rear-guard attack on the vanguard is simply not allowed)
-- [hand] #1 {AUTO}:When this unit is placed on {RC}, choose a face up card in your damage zone, and turn it face down.  -- exact (test engine action 957)
+- [hand] #1 {AUTO}:When this unit is placed on {RC}, choose a face up card in your damage zone, and turn it face down.  -- exact (test engine action 1957)
 - [hand] #2 {CONT}:This card is from all clans and nations.

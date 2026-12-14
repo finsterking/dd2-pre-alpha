@@ -1,0 +1,109 @@
+{
+  "code": "G-BT11/064",
+  "id": 25564,
+  "base": "BT01/004",
+  "ability_table": "BT09",
+  "name": "Wyvern Strike, Jaugo",
+  "name_jp": "ワイバーンストライク ジャーゴ",
+  "reading_jp": "ワイバーンストライク ジャーゴ",
+  "flavor": "",
+  "illustrator": "中村エイト",
+  "art": "../../art/printed/G-BT11_064_en.png",
+  "art_jp": "../../art/printed/G-BT11_064_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 5,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16339#0",
+      "_note": "Super mod row G-BT11/064#0 (their card 16339), imported as is",
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "text": "{AUTO}{{VC}/{RC}}:Blaze (At the beginning of each of your attacks, if you have more rear-guards than your opponent, your vanguard becomes blazing until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：竜炎（あなたの各アタックの開始時、リアガードが相手より多いなら、そのターン中、あなたのヴァンガードを竜炎状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:16339#1",
+      "_note": "Super mod row G-BT11/064#1 (their card 16339), imported as is",
+      "text": "{AUTO}:[{CB:1} & {SB:1}] When this unit is placed on {VC} or {RC}, you may pay the cost. If you do, choose one of your opponent's rear-guards in the same column, and retire it.",
+      "text_jp": "{AUTO}：[{CB:1}，{SB:1}]このユニットが{VC}か{RC}に登場した時、コストを払ってよい。払ったら、同じ縦列にいる相手のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "super:16339#2",
+      "clear": [
+        "steps[0].conditions[1]"
+      ],
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].index": 0,
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 8,
+        "steps[0].conditions[0].filter_value": 54,
+        "steps[0].conditions[0].filter2": 0,
+        "steps[0].conditions[0].filter2_value": 0,
+        "steps[0].conditions[0].subject": 0,
+        "steps[0].conditions[0].subject_value": 0,
+        "steps[0].effects[0].index": 0,
+        "steps[0].effects[0].cond_zone": 0,
+        "steps[0].effects[0].cond_filters": 0,
+        "steps[0].effects[0].cond_filter": 0,
+        "steps[0].effects[0].cond_filter_value": 0,
+        "steps[0].effects[0].cond_kind": 0,
+        "steps[0].effects[0].cond_count": 968,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].amount2": 2000,
+        "steps[0].effects[0].replace": 0,
+        "steps[0].effects[0].replace_value": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[0].effects[0].while_value": 0
+      },
+      "_note": "Super row 16339#2: CONT VC/RC, GB1 = header keyword 15 (their 699 dropped), your vanguard is blazing = condition 5 on 0x20001 + filter 8 = 54; +2000 for each of your opponent's open back-row RC = 918 power, number 968 (P6)",
+      "text": "{CONT}{{VC}/{RC}}{GB:1}:If your vanguard is blazing, this unit gets {POWER}2000 for each of your opponent's open {RC} in the back row.",
+      "text_jp": "{CONT}【{VC}/{RC}】{GB:1}：あなたのヴァンガードが竜炎状態なら、相手の、ユニットのいない後列の{RC}１つにつき、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:16339#3",
+      "_note": "Super mod hidden row G-BT11/064#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Winged Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT11_064EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "code": "G-EB03/038",
+  "id": 26238,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Myga Messiah",
+  "name_jp": "ミィーガー・メサイア",
+  "reading_jp": "ミィーガー・メサイア",
+  "flavor": "",
+  "illustrator": "谷裕司",
+  "art": "../../art/printed/G-EB03_038_en.png",
+  "art_jp": "../../art/printed/G-EB03_038_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 62,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17465#0",
+      "_note": "Super mod row G-EB03/038#0 (their card 17465), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{{RC}}{GB:1}:[{CB:1} & Lock this unit] At the end of the battle that this unit attacked, if your vanguard is a <<Messiah>>, you may pay the cost. If you do, look at three cards from the top of your deck, put up to one card from among them on your {RC} as a locked card, and shuffle your deck.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[{CB:1}，このユニットを呪縛する]このユニットがアタックしたバトルの終了時、あなたのヴァンガードが〈メサイア〉なら、コストを払ってよい。払ったら、あなたの山札の上から３枚見て、１枚まで{RC}に呪縛カードとして置き、山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "super:17465#1",
+      "_note": "Super mod row G-EB03/038#1 (their card 17465), imported as is; remapped keyword = 16, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].effects[0].action = 918, steps[0].effects[0].amount = 1, steps[0].effects[0].while_value = 0, steps[0].effects[0].cond_kind = 0",
+      "set": {
+        "keyword": 16,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].while_value": 0,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "{CONT}{{RC}}{GB:2}:This unit gets {POWER}2000 for each of your locked cards.",
+      "text_jp": "{CONT}【{RC}】{GB:2}：あなたの呪縛カード１枚につき、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Messiah"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "geb03_038",
+    "base_score": 139
+  }
+}

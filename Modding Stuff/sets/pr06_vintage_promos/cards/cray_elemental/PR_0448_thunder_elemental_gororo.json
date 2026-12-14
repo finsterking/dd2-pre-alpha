@@ -28,8 +28,12 @@
   "abilities": [
     {
       "from": "DZ-SS02/009#0",
-      "_note": "retail Masquerade Bunny's CONT hand row (action 206 amount 3): grade +2 while paying for Stride (their action 833)",
-      "_close": "exact: grade 1 + 2 = the retail row's 'as a grade 3'",
+      "set": {
+        "steps[0].effects[0].amount": 2,
+        "keyword": 15
+      },
+      "_note": "retail Masquerade Bunny's CONT hand row, action 206 at the absolute grade 2 (grade 0 card) + GB1 keyword 15",
+      "_close": "exact (206 = 'counts as grade N' while paying the Stride cost; GB1 by header keyword)",
       "text": "{CONT}{Hand}{GB:1}:While you are paying the cost for {i:30}, this card gets grade 2.",
       "text_jp": "{CONT}【手札】{GB:1}：あなたが{i:30}のコストを払う際、このカードのグレードを＋２する。",
       "_hand": true

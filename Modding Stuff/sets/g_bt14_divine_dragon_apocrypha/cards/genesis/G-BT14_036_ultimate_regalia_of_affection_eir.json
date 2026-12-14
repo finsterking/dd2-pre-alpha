@@ -1,0 +1,83 @@
+{
+  "code": "G-BT14/036",
+  "id": 26436,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Ultimate Regalia of Affection, Eir",
+  "name_jp": "慈愛の究極神器 エイル",
+  "reading_jp": "慈愛の究極神器 エイル",
+  "flavor": "",
+  "illustrator": "Hirokorin",
+  "art": "../../art/printed/G-BT14_036_en.png",
+  "art_jp": "../../art/printed/G-BT14_036_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 52,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17555#0",
+      "_note": "Super mod row G-BT14/036#0 (their card 17555), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "[G Guardian](Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "【Ｇガーディアン】（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンに表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[あなたの手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:17555#1",
+      "_note": "Super mod row G-BT14/036#1 (their card 17555), imported as is; remapped steps[1].conditions[0].kind = 235, steps[1].conditions[0].zone = 0, steps[1].conditions[0].subject_value = 0, steps[2].conditions[0].kind = 235, steps[2].conditions[0].zone = 0, steps[2].conditions[0].subject_value = 0",
+      "set": {
+        "steps[1].conditions[0].kind": 235,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].subject_value": 0,
+        "steps[2].conditions[0].kind": 235,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].subject_value": 0
+      },
+      "text": "{AUTO}:When this unit is placed on {GC}, choose up to four cards from your drop zone with different grades, and put them into your soul. If you put two or more cards, until end of that battle, this unit gets {SHIELD}5000, then, if you put four cards, it gets {SHIELD}10000.",
+      "text_jp": "{AUTO}：このユニットが{GC}に登場した時、あなたのドロップゾーンからそれぞれグレードが異なるカードを４枚まで選び、ソウルに置く。２枚以上置いたら、そのバトル中、このユニットの{SHIELD}5000し、さらに、４枚置いたら、{SHIELD}10000。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "R",
+    "img": "GBT14_036EN",
+    "base_score": 119
+  }
+}

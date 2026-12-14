@@ -1,0 +1,79 @@
+{
+  "code": "G-BT11/S34",
+  "id": 25654,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Goddess of Twill, Tagwoot",
+  "name_jp": "綾織の女神 タグウット",
+  "reading_jp": "綾織の女神 タグウット",
+  "flavor": "",
+  "illustrator": "COGA",
+  "art": "../../art/printed/G-BT11_S34_en.png",
+  "art_jp": "../../art/printed/G-BT11_S34_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 52,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16188#0",
+      "_note": "Super mod row G-BT11/027#0 (their card 16188), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "[G Guardian](Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "【Ｇガーディアン】（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンに表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[あなたの手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:16188#1",
+      "set": {
+        "steps[0].effects[0].action": 174,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].amount2": 0,
+        "steps[1].selects[0].zone": "0x6007f",
+        "steps[2].conditions[0].kind": 80,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].subject_value": 0,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].conditions[0].count_compare": 0
+      },
+      "_note": "Super row 16188#1: placed on GC: choose your rear-guard, remember it (174), up to three drop cards with its name (zone low 0x7F, as BT08/028#1) into the soul; if any went (80 PutSoul): SHIELD +10000 EOB",
+      "_close": "exact",
+      "text": "{AUTO}:When this unit is placed on {GC}, choose one of your rear-guards, choose up to three cards with the same card name as that unit from your drop zone, and put them into your soul. If you put one or more cards, this unit gets {SHIELD}10000 until end of that battle.",
+      "text_jp": "{AUTO}：このユニットが{GC}に登場した時、あなたのリアガードを１枚選び、ドロップゾーンからそのユニットと同名のカードを３枚まで選び、ソウルに置く。１枚以上置いたら、そのバトル中、このユニットの{SHIELD}10000。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT11/027"
+}

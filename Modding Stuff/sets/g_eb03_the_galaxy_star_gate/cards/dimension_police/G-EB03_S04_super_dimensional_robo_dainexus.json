@@ -1,0 +1,71 @@
+{
+  "code": "G-EB03/S04",
+  "id": 26304,
+  "base": "BT08/001",
+  "ability_table": "BT09",
+  "name": "Super Dimensional Robo, Dainexus",
+  "name_jp": "超次元ロボ ダイネクサス",
+  "reading_jp": "超次元ロボ ダイネクサス",
+  "flavor": "",
+  "illustrator": "増田幹生",
+  "art": "../../art/printed/G-EB03_S04_en.png",
+  "art_jp": "../../art/printed/G-EB03_S04_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17435#0",
+      "set": {
+        "steps[2].selects_count": 2,
+        "steps[2].effects_count": 2,
+        "steps[2].selects[0].zone": "0x6b0000",
+        "steps[2].selects[0].number": 5,
+        "steps[2].selects[0].chooser": 0,
+        "steps[2].selects[1].zone": "0x20001",
+        "steps[2].selects[1].number": "0x10001",
+        "steps[2].selects[1].chooser": 0,
+        "steps[2].effects[0].target": "0x1c0000",
+        "steps[2].effects[0].action": 1944,
+        "steps[2].effects[0].amount": 0,
+        "steps[2].effects[0].duration": 1,
+        "steps[2].effects[1].target": 1,
+        "steps[2].effects[1].action": 12,
+        "steps[2].effects[1].amount": 0,
+        "steps[2].effects[1].duration": 0
+      },
+      "_note": "[AUTO](VC) [CB1 & a grade 3 Dimensional Robo from the drop to the deck bottom] when your G unit Strides (186): look at four, call up to one Dimensional Robo (part 127) from among them. Step 2 'choose one of your vanguards, it gets the original power of the called unit until end of turn': select 0 = the called unit (0x6b0000, mode 5: no prompt), select 1 = your vanguard, our 1944 (+ the original power of select 0's first card; their 983 + 1) on select 1; shuffle",
+      "_close": "exact",
+      "text": "{AUTO}{{VC}}:[{CB:1} & Choose a grade 3 card with \"Dimensional Robo\" in its card name from your drop zone, and put it on the bottom of your deck] When your G unit {i:30}, you may pay the cost. If you do, look at four cards from the top of your deck, call up to one card with \"Dimensional Robo\" in its card name from among them to {RC}, choose one of your vanguards, it gets the original {i:11} of the called unit until end of turn, and shuffle your deck.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}，あなたのドロップゾーンから「次元ロボ」を含むグレード３のカードを１枚選び、山札の下に置く]あなたのＧユニットが{i:30}した時、コストを払ってよい。払ったら、あなたの山札の上から４枚見て、「次元ロボ」を含むカードを１枚まで{RC}にコールし、あなたのヴァンガードを１枚選び、そのターン中、コールされたユニットの元々のパワーを与え、山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "super:17435#1",
+      "_note": "Super mod row G-EB03/008#1 (their card 17435), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{CONT}{{VC}}{GB:1}:All of your grade 3 units with \"Dimensional Robo\" in their card names get {SHIELD}10000, and \"Intercept ({i:37})\".",
+      "text_jp": "{CONT}【{VC}】{GB:1}：あなたの「次元ロボ」を含むグレード３のユニットすべての{SHIELD}10000し、『インターセプト』を与える。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-EB03/008"
+}

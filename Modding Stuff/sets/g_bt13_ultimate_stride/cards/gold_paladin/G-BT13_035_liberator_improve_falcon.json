@@ -1,0 +1,74 @@
+{
+  "code": "G-BT13/035",
+  "id": 25835,
+  "base": "BT09/014",
+  "ability_table": "BT09",
+  "name": "Liberator, Improve Falcon",
+  "name_jp": "解放者 インプルーブ・ファルコン",
+  "reading_jp": "解放者 インプルーブ・ファルコン",
+  "flavor": "",
+  "illustrator": "石川健太",
+  "art": "../../art/printed/G-BT13_035_en.png",
+  "art_jp": "../../art/printed/G-BT13_035_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 55,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17077#0",
+      "_note": "Super mod row G-BT13/035#0 (their card 17077), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:17077#1",
+      "_note": "Super mod row G-BT13/035#1 (their card 17077), imported as is",
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose one of your units, and it cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}：[あなたの手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたのユニットを１枚選び、そのバトル中、ヒットされない。",
+      "_hand": true
+    },
+    {
+      "from": "super:17077#2",
+      "_note": "Super mod row G-BT13/035#2 (their card 17077), imported as is; remapped steps[2].conditions[0].kind = 28, steps[2].conditions[0].zone = 0, steps[2].conditions[0].subject_value = 0, steps[2].conditions[0].count = 0, steps[2].conditions[0].count_compare = 0",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "steps[2].conditions[0].kind": 28,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].subject_value": 0,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].conditions[0].count_compare": 0
+      },
+      "text": "{ACT}(Drop zone):[Choose another card from your drop zone with the same card name as this card, and bind it face up] Choose up to two cards in any of your circles other than {VC}, put them on the bottom of your deck in any order, if you put one or more cards, look at three cards from the top of your deck, call one card from among them to {RC}, and put two cards from among them on the bottom of your deck in any order.",
+      "text_jp": "{ACT}【ドロップゾーン】：[あなたのドロップゾーンからこのカードと同名の他のカードを１枚選び、表でバインドする]{VC}以外のあなたのサークルのカードを２枚まで選び、山札の下に好きな順番で置き、１枚以上置いたら、山札の上から３枚見て、１枚を{RC}にコールし、２枚を山札の下に好きな順番で置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT13_035EN",
+    "base_score": 209
+  }
+}

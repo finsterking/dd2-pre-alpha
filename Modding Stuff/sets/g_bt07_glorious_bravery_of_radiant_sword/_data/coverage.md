@@ -37,7 +37,7 @@ hand: 161, exact: 2
 
 ## G-BT07/009 Interdimensional Dragon, Bind Time Dragon (gear_chronicle, G4)
 - [hand] #0 {i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} fro
-- [hand] #1 {AUTO}{{VC}}{GB:2}:[{CB:2} & {SB:1} & Choose a face down card named "Interdimensional Dragon, Bind Time Dragon" from your G zone, and turn it face up] When this  -- exact (test engine number 953)
+- [hand] #1 {AUTO}{{VC}}{GB:2}:[{CB:2} & {SB:1} & Choose a face down card named "Interdimensional Dragon, Bind Time Dragon" from your G zone, and turn it face up] When this  -- exact (test engine number 953); chooser 256 on the player's 'any number' select (2026-11-26)
 
 ## G-BT07/010 Chronofang Tiger (gear_chronicle, G3)
 - [hand] #0 {CONT}{{VC}}{GB:2}:While you are paying the cost for {i:30}, you may have the cards you discard from hand get grade +3. If you do, bind those cards face up.  -- exact except: the 'may' is always taken; a Stride paid with a cost-3 discard (Sebreeze) is not bound (test engine 951, INFERRED in exe)
@@ -64,7 +64,7 @@ hand: 161, exact: 2
 
 ## G-BT07/016 Flame Wing Steel Beast, Denial Griffin (kagero, G4)
 - [hand] #0 {i:60}(Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard
-- [hand] #1 {AUTO}:[{CB:1}] When this unit is placed on {GC}, you may pay the cost. If you do, choose one of your opponent's attacking rear-guards, and retire it.
+- [hand] #1 {AUTO}:[{CB:1}] When this unit is placed on {GC}, you may pay the cost. If you do, choose one of your opponent's attacking rear-guards, and retire it.  -- exact (retail DZ-BT06/086 select shape)
 
 ## G-BT07/017 Escort Dragon Attendant, Reas (kagero, G1)
 - [hand] #0 {CONT}:Sentinel
@@ -83,7 +83,7 @@ hand: 161, exact: 2
 
 ## G-BT07/020 Nighttime Gentleman, Saint-Germain (dark_irregulars, G4)
 - [hand] #0 {i:60}(Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard
-- [hand] #1 {AUTO}:When this unit is placed on {GC}, if the number of cards in your soul is ten or more, this unit gets {SHIELD}10000 until end of that battle, and if the n
+- [hand] #1 {AUTO}:When this unit is placed on {GC}, if the number of cards in your soul is ten or more, this unit gets {SHIELD}10000 until end of that battle, and if the n  -- exact; chooser 256 on the player's 'any number' select (2026-11-26)
 
 ## G-BT07/021 One-eyed Succubus (dark_irregulars, G0)
 - [hand] #0 {AUTO}{{RC}}:[Put this unit into your soul] When your vanguard attacks, if you have a vanguard with "Scharhrot" in its card name, you may pay the cost. If you d  -- exact: printed text (scan), any vanguard attacks
@@ -163,7 +163,7 @@ hand: 161, exact: 2
 
 ## G-BT07/042 Blade Wing Tyrwhitt (dark_irregulars, G1)
 - [hand] #0 {CONT}:Sentinel
-- [hand] #1 {AUTO}:[{CB:1}] When this unit is placed from hand to {GC} during the battle that your vanguard was attacked, you may pay the cost. If you do, call five cards f
+- [hand] #1 {AUTO}:[{CB:1}] When this unit is placed from hand to {GC} during the battle that your vanguard was attacked, you may pay the cost. If you do, call five cards f  -- exact; chooser 256 on the player's 'any number' select (2026-11-26)
 
 ## G-BT07/043 Interdimensional Beast, Float-gear Hippogriff (gear_chronicle, G4)
 - [hand] #0 {i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} fro
@@ -203,7 +203,7 @@ hand: 161, exact: 2
 - [hand] #0 Rescue 1-{AUTO}{{RC}}{GB:1}:[{CB:1} & Put this unit on the top of your deck] At the end of the battle that this unit boosted ({i:38}), you may pay the cost. If 
 
 ## G-BT07/054 Knight of Compassionate Light, Bradott (gold_paladin, G3)
-- [hand] #0 {ACT}{{VC}}{1/TURN}Unite (This ability is active if you have called two or more cards to {RC} or {GC} during this turn):[{SB:1}] Reveal the top card of your dec  -- exact (test engine action 944)
+- [hand] #0 {ACT}{{VC}}{1/TURN}Unite (This ability is active if you have called two or more cards to {RC} or {GC} during this turn):[{SB:1}] Reveal the top card of your dec  -- exact (test engine action 1944)
 
 ## G-BT07/055 Bullrgal (gold_paladin, G2)
 - [hand] #0 {AUTO}{{RC}}{GB:1} Unite (This ability is active if you have called two or more cards to {RC} or {GC} during this turn):When this unit attacks a vanguard, this 
@@ -254,7 +254,7 @@ hand: 161, exact: 2
 
 ## G-BT07/068 Dragon Knight, Nadel (kagero, G1)
 - [hand] #0 {AUTO}{{VC}/{RC}}:Blaze (At the beginning of each of your attacks, if you have more rear-guards than your opponent, your vanguard becomes blazing until end of t
-- [hand] #1 {AUTO}{{RC}}{1/TURN}:When your opponent's rear-guard is put into the drop zone due to the effect of a card, if you have a vanguard with "Dragonic Blademaster" i  -- exact (test engine event 953; shortcut: retires only, a non-retire move to the drop is not seen)
+- [hand] #1 {AUTO}{{RC}}{1/TURN}:When your opponent's rear-guard is put into the drop zone due to the effect of a card, if you have a vanguard with "Dragonic Blademaster" i  -- exact (test engine event 1953; shortcut: retires only, a non-retire move to the drop is not seen)
 
 ## G-BT07/069 Seal Dragon, Doskin (kagero, G1)
 - [hand] #0 {AUTO}{{RC}}:When your opponent's grade 2 unit is placed on {RC}, if you have a vanguard with "Seal Dragon" in its card name, {CC:1}. Then, choose one of your o  -- exact (retail event 74; any call source: check in vgsim)
@@ -265,7 +265,7 @@ hand: 161, exact: 2
 
 ## G-BT07/072 Inspire Yell Dragon (kagero, G0)
 - [hand] #0 {AUTO}{{VC}/{RC}}:Blaze (At the beginning of each of your attacks, if you have more rear-guards than your opponent, your vanguard becomes blazing until end of t
-- [hand] #1 {AUTO}{{RC}}{GB:1}:[Put this unit on the bottom of your deck] When your vanguard becomes blazing, you may pay the cost. If you do, draw a card, choose one of yo  -- exact (test engine event 951)
+- [hand] #1 {AUTO}{{RC}}{GB:1}:[Put this unit on the bottom of your deck] When your vanguard becomes blazing, you may pay the cost. If you do, draw a card, choose one of yo  -- exact (test engine event 1951)
 
 ## G-BT07/073 Cosmic Hero, Grandgardy (dimension_police, G3)
 - [hand] #0 Burst-{CONT}{{VC}}{GB:1}:If this unit's {i:11} is 20000 or greater, this unit gets "{AUTO}{{VC}}:When your drive check reveals a grade 3 card, {CC:1}/{SC:1}.". 
@@ -353,7 +353,7 @@ hand: 161, exact: 2
 - [hand] #0 {ACT}[Bind zone]{GB:1}:[Choose one of your rear-guards, and {REST} it] Call this card to an open {RC}, and this unit gets {POWER}4000 until end of turn.
 
 ## G-BT07/101 Steam Fighter, Nanneya (gear_chronicle, G1)
-- [hand] #0 {AUTO}{{RC}}:When any fighter's card is put into the bind zone, this unit gets {POWER}4000 until end of turn.  -- exact (test engine event 952)
+- [hand] #0 {AUTO}{{RC}}:When any fighter's card is put into the bind zone, this unit gets {POWER}4000 until end of turn.  -- exact (test engine event 1952)
 
 ## G-BT07/102 Tooth-edge Dracokid (gear_chronicle, G0)
 - [hand] #0 {AUTO}:Forerunner  -- exact

@@ -49,7 +49,7 @@ def build(key: str, version: str, keep_assets: bool = False) -> None:
                      "handing the set to the original author."]
     (out / "mod.json").write_bytes((json.dumps(info, indent=2, ensure_ascii=False) + "\n").replace("\n", "\r\n")
                                    .encode("utf-8"))
-    target = GAME / "mods" / m["id"]
+    target = GAME / "Modding Stuff" / "source" / "mods" / m["id"]
     if keep_assets:                 # ability / text changes only: the game may hold assets.lpkg (with the shop art
         for f in out.rglob("*"):    # replace_pack_art.py added) open, so everything else is replaced around it
             if f.is_file() and not f.name.startswith("assets.lpkg"):

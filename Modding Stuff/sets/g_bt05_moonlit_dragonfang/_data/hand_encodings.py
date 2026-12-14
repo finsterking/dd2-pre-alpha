@@ -441,3 +441,9 @@ _e007["_note"] = ("Super row 7539#1: step 1 (heart Chaos): you choose one of you
                   "step 3 = their G zone 2+ lock")
 _e007["_close"] = ("INEXACT (P7, GC1_P7 test engine): exact as designed; in-game only: whether the exe's RC request keeps place 1 "
                    "(open RCs) - if not, an occupied RC can be picked and then nothing is called")
+
+# 2026-11-26 c3-builder-b (commander's chooser round): 001 #1 "choose any number of locked cards, unlock them": the Super's
+# "any number" select (number -65535) had no chooser 256, so EVERY locked card was unlocked (G-BT10 Engorge finding)
+HAND["G-BT05/001"][1] = {**HAND["G-BT05/001"][1],
+                         "set": {**HAND["G-BT05/001"][1].get("set", {}), "steps[0].selects[0].chooser": 256},
+                         "_close": "exact (chooser 256 on the 'any number' unlock select, c3-builder-b 2026-11-26)"}

@@ -1,0 +1,102 @@
+{
+  "code": "G-CB07/041",
+  "id": 26741,
+  "base": "EB02/004",
+  "ability_table": "BT09",
+  "name": "Novel Dress, Akari",
+  "name_jp": "新品の衣装 アカリ",
+  "reading_jp": "新品の衣装 アカリ",
+  "flavor": "",
+  "illustrator": "はま",
+  "art": "../../art/printed/G-CB07_041_en.png",
+  "art_jp": "../../art/printed/G-CB07_041_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17707#0",
+      "clear": [
+        "steps[1].effects[0]",
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "steps": 1,
+        "keyword": 146,
+        "triggers[0].event": 159,
+        "triggers[0].scope": 1,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "steps[0].effects[0].amount": 2,
+        "steps[0].effects[1].amount": 2
+      },
+      "_note": "Harmony, Super row 17707#0: when your other unit is placed in this unit's column (event 159), this unit (0x210000) and that unit (0x2E0000) get hidden row 2 (action 18, the keyword-147 'in harmony' marker) until end of turn; their action 1065 (a signal, as G-CB01's 993) is dropped; header keyword 146 = 'has the harmony ability' (filter 8 = 146 reads it)",
+      "text": "{AUTO}{{VC}/{RC}}:Harmony (When your other unit is placed in the same column as this unit, both units become in harmony until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：♪♪（あなたの他のユニットが同じ縦列に登場した時、そのターン中、双方を♪♪状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:17707#1",
+      "set": {
+        "steps[1].selects[0].filter": 8,
+        "steps[1].selects[0].filter_value": 146,
+        "triggers[0].join": 2,
+        "triggers[0].event": 24,
+        "triggers[0].scope": 1,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[1].event": 28,
+        "triggers[1].scope": 1,
+        "steps[0].conditions[0].filter_value": 147
+      },
+      "_note": "Super row 17707#1, their timing 784 = two triggers: 24 this unit's attack hits OR 28 an attack hits in the battle this unit boosted; condition: this unit has the in-harmony marker (filter 8 = 147); cost: this unit into the soul; draw 1; up to one rear-guard with the harmony ability (filter 8 = 146) back to hand (28)",
+      "text": "{AUTO}{{RC}}:[Put this unit into your soul] When an attack hits during the battle that this unit attacked or boosted ({i:38}), if this unit is in harmony, you may pay the cost. If you do, draw a card, choose up to one of your rear-guards with the harmony ability, and return it to your hand.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]このユニットがアタックかブーストしたバトル中、アタックがヒットした時、このユニットが♪♪状態なら、コストを払ってよい。払ったら、１枚引き、あなたの♪♪能力を持つリアガードを１枚まで選び、手札に戻す。",
+      "_hand": true
+    },
+    {
+      "from": "super:17707#2",
+      "set": {
+        "keyword": 147
+      },
+      "_note": "hidden 'in harmony' marker row: keyword 147 (the Super's 47, moved 2026-11-27 with G-CB01 / 03 / 05)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCB07_041EN",
+    "base_score": 203
+  }
+}

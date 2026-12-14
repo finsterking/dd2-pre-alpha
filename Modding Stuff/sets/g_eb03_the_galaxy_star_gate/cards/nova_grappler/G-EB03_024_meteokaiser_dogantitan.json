@@ -1,0 +1,115 @@
+{
+  "code": "G-EB03/024",
+  "id": 26224,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Meteokaiser, Dogantitan",
+  "name_jp": "メテオカイザー ドガンティタン",
+  "reading_jp": "メテオカイザー ドガンティタン",
+  "flavor": "",
+  "illustrator": "funbolt",
+  "art": "../../art/printed/G-EB03_024_en.png",
+  "art_jp": "../../art/printed/G-EB03_024_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17451#0",
+      "_note": "Super mod row G-EB03/024#0 (their card 17451), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "[G Guardian](Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "【Ｇガーディアン】（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンに表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[あなたの手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:17451#1",
+      "_note": "Super mod row G-EB03/024#1 (their card 17451), imported as is",
+      "text": "{CONT}{{GC}}:If the number of your rear-guards is less than your opponent's, this unit gets {SHIELD}10000.",
+      "text_jp": "{CONT}【{GC}】：あなたのリアガードが相手より少ないなら、このユニットの{SHIELD}10000。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "kind": 2,
+        "keyword": 0,
+        "flags": "0x10000",
+        "circle_count": 1,
+        "circle": 23,
+        "triggers[0].event": 58,
+        "steps": 3,
+        "steps[0].costs_count": 1,
+        "steps[0].costs[0].cost": "0x10002",
+        "steps[0].effects_count": 1,
+        "steps[0].effects[0].target": "0x230000",
+        "steps[0].effects[0].action": 1957,
+        "steps[1].selects_count": 1,
+        "steps[1].selects[0].zone": "0x30064",
+        "steps[1].selects[0].number": "0x10001",
+        "steps[1].selects[0].chooser": 256,
+        "steps[1].effects_count": 1,
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].action": 247,
+        "steps[2].conditions_count": 1,
+        "steps[2].conditions[0].kind": 1085,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].conditions[0].count_compare": 5,
+        "steps[2].selects_count": 1,
+        "steps[2].selects[0].zone": "0x70003",
+        "steps[2].selects[0].number": "0x10001",
+        "steps[2].selects[0].chooser": 256,
+        "steps[2].effects_count": 1,
+        "steps[2].effects[0].target": "0x1b0000",
+        "steps[2].effects[0].action": 6
+      },
+      "_note": "2026-12-07 F6 flow (by hand): the exe offers no ACT from the G zone (notes/sets/g_era_engine_backlog.md E22: G guardians needed their own button), so the ACT is a G zone AUTO: circle 23 (face up in the G zone), event 58 'at the beginning of your main phase' (event_core_walk walks the G zone, as G-BT14/005 Heritage #2), optional (flags 0x10000), cost SB1, then gc1.c 1957 turns this card face down. Step 1: up to one of your locked rear-guards (0x30064) -> unlock (247); step 2: none unlocked (gc1.c 1085 == 0) -> up to one face-down damage card face up (0x70003 + 6).",
+      "_close": "INEXACT (shortcut): offered once at the beginning of your main phase, not as an ACT any time in it; 'turn this card face down' is paid as an effect (1957) after SB1. Checked by the tools, not seen in game",
+      "_hand": true,
+      "text": "{ACT}G zone:[{SB:1} & Turn this face up card face down] Choose a card on your circle or in your damage zone, and turn it face up.",
+      "text_jp": "{ACT}【Ｇゾーン】：[{SB:1}，表のこのカードを裏にする]あなたの、サークルかダメージゾーンのカードを１枚選び、表にする。"
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "R",
+    "img": "geb03_024",
+    "base_score": 189
+  }
+}

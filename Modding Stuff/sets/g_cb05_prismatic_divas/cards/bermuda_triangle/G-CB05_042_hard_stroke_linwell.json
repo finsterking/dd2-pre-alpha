@@ -1,0 +1,76 @@
+{
+  "code": "G-CB05/042",
+  "id": 24592,
+  "base": "EB02/005",
+  "ability_table": "BT09",
+  "name": "Hard Stroke, Linwell",
+  "name_jp": "激音の洗礼 リンウェル",
+  "reading_jp": "激音の洗礼 リンウェル",
+  "flavor": "",
+  "illustrator": "uni",
+  "art": "../../art/printed/G-CB05_042_en.png",
+  "art_jp": "../../art/printed/G-CB05_042_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16592#0",
+      "_note": "Super mod row G-CB05/042#0 (their card 16592), imported as is; remapped triggers[0].event = 159, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0, steps = 1",
+      "clear": [
+        "steps[1].effects[0]",
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "triggers[0].event": 159,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps": 1
+      },
+      "text": "{AUTO}{{VC}/{RC}}:Harmony (When your other unit is placed in the same column as this unit, both units become in harmony until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：♪♪（あなたの他のユニットが同じ縦列に登場した時、そのターン中、双方を♪♪状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:16592#1",
+      "_note": "Super mod row G-CB05/042#1 (their card 16592), imported as is",
+      "text": "{CONT}{{RC}}{GB:1}:If this unit is in harmony, all of your other units in the same column as this unit get {POWER}2000.",
+      "text_jp": "{CONT}【{RC}】{GB:1}：このユニットが♪♪状態なら、このユニットと同じ縦列にいるあなたの他のユニットすべての{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:16592#2",
+      "_note": "Super mod hidden row G-CB05/042#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCB05_042EN",
+    "base_score": 203
+  }
+}

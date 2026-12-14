@@ -1,0 +1,81 @@
+{
+  "code": "G-CHB03/019",
+  "id": 24419,
+  "base": "BT09/042",
+  "ability_table": "BT09",
+  "name": "Dagger Magician, Etty",
+  "name_jp": "短剣の奇術師 エティ",
+  "reading_jp": "短剣の奇術師 エティ",
+  "flavor": "",
+  "illustrator": "パトリシア",
+  "art": "../../art/printed/G-CHB03_019_en.png",
+  "art_jp": "../../art/printed/G-CHB03_019_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15904#0",
+      "_note": "Super mod row G-CHB03/019#0 (their card 15904), imported as is",
+      "text": "Magia-{AUTO}:When this unit is placed on {RC} from hand, if you have a vanguard with \"Harri\" in its card name, choose a grade 2 or greater card from your soul, and you may call it to {RC} in the same column as this unit. At the end of that turn, put that called unit into your soul.",
+      "text_jp": "奇術-{AUTO}：このユニットが手札から{RC}に登場した時、あなたの「ハリー」を含むヴァンガードがいるなら、ソウルからグレード２以上のカードを１枚選び、このユニットと同じ縦列の{RC}にコールしてよい。そのターンの終了時、そのコールされたユニットをソウルに置く。",
+      "_hand": true
+    },
+    {
+      "from": "super:15904#1",
+      "_note": "Super mod row G-CHB03/019#1 (their card 15904), imported as is; remapped steps[0].conditions[0].filter = 8, steps[0].conditions[0].filter_value = 28",
+      "set": {
+        "steps[0].conditions[0].filter": 8,
+        "steps[0].conditions[0].filter_value": 28
+      },
+      "text": "{AUTO}{{RC}}:[Put this unit into your soul] At the end of your turn, if you have a vanguard with the magia ability, you may pay the cost. If you do, {SC:1}.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]あなたのターンの終了時、あなたの奇術能力を持つヴァンガードがいるなら、コストを払ってよい。払ったら、{SC:1}。",
+      "_hand": true
+    },
+    {
+      "from": "super:15904#2",
+      "_note": "Super mod hidden row G-CHB03/019#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 28
+      },
+      "_close": "exact",
+      "_note": "Magia marker row: keyword 28 (filter 8 = 28 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCHB03_019EN",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "code": "G-BT11/034",
+  "id": 25534,
+  "base": "BT01/014",
+  "ability_table": "BT09",
+  "name": "Dragon Knight, Mbudi",
+  "name_jp": "ドラゴンナイト ムブディ",
+  "reading_jp": "ドラゴンナイト ムブディ",
+  "flavor": "",
+  "illustrator": "伊藤未生",
+  "art": "../../art/printed/G-BT11_034_en.png",
+  "art_jp": "../../art/printed/G-BT11_034_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16195#0",
+      "_note": "Super mod row G-BT11/034#0 (their card 16195), imported as is",
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "text": "{AUTO}{{VC}/{RC}}:Blaze (At the beginning of each of your attacks, if you have more rear-guards than your opponent, your vanguard becomes blazing until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：竜炎（あなたの各アタックの開始時、リアガードが相手より多いなら、そのターン中、あなたのヴァンガードを竜炎状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:16195#1",
+      "clear": [
+        "steps[0].conditions[1]"
+      ],
+      "set": {
+        "keyword": 16,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].index": 0,
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].filters": 2,
+        "steps[0].conditions[0].filter": 2,
+        "steps[0].conditions[0].filter_value": 418,
+        "steps[0].conditions[0].filter2": 8,
+        "steps[0].conditions[0].filter2_value": 54,
+        "steps[0].conditions[0].subject": 0,
+        "steps[0].conditions[0].subject_value": 0,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].cond_zone": 0,
+        "steps[0].effects[1].cond_filters": 0,
+        "steps[0].effects[1].cond_filter": 0,
+        "steps[0].effects[1].cond_filter_value": 0,
+        "steps[0].effects[1].cond_kind": 0,
+        "steps[0].effects[1].cond_count": 966,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].action": 918,
+        "steps[0].effects[1].amount": 1,
+        "steps[0].effects[1].amount2": 2000,
+        "steps[0].effects[1].replace": 0,
+        "steps[0].effects[1].replace_value": 0,
+        "steps[0].effects[1].duration": 2,
+        "steps[0].effects[1].while_value": 0
+      },
+      "_note": "Super row 16195#1: AUTO RC, this unit attacks a vanguard (12), GB2 = header keyword 16 (their 699 dropped), 'a blazing vanguard with Blademaster' = condition 5 on your vanguard (0x20001) with name part 418 AND filter 8 = 54 (the blazing marker row); may pay CB1: draw 1 (5); +2000 until end of that battle for each of your opponent's open RC (918 power, number 966)",
+      "_close": "exact for the pool: 'Blademaster' read as part 418/496 'Dragonic Blademaster'; all 9 names with ブレードマスター in the game hold ドラゴニック・ブレードマスター (scan 2026-12-02)",
+      "text": "{AUTO}{{RC}}{GB:2}:{CB:1} When this unit attacks a vanguard, if you have a blazing vanguard with \"Blademaster\" in its card name, you may pay the cost. If you do, draw a card, and this unit gets {POWER}2000 until end of that battle for each of your opponent's open {RC}.",
+      "text_jp": "{AUTO}【{RC}】{GB:2}：[{CB:1}]このユニットがヴァンガードにアタックした時、あなたの「ブレードマスター」を含む竜炎状態のヴァンガードがいるなら、コストを払ってよい。払ったら、１枚引き、相手の、ユニットのいない{RC}１つにつき、そのバトル中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:16195#2",
+      "_note": "Super mod hidden row G-BT11/034#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT11_034EN",
+    "base_score": 203
+  }
+}

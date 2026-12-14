@@ -28,12 +28,22 @@
   "abilities": [
     {
       "from": "super:14797#0",
-      "_note": "Super mod row G-BT09/060#0 (their card 14797), imported as is; remapped steps[0].conditions[0].kind = 1074, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "_note": "Super mod row G-BT09/060#0 (their card 14797), imported as is; remapped steps[0].conditions[0].kind = 1074, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0; event 199 for 'by the effect or cost of your card' (exe: costs too)",
       "set": {
         "steps[0].conditions[0].kind": 1074,
         "steps[0].conditions[0].count": 0,
-        "steps[0].conditions[0].count_compare": 0
+        "steps[0].conditions[0].count_compare": 0,
+        "triggers[0].event": 199,
+        "triggers[0].join": 1,
+        "triggers[1].event": 0,
+        "triggers[1].join": 0,
+        "triggers[1].index": 0,
+        "triggers[1].scope": 0,
+        "triggers[1].filters": 0,
+        "triggers[1].filter": 0,
+        "triggers[1].filter_value": 0
       },
+      "_close": "exact: event 199 (any retire by your card's ability, cost included) + condition 1074 (from RC)",
       "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is retired from {RC} for the effect or cost of your card, you may pay the cost. If you do, draw a card.",
       "text_jp": "{AUTO}：[あなたの手札から１枚選び、捨てる]あなたのカードの、効果かコストで、このユニットが{RC}から退却した時、コストを払ってよい。払ったら、１枚引く。",
       "_hand": true

@@ -1,0 +1,67 @@
+{
+  "code": "G-BT14/015",
+  "id": 26415,
+  "base": "BT09/019",
+  "ability_table": "BT09",
+  "name": "Peerless Knight, Livarot",
+  "name_jp": "絶世の騎士 リヴァーロ",
+  "reading_jp": "絶世の騎士 リヴァーロ",
+  "flavor": "",
+  "illustrator": "ことぶきつかさ",
+  "art": "../../art/printed/G-BT14_015_en.png",
+  "art_jp": "../../art/printed/G-BT14_015_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 2,
+    "power": 10000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17534#0",
+      "_note": "Super mod row G-BT14/015#0 (their card 17534), imported as is; remapped steps[0].conditions[0].filter = 8, steps[0].conditions[0].filter_value = 57",
+      "set": {
+        "steps[0].conditions[0].filter": 8,
+        "steps[0].conditions[0].filter_value": 57
+      },
+      "text": "{CONT}{{RC}}:If you do not have a vanguard with the brave ability, this unit cannot attack.",
+      "text_jp": "{CONT}【{RC}】：あなたの勇敢能力を持つヴァンガードがいないなら、このユニットはアタックできない。",
+      "_hand": true
+    },
+    {
+      "from": "super:17534#1",
+      "_note": "Super mod row G-BT14/015#1 (their card 17534), imported as is; remapped steps[0].conditions[1].filter_value = 416, steps[0].selects[0].filter2 = 8, steps[0].selects[0].filter2_value = 57, steps[0].selects[0].filter3_value = 26415",
+      "set": {
+        "steps[0].conditions[1].filter_value": 416,
+        "steps[0].selects[0].filter2": 8,
+        "steps[0].selects[0].filter2_value": 57,
+        "steps[0].selects[0].filter3_value": 26415
+      },
+      "text": "{AUTO}{{RC}}Brave (Active when you have three or less cards in your hand):[{CB:1}] When this unit attacks, if you have a vanguard with \"Altmile\" in its card name, you may pay the cost. If you do, search your deck for up to one grade 2 card with the brave ability not named \"Peerless Knight, Livarot\", call it to {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}【{RC}】勇敢（あなたの手札が３枚以下で有効）：[{CB:1}]このユニットがアタックした時、あなたの「アルトマイル」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、あなたの山札から「絶世の騎士 リヴァーロ」以外のグレード２の勇敢能力を持つカードを１枚まで探し、{RC}にコールし、山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT14_015EN",
+    "base_score": 209
+  }
+}

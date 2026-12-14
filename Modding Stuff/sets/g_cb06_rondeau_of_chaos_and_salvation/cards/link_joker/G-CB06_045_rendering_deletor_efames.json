@@ -1,0 +1,59 @@
+{
+  "code": "G-CB06/045",
+  "id": 24937,
+  "base": "BT04/078",
+  "ability_table": "BT09",
+  "name": "Rendering Deletor, Efames",
+  "name_jp": "奏でる根絶者 ヱファメス",
+  "reading_jp": "奏でる根絶者 ヱファメス",
+  "flavor": "",
+  "illustrator": "天野英",
+  "art": "../../art/printed/G-CB06_045_en.png",
+  "art_jp": "../../art/printed/G-CB06_045_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 6,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17013#0",
+      "set": {
+        "triggers[0].join": 2,
+        "triggers[0].event": 199,
+        "triggers[1].event": 34,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[1].kind": 1065
+      },
+      "_close": "exact (vgsim probe)",
+      "_note": "g-engine-3 Delete row (G-CB06/045#0), Super row 17013#0",
+      "text": "{AUTO}:When this unit is retired from {RC} for the effect or cost of your card, if your opponent's vanguard is deleted, look at the top card of your deck, call it to {RC}, and it gets {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}：あなたのカードの、効果かコストで、このユニットが{RC}から退却した時、相手のヴァンガードがデリートされているなら、あなたの山札の上から１枚見て、{RC}にコールし、そのターン中、{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Alien"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "GCB06_045EN",
+    "base_score": 173
+  }
+}

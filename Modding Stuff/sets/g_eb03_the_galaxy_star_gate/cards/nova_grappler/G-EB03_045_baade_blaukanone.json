@@ -1,0 +1,74 @@
+{
+  "code": "G-EB03/045",
+  "id": 26245,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Baade Blaukanone",
+  "name_jp": "バーデ・ブラウカノーネ",
+  "reading_jp": "バーデ・ブラウカノーネ",
+  "flavor": "",
+  "illustrator": "石田バル",
+  "art": "../../art/printed/G-EB03_045_en.png",
+  "art_jp": "../../art/printed/G-EB03_045_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17472#0",
+      "_note": "Super mod row G-EB03/045#0 (their card 17472), imported as is",
+      "text": "{CONT}{{RC}}:If the number of cards in your damage zone is more than or equal to the number of cards in your opponent's damage zone, this unit gets {POWER}2000.",
+      "text_jp": "{CONT}【{RC}】：あなたのダメージゾーンの枚数が相手のダメージゾーンの枚数以上なら、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:17472#1",
+      "_note": "Super mod row G-EB03/045#1 (their card 17472), imported as is; remapped steps[2].conditions[0].filter = 913, steps[2].conditions[0].filter_value = 256, steps[2].conditions[0].filter2_value = 260, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "steps[2].conditions[0].filter": 913,
+        "steps[2].conditions[0].filter_value": 256,
+        "steps[2].conditions[0].filter2_value": 260,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{ACT}{{RC}}{1/TURN}{GB:1}:{CB:1} Reveal the top card of your deck, and put it into your damage zone face down. If you put a card with \"Blau\" in its card name, this unit gets {POWER}5000 until end of turn, and at the end of that turn, choose a card from your damage zone, and heal it.",
+      "text_jp": "{ACT}【{RC}】{1/TURN}{GB:1}：[{CB:1}]あなたの山札の上から１枚公開し、ダメージゾーンに裏で置く。「ブラウ」を含むカードを置いたら、そのターン中、このユニットの{POWER}5000し、そのターンの終了時、あなたのダメージゾーンから１枚選び、回復する。",
+      "_hand": true
+    },
+    {
+      "from": "super:17472#2",
+      "_note": "Super mod hidden row G-EB03/045#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "geb03_045",
+    "base_score": 209
+  }
+}

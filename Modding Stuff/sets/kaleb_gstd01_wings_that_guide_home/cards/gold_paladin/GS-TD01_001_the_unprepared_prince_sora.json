@@ -1,0 +1,123 @@
+{
+  "code": "GS-TD01/001",
+  "id": 27901,
+  "base": "BT09/006",
+  "ability_table": "BT09",
+  "name": "The Unprepared Prince, Sora",
+  "name_jp": "The Unprepared Prince, Sora",
+  "reading_jp": "The Unprepared Prince, Sora",
+  "flavor": "",
+  "illustrator": "Mooshra",
+  "art": "../../art/printed/GS-TD01_001_en.png",
+  "art_jp": "../../art/printed/GS-TD01_001_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 9,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB03/014#1",
+      "set": {
+        "steps[0].effects[0].target_number": 4,
+        "steps[1].selects[0].number": "0x10002",
+        "steps[1].selects[0].place": 1,
+        "steps[1].selects[0].chooser": 256,
+        "steps[1].selects[0].filters": 0,
+        "steps[1].selects[0].filter": 0,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[2].effects[0].target": 1,
+        "triggers[0].join": 1,
+        "triggers[0].event": 3,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "circle_count": 1,
+        "circle": 1,
+        "flags": "0x10000",
+        "steps[0].costs[0].cost": "0x10001",
+        "keyword": 16,
+        "steps[1].effects[1].target": "0x1f0000",
+        "steps[1].effects[1].amount": 2794,
+        "steps[1].effects[1].duration": 1,
+        "steps[1].effects_count": 2
+      },
+      "clear": [
+        "steps[0].conditions[0]",
+        "steps[2].selects[0]"
+      ],
+      "entries": {
+        "steps[2].effects[0]": "BT04/002#0:steps[0].effects[1]",
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[1].effects[1]": "BT09/092#0:steps[0].effects[0]"
+      },
+      "_note": "EB03/014#1's look / call / shuffle on event 3 (this unit attacks, EB02/008#0) on VC, [CB1], GB2; the called unit (0x1f0000) + number 2794 (kaleb_clan.c: 2000 x the different printed clans among your <<Tetsugai>> units) until end of turn: EB03/014#1's three steps: look at the top 4, up to 2 card called to open RCs, the rest stay (the deck is shuffled); Generation Break 2 = keyword 16",
+      "_close": "exact (number 2794, kaleb_clan.c)",
+      "text": "{AUTO}{{VC}}{GB:2}:When this unit attacks, {COST}[{CB:1}], look at four cards from the top of your deck, call up to one card from among them to {RC}, that unit gets {POWER}2000 for each of your <<Tetsugai>> units with one or more different clans from each other until end of turn, and shuffle your deck.",
+      "text_jp": "{AUTO}{{VC}}{GB:2}:When this unit attacks, {COST}[{CB:1}], look at four cards from the top of your deck, call up to one card from among them to {RC}, that unit gets {POWER}2000 for each of your <<Tetsugai>> units with one or more different clans from each other until end of turn, and shuffle your deck.",
+      "_hand": true
+    },
+    {
+      "from": "EB03/014#1",
+      "set": {
+        "steps[0].effects[0].target_number": 3,
+        "steps[1].selects[0].number": "0x10002",
+        "steps[1].selects[0].place": 1,
+        "steps[1].selects[0].chooser": 256,
+        "steps[1].selects[0].filters": 0,
+        "steps[1].selects[0].filter": 0,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[2].effects[0].target": 1,
+        "circle_count": 1,
+        "circle": 1,
+        "flags": 1,
+        "steps[0].costs[0].cost": "0x20002",
+        "triggers[0].join": 2,
+        "triggers[0].scope": 1,
+        "triggers[0].event": 1,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "triggers[1].join": 2,
+        "triggers[1].scope": 0,
+        "triggers[1].event": 2799
+      },
+      "clear": [
+        "steps[0].conditions[0]",
+        "steps[2].selects[0]"
+      ],
+      "entries": {
+        "steps[2].effects[0]": "BT04/002#0:steps[0].effects[1]",
+        "steps[0].costs[0]": "PR/0005#0:steps[0].costs[0]"
+      },
+      "_note": "EB03/014#1's three steps: look at the top 3, up to 2 card called to open RCs, the rest stay (the deck is shuffled); [SB2], 1/Turn on VC; triggers: placed on VC (event 1 scope 1, the base's name filter cleared) OR 2799 (your G unit placed in your Stride Step)",
+      "_close": "exact (event 2799, kaleb_xaccess.c)",
+      "text": "{AUTO}{{VC}}{1/TURN}:When this unit is placed on {VC} or when your G unit is placed on your circles during your Stride Step, {COST}[{SB:2}], look at three cards from the top of your deck, call up to one from among them to {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}{{VC}}{1/TURN}:When this unit is placed on {VC} or when your G unit is placed on your circles during your Stride Step, {COST}[{SB:2}], look at three cards from the top of your deck, call up to one from among them to {RC}, and shuffle your deck.",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "",
+    "base_score": 209
+  }
+}

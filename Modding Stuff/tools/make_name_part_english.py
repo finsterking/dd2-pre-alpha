@@ -22,7 +22,7 @@ import tbb  # noqa: E402
 
 OUT = GAME / "modloader" / "native" / "retail_fragment_english_all.h"
 # the same table for the donor engine (name_parts_en.c): the loader's repair is not installed in donor mode
-OUT_ENGINE = GAME / "mods" / "shared" / "native" / "donor_bt10_111" / "name_part_english.h"
+OUT_ENGINE = GAME / "Modding Stuff" / "engine" / "src" / "name_part_english.h"
 # English column -> the spelling the card names use (checked below like every other entry)
 FIXES = {72: "Blue Deathster", 80: "Asturm", 81: "Sarevsael", 82: "Cristianos", 83: "Marlean", 86: "Ominagruzio",
          88: "Evil Eye", 96: "Shieldfisher", 98: "Blazing Heavenly", 111: "Direful Doll", 168: "Death Army",

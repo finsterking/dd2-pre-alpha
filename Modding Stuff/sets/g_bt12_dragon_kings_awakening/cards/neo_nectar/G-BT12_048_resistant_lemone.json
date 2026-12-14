@@ -1,0 +1,109 @@
+{
+  "code": "G-BT12/048",
+  "id": 24798,
+  "base": "BT05/011",
+  "ability_table": "BT09",
+  "name": "Resistant Lemone",
+  "name_jp": "レジスタント・レモーネ",
+  "reading_jp": "レジスタント・レモーネ",
+  "flavor": "",
+  "illustrator": "筒井海砂",
+  "art": "../../art/printed/G-BT12_048_en.png",
+  "art_jp": "../../art/printed/G-BT12_048_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 51,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16850#0",
+      "_note": "Super mod row G-BT12/048#0 (their card 16850), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:16850#1",
+      "_note": "Super mod row G-BT12/048#1 (their card 16850), imported as is",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {GC} from hand during the battle that your vanguard was attacked, you may pay the cost. If you do, call five cards from the top of your deck to {GC}.",
+      "text_jp": "{AUTO}：[{CB:1}]あなたのヴァンガードがアタックされたバトル中、このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたの山札の上から５枚を{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "kind": 2,
+        "circle_count": 0,
+        "circle": 0,
+        "triggers[0].join": 1,
+        "triggers[0].event": 6,
+        "flags": 65536,
+        "steps": 3,
+        "steps[0].conditions_count": 0,
+        "steps[0].costs_count": 1,
+        "steps[0].costs[0].zone": 393217,
+        "steps[0].costs[0].cost": 65547,
+        "steps[0].selects_count": 1,
+        "steps[0].selects[0].zone": 6225926,
+        "steps[0].selects[0].number": 65537,
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects_count": 0,
+        "steps[1].conditions_count": 1,
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[0].zone": 65567,
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].filter": 913,
+        "steps[1].conditions[0].filter_value": 0,
+        "steps[1].costs_count": 0,
+        "steps[1].selects_count": 0,
+        "steps[1].effects_count": 1,
+        "steps[1].effects[0].target": 1638401,
+        "steps[1].effects[0].target_number": 2,
+        "steps[1].effects[0].action": 8,
+        "steps[2].conditions_count": 1,
+        "steps[2].conditions[0].kind": 5,
+        "steps[2].conditions[0].zone": 65567,
+        "steps[2].conditions[0].filters": 1,
+        "steps[2].conditions[0].filter": 913,
+        "steps[2].conditions[0].filter_value": 0,
+        "steps[2].costs_count": 0,
+        "steps[2].selects_count": 0,
+        "steps[2].effects_count": 1,
+        "steps[2].effects[0].target": 1966080,
+        "steps[2].effects[0].action": 136
+      },
+      "_note": "AUTO, placed on GC (6), may pay [a drop card to the deck bottom (0x1000B)]. Step 0: choose one of your other guardians (0x5F0006). Steps 1-2: if you have another unit with that unit's name (kind 5 on 0x1001F + 913 NOT select 0's card): reveal the top two (8) and call them to GC (136 FightActCallGuardian on the revealed cards)",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "_close": "near: the two cards are revealed on the way; 'other units' = your units on VC / RC (0x1001F), another same-name guardian on GC is not seen",
+      "text": "{AUTO}:[Choose a card from your drop zone, and put it on the bottom of your deck] When this unit is placed on {GC}, you may pay the cost. If you do, choose one of your other guardians, and if you have other units with the same card name as that unit, call two cards from the top of your deck to {GC}.",
+      "text_jp": "{AUTO}：[あなたのドロップゾーンから１枚選び、山札の下に置く]このユニットが{GC}に登場した時、コストを払ってよい。払ったら、あなたの他のガーディアンを１枚選び、そのユニットと同名のあなたの他のユニットがいるなら、山札の上から２枚を{GC}にコールする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dryad"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT12_048EN",
+    "base_score": 203
+  }
+}

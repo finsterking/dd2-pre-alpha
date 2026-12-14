@@ -1,0 +1,77 @@
+{
+  "code": "G-EB03/029",
+  "id": 26229,
+  "base": "BT02/019",
+  "ability_table": "BT09",
+  "name": "Varuna Blauwand",
+  "name_jp": "ヴァルナ・ブラウヴァント",
+  "reading_jp": "ヴァルナ・ブラウヴァント",
+  "flavor": "",
+  "illustrator": "天城 望",
+  "art": "../../art/printed/G-EB03_029_en.png",
+  "art_jp": "../../art/printed/G-EB03_029_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17456#0",
+      "_note": "Super mod row G-EB03/029#0 (their card 17456), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:17456#1",
+      "_note": "Super mod row G-EB03/029#1 (their card 17456), imported as is; remapped steps[0].selects[0].filter_value = 260, steps[1].selects[0].filter_value = 260",
+      "set": {
+        "steps[0].selects[0].filter_value": 260,
+        "steps[1].selects[0].filter_value": 260
+      },
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC}, you may pay the cost. If you do, choose one of your units with \"Blau\" in its card name, and it cannot be hit until end of that battle. If you have a sentinel in your drop zone, choose up to one of your rear-guards with \"Blau\" in its card name, and until end of turn, it gets \"{CONT}{{RC}}:Resist\" and \"{CONT}{{RC}}:This unit cannot be hit.\".",
+      "text_jp": "{AUTO}：[あなたの手札から１枚選び、捨てる]このユニットが{GC}に登場した時、コストを払ってよい。払ったら、あなたの「ブラウ」を含むユニットを１枚選び、そのバトル中、ヒットされない。あなたのドロップゾーンに守護者があるなら、あなたの「ブラウ」を含むリアガードを１枚まで選び、そのターン中、『{CONT}【{RC}】：抵抗』と『{CONT}【{RC}】：このユニットはヒットされない。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:17456#2",
+      "_note": "Super mod hidden row G-EB03/029#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:17456#3",
+      "_note": "Super mod hidden row G-EB03/029#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "geb03_029",
+    "base_score": 203
+  }
+}

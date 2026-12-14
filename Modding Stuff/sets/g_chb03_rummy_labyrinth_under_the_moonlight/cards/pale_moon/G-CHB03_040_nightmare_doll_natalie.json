@@ -1,0 +1,82 @@
+{
+  "code": "G-CHB03/040",
+  "id": 24440,
+  "base": "BT09/102",
+  "ability_table": "BT09",
+  "name": "Nightmare Doll, Natalie",
+  "name_jp": "ナイトメアドール なたりー",
+  "reading_jp": "ナイトメアドール なたりー",
+  "flavor": "",
+  "illustrator": "箱",
+  "art": "../../art/printed/G-CHB03_040_en.png",
+  "art_jp": "../../art/printed/G-CHB03_040_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 64,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15925#0",
+      "_note": "Super mod row G-CHB03/040#0 (their card 15925), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:15925#1",
+      "set": {
+        "steps[3].conditions[0].filter_value": 463,
+        "steps[4].conditions[0].filter_value": 463,
+        "steps[3].conditions[0].kind": 7,
+        "steps[3].conditions[0].zone": "0x580001",
+        "steps[3].conditions[0].filters": 2,
+        "steps[3].conditions[0].filter": 2,
+        "steps[3].conditions[0].filter2": 3,
+        "steps[3].conditions[0].filter2_value": 24440,
+        "steps[3].conditions[0].grade": 0,
+        "steps[3].conditions[0].subject_value": 0,
+        "steps[3].conditions[0].count": 1,
+        "steps[3].conditions[0].count_compare": 1,
+        "steps[4].conditions[0].kind": 7,
+        "steps[4].conditions[0].zone": "0x580001",
+        "steps[4].conditions[0].filters": 2,
+        "steps[4].conditions[0].filter": 2,
+        "steps[4].conditions[0].filter2": 3,
+        "steps[4].conditions[0].filter2_value": 24440,
+        "steps[4].conditions[0].grade": 0,
+        "steps[4].conditions[0].subject_value": 0,
+        "steps[4].conditions[0].count": 1,
+        "steps[4].conditions[0].count_compare": 1
+      },
+      "_note": "[CB1 & this unit into the soul] look at three (9), one into the soul (22), two to the bottom (41); then if a Nightmare Doll (part 463) is among the cards this ability put into the soul (zone high 0x58: result type 0xE) other than a Natalie (filter 3 id 24440: the cost card is one), look at three more, one into the soul, shuffle (steps 3 + 4, the same condition each)",
+      "_close": "near: a Natalie put into the soul by the effect does not count (the cost puts this Natalie into the soul too, and the result list cannot tell the two apart); the other 3 Nightmare Doll names count",
+      "text": "{ACT}{{RC}}:[{CB:1} & Put this unit into your soul] Look at three cards from the top of your deck, put one card from among them into your soul, and put two cards from among them on the bottom of your deck in any order. If you put a card with \"Nightmare Doll\" in its card name into your soul, look at three cards from the top of your deck, put one card from among them into your soul, and shuffle your deck.",
+      "text_jp": "{ACT}【{RC}】：[{CB:1}，このユニットをソウルに置く]あなたの山札の上から３枚見て、１枚をソウルに置き、２枚を山札の下に好きな順番で置く。「ナイトメアドール」を含むカードをあなたのソウルに置いたら、山札の上から３枚見て、１枚をソウルに置き、山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Workeroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCHB03_040EN",
+    "base_score": 209
+  }
+}

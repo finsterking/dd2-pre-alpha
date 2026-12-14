@@ -1,0 +1,41 @@
+# G-EB03 from the Super mod's rows
+
+imported: 109, flagged: 31, hidden imported: 20, hidden flagged: 2, auto: stride grade +2: 2, kind count differs: 2
+
+- G-EB03/001 #1 Zeroth Dragon of Destroy Star, Stark: 17428#1: numbers our cards never use: action 687
+- G-EB03/001 hidden row 2: numbers our cards never use: cond 454
+- G-EB03/002 #2 Winning Champ, Victor: 17429#2: action 905 amount 1 / -14: no mapping
+- G-EB03/005 #1 Zubat Battler, Victor: 17432#1: cond 808 subject_value 7 count 1 cmp 1: no mapping
+- G-EB03/007 #0 Bravest Viktor, Grandgallop: 17434#0: filter 9 value 0x2040002 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-EB03/008 #0 Super Dimensional Robo, Dainexus: 17435#0: numbers our cards never use: action 983
+- G-EB03/009 #0 Ideal Ego Messiah: 17436#0: numbers our cards never use: cost 990
+- G-EB03/014 #0 Arago Blauenergie: 17441#0: event 1963: named G guardian (no name in the text) not found
+- G-EB03/018 #0 Dimensional Robo Outfitter, Cassie: 17445#0: event 1963: named G guardian (no name in the text) not found
+- G-EB03/020 #1 Death Star-vader, Chaos Universe Alththani: 17447#1: cond 808 subject_value 242 count 2 cmp 4: no mapping; cond 808 subject_value 242 count 2 cmp 4: no mapping
+- G-EB03/021 #0 Hack Deletor, Greigiil: 17448#0: filter 9 0x2000002 in steps[1].conditions[0]: by hand
+- G-EB03/021 #1 Hack Deletor, Greigiil: 17448#1: cond 802 sub-condition 9: no mapping
+- G-EB03/022 #0 Star-vader, Magellanic Stream: 17449#0: event 1963: named G guardian (no name in the text) not found
+- G-EB03/024 #2 Meteokaiser, Dogantitan: 17451#2: numbers our cards never use: action 1306
+- G-EB03/025 #0 Extreme Battler, Sever-temper: 17452#0: 905 on zone 0x210000 with amount2 -16: a select mode, not a count, by hand
+- G-EB03/030 hidden row 2: 905 on zone 0x210000 with amount2 -17: a select mode, not a count, by hand
+- G-EB03/035 #0 Dimensional Robo, Daisupporter: 17462#0: 833 limited to some G units (their replace filter): retail 206 has no such limit, by hand; numbers our cards never use: action 1309
+- G-EB03/037 #1 Large Wheel of the Cosmos, Cosmo Wreath: 17464#1: cond 808 subject_value 242 count 1 cmp 1: no mapping
+- G-EB03/040 #0 Racer Deletor, Baird: 17467#0: cond 802 sub-condition 9: no mapping
+- G-EB03/043 #1 Lurk Deletor, Elinge: 17470#1: cond 802 sub-condition 9: no mapping
+- G-EB03/055 #0 Saar Blauglanz: 17482#0: numbers our cards never use: action 1306
+- G-EB03/060 #0 Dimensional Robo, Daicrusher: 17487#0: cond 808 subject_value 7 count 1 cmp 1: no mapping
+- G-EB03/065 #1 Dimensional Robo Pilot, Matthew: 17492#1: action 905 amount 2 / -15: no mapping
+- G-EB03/070 #0 Lady Bomber of the Magnetic Storm: 17497#0: numbers our cards never use: cost 990
+- G-EB03/071 #0 Star-vader, Vela Junior Dragon: 17498#0: numbers our cards never use: action 914
+- G-EB03/071 #1 Star-vader, Vela Junior Dragon: 17498#1: numbers our cards never use: action 1314
+- G-EB03/Re:01 Extreme Battler, Break-pass: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-EB03/Re:01: old-text trigger, their first AUTO 17504#0 imported
+- G-EB03/Re:02 Cosmic Hero, Grandbeat: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-EB03/Re:02: old-text trigger, their first AUTO 17505#0 imported
+- G-EB03/S01 #1 Zubat Battler, Victor: 17507#1: cond 808 subject_value 7 count 1 cmp 1: no mapping
+- G-EB03/S03 #0 Bravest Viktor, Grandgallop: 17509#0: filter 9 value 0x2040002 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-EB03/S04 #0 Super Dimensional Robo, Dainexus: 17510#0: numbers our cards never use: action 983
+- G-EB03/S05 #0 Ideal Ego Messiah: 17511#0: numbers our cards never use: cost 990
+- G-EB03/S11 #1 Death Star-vader, Chaos Universe Alththani: 17517#1: cond 808 subject_value 242 count 2 cmp 4: no mapping; cond 808 subject_value 242 count 2 cmp 4: no mapping
+- G-EB03/S12 #0 Hack Deletor, Greigiil: 17518#0: filter 9 0x2000002 in steps[1].conditions[0]: by hand
+- G-EB03/S12 #1 Hack Deletor, Greigiil: 17518#1: cond 802 sub-condition 9: no mapping

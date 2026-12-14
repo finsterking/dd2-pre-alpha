@@ -34,13 +34,22 @@
       "_hand": true
     },
     {
-      "from": "D-BT05/039#1",
-      "set": {
-        "keyword": 0
+      "from": "super:15569#1",
+      "steps": {
+        "1": "super:31108#1:1",
+        "2": "super:15569#1:1"
       },
-      "_fallback": true,
-      "_note": "text only: Super row 15569#1 flagged",
-      "_close": "INEXACT: text only (cond 808 subject_value 15 count 3 cmp 1: no mapping; numbers our cards never use: action 909)",
+      "set": {
+        "steps": 3,
+        "steps[0].effects_count": 1,
+        "steps[1].selects[0].zone": "0x7d0018",
+        "steps[1].selects[0].number": 62390273,
+        "steps[1].effects[0].action": 20,
+        "steps[2].conditions[0].kind": 1082,
+        "steps[2].conditions[0].subject_value": 0
+      },
+      "_note": "Super row 15569#1 (ACT VC 1/turn, Ritual 5 = keyword 22 1/5, CB1 + SB1 + G card face up: retire up to five grade 1 RGs; the opponent puts that many cards from hand / RC into the drop (952, zone 0x7D0018, action 20); 3+ rear-guards retired in total (1082) -> draw 1)",
+      "_close": "exact (keyword 22 1/5; 952 / 1082 G test engine, FC03/010 shape; zone 0x7D0018 RC + hand probed in vgsim, not yet in game)",
       "text": "{ACT}{{VC}}{1/TURN}Ritual 5 (Active if there are five or more grade 1 cards in your drop zone):[[{CB:1} & {SB:1} & Choose a face down card from your G zone, and turn it face up] Choose up to five of your grade 1 rear-guards, retire them, and for each rear-guard retired by this effect, your opponent chooses a card from his or her hand or rear-guards, and puts it into the drop zone. If a total of three or more rear-guards were put into the drop zone by both fighters with this effect,, you draw a card.",
       "text_jp": "{ACT}【{VC}】{1/TURN}儀式５（あなたのドロップゾーンにグレード１が５枚以上で有効）：[{CB:1}，{SB:1}，あなたのＧゾーンから裏のカードを１枚選び、表にする]あなたのグレード１のリアガードを５枚まで選び、退却させ、退却させたユニット１枚につき、相手は自分の、手札かリアガードを１枚選び、ドロップゾーンに置く。この効果でお互いのリアガードが合計３枚以上ドロップゾーンに置かれたら、あなたは１枚引く。",
       "_hand": true

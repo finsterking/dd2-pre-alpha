@@ -1,0 +1,81 @@
+{
+  "code": "GS-TD01/010",
+  "id": 27910,
+  "base": "BT09/034",
+  "ability_table": "BT09",
+  "name": "Support Blade, Ino",
+  "name_jp": "Support Blade, Ino",
+  "reading_jp": "Support Blade, Ino",
+  "flavor": "",
+  "illustrator": "Mooshra",
+  "art": "../../art/printed/GS-TD01_010_en.png",
+  "art_jp": "../../art/printed/GS-TD01_010_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 9,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-LBT03/015#1",
+      "clear": [
+        "steps[0].conditions[0]",
+        "steps[0].costs[1]",
+        "steps[1].selects[0]"
+      ],
+      "set": {
+        "circle_count": 1,
+        "circle": 5,
+        "keyword": 0,
+        "active_kind": 0,
+        "active_subject": 0,
+        "active_value": 0,
+        "steps": 1,
+        "steps[0].conditions_count": 0,
+        "steps[0].costs_count": 1,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].action": 918,
+        "steps[0].effects[1].amount": 1,
+        "steps[0].effects[1].amount2": 1000,
+        "steps[0].effects[1].duration": 1,
+        "steps[0].effects[1].cond_kind": 0,
+        "steps[0].effects[1].cond_zone": "0x10006",
+        "steps[0].effects[1].cond_filters": 1,
+        "steps[0].effects[1].cond_filter": 931,
+        "steps[0].effects[1].cond_filter_value": 13
+      },
+      "entries": {
+        "steps[0].effects[1]": "BT02/056#0:steps[0].effects[0]"
+      },
+      "_note": "D-LBT03/015#1 (event 129: end of the battle your vanguard attacked, CB1, STAND this unit) on a back row RC (circle 5), without its Michu gate / extra cost / exchange step; + action 918: +1000 until end of turn per other unit of yours (0x10006) whose printed clan is not Nova Grappler (filter 931)",
+      "_close": "exact (918 + filter 931)",
+      "text": "{AUTO}{Back Row {RC}}:At the end of the battle your vanguard attacked, {COST}[{CB:1}], {STAND} this unit, and it gets {POWER}1000 for each of your other units with a different clan than this unit until end of turn.",
+      "text_jp": "{AUTO}{Back Row {RC}}:At the end of the battle your vanguard attacked, {COST}[{CB:1}], {STAND} this unit, and it gets {POWER}1000 for each of your other units with a different clan than this unit until end of turn.",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "",
+    "base_score": 209
+  }
+}

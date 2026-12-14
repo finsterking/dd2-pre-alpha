@@ -28,15 +28,25 @@
   "abilities": [
     {
       "from": "super:15594#0",
-      "_note": "Super mod row G-BT10/024#0 (their card 15594), imported as is; remapped triggers[0].filter2 = 8, triggers[0].filter2_value = 57, triggers[1].filter2 = 8, triggers[1].filter2_value = 57, steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002",
       "set": {
         "triggers[0].filter2": 8,
         "triggers[0].filter2_value": 57,
-        "triggers[1].filter2": 8,
-        "triggers[1].filter2_value": 57,
+        "triggers[1].filter2": 0,
+        "triggers[1].filter2_value": 0,
         "steps[0].conditions[0].kind": 7,
-        "steps[0].conditions[0].zone": "0x470002"
+        "steps[0].conditions[0].zone": "0x470002",
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": "0x0",
+        "triggers[0].join": 1,
+        "triggers[1].join": 0,
+        "triggers[1].event": 0,
+        "triggers[1].grade": 0,
+        "triggers[1].filters": 0,
+        "triggers[1].filter": 0,
+        "triggers[1].filter_value": 0
       },
+      "_note": "Super row 15594#0 (RC GB1, SB1 + retire this: your grade 2 rear-guard with Brave retired (415) -> return it to hand)",
+      "_close": "INEXACT: 'or GC' is missing (their event 499 sub-event; no native 'your unit retired from GC' event, g-engine)",
       "text": "{AUTO}{{RC}}{GB:1}:[{SB:1} & Retire this unit] When your grade 2 unit with the brave ability is retired from {RC} or {GC}, you may pay the cost. If you do, return that card to your hand.",
       "text_jp": "{AUTO}【{RC}】{GB:1}：[{SB:1}，このユニットを退却させる]あなたの勇敢能力を持つグレード２のユニットが、{RC}か{GC}から退却した時、コストを払ってよい。払ったら、そのカードを手札に戻す。",
       "_hand": true

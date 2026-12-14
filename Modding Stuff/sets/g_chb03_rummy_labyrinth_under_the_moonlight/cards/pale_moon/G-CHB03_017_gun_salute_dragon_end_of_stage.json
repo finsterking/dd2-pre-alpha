@@ -1,0 +1,86 @@
+{
+  "code": "G-CHB03/017",
+  "id": 24417,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Gun Salute Dragon, End of Stage",
+  "name_jp": "祝砲竜 エンド・オブ・ステージ",
+  "reading_jp": "祝砲竜 エンド・オブ・ステージ",
+  "flavor": "",
+  "illustrator": "DESIGN: 伊藤彰 ILLUST: 伊藤未生",
+  "art": "../../art/printed/G-CHB03_017_en.png",
+  "art_jp": "../../art/printed/G-CHB03_017_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15902#0",
+      "_note": "Super mod row G-CHB03/017#0 (their card 15902), imported as is",
+      "text": "{AUTO}:When this unit is placed on {VC} and rides a grade 3 unit, until end of turn, it gets \"{AUTO}{{VC}}:[{CB:2} & Choose four of your rear-guards, and put them into your soul] At the end of the battle that this unit attacked, if you do not have any cards in your soul, you may pay the cost. If you do, {STAND} this unit.\".",
+      "text_jp": "{AUTO}：このユニットがグレード３のユニットにライドして{VC}に登場した時、そのターン中、このユニットは『{AUTO}【{VC}】：[{CB:2}，あなたのリアガードを４枚選び、ソウルに置く]このユニットがアタックしたバトルの終了時、あなたのソウルがないなら、コストを払ってよい。払ったら、このユニットを{STAND}する。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:15902#1",
+      "set": {
+        "steps[1].conditions_count": 1,
+        "steps[1].conditions[0].kind": 1080,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].filters": 0,
+        "steps[1].conditions[0].filter": 0,
+        "steps[1].conditions[0].filter_value": 0,
+        "steps[1].conditions[0].count": 1,
+        "steps[1].conditions[0].count_compare": 1,
+        "steps[1].effects[0].action": 918,
+        "steps[1].effects[0].amount": 1,
+        "steps[1].effects[0].amount2": 5000,
+        "steps[1].effects[0].duration": 2,
+        "steps[1].effects[0].cond_count": 956,
+        "steps[1].effects[0].cond_zone": 0,
+        "steps[1].effects[0].cond_grade": 0,
+        "steps[1].effects[0].cond_kind": 0,
+        "steps[1].effects[0].cond_filters": 0,
+        "steps[1].effects[0].cond_filter": 0,
+        "steps[1].effects[0].cond_filter_value": 0
+      },
+      "_note": "attacks a vanguard (event 12): you may put all of your soul into the drop (20 on 0x80001); if you do (1080 >= 1): +5000 x the cards this ability put into the drop (918 stat 1, amount2 5000, number 956 = store type 4) until end of that battle (duration 2)",
+      "text": "{AUTO}{{VC}}:When this unit attacks a vanguard, you may put all the cards from your soul into your drop zone. If you do, this unit gets {POWER}5000 for each card put into the drop zone until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：このユニットがヴァンガードにアタックした時、あなたのソウルすべてをドロップゾーンに置いてよい。置いたら、そのドロップゾーンに置かれたカード１枚につき、そのバトル中、このユニットの{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "super:15902#2",
+      "_note": "Super mod hidden row G-CHB03/017#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCHB03_017EN",
+    "base_score": 209
+  }
+}

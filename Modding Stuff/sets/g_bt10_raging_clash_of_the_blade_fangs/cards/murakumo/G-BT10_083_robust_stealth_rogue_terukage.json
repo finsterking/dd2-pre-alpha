@@ -49,7 +49,11 @@
     },
     {
       "from": "super:15745#3",
-      "_note": "Super mod hidden row G-BT10/083#3 (granted)",
+      "_note": "Super mod hidden row G-BT10/083#3 (granted by #1, action 18): '{CONT}{RC}: Resist' = action 14 on this unit (status 8 CannotChoice)",
+      "set": {
+        "steps[0].effects[0].action": 14
+      },
+      "_close": "exact (checked by the tools: vgsim row_reach + test_c2_keywords Resist; not seen in game)",
       "text": "",
       "text_jp": "",
       "_hidden": true,

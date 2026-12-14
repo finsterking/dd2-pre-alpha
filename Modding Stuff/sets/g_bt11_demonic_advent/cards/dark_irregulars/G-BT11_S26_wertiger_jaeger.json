@@ -1,0 +1,87 @@
+{
+  "code": "G-BT11/S26",
+  "id": 25646,
+  "base": "BT07/019",
+  "ability_table": "BT09",
+  "name": "Wertiger Jaeger",
+  "name_jp": "ヴェアティーゲル・イェーガー",
+  "reading_jp": "ヴェアティーゲル・イェーガー",
+  "flavor": "",
+  "illustrator": "DESIGN: 伊藤彰 ILLUST: ひがし",
+  "art": "../../art/printed/G-BT11_S26_en.png",
+  "art_jp": "../../art/printed/G-BT11_S26_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 65,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16318#0",
+      "set": {
+        "triggers[0].event": 403,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].conditions[0].kind": 1011,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 0,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].subject": 0,
+        "steps[0].conditions[1].subject_value": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].conditions[1].grade": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0
+      },
+      "_note": "Super row 16318#0 (their 499 sub-event 4 + 802 sub 20) on test event 1958 (your card put into your soul, any cause) + trigger filter 1 = this card's id, during your turn [CB1]: draw",
+      "_close": "exact (retail 403: this card put into your soul by your card's effect or cost during your turn, DZ-BT05/115)",
+      "text": "{AUTO}:[{CB:1}] When this card is put into your soul for the effect or cost of your card during your turn, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}：[{CB:1}]あなたのターン中、カードの効果かコストで、このカードがソウルに置かれた時、コストを払ってよい。払ったら、１枚引く。",
+      "_hand": true
+    },
+    {
+      "from": "super:16318#1",
+      "_note": "Super mod row G-BT11/043#1 (their card 16318), imported as is; remapped steps[0].conditions[0].kind = 1000, steps[0].conditions[0].zone = 0, steps[0].conditions[0].subject = 70",
+      "set": {
+        "steps[0].conditions[0].kind": 1000,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].subject": 70
+      },
+      "text": "{ACT}(Soul)Darkness (Active if cards have been put into your soul during this turn):[{CB:1} & Choose a card from your hand, and discard it] If the number of cards in your soul is six or more, {SC:1}, then, if the number of cards in your soul is ten or more, put this card into your hand.",
+      "text_jp": "{ACT}【ソウル】深闇（このターン中、あなたのソウルにカードが置かれているなら有効）：[{CB:1}，あなたの手札から１枚選び、捨てる]あなたのソウルが６枚以上なら、{SC:1}し、さらに、ソウルが10枚以上なら、このカードを手札に加える。",
+      "_hand": true
+    },
+    {
+      "from": "super:16318#2",
+      "_note": "Super mod row G-BT11/043#2 (their card 16318), imported as is; remapped steps[0].conditions[0].filter = 8, steps[0].conditions[0].filter_value = 55, steps[0].effects[0].action = 206, steps[0].effects[0].amount = 3, steps[0].effects[0].amount2 = 0",
+      "set": {
+        "steps[0].conditions[0].filter": 8,
+        "steps[0].conditions[0].filter_value": 55,
+        "steps[0].effects[0].action": 206,
+        "steps[0].effects[0].amount": 3,
+        "steps[0].effects[0].amount2": 0
+      },
+      "text": "{CONT}(Hand):While you are paying the cost for {i:30}, if the number of cards in your soul with the darkness ability is two or more, this card gets grade+2.",
+      "text_jp": "{CONT}【手札】：あなたが{i:30}のコストを払う際、あなたのソウルに深闇能力を持つカードが２枚以上なら、このカードのグレード＋２。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT11/043"
+}

@@ -35,9 +35,10 @@
     },
     {
       "from": "super:5403#3",
-      "_note": "Super mod row G-FC01/033#3 (their card 5403), imported as is; granted row 4 -> ours 2",
+      "_note": "Super mod row G-FC01/033#3 (their card 5403), imported as is; granted row 4 -> ours 2. 2026-12-07: optional flag 0x10000 (\"you may pay the cost\"; Super FIX6x Tachikaze sweep)",
       "set": {
-        "steps[0].effects[0].amount": 2
+        "steps[0].effects[0].amount": 2,
+        "flags": "0x10000"
       },
       "text": "{AUTO}{{VC}}:[Choose one of your rear-guards, and retire it] When this unit attacks a vanguard, you may pay the cost. If you do, until end of that battle, this unit gets {POWER}5000, and \"{AUTO}{{VC}}:When this unit's attack hits a vanguard, choose one of your opponent's rear-guards, and retire it.\".",
       "text_jp": "{AUTO}【{VC}】：[あなたのリアガードを１枚選び、退却させる]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}5000し、『{AUTO}【{VC}】：このユニットのアタックがヴァンガードにヒットした時、相手のリアガードを１枚選び、退却させる。』を得る。",

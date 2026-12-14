@@ -1,0 +1,98 @@
+{
+  "code": "GS-TD02/010",
+  "id": 27930,
+  "base": "BT09/034",
+  "ability_table": "BT09",
+  "name": "Death Army That Guy",
+  "name_jp": "Death Army That Guy",
+  "reading_jp": "Death Army That Guy",
+  "flavor": "",
+  "illustrator": "Hirokorin",
+  "art": "../../art/printed/GS-TD02_010_en.png",
+  "art_jp": "../../art/printed/GS-TD02_010_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 58,
+    "rarity": 7,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-BT06/091#0",
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].effects[1]": "D-BT06/091#0:steps[0].effects[0]",
+        "steps[1].conditions[0]": "BT02/056#0:steps[0].conditions[0]",
+        "steps[1].effects[0]": "BT01/029#1:steps[0].effects[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "steps[0].costs_count": 0,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].kind": 2790,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 1,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps[0].selects[0].place": 7,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[0].target": 1,
+        "steps[0].effects[0].action": 2791,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].amount2": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].action": 29,
+        "steps": 2,
+        "steps[1].conditions_count": 1,
+        "steps[1].effects_count": 1,
+        "steps[1].conditions[0].zone": "0x1000a",
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].filter": 2,
+        "steps[1].conditions[0].filter_value": 535,
+        "steps[1].conditions[0].grade": 0,
+        "steps[1].conditions[0].grade_compare": 0,
+        "steps[1].effects[0].target": "0x210000",
+        "steps[1].effects[0].action": 17,
+        "steps[1].effects[0].amount": 0,
+        "steps[1].effects[0].amount2": 0,
+        "steps[1].effects[0].duration": 0,
+        "keyword": 15
+      },
+      "_note": "D-BT06/091#0 (discarded from your hand during your turn: event 22; call this card as {REST}) to a back row {RC} (select place 7, DZ-BT05/022#0); the [remove a Point Counter] cost = condition 2790 >= 1 + action 2791 first; step 1: a \"Death Army\" unit in this unit's column -> STAND this unit; Generation Break 1 = keyword 15",
+      "_close": "APPROX: 'remove one of your Point Counters' is an effect after the 'use it?' prompt (flags 0x10000, as 'you may'), not a cost (no cost type for it)",
+      "text": "{AUTO}{GB:1}:During your turn, when this card is discarded from your hand, {COST}[Remove one of your Point Counters], call this card to a back row {RC} as {REST}. If you have a unit with \"Death Army\" in its card name in the same column as this unit, {STAND} this unit.",
+      "text_jp": "{AUTO}{GB:1}:During your turn, when this card is discarded from your hand, {COST}[Remove one of your Point Counters], call this card to a back row {RC} as {REST}. If you have a unit with \"Death Army\" in its card name in the same column as this unit, {STAND} this unit.",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid",
+      "Hero"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "",
+    "base_score": 209
+  }
+}

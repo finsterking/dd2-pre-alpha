@@ -1,0 +1,63 @@
+{
+  "code": "G-BT11/066",
+  "id": 25566,
+  "base": "BT01/014",
+  "ability_table": "BT09",
+  "name": "Seal Dragon, Grograin",
+  "name_jp": "封竜 グログラン",
+  "reading_jp": "封竜 グログラン",
+  "flavor": "",
+  "illustrator": "ひがし",
+  "art": "../../art/printed/G-BT11_066_en.png",
+  "art_jp": "../../art/printed/G-BT11_066_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 60,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16341#0",
+      "_note": "Super mod row G-BT11/066#0 (their card 16341), imported as is; remapped steps[0].conditions[0].filter_value = 215",
+      "set": {
+        "steps[0].conditions[0].filter_value": 215
+      },
+      "text": "{CONT}{{RC}}:If you have a vanguard with \"Seal Dragon\" in its card name, all of your opponent's units in the same column as this unit cannot move. (They cannot intercept ({i:37}) either)",
+      "text_jp": "{CONT}【{RC}】：あなたの「封竜」を含むヴァンガードがいるなら、このユニットと同じ縦列にいる相手のユニットすべては移動できない。（インターセプトもできない）",
+      "_hand": true
+    },
+    {
+      "from": "super:16341#1",
+      "_note": "Super mod row G-BT11/066#1 (their card 16341), imported as is; remapped steps[0].conditions[0].filter_value = 215",
+      "set": {
+        "steps[0].conditions[0].filter_value": 215
+      },
+      "text": "{AUTO}{{RC}}:When this unit attacks a vanguard, if you have a vanguard with \"Seal Dragon\" in its card name, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがヴァンガードにアタックした時、あなたの「封竜」を含むヴァンガードがいるなら、そのバトル中、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Flame Dragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT11_066EN",
+    "base_score": 203
+  }
+}

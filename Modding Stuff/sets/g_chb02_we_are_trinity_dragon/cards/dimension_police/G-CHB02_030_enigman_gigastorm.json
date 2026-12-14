@@ -28,14 +28,14 @@
   "abilities": [
     {
       "from": "super:15493#0",
-      "_note": "Super mod row G-CHB02/030#0 (their card 15493), imported as is; remapped steps[1].effects[0].target_filter_value = 420, keyword = 16, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[1].conditions[0].kind = 7, steps[1].conditions[0].zone = 0x470002",
+      "_note": "Super mod row G-CHB02/030#0 (their card 15493), imported as is; remapped steps[1].effects[0].target_filter_value = 420, keyword = 16, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[1].conditions[0].kind = 7, steps[1].conditions[0].zone = 0x470002; GB gate -> condition 1095 (the game's GB count, VC G unit included; card-fixer 2026-12-05)",
       "set": {
         "steps[1].effects[0].target_filter_value": 420,
         "keyword": 16,
         "steps[0].conditions[0].kind": 0,
         "steps[0].conditions[0].count": 0,
         "steps[0].conditions[0].count_compare": 0,
-        "steps[1].conditions[0].kind": 7,
+        "steps[1].conditions[0].kind": 1095,
         "steps[1].conditions[0].zone": "0x470002"
       },
       "text": "Burst-{AUTO}{{VC}}{GB:2}:At the beginning of your attack step, if this unit's Power is 15000 or greater, {SC:1}, then, if it's {i:11} is 20000 or greater, all of the units in your front row with \"Enigman\" in their card names get {POWER}4000 until end of turn.",

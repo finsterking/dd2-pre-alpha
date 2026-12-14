@@ -1,0 +1,80 @@
+{
+  "code": "G-EB02/033",
+  "id": 26033,
+  "base": "BT09/085",
+  "ability_table": "BT09",
+  "name": "Bootcamp Cymric",
+  "name_jp": "ブートキャンプ・キムリック",
+  "reading_jp": "ブートキャンプ・キムリック",
+  "flavor": "",
+  "illustrator": "にもし",
+  "art": "../../art/printed/G-EB02_033_en.png",
+  "art_jp": "../../art/printed/G-EB02_033_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17202#0",
+      "_note": "Super mod row G-EB02/033#0 (their card 17202), imported as is; remapped steps[0].conditions[0].filter_value = 467",
+      "set": {
+        "steps[0].conditions[0].filter_value": 467
+      },
+      "text": "{AUTO}:When this unit is placed on {RC}, if you have a vanguard with \"Honorary Professor\" in its card name, you may have this unit get {POWER}4000 until end of turn. If you do, at the end of that turn, retire this unit.",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時、あなたの「特別名誉博士」を含むヴァンガードがいるなら、そのターン中、このユニットの{POWER}4000してよい。そうしたら、そのターンの終了時、このユニットを退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "super:17202#1",
+      "set": {
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 2,
+        "steps[0].conditions[0].filter_value": 467,
+        "steps[0].conditions[0].kind": 5
+      },
+      "_note": "[AUTO](Drop zone, circle 9) [CB1] 'when your unit with Honorary Professor in its card name is placed on VC by riding from a grade 3 unit': retail event 145 (event 0x50091, grade 3: the event card is the OLD vanguard, grade == 3); the rider's name is a step condition (kind 5, your vanguard 0x20001, name part 467; a trigger filter would test the old vanguard). You may pay: this card (0x230000) returns to your hand (10)",
+      "_close": "exact",
+      "text": "{AUTO}(Drop zone):[{CB:1}] When your unit with \"Honorary Professor\" in its card name is placed on {VC} by riding from a grade 3 unit, you may pay the cost. If you do, return this card to your hand.",
+      "text_jp": "{AUTO}【ドロップゾーン】：[{CB:1}]あなたの「特別名誉博士」を含むユニットがグレード３のユニットからライドして{VC}に登場した時、コストを払ってよい。払ったら、このカードを手札に戻す。",
+      "_hand": true
+    },
+    {
+      "from": "super:17202#2",
+      "_note": "Super mod hidden row G-EB02/033#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "geb02_033",
+    "base_score": 209
+  }
+}

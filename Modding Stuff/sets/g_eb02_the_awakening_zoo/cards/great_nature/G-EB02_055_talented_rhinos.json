@@ -1,0 +1,103 @@
+{
+  "code": "G-EB02/055",
+  "id": 26055,
+  "base": "BT09/013",
+  "ability_table": "BT09",
+  "name": "Talented Rhinos",
+  "name_jp": "タレンティッド・ライノス",
+  "reading_jp": "タレンティッド・ライノス",
+  "flavor": "",
+  "illustrator": "uni",
+  "art": "../../art/printed/G-EB02_055_en.png",
+  "art_jp": "../../art/printed/G-EB02_055_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17224#0",
+      "_note": "Super mod row G-EB02/055#0 (their card 17224), imported as is; remapped triggers[0].event = 946, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 26, triggers[0].filter_value = 20000, steps[0].effects[0].action = 88, steps[0].effects[0].amount = __STATE3__, steps[0].effects[0].duration = 1, steps[0].effects[0].target = 0x210000, steps[0].effects_count = 2, steps[0].effects[1].index = 1, steps[0].effects[1].action = 1949, steps[0].effects[1].target = 0x210000, steps[0].effects[1].amount = 0",
+      "set": {
+        "triggers[0].event": 946,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 26,
+        "triggers[0].filter_value": 20000,
+        "steps[0].effects[0].action": 88,
+        "steps[0].effects[0].amount": 2,
+        "steps[0].effects[0].duration": 1,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].action": 1949,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].amount": 0
+      },
+      "text": "{AUTO}{{RC}}:Success 20000(When your rear-guard's {i:11} becomes 20000 or greater, this unit becomes successful until end of turn)",
+      "text_jp": "{AUTO}【{RC}】：達成20000（あなたのリアガードがパワー20000以上になった時、そのあなたのターン中、このユニットを達成状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:17224#1",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 7,
+        "steps[0].conditions[1].filters": 1,
+        "steps[0].conditions[1].filter": 8,
+        "steps[0].conditions[1].filter_value": 203,
+        "steps[0].conditions[1].count": 1,
+        "steps[0].conditions[1].count_compare": 1,
+        "steps[0].conditions[1].zone": "0x210000",
+        "steps[0].effects[1].target": "0x26000e",
+        "steps[0].effects[1].action": 281,
+        "steps[0].effects[1].amount": 0,
+        "steps[0].effects[1].duration": "0x20000"
+      },
+      "_note": "[CONT](RC) GB1 'if this unit is successful' (this unit 0x210000 has the marker row keyword 203): +4000 (1), and 'your opponent cannot call grade 0 cards to GC from hand for the battle that this unit attacked' = retail 281 (status 150, grade == amount 0) on the opponent (0x26000e), CONT duration 0x20000 = during the battle this unit attacked (their 914)",
+      "_close": "exact",
+      "text": "{CONT}{{RC}}{GB:1}:If this unit is successful, this unit gets {POWER}4000, and your opponent cannot call grade 0 cards to {GC} from hand for the battle that this unit attacked.",
+      "text_jp": "{CONT}【{RC}】{GB:1}：このユニットが達成状態なら、このユニットの{POWER}4000し、このユニットがアタックしたバトルでは、相手は自分の手札からグレード０のカードを{GC}にコールできない。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 203,
+        "kind": 0
+      },
+      "_note": "successful (Success, G-TCB02) marker row: keyword 203",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "geb02_055",
+    "base_score": 189
+  }
+}

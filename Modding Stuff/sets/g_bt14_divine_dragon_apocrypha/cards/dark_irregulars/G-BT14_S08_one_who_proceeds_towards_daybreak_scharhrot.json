@@ -1,0 +1,68 @@
+{
+  "code": "G-BT14/S08",
+  "id": 26608,
+  "base": "BT07/005",
+  "ability_table": "BT09",
+  "name": "One who Proceeds Towards Daybreak, Scharhrot",
+  "name_jp": "夜明けへと進む者 シャルハロート",
+  "reading_jp": "夜明けへと進む者 シャルハロート",
+  "flavor": "",
+  "illustrator": "萩谷薫",
+  "art": "../../art/printed/G-BT14_S08_en.png",
+  "art_jp": "../../art/printed/G-BT14_S08_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 4,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17532#0",
+      "set": {
+        "steps[1].selects[0].filter": 8,
+        "steps[1].selects[0].filter_value": 55,
+        "steps[1].conditions[0].kind": 1094,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].subject_value": 0,
+        "steps[1].conditions[0].count": "0x2301",
+        "steps[1].conditions[0].count_compare": 1
+      },
+      "_note": "your G unit Strides (186), you may (flags 0x10000) Soul Charge 2 (7); 'if you do' = our condition 1094 (piece R: this ability's results, type 0x23 Soul Charge, one or more); choose a card with the darkness ability (filter 8 = 55) from your soul, into your hand (10); choose up to one card from your hand, into your soul (22)",
+      "text": "{AUTO}{{VC}}:When your G unit {i:30}, you may {SC:2}. If you do, choose a card with the darkness ability from your soul, put it into your hand, choose up to one card from your hand, and put it into your soul.",
+      "text_jp": "{AUTO}【{VC}】：あなたのＧユニットが{i:30}した時、{SC:2}してよい。そうしたら、あなたのソウルから深闇能力を持つカードを１枚選び、手札に加え、手札から１枚まで選び、ソウルに置く。",
+      "_hand": true
+    },
+    {
+      "from": "super:17532#1",
+      "_note": "Super mod row G-BT14/013#1 (their card 17532), imported as is; remapped steps[0].conditions[0].kind = 1000, steps[0].conditions[0].zone = 0, steps[0].conditions[0].subject = 70; card-fixer 2026-12-06 (alpha round 2): B11 steps[1].effects[0] CC1 on the player -> select 0 of 1 face-down damage + CC on the chosen",
+      "set": {
+        "steps[0].conditions[0].kind": 1000,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].subject": 70,
+        "steps[1].selects_count": 1,
+        "steps[1].selects[0].zone": "0x70003",
+        "steps[1].selects[0].number": "0x10001",
+        "steps[1].selects[0].cond_kind": 0,
+        "steps[1].selects[0].cond_count": 0,
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].amount": 0,
+        "steps[0].selects[0].zone": "0x30018"
+      },
+      "text": "{AUTO}{{VC}}Darkness (Active if cards have been put into your soul during this turn):[Choose one of your grade 1 or greater rear-guards, and put it into your soul] At the end of your turn, you may pay the cost. If you do, your opponent chooses one of his or her rear-guards, retires it, and if the number of cards in your soul is eight or more, you {CC:1}.",
+      "text_jp": "{AUTO}【{VC}】深闇（このターン中、あなたのソウルにカードが置かれているなら有効）：[あなたのグレード１以上のリアガードを１枚選び、ソウルに置く]あなたのターンの終了時、コストを払ってよい。払ったら、相手は自分のリアガードを１枚選び、退却させ、あなたのソウルが８枚以上なら、あなたは{CC:1}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT14/013"
+}

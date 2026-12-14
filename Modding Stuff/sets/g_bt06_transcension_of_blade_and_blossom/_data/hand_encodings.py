@@ -241,34 +241,30 @@ OWN = {
                                                "steps[0].conditions[0].filter_value": 468},
                        "_note": "retail DZ-SS02/009#0 (action 206) at amount 2 (a grade 1 counts as grade 2 = grade +1) + "
                                 "condition: a vanguard with 'Maiden of' (part 468)",
-                       "_close": "exact in the game (the CONT's condition gates the status); vgsim's stride_grade ignores "
-                                 "CONT conditions (noted in the team plan)"}},
-    # 079 #1 Artilleryman: action 944 (G test engine, 2026-11-19: + the ORIGINAL power of the first card chosen in select 0)
+                       "_close": "exact (the CONT's condition gates the status; vgsim stride_grade reads it too, g-engine "
+                                 "2026-11-26 833 re-check)"}},
+    # 079 #1 Artilleryman: action 1944 (G test engine, 2026-11-19: + the ORIGINAL power of the first card chosen in select 0)
     "G-BT06/079#1": {1: {"from": "super:26377#1",
                        "set": {"triggers[0].event": 916, "triggers[0].scope": 0, "triggers[0].grade": 0,
                                "triggers[0].filters": 0, "triggers[0].filter": 0, "triggers[0].filter_value": 0,
                                "steps[0].selects_count": 1, **at("steps[0].selects[0]", zone="0x2e0000", number="0x10001"),
-                               "steps[0].effects_count": 1, **at("steps[0].effects[0]", action=944, amount=0, target="0x210000",
+                               "steps[0].effects_count": 1, **at("steps[0].effects[0]", action=1944, amount=0, target="0x210000",
                                                                  duration=1)},
-                       "_note": "Super row 26377#1 on event 916 (as #0): select 0 = the event card, action 944 on this unit EOT",
-                       "_close": "exact (test engine action 944)"}},
+                       "_note": "Super row 26377#1 on event 916 (as #0): select 0 = the event card, action 1944 on this unit EOT",
+                       "_close": "exact (test engine action 1944)"}},
     # 007 / S05 Danshark #0: the Super's own grant (action 88 row 2) kept; row 2 = hidden HIDDEN_OWN below
     **{c: {0: {"from": "super:26156#0", "set": {"keyword": 15, "steps[0].conditions[0].kind": 0,
                                                  "steps[0].conditions[0].count": 0, "steps[0].conditions[0].count_compare": 0},
                "_note": "Super row 26156#0: Rush (event 76, GB1) gives hidden row 2 until end of turn",
                "_close": "exact"}} for c in ("G-BT06/007", "G-BT06/S05")},
-    # 021 #0 Thuria: their CONT 908 ("regarded as the chosen unit's name when placed") -> an AUTO on this unit placed on RC,
-    # GB1, Ranunculus vanguard: choose up to one of your units, gc1.c action 915 (also regarded as that card) on this unit
-    "G-BT06/021": {0: {"from": "super:12524#1",
-                       "set": {"triggers[0].event": 2, "triggers[0].scope": 2, "steps[0].conditions[0].filter_value": 426,
-                               "steps[0].costs_count": 0, "steps[0].selects_count": 1,
-                               **at("steps[0].selects[0]", zone="0x10001", number="0x10001", chooser=256),
-                               "steps[0].effects_count": 1,
-                               **at("steps[0].effects[0]", action=915, target="0x210000", amount=0, duration=0)},
-                       "_note": "AUTO placed on RC (GB1, Ranunculus vanguard): up to one of your units, this unit also "
-                                "regarded as that card (gc1.c 915, G-BT04/042) while on the field",
-                       "_close": "INEXACT: applies after the placement, not 'when it would be placed'; Thuria keeps its own "
-                                 "name too"}},
+    # 021 #0 Thuria: TEXT ONLY since 2026-12-11. The 915 row (AUTO placed on RC, up to one of your units, action 915 on this
+    # unit) CRASHED the game (user, I: 15:55): 915 hands the game action 236 from an effect; the status 119 it makes has a NULL
+    # name (+0x30) and the next CONT sweep's card_extra_names 0x140115a40 -> 0x1401127c0 wcslen(NULL). Retail uses 236 only in
+    # CONT rows with a fixed card id. Back to the 915 row once the engine names that status (notes/sets/g_parked_abilities.json).
+    "G-BT06/021": {0: {"from": "D-BT05/039#1", "set": {"keyword": 0}, "_fallback": True,
+                       "_note": "text only (2026-12-11): it was super:12524#1 + gc1.c action 915, which crashed the game "
+                                "(status 119 with no name, wcslen(NULL) in card_extra_names)",
+                       "_close": "INEXACT: text only (action 915 crashed the game; needs an engine piece)"}},
     # 058 #0 Abyss Summoner: their event 499 sub 10 -> event 917 (G test engine, 2026-11-19: your OTHER rear-guard put into
     # the drop for the cost of your card's ability), RC, 1/turn, GB1, Claret Sword Dragon vanguard: CC1 / SC1, +3000 EOT
     "G-BT06/058": {0: {"from": "super:26356#0",
@@ -278,16 +274,16 @@ OWN = {
                        "_note": "Super row 26356#0 on event 917 (test engine) + Claret Sword Dragon vanguard (part 440)",
                        "_close": "exact (test engine event 917)"}},
     # 104 Twitterun (G test engine gc1.c, 2026-11-19 engine-requests): #0 ACT RC [rest]: grade 3 vanguard, no face-up G
-    # zone card, condition 1081 (no unit placed on the opponent's VC in their preceding ride phase) -> draw 1, action 946
+    # zone card, condition 1081 (no unit placed on the opponent's VC in their preceding ride phase) -> draw 1, action 1946
     # (this unit to its owner's G zone face up); #1 the engine counts 946 cards for Generation Break (no-effect row);
     # #2 circle 23 (face up in the G zone), event 941 (grade 3+ placed on your opponent's VC) -> action 20 to the drop
     "G-BT06/104": {0: {"from": "super:26402#0",
                        "set": {"steps[0].conditions[2].kind": 1081, "steps[0].conditions[2].count_compare": 0,
-                               "steps[0].effects[1].action": 946},
+                               "steps[0].effects[1].action": 1946},
                        "_note": "Super row 26402#0: their cond 807 -> 1081, their action 207 -> 946 (test engine)",
-                       "_close": "exact (test engine condition 1081 + action 946)"},
+                       "_close": "exact (test engine condition 1081 + action 1946)"},
                    1: {"from": "D-BT05/039#1", "set": {"keyword": 0},
-                       "_note": "no-effect row: the test engine counts every card action 946 put into the G zone for "
+                       "_note": "no-effect row: the test engine counts every card action 1946 put into the G zone for "
                                 "Generation Break (their action 913)",
                        "_close": "INEXACT (shortcut): only Generation Break sees it as a G unit"},
                    2: {"from": "super:26402#2",
@@ -404,7 +400,7 @@ def _with_remaps(own):
     return out
 
 
-OWN["G-BT06/079"][1] = OWN.pop("G-BT06/079#1")[1]      # 079 #1 (action 944) next to #0's entry above
+OWN["G-BT06/079"][1] = OWN.pop("G-BT06/079#1")[1]      # 079 #1 (action 1944) next to #0's entry above
 HAND = {}
 for src in (_super(), _auto_legion(), _g_units(), _with_remaps(OWN)):
     for code, encs in src.items():
@@ -495,3 +491,19 @@ HAND["G-BT06/097"][0] = {"from": "super:26395#0",
 # 2026-11-25 c2-builder: the HEAL deck-limit text rows kept a stale "_todo" from apply_preview (same text as retail BT06/060#0)
 for _c in ("G-BT06/064", "G-BT06/076"):
     HAND.setdefault(_c, {})[0] = {"from": "BT06/060#0", "_close": "exact: HEAL deck-limit text row (no effect), retail BT06/060#0"}
+# card-fixer 2026-12-03 (vgsim lead 2 filter-pair guard): trigger pair 2 = the Super's event-499 marker (filter 9 0x780002FA) left
+# past filters = 1; the game ignores it, column / "other" come from events 114 / 591 and 0x103 -> cleared (no change in game)
+for _c in ("G-BT06/048", "G-BT06/077"):
+    HAND[_c][0] = {**HAND[_c][0], "set": {**HAND[_c][0].get("set", {}), "triggers[0].filter2": 0, "triggers[0].filter2_value": 0}}
+# 2026-12-07 night gc-grant review (notes/handoffs/g_text_only_20261207/stage_gc_grant.py) edited the SPECS only, so a full
+# rebuild (apply_hand) undid it on 2026-12-11; kept here so rebuilds match what 1.8.54-T shipped (parked in g_parked_abilities.json).
+# A GC guardian's 88 grant to another unit dies once the guardian leaves the GC (replay 165938 Kundalini; vgsim grant_alive).
+HAND.setdefault("G-BT06/014", {})[2] = {"from": "D-BT05/039#1", "set": {"keyword": 0}, "_fallback": True,
+                                        "_note": "text only (2026-12-07 night gc-grant review): it was super:26162#2; its effect "
+                                                 "gives the rear-guard's guard-step AUTO with action 88 from the GC (dead grant)",
+                                        "_close": "INEXACT: text only (a GC -> other unit grant cannot fire in game; parked)"}
+for _c in ("G-BT06/018", "G-BT06/S10"):     # Hoop Master: the called unit's 'end of turn -> soul' grant emptied, the rest exact
+    HAND[_c][2]["set"].update({f"steps[2].effects[0].{_k}": 0
+                               for _k in ("action", "target", "amount", "duration", "cond_kind", "cond_count")})
+    HAND[_c][2]["_close"] = ("INEXACT: the called unit's 'end of turn -> soul' is not built (a GC -> other unit grant cannot "
+                             "fire in game; parked); the rest exact")

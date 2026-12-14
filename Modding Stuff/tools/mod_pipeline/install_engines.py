@@ -20,7 +20,7 @@ def main():
         shas[variant] = hashlib.sha256(target.read_bytes()).hexdigest()
     (GAME / "modloader" / "native" / "donor_bt10_111_engines.h").write_text(
         "#pragma once\n#include <string_view>\n// Generated from the staged, approved engine variants: built from "
-        f"mods/shared/native/donor_bt10_111\n// with /Brepro (core with DD2_DISABLE_FIGHTERS). {why}\n"
+        f"Modding Stuff/engine/src\n// with /Brepro (core with DD2_DISABLE_FIGHTERS). {why}\n"
         f'constexpr std::string_view kDonorBT1011CoreEngineSha = "{shas["core"]}";\n'
         f'constexpr std::string_view kDonorBT1011FightersEngineSha = "{shas["fighters"]}";\n', encoding="utf-8")
     print(f"engines core {shas['core'][:16]} fighters {shas['fighters'][:16]}")

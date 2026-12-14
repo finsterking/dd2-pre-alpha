@@ -1,0 +1,87 @@
+{
+  "code": "G-BT13/047",
+  "id": 25847,
+  "base": "BT09/002",
+  "ability_table": "BT09",
+  "name": "Blue Wave Armor General, Galfilia",
+  "name_jp": "蒼波鎧将 ガルフィリア",
+  "reading_jp": "蒼波鎧将 ガルフィリア",
+  "flavor": "",
+  "illustrator": "あおじ",
+  "art": "../../art/printed/G-BT13_047_en.png",
+  "art_jp": "../../art/printed/G-BT13_047_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 1,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17089#0",
+      "_note": "Super mod row G-BT13/047#0 (their card 17089), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "[G Guardian](Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "【Ｇガーディアン】（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンに表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[あなたの手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:17089#1",
+      "_note": "Super mod row G-BT13/047#1 (their card 17089), imported as is",
+      "text": "{CONT}{{GC}}Wave-2nd or 3rd time (Active during the specified battles of each turn):This unit gets {SHIELD}5000.",
+      "text_jp": "{CONT}【{GC}】連波-２～３回目（各ターンの指定されたバトルで有効）：このユニットの{SHIELD}5000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only: Super row 17089#2 flagged",
+      "_close": "INEXACT: text only (numbers our cards never use: action 1306)",
+      "text": "{ACT}G zone:[{SB:1} & Turn this card face down] Choose a card on your circle or in your damage zone, and turn it face up.",
+      "text_jp": "{ACT}【Ｇゾーン】：[{SB:1}，このカードを裏にする]あなたの、サークルにあるカードかダメージゾーンのカードを１枚選び、表にする。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Aquaroid"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "R",
+    "img": "GBT13_047EN",
+    "base_score": 189
+  }
+}

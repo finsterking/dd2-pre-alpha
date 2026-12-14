@@ -1,0 +1,97 @@
+{
+  "code": "G-BT13/106",
+  "id": 25906,
+  "base": "BT09/027",
+  "ability_table": "BT09",
+  "name": "Dragon Rider, Dinos",
+  "name_jp": "ドラゴンライダー ディノス",
+  "reading_jp": "ドラゴンライダー ディノス",
+  "flavor": "",
+  "illustrator": "士基 軽太",
+  "art": "../../art/printed/G-BT13_106_en.png",
+  "art_jp": "../../art/printed/G-BT13_106_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 1,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17148#0",
+      "_note": "Super mod row G-BT13/106#0 (their card 17148), imported as is; remapped steps[0].conditions[0].filter_value = 424",
+      "set": {
+        "steps[0].conditions[0].filter_value": 424
+      },
+      "text": "{CONT}{{RC}}:If you have a vanguard with \"Thavas\" in its card name, this unit gets \"{CONT}{{RC}}:Resist\".",
+      "text_jp": "{CONT}【{RC}】：あなたの「サヴァス」を含むヴァンガードがいるなら、このユニットは『{CONT}【{RC}】：抵抗』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:17148#1",
+      "set": {
+        "steps[0].conditions[2].filter_value": 0,
+        "keyword": 15,
+        "steps[0].conditions[1].kind": 1125,
+        "steps[0].conditions[1].count": 1,
+        "steps[0].conditions[1].count_compare": 131077,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 2,
+        "steps[0].conditions[0].filter_value": 424,
+        "steps[0].conditions[0].filter2": 0,
+        "steps[0].conditions[0].filter2_value": 0,
+        "steps[0].conditions[0].subject": 0,
+        "steps[0].conditions[0].subject_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].filter2": 0,
+        "steps[0].conditions[1].filter2_value": 0,
+        "steps[0].conditions[1].subject": 0,
+        "steps[0].conditions[1].subject_value": 0,
+        "steps[0].conditions[2].kind": 1125,
+        "steps[0].conditions[2].zone": 0,
+        "steps[0].conditions[2].filters": 0,
+        "steps[0].conditions[2].filter": 0,
+        "steps[0].conditions[2].filter2": 0,
+        "steps[0].conditions[2].filter2_value": 0,
+        "steps[0].conditions[2].subject": 0,
+        "steps[0].conditions[2].subject_value": 0,
+        "steps[0].conditions[2].count": 4,
+        "steps[0].conditions[2].count_compare": 131077,
+        "steps[0].selects[0].zone": "0x30018"
+      },
+      "_note": "Super row 17148#1 by hand. AUTO RC GB1 (keyword 15) Wave 1st or 4th battle [SB1], you may: this unit boosts (7). Conditions = a vanguard with Thavas (424) AND (battle number == 1 OR == 4): our 1125 twice with the game's OR join (count_compare high half 2; their 892 mask 9). Your opponent chooses one of their rear-guards (zone 0x30018 + chooser 1, retail BT03/002#1; the Super's 0x3000e made it one of yours) and retires it",
+      "text": "{AUTO}{{RC}}{GB:1} Wave-1st or 4th time (Active during the specified battles of each turn):[{SB:1}] When this unit boosts ({i:38}), if you have a vanguard with \"Thavas\" in its card name, you may pay the cost. If you do, your opponent chooses one of his or her rear-guards, and retires it.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}連波-１回目か４回目（各ターンの指定されたバトルで有効）：[{SB:1}]このユニットがブーストした時、あなたの「サヴァス」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、相手は自分のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Aquaroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT13_106EN",
+    "base_score": 209
+  }
+}

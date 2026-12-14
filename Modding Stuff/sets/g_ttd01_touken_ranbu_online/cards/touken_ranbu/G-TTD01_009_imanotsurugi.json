@@ -1,0 +1,104 @@
+{
+  "code": "G-TTD01/009",
+  "id": 27609,
+  "base": "BT09/027",
+  "ability_table": "BT09",
+  "name": "Imanotsurugi",
+  "name_jp": "今剣",
+  "reading_jp": "今剣",
+  "flavor": "",
+  "illustrator": "(C)2015-2016 DMM GAMES/Nitroplus",
+  "art": "../../art/printed/G-TTD01_009_en.png",
+  "art_jp": "../../art/printed/G-TTD01_009_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 16,
+    "clan": 27,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 46,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:5795#0",
+      "_note": "Super mod row G-TB01/019#0 (their card 5795), imported as is",
+      "_source": "G-TB01/019 #0 (g_tb01_touken_ranbu_online)",
+      "text": "{ACT}{{RC}}:[Put this unit into your soul] Choose one of your grade 4 or greater units, and until end of turn, it gets {POWER}5000, and \"{AUTO}{{VC}}Homare (You can only pay the cost for one Homare ability per turn):[{SB:1}] When this unit's attack hits a vanguard, you may pay the cost. If you do, {CC:2}.\".",
+      "text_jp": "{ACT}【{RC}】：[このユニットをソウルに置く]あなたのグレード４以上のユニットを１枚選び、そのターン中、{POWER}5000し、『{AUTO}【{VC}】誉（各ターン、あなたは全体で１回だけ誉のコストを払える）：[{SB:1}]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、{CC:2}。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "DZ-SS02/009#0",
+      "_note": "retail Masquerade Bunny's CONT hand row (action 206 amount 3): grade +2 while paying for Stride (their action 833)",
+      "_close": "exact: grade 1 + 2 = the retail row's 'as a grade 3'",
+      "_source": "G-TB01/019 #1 (g_tb01_touken_ranbu_online)",
+      "text": "{CONT}(Hand):While you are paying the cost for {i:30}, this card gets grade +2.",
+      "text_jp": "{CONT}【手札】：あなたが{i:30}のコストを払う際、このカードのグレードを＋２する。",
+      "_hand": true
+    },
+    {
+      "from": "super:5795#2",
+      "_note": "Super mod hidden row G-TB01/019#2 (granted)",
+      "set": {
+        "steps[0].conditions[0].kind": 6,
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 8,
+        "steps[0].conditions[0].filter_value": 204,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[1].conditions[0].kind": 6,
+        "steps[1].conditions[0].zone": "0x20001",
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].filter": 8,
+        "steps[1].conditions[0].filter_value": 204,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 0,
+        "steps[1].effects[0].action": 88,
+        "steps[1].effects[0].amount": 3,
+        "steps[1].effects[0].duration": 1,
+        "steps[1].effects[0].target": "0x20001",
+        "keyword": 149
+      },
+      "_source": "G-TB01/019 hidden (g_tb01_touken_ranbu_online)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 204,
+        "kind": 0
+      },
+      "_note": "Homare paid this turn (Touken Ranbu) marker row: keyword 204",
+      "_source": "G-TB01/019 hidden (g_tb01_touken_ranbu_online)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Touken Danshi - Tantou"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTTD01_009EN",
+    "base_score": 999
+  },
+  "_source": "g_tb01_touken_ranbu_online G-TB01/019"
+}

@@ -1,0 +1,70 @@
+{
+  "code": "G-BT12/070",
+  "id": 24820,
+  "base": "BT01/035",
+  "ability_table": "BT09",
+  "name": "Stealth Rogue of Repudiation, Yorihira",
+  "name_jp": "排斥の忍鬼 ヨリヒラ",
+  "reading_jp": "排斥の忍鬼 ヨリヒラ",
+  "flavor": "",
+  "illustrator": "じんてつ",
+  "art": "../../art/printed/G-BT12_070_en.png",
+  "art_jp": "../../art/printed/G-BT12_070_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 42,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16872#0",
+      "_note": "Super mod row G-BT12/070#0 (their card 16872), imported as is; remapped triggers[0].event = 914, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0",
+      "set": {
+        "triggers[0].event": 914,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "text": "{AUTO}{{RC}}:Afterimage (When your opponent puts a bound card into his or her hand, if your hand has six or less cards, you may return this unit to your hand)",
+      "text_jp": "{AUTO}【{RC}】：残影（バインドされているカードが相手の手札に加えられた時、あなたの手札が６枚以下なら、このユニットを手札に戻してよい）",
+      "_hand": true
+    },
+    {
+      "from": "super:16872#1",
+      "set": {
+        "steps[0].conditions[0].kind": 1011,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "_note": "Super row 16872#1: CONT RC GB1, your turn, opponent's bind zone >= 2: +5000",
+      "_close": "exact",
+      "text": "{CONT}{{RC}}{GB:1}:During your turn, if the number of cards in your opponent's bind zone is two or more, this unit gets {POWER}5000.",
+      "text_jp": "{CONT}【{RC}】{GB:1}：あなたのターン中、相手のバインドゾーンが２枚以上なら、このユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT12_070EN",
+    "base_score": 183
+  }
+}

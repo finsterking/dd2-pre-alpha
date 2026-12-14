@@ -56,7 +56,7 @@ def main() -> None:
             rel = (prefix + path).lower()
             new[tuple(make_mod.path_hash(rel))] = (rel, tex)
 
-    mod = GAME / "mods" / args.mod
+    mod = GAME / "Modding Stuff" / "output" / "test_mods" / args.mod
     raw = make_mod.lcd1_unpack((mod / "assets.lpkg").read_bytes())
     if (len(raw) - 16) % 32:
         sys.exit("assets.lpkg index is not 16 + 32 * rows bytes: not a package this tool knows")

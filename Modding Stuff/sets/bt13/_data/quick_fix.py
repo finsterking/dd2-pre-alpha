@@ -16,7 +16,7 @@ GAME = HERE.parents[3]
 PIPE = HERE.parents[2] / "tools" / "mod_pipeline"
 PY = [sys.executable, "-E", "-X", "utf8"]
 MOD_ID = "vintage_bt13"
-MOD = GAME / "mods" / MOD_ID / "mod.json"
+MOD = GAME / "Modding Stuff" / "source" / "mods" / MOD_ID / "mod.json"
 TD13 = HERE.parents[1] / "td13"
 # official list: cardfight.fandom.com/wiki/Trial_Deck_13:_Successor_of_the_Sacred_Regalia
 TD13_LIST = ("TD13/001:1,TD13/002:2,TD13/003:4,TD13/004:4,TD13/005:2,TD13/006:1,TD13/007:4,TD13/008:4,TD13/009:2,"
@@ -46,7 +46,7 @@ def main():
         run(step, cwd=TD13 / "_data")
     run("build_mods.py", version)
     run("check_refs.py")              # a missing scheduled / granted row crashes the game
-    cards = GAME / "mods" / MOD_ID / "data" / "cards.json"
+    cards = GAME / "Modding Stuff" / "source" / "mods" / MOD_ID / "data" / "cards.json"
     run(str(PIPE / "add_deck.py"), "--code", "TD13", "--cards", str(cards), "--key", "TD13/001", "--first", "TD13/013",
         "--clan", "Genesis", "--name-en", "[TD13] Successor of the Sacred Regalia", "--name-jp", "【TD13】\\n神器の伝承者",
         "--desc-en", "Trial deck with Genesis. (fan-made)",

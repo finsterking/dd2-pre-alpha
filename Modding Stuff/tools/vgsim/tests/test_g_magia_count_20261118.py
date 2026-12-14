@@ -167,7 +167,7 @@ class PlusOrigPower(unittest.TestCase):
     def setUpClass(cls):
         ti_mod.setUpModule()
 
-    @ti_mod.covers(("action", 944))
+    @ti_mod.covers(("action", 1944))
     def test_944(self):
         """gc1.c 944: the targets get + the original power of the first card chosen in select 0 (G-BT06/079 #1)."""
         ti = ti_mod
@@ -182,7 +182,7 @@ class PlusOrigPower(unittest.TestCase):
         f.sel[0] = [soul]
         before = g.power(vg)
         with mock.patch.object(ip, "g_test", return_value=True):
-            ip.effect(g, f, {"action": 944, "target": 0x210000, "amount": 0, "duration": 1})
+            ip.effect(g, f, {"action": 1944, "target": 0x210000, "amount": 0, "duration": 1})
         self.assertEqual(g.power(vg) - before, c.power)
 
 

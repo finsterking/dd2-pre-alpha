@@ -59,7 +59,7 @@ def check_selection_modes(fields, label):
 def main():
     bad = 0
     for mod in ("vintage_bt14",):
-        data = (GAME / "mods" / mod / "compiled" / "ability_rows.bin").read_bytes()
+        data = (GAME / "Modding Stuff" / "source" / "mods" / mod / "compiled" / "ability_rows.bin").read_bytes()
         rows = defaultdict(dict)
         for k in range(0, len(data), ROW):
             f = abilities.decode(data[k:k + ROW])

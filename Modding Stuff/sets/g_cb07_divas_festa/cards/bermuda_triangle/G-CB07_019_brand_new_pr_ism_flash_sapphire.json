@@ -1,0 +1,71 @@
+{
+  "code": "G-CB07/019",
+  "id": 26719,
+  "base": "EB02/007",
+  "ability_table": "BT09",
+  "name": "Brand-New-PR♥ISM, Flash Sapphire",
+  "name_jp": "BN-PR♥ISM フラッシュ・サファイア",
+  "reading_jp": "BN-PR♥ISM フラッシュ・サファイア",
+  "flavor": "",
+  "illustrator": "GAN",
+  "art": "../../art/printed/G-CB07_019_en.png",
+  "art_jp": "../../art/printed/G-CB07_019_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17683#0",
+      "_note": "Super mod row G-CB07/019#0 (their card 17683), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:17683#1",
+      "_note": "Super mod row G-CB07/019#1 (their card 17683), imported as is",
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose one of your units with \"PR♥ISM\" in its card name, and it cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}：[あなたの手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたの「PR♥ISM」を含むユニットを１枚選び、そのバトル中、ヒットされない。",
+      "_hand": true
+    },
+    {
+      "from": "super:17683#2",
+      "set": {
+        "circle": 9,
+        "steps[0].effects[0].target": "0x260001",
+        "steps[0].effects[0].action": 1991,
+        "steps[0].effects[0].duration": 1
+      },
+      "_note": "Super row 17683#2 (their 819): ACT, drop zone (circle 9), cost bind this card (0x230000, 0x10009, as G-BT13/026 #2; the exe binds a card face up). gx_cardmods.c 1991 = status 637 on your player card (0x260001, as retail player statuses) until end of turn; bt17.c's Limit Break hook (0x140169a10 replaced) then answers an LB5 check of your fighter with 4+ damage, as gc1.c 916 does",
+      "_close": "INEXACT (shortcut): EVERY LB5 ability of yours becomes LB4 until end of turn, not one chosen ability of your vanguard. Checked by the tools, not seen in game",
+      "text": "{ACT}(Drop zone):[Bind this card face up] Choose one of your vanguard's [Limit Break]5 abilities, and change it to [Limit Break]4 until end of turn.",
+      "text_jp": "{ACT}【ドロップゾーン】：[このカードを表でバインドする]あなたのヴァンガードの{LB:5}能力を１つ選び、そのターン中、{LB:4}に変更する。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GCB07_019EN",
+    "base_score": 203
+  }
+}

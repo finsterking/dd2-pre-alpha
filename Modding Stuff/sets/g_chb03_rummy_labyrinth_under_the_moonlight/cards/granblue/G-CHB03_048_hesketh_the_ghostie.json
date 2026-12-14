@@ -1,0 +1,94 @@
+{
+  "code": "G-CHB03/048",
+  "id": 24448,
+  "base": "BT02/003",
+  "ability_table": "BT09",
+  "name": "Hesketh the Ghostie",
+  "name_jp": "お化けのへすけす",
+  "reading_jp": "お化けのへすけす",
+  "flavor": "",
+  "illustrator": "齋藤タヶオ",
+  "art": "../../art/printed/G-CHB03_048_en.png",
+  "art_jp": "../../art/printed/G-CHB03_048_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 20,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 20,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15932#0",
+      "_note": "Super mod row G-CHB03/048#0 (their card 15932), imported as is; remapped steps[1].conditions[0].filter_value = 475",
+      "set": {
+        "steps[1].conditions[0].filter_value": 475
+      },
+      "text": "{AUTO}:When this unit is placed on {RC}, this unit gets {POWER}3000 until end of turn. If the number of cards in your drop zone with \"Ghostie\" in their card names is three or less, {REST} this unit.",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時、そのターン中、このユニットの{POWER}3000。あなたのドロップゾーンに「お化け」を含むカードが３枚以下なら、このユニットを{REST}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:15932#1",
+      "steps": {
+        "2": "super:15932#1:1"
+      },
+      "set": {
+        "steps[1].conditions[0].filter_value": 475,
+        "steps": 3,
+        "steps[0].effects[0].action": 8,
+        "steps[1].conditions_count": 0,
+        "steps[1].selects_count": 0,
+        "steps[1].effects_count": 1,
+        "steps[1].effects[0].target": "0x1e0000",
+        "steps[1].effects[0].action": 20,
+        "steps[1].effects[0].amount": 0,
+        "steps[1].effects[0].amount2": 0,
+        "steps[1].effects[0].duration": 0,
+        "steps[1].effects[0].target_number": 0,
+        "steps[1].effects[0].target_filters": 0,
+        "steps[1].effects[0].target_filter": 0,
+        "steps[1].effects[0].target_filter_value": 0,
+        "steps[1].effects[0].cond_zone": 0,
+        "steps[1].effects[0].cond_grade": 0,
+        "steps[1].effects[0].cond_kind": 0,
+        "steps[1].effects[0].cond_filters": 0,
+        "steps[1].effects[0].cond_filter": 0,
+        "steps[1].effects[0].cond_filter_value": 0,
+        "steps[2].conditions[0].kind": 5,
+        "steps[2].conditions[0].zone": "0x560000",
+        "steps[2].conditions[0].filters": 1,
+        "steps[2].conditions[0].filter": 2,
+        "steps[2].conditions[0].filter_value": 475,
+        "steps[2].conditions[0].filter2": 0,
+        "steps[2].conditions[0].filter2_value": 0
+      },
+      "_note": "[CB1] reveal the deck's top card (8 on 0x190001 x1) and put it into the drop zone (20 on 0x1E0000 = the cards this ability revealed); if that card is a Ghostie (kind 5 on 0x560000 = exe target_collect case 86, result type 0x1C: the revealed cards as a result record, so the move does not drop it; part 475): {STAND} this unit (17) and +3000 EOT",
+      "_close": "exact: the card is shown before it goes to the (public) drop zone, no game difference",
+      "text": "{ACT}{{RC}}{1/TURN}:[{CB:1}] Put one card from the top of your deck into your drop zone, if that card is a card with \"Ghostie\" in its card name, {STAND} this unit, and it gets {POWER}3000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】{1/TURN}：[{CB:1}]あなたの山札の上から１枚をドロップゾーンに置き、そのカードが「お化け」を含むカードなら、このユニットを{STAND}し、そのターン中、{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Ghost"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCHB03_048EN",
+    "base_score": 203
+  }
+}

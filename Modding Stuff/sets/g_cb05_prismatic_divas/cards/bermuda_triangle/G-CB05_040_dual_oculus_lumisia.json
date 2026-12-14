@@ -1,0 +1,65 @@
+{
+  "code": "G-CB05/040",
+  "id": 24590,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Dual Oculus, Lumisia",
+  "name_jp": "輝きの双眸 ルミーシャ",
+  "reading_jp": "輝きの双眸 ルミーシャ",
+  "flavor": "",
+  "illustrator": "みよしの",
+  "art": "../../art/printed/G-CB05_040_en.png",
+  "art_jp": "../../art/printed/G-CB05_040_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16590#0",
+      "_note": "Super mod row G-CB05/040#0 (their card 16590), imported as is",
+      "text": "{AUTO}:[{SB:2}] When this unit is returned to your hand from {RC}, you may pay the cost. If you do, call this card to an open {RC}.",
+      "text_jp": "{AUTO}：[{SB:2}]このユニットが{RC}から手札に戻された時、コストを払ってよい。払ったら、このカードをユニットのいない{RC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:16590#1",
+      "set": {
+        "steps[0].effects_count": 1,
+        "steps[1].selects[0].place": 3
+      },
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "_note": "Super row 16590#1: GB1 placed on RC [CB1]: up to one other rear-guard to hand, up to one hand card to an RC in this unit's column (place 3)",
+      "_close": "INEXACT: place 3 offers the same column's RCs, the open one is not enforced",
+      "text": "{AUTO}{GB:1}:{CB:1} When this unit is placed on {RC}, you may pay the cost. If you do, choose up to one of your other rear-guards, return it to your hand, choose up to one card from your hand, and call it to an open {RC} in the same column as this unit.",
+      "text_jp": "{AUTO}{GB:1}：[{CB:1}]このユニットが{RC}に登場した時、コストを払ってよい。払ったら、あなたの他のリアガードを１枚まで選び、手札に戻し、手札から１枚まで選び、このユニットと同じ縦列の、ユニットのいない{RC}にコールする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCB05_040EN",
+    "base_score": 203
+  }
+}

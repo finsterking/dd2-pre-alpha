@@ -122,16 +122,18 @@ OWN = {
     # the filter pair) with gc1.c filter 910 "same name as a unit on your VC" (test build): no cap, + "your turn" (2026-11-14)
     "G-BT04/102": {0: {"from": "BT04/020#0", "clear": ["steps[0].effects[1]"],
                        "set": {"circle": 2, "steps[0].effects_count": 1,
-                               "steps[0].conditions_count": 2, "steps[0].conditions[0].kind": 1013,
+                               "steps[0].conditions_count": 2, "steps[0].conditions[0].kind": C_VG_LEGION,   # 1093 (2026-11-23 move off his 1013 Bomb GC; was a stale 1013 here)
                                "steps[0].conditions[1].index": 1, "steps[0].conditions[1].kind": 1011,
                                "steps[0].effects[0].amount2": 2000, "steps[0].effects[0].replace": 910,
                                "steps[0].effects[0].replace_value": 0},
-                       "_note": "BT04/020#0 shape: CONT RC, your turn (1011) + your vanguard is Legion (1013): +2000 per "
+                       "_note": "BT04/020#0 shape: CONT RC, your turn (1011) + your vanguard is Legion (1093): +2000 per "
                                 "rear-guard with a VC unit's name (action 56 + gc1.c filter 910)"}},
-    # their 902 "regarded as a unit with the same card name as the chosen unit" -> gc1.c action 915 (test build) (2026-11-14)
-    "G-BT04/042": {0: {"from": "super:6022#0", "set": {"steps[0].effects[0].action": 915, "steps[0].effects[0].amount": 0},
-                       "_note": "Super row 6022#0: [a normal unit from the drop to the deck top] choose another unit: this unit is "
-                                "also regarded as that card EOT (gc1.c 915 = action 236 with its id), shuffle"}},
+    # TEXT ONLY since 2026-12-11: it was super:6022#0 with gc1.c action 915 ("also regarded as the chosen card"), which crashes
+    # the game (status 119 with no name, user crash on G-BT06/021 Thuria; notes/sets/g_parked_abilities.json). Restore the
+    # Super row + 915 once an engine piece names that status.
+    "G-BT04/042": {0: {"from": "D-BT05/039#1", "set": {"keyword": 0}, "_fallback": True,
+                       "_note": "text only (2026-12-11): it was super:6022#0 + gc1.c action 915, which crashes the game",
+                       "_close": "INEXACT: text only (action 915 crashed the game; needs an engine piece)"}},
     # their 819 "your vanguard's LB5 becomes LB4 while this unit is on the field" -> gc1.c action 916 (test build) (2026-11-14)
     "G-BT04/104": {0: {"from": "super:6084#0", "set": {"steps[0].effects[0].action": 916},
                        "_note": "Super row 6084#0: ACT RC 1/turn: gc1.c 916 (every LB5 ability of yours counts as LB4 while this "
@@ -230,7 +232,7 @@ STATS = {}
 
 # 2026-11-21 gfix-sets-a: named waits / conditional claims (labels only, the rows are unchanged)
 HAND['G-BT04/035'][1] = {**HAND['G-BT04/035'][1], "_close": 'WAITING on E8 (place a deck card on your VC as a heart; gfix-engine next); the granted ACT is left out until then'}
-# ---- 2026-11-22 gfix-engine-6 (action 965, engine_g_test gunits.c, next vt after vt63): 035 Balih #1 gives its hidden ACT row 2 again (Super
+# ---- 2026-11-22 gfix-engine-6 (action 1965, engine_g_test gunits.c, next vt after vt63): 035 Balih #1 gives its hidden ACT row 2 again (Super
 # 6015#2; the importer's 363 amount 2 kept, its clear dropped): CB1, search the deck for up to one "Chronojet Dragon" (filter 1 =
 # the name of card 300), 963 (on your VC as a heart) + shuffle; step 1 = 965 amount 31775 (this card: the engine
 # matches its own id first; other printings by printed name): your Balih hearts to the deck bottom.
@@ -239,15 +241,23 @@ HAND["G-BT04/035"][1]["_note"] = "Super mod row G-BT04/035#1 (their card 6015): 
 HAND["G-BT04/035"][1]["_close"] = "exact (gives hidden row 2)"
 HIDDEN["G-BT04/035"] = [{"from": "super:6015#2",
     "set": {"steps": 2, "steps[0].effects_count": 2,
-            "steps[0].effects[0].target": "0x1b0000", "steps[0].effects[0].action": 963, "steps[0].effects[0].amount": 0,
+            "steps[0].effects[0].target": "0x1b0000", "steps[0].effects[0].action": 1963, "steps[0].effects[0].amount": 0,
             "steps[0].effects[0].amount2": 0,
             "steps[0].effects[1].target": 1, "steps[0].effects[1].action": 12, "steps[0].effects[1].amount": 0,
             "steps[0].effects[1].amount2": 0,
             "steps[0].effects[2].target": 0, "steps[0].effects[2].action": 0, "steps[0].effects[2].amount": 0,
             "steps[0].effects[2].amount2": 0,
             "steps[1].conditions_count": 0, "steps[1].costs_count": 0, "steps[1].selects_count": 0, "steps[1].effects_count": 1,
-            "steps[1].effects[0].target": 0, "steps[1].effects[0].action": 965, "steps[1].effects[0].amount": 31775,
+            "steps[1].effects[0].target": 0, "steps[1].effects[0].action": 1965, "steps[1].effects[0].amount": 31775,
             "steps[1].effects[0].amount2": 0},
     "_note": "Super hidden row 6015#2 (granted ACT): CB1, deck search up to one Chronojet Dragon placed on your VC as a heart "
              "(963), shuffle, then your Balih hearts to the deck bottom (965)",
     "_close": "exact (963 / 965, gfix-engine-6; shortcut: every Balih heart goes, no prompt - after a Stride there is one)"}]
+# card-fixer 2026-12-02 (vgsim text-number guard): G-BT04/032 Dione #1 paid SB 3 (Super cost 0x30002) for "[{CB:1} & Soul Charge 3]".
+# No retail cost type is a Soul Charge (vgsim cost types; no G precedent), so: cost CB1, then Soul Charge 3 as the first effect.
+HAND["G-BT04/032"][1] = {**HAND["G-BT04/032"][1], "set": {
+    "steps[0].costs[0].cost": "0x10001",
+    "steps[0].effects_count": 2,
+    "steps[0].effects[0].target": 1, "steps[0].effects[0].target_number": 0, "steps[0].effects[0].action": 7, "steps[0].effects[0].amount": 3,
+    "steps[0].effects[1].index": 1, "steps[0].effects[1].target": "0x190001", "steps[0].effects[1].target_number": 3, "steps[0].effects[1].action": 9},
+    "_close": "INEXACT: Soul Charge 3 is an effect after the CB1, not part of the cost (a printed cost Soul Charge needs 3+ cards in the deck)"}

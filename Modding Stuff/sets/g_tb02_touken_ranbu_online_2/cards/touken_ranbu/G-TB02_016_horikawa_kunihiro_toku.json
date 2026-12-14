@@ -1,0 +1,71 @@
+{
+  "code": "G-TB02/016",
+  "id": 27716,
+  "base": "BT09/027",
+  "ability_table": "BT09",
+  "name": "Horikawa Kunihiro Toku",
+  "name_jp": "堀川国広 特",
+  "reading_jp": "堀川国広 特",
+  "flavor": "",
+  "illustrator": "(C)2015-2016 DMM GAMES/Nitroplus",
+  "art": "../../art/printed/G-TB02_016_en.png",
+  "art_jp": "../../art/printed/G-TB02_016_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 16,
+    "clan": 27,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 49,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14687#0",
+      "_note": "Super mod row G-TB02/016#0 (their card 14687), imported as is; remapped steps[0].effects[1].cond_filter = 8, steps[0].effects[1].cond_filter_value = 70, steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002; GB gate -> condition 1095 (the game's GB count, VC G unit included; card-fixer 2026-12-05); card-fixer 2026-12-06: boosted-unit filter moved from step-0 condition 1 (0x2B, never filtered by the exe) to triggers[0]; steps[0].effects[1] boosted-unit check 0x2B -> 0x1000B (other unit in this column)",
+      "set": {
+        "steps[0].effects[1].cond_filter": 8,
+        "steps[0].effects[1].cond_filter_value": 70,
+        "steps[0].conditions[0].kind": 1095,
+        "steps[0].conditions[0].zone": "0x470002",
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 7,
+        "triggers[0].filter_value": 43,
+        "steps[0].conditions[1].kind": 0,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].filter2": 0,
+        "steps[0].conditions[1].filter2_value": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].conditions[1].grade": 0,
+        "steps[0].conditions[1].grade_compare": 0,
+        "steps[0].effects[1].cond_zone": "0x1000B"
+      },
+      "text": "Nitou Kaigan-{AUTO}{{RC}}{GB:1}(Active if you have one or more face up G units in total on your {VC} or G zone):When this unit boosts ({i:38}) a <<Touken Danshi - Uchigatana>>, the boosted ({i:38}) unit gets {POWER}3000 until end of that battle, and if that unit has the Nitou Kaigan ability, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "二刀開眼-{AUTO}【{RC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）：このユニットが〈刀剣男士-打刀〉をブーストした時、そのバトル中、ブーストされたユニットの{POWER}3000し、そのユニットが二刀開眼の能力を持つなら、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Touken Danshi - Wakizashi"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GTB02_016EN",
+    "base_score": 109
+  }
+}

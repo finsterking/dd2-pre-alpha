@@ -175,7 +175,8 @@ LB4_ROW = {"from": "D-BT05/039#1", "set": {"keyword": 0},
 # (G-BT01's LB4 enabler line for its 059 / 088 removed)
 
 # ---- G-CHB02 hand rows (C3 builder A, 2026-11-26) ----------------------------------------------------------------------------
-HON_PROF, BATTLE_SISTER, DAIKAISER = 467, 169, 186          # our parts (their 749 / 169 / 332)
+HON_PROF, BATTLE_SISTER, DAIKAISER = 467, 169, 186
+SUPER_DRAFT = {c: {int(k): v for k, v in e.items() if k.isdigit()} for c, e in json.loads((Path(__file__).resolve().parent / 'super_hand.json').read_text(encoding='utf-8')).items() if isinstance(e, dict)}          # our parts (their 749 / 169 / 332)
 TEXT_ROW = {"from": "D-BT05/039#1", "set": {"keyword": 0}}
 HIDDEN_OWN = {}
 _HAND_LE4 = dict(cond_zone="0x40001", cond_kind="0x20007", cond_count=4)      # entry condition: your hand <= 4
@@ -191,14 +192,14 @@ OWN["G-CHB02/001"] = {2: {"from": "super:15369#2", "steps": {"1": "super:15369#2
     "_note": "Super row 15369#2 (GB2, placed on VC, hand <= 4, CB2): their 938 -> five draws, each with the entry condition "
              "hand <= 4 (stops at five cards)",
     "_close": "exact if the entry condition is read at each draw (vgsim does; the exe's entry wrapper 0x1402df430 is per effect)"}}
-# 003 #2: their sub-event 12 'put into the G zone from VC' = gc1.c event 955 (G test); the end-of-turn row #3 without their 938 /
+# 003 #2: their sub-event 12 'put into the G zone from VC' = gc1.c event 1955 (G test); the end-of-turn row #3 without their 938 /
 # 905 per-unit counters: all your rear-guards retired, one draw, CC1 / SC1 once
 OWN["G-CHB02/003"] = {2: {"from": "super:15373#2",
-    "set": {"triggers[0].event": 955, "triggers[0].grade": 0, "triggers[0].filters": 0, "triggers[0].filter": 0,
+    "set": {"triggers[0].event": 1955, "triggers[0].grade": 0, "triggers[0].filters": 0, "triggers[0].filter": 0,
             "triggers[0].filter_value": 0},
-    "_note": "Super row 15373#2 on test event 955 (this card into the G zone from VC): GB3 [CB1 SB1] schedule row #3",
-    "_close": "exact (test engine event 955)"}}
-HIDDEN_OWN["G-CHB02/003"] = [None, None, None, {"from": "super:15373#3", "set": {"steps[0].effects_count": 0},
+    "_note": "Super row 15373#2 on test event 1955 (this card into the G zone from VC): GB3 [CB1 SB1] schedule row #3",
+    "_close": "exact (test engine event 1955)"}}
+HIDDEN_OWN["G-CHB02/003"] = [None, None, None, {"from": "super:15373#3", "set": {"steps[0].effects_count": 0, "steps[2].effects[1].amount": 1},   # SC1: their row had amount 0 (their 905 counter supplied it)
     "clear": ["steps[0].effects[0]", "steps[0].effects[1]", "steps[0].effects[2]"],
     "_note": "row 3 (end of that turn): all your rear-guards chosen and retired, draw 1, CC1 + SC1",
     "_close": "INEXACT: one draw and one CC / SC, not one per retired unit (needs a per-retired count; gc1.c 952 counts them "
@@ -213,10 +214,6 @@ OWN["G-CHB02/008"] = {1: {"from": "super:15379#1",
     "_note": "Super row 15379#1: VC attacks, heart Honorary Professor (467), [CB1 + this card's G-zone copy face up]: up to 954 "
              "(face-up G zone cards) from hand to RC, row #2 to them",
     "_close": "exact (number 954, G test engine, as G-BT08/004)"}}
-# 009: granted hidden row 3 (their 833 'grade +1 while paying the Stride cost'): no +1 piece (gc1.c 955 / 956 are +2 / +3)
-HIDDEN_OWN["G-CHB02/009"] = [None, None, None, {**TEXT_ROW, "_note": "row 3: grade +1 while paying for Stride (text row)",
-    "_close": "INEXACT: no row for 'grade +1 while paying the Stride cost' (gc1.c has +2 / +3 statuses 592 / 593, retail 206 "
-              "= counts as grade N)"}]
 # 011 #0: their cond 369 here = 'at the end of your opponent's turn' -> 1002 phase 6 (end) of the opponent's turn
 OWN["G-CHB02/011"] = {0: {"from": "super:15382#0",
     "set": {**at("steps[0].conditions[0]", kind=1002, zone=0, subject=6, subject_value=2, count=0, count_compare=0)},
@@ -224,7 +221,7 @@ OWN["G-CHB02/011"] = {0: {"from": "super:15382#0",
              "hand <= 3, [CB1 Battle Sister]: draw", "_close": "exact"}}
 # 014 #1: the 'one Metalborg heart: Legion from the deck' part (their 979) has no piece: steps 0-1 only
 OWN["G-CHB02/014"] = {1: {"from": "super:15385#1", "set": {"steps": 2, "steps[0].costs[0].filter_value": 413,
-                                                         "steps[1].conditions[0].kind": 733},
+                                                         },
     "_note": "Super row 15385#1 steps 0-1: [a Metalborg G-zone card face up] two hearts -> +20000 / +1 critical",
     "_close": "INEXACT: the one-heart branch (search a card that can Legion with that heart, put it on VC as a Legion heart, "
               "shuffle, draw; their 979) is left out"}}
@@ -305,11 +302,68 @@ OWN["G-CHB02/069"] = {0: {"from": "super:15532#0",
 for _c, _k in (("G-CHB02/066", "15529"), ("G-CHB02/069", "15532")):
     HIDDEN_OWN[_c] = [None, {**TEXT_ROW, "_note": "row 1: their 924 CONT, replaced by action 21 on #0 (text row)", "_close": "exact"},
                       {"from": f"super:{_k}#2", "_note": "row 2: at the end of that turn, retire this unit", "_close": "exact"}]
-# 019 / 061 #1: [Stride] a G unit by an effect (Super has no rows): no piece
-OWN["G-CHB02/019"] = {0: {**TEXT_ROW, "_close": "INEXACT: text only: Stride from the G zone by an effect (riding from Chatnoir) "
-                                                 "has no row"}}
+# 019 / 061 #1 (0.1.6): [Stride] a G unit by an effect = g-engine piece C, gunits.c action 1968 (GU_STRIDE_EFFECT: the first chosen
+# face-down G zone card strides on VC, no cost). Their 950 (target 0x1b0000, one select on 0x470003) -> 968 amount 0, as the
+# template's stride_effect_keys; the template still FLAGS these rows ("numbers our cards never use: action 950", AUTO_KNOWN lacks
+# it: reported to g-engine), so by hand. 019: Super ids -> ours (Cath Palug G-FC02/023 = 22173, Brahmananda G-CHB02/008 = 24258;
+# Chatnoir = game BT13/020 1858 as is), Honorary Professor 749 -> our 467; its step 1 'if you strode' (their 0x29000000) neutral
+OWN["G-CHB02/019"] = {0: {"from": "super:15390#0",
+    "set": {"steps[0].costs[0].filter_value": HON_PROF, "steps[0].selects[0].filter_value": 22173,
+            "steps[0].selects[0].filter2_value": 24258, "steps[0].effects[0].action": 1968, "steps[0].effects[0].amount": 0,
+            **at("steps[1].conditions[0]", kind=0, zone=0, filters=0, filter=0, filter_value=0)},
+    "_note": "Super row 15390#0: placed on VC by riding from Chatnoir (4, filter 1 = 1858) [discard a grade 3 Honorary Professor]: "
+             "up to one face-down Cath Palug / Brahmananda strides on VC (968); then you cannot Stride this turn (311)",
+    "_close": "INEXACT: the 'cannot Stride this turn' part follows even when no G card was chosen ('if you Strode' not checked)"}}
 OWN["G-CHB02/061"] = {0: dict(FORERUNNER, _close="exact"),
-                      1: {**TEXT_ROW, "_close": "INEXACT: text only: Stride a face-down Dimensional Robo by an effect has no row"}}
+                      1: {"from": "super:15524#1", "set": {"steps[1].effects[0].action": 1968, "steps[1].effects[0].amount": 0},
+    "_note": "Super row 15524#1: ACT RC [four Dimensional Robo rear-guards into the soul], grade 3 Dimensional Robo VG: up to one "
+             "face-down Dimensional Robo strides on VC (968)", "_close": "exact (gunits.c action 1968, test build)"}}
+# 040 #1 / 070 #0: 'a SUCCESSFUL unit is retired from RC' (their 802 count 13 / 14). A retired unit has lost its Success marker row,
+# so no piece checks 'successful'. 0.1.5 (2026-11-27, commander's 802 check): the importer's 1074 reads THIS card's previous
+# position (gc1.c), not the retired unit's: right for 040 #1 (this unit is the one retired from RC: fires, 6 in 0.1.4 fights), but
+# for 070 #0 (another unit retired) it held only by chance (21 / 660), so 070's condition is cleared (any of your units retired)
+# 0.1.6: the current template flags both (802 13 / 14 'successful' = no mapping), so the rows are written here from the 0.1.5
+# drafts (Super rows + the importer's remaps of then)
+_e = {"from": "super:15503#1", "set": {"steps[0].conditions[2].filter_value": 425, "steps[0].conditions[0].kind": 7,
+                                       "steps[0].conditions[0].zone": "0x470002", "steps[0].conditions[1].kind": 1074,
+                                       "steps[0].conditions[1].count": 0, "steps[0].conditions[1].count_compare": 0},
+      "_note": "Super row 15503#1: this unit retired from RC (1074), GB1 (face-up G cards), Bigbelly VG (425): search ..."}
+_e["_close"] = ("INEXACT: any retire of this unit from RC counts (1074: previous position RC); 'successful' (their 802 count 13) and "
+                "'by the effect of a card' are not checked (the Success marker row leaves with the unit)")
+OWN.setdefault("G-CHB02/040", {})[1] = _e
+_e = {"from": "super:15533#0", "_note": "Super row 15533#0: [SB1] your unit retired from RC: draw (1/turn)"}
+_e["set"] = {"steps[0].conditions[0].kind": 0, "steps[0].conditions[0].count": 0,
+             "steps[0].conditions[0].count_compare": 0}
+_e["_close"] = ("INEXACT: any of your units retired from RC counts; 'successful' (their 802 count 14) is not checked (the Success "
+                "marker row leaves with the unit)")
+OWN.setdefault("G-CHB02/070", {})[0] = _e
+# 009 Bigbelly (0.1.1): the importer appended its Success marker as row 3, the Super's own hidden rows are 3 (833, flagged), 4 (CONT
+# 'if this unit is successful, +4000', granted by #1 to your units) and 5 (end of turn: draw + retire, scheduled by #2), so #1's
+# grant of row 4 pointed past the end (vgsim IndexError). Rows by hand: 3 = text row (833), 4 = Super row 4 with its 812 'this unit
+# is successful' as the importer maps it (kind 7 on this unit, filter 8 = 203), 5 = Super row 5, 6 = the Success marker; #0 grants 6.
+HIDDEN_OWN["G-CHB02/009"] = [None, None, None,
+    {**TEXT_ROW, "_note": "row 3: grade +1 while paying for Stride (text row)",
+     "_close": "INEXACT: no row for 'grade +1 while paying the Stride cost' (gc1.c has +2 / +3 statuses 592 / 593, retail 206 = "
+               "counts as grade N)"},
+    {"from": "super:15380#4", "set": at("steps[0].conditions[0]", kind=7, zone="0x210000", filters=1, filter=8, filter_value=203,
+                                         count=1, count_compare=1),
+     "_note": "row 4 (given by #1 to your units): CONT VC / RC, this unit successful (marker keyword 203) -> +4000", "_close": "exact"},
+    {"from": "super:15380#5", "_note": "row 5 (scheduled by #2): at the end of that turn, draw a card and retire that unit",
+     "_close": "exact"},
+    {"from": "D-BT05/039#1", "set": {"keyword": 203}, "_note": "row 6: successful (Success) marker row: keyword 203", "_close": "exact"}]
+OWN["G-CHB02/009"] = {**OWN.get("G-CHB02/009", {}), 0: {**SUPER_DRAFT["G-CHB02/009"][0],
+    "set": {**SUPER_DRAFT["G-CHB02/009"][0].get("set", {}), "steps[0].effects[0].amount": 6},
+    "_note": "Super row 15380#0 Success 25000 (event 946 + filter 26): this unit gets the Success marker row #6 until end of turn "
+             "+ gc1.c 949", "_close": "exact (test engine event 946 / action 1949)"}}
+# 014 #1: 'if you have two heart cards' = kind 7 on your heart zone (0x360006) == 2 (their 733 is not ours)
+OWN["G-CHB02/014"][1]["set"].update(at("steps[1].conditions[0]", kind=7, zone=HEART_ZONE, count=2, count_compare=5))
+# 051 #2: the importer zeroed their first trigger pair and kept 'the oracle ability' in the second (filter 0 = coverage gap):
+# one pair, filter 8 = 61
+OWN["G-CHB02/051"] = {**OWN.get("G-CHB02/051", {}), 2: {"from": "super:15514#2",
+    "set": {"triggers[0].filters": 1, "triggers[0].filter": 8, "triggers[0].filter_value": 61, "triggers[0].filter2": 0,
+            "triggers[0].filter2_value": 0},
+    "_note": "Super row 15514#2: your unit with the oracle ability (trigger filter 8 = 61) placed on VC, hand <= 4, [CB1 & this "
+             "into soul]: draw", "_close": "exact"}}
 # Keyword markers (as G-BT06): 'with the oracle / burst ability' (filter 8 = 61 / 58) reads the header keyword; rows that print
 # GB as well got GB in that slot, so every card printing the keyword gets a no-effect marker
 for _kw, _name, _nums in ((61, "Oracle", ("001", "005", "012", "013", "022", "023", "024", "025", "026", "028", "043", "047", "051")),
@@ -373,3 +427,24 @@ def _source_rows():
 
 _source_rows()
 STATS = {}
+
+# Success marker rows (keyword 203) as kind 0 (commander 2026-11-26): a no-effect marker only filter 8 reads; kind 1 (the base
+# D-BT05/039#1) made them CONT rows with a header keyword above 34
+for _rows in HIDDEN.values():
+    for _h in _rows:
+        if isinstance(_h, dict) and (_h.get("set") or {}).get("keyword") == 203:
+            _h["set"] = {**_h["set"], "kind": 0}
+
+# g-gaps-5 2026-11-30 (Tristen in game: Great Nature units not retired at end of turn; vgsim hunt: the delayed rows never ran):
+# action 65 `amount` = the ROW to schedule; these pointed one row short (a text row / an empty slot) after the importer's
+# row shuffle. 066 / 069: the "end of that turn, retire this unit" row is #2; 009 / S06: "draw, retire that unit" is #5.
+for _c, _i, _k, _v in (("G-CHB02/066", 0, "steps[2].effects[0].amount", 2), ("G-CHB02/069", 0, "steps[0].effects[1].amount", 2),
+                       ("G-CHB02/009", 2, "steps[1].effects[1].amount", 5), ("G-CHB02/S06", 2, "steps[1].effects[1].amount", 5)):
+    HAND[_c][_i] = {**HAND[_c][_i], "set": {**HAND[_c][_i]["set"], _k: _v}}
+
+# g-gaps-6 2026-11-30: "your opponent chooses one of his or her ..." rows from the Super kept their chooser 1 + zone low 0xE.
+# chooser 1 already makes the query the opponent's, and low 0xE flips it back (retail D-BT06/045: chooser 1 + 0x11000e =
+# YOUR Prison), so these chose from the ability owner's side (vgsim: Chaos Breaker Crisis locked its own rear-guard).
+# Retail writes it as chooser 1 + low 0x18 (BT01/035, BT03/002, DZ-BT02/039 ...). SP copies follow via make_sp.
+# Forced test vgsim tests/test_g_gaps6_chooser_20261130.py.
+HIDDEN["G-CHB02/016"][0] = {**HIDDEN["G-CHB02/016"][0], "set": {**HIDDEN["G-CHB02/016"][0].get("set", {}), "steps[0].selects[0].zone": "0x5f0018"}}

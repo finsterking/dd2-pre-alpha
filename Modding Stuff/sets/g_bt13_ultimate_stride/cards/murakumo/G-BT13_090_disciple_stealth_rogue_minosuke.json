@@ -1,0 +1,87 @@
+{
+  "code": "G-BT13/090",
+  "id": 25890,
+  "base": "BT05/034",
+  "ability_table": "BT09",
+  "name": "Disciple Stealth Rogue, Minosuke",
+  "name_jp": "門弟の忍鬼 ミノスケ",
+  "reading_jp": "門弟の忍鬼 ミノスケ",
+  "flavor": "",
+  "illustrator": "ゆきさめ",
+  "art": "../../art/printed/G-BT13_090_en.png",
+  "art_jp": "../../art/printed/G-BT13_090_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 42,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17132#0",
+      "_note": "Super mod row G-BT13/090#0 (their card 17132), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:17132#1",
+      "_note": "Super mod row G-BT13/090#1 (their card 17132), imported as is; remapped steps[0].conditions[0].filter = 8, steps[0].conditions[0].filter_value = 68, steps[1].selects[0].filter = 8, steps[1].selects[0].filter_value = 68, steps[2].conditions[0].kind = 28, steps[2].conditions[0].zone = 0, steps[2].conditions[0].subject_value = 0, steps[2].conditions[0].count = 0, steps[2].conditions[0].count_compare = 0; card-fixer 2026-12-06: boosted-unit filter moved from step-0 condition 0 (0x2B, never filtered by the exe) to triggers[0]; card-fixer 2026-12-06 (alpha round 2): B11 steps[0].effects[0] CC1 on the player -> select 0 of 1 face-down damage + CC on the chosen",
+      "set": {
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[1].selects[0].filter": 8,
+        "steps[1].selects[0].filter_value": 68,
+        "steps[2].conditions[0].kind": 28,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].subject_value": 0,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].conditions[0].count_compare": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 8,
+        "triggers[0].filter_value": 68,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter2": 0,
+        "steps[0].conditions[0].filter2_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0,
+        "steps[0].selects_count": 1,
+        "steps[0].selects[0].zone": "0x70003",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].cond_kind": 0,
+        "steps[0].selects[0].cond_count": 0,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].amount": 0
+      },
+      "text": "{AUTO}{{RC}}:[Put this unit into your soul] When an attack hits a vanguard during the battle that this unit boosted ({i:38}) a unit with the shadowstitch ability, you may pay the cost. If you do, {CC:1}, choose up to one card with the shadowstitch ability from your drop zone, and put it on the bottom of your deck. If you put a card, draw a card.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]このユニットが影縫能力を持つユニットをブーストしたバトル中、アタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、{CC:1}し、あなたのドロップゾーンから影縫能力を持つカードを１枚まで選び、山札の下に置く。１枚置いたら、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT13_090EN",
+    "base_score": 203
+  }
+}

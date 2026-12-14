@@ -1,0 +1,106 @@
+{
+  "code": "G-BT11/099",
+  "id": 25599,
+  "base": "BT09/102",
+  "ability_table": "BT09",
+  "name": "Pulsar, Sentry Dracokid",
+  "name_jp": "刻獣 セントリー・ドラコキッド",
+  "reading_jp": "刻獣 セントリー・ドラコキッド",
+  "flavor": "",
+  "illustrator": "佐久間さのすけ",
+  "art": "../../art/printed/G-BT11_099_en.png",
+  "art_jp": "../../art/printed/G-BT11_099_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 12,
+    "race2": 127,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16372#0",
+      "_note": "Super mod row G-BT11/099#0 (their card 16372), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:16372#1",
+      "_note": "Super mod row G-BT11/099#1 (their card 16372), imported as is",
+      "text": "{AUTO}{{RC}}:[Choose one of your grade 3 <<Gear Colossus>> from your hand, and reveal it] At the beginning of your ride phase, you may pay the cost. If you do, bind the top card of your deck face up.",
+      "text_jp": "{AUTO}【{RC}】：[あなたの手札からグレード３の〈ギアコロッサス〉を１枚選び、公開する]あなたのライドフェイズ開始時、コストを払ってよい。払ったら、あなたの山札の上から１枚を表でバインドする。",
+      "_hand": true
+    },
+    {
+      "from": "super:16372#2",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps": 4,
+        "steps[1].selects_count": 0,
+        "steps[1].effects[0].target": "0x190001",
+        "steps[1].effects[0].target_number": 1,
+        "steps[1].effects[0].action": 9,
+        "steps[1].effects[0].amount": 0,
+        "steps[2].conditions_count": 0,
+        "steps[2].selects_count": 1,
+        "steps[2].selects[0].index": 0,
+        "steps[2].selects[0].zone": "0x1a0000",
+        "steps[2].selects[0].number": "0x10001",
+        "steps[2].effects_count": 1,
+        "steps[2].effects[0].index": 0,
+        "steps[2].effects[0].action": 49,
+        "steps[2].effects[0].target": "0x1b0000",
+        "steps[2].effects[0].amount": 0,
+        "steps[3].conditions_count": 1,
+        "steps[3].conditions[0].index": 0,
+        "steps[3].conditions[0].kind": 5,
+        "steps[3].conditions[0].zone": "0x1b0000",
+        "steps[3].conditions[0].filters": 1,
+        "steps[3].conditions[0].filter": 7,
+        "steps[3].conditions[0].filter_value": 127,
+        "steps[3].conditions[0].count": 0,
+        "steps[3].conditions[0].count_compare": 0,
+        "steps[3].effects_count": 1,
+        "steps[3].effects[0].index": 0,
+        "steps[3].effects[0].action": 5,
+        "steps[3].effects[0].target": 1,
+        "steps[3].effects[0].amount": 1
+      },
+      "clear": [
+        "steps[1].selects[0]",
+        "steps[2].conditions[0]"
+      ],
+      "_note": "Super row 16372#2: ACT RC GB1 [SB1 + retire this], Gear Colossus vanguard: look at the top card (9), choose it from the looked-at cards (0x1A), bind it face up (49); if it (0x1b) is a Zodiac Time Beast: draw. Their select on the deck top (0x190001) picks nothing in vgsim (zone_cards has no 0x19 select)",
+      "_close": "exact",
+      "text": "{ACT}{{RC}}{GB:1}:[{SB:1} & Retire this unit] If you have a <<Gear Colossus>> vanguard, bind the top card of your deck face up, and if that card is a <<Zodiac Time Beast>>, draw a card.",
+      "text_jp": "{ACT}【{RC}】{GB:1}：[{SB:1}，このユニットを退却させる]あなたの〈ギアコロッサス〉のヴァンガードがいるなら、山札の上から１枚を表でバインドし、そのカードが〈十二支刻獣〉なら、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Dragon",
+      "Zodiac Time Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT11_099EN",
+    "base_score": 139
+  }
+}

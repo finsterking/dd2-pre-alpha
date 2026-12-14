@@ -1,0 +1,61 @@
+{
+  "code": "G-EB03/053",
+  "id": 26253,
+  "base": "EB04/027",
+  "ability_table": "BT09",
+  "name": "Young Blaufechter",
+  "name_jp": "ヤング・ブラウフェヒター",
+  "reading_jp": "ヤング・ブラウフェヒター",
+  "flavor": "",
+  "illustrator": "凪風",
+  "art": "../../art/printed/G-EB03_053_en.png",
+  "art_jp": "../../art/printed/G-EB03_053_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17480#0",
+      "_note": "Super mod row G-EB03/053#0 (their card 17480), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:17480#1",
+      "_note": "Super mod row G-EB03/053#1 (their card 17480), imported as is; remapped steps[0].conditions[0].filter_value = 260, steps[1].selects[0].filter_value = 260",
+      "set": {
+        "steps[0].conditions[0].filter_value": 260,
+        "steps[1].selects[0].filter_value": 260
+      },
+      "text": "{ACT}{{RC}}:[{CB:1} & Put this unit into your soul] If you have a vanguard with \"Blau\" in its card name, reveal four cards from the top of your deck, put up to one grade 1 or greater card with \"Blau\" in its card name from among them into your hand, and shuffle your deck.",
+      "text_jp": "{ACT}【{RC}】：[{CB:1}，このユニットをソウルに置く]あなたの「ブラウ」を含むヴァンガードがいるなら、山札の上から４枚公開し、その中から「ブラウ」を含むグレード１以上のカードを１枚まで手札に加え、山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "geb03_053",
+    "base_score": 206
+  }
+}

@@ -36,6 +36,19 @@
     {
       "from": "super:6012#3",
       "_note": "Super mod row G-BT04/032#3 (their card 6012), imported as is",
+      "set": {
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].effects_count": 2,
+        "steps[0].effects[0].target": 1,
+        "steps[0].effects[0].target_number": 0,
+        "steps[0].effects[0].action": 7,
+        "steps[0].effects[0].amount": 3,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].target": "0x190001",
+        "steps[0].effects[1].target_number": 3,
+        "steps[0].effects[1].action": 9
+      },
+      "_close": "INEXACT: Soul Charge 3 is an effect after the CB1, not part of the cost (a printed cost Soul Charge needs 3+ cards in the deck)",
       "text": "{AUTO}{{VC}}:[{CB:1} & Soul Charge 3] When this unit's attack hits a vanguard, you may pay the cost. If you do, look at three cards from the top of your deck, search for one card from among them, put it into your hand, and put the rest into your soul.",
       "text_jp": "{AUTO}【{VC}】：[カウンターブラスト(1)&ソウルチャージ(3)]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、あなたの山札を上から３枚見て、１枚選び、手札に加え、残りをソウルに置く。",
       "_hand": true

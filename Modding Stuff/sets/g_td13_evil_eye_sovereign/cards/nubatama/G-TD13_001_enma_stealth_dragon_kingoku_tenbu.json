@@ -1,0 +1,81 @@
+{
+  "code": "G-TD13/001",
+  "id": 25701,
+  "base": "BT01/035",
+  "ability_table": "BT09",
+  "name": "Enma Stealth Dragon, Kingoku Tenbu",
+  "name_jp": "閻魔忍竜 キンゴクテンブ",
+  "reading_jp": "閻魔忍竜 キンゴクテンブ",
+  "flavor": "",
+  "illustrator": "前河悠一",
+  "art": "../../art/printed/G-TD13_001_en.png",
+  "art_jp": "../../art/printed/G-TD13_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "(This card cannot be in your main deck)",
+      "text_jp": "（Ｇユニットはメインデッキに入れることができない）",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_note": "the Stride rule's text; its row (kind 8, cost 0x3001b, DZ-BT06/005#0) is on paragraph #0, as on retail DZ-BT06/005",
+      "_close": "exact: Stride works from the #0 row (engine gunits.c, user-confirmed 2026-10-30 on G-TD01/001)",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_note": "the Stride reminder line (heart's power and name; G-TD13 prints it as its own paragraph)",
+      "_close": "exact: Stride works from the #0 row (engine gunits.c, user-confirmed 2026-10-30 on G-TD01/001)",
+      "text": "(When this card strides, it gains the power and card name of one heart. At the end of the turn, return it face up)",
+      "text_jp": "（超越した時、ハーツ１枚のパワーとカード名を得る。このユニットは、ターンの終わりに表で戻る）",
+      "_hand": true
+    },
+    {
+      "from": "super:16530#2",
+      "_note": "Super row 16530#2: Dominate (kw 21) VC, beginning of your battle phase (38): up to one opponent's rear-guard stands and is dominated (290), it attacks your opponent's other unit (291 amount 0)",
+      "_close": "exact",
+      "text": "Dominate-{AUTO}{{VC}}:At the beginning of your battle phase, choose up to one of your opponent's rear-guards, {STAND} and dominate it, and attack your opponent's other unit. (You may use its abilities if you pay the cost)",
+      "text_jp": "支配-{AUTO}【{VC}】：あなたのバトルフェイズ開始時、相手のリアガードを１枚まで選び、{STAND}して支配し、相手の他のユニットにアタックする。（あなたがコストを払えば能力も使える）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD13_001EN",
+    "base_score": 183
+  },
+  "_note_paragraphs": "vt.jp joined the Stride reminder line onto #1, so zip() dropped the Dominate paragraph #3; restored by hand (c3-builder-b 2026-11-27)"
+}

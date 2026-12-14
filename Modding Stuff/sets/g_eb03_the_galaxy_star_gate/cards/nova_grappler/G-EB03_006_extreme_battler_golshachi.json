@@ -1,0 +1,82 @@
+{
+  "code": "G-EB03/006",
+  "id": 26206,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Extreme Battler, Golshachi",
+  "name_jp": "メチャバトラー ゴルシャーチ",
+  "reading_jp": "メチャバトラー ゴルシャーチ",
+  "flavor": "",
+  "illustrator": "村上ヒサシ",
+  "art": "../../art/printed/G-EB03_006_en.png",
+  "art_jp": "../../art/printed/G-EB03_006_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17433#0",
+      "_note": "Super mod row G-EB03/006#0 (their card 17433), imported as is; remapped steps[0].conditions[0].filter_value = 419",
+      "set": {
+        "steps[0].conditions[0].filter_value": 419
+      },
+      "text": "{CONT}{{RC}}:If you have a vanguard with \"Victor\" in its card name, this unit gets \"{CONT}{{RC}}:Resist\" and \"{AUTO}{{RC}}{1/TURN}:[{CB:1}] When this unit attacks, you may pay the cost. If you do, choose one of your other rear-guards, and {STAND} it.\".",
+      "text_jp": "{CONT}【{RC}】：あなたの「ビクトール」を含むヴァンガードがいるなら、このユニットは、『{CONT}【{RC}】：抵抗』と『{AUTO}【{RC}】{1/TURN}：[{CB:1}]このユニットがアタックした時、コストを払ってよい。払ったら、あなたの他のリアガードを１枚選び、{STAND}する。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:17433#1",
+      "_note": "Super mod row G-EB03/006#1 (their card 17433), imported as is; remapped keyword = 16, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 16,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "Rush-{AUTO}{{RC}}{1/TURN}{GB:2}:When this unit {STAND} due to the effect of your card, this unit gets {POWER}7000 until end of turn.",
+      "text_jp": "闘魂-{AUTO}【{RC}】{1/TURN}{GB:2}：あなたのカードの効果で、このユニットが{STAND}した時、そのターン中、このユニットの{POWER}7000。",
+      "_hand": true
+    },
+    {
+      "from": "super:17433#2",
+      "_note": "Super mod hidden row G-EB03/006#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:17433#3",
+      "_note": "Super mod hidden row G-EB03/006#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "geb03_006",
+    "base_score": 209
+  }
+}

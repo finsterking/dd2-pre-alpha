@@ -1,0 +1,70 @@
+{
+  "code": "G-BT13/073",
+  "id": 25873,
+  "base": "BT01/049",
+  "ability_table": "BT09",
+  "name": "Doom Bringer High Flame",
+  "name_jp": "ドゥームブリンガー・ハイフレイム",
+  "reading_jp": "ドゥームブリンガー・ハイフレイム",
+  "flavor": "",
+  "illustrator": "koji",
+  "art": "../../art/printed/G-BT13_073_en.png",
+  "art_jp": "../../art/printed/G-BT13_073_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 60,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17115#0",
+      "_note": "Super mod row G-BT13/073#0 (their card 17115), imported as is; remapped steps[1].conditions[0].kind = 61, steps[1].conditions[0].zone = 0, steps[1].conditions[0].subject_value = 0, steps[2].conditions[0].kind = 61, steps[2].conditions[0].zone = 0, steps[2].conditions[0].subject_value = 0",
+      "set": {
+        "steps[1].conditions[0].kind": 61,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].subject_value": 0,
+        "steps[2].conditions[0].kind": 61,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].subject_value": 0
+      },
+      "text": "{AUTO}:When this unit is placed on {RC}, choose up to two cards with \"Overlord\" in their card names from your drop zone, return them to your deck, and if you returned one or more cards, shuffle your deck. If you returned two cards, draw a card.",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時、あなたのドロップゾーンから「オーバーロード」を含むカードを２枚まで選び、山札に戻し、１枚以上戻したら、山札をシャッフルする。２枚戻したら、１枚引く。",
+      "_hand": true
+    },
+    {
+      "from": "super:17115#1",
+      "_note": "Super mod row G-BT13/073#1: Overlord free Stride filter replace 2 = name part 2 (gc1.c FS_CARD_MARK)",
+      "set": {
+        "steps[0].effects[0].replace": 2,
+        "steps[0].effects[0].replace_value": 2
+      },
+      "_close": "exact with the engine's free-Stride piece (only an 'Overlord' G unit's next Stride is free); checked by the tools, not seen in game",
+      "text": "{AUTO}{{RC}}:[Retire this unit] At the beginning of your ride phase, you may pay the cost. If you do, until end of turn, you may {i:30} without paying the cost the next time you {i:30} a G unit with \"Overlord\" in its card name.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットを退却させる]あなたのライドフェイズ開始時、コストを払ってよい。払ったら、そのターン中、「オーバーロード」を含むＧユニットに{i:30}するなら、あなたは次の{i:30}のコストを払わずに{i:30}できる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Flame Dragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT13_073EN",
+    "base_score": 203
+  }
+}

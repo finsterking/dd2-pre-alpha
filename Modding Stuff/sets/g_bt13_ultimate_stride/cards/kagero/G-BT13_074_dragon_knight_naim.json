@@ -1,0 +1,84 @@
+{
+  "code": "G-BT13/074",
+  "id": 25874,
+  "base": "BT01/049",
+  "ability_table": "BT09",
+  "name": "Dragon Knight, Naim",
+  "name_jp": "ドラゴンナイト ナーイム",
+  "reading_jp": "ドラゴンナイト ナーイム",
+  "flavor": "",
+  "illustrator": "I☆LA",
+  "art": "../../art/printed/G-BT13_074_en.png",
+  "art_jp": "../../art/printed/G-BT13_074_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17116#0",
+      "_note": "Super mod row G-BT13/074#0 (their card 17116), imported as is",
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "text": "{AUTO}{{VC}/{RC}}:Blaze (At the beginning of each of your attacks, if you have more rear-guards than your opponent, your vanguard becomes blazing until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：竜炎（あなたの各アタックの開始時、リアガードが相手より多いなら、そのターン中、あなたのヴァンガードを竜炎状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:17116#1",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].filter2_value": 534
+      },
+      "_note": "Super row 17116#1: Blazing Blademaster (part 534), GB1 -> keyword 15",
+      "_close": "exact (Blademaster part 534, G test engine)",
+      "text": "{AUTO}{{RC}}{GB:1}:When this unit attacks or boosts ({i:38}), if you have a blazing vanguard with \"Blademaster\" in its card name, you may have this unit get {POWER}4000. If you do, at the end of that battle, put this unit into your soul, choose one of your units, and it gets {POWER}4000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：このユニットがアタックかブーストした時、あなたの竜炎状態の「ブレードマスター」を含むヴァンガードがいるなら、このユニットの{POWER}4000してよい。そうしたら、そのバトルの終了時、このユニットをソウルに置き、あなたのユニットを１枚選び、そのターン中、{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "super:17116#2",
+      "_note": "Super mod hidden row G-BT13/074#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:17116#3",
+      "_note": "Super mod hidden row G-BT13/074#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT13_074EN",
+    "base_score": 203
+  }
+}

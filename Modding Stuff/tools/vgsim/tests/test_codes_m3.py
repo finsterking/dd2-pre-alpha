@@ -940,7 +940,7 @@ class Conditions(unittest.TestCase):
         self.assertFalse(ip.condition(g2, f2, {"kind": 47}))
         self.assertTrue(ip.condition(g2, f2, {"kind": 300, "count": 2}))   # boosted by a Royal Paladin
 
-    @covers(("condition", 1006), ("condition", 1007), ("condition", 1013), ("action", 441), ("action", 442),
+    @covers(("condition", 1006), ("condition", 1007), ("condition", 1093), ("action", 441), ("action", 442),
             ("event", 483))
     def test_legion(self):
         g = game(V)
@@ -957,7 +957,7 @@ class Conditions(unittest.TestCase):
         ip.effect(g, f, {"action": 441, "target": 0x1b0000})
         self.assertIn(483, evs(log))
         self.assertTrue(ip.condition(g, f, {"kind": 1006}))
-        self.assertTrue(ip.condition(g, f, {"kind": 1013}))
+        self.assertTrue(ip.condition(g, f, {"kind": 1093}))
         self.assertFalse(ip.condition(g, f, {"kind": 1007}))
         self.assertEqual(g.zone_of(mate), "legion")
         g.validate()

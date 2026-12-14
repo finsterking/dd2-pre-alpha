@@ -1,0 +1,117 @@
+{
+  "code": "G-FC04/010",
+  "id": 25310,
+  "base": "BT09/009",
+  "ability_table": "BT09",
+  "name": "Ambush Demon Stealth Dragon, Mandala Ryuou",
+  "name_jp": "伏魔忍竜 マンダラリュウオー",
+  "reading_jp": "伏魔忍竜 マンダラリュウオー",
+  "flavor": "",
+  "illustrator": "山宗",
+  "art": "../../art/printed/G-FC04_010_en.png",
+  "art_jp": "../../art/printed/G-FC04_010_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "kind": 3,
+        "circle_count": 1,
+        "circle": 1,
+        "triggers[0].join": 0,
+        "triggers[0].event": 0,
+        "flags": 1,
+        "keyword": 29,
+        "active_value": 8,
+        "steps": 1,
+        "steps[0].conditions_count": 0,
+        "steps[0].costs_count": 1,
+        "steps[0].costs[0].zone": 393217,
+        "steps[0].costs[0].cost": 131083,
+        "steps[0].selects_count": 1,
+        "steps[0].selects[0].zone": 327765,
+        "steps[0].selects[0].number": 131074,
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects_count": 3,
+        "steps[0].effects[0].target": 1769472,
+        "steps[0].effects[0].action": 4,
+        "steps[0].effects[1].target": 2031616,
+        "steps[0].effects[1].action": 88,
+        "steps[0].effects[1].amount": 2,
+        "steps[0].effects[1].duration": 1,
+        "steps[0].effects[2].target": 1,
+        "steps[0].effects[2].action": 12
+      },
+      "_note": "ACT VC 1/turn GB8 [two drop zone cards to the deck (cost 0xb)]: search the deck for up to two cards with this unit's name (zone low 0x55), call them to separate RC (mode 2), they get the hidden Shadowstitch AUTO until end of turn (88 on the units just called, amount = the hidden row's index), shuffle",
+      "text": "{ACT}{{VC}}{1/TURN}{GB:8}:[Choose two cards from your drop zone, and return them to your deck] Search your deck for up to two cards with the same card name as this unit, call them to separate {RC}, and until end of turn, they get \"Shadowstitch-{AUTO}{{RC}}:[Choose three cards from your hand, and discard them] At the end of the battle that your vanguard attacked, if the attack did not hit, you may pay the cost. If you do, move this unit in {STAND} unit to your {VC}.\". Shuffle your deck.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}{GB:8}：[あなたのドロップゾーンから２枚選び、山札に戻す]あなたの山札から、このユニットと同名のカードを２枚まで探し、別々の{RC}にコールし、そのターン中、『影縫-{AUTO}【{RC}】：[あなたの手札から３枚選び、捨てる]あなたのヴァンガードがアタックしたバトルの終了時、アタックがヒットしていなかったら、コストを払ってよい。払ったら、{STAND}しているこのユニットを{VC}に移動する。』を与える。山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "kind": 2,
+        "circle_count": 1,
+        "circle": 2,
+        "triggers[0].join": 1,
+        "triggers[0].event": 129,
+        "flags": 65536,
+        "keyword": 0,
+        "steps": 1,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].kind": 1077,
+        "steps[0].costs_count": 1,
+        "steps[0].costs[0].zone": 262145,
+        "steps[0].costs[0].cost": 196611,
+        "steps[0].selects_count": 0,
+        "steps[0].effects_count": 1,
+        "steps[0].effects[0].target": 2162688,
+        "steps[0].effects[0].action": 132,
+        "steps[0].effects[0].cond_zone": 2162688,
+        "steps[0].effects[0].cond_filters": 1,
+        "steps[0].effects[0].cond_filter": 912,
+        "steps[0].effects[0].cond_filter_value": 0,
+        "steps[0].effects[0].cond_kind": 5
+      },
+      "_note": "hidden, granted by #1: Shadowstitch [AUTO](RC), end of the battle your vanguard attacked (129), the attack did not hit (1077), may pay [discard three hand cards]: if this unit is STAND (filter 912 = 0) it rides onto your VC as STAND (132)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "gfc04_010",
+    "base_score": 209
+  }
+}

@@ -236,6 +236,15 @@ def _with_remaps(own):
     return out
 
 
+# g-gaps 2026-11-30 (helper h-rough-b, lead g-gaps-4): ROUGH rows made exact / closer, proven by forced tests (vgsim
+# tests/test_g_gaps_rough_cb03_20261129.py; report bench_ggaps/rows/g_cb03_blessing_of_divas_rough_report.md). They replace the built rows.
+import g_gaps_rough_rows as _GR   # noqa: E402
+for _c, _e in _GR.ROWS.items():
+    OWN.setdefault(_c, {}).update({_i: _r for _i, _r in _e.items() if (_c, _i) != ("G-CB03/001", 4)})   # 001 #4 = hidden row 2 (below)
+for _t, _b in getattr(_GR, "TWINS", {}).items():
+    if _b in _GR.ROWS:
+        OWN.setdefault(_t, {}).update({_i: _r for _i, _r in _GR.ROWS[_b].items() if (_b, _i) != ("G-CB03/001", 4)})
+
 HAND = {}
 for src in (_super(), _auto_legion(), _g_units(), _with_remaps(OWN)):
     for code, encs in src.items():
@@ -244,7 +253,7 @@ for src in (_super(), _auto_legion(), _g_units(), _with_remaps(OWN)):
 OWN_HIDDEN = {"G-CB03/026": []}   # its row 2 is the body of #0's Super action 922 (#0 is text only until C3-g): left out
 HIDDEN = {**_super_hidden(), **OWN_HIDDEN}
 STATS = {}
-# P1 (c2-engine 2026-11-19): 011 #1 = GB1 CONT RC, in harmony (filter 8 = 47 on this unit): +2000 per sentinel card (filter 8 =
+# P1 (c2-engine 2026-11-19): 011 #1 = GB1 CONT RC, in harmony (filter 8 = 147 on this unit): +2000 per sentinel card (filter 8 =
 # keyword 1, retail BT01/011#0) in your drop zone (0x60001) via action 918 (G test engine)
 HAND.setdefault("G-CB03/011", {})[1] = {"from": "super:31293#1",
     "set": {"steps[0].effects[0].action": 918, "steps[0].effects[0].cond_kind": 0, "steps[0].effects[0].cond_filter": 8,
@@ -302,13 +311,13 @@ HIDDEN["G-CB03/035"] = list(HIDDEN.get("G-CB03/035") or []) + [{"from": "super:3
     "_note": "Super row 31320#2: end of the battle (129 / 318): move this unit to an open RC in its column (mode 7 + place 3), "
              "stand it, +4000 EOT", "_close": "exact"}]
 
-# 012 Ayna #2 (ACT RC, CB1 + rest this unit): "all of your units in harmony (filter 8 = 47) in this unit's column or row", each
+# 012 Ayna #2 (ACT RC, CB1 + rest this unit): "all of your units in harmony (filter 8 = 147) in this unit's column or row", each
 # once: step 0 = the OTHER units in its column (0x1000b), step 1 / 2 = its row (front 0x10007 / back 0x10008, this unit
 # included) chosen by this unit's position (filter 907 mask 0x1A front / 0x64 back); their three 905 counts dropped
 def _ayna_fx(k, zone):
     return {f"steps[{k}].selects_count": 0, f"steps[{k}].effects_count": 1, f"steps[{k}].effects[0].target": zone,
             f"steps[{k}].effects[0].target_filters": 1, f"steps[{k}].effects[0].target_filter": 8,
-            f"steps[{k}].effects[0].target_filter_value": 47, f"steps[{k}].effects[0].target_filter2": 0,
+            f"steps[{k}].effects[0].target_filter_value": 147, f"steps[{k}].effects[0].target_filter2": 0,
             f"steps[{k}].effects[0].target_filter2_value": 0, f"steps[{k}].effects[0].action": 1,
             f"steps[{k}].effects[0].amount": 5000, f"steps[{k}].effects[0].amount2": 0, f"steps[{k}].effects[0].duration": 1}
 HAND["G-CB03/012"][2] = {"from": "super:31294#2",
@@ -318,22 +327,25 @@ HAND["G-CB03/012"][2] = {"from": "super:31294#2",
             "steps[2].conditions_count": 1, **_cond(2, 0, kind=5, zone="0x210000", filters=1, filter=907, filter_value=0x64),
             **_ayna_fx(2, "0x10008"),
             "steps[3].conditions_count": 0, "steps[3].selects_count": 0, "steps[3].effects_count": 0},
-    "_note": "Super row 31294#2 rebuilt: harmony units (filter 8 = 47) in this unit's column (others, 0x1000b) + its row "
+    "_note": "Super row 31294#2 rebuilt: harmony units (filter 8 = 147) in this unit's column (others, 0x1000b) + its row "
              "(0x10007 / 0x10008 by filter 907 position mask) +5000 EOT",
     "_close": "exact (filter 907, G test engine)"}
 
 # 001 Lauris #2 (ACT VC GB2, CB1 + a G card face up): "up to the number of face-up G zone cards" = select number 954 (their 905
 # marker dropped); grants row 4 = Super 31282#4 with "all of your units are in harmony" = none of your units (kind 6 on 0x10001)
-# without a keyword-47 row (filter 916 = 47, gfix-engine 2026-11-21)
+# without a keyword-147 row (filter 916 = 147, gfix-engine 2026-11-21)
 HAND["G-CB03/001"][2] = {"from": "super:31282#2",
     "set": {"steps[0].effects_count": 0, "steps[1].selects[0].number": (954 << 16) | 1},
     "_note": "Super row 31282#2: return up to 954 (face-up G zone cards) rear-guards to hand, grant row #4 EOT",
     "_close": "exact (number 954 + filter 916, G test engine)"}
 HIDDEN["G-CB03/001"] = list(HIDDEN.get("G-CB03/001") or [])[:1] + [{"from": "super:31282#4",
     "set": {"steps[0].conditions[0].zone": "0x30001", "steps[0].conditions[0].filter": 916,
-            "steps[0].conditions[0].filter_value": 47},
-    "_note": "Super row 31282#4: attacks a vanguard, all your units in harmony (kind 6 + filter 916 = 47): up to three units "
+            "steps[0].conditions[0].filter_value": 147},
+    "_note": "Super row 31282#4: attacks a vanguard, all your units in harmony (kind 6 + filter 916 = 147): up to three units "
              "+5000, this unit +1 critical", "_close": "INEXACT: only your rear-guards are checked (zone 0x30001, gfix-engine 07:12: the vanguard has no live harmony row)"}]
+for _c in ("G-CB03/001", "G-CB03/S01"):   # g-gaps h-rough-b: Lauris #4 (hidden row 2) exact: your VC + RC (0x10001)
+    if len(HIDDEN.get(_c) or []) >= 2:
+        HIDDEN[_c][1] = _GR.ROWS["G-CB03/001"][4]
 
 # ---- 2026-11-21 gfix-sets-a ROUND 2 (coordinator: no card stays text only) ----------------------------------------------
 def _sel(p, zone, number, chooser=0, **f):
@@ -388,16 +400,26 @@ HAND["G-CB03/003"][1] = _with_remaps({"G-CB03/003": {1: {"from": "super:31285#1"
 # 008 Liddy #2 (VC, attacked, CB1 + SB1): the RC choice = a two-option choice (0x10004 + spec "choices"): option 0 return one of
 # your rear-guards to hand (28), option 1 call up to one hand card (gfix-engine-2 14:35: the same outcomes as choosing an occupied
 # / empty RC)
-HAND["G-CB03/008"][2] = {"from": "super:31290#2",
-    "set": {"steps": 3, "steps[0].selects_count": 1, **_sel("steps[0].selects[0]", 0, "0x10004", 0), "steps[0].effects_count": 0,
-            "steps[1].conditions_count": 1, **_cond(1, 0, kind=18, count=0), "steps[1].selects_count": 1,
-            **_sel("steps[1].selects[0]", "0x30001", "0x10001", 0), "steps[1].effects_count": 1,
-            **_fx("steps[1].effects[0]", "0x1b0000", 28),
-            "steps[2].conditions_count": 1, **_cond(2, 0, kind=18, count=1), "steps[2].selects_count": 1,
-            **_sel("steps[2].selects[0]", "0x40001", "0x10002", 256), "steps[2].effects_count": 1,
-            **_fx("steps[2].effects[0]", "0x1b0000", 4)},
-    "_note": "Super row 31290#2 (their 926): choice (labels in the spec): return a rear-guard to hand / call up to one hand card",
-    "_close": "INEXACT: the call may go to an occupied RC (the old unit is retired), the card says the chosen RC is empty"}
+# card-fixer 2026-12-06 (commander; text check vgsim test_text_call_shape): "choose one of your RC. If there is a unit, return it to
+# hand, and if not, call up to one hand card to THAT RC". Step 0: choose one of your RCs (mode 0x15, place 0 = open or not; its
+# circle is kept for place 39) + action 174 stores the unit on it (zone 0x4A = the cards on the chosen RCs); step 1 (no unit
+# there: kind 7 on 0x4A == 0): call up to one hand card with place 39 (gc1.c GC1_P7: only that open RC); step 2 (a unit was
+# stored: kind 7 on 0x3F >= 1): return it to hand. The call step runs before the return, so a returned RC gets no call.
+HAND["G-CB03/008"][2] = HAND["G-CB03/S08"][2] = {"from": "super:31290#2",
+    "entries": {"steps[0].effects[0]": "D-BT08/023#1:steps[0].effects[0]",
+                "steps[1].conditions[0]": "D-BT08/023#1:steps[1].conditions[0]",
+                "steps[2].conditions[0]": "D-BT08/023#1:steps[1].conditions[0]"},
+    "set": {"steps": 3, "steps[0].conditions_count": 0, "steps[0].selects_count": 1,
+            **_sel("steps[0].selects[0]", "0x1", "0x10015", 0), "steps[0].effects_count": 1,
+            **_fx("steps[0].effects[0]", "0x4a0000", 174),
+            "steps[1].conditions_count": 1, **_cond(1, 0, kind=7, zone="0x4a0000", count=0, count_compare=5),
+            "steps[1].selects_count": 1, **_sel("steps[1].selects[0]", "0x40001", "0x10002", 256, place=39),
+            "steps[1].effects_count": 1, **_fx("steps[1].effects[0]", "0x1b0000", 4),
+            "steps[2].conditions_count": 1, **_cond(2, 0, kind=7, zone="0x3f0000", count=1, count_compare=1),
+            "steps[2].selects_count": 0, "steps[2].effects_count": 1, **_fx("steps[2].effects[0]", "0x3f0000", 28)},
+    "_note": "Super row 31290#2 (their 926): choose one of your RCs (mode 0x15) + 174 stores its unit; empty -> call up to one hand "
+             "card to that RC (place 39, GC1_P7); a unit -> return it to hand (28 on 0x3F)",
+    "_close": "exact (G test engine piece GC1_P7, in the add-on engine by addon_gpieces.C3_FLAGS)"}
 
 # ---- 2026-11-21 gfix-sets-a ROUND 2f: 026 Sunshine Clear #0 (gfix-engine-3 17:05: cost type 20 with a hand filter, retail
 # D-LBT01/035#0): returned to hand from RC (288), PR♥ISM vanguard (Super condition); costs CB1 + a hand "Sunshine Clear" (22626)
@@ -454,3 +476,15 @@ _RAIN = {"from": "DZ-BT01/001#1",
     "_close": "INEXACT (exact parked, gfix-engine-4 23:05): fires after any of your battles (the revealed Raindear is not checked) "
               "and it is a ride (ride events fire, the old vanguard goes to the soul), not a move"}
 HAND["G-CB03/004"][1] = dict(_RAIN)
+
+# card-fixer 2026-12-02 (vgsim-lead, test_grant_shape_20261202): action 18 = AppendContAbility (status 11), so a granted
+# AUTO given by 18 never triggers in the game; the author gives every AUTO with 88 (status 47), as user bug 4 (Pulsar).
+for _c, _i, _paths in (
+        ('G-CB03/001', 1, ['steps[0].effects[0].action', 'steps[0].effects[1].action']),
+        ('G-CB03/S01', 1, ['steps[0].effects[0].action', 'steps[0].effects[1].action']),
+        ):
+    if _c in HAND and _i in HAND[_c]:
+        _e = HAND[_c][_i]
+        HAND[_c][_i] = {**_e, "set": {**_e.get("set", {}), **{_p: 88 for _p in _paths}}}
+    else:
+        print(f"card-fixer action 18 -> 88: {_c} #{_i} is not hand-encoded here (make_sp / base carries it)")

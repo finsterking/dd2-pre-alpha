@@ -28,13 +28,13 @@
   "abilities": [
     {
       "from": "super:15387#0",
-      "_note": "Super mod row G-CHB02/016#0 (their card 15387), imported as is; remapped keyword = 16, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[1].conditions[0].kind = 7, steps[1].conditions[0].zone = 0x470002",
+      "_note": "Super mod row G-CHB02/016#0 (their card 15387), imported as is; remapped keyword = 16, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[1].conditions[0].kind = 7, steps[1].conditions[0].zone = 0x470002; GB gate -> condition 1095 (the game's GB count, VC G unit included; card-fixer 2026-12-05)",
       "set": {
         "keyword": 16,
         "steps[0].conditions[0].kind": 0,
         "steps[0].conditions[0].count": 0,
         "steps[0].conditions[0].count_compare": 0,
-        "steps[1].conditions[0].kind": 7,
+        "steps[1].conditions[0].kind": 1095,
         "steps[1].conditions[0].zone": "0x470002"
       },
       "text": "Burst-{AUTO}{GB:2}:When this unit is placed on {RC}, if your vanguard's {i:11} is 15000 or greater, this unit gets {POWER}4000 until end of turn. If your vanguard's {i:11} is 30000 or greater, choose one of your vanguards, and until end of turn, it gets \"{AUTO}{{VC}}:[Choose one of your rear-guards with the burst ability, and put it into your soul] When your opponent's unit is put on {GC}, you may pay the cost. If you do, your opponent chooses one of his or her grade 3 or less guardians, and retires it.\".",
@@ -46,7 +46,8 @@
       "_note": "Super mod hidden row G-CHB02/016#1 (granted)",
       "set": {
         "steps[0].costs[0].filter": 8,
-        "steps[0].costs[0].filter_value": 58
+        "steps[0].costs[0].filter_value": 58,
+        "steps[0].selects[0].zone": "0x5f0018"
       },
       "text": "",
       "text_jp": "",

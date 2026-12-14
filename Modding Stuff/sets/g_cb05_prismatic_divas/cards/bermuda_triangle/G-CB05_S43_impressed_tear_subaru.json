@@ -1,0 +1,89 @@
+{
+  "code": "G-CB05/S43",
+  "id": 24663,
+  "base": "EB02/004",
+  "ability_table": "BT09",
+  "name": "Impressed Tear, Subaru",
+  "name_jp": "零れる涙 スバル",
+  "reading_jp": "零れる涙 スバル",
+  "flavor": "",
+  "illustrator": "uni",
+  "art": "../../art/printed/G-CB05_S43_en.png",
+  "art_jp": "../../art/printed/G-CB05_S43_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16596#0",
+      "_note": "Super mod row G-CB05/046#0 (their card 16596), imported as is; remapped triggers[0].event = 159, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0, steps = 1",
+      "clear": [
+        "steps[1].effects[0]",
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "triggers[0].event": 159,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps": 1
+      },
+      "text": "{AUTO}{{VC}/{RC}}:Harmony (When your other unit is placed in the same column as this unit, both units become in harmony until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：♪♪（あなたの他のユニットが同じ縦列に登場した時、そのターン中、双方を♪♪状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:16596#1",
+      "_note": "Super mod row G-CB05/046#1 (their card 16596), imported as is; remapped triggers[0].event = 159, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0, steps[0].selects[0].filter2 = 8, steps[0].selects[0].filter2_value = 16",
+      "set": {
+        "triggers[0].event": 159,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].selects[0].filter2": 8,
+        "steps[0].selects[0].filter2_value": 16
+      },
+      "text": "{AUTO}{{RC}}{1/TURN}:When this unit becomes in harmony, choose one of your other units in harmony with \"{GB:2}\". If you do, until end of turn, that unit gets \"{CONT}{{VC}/{RC}}:Resist\", and this unit gets {POWER}3000, and \"{CONT}{{RC}}:Resist\".",
+      "text_jp": "{AUTO}【{RC}】{1/TURN}：このユニットが♪♪状態になった時、あなたの他の♪♪状態の『{GB:2}』を持つユニットを１枚選ぶ。選んだら、そのターン中、そのユニットに『{CONT}【{VC}/{RC}】：抵抗』を与え、このユニットの{POWER}3000し、『{CONT}【{RC}】：抵抗』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:16596#2",
+      "_note": "Super mod hidden row G-CB05/046#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:16596#3",
+      "_note": "Super mod hidden row G-CB05/046#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:16596#4",
+      "_note": "Super mod hidden row G-CB05/046#4 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-CB05/046"
+}

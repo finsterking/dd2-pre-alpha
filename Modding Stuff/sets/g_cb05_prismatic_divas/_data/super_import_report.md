@@ -1,0 +1,56 @@
+# G-CB05 from the Super mod's rows
+
+imported: 105, flagged: 29, hidden imported: 24, not in pool: 16, hidden flagged: 5, auto: stride grade +2: 2, kind count differs: 1
+
+- G-CB05/001 #1 Perfect Performance, Ange: 16547#1: action 912 amount 0x401 cond_kind 0x10007: no mapping; action 905 amount 1 / -10: no mapping; cond 808 subject_value 28 count 5 cmp 1: no mapping; cond 808 subject_value 28 count 7 cmp 1: no mapping
+- G-CB05/002 hidden row 2: numbers our cards never use: action 924
+- G-CB05/003 #1 Arcadia Star, Coral: 16549#1: count with two filters, or the step already has a condition, by hand
+- G-CB05/005 #1 Chouchou Headliner, Lapria: 16551#1: 905 count for step 1: that step has no single select, by hand; their 938 (a count store) in another shape: by hand; cond 808 subject_value 5 count 4 cmp 1: no mapping; numbers our cards never use: action 938
+- G-CB05/007 #1 Duo Everlasting, Reit: 16553#1: numbers our cards never use: action 921, action 950
+- G-CB05/009 hidden row 4: filter 9 value 0x2b000002 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-CB05/012 #1 Wonderful Voice, Lauris: 16558#1: filter 9 0x2000002 in steps[1].conditions[1]: by hand
+- G-CB05/013B: not in the Super pool
+- G-CB05/013W: not in the Super pool
+- G-CB05/015 #1 Love Collect, Eleanor: 16562#1: numbers our cards never use: action 938
+- G-CB05/018 #2 Chouchou, Tino: 16565#2: numbers our cards never use: cond 369
+- G-CB05/020B: not in the Super pool
+- G-CB05/020W: not in the Super pool
+- G-CB05/026 #1 Chouchou, Suguri: 16574#1: numbers our cards never use: cond 369
+- G-CB05/028B: not in the Super pool
+- G-CB05/028W: not in the Super pool
+- G-CB05/031 #0 Chouchou, Praire: 16580#0: 905 on zone 0x210000 with amount2 -5: a select mode, not a count, by hand
+- G-CB05/032 #0 Sweet-PR♥ISM, Rupina: 16581#0: cond 808 subject_value 28 count 1 cmp 1: no mapping
+- G-CB05/034B: not in the Super pool
+- G-CB05/034W: not in the Super pool
+- G-CB05/038 #0 Traditional Fighter, Ku-nyan: 16588#0: numbers our cards never use: cond 369
+- G-CB05/040 #1 Dual Oculus, Lumisia: 16590#1: 905 on zone 0x210000 with amount2 -5: a select mode, not a count, by hand
+- G-CB05/043 #0 Happy Ears, Melovil: 16593#0: cond 808 subject_value 28 count 1 cmp 1: no mapping
+- G-CB05/047 #0 Chouchou, Melare: 16597#0: cond 802 sub-condition 10: no mapping (placed by your card's effect (events 223 / 220))
+- G-CB05/049 #0 Hearty Dancer, Courage: 16599#0: filter 9 0x29000000 (a card chosen in an earlier step) in steps[1].selects[0]: shape not provable, by hand
+- G-CB05/050 #0 Faithful Follower, Lauroca: 16714#0: filter 9 0x29000000 (a card chosen in an earlier step) in steps[2].conditions[0]: shape not provable, by hand
+- G-CB05/S01 #1 Perfect Performance, Ange: 16728#1: action 912 amount 0x401 cond_kind 0x10007: no mapping; action 905 amount 1 / -10: no mapping; cond 808 subject_value 28 count 5 cmp 1: no mapping; cond 808 subject_value 28 count 7 cmp 1: no mapping
+- G-CB05/S02 hidden row 2: numbers our cards never use: action 924
+- G-CB05/S03 #1 Arcadia Star, Coral: 16730#1: count with two filters, or the step already has a condition, by hand
+- G-CB05/S05 #1 Chouchou Headliner, Lapria: 16732#1: 905 count for step 1: that step has no single select, by hand; their 938 (a count store) in another shape: by hand; cond 808 subject_value 5 count 4 cmp 1: no mapping; numbers our cards never use: action 938
+- G-CB05/S07 #1 Duo Everlasting, Reit: 16734#1: numbers our cards never use: action 921, action 950
+- G-CB05/S09 hidden row 4: filter 9 value 0x2b000002 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-CB05/S12 #1 Wonderful Voice, Lauris: 16739#1: filter 9 0x2000002 in steps[1].conditions[1]: by hand
+- G-CB05/S14 #1 Love Collect, Eleanor: 16741#1: numbers our cards never use: action 938
+- G-CB05/S15 #2 Chouchou, Tino: 16742#2: numbers our cards never use: cond 369
+- G-CB05/S17 #1 Chouchou Debut Stage, Tirua: 16744#1: numbers our cards never use: cond 369
+- G-CB05/S30 #0 Happy Ears, Melovil: 16756#0: cond 808 subject_value 28 count 1 cmp 1: no mapping
+- G-CB05/S32 #0 Peaceful Voice, Raindear: 16757#0: numbers our cards never use: cond 811
+- G-CB05/S32 #1 Peaceful Voice, Raindear: 16757#1: filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002); numbers our cards never use: action 927
+- G-CB05/S37 #0 Hearty Dancer, Courage: 16762#0: filter 9 0x29000000 (a card chosen in an earlier step) in steps[1].selects[0]: shape not provable, by hand
+- G-CB05/S44 hidden row 4: filter 9 value 0x2780002f is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-CB05/S45 #1 Miracle Voice, Lauris: 16766#1: cond 808 subject_value 28 count 1 cmp 1: no mapping
+- G-CB05/S47 Cherished Phrase, Reina: 1 paragraph(s) of kind 2, Super has 2: whole card by hand
+- G-CB05/S47: old-text trigger, their first AUTO 16768#0 imported
+- G-CB05/S48B: not in the Super pool
+- G-CB05/S48W: not in the Super pool
+- G-CB05/S49B: not in the Super pool
+- G-CB05/S49W: not in the Super pool
+- G-CB05/S51B: not in the Super pool
+- G-CB05/S51W: not in the Super pool
+- G-CB05/S52B: not in the Super pool
+- G-CB05/S52W: not in the Super pool

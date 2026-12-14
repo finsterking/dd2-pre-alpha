@@ -1,0 +1,65 @@
+{
+  "code": "G-TB02/031",
+  "id": 27731,
+  "base": "BT09/021",
+  "ability_table": "BT09",
+  "name": "Otegine Toku",
+  "name_jp": "御手杵 特",
+  "reading_jp": "御手杵 特",
+  "flavor": "",
+  "illustrator": "(C)2015-2016 DMM GAMES/Nitroplus",
+  "art": "../../art/printed/G-TB02_031_en.png",
+  "art_jp": "../../art/printed/G-TB02_031_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 16,
+    "clan": 27,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 48,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14702#0",
+      "_note": "Super mod row G-TB02/031#0 (their card 14702), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[1].kind = 1011, steps[0].conditions[1].count = 0, steps[0].conditions[1].count_compare = 0, steps[1].conditions[0].kind = 7, steps[1].conditions[0].zone = 0x470002, steps[1].effects[0].action = 918, steps[1].effects[0].amount = 1, steps[1].effects[0].while_value = 0, steps[1].effects[0].cond_kind = 0; GB gate -> condition 1095 (the game's GB count, VC G unit included; card-fixer 2026-12-05)",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 1011,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[1].conditions[0].kind": 1095,
+        "steps[1].conditions[0].zone": "0x470002",
+        "steps[1].effects[0].action": 918,
+        "steps[1].effects[0].amount": 1,
+        "steps[1].effects[0].while_value": 0,
+        "steps[1].effects[0].cond_kind": 0
+      },
+      "text": "{CONT}{{RC}}{GB:1}(Active if you have one or more face up G units in total on your {VC} or G zone):During your turn, all of your opponent's rear-guards in the same column as this unit cannot intercept ({i:37}). Then, for each of your opponent's rear-guards in the same column as this unit, this unit gets {POWER}1000.",
+      "text_jp": "{CONT}【{RC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）：あなたのターン中、このユニットと同じ縦列にいる相手のリアガードすべてはインターセプトできない。さらに、このユニットと同じ縦列にいる相手のリアガード１枚につき、このユニットの{POWER}1000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Touken Danshi - Yari"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GTB02_031EN",
+    "base_score": 109
+  }
+}

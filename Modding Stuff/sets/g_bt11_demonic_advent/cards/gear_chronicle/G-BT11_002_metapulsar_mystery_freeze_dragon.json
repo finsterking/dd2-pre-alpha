@@ -1,0 +1,97 @@
+{
+  "code": "G-BT11/002",
+  "id": 25502,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Metapulsar, Mystery-freeze Dragon",
+  "name_jp": "超刻龍 ミステリーフリーズ・ドラゴン",
+  "reading_jp": "超刻龍 ミステリーフリーズ・ドラゴン",
+  "flavor": "",
+  "illustrator": "安達洋介",
+  "art": "../../art/printed/G-BT11_002_en.png",
+  "art_jp": "../../art/printed/G-BT11_002_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 12,
+    "race2": 127,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "kind": 3,
+        "circle_count": 1,
+        "circle": 1,
+        "flags": 1,
+        "keyword": 31,
+        "steps": 3,
+        "triggers[0].join": 0,
+        "triggers[0].event": 0,
+        "steps[0].costs_count": 1,
+        "steps[0].costs[0].cost": 131073,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[0].target": 1,
+        "steps[0].effects[0].action": 12,
+        "steps[0].effects[1].target": "0x190001",
+        "steps[0].effects[1].target_number": 4,
+        "steps[0].effects[1].action": 49,
+        "steps[1].selects_count": 1,
+        "steps[1].selects[0].zone": "0x4b0000",
+        "steps[1].selects[0].number": 1,
+        "steps[1].effects_count": 1,
+        "steps[1].effects[0].target": "0x26000e",
+        "steps[1].effects[0].action": 101,
+        "steps[1].effects[0].duration": 1,
+        "steps[2].conditions_count": 1,
+        "steps[2].conditions[0].kind": 7,
+        "steps[2].conditions[0].zone": "0x4b0000",
+        "steps[2].conditions[0].filters": 1,
+        "steps[2].conditions[0].filter": 22,
+        "steps[2].conditions[0].filter_value": 3,
+        "steps[2].conditions[0].count": 1,
+        "steps[2].conditions[0].count_compare": 1,
+        "steps[2].effects_count": 1,
+        "steps[2].effects[0].target": "0x210000",
+        "steps[2].effects[0].action": 23,
+        "steps[2].effects[0].amount": 1,
+        "steps[2].effects[0].duration": 1
+      },
+      "_note": "F4 rules 2026-12-07 (by hand, retail numbers): VC ACT 1/turn GB3 (keyword 31), cost CB2. Step 0: shuffle (12), bind the top four (49 on 0x190001 target_number 4, BT08/008 #2). Step 1: select ALL cards this ability bound (zone 0x4B = history 0x26 Bind by this ability, resolver 0x1400b2790 case 0x4B -> 0x1400b2ba9; number 1 = all, Gabregg D-BT03/024 #0 shape), 101 on the opponent (status 54: reader 0x1401329f0 compares the hand card's grade with each listed card, +0x70 / +0x78) until end of turn. Step 2: one of them is grade 3 (kind 7 on 0x4B + filter 22 = 3) -> this unit drive +1 (23, EOT)",
+      "_close": "INEXACT: the GC-call ban lasts every battle of this turn, not only this unit's (status 54's reader checks no attacker; retail Gabregg has the same width). Checked by the tools, not seen in game",
+      "text": "{ACT}{{VC}}{1/TURN}{GB:3}:{CB:2} Shuffle your deck, and bind four cards from the top of your deck face up. Until end of turn, for the battle that this unit attacked, your opponent cannot call cards from his or her hand with the same grade as the cards bound by this effect to {GC}. If a grade 3 card was bound by this effect, this unit gets drive +1.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}{GB:3}：[{CB:2}]あなたの山札をシャッフルし、山札の上から４枚を表でバインドする。そのターン中、このユニットがアタックしたバトルでは、相手はこの効果でバインドされたグレードのカードを手札から{GC}にコールできない。この効果でグレード３のカードがバインドされていたなら、このユニットのドライブ＋１。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Dragon",
+      "Zodiac Time Beast"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "GBT11_002EN",
+    "base_score": 139
+  }
+}

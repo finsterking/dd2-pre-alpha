@@ -1,0 +1,83 @@
+{
+  "code": "G-EB03/070",
+  "id": 26270,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Lady Bomber of the Magnetic Storm",
+  "name_jp": "磁気嵐のレディボンバー",
+  "reading_jp": "磁気嵐のレディボンバー",
+  "flavor": "",
+  "illustrator": "絵西",
+  "art": "../../art/printed/G-EB03_070_en.png",
+  "art_jp": "../../art/printed/G-EB03_070_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 28,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17497#0",
+      "steps": {
+        "1": "super:17497#0:0"
+      },
+      "clear": [
+        "steps[0].costs[0]",
+        "steps[0].effects[0]",
+        "steps[1].costs[0]"
+      ],
+      "set": {
+        "steps[0].selects_count": 1,
+        "steps[0].selects[0].zone": "0x40009",
+        "steps[0].selects[0].number": "0x10019",
+        "steps[0].selects[0].place": 1,
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].selects[0].grade": 1,
+        "steps[0].selects[0].grade_compare": 1,
+        "steps[0].effects_count": 1,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 241,
+        "steps[0].effects[0].amount": 0,
+        "steps[1].conditions_count": 1,
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[0].zone": "0x10064",
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].filter": 913,
+        "steps[1].conditions[0].filter_value": 256,
+        "steps[1].conditions[0].filter2": 0,
+        "steps[1].conditions[0].filter2_value": 0,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 0,
+        "steps": 2
+      },
+      "_note": "Super row 17497#0: Messiah vanguard; their cost 990 (grade 1+ hand card onto your RC locked) -> step 0 select 0x40009 grade >= 1 mode 0x19 + action 241; step 1 draw if select 0's card is now locked on your RC (0x10064 + filter 913 | 0x100)",
+      "_close": "INEXACT (shortcut): the cost is paid as the effect's first step; place 1 = an OPEN RC only",
+      "text": "{AUTO}:[Choose a grade 1 or greater card from your hand, and put it onto your {RC} as a locked card] When this unit is placed on {RC}, if your vanguard is a <<Messiah>>, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}：[あなたの手札からグレード１以上のカードを１枚選び、{RC}に呪縛カードとして置く]このユニットが{RC}に登場した時、あなたのヴァンガードが〈メサイア〉なら、コストを払ってよい。払ったら、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyberoid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "geb03_070",
+    "base_score": 139
+  }
+}

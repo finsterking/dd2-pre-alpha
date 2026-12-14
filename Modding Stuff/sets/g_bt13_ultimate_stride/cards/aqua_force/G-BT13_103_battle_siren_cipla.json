@@ -1,0 +1,94 @@
+{
+  "code": "G-BT13/103",
+  "id": 25903,
+  "base": "BT09/025",
+  "ability_table": "BT09",
+  "name": "Battle Siren, Cipla",
+  "name_jp": "戦場の歌姫 シプラ",
+  "reading_jp": "戦場の歌姫 シプラ",
+  "flavor": "",
+  "illustrator": "天城望",
+  "art": "../../art/printed/G-BT13_103_en.png",
+  "art_jp": "../../art/printed/G-BT13_103_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17145#0",
+      "_note": "Super mod row G-BT13/103#0 (their card 17145), imported as is; remapped steps[0].conditions[0].filter_value = 424",
+      "set": {
+        "steps[0].conditions[0].filter_value": 424
+      },
+      "text": "{CONT}{{RC}}:If you have a vanguard with \"Thavas\" in its card name, this unit gets {POWER}2000, and \"{CONT}{{RC}}:Resist\".",
+      "text_jp": "{CONT}【{RC}】：あなたの「サヴァス」を含むヴァンガードがいるなら、このユニットの{POWER}2000し、『{CONT}【{RC}】：抵抗』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:17145#1",
+      "set": {
+        "steps[0].conditions[2].filter_value": 424,
+        "keyword": 15,
+        "steps[0].conditions[1].kind": 1125,
+        "steps[0].conditions[1].count": 4,
+        "steps[0].conditions[1].count_compare": 2,
+        "steps[0].conditions[0].kind": 1125,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].filter2": 0,
+        "steps[0].conditions[0].filter2_value": 0,
+        "steps[0].conditions[0].subject": 0,
+        "steps[0].conditions[0].subject_value": 0,
+        "steps[0].conditions[0].count": 2,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].filter2": 0,
+        "steps[0].conditions[1].filter2_value": 0,
+        "steps[0].conditions[1].subject": 0,
+        "steps[0].conditions[1].subject_value": 0
+      },
+      "_note": "Super row 17145#1 by hand. AUTO RC GB1 (keyword 15) Wave 2nd to 4th battle = our condition 1125 twice (battle number >= 2 AND <= 4; their 892 mask 14) [CB1], you may: this unit attacks a vanguard (12), a vanguard with Thavas (424): draw 1, +3000 until end of that battle",
+      "text": "{AUTO}{{RC}}{GB:1} Wave-2nd to 4th time (Active during the specified battles of each turn):[{CB:1}] When this unit attacks a vanguard, if you have a vanguard with \"Thavas\" in its card name, you may pay the cost. If you do, draw a card, and this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}連波-２～４回目（各ターンの指定されたバトルで有効）：[{CB:1}]このユニットがヴァンガードにアタックした時、あなたの「サヴァス」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、１枚引き、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "super:17145#2",
+      "_note": "Super mod hidden row G-BT13/103#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT13_103EN",
+    "base_score": 209
+  }
+}

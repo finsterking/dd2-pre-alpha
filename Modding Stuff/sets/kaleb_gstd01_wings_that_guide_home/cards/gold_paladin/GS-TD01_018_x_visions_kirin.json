@@ -1,0 +1,164 @@
+{
+  "code": "GS-TD01/018",
+  "id": 27918,
+  "base": "BT09/006",
+  "ability_table": "BT09",
+  "name": "\"X\" Visions Kirin",
+  "name_jp": "\"X\" Visions Kirin",
+  "reading_jp": "\"X\" Visions Kirin",
+  "flavor": "",
+  "illustrator": "Mooshra",
+  "art": "../../art/printed/GS-TD01_018_en.png",
+  "art_jp": "../../art/printed/GS-TD01_018_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 4,
+    "power": 15000,
+    "shield": 0,
+    "race": 9,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "entries": {
+        "steps[0].costs[0]": "BT08/087#0:steps[0].costs[0]"
+      },
+      "set": {
+        "steps[0].costs_count": 1,
+        "steps[0].costs[0].zone": "0x40001",
+        "steps[0].costs[0].cost": "0x10003"
+      },
+      "_note": "DZ-BT06/005#0 (the Stride row, kind 8) with [discard 1] (BT08/087#0's cost): offered in the Stride step; kaleb_xaccess.c turns the Stride into X-Access (hidden rows #2 / #3)",
+      "_close": "exact (kaleb_xaccess.c)",
+      "text": "[X-Access](Released when both fighters' vanguards are grade 3 or greater!)-Stride Step-[Choose a card from your hand, and discard it] Call this card to a front row {RC} from face down. (At the end of the turn, or when this unit leaves the field, return this unit to your G zone face up)",
+      "text_jp": "[X-Access](Released when both fighters' vanguards are grade 3 or greater!)-Stride Step-[Choose a card from your hand, and discard it] Call this card to a front row {RC} from face down. (At the end of the turn, or when this unit leaves the field, return this unit to your G zone face up)",
+      "_hand": true
+    },
+    {
+      "from": "BT09/092#0",
+      "entries": {
+        "steps[0].effects[0]": "EB03/014#1:steps[0].effects[0]",
+        "steps[1].selects[0]": "EB03/014#1:steps[1].selects[0]",
+        "steps[1].effects[0]": "BT04/002#0:steps[0].effects[0]",
+        "steps[1].effects[1]": "BT09/092#0:steps[0].effects[0]",
+        "steps[2].selects[0]": "EB03/014#1:steps[2].selects[0]",
+        "steps[2].effects[0]": "EB03/014#1:steps[2].effects[0]",
+        "steps[3].selects[0]": "D-BT02/016#0:steps[0].selects[0]",
+        "steps[3].effects[0]": "D-BT02/016#0:steps[0].effects[0]",
+        "steps[3].effects[1]": "BT09/092#0:steps[0].effects[0]",
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].costs[1]": "BT08/087#0:steps[0].costs[0]"
+      },
+      "clear": [
+        "steps[0].selects[0]"
+      ],
+      "set": {
+        "steps": 4,
+        "steps[0].costs_count": 2,
+        "steps[0].selects_count": 0,
+        "steps[0].effects_count": 1,
+        "steps[0].effects[0].target_number": 4,
+        "steps[1].selects_count": 1,
+        "steps[1].effects_count": 2,
+        "steps[1].selects[0].filters": 0,
+        "steps[1].selects[0].filter": 0,
+        "steps[1].selects[0].filter_value": 0,
+        "steps[1].selects[0].number": "0x10002",
+        "steps[1].selects[0].place": 1,
+        "steps[1].selects[0].chooser": 256,
+        "steps[1].effects[1].target": "0x1f0000",
+        "steps[1].effects[1].action": 1,
+        "steps[1].effects[1].amount": 5000,
+        "steps[1].effects[1].duration": 1,
+        "steps[2].selects_count": 1,
+        "steps[2].effects_count": 1,
+        "steps[3].conditions_count": 0,
+        "steps[3].costs_count": 0,
+        "steps[3].selects_count": 1,
+        "steps[3].effects_count": 2,
+        "steps[3].effects[1].target": "0x1b0000",
+        "steps[3].effects[1].action": 1,
+        "steps[3].effects[1].amount": 5000,
+        "steps[3].effects[1].duration": 1,
+        "circle_count": 1,
+        "circle": 2,
+        "flags": 1,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].costs[1].zone": "0x470003",
+        "steps[0].costs[1].cost": "0x1001c",
+        "steps[0].costs[1].filters": 0,
+        "steps[0].costs[1].filter": 0,
+        "steps[0].costs[1].filter_value": 0
+      },
+      "_note": "ACT (RC) 1/Turn [CB1 & turn a face down G zone card face up]: look at the top 4 (EB03/014#1), up to one called to RC + that unit +5000 until end of turn (0x1f0000 = the card just called), the rest to the bottom; step 3: one of your vanguards (D-BT02/016#0) gets Triple Drive (action 72) and +5000",
+      "_close": "APPROX: 'during your vanguard's first battle this turn' = until end of turn (wrong only for a vanguard that battles twice in one turn)",
+      "text": "{ACT}{{RC}}{1/TURN}:{COST}[{CB:1} & Choose a face down card from your G zone, and turn it face up], look at four cards from the top of your deck, call up to one from among them to {RC}, it gets {POWER}5000 until end of turn, and put the rest of the cards on the bottom of your deck in any order. Then during your vanguard's first battle this turn, one of your vanguards gets {POWER}5000/\"Triple Drive!!!\".",
+      "text_jp": "{ACT}{{RC}}{1/TURN}:{COST}[{CB:1} & Choose a face down card from your G zone, and turn it face up], look at four cards from the top of your deck, call up to one from among them to {RC}, it gets {POWER}5000 until end of turn, and put the rest of the cards on the bottom of your deck in any order. Then during your vanguard's first battle this turn, one of your vanguards gets {POWER}5000/\"Triple Drive!!!\".",
+      "_hand": true
+    },
+    {
+      "from": "DZ-BT02/057#0",
+      "clear": [
+        "steps[0].costs[0]"
+      ],
+      "entries": {
+        "steps[0].effects[1]": "D-BT04/019#0:steps[2].effects[0]"
+      },
+      "set": {
+        "circle_count": 0,
+        "circle": 0,
+        "triggers[0].join": 1,
+        "triggers[0].scope": 0,
+        "triggers[0].event": 2798,
+        "steps[0].costs_count": 0,
+        "steps[0].selects[0].zone": "0x470002",
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 1,
+        "steps[0].selects[0].filter_value": 27918,
+        "steps[0].selects[0].place": 38,
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].target": "0x230000",
+        "steps[0].effects[1].action": 65,
+        "steps[0].effects[1].amount": 3,
+        "steps[0].effects[1].cond_kind": 0
+      },
+      "_note": "X-Access: event 2798 (kaleb_xaccess.c, to this card in the G zone, already turned face up; no circle = heard there): call it to a front row RC: the G zone call of G-BT10/008 #1 Yasuie Gouma (Super row, works in game: face-up G zone 0x470002 + action 4) on this card's id, place 38 = any front row RC; then D-BT04/019#0's action 65 schedules row #3 at the end of that turn",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT04/019#1",
+      "set": {
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 1946
+      },
+      "_note": "D-BT04/019#1 (end of that turn: event 35 scope 1) with gc1.c action 1946: this unit into your G zone face up",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [],
+    "trig": null,
+    "rar": "TD",
+    "img": "",
+    "base_score": 209
+  }
+}

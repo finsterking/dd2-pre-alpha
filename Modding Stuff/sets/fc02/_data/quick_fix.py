@@ -17,7 +17,7 @@ GAME = HERE.parents[3]
 PIPE = HERE.parents[2] / "tools" / "mod_pipeline"
 PY = [sys.executable, "-E", "-X", "utf8"]
 MOD_ID = "vintage_fc02"
-MOD = GAME / "mods" / MOD_ID / "mod.json"
+MOD = GAME / "Modding Stuff" / "source" / "mods" / MOD_ID / "mod.json"
 PACK = {"sort": "1110", "featured": ["FC02/001", "FC02/002", "FC02/018"],
         "name_en": "[FC02] Fighters Collection 2014", "name_jp": "【FC02】ファイターズコレクション2014",
         "desc_en": "Included card examples: \"Splitting Seeker, Brutus,\" \"Brawler, Shotgun Blow Dragon,\" and \"Edict Star-vader, Halcion.\"",
@@ -42,7 +42,7 @@ def main():
     run("build_mods.py", version)
     run("check_refs.py")              # a missing scheduled / granted row crashes the game
     pack = HERE.parent / "pack"
-    cards = GAME / "mods" / MOD_ID / "data" / "cards.json"
+    cards = GAME / "Modding Stuff" / "source" / "mods" / MOD_ID / "data" / "cards.json"
     with tempfile.TemporaryDirectory(prefix="fc02_pack_") as assets:
         only = Path(assets) / "cards_of_pack.json"
         only.write_text(json.dumps([c for c in json.loads(cards.read_text(encoding="utf-8-sig"))

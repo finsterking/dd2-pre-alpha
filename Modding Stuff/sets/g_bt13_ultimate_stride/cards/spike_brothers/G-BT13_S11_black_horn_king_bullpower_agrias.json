@@ -1,0 +1,60 @@
+{
+  "code": "G-BT13/S11",
+  "id": 25931,
+  "base": "BT01/020",
+  "ability_table": "BT09",
+  "name": "Black Horn King, Bullpower Agrias",
+  "name_jp": "黒角王 ブルパワー・アグリアス",
+  "reading_jp": "黒角王 ブルパワー・アグリアス",
+  "flavor": "",
+  "illustrator": "タカヤマトシアキ",
+  "art": "../../art/printed/G-BT13_S11_en.png",
+  "art_jp": "../../art/printed/G-BT13_S11_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 10,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:17063#1",
+      "_note": "Super mod row G-BT13/021#1 (their card 17063), imported as is; remapped steps[0].costs[1].filter = 911, steps[0].costs[1].filter_value = 0, steps[2].selects[0].number = 63111170, steps[1].conditions[0].kind = 133, steps[1].conditions[0].zone = 0, steps[1].conditions[0].subject_value = 0, steps[2].conditions[0].kind = 133, steps[2].conditions[0].zone = 0, steps[2].conditions[0].subject_value = 0",
+      "clear": [
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "steps[0].costs[1].filter": 911,
+        "steps[0].costs[1].filter_value": 0,
+        "steps[2].selects[0].number": 63111170,
+        "steps[1].conditions[0].kind": 133,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].subject_value": 0,
+        "steps[2].conditions[0].kind": 133,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].subject_value": 0
+      },
+      "text": "{AUTO}{{VC}}:[{CB:1} & Choose a face down card with the same card name as this unit from your G zone, and turn it face up] When this unit attacks, you may pay the cost. If you do, choose any number of your rear-guards, and bind them face up. If you bound three or more cards, draw a card, choose up to two cards from your bind zone for each face up card in your G zone, and call them to separate open {RC}.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}，あなたのＧゾーンからこのユニットと同名の裏のカードを１枚選び、表にする]このユニットがアタックした時、コストを払ってよい。払ったら、あなたのリアガードを好きな枚数選び、表でバインドする。３枚以上バインドしたら、１枚引き、あなたのＧゾーンの表のカード１枚につき、バインドゾーンから２枚まで選び、ユニットのいない別々の{RC}にコールする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT13/021"
+}

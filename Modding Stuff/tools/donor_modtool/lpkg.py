@@ -109,13 +109,18 @@ class Archive:
 
     def by_h1(self, h1):
         if self._by_h1 is None:
-            self._by_h1 = {e.h1: e for e in self.entries}
+            # two files may share h1 with different h2 (the exe bsearches both, comparator 0x1403aed00): by_h1 gives the
+            # first, by_path the exact one
+            self._by_h1, self._by_key = {}, {}
+            for e in self.entries:
+                self._by_h1.setdefault(e.h1, e)
+                self._by_key[(e.h1, e.h2)] = e
         return self._by_h1.get(h1)
 
     def by_path(self, path):
         h1, h2 = path_hash(path)
         e = self.by_h1(h1)
-        return e if e and (self.version == INDEX_VERSION_DD1 or e.h2 == h2) else None
+        return e if self.version == INDEX_VERSION_DD1 else self._by_key.get((h1, h2))
 
     def _read_raw(self, entry, size):
         f = self._files.get(entry.pack)

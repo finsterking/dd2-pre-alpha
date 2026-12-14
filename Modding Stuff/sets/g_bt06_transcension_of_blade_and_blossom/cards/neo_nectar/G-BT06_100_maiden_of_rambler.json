@@ -29,7 +29,7 @@
     {
       "from": "DZ-SS02/009#0",
       "_note": "retail DZ-SS02/009#0 (action 206) at amount 2 (a grade 1 counts as grade 2 = grade +1) + condition: a vanguard with 'Maiden of' (part 468)",
-      "_close": "exact in the game (the CONT's condition gates the status); vgsim's stride_grade ignores CONT conditions (noted in the team plan)",
+      "_close": "exact (the CONT's condition gates the status; vgsim stride_grade reads it too, g-engine 2026-11-26 833 re-check)",
       "set": {
         "steps[0].effects[0].amount": 2,
         "steps[0].conditions_count": 1,

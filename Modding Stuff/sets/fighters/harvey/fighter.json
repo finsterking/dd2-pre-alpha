@@ -1,85 +1,76 @@
 {
-  "_comment": "Harvey source art redrawn from supplied real Harvey references: brown hair, green eyes, blue floral shirt and purple coat.",
+  "_comment": "Harvey: art, faces and voices from Vanguard ZERO (user 2026-12-01: RP fighters become ZERO characters, names kept).",
   "name": {
     "en": "Harvey",
     "jp": "ハーヴィー"
   },
-  "color": [
-    "a26848",
-    "687fc4",
-    "8cba43",
-    "52445f",
-    "dce6fa",
-    "46547f",
-    "ffd0b8"
-  ],
   "layout_from": 1,
   "story_scale": 0.92,
   "recipes": [],
   "eyes": [
-    1009,
-    281
+    1010,
+    285
   ],
   "eye_centers": [
     [
-      975,
-      285
+      972,
+      283
     ],
     [
-      1043,
-      276
+      1048,
+      287
     ]
   ],
   "mouth_center": [
-    1010,
-    338
+    1022,
+    350
   ],
   "head_box": [
-    900,
-    105,
-    1170,
-    390
+    790,
+    11,
+    1276,
+    559
   ],
   "face_box": [
-    940,
+    934,
     239,
-    1100,
-    380
+    1101,
+    384
   ],
   "art": {
     "story_eyes": [
-      1009,
-      281
+      1010,
+      285
     ],
     "status_eyes": [
-      1009,
-      281
+      1010,
+      285
     ],
     "cface_eyes": [
-      1009,
-      281
+      1010,
+      285
     ],
     "cutin_eyes": [
-      1024,
-      400
+      1010,
+      285
     ],
-    "cutin_scale": 0.92,
+    "cutin_scale": 0.79,
     "eye_mask": [
-      946,
+      923,
       239,
-      1082,
-      302
+      1097,
+      319
     ],
     "mouth_mask": [
-      989,
-      322,
-      1049,
-      370
+      976,
+      319,
+      1067,
+      380
     ]
   },
   "cv": {
-    "en": "",
-    "jp": ""
+    "en": "Vanguard ZERO voice",
+    "jp": "Vanguard ZERO voice"
   },
   "navigator": true,
   "opponent": {
@@ -90,22 +81,84 @@
   "mod": "dd2_rp_fighters",
   "vs_shift_y": 100,
   "plate_crop": [
-    634,
-    260,
-    1434,
-    546
+    777,
+    310,
+    1242,
+    476
   ],
   "voice_dir": "voices/DD2",
-  "voice_source": "Dear Days 2 character 4, Kanji Meguro (copied 1:1 from sound/vo/vo_004_fight + common, user 2026-11-05)",
+  "voice_source": "Vanguard ZERO",
+  "zero_skin": "B:\\Cardfight Vanguard\\Cardfight Vanguard Zero\\Vanguard ZERO\\Characters\\535 Saori Fuchitaka\\Skins\\Skin 001",
+  "head_art": {
+    "eyes": [
+      1010,
+      285
+    ],
+    "pages": [
+      "status_face_CHR57_8888",
+      "CHR57_8888"
+    ],
+    "eye_mask": [
+      919,
+      224,
+      1101,
+      317
+    ],
+    "mouth_mask": [
+      957,
+      317,
+      1063,
+      380
+    ]
+  },
+  "source": {
+    "game": "Vanguard ZERO (HD picture)",
+    "from": "I:\\Dear Days 2 Modded\\Modding Stuff\\sets\\fighters\\harvey\\zero_full_body.png",
+    "faces": {
+      "closed": null,
+      "blink": null,
+      "angry": null,
+      "laugh": null,
+      "sad": null,
+      "shout": null,
+      "smile": null,
+      "surprised": null
+    },
+    "scale": 0.9696
+  },
+  "color": [
+    "302c2d",
+    "747d70",
+    "ede2da",
+    "a93319",
+    "465b83",
+    "e8eaf2",
+    "252b39"
+  ],
+  "fight_lines": 148,
+  "ace_lines": [
+    [
+      13,
+      [
+        23222,
+        25652,
+        31114,
+        31230
+      ],
+      [
+        148
+      ]
+    ]
+  ],
   "faceplate": {
     "file": "faceplate.png",
-    "source": "art_src/main.png",
-    "source_sha256": "c10c53c4978fee6d2ae709783845176137008fe2e3237115c959bcd1684fc1ff",
+    "source": "zero_full_body.png",
+    "source_sha256": "710ca53549bb41c6b4363c8e1982e14e1b10d807ddbc1b417218d5fed55371fa",
     "eyes": [
-      1009,
-      281
+      515,
+      389
     ],
-    "scale": 0.75,
+    "scale": 0.7,
     "target": [
       190,
       60
@@ -117,5 +170,29 @@
     "outline": 3,
     "style": "DD2 CPU-list portrait",
     "generator": "make_fighter_faceplates.mjs"
-  }
+  },
+  "cutin_fit": {
+    "scale": 1.5,
+    "eyes_at": [
+      1330,
+      440
+    ]
+  },
+  "vs_fit": {
+    "base": 45,
+    "eyes": [
+      1010,
+      285
+    ],
+    "chin": [
+      1010,
+      373
+    ],
+    "_note": "2026-12-02 zero_vs_fit.py: points on main.png; base 45 = retail VS Suzune (author vsfit rule)"
+  },
+  "story_fit": {
+    "k": 1.5,
+    "dy": 50
+  },
+  "status_wide": true
 }

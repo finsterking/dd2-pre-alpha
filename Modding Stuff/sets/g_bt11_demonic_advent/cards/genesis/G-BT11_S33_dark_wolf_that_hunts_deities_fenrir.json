@@ -1,0 +1,59 @@
+{
+  "code": "G-BT11/S33",
+  "id": 25653,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Dark Wolf that Hunts Deities, Fenrir",
+  "name_jp": "神を狩る黒狼 フェンリル",
+  "reading_jp": "神を狩る黒狼 フェンリル",
+  "flavor": "",
+  "illustrator": "DaisukeIzuka",
+  "art": "../../art/printed/G-BT11_S33_en.png",
+  "art_jp": "../../art/printed/G-BT11_S33_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 52,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16175#0",
+      "_note": "Super mod row G-BT11/014#0 (their card 16175), imported as is; remapped steps[4].conditions[0].filter_value = 447",
+      "set": {
+        "steps[4].conditions[0].filter_value": 447,
+        "steps[1].effects[0].action": 10
+      },
+      "text": "{AUTO}:[{CB:1} & {SB:3}] When this unit is placed on {VC} or {RC}, you may pay the cost. If you do, look at three cards from the top of your deck, put one card from among them into your hand, put one card from among them into your soul, put the rest on the top or bottom of your deck, and if you have a face up card in your G zone with \"Fenrir\" in its card name, {CC:1}.",
+      "text_jp": "{AUTO}：[{CB:1}，{SB:3}]このユニットが{VC}か{RC}に登場した時、コストを払ってよい。払ったら、あなたの山札の上から３枚見て、１枚を手札に加え、１枚をソウルに置き、残りのカードを山札の上か下に置き、あなたのＧゾーンに表の「フェンリル」を含むカードがあるなら、{CC:1}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "choices": [
+    {
+      "ability": 0,
+      "step": 3,
+      "options": [
+        {
+          "en": "Put it on the top of the deck.",
+          "jp": "山札の上に置く"
+        },
+        {
+          "en": "Put it on the bottom of the deck.",
+          "jp": "山札の下に置く"
+        }
+      ]
+    }
+  ],
+  "_printing_of": "G-BT11/014"
+}

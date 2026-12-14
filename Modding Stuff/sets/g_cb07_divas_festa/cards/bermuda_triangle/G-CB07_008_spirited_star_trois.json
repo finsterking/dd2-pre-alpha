@@ -1,0 +1,78 @@
+{
+  "code": "G-CB07/008",
+  "id": 26708,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Spirited Star, Trois",
+  "name_jp": "精彩を放つ成星 トロワ",
+  "reading_jp": "精彩を放つ成星 トロワ",
+  "flavor": "",
+  "illustrator": "はま",
+  "art": "../../art/printed/G-CB07_008_en.png",
+  "art_jp": "../../art/printed/G-CB07_008_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17671#0",
+      "set": {
+        "steps[2].selects[0].filter_value": 507,
+        "steps[1].selects[0].filter": 1,
+        "steps[1].selects[0].filter_value": 19101,
+        "steps[1].effects[0].action": 132,
+        "steps[2].conditions[0].kind": 148,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].subject": 0,
+        "steps[2].conditions[0].subject_value": 0,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].conditions[0].count_compare": 0,
+        "steps[2].conditions[0].filters": 0,
+        "steps[2].conditions[0].filter": 0,
+        "steps[2].conditions[0].filter_value": 0,
+        "steps[2].conditions[1].zone": "0x80001",
+        "steps[2].effects[0].action": 1968
+      },
+      "_note": "Super row 17671#0, ACT from hand: cost CB1 + a hand card to the deck; this card is called (4); if your vanguard is grade 2 or greater: up to one Top Idol, Riviere (19101) from the deck rides as {STAND} (132); if this ability rode (retail 148) and your soul has a grade 3 (the unit you rode from): up to one face-down Riviere (507) G zone card Strides (gunits.c 1968); shuffle",
+      "_close": "near: 'call this card' is the first effect, not a cost; 'rode from a grade 3' is read as 'a grade 3 is in your soul' (their row read the drop zone, a slip)",
+      "text": "{ACT}(Hand):[{CB:1} & Call this card to {RC} & Choose a card from your hand, and return it to your deck] If your vanguard is grade 2 or greater, search your deck for up to one \"Top Idol, Riviere\", ride it on your {VC} as {STAND}, if you rode from a grade 3 unit, choose up to one face down card with \"Riviere\" in its card name from your G zone, and {i:30} it on your {VC}. Shuffle your deck.",
+      "text_jp": "{ACT}【手札】：[{CB:1}，このカードを{RC}にコールする，あなたの手札から１枚選び、山札に戻す]あなたのヴァンガードがグレード２以上なら、山札から「トップアイドル リヴィエール」を１枚まで探し、{VC}に{STAND}でライドし、グレード３のユニットからライドしたら、Ｇゾーンから裏の「リヴィエール」を含むカードを１枚まで選び、{VC}に{i:30}する。山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "super:17671#1",
+      "_note": "Super mod row G-CB07/008#1 (their card 17671), imported as is; remapped triggers[0].filter_value = 507",
+      "set": {
+        "triggers[0].filter_value": 507
+      },
+      "text": "{AUTO}{{RC}}:[{SB:1}] When your grade 4 vanguard with \"Riviere\" in its card name attacks, you may pay the cost. If you do, {STAND} this unit.",
+      "text_jp": "{AUTO}【{RC}】：[{SB:1}]あなたの「リヴィエール」を含むグレード４のヴァンガードがアタックした時、コストを払ってよい。払ったら、このユニットを{STAND}する。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GCB07_008EN",
+    "base_score": 183
+  }
+}

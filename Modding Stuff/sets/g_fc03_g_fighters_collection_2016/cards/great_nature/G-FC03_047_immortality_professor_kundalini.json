@@ -17,7 +17,7 @@
     "grade": 4,
     "power": 0,
     "shield": 15000,
-    "race": 63,
+    "race": 129,
     "race2": 0,
     "rarity": 4,
     "skill": 0,
@@ -41,15 +41,13 @@
       "_hand": true
     },
     {
-      "from": "super:31141#1",
+      "from": "D-BT05/039#1",
       "set": {
-        "steps[1].effects[0].target": "0x1b0000",
-        "steps[1].effects[0].target_filters": 0,
-        "steps[1].effects[0].target_filter": 0,
-        "steps[1].effects[0].target_filter_value": 0
+        "keyword": 0
       },
-      "_note": "Super row 31141#1 (placed on GC: one of your RGs; you may give it row 2 (retire + CC1 at the end of each turn) EOT, then this unit shield +5000 EOB)",
-      "_close": "exact",
+      "_fallback": true,
+      "_note": "text only (2026-12-07 night gc-grant review): it was super:31141#1; its effect gives the rear-guard's end-of-turn retire + CC1 (and so its +5000 reward) with action 88 from the GC: a G guardian's / guardian's action-88 grant to another unit dies once the guardian leaves the GC (replay 165938 Kundalini G-FC03/047; vgsim Engine.grant_alive) and guardians leave at the retire stage; retail never grants from the GC to another unit (all GC grants target the guardian itself, DZ-BT06/048)",
+      "_close": "INEXACT: text only (a GC -> other unit grant cannot fire in game; parked)",
       "text": "{AUTO}:When this unit is placed on {GC}, choose one of your rear-guards, and you may have it get \"{AUTO}{{RC}}:At the end of each turn, retire this unit, and {CC:1}.\" until end of turn. If you do, this unit gets {SHIELD}5000 until end of that battle.",
       "text_jp": "{AUTO}：このユニットが{GC}に登場した時、あなたのリアガードを１枚選び、そのターン中、『{AUTO}【{RC}】：各ターンの終了時、このユニットを退却させ、{CC:1}。』を与えてよい。与えたら、そのバトル中、このユニットの{SHIELD}5000。",
       "_hand": true

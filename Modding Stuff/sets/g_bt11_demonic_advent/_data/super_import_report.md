@@ -1,0 +1,42 @@
+# G-BT11 from the Super mod's rows
+
+imported: 132, flagged: 37, hidden imported: 26, auto: stride grade +2: 1, not in pool: 1, auto: text row: 1
+
+- G-BT11/001 #2 Holy Divine Knight, Gancelot Peace Saver: 16160#2: numbers our cards never use: cond 369
+- G-BT11/002 #1 Metapulsar, Mystery-freeze Dragon: 16162#1: cond 808 subject_value 49 count 1 cmp 1: no mapping; numbers our cards never use: action 914
+- G-BT11/005 #1 Prime Beauty, Amaruda: 16166#1: numbers our cards never use: action 936
+- G-BT11/010 #1 One who Scatters Sin, Scharhrot: 16171#1: numbers our cards never use: action 914
+- G-BT11/018 #1 Rikudo Stealth Dragon, Gehourakan: 16179#1: numbers our cards never use: action 982
+- G-BT11/019 #1 Stealth Dragon, Fuurai: 16180#1: event 499 with filter 9 0x780002fc: no mapping (EV499; sub-event 26); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT11/020 #2 Stealth Dragon, Utsuroi: 16181#2: numbers our cards never use: cond 369
+- G-BT11/023 #1 Pulsar, Drastic Colossus: 16184#1: cond 808 subject_value 5 count 1 cmp 1: no mapping; cond 808 subject_value 5 count 1 cmp 1: no mapping
+- G-BT11/024 #0 Pulsar, Cruising Dragon: 16185#0: numbers our cards never use: cond 369
+- G-BT11/027 #1 Goddess of Twill, Tagwoot: 16188#1: action 905 amount 1 / -4: no mapping; cond 808 subject_value 22 count 1 cmp 1: no mapping
+- G-BT11/028 #0 Witch of Pure Star, Anis: 16189#0: numbers our cards never use: action 460, action 821, cond 392
+- G-BT11/029 #1 Goddess of Favorable Wind, Ninnil: 16190#1: event 499 with filter 9 0x780002fc: no mapping (EV499; sub-event 28); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002); numbers our cards never use: action 983
+- G-BT11/032 #2 Helldeity Seal Dragon, Granitcross: 16193#2: cond 808 subject_value 4 count 0 cmp 5: no mapping
+- G-BT11/033 #1 Divine Dragon Knight, Abd Salam: 16194#1: steps[0].effects[0].amount = 8194 is a Super G card id; action 912 amount 0x2002 cond_kind 0x10007: no mapping
+- G-BT11/034 #1 Dragon Knight, Mbudi: 16195#1: name part 773 (Blademaster / ブレードマスター) not in ours; steps[0].effects[1].amount = 8193 is a Super G card id; action 912 amount 0x2001 cond_kind 0x10007: no mapping
+- G-BT11/035 #2 Seal Dragon Prison Guard, Atar: 16196#2: cond 802 sub-condition 10: no mapping (placed by your card's effect (events 223 / 220)); numbers our cards never use: event 328162
+- G-BT11/037 #0 Stealth Dragon, Tenrei: 16198#0: numbers our cards never use: action 985, cond 369
+- G-BT11/038 #1 Sorrowful Slice, Lujairus: 16199#1: action 905 amount 33554433 / 1: no mapping
+- G-BT11/040 #1 Amon's Eye, Agares: 16315#1: their 938 (a count store) in another shape: by hand; numbers our cards never use: action 938
+- G-BT11/043 #0 Wertiger Jaeger: 16318#0: event 499 with filter 9 0x780002fa: no mapping (EV499; sub-event 4); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002); cond 802 sub-condition 20: no mapping; numbers our cards never use: cond 369
+- G-BT11/044 #2 Amon's Vallation, Bufstare: 16319#2: filter 9 0x29000001 (a card chosen in an earlier step) in steps[2].effects[0]: shape not provable, by hand; filter 9 0x29000101 (a card chosen in an earlier step) in steps[2].effects[0]: shape not provable, by hand
+- G-BT11/052 #1 Battle Maiden, Senri: 16327#1: event 499 with filter 9 0x780002fc: no mapping (EV499; sub-event 28); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT11/053 #1 Multitask Angel: 16328#1: event 499 with filter 9 0x780002fc: no mapping (EV499; sub-event 29); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT11/055 #1 Detect Angel: 16330#1: event 499 with filter 9 0x780002fc: no mapping (EV499; sub-event 28); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT11/058 #1 Goddess of Headwater, Nakisawame: 16333#1: cond 808 subject_value 17 count 1 cmp 1: no mapping
+- G-BT11/062 #0 Drip Witch, Rosemary: 16337#0: numbers our cards never use: cond 369
+- G-BT11/063 #1 Seal Dragon, Seersucker: 16338#1: numbers our cards never use: cond 369
+- G-BT11/064 #2 Wyvern Strike, Jaugo: 16339#2: steps[0].effects[0].amount = 8193 is a Super G card id; action 912 in a CONT: amount 8193 per 1 cond_kind 0x10007: no mapping
+- G-BT11/071 #2 Wyvernkid, Deidda: 16346#2: event 499 with filter 9 0x780002f9: no mapping (EV499; sub-event 0); filter 9 value 0x780002f9 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT11/078 #0 Stealth Beast, Uzuitachi: 16353#0: numbers our cards never use: cond 369
+- G-BT11/080 #0 Stealth Dragon, Tengai: 16355#0: numbers our cards never use: cond 369
+- G-BT11/083 #0 Stealth Fiend, Daruma Collapse: 16358#0: event 499 with filter 9 0x780002fc: no mapping (EV499; sub-event 27); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002); filter 9 value 0x16000003 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT11/085 #0 Amon's Follower, Audios Thunder: 16360#0: cond 808 subject_value 7 count 1 cmp 1: no mapping; cond 808 subject_value 7 count 1 cmp 1: no mapping
+- G-BT11/087 #0 Amon's Follower, Hateful Cyclone: 16362#0: cond 808 subject_value 7 count 1 cmp 1: no mapping
+- G-BT11/089 #2 Deranged Singular: 16364#2: filter 9 0x29040000 (a card chosen in an earlier step) in steps[0].effects[0]: shape not provable, by hand
+- G-BT11/091: not in the Super pool
+- G-BT11/099 #2 Pulsar, Sentry Dracokid: 16372#2: filter 9 0x29000000 (a card chosen in an earlier step) in steps[2].conditions[0]: shape not provable, by hand
+- G-BT11/104 #0 Earth Elemental, Connell: 16377#0: numbers our cards never use: action 988

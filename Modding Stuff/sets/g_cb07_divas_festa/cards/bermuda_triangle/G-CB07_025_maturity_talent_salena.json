@@ -1,0 +1,67 @@
+{
+  "code": "G-CB07/025",
+  "id": 26725,
+  "base": "EB02/005",
+  "ability_table": "BT09",
+  "name": "Maturity Talent, Salena",
+  "name_jp": "実力派 サレーナ",
+  "reading_jp": "実力派 サレーナ",
+  "flavor": "",
+  "illustrator": "黒渕かしこ",
+  "art": "../../art/printed/G-CB07_025_en.png",
+  "art_jp": "../../art/printed/G-CB07_025_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17690#0",
+      "set": {
+        "steps[0].conditions[0].filter": 1,
+        "steps[0].conditions[0].filter_value": 19121,
+        "steps[0].selects[0].filter": 1,
+        "steps[0].selects[0].filter_value": 19108,
+        "steps[0].effects[0].action": 132
+      },
+      "_note": "Super row 17690#0, ACT from hand (circle 6): cost this card into the soul + discard 1; if your vanguard is Mermaid Idol, Riviere (filter 1 = card 19121): up to one Super Idol, Riviere (19108) from the deck, ride it (132), shuffle",
+      "text": "{ACT}(Hand):[Put this card into your soul & Choose a card from your hand, and discard it] If your vanguard is \"Mermaid Idol, Riviere\", search your deck for up to one \"Super Idol, Riviere\", ride it on your {VC}, and shuffle your deck.",
+      "text_jp": "{ACT}【手札】：[このカードをソウルに置く，あなたの手札から１枚選び、捨てる]あなたのヴァンガードが「マーメイドアイドル リヴィエール」なら、山札から「スーパーアイドル リヴィエール」を１枚まで探し、{VC}にライドし、山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "super:17690#1",
+      "_note": "Super mod row G-CB07/025#1 (their card 17690), imported as is; remapped triggers[0].filter_value = 507",
+      "set": {
+        "triggers[0].filter_value": 507
+      },
+      "text": "{AUTO}{{RC}}: When your vanguard with \"Riviere\" in its card name attacks, you may return this unit to your hand. If you do, call this unit to {RC}.",
+      "text_jp": "{AUTO}【{RC}】：あなたの「リヴィエール」を含むヴァンガードがアタックした時、このユニットを手札に戻してよい。戻したら、このカードを{RC}にコールする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCB07_025EN",
+    "base_score": 203
+  }
+}

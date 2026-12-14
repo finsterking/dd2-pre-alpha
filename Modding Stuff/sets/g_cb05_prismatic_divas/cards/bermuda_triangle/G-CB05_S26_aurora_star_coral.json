@@ -1,0 +1,64 @@
+{
+  "code": "G-CB05/S26",
+  "id": 24646,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Aurora Star, Coral",
+  "name_jp": "オーロラスター コーラル",
+  "reading_jp": "オーロラスター コーラル",
+  "flavor": "",
+  "illustrator": "木村樹祟",
+  "art": "../../art/printed/G-CB05_S26_en.png",
+  "art_jp": "../../art/printed/G-CB05_S26_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17670#0",
+      "_note": "Super mod row G-CB07/007#0 (their card 17670), imported as is",
+      "text": "{CONT}{{VC}/{RC}}:If the number of cards in your soul with \"Coral\" in their card names is four or more, this unit gets {POWER}2000.",
+      "text_jp": "{CONT}【{VC}/{RC}】：あなたのソウルに「コーラル」を含むカードが４枚以上なら、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:17670#1",
+      "_note": "Super mod row G-CB07/007#1 (their card 17670), imported as is; remapped triggers[1].filter = 2, triggers[1].filter_value = 134",
+      "set": {
+        "triggers[1].filter": 2,
+        "triggers[1].filter_value": 134
+      },
+      "text": "{AUTO}{{VC}}:[Choose a card from your hand, and put it into your soul] When this unit is placed on {VC}, or when your G unit with \"Coral\" in its original card name {i:30}, you may pay the cost. If you do, draw two cards, choose one of your vanguards, and until end of turn, it gets \"{CONT}{{VC}}:All of the units in your front row get {POWER}5000 for every two cards with \"Coral\" in their card names in your soul.\".",
+      "text_jp": "{AUTO}【{VC}】：[あなたの手札から１枚選び、ソウルに置く]このユニットが{VC}に登場した時か、あなたの「コーラル」を元々含むＧユニットが{i:30}した時、コストを払ってよい。払ったら、２枚引き、あなたのヴァンガードを１枚選び、そのターン中、『{CONT}【{VC}】：あなたのソウルの「コーラル」を含むカード２枚につき、あなたの前列のユニットすべての{POWER}5000。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:17670#2",
+      "_note": "Super mod hidden row G-CB07/007#2 (granted)",
+      "set": {
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].amount": 513,
+        "steps[0].effects[0].while_value": 0,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-CB07/007"
+}

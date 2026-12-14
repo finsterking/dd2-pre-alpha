@@ -1,0 +1,76 @@
+{
+  "code": "G-BT13/066",
+  "id": 25866,
+  "base": "BT09/037",
+  "ability_table": "BT09",
+  "name": "Easgal Liberator",
+  "name_jp": "いーずがる・解放者",
+  "reading_jp": "いーずがる・解放者",
+  "flavor": "",
+  "illustrator": "霜月友",
+  "art": "../../art/printed/G-BT13_066_en.png",
+  "art_jp": "../../art/printed/G-BT13_066_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17108#0",
+      "_note": "Super mod row G-BT13/066#0 (their card 17108), imported as is; remapped steps[0].selects[0].zone = 0x100ed",
+      "set": {
+        "steps[0].selects[0].zone": "0x100ed"
+      },
+      "text": "{ACT}{{RC}}/Hand:[Bind this card face up] Choose one of your units or locked cards, unlock it, and it gets {POWER}2000 until end of turn.",
+      "text_jp": "{ACT}【{RC}/手札】：[このカードを表でバインドする]あなたの、ユニットか呪縛カードを１枚選び、解呪し、そのターン中、{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only: Super row 17108#1 flagged",
+      "_close": "INEXACT: text only (numbers our cards never use: action 936)",
+      "text": "{AUTO}{{RC}}:[Put this unit on the bottom of your deck] At the beginning of your ride phase, if you have a vanguard with \"Liberator\" in its card name, you may pay the cost. If you do, until end of turn, you may pay the cost for your next {i:30} with \"{CB:1}‐card with \"Liberator\" in its card name\".",
+      "text_jp": "{AUTO}【{RC}】：[このユニットを山札の下に置く]あなたのライドフェイズ開始時、あなたの「解放者」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、そのターン中、あなたは次の{i:30}のコストを『{CB:1}-「解放者」を含むカード』でも払える。",
+      "_hand": true
+    },
+    {
+      "from": "super:17108#2",
+      "_note": "Super mod hidden row G-BT13/066#2 (granted)",
+      "set": {
+        "steps[0].costs[0].filter_value": 193
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT13_066EN",
+    "base_score": 209
+  }
+}

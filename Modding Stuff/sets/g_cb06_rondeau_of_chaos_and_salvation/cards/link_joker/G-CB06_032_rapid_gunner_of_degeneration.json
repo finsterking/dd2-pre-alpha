@@ -1,0 +1,54 @@
+{
+  "code": "G-CB06/032",
+  "id": 24924,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Rapid Gunner of Degeneration",
+  "name_jp": "縮退のラピッドガンナー",
+  "reading_jp": "縮退のラピッドガンナー",
+  "flavor": "",
+  "illustrator": "めろん22",
+  "art": "../../art/printed/G-CB06_032_en.png",
+  "art_jp": "../../art/printed/G-CB06_032_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 28,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17000#0",
+      "_note": "Super mod row G-CB06/032#0 (their card 17000), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002; GB gate -> condition 1095 (the game's GB count, VC G unit included; card-fixer 2026-12-05)",
+      "set": {
+        "steps[0].conditions[0].kind": 1095,
+        "steps[0].conditions[0].zone": "0x470002"
+      },
+      "text": "{ACT}{{RC}}{1/TURN}{GB:1}:[Choose one of your other rear-guards in the same column as this unit, and lock it] Choose one of your other units, and it gets {POWER}3000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】{1/TURN}{GB:1}：[このユニットと同じ縦列にいるあなたの他のリアガードを１枚選び、呪縛する]あなたの他のユニットを１枚選び、そのターン中、{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyberoid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCB06_032EN",
+    "base_score": 139
+  }
+}

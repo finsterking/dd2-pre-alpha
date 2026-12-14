@@ -24,8 +24,8 @@ WORK = HERE.parents[1]
 GAME = HERE.parents[2]
 UP = WORK / "authors_repo" / "VGDD2-Fan-Mod"
 BRANCH = "cpu-chrono-ren"
-OWN = GAME / "mods" / "own_cpu_ai" / "resources" / "lua" / "fight_ai"
-SHARED_VAR = GAME / "mods" / "shared" / "resources" / "lua" / "fight_ai" / "fight_ai_var_0099.bla"
+OWN = GAME / "Modding Stuff" / "source" / "mods" / "own_cpu_ai" / "resources" / "lua" / "fight_ai"
+SHARED_VAR = GAME / "Modding Stuff" / "source" / "mods" / "shared" / "resources" / "lua" / "fight_ai" / "fight_ai_var_0099.bla"
 AI_DIR = "tristen_ai"
 # name, character, regulation, row, our recipe, their deck id, their AI number, base game AI
 CPUS = [("chrono", "Chrono Shindou", 47, "standard", "game", 247, 247, 9247, 98),
@@ -69,7 +69,7 @@ def specs():
     import cpu_deck_check as cdc
     import make_updated_fighters as muf
     tables = {"standard": cdc.recipes(muf.RECIPES), "vintage": cdc.recipes(muf.VINTAGE)}
-    pool = cdc.load_pool()
+    pool = cdc.load_pool(play=True)
     out = {}
     for key, who, chara, reg, row, ours, rid, ai, base in CPUS:
         r = tables[reg][ours]

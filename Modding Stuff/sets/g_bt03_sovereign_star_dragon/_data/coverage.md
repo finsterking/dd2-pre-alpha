@@ -8,7 +8,7 @@ hand: 132, exact: 3
 
 ## G-BT03/002 Genesis Dragon, Amnesty Messiah (link_joker, G4)
 - [hand] #0 {i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from
-- [hand] #1 {AUTO}{{VC}}:[{CB:1}] When this unit attacks a vanguard, you may pay the cost. If you do, choose any number of locked cards, unlock them, and this unit gets {PO
+- [hand] #1 {AUTO}{{VC}}:[{CB:1}] When this unit attacks a vanguard, you may pay the cost. If you do, choose any number of locked cards, unlock them, and this unit gets {PO  -- exact (chooser 256 on the 'any number' unlock select, c3-builder-b 2026-11-26)
 
 ## G-BT03/003 Supremacy Black Dragon, Aurageyser Dragon (shadow_paladin, G4)
 - [hand] #0 {i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from
@@ -71,7 +71,7 @@ hand: 132, exact: 3
 
 ## G-BT03/018 Mixed Deletor, Keios (link_joker, G3)
 - [hand] #0 {AUTO}:[{CB:2}-cards with "Deletor" in its card name & choose two cards from your hand, and discard them] When this unit is placed on {VC}, you may pay the cost
-- [hand] #1 (The deleted unit is turned face down, its power becomes 0 and it loses all text. It turns face up at end of the owner's turn) (The locked card is turned face d  -- reminder (deleted / locked rules text): not an ability, no row needed
+- [hand] #1 {AUTO}{{VC}}:When this unit attacks a vanguard, this unit gets {POWER}2000 until end of that battle.  -- exact (retail event 12 + action 1 duration 2)
 
 ## G-BT03/019 Flowers in Vacuum, Cosmo Wreath (link_joker, G1)
 - [hand] #0 {CONT}:Sentinel(You may only have up to four cards with "{CONT}:Sentinel" in a deck.)
@@ -110,7 +110,7 @@ hand: 132, exact: 3
 - [hand] #1 {CONT}{Hand}:While you are paying the cost for {i:30}, this card gets grade +2.  -- exact: grade 1 + 2 = the retail row's 'as a grade 3'
 
 ## G-BT03/029 Ascendant Liberator, Barbtruc (gold_paladin, G0)
-- [hand] #0 {AUTO}:[Put this unit on the bottom of your deck] When this unit is placed on {RC}, you may pay the cost. If you do, look at four cards from the top of your dec
+- [hand] #0 {AUTO}:[Put this unit on the bottom of your deck] When this unit is placed on {RC} from your deck, you may pay the cost. If you do, look at four cards from the 
 
 ## G-BT03/030 Heroic Saga Dragon (kagero, G3)
 - [hand] #0 {AUTO}{{VC}}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):When this unit attacks a vanguard, your oppon  -- WAITING on E6 (beginning-of-damage-step event; gfix-engine PARKED it 2026-11-21: battle state machine not traced); the rest of the row works
@@ -250,7 +250,7 @@ hand: 132, exact: 3
 - [hand] #0 {AUTO}{{RC}}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):When this unit attacks a vanguard, this unit 
 
 ## G-BT03/077 Stealth Beast, Emissary Crow (murakumo, G2)
-- [hand] #0 {AUTO}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):When this unit intercepts ({i:37}) search your deck
+- [hand] #0 {AUTO}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):When this unit intercepts ({i:37}) search your deck  -- INEXACT: the called Crows' 'retired from GC -> deck bottom' is not built (a GC -> other unit grant cannot fire in game; parked); the rest exact
 
 ## G-BT03/078 Stealth Fiend, Yunayuki (murakumo, G1)
 - [hand] #0 {CONT}{{RC}}:Your vanguard's "{LB:4}" is active even when you have three or less damage.  -- exact (bt17.c g_bt17_lb_ids by card id)

@@ -1,0 +1,68 @@
+{
+  "code": "G-FC04/066",
+  "id": 25366,
+  "base": "BT07/078",
+  "ability_table": "BT09",
+  "name": "Time Etching Maiden, Uluru",
+  "name_jp": "時を刻む乙女 ウルル",
+  "reading_jp": "時を刻む乙女 ウルル",
+  "flavor": "",
+  "illustrator": "魔界の住民",
+  "art": "../../art/printed/G-FC04_066_en.png",
+  "art_jp": "../../art/printed/G-FC04_066_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 14,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 2,
+    "trigger": 4
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/060#0",
+      "text": "(You may only have up to four cards with \"{i:4}HEAL\" in a deck.)",
+      "text_jp": "({i:4}はデッキに４枚までしか入れることができない)",
+      "_todo": true,
+      "_preview": "same text as BT06/060#0"
+    },
+    {
+      "from": "super:16150#1",
+      "_note": "Super mod row G-FC04/066#1 (their card 16150), imported as is; remapped triggers[0].event = 1963, triggers[0].filters = 1, triggers[0].filter = 1, triggers[0].filter_value = 25342, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[0].subject = 0, steps[0].conditions[0].subject_value = 0",
+      "set": {
+        "triggers[0].event": 1963,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter_value": 25342,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[0].subject": 0,
+        "steps[0].conditions[0].subject_value": 0
+      },
+      "text": "{AUTO}: When this card is discarded from hand for the cost of calling \"Time Maiden of Eternity, Uluru\" from the G zone, choose a normal unit from your drop zone, and you may put it on the bottom of your deck.",
+      "text_jp": "{AUTO}：Ｇゾーンから「久遠の時乙女 ウルル」をコールするコストで、このカードを手札から捨てた時、あなたのドロップゾーンからノーマルユニットを１枚選び、山札の下に置いてよい。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gearoid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Heal",
+    "rar": "RR",
+    "img": "gfc04_066",
+    "base_score": 157
+  }
+}

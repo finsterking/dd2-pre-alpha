@@ -92,7 +92,7 @@ def crop_for(char: int) -> tuple[int, int, int, int]:
     box = CROPS[char]
     if char != 57:
         return box
-    spec_path = GAME / "mods" / "fighters" / "data" / "characters.json"
+    spec_path = GAME / "Modding Stuff" / "source" / "mods" / "fighters" / "data" / "characters.json"
     if not spec_path.is_file():
         return box
     specs = json.loads(spec_path.read_text(encoding="utf-8-sig")).get("specs", [])

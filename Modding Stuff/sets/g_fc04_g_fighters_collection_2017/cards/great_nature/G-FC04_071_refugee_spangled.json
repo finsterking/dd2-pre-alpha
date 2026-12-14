@@ -1,0 +1,68 @@
+{
+  "code": "G-FC04/071",
+  "id": 25371,
+  "base": "BT07/064",
+  "ability_table": "BT09",
+  "name": "Refugee Spangled",
+  "name_jp": "レフュージー・スパングルド",
+  "reading_jp": "レフュージー・スパングルド",
+  "flavor": "",
+  "illustrator": "霜月友",
+  "art": "../../art/printed/G-FC04_071_en.png",
+  "art_jp": "../../art/printed/G-FC04_071_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 2,
+    "trigger": 4
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/060#0",
+      "text": "(You may only have up to four cards with \"{i:4}HEAL\" in a deck.)",
+      "text_jp": "({i:4}はデッキに４枚までしか入れることができない)",
+      "_todo": true,
+      "_preview": "same text as BT06/060#0"
+    },
+    {
+      "from": "super:16155#1",
+      "_note": "Super mod row G-FC04/071#1 (their card 16155), imported as is; remapped triggers[0].event = 1963, triggers[0].filters = 1, triggers[0].filter = 1, triggers[0].filter_value = 25347, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[0].subject = 0, steps[0].conditions[0].subject_value = 0",
+      "set": {
+        "triggers[0].event": 1963,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter_value": 25347,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[0].subject": 0,
+        "steps[0].conditions[0].subject_value": 0
+      },
+      "text": "{AUTO}:[{SB:1}] When this card is discarded from hand for the cost of calling \"Sheltered Heiress, Spangled\" from the G zone, if the number of face up cards in your damage zone is one or less, you may pay the cost. If you do, {CC:1}.",
+      "text_jp": "{AUTO}：[{SB:1}]Ｇゾーンから「箱入りの令嬢 スパングルド」をコールするコストで、このカードを手札から捨てた時、あなたのダメージゾーンに表のカードが１枚以下なら、コストを払ってよい。払ったら、{CC:1}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Heal",
+    "rar": "RR",
+    "img": "gfc04_071",
+    "base_score": 227
+  }
+}

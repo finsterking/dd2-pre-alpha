@@ -1,0 +1,77 @@
+{
+  "code": "GS-TD01/012",
+  "id": 27912,
+  "base": "BT09/014",
+  "ability_table": "BT09",
+  "name": "Counter Blade, Izo",
+  "name_jp": "Counter Blade, Izo",
+  "reading_jp": "Counter Blade, Izo",
+  "flavor": "",
+  "illustrator": "Mooshra",
+  "art": "../../art/printed/GS-TD01_012_en.png",
+  "art_jp": "../../art/printed/GS-TD01_012_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 1,
+    "power": 7000,
+    "shield": 0,
+    "race": 9,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT01/011#0",
+      "_note": "Sentinel (BT01/011#0)",
+      "text": "{CONT}:Sentinel (You may only have up to four cards with \"{CONT}:Sentinel\" in a deck.)",
+      "text_jp": "{CONT}:Sentinel (You may only have up to four cards with \"{CONT}:Sentinel\" in a deck.)",
+      "_hand": true
+    },
+    {
+      "from": "BT02/019#1",
+      "set": {
+        "steps[0].costs[0].filters": 0,
+        "steps[0].costs[0].filter": 0,
+        "steps[0].costs[0].filter_value": 0,
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0
+      },
+      "_note": "BT02/019#1 (placed on GC, discard, one of your units being attacked cannot be hit) without its clan filters",
+      "_close": "exact: any card discarded, any of your units being attacked",
+      "text": "{AUTO}:When this unit is placed on {GC}, {COST}[Choose a card from your hand, and discard it], choose one of your units that is being attacked, and that unit cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}:When this unit is placed on {GC}, {COST}[Choose a card from your hand, and discard it], choose one of your units that is being attacked, and that unit cannot be hit until end of that battle.",
+      "_hand": true
+    },
+    {
+      "from": "BT03/026#1",
+      "set": {
+        "steps": 1
+      },
+      "_note": "BT03/026#1 (placed on VC: draw a card) without its put-into-soul step",
+      "_close": "exact",
+      "text": "{AUTO}:When this unit is placed on {VC}, draw a card.",
+      "text_jp": "{AUTO}:When this unit is placed on {VC}, draw a card.",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "",
+    "base_score": 189
+  }
+}

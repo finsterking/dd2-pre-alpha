@@ -1,0 +1,72 @@
+{
+  "code": "G-BT14/062",
+  "id": 26462,
+  "base": "BT04/025",
+  "ability_table": "BT09",
+  "name": "Dragwizard, Vicreau",
+  "name_jp": "竜刻魔道士 ビクレオ",
+  "reading_jp": "竜刻魔道士 ビクレオ",
+  "flavor": "",
+  "illustrator": "mado*pen",
+  "art": "../../art/printed/G-BT14_062_en.png",
+  "art_jp": "../../art/printed/G-BT14_062_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17581#0",
+      "_note": "Super mod row G-BT14/062#0 (their card 17581), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:17581#1",
+      "set": {
+        "triggers[0].event": 199,
+        "triggers[0].join": 2,
+        "triggers[0].scope": 1,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 8,
+        "triggers[0].filter_value": 22,
+        "triggers[1].event": 34,
+        "triggers[1].join": 2,
+        "triggers[1].scope": 1,
+        "triggers[1].filters": 1,
+        "triggers[1].filter": 8,
+        "triggers[1].filter_value": 22
+      },
+      "_note": "'When this unit is retired from RC for the effect or cost of your card with the ritual ability' = two triggers, retail 199 (by your card's effect) and 34 (for the cost of your card), each with filter 8 = 22 on the SOURCE card; Ritual 3 (three grade 1 in the drop zone); cost: this card into your soul; Counter Charge 1 (128)",
+      "text": "{AUTO}Ritual 3 (Active if there are three or more grade 1 cards in your drop zone):[Put this card into your soul] When this unit is retired from {RC} for the effect or cost of your card with the ritual ability, you may pay the cost. If you do, {CC:1}.",
+      "text_jp": "{AUTO}儀式３（あなたのドロップゾーンにグレード１が３枚以上で有効）：[このカードをソウルに置く]あなたの儀式能力を持つカードの、効果かコストで、このユニットが{RC}から退却した時、コストを払ってよい。払ったら、{CC:1}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT14_062EN",
+    "base_score": 203
+  }
+}

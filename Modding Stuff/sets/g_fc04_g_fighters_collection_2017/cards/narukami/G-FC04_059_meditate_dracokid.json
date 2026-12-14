@@ -1,0 +1,68 @@
+{
+  "code": "G-FC04/059",
+  "id": 25359,
+  "base": "TD06/018",
+  "ability_table": "BT09",
+  "name": "Meditate Dracokid",
+  "name_jp": "メディテイト・ドラコキッド",
+  "reading_jp": "メディテイト・ドラコキッド",
+  "flavor": "",
+  "illustrator": "茶壱",
+  "art": "../../art/printed/G-FC04_059_en.png",
+  "art_jp": "../../art/printed/G-FC04_059_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 31,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 2,
+    "trigger": 4
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/060#0",
+      "text": "(You may only have up to four cards with \"{i:4}HEAL\" in a deck.)",
+      "text_jp": "({i:4}はデッキに４枚までしか入れることができない)",
+      "_todo": true,
+      "_preview": "same text as BT06/060#0"
+    },
+    {
+      "from": "super:16143#1",
+      "_note": "Super mod row G-FC04/059#1 (their card 16143), imported as is; remapped triggers[0].event = 1963, triggers[0].filters = 1, triggers[0].filter = 1, triggers[0].filter_value = 25335, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[0].subject = 0, steps[0].conditions[0].subject_value = 0",
+      "set": {
+        "triggers[0].event": 1963,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter_value": 25335,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[0].subject": 0,
+        "steps[0].conditions[0].subject_value": 0
+      },
+      "text": "{AUTO}:[{SB:1}] When this card is discarded from hand for the cost of calling \"Sky Guardian Supreme Dragon, Impede Dragon\" from the G zone, if the number of face up cards in your damage zone is one or less, you may pay the cost. If you do, {CC:1}.",
+      "text_jp": "{AUTO}：[{SB:1}]Ｇゾーンから「護天覇竜 インピード・ドラゴン」をコールするコストで、このカードを手札から捨てた時、あなたのダメージゾーンに表のカードが１枚以下なら、コストを払ってよい。払ったら、{CC:1}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Thunder Dragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Heal",
+    "rar": "RR",
+    "img": "gfc04_059",
+    "base_score": 223
+  }
+}

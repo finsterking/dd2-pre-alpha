@@ -1,0 +1,68 @@
+{
+  "code": "G-CHB03/031",
+  "id": 24431,
+  "base": "BT09/018",
+  "ability_table": "BT09",
+  "name": "Silver Thorn, Masher Dragon",
+  "name_jp": "銀の茨 マッシャー・ドラゴン",
+  "reading_jp": "銀の茨 マッシャー・ドラゴン",
+  "flavor": "",
+  "illustrator": "LQH",
+  "art": "../../art/printed/G-CHB03_031_en.png",
+  "art_jp": "../../art/printed/G-CHB03_031_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 2,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15916#0",
+      "set": {
+        "steps[1].selects[0].filter_value": 252,
+        "steps[0].effects[0].action": 9,
+        "steps[1].selects[0].zone": "0x1a0000",
+        "steps[2].selects[0].zone": "0x1a0000",
+        "steps[2].effects[1].action": 918,
+        "steps[2].effects[1].amount": 1,
+        "steps[2].effects[1].amount2": 2000,
+        "steps[2].effects[1].duration": 1,
+        "steps[2].effects[1].cond_count": 1914,
+        "steps[2].effects[1].cond_zone": 0,
+        "steps[2].effects[1].cond_grade": 0,
+        "steps[2].effects[1].cond_kind": 0,
+        "steps[2].effects[1].cond_filters": 0,
+        "steps[2].effects[1].cond_filter": 0,
+        "steps[2].effects[1].cond_filter_value": 0
+      },
+      "_note": "placed on VC / RC: look at three (9 on 0x190001 x3), up to three different-grade Silver Thorn (part 252) from the looked cards (0x1A) into the soul (22), the rest of the looked cards to the bottom (41); +2000 x the cards this ability put into your soul (918 stat 1, number 1914 = piece R type 0xE, your cards) until end of turn",
+      "_close": "near: looked at, not revealed (the opponent does not see the three). The built row's reveal list 0x1E keeps a card put into the soul (exe, PR/0142 Ohirume), so its 'rest to the bottom' (41 on 0x1E) put the soul cards back under the deck too; the looked list 0x1A drops them (as G-CHB03/040)",
+      "text": "{AUTO}:When this unit is placed on {VC} or {RC}, reveal three cards from the top of your deck, choose up to three cards with different grades and \"Silver Thorn\" in their card names from among them, put them into your soul, put the rest on the bottom of your deck in any order, and this unit gets {POWER}2000 for each card put into your soul until end of turn.",
+      "text_jp": "{AUTO}：このユニットが{VC}か{RC}に登場した時、あなたの山札の上から３枚公開し、その中から「銀の茨」を含むそれぞれ異なるグレードのカードを３枚まで選び、ソウルに置き、残りのカードを山札の下に好きな順番で置き、ソウルに置いたカード１枚につき、そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCHB03_031EN",
+    "base_score": 209
+  }
+}

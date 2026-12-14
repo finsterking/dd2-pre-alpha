@@ -40,7 +40,7 @@ SLOTS = {"heavy": ("heavy.lock", "heavy2.lock"), "light": ("light.lock", "light2
 MB = {"heavy": 6000, "light": 1500}
 SPARE_MB = 3000                         # free RAM that must stay after a job's whole cap is counted
 # engine = OUR source; output/addon/engine/src is generated from it (+ the author's) by addon/make_addon_engine.py
-KINDS = {"vgsim": TOOLS / "vgsim", "engine": WORK.parent / "mods" / "shared" / "native" / "donor_bt10_111",
+KINDS = {"vgsim": TOOLS / "vgsim", "engine": WORK.parent / "Modding Stuff" / "engine" / "src",
          "addon": TOOLS / "addon"}
 LINKED = {"vgsim": ("cache/art", "cache/lua_ai")}  # extracted game assets, no vgsim code in them: shared by junction
 COPIED = {"vgsim": ("cache/carddb.pkl",)}          # the plain card db, so a new bench does not start with a rebuild
@@ -89,13 +89,22 @@ def held():
     return out
 
 
+def holds(text, target):
+    """Does a lock's text claim target? Lane locks: only their targets= list (a script PATH on I: claimed "I:" before,
+    2026-12-04); hand-made locks have no list: any mention counts (install scripts still block "I:")."""
+    i = text.rfind(" targets=")   # the lane's own field comes after the job's command
+    if i < 0:
+        return target.lower() in text.lower()
+    return target.lower() in {t.lower() for t in text[i + 9:].split(" ", 1)[0].split(",") if t}
+
+
 def take(kind, who, targets, what):
     """Block until a slot of this kind is ours; return its path."""
     said = 0
     while True:
         why = None
         others = held()
-        clash = [f"{t!r} is held by {n}: {x}" for n, x in others.items() for t in targets if t.lower() in x.lower()]
+        clash = [f"{t!r} is held by {n}: {x}" for n, x in others.items() for t in targets if holds(x, t)]
         if clash:
             why = clash[0]
         elif free_mb() < MB[kind] + SPARE_MB:
@@ -104,13 +113,13 @@ def take(kind, who, targets, what):
             for n in SLOTS[kind]:
                 try:
                     fd = os.open(LOCKS / n, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
-                except FileExistsError:
+                except (FileExistsError, PermissionError):  # PermissionError = Windows delete-pending while the holder releases
                     continue
                 os.write(fd, f"{who} {what} targets={','.join(targets)} {time.strftime('%Y-%m-%dT%H:%M:%S')} "
                              f"pid={os.getpid()}".encode())
                 os.close(fd)
                 # two starters can both pass the clash check: look again now that our lock is visible
-                if any(t.lower() in x.lower() for m, x in held().items() if m != n for t in targets):
+                if any(holds(x, t) for m, x in held().items() if m != n for t in targets):
                     (LOCKS / n).unlink()
                     why = "target taken at the same moment"
                     break
@@ -151,6 +160,11 @@ def in_lane(kind, who, targets, mb, cmd, env=None):
     finally:
         lock.unlink(missing_ok=True)
         print(f"[lane] {lock.name} released", flush=True)
+        try:
+            import clean_temp       # old temp folders from crashed / killed jobs (193 GB in TEMP by 2026-11-29)
+            clean_temp.sweep()
+        except Exception as e:      # never fail a finished job over the sweep
+            print(f"[lane] temp sweep skipped: {e}", flush=True)
 
 
 def status():
@@ -197,7 +211,8 @@ def merge3(mine, base, theirs):
     with tempfile.TemporaryDirectory() as t:
         for n, b in (("mine", mine), ("base", base), ("theirs", theirs)):
             Path(t, n).write_bytes(b)
-        r = subprocess.run(["git", "merge-file", "-p", "-L", "dst", "-L", "base", "-L", "src",
+        r = subprocess.run([next((g for g in (r"C:\Program Files\Git\cmd\git.exe", r"C:\Program Files\Git\bin\git.exe") if os.path.exists(g)), "git"),   # not devkitPro's msys2 git (2026-11-29)
+                            "merge-file", "-p", "-L", "dst", "-L", "base", "-L", "src",
                             str(Path(t, "mine")), str(Path(t, "base")), str(Path(t, "theirs"))], capture_output=True)
     if r.returncode < 0 or r.returncode > 127:
         sys.exit("git merge-file failed: " + r.stderr.decode(errors="replace"))
@@ -337,6 +352,9 @@ def selftest():
         a = take("heavy", "a", ["set_x"], "job")
         b = take("heavy", "b", ["set_y"], "job")
         assert {a.name, b.name} == set(SLOTS["heavy"]) and len(held()) == 2
+        lane_lock = r"c python I:\x\cab.py targets=cab_testers 2026-12-04T03:00:00 pid=1"
+        assert not holds(lane_lock, "I:") and holds(lane_lock, "cab_testers")       # a path is no claim
+        assert holds("adopt-13 install I: 1.8.42-T step checks", "I:")              # hand-made lock: any mention
         (t / "light.lock").write_text("dead job pid=999999", encoding="utf-8")      # dead holder is cleared
         assert "light.lock" not in held()
         a.unlink(), b.unlink()

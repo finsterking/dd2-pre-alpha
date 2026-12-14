@@ -43,7 +43,7 @@ dlc = {struct.unpack_from('<I', r, 4)[0] for r in tbb.Tbb((app / DLC).read_bytes
 no_grant = [c for cid, c in mine.items() if cid not in dlc]
 no_art = [c for c in mine.values() if not (app / f'ui/card/{c.split("/")[0]}/512/{c.replace("/", "_")}.tpc').exists()]
 # one face decoded back to pixels
-c = next(iter(mine.values()))
+c = next(c for c in mine.values() if (app / f'ui/card/{c.split("/")[0]}/512/{c.replace("/", "_")}.tpc').exists())   # retail cards keep Switch art
 w, h, px = xtx.switch_pixels((app / f'ui/card/{c.split("/")[0]}/512/{c.replace("/", "_")}.tpc').read_bytes())
 print(f'cards in master {len(ids)} (baked {len(mine)}), ability rows {len(rows)}, face {c} {w}x{h} decodes')
 print(f"without art {len(no_art)}, without a DLC grant {len(no_grant)}: {sorted(no_grant)[:12]}")

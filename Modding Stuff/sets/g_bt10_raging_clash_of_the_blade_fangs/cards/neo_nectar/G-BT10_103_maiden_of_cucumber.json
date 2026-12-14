@@ -27,13 +27,57 @@
   "copies": 4,
   "abilities": [
     {
-      "from": "D-BT05/039#1",
-      "set": {
-        "keyword": 0
+      "from": "super:15739#1",
+      "steps": {
+        "0": "super:15763#0:0",
+        "1": "super:15763#0:1",
+        "2": "super:15763#0:2"
       },
-      "_fallback": true,
-      "_note": "text only: Super row 15763#0 flagged",
-      "_close": "INEXACT: text only (event 499 with filter 9 0x27000034: no mapping (EV499; sub-event 14); action 905 amount 1 / -6: no mapping)",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "triggers[0].filter_value": 52,
+        "kind": 2,
+        "circle_count": 1,
+        "circle": 2,
+        "flags": "0x10000",
+        "keyword": 0,
+        "steps": 3,
+        "triggers[0].join": 2,
+        "triggers[0].scope": 1,
+        "triggers[0].event": 426,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 2,
+        "triggers[0].filter": 8,
+        "triggers[0].filter2": 18,
+        "triggers[0].filter2_value": 1,
+        "triggers[1].join": 2,
+        "triggers[1].scope": 1,
+        "triggers[1].event": 52,
+        "triggers[1].grade": 0,
+        "triggers[1].filters": 2,
+        "triggers[1].filter": 8,
+        "triggers[1].filter_value": 52,
+        "triggers[1].filter2": 18,
+        "triggers[1].filter2_value": 1,
+        "steps[0].effects_count": 0,
+        "steps[1].selects[0].zone": "0x6004d",
+        "steps[2].conditions_count": 1,
+        "steps[2].conditions[0].index": 0,
+        "steps[2].conditions[0].kind": 28,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].filters": 0,
+        "steps[2].conditions[0].filter": 0,
+        "steps[2].conditions[0].filter_value": 0,
+        "steps[2].conditions[0].filter2": 0,
+        "steps[2].conditions[0].filter2_value": 0,
+        "steps[2].conditions[0].subject": 0,
+        "steps[2].conditions[0].subject_value": 0,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].conditions[0].count_compare": 0
+      },
+      "_note": "Super row 15763#0 on a clean header (their third trigger filter slot held the carrier): triggers 426 (your unit is placed on VC) and 52 (on RC), each with filter 8 = 52 (bloom) AND 18 = 1 (grade 1 or greater); cost CB1; choose up to one drop card with the same name as the triggering card (zone low 0x4D, exe case 77) and put it on the bottom of your deck (41); if this ability put a card into the deck (condition 28): +3000 until end of turn",
       "text": "{AUTO}{{RC}}:[{CB:1}] When your grade 1 or greater unit with the bloom ability is placed on {VC} or {RC}, you may pay the cost. If you do, choose a card from your drop zone with the same card name as the unit that was placed, and you may put it on the bottom of your deck. If you do, this unit gets {POWER}3000 until end of turn.",
       "text_jp": "{AUTO}【{RC}】：[{CB:1}]あなたの開花能力を持つグレード１以上のユニットが、{VC}か{RC}に登場した時、コストを払ってよい。払ったら、ドロップゾーンからその登場したユニットと同名のカードを１枚選び、山札の下に置いてよい。１枚置いたら、そのターン中、このユニットの{POWER}3000。",
       "_hand": true

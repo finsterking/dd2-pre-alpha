@@ -1,4 +1,4 @@
-"""gc1.c gfix-engine-3 action 961 / status 594 (G test): G-CB04/040 #0 Progress Second Dragon "cannot be put into your deck by
+"""gc1.c gfix-engine-3 action 1961 / status 594 (G test): G-CB04/040 #0 Progress Second Dragon "cannot be put into your deck by
 the effect of your cards with "Chronoscommand" in its card name" (effect_put_deck 0x1402ffb40 detour), mirrored as interp._deck_ok.
 
     cd "Modding Stuff/tools" && python -E -X utf8 -m unittest vgsim.tests.test_deck_immune_20261121
@@ -19,7 +19,7 @@ def setUpModule():
 
 
 class DeckImmune(unittest.TestCase):
-    @ti.covers(("action", 961))
+    @ti.covers(("action", 1961))
     def test_961(self):
         g = ti.game((cdb.VINTAGE, 225, 225))
         ti.main_of(g, 0)

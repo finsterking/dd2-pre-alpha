@@ -1,0 +1,86 @@
+{
+  "code": "G-CB06/023",
+  "id": 24915,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Star-vader, Globuladia",
+  "name_jp": "星輝兵 グロビュラディア",
+  "reading_jp": "星輝兵 グロビュラディア",
+  "flavor": "",
+  "illustrator": "古澤あつし",
+  "art": "../../art/printed/G-CB06_023_en.png",
+  "art_jp": "../../art/printed/G-CB06_023_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 24,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16991#0",
+      "steps": {
+        "2": "super:16991#0:1"
+      },
+      "entries": {
+        "steps[0].effects[1]": "D-SS09/001#0:steps[1].effects[0]"
+      },
+      "clear": [
+        "steps[1].conditions[0]"
+      ],
+      "set": {
+        "steps[0].conditions[0].filter_value": 217,
+        "steps": 3,
+        "steps[0].selects_count": 1,
+        "steps[0].selects[0].zone": "0x60001",
+        "steps[0].selects[0].number": "0x10002",
+        "steps[0].selects[0].chooser": 1,
+        "steps[0].effects_count": 3,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 902,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[2].target": "0x210000",
+        "steps[0].effects[2].action": 1,
+        "steps[0].effects[2].amount": 3000,
+        "steps[0].effects[2].duration": 1,
+        "steps[1].conditions_count": 0,
+        "steps[1].selects_count": 0,
+        "steps[1].effects_count": 1,
+        "steps[1].effects[0].target": "0x1f0000",
+        "steps[1].effects[0].action": 242,
+        "steps[1].effects[0].amount": 0,
+        "steps[1].effects[0].duration": 0,
+        "steps[0].conditions[0].zone": "0x20009"
+      },
+      "_note": "Super row 16991#0: placed on RC, grade 3+ vanguard with Star-vader (217), cost CB1; their 994 = the G-BT05/007 recipe from the drop zone: your OPPONENT chooses a card of their drop zone and an RC (chooser 1, call select), 902 makes the placement a put (no 'placed' events), 4 places it, step 1 locks the unit this ability placed (242 on 0x1F0000); this unit +3000; step 2 (their step 1): the opponent has two or more locked cards (kind 7 on 0x10065) -> +3000",
+      "_close": "near: the card is a unit for a moment between the placement and the lock (902 stops its 'placed' abilities); the opponent picks the RC",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {RC}, if you have a grade 3 or greater vanguard with \"Star-vader\" in its card name, you may pay the cost. If you do, your opponent chooses one card from his or her drop zone, puts it on {RC} as a locked card, until end of turn, this unit gets {POWER}3000, then, if your opponent has two or more locked cards, this unit gets {POWER}3000.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{RC}に登場した時、あなたの「星輝兵」を含むグレード３以上のヴァンガードがいるなら、コストを払ってよい。払ったら、相手は自分のドロップゾーンから１枚選び、{RC}に呪縛カードとして置き、そのターン中、このユニットの{POWER}3000し、さらに、相手の呪縛カードが２枚以上なら、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Golem"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCB06_023EN",
+    "base_score": 139
+  }
+}

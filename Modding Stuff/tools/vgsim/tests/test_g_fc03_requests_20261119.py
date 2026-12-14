@@ -1,6 +1,6 @@
 """2026-11-19 G-FC03 requests (builder c2-sets-a), gc1.c G test engine pieces mirrored:
 number 951 (face up G zone cards with this card's name), number 952 (your cards this resolution retired), condition 1082
-(all cards this resolution retired <cmp> count), action 947 (power + amount x your soul, summed per card per turn) and
+(all cards this resolution retired <cmp> count), action 1947 (power + amount x your soul, summed per card per turn) and
 condition 1083 (that sum <cmp> count).
 
     cd "Modding Stuff/tools" && python -E -X utf8 -m unittest vgsim.tests.test_g_fc03_requests_20261119
@@ -46,7 +46,7 @@ class PowerPerSoul(unittest.TestCase):
     def setUpClass(cls):
         ti.setUpModule()
 
-    @ti.covers(("action", 947), ("condition", 1083))
+    @ti.covers(("action", 1947), ("condition", 1083))
     def test_947_sum_per_turn(self):
         g = ti.game(ti.V)
         ti.main_of(g, 0)
@@ -58,11 +58,11 @@ class PowerPerSoul(unittest.TestCase):
         cond = {"kind": 1083, "count": 10000, "count_compare": 1}
         with mock.patch.object(ip, "g_test", return_value=True):
             p0 = g.power(vg)
-            ip.effect(g, f, {"action": 947, "target": 0x210000, "amount": 1000, "duration": 1})
+            ip.effect(g, f, {"action": 1947, "target": 0x210000, "amount": 1000, "duration": 1})
             self.assertEqual(g.power(vg), p0 + 4000)
             self.assertFalse(ip.condition(g, f, cond))
-            ip.effect(g, f, {"action": 947, "target": 0x210000, "amount": 1000, "duration": 1})
-            ip.effect(g, f, {"action": 947, "target": 0x210000, "amount": 1000, "duration": 1})
+            ip.effect(g, f, {"action": 1947, "target": 0x210000, "amount": 1000, "duration": 1})
+            ip.effect(g, f, {"action": 1947, "target": 0x210000, "amount": 1000, "duration": 1})
             self.assertTrue(ip.condition(g, f, cond))       # 12000 this turn
             g.turn += 1
             self.assertFalse(ip.condition(g, f, cond))      # another turn starts over

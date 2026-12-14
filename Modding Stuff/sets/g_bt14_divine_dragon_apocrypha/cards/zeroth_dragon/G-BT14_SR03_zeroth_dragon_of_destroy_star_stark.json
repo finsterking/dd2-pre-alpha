@@ -1,0 +1,125 @@
+{
+  "code": "G-BT14/SR03",
+  "id": 26623,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Zeroth Dragon of Destroy Star, Stark",
+  "name_jp": "星葬のゼロスドラゴン スターク",
+  "reading_jp": "星葬のゼロスドラゴン スターク",
+  "flavor": "",
+  "illustrator": "大張正己(STUDIO G-1NEO)",
+  "art": "../../art/printed/G-BT14_SR03_en.png",
+  "art_jp": "../../art/printed/G-BT14_SR03_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 0,
+    "grade": 4,
+    "power": 4294942295,
+    "shield": 0,
+    "race": 128,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "set": {
+        "steps[0].costs[0].zone": "0x4002E",
+        "steps[0].costs[0].cost": "0x10003",
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002",
+        "steps[0].conditions[0].count": 3,
+        "steps[0].conditions[0].count_compare": 1
+      },
+      "_note": "Ultimate Stride: kind 8, cost discard 1 with the vanguard's name (0x4002E), gate 3+ face-up G zone cards (GU_ULTIMATE) | 2026-12-08 (user: Ultimate Stride never offered on I:): the author's DZ-BT06/005#0 has the Heartblaze cost layout (marker 0x10012, discard 18/0, remove Heartblaze 0x3300F1 18/1); setting costs[0] left parts 1-2 = an unpayable cost, so clear them (the loader archive's copy has 1 cost, which is why vgsim / test builds never saw it)",
+      "_close": "exact: gate and cost here; 'remove your G zone' = the hidden REMOVE_GZONE row",
+      "text": "[Ultimate Stride](Released when the number of face up cards in your G zone is three or more! When it returns to the G zone, remove your G zone!)-Stride Step-[Choose a card with the same card name as your vanguard from your hand, and discard it] {i:30} this card on your {VC} from face down.",
+      "text_jp": "【究極超越】（あなたの表のＧゾーン３枚以上で解放！Ｇゾーンに戻る際、Ｇゾーンを除外！）-ストライドステップ-[あなたのヴァンガードと同名のカードを手札から１枚選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true,
+      "clear": [
+        "steps[0].costs[1]",
+        "steps[0].costs[2]"
+      ]
+    },
+    {
+      "from": "super:17428#1",
+      "set": {
+        "triggers[0].event": 1,
+        "steps[0].effects_count": 3,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].action": 88,
+        "steps[0].effects[1].amount": 2,
+        "steps[0].effects[1].duration": 1,
+        "steps[0].effects[2].target": "0x210000",
+        "steps[0].effects[2].action": 88,
+        "steps[0].effects[2].amount": 3,
+        "steps[0].effects[2].duration": 1
+      },
+      "_note": "Super row 17428#1 by hand: drive -2 (23); their 687 (no rest when attacking, three attacks) = the two granted hidden rows",
+      "_close": "near: it stands again at the end of its battle instead of never resting (forced test Stark)",
+      "text": "{AUTO}:[{CB:2}] When this unit is placed on {VC}, you may pay the cost. If you do, until end of turn, this unit gets drive -2, this unit does not {REST} when it attacks, and this unit can attack up to three times.",
+      "text_jp": "{AUTO}：[{CB:2}]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、そのターン中、このユニットのドライブ－２し、このユニットはアタックしても{REST}せず、このターンに３回までアタックできる。",
+      "_hand": true
+    },
+    {
+      "from": "super:17428#2",
+      "set": {
+        "steps[0].conditions[0].zone": "0x210000",
+        "steps[0].conditions[0].kind": 86,
+        "steps[0].conditions[0].count": 3,
+        "steps[0].conditions[0].count_compare": 4,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 17,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0
+      },
+      "_note": "hidden, granted by #1: [AUTO](VC) at the end of the battle this unit attacked (event 11), if it attacked fewer than three times this turn (exe condition 86, history AttackNum): {STAND} it (17)",
+      "_close": "near: it stands again at the end of its battle instead of never resting (it is {REST} during the battle)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:17428#2",
+      "set": {
+        "steps[0].conditions[0].zone": "0x210000",
+        "steps[0].conditions[0].kind": 86,
+        "steps[0].conditions[0].count": 3,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 52,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 1
+      },
+      "_note": "hidden, granted by #1: [AUTO](VC) at the end of the battle this unit attacked (event 11), if it attacked three or more times this turn: it cannot attack (52) until end of turn",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 23,
+        "triggers[0].event": 1955,
+        "steps[0].effects[0].target": "0x470001",
+        "steps[0].effects[0].action": 164
+      },
+      "_note": "Ultimate Stride: when this card is put into the G zone from VC (event 1955, circle 23 = G zone), remove every card of your G zone from the game (164 on 0x470001, this card too)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-EB03/001"
+}

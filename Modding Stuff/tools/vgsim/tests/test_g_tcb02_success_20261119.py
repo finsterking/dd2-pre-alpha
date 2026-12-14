@@ -1,5 +1,5 @@
 """2026-11-19 Success (G-TCB02 Great Nature, builder c2-sets-b), gc1.c G test pieces mirrored: event 946 "your rear-guard's
-power becomes N or greater" (N = the trigger's filter 26 value, else its grade; before < N <= after), action 949 "this unit
+power becomes N or greater" (N = the trigger's filter 26 value, else its grade; before < N <= after), action 1949 "this unit
 becomes successful" -> event 947 once per turn.
 
     cd "Modding Stuff/tools" && python -E -X utf8 -m unittest vgsim.tests.test_g_tcb02_success_20261119
@@ -44,7 +44,7 @@ class Success(unittest.TestCase):
             self.assertEqual(trig_ok, [p0 + 3000])
             g._succ_before = None
 
-    @ti.covers(("action", 949), ("event", 947))
+    @ti.covers(("action", 1949), ("event", 947))
     def test_becomes_successful_once_per_turn(self):
         self.assertIn(947, E.SELF_EVENTS)
         with mock.patch.object(ip, "g_test", return_value=True):
@@ -53,11 +53,11 @@ class Success(unittest.TestCase):
             fired = []
             real = g.fire
             g.fire = lambda ev, *a, **k: (fired.append((ev, a[0] if a else None)), real(ev, *a, **k))[1]
-            ip.effect(g, f, {"action": 949, "target": 0x210000})
-            ip.effect(g, f, {"action": 949, "target": 0x210000})
+            ip.effect(g, f, {"action": 1949, "target": 0x210000})
+            ip.effect(g, f, {"action": 1949, "target": 0x210000})
             self.assertEqual(fired.count((947, rg)), 1)
             g.turn += 1
-            ip.effect(g, f, {"action": 949, "target": 0x210000})
+            ip.effect(g, f, {"action": 1949, "target": 0x210000})
             self.assertEqual(fired.count((947, rg)), 2)
             g.fire = real
 
@@ -71,8 +71,8 @@ class Success(unittest.TestCase):
             fired = []
             real = g.fire
             g.fire = lambda ev, *a, **k: (fired.append((ev, a[0] if a else None)), real(ev, *a, **k))[1]
-            ip.effect(g, f, {"action": 949, "target": 0x210000, "amount": 2})
-            ip.effect(g, f, {"action": 949, "target": 0x210000, "amount": 2})
+            ip.effect(g, f, {"action": 1949, "target": 0x210000, "amount": 2})
+            ip.effect(g, f, {"action": 1949, "target": 0x210000, "amount": 2})
             g.fire = real
             self.assertEqual(fired.count((948, rg)), 1)
             self.assertEqual(fired.count((949, rg)), 1)

@@ -1,0 +1,61 @@
+{
+  "code": "G-CHB03/015",
+  "id": 24415,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Crudelis Dragon Master, Janet",
+  "name_jp": "冷徹の神竜使い ジャネット",
+  "reading_jp": "冷徹の神竜使い ジャネット",
+  "flavor": "",
+  "illustrator": "COGA",
+  "art": "../../art/printed/G-CHB03_015_en.png",
+  "art_jp": "../../art/printed/G-CHB03_015_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 7,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:15900#1",
+      "_note": "Super mod row G-CHB03/015#1 (their card 15900), imported as is; remapped steps[1].conditions[0].filter = 8, steps[1].conditions[0].filter_value = 28",
+      "set": {
+        "steps[1].conditions[0].filter": 8,
+        "steps[1].conditions[0].filter_value": 28
+      },
+      "text": "{AUTO}:[{CB:1} & Choose one of your rear-guards, and put it into your soul] When this unit is placed on {VC}, you may pay the cost. If you do, choose a card from your soul, call it to {RC}, and it gets {POWER}2000 until end of turn. If you called a unit with the magia ability, you may {SC:1}.",
+      "text_jp": "{AUTO}：[{CB:1}，あなたのリアガードを１枚選び、ソウルに置く]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、あなたのソウルから１枚選び、{RC}にコールし、そのターン中、{POWER}2000。奇術能力を持つユニットをコールしたら、{SC:1}してよい。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCHB03_015EN",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "code": "G-CHB03/023",
+  "id": 24423,
+  "base": "BT06/013",
+  "ability_table": "BT09",
+  "name": "Eclipse Dragonhulk, Jumble Dragon",
+  "name_jp": "蝕骸竜 ジャンブル・ドラゴン",
+  "reading_jp": "蝕骸竜 ジャンブル・ドラゴン",
+  "flavor": "",
+  "illustrator": "TODEE",
+  "art": "../../art/printed/G-CHB03_023_en.png",
+  "art_jp": "../../art/printed/G-CHB03_023_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 20,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 36,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:15908#1",
+      "set": {
+        "steps": 4,
+        "steps[3].effects[0].action": 1,
+        "steps[3].effects[0].amount": 5000,
+        "steps[3].effects[0].amount2": 0,
+        "steps[3].effects[0].cond_zone": 0,
+        "steps[3].effects[0].cond_filters": 0,
+        "steps[3].effects[0].cond_filter": 0,
+        "steps[3].effects[0].cond_filter_value": 0,
+        "steps[3].effects[0].cond_grade": 0,
+        "steps[3].effects[0].cond_kind": 0,
+        "steps[3].effects[0].duration": 1
+      },
+      "_note": "Super row 15908#1 steps 0-3: placed on VC, up to four from the deck top to the drop zone, +5000 EOT",
+      "_close": "INEXACT: +5000 once (not per normal unit put), and the 'two or more trigger units -> call one from the drop zone' step is left out",
+      "text": "{AUTO}:When this unit is placed on {VC}, put up to four cards from the top of your deck into your drop zone. This unit gets {POWER}5000 for each normal unit that was put into the drop zone until end of turn. If two or more trigger units were put into your drop zone, choose a card from your drop zone, and you may call it to {RC}.",
+      "text_jp": "{AUTO}：このユニットが{VC}に登場した時、あなたの山札の上から４枚までドロップゾーンに置く。そのドロップゾーンに置かれたノーマルユニット１枚につき、そのターン中、このユニットの{POWER}5000。そのドロップゾーンに置かれたトリガーユニットが２枚以上なら、あなたのドロップゾーンから１枚選び、{RC}にコールしてよい。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Skeleton"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCHB03_023EN",
+    "base_score": 203
+  },
+  "choices": [
+    {
+      "ability": 1,
+      "step": 0,
+      "options": [
+        {
+          "en": "Put no cards into the drop zone.",
+          "jp": "ドロップゾーンに置かない"
+        },
+        {
+          "en": "Put 1 card into the drop zone.",
+          "jp": "１枚ドロップゾーンに置く"
+        },
+        {
+          "en": "Put 2 cards into the drop zone.",
+          "jp": "２枚ドロップゾーンに置く"
+        },
+        {
+          "en": "Put 3 or 4 cards into the drop zone.",
+          "jp": "３枚か４枚ドロップゾーンに置く"
+        }
+      ]
+    },
+    {
+      "ability": 1,
+      "step": 2,
+      "options": [
+        {
+          "en": "Put 3 cards into the drop zone.",
+          "jp": "３枚ドロップゾーンに置く"
+        },
+        {
+          "en": "Put 4 cards into the drop zone.",
+          "jp": "４枚ドロップゾーンに置く"
+        }
+      ]
+    }
+  ]
+}

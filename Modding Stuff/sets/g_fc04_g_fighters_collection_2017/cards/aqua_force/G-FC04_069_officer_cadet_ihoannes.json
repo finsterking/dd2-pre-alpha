@@ -1,0 +1,68 @@
+{
+  "code": "G-FC04/069",
+  "id": 25369,
+  "base": "TD07/018",
+  "ability_table": "BT09",
+  "name": "Officer Cadet, Ihoannes",
+  "name_jp": "士官候補生 イオアネス",
+  "reading_jp": "士官候補生 イオアネス",
+  "flavor": "",
+  "illustrator": "えびら",
+  "art": "../../art/printed/G-FC04_069_en.png",
+  "art_jp": "../../art/printed/G-FC04_069_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 1,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 2,
+    "trigger": 4
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/060#0",
+      "text": "(You may only have up to four cards with \"{i:4}HEAL\" in a deck.)",
+      "text_jp": "({i:4}はデッキに４枚までしか入れることができない)",
+      "_todo": true,
+      "_preview": "same text as BT06/060#0"
+    },
+    {
+      "from": "super:16153#1",
+      "_note": "Super mod row G-FC04/069#1 (their card 16153), imported as is; remapped triggers[0].event = 1963, triggers[0].filters = 1, triggers[0].filter = 1, triggers[0].filter_value = 25345, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[0].subject = 0, steps[0].conditions[0].subject_value = 0",
+      "set": {
+        "triggers[0].event": 1963,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter_value": 25345,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[0].subject": 0,
+        "steps[0].conditions[0].subject_value": 0
+      },
+      "text": "{AUTO}:[Choose a grade 1 or less card from your hand, and discard it] When this card is discarded from hand for the cost of calling \"Guard Leader of Sky and Water, Ihoannes\" from the G zone, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}：[あなたの手札からグレード１以下のカードを１枚選び、捨てる]Ｇゾーンから「天水護将 イオアネス」をコールするコストで、このカードを手札から捨てた時、コストを払ってよい。払ったら、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Aquaroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Heal",
+    "rar": "RR",
+    "img": "gfc04_069",
+    "base_score": 223
+  }
+}

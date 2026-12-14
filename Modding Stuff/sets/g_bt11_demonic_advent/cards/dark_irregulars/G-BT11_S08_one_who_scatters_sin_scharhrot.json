@@ -1,0 +1,75 @@
+{
+  "code": "G-BT11/S08",
+  "id": 25628,
+  "base": "BT07/005",
+  "ability_table": "BT09",
+  "name": "One who Scatters Sin, Scharhrot",
+  "name_jp": "罪を灌ぐ者 シャルハロート",
+  "reading_jp": "罪を灌ぐ者 シャルハロート",
+  "flavor": "",
+  "illustrator": "萩谷薫",
+  "art": "../../art/printed/G-BT11_S08_en.png",
+  "art_jp": "../../art/printed/G-BT11_S08_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 4,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16171#0",
+      "_note": "Super mod row G-BT11/010#0 (their card 16171), imported as is; remapped steps[1].conditions[1].filter = 8, steps[1].conditions[1].filter_value = 55",
+      "set": {
+        "steps[1].conditions[1].filter": 8,
+        "steps[1].conditions[1].filter_value": 55
+      },
+      "text": "{AUTO}{{VC}}:When your G unit {i:30}, you may {SC:2}. If you do, and the number of cards with the darkness ability in your soul is four or more, your opponent chooses one of his or her rear-guards, and retires it.",
+      "text_jp": "{AUTO}【{VC}】：あなたのＧユニットが{i:30}した時、{SC:2}してよい。【ソウルチャージ】し、あなたのソウルに深闇能力を持つカードが４枚以上なら、相手は自分のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "super:16171#1",
+      "set": {
+        "keyword": 16,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 1000,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].subject": 70,
+        "steps[0].effects[1].action": 281,
+        "steps[0].effects[1].amount": 0,
+        "steps[0].effects[1].amount2": 0
+      },
+      "_note": "Super row 16171#1: VC / RC GB2 Darkness, attacks, soul >= 10: +5000 EOB; their 914 = retail 281 amount 0 (the opponent cannot call grade 0 from hand to GC, as G-BT12/088) until end of that battle",
+      "_close": "exact",
+      "text": "{AUTO}{{VC}/{RC}}{GB:2} Darkness (Active if cards have been put into your soul during this turn):When this unit attacks, if the number of cards in your soul is ten or more, until end of that battle, this unit gets {POWER}5000, and your opponent cannot call grade 0 cards from hand to {GC}.",
+      "text_jp": "{AUTO}【{VC}/{RC}】{GB:2}深闇（このターン中、あなたのソウルにカードが置かれているなら有効）：このユニットがアタックした時、あなたのソウルが10枚以上なら、そのバトル中、このユニットの{POWER}5000し、相手は自分の手札からグレード０のカードを{GC}にコールできない。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 55
+      },
+      "_close": "exact",
+      "_note": "Darkness marker row: keyword 55 (filter 8 = 55 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT11/010"
+}

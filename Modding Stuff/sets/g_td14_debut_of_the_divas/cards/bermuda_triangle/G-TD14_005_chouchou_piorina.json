@@ -1,0 +1,60 @@
+{
+  "code": "G-TD14/005",
+  "id": 24705,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Chouchou, Piorina",
+  "name_jp": "Chouchou ピオリナ",
+  "reading_jp": "Chouchou ピオリナ",
+  "flavor": "",
+  "illustrator": "mado*pen",
+  "art": "../../art/printed/G-TD14_005_en.png",
+  "art_jp": "../../art/printed/G-TD14_005_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 3,
+    "power": 10000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16785#0",
+      "set": {
+        "triggers[0].event": "0x1030391",
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 506,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0
+      },
+      "_note": "Super row 16785#0: your other Chouchou rear-guard put into your deck (event 913 + 0x103 'other', part 506)",
+      "_close": "exact (gbt01.c event 913 + 0x103)",
+      "text": "{AUTO}{{VC}/{RC}}:When your other rear-guard with \"Chouchou\" in its card name is put into your deck, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：あなたの他の「Chouchou」を含むリアガードが山札に置かれた時、そのターン中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD14_005EN",
+    "base_score": 203
+  }
+}

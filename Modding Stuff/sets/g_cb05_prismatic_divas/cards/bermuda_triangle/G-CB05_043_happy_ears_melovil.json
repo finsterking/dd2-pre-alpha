@@ -1,0 +1,72 @@
+{
+  "code": "G-CB05/043",
+  "id": 24593,
+  "base": "EB02/005",
+  "ability_table": "BT09",
+  "name": "Happy Ears, Melovil",
+  "name_jp": "耳が幸せ メロヴィル",
+  "reading_jp": "耳が幸せ メロヴィル",
+  "flavor": "",
+  "illustrator": "黒渕かしこ",
+  "art": "../../art/printed/G-CB05_043_en.png",
+  "art_jp": "../../art/printed/G-CB05_043_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16593#0",
+      "entries": {
+        "steps[0].costs[0]": "EB02/016#0:steps[0].costs[0]"
+      },
+      "set": {
+        "steps[0].conditions[0].filter_value": 478,
+        "flags": "0x10000",
+        "steps[0].costs_count": 1,
+        "steps[0].costs[0].cost": "0x1001a",
+        "steps[0].costs[0].zone": "0x210000",
+        "steps[0].costs[0].filters": 0,
+        "steps[0].costs[0].filter": 0,
+        "steps[0].costs[0].filter_value": 0,
+        "steps[0].selects_count": 0,
+        "steps[0].effects_count": 0,
+        "steps[1].conditions_count": 0
+      },
+      "clear": [
+        "steps[0].selects[0]",
+        "steps[0].effects[0]",
+        "steps[1].conditions[0]"
+      ],
+      "_note": "Super row 16593#0: RC, drive check reveals a grade 3, Raindear VG (478): may [return this unit to hand] (cost 26 on this card); then up to two units +3000 EOT",
+      "_close": "exact",
+      "text": "{AUTO}{{RC}}:When your drive check reveals a grade 3 card, if you have a vanguard with \"Raindear\" in its card name, you may return this unit to your hand. If you do, choose up to two of your units, and they get {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：あなたのドライブチェックでグレード３のカードがでた時、あなたの「レインディア」を含むヴァンガードがいるなら、このユニットを手札に戻してよい。戻したら、あなたのユニットを２枚まで選び、そのターン中、{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCB05_043EN",
+    "base_score": 203
+  }
+}

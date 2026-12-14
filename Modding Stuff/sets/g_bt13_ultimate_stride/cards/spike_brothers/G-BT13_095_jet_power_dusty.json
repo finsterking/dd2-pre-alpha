@@ -1,0 +1,98 @@
+{
+  "code": "G-BT13/095",
+  "id": 25895,
+  "base": "BT02/041",
+  "ability_table": "BT09",
+  "name": "Jet Power Dusty",
+  "name_jp": "ジェットパワー・ダスティ",
+  "reading_jp": "ジェットパワー・ダスティ",
+  "flavor": "",
+  "illustrator": "沖路",
+  "art": "../../art/printed/G-BT13_095_en.png",
+  "art_jp": "../../art/printed/G-BT13_095_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17137#0",
+      "_note": "Super mod row G-BT13/095#0 (their card 17137), imported as is; remapped steps[0].effects[0].action = 88, steps[0].effects[0].amount = __STATE2__, steps[0].effects_count = 2, steps[0].effects[1].index = 1, steps[0].effects[1].action = 1949, steps[0].effects[1].amount = 2, steps[0].effects[1].target = 0x210000",
+      "set": {
+        "steps[0].effects[0].action": 88,
+        "steps[0].effects[0].amount": 2,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].action": 1949,
+        "steps[0].effects[1].amount": 2,
+        "steps[0].effects[1].target": "0x210000"
+      },
+      "text": "{AUTO}{{RC}}:Charge (During the turn this unit is placed on {RC} due to an effect, you may have it become charging. If you do, put it on the bottom of your deck at the end of its battle)",
+      "text_jp": "{AUTO}【{RC}】：突撃（効果で{RC}に登場したターン中、突撃状態にしてよい。そうしたら、参加したバトル終了時に山札の下に置く）",
+      "_hand": true
+    },
+    {
+      "from": "super:17137#1",
+      "_note": "Super mod row G-BT13/095#1 (their card 17137), imported as is; remapped steps[1].conditions[0].filter_value = 25897, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[1].kind = 7, steps[0].conditions[1].filters = 1, steps[0].conditions[1].filter = 8, steps[0].conditions[1].filter_value = 202, steps[0].conditions[1].subject_value = 0",
+      "set": {
+        "steps[1].conditions[0].filter_value": 25897,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 7,
+        "steps[0].conditions[1].filters": 1,
+        "steps[0].conditions[1].filter": 8,
+        "steps[0].conditions[1].filter_value": 202,
+        "steps[0].conditions[1].subject_value": 0
+      },
+      "text": "{AUTO}{{RC}}{GB:1}:When this unit is boosted ({i:38}), if this unit is charging, this unit gets {POWER}5000 until end of that battle. Then, if it was boosted ({i:38}) by \"Jet Motor Dosty\", your opponent cannot intercept ({i:37}) until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：このユニットがブーストされた時、このユニットが突撃状態なら、そのバトル中、このユニットの{POWER}5000。さらに、「ジェットモーター・ドスティ」にブーストされたなら、そのバトル中、相手はインターセプトできない。",
+      "_hand": true
+    },
+    {
+      "from": "D-LBT03/001#1",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "keyword": 202,
+        "triggers[0].join": 3,
+        "triggers[0].event": 299,
+        "triggers[1].join": 2,
+        "triggers[1].event": 21,
+        "triggers[2].join": 2,
+        "triggers[2].event": 417
+      },
+      "_note": "charging (state 2) marker row: keyword 202, end of its battle -> deck bottom (D-LBT03/001#1)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT13_095EN",
+    "base_score": 203
+  }
+}

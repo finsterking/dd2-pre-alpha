@@ -59,7 +59,7 @@ def check_selection_modes(fields, label):
 def main():
     bad = 0
     for mod in ("vintage_eb10",):
-        base = (GAME / "Modding Stuff" / "output" / "test_mods") if "--test-mods" in sys.argv else (GAME / "mods")   # donor 2.2.4
+        base = (GAME / "Modding Stuff" / "output" / "test_mods") if "--test-mods" in sys.argv else (GAME / "Modding Stuff" / "source" / "mods")   # donor 2.2.4
         data = (base / mod / "compiled" / "ability_rows.bin").read_bytes()
         rows = defaultdict(dict)
         for k in range(0, len(data), ROW):

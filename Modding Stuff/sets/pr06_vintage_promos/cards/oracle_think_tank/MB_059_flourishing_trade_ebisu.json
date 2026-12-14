@@ -41,10 +41,22 @@
     },
     {
       "from": "super:17263#1",
-      "_note": "Super mod row MB/059#1 (their card 17263), imported as is; remapped steps[0].conditions[0].filter = 8, steps[0].conditions[0].filter_value = 61",
+      "_note": "Super mod row MB/059#1 (their card 17263), imported as is; remapped steps[0].conditions[0].filter = 8, steps[0].conditions[0].filter_value = 61; card-fixer 2026-12-06: boosted-unit filter moved from step-0 condition 0 (0x2B, never filtered by the exe) to triggers[0]",
       "set": {
-        "steps[0].conditions[0].filter": 8,
-        "steps[0].conditions[0].filter_value": 61
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 8,
+        "triggers[0].filter_value": 61,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter2": 0,
+        "steps[0].conditions[0].filter2_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0
       },
       "text": "{AUTO}{{RC}}:When this unit boosts ({i:38}) a unit with the oracle ability, the boosted ({i:38}) unit gets {POWER}2000 until end of that battle.",
       "text_jp": "{AUTO}【{RC}】：このユニットが神託能力を持つユニットをブーストした時、そのバトル中、ブーストされたユニットの{POWER}2000。",

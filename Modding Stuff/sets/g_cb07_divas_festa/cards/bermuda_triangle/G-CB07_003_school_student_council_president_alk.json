@@ -1,0 +1,119 @@
+{
+  "code": "G-CB07/003",
+  "id": 26703,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "School Student Council President, Alk",
+  "name_jp": "学園生徒会長 アルク",
+  "reading_jp": "学園生徒会長 アルク",
+  "flavor": "",
+  "illustrator": "西あすか",
+  "art": "../../art/printed/G-CB07_003_en.png",
+  "art_jp": "../../art/printed/G-CB07_003_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:17666#1",
+      "clear": [
+        "steps[1].effects[0]",
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "triggers[0].event": 159,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps": 1,
+        "keyword": 146,
+        "triggers[0].scope": 1,
+        "triggers[0].grade": 0,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "steps[0].effects[0].amount": 4,
+        "steps[0].effects[1].amount": 4
+      },
+      "_note": "Harmony, Super row 17666#1: when your other unit is placed in this unit's column (event 159), this unit (0x210000) and that unit (0x2E0000) get hidden row 4 (action 18, the keyword-147 'in harmony' marker) until end of turn; their action 1065 (a signal, as G-CB01's 993) is dropped; header keyword 146 = 'has the harmony ability' (filter 8 = 146 reads it)",
+      "text": "{AUTO}{{VC}}:Harmony",
+      "text_jp": "{AUTO}【{VC}】：♪♪",
+      "_hand": true
+    },
+    {
+      "from": "super:17666#2",
+      "_note": "Super mod row G-CB07/003#2 (their card 17666), imported as is; remapped steps[0].costs[1].filter_value = 26703, steps[0].costs[2].filter = 8, steps[0].costs[2].filter_value = 46",
+      "set": {
+        "steps[0].costs[1].filter_value": 26703,
+        "steps[0].costs[2].filter": 8,
+        "steps[0].costs[2].filter_value": 46
+      },
+      "text": "{ACT}{{VC}}{1/TURN}:[{CB:1} & Choose a face down card with the same card name as this unit from your G zone, turn it face up, choose two of your rear-guards with the harmony ability, and return them to your hand] This unit gets \"{AUTO}{{VC}}:When this unit attacks, choose up to the same number of your rear-guards as the number of face up cards in your G zone +1, return them to your hand, choose up to two cards from your hand, and call them to separate {RC}.\".",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{CB:1}，あなたの、Ｇゾーンからこのユニットと同名の裏のカードを１枚選び、表にし、♪♪能力を持つリアガードを２枚選び、手札に戻す]このユニットは『{AUTO}【{VC}】：このユニットがアタックした時、あなたのリアガードをＧゾーンの表のカード＋１枚まで選び、手札に戻し、手札から２枚まで選び、別々の{RC}にコールする。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:17666#3",
+      "_note": "Super mod row G-CB07/003#3 (their card 17666), imported as is",
+      "text": "{CONT}{{VC}}{GB:3}:All of your units in harmony get {POWER}5000.",
+      "text_jp": "{CONT}【{VC}】{GB:3}：あなたの♪♪状態のユニットすべての{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "super:17666#4",
+      "set": {
+        "keyword": 147
+      },
+      "_note": "hidden 'in harmony' marker row: keyword 147 (the Super's 47, moved 2026-11-27 with G-CB01 / 03 / 05)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:17666#5",
+      "_note": "Super mod hidden row G-CB07/003#5 (granted)",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "steps[1].selects[0].number": 63176705
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GCB07_003EN",
+    "base_score": 183
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "code": "G-BT14/081",
+  "id": 26481,
+  "base": "BT01/070",
+  "ability_table": "BT09",
+  "name": "Stealth Dragon, Burai",
+  "name_jp": "忍竜 ブライ",
+  "reading_jp": "忍竜 ブライ",
+  "flavor": "",
+  "illustrator": "七片藍",
+  "art": "../../art/printed/G-BT14_081_en.png",
+  "art_jp": "../../art/printed/G-BT14_081_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 2,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17600#0",
+      "_note": "Super mod row G-BT14/081#0 (their card 17600), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:17600#1",
+      "clear": [
+        "steps[0].effects[2]"
+      ],
+      "set": {
+        "triggers[0].filter": 8,
+        "triggers[0].filter_value": 21,
+        "triggers[0].event": 426,
+        "triggers[0].filters": 1,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].action": 174,
+        "steps[1].selects_count": 1,
+        "steps[1].selects[0].zone": "0x3f0000",
+        "steps[1].selects[0].number": "0x10002",
+        "steps[1].selects[0].chooser": 1,
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].action": 4,
+        "steps[1].effects[1].target": "0x1f0000",
+        "steps[1].effects[1].action": 65,
+        "steps[1].effects[1].amount": 2,
+        "steps[1].effects[1].duration": 1,
+        "steps[1].effects_count": 2,
+        "steps": 2
+      },
+      "_note": "[AUTO](RC) 'when your vanguard with the dominate ability is placed on VC' = retail event 426 (your unit is placed on VC) + filter 8 = 21; cost: this unit into your soul; draw (5); 'choose a card from your opponent's drop zone' (0x6000e), 'your opponent calls that card to RC' = the opponent's call in the shape of the built G-TD13/005#0 Oboro / G-BT11/019#0 Fuurai rows: action 174 remembers the chosen cards, then a select on zone 0x3f0000 (the remembered cards) in call mode 2 with chooser 1 (the opponent picks the circles) + call 4; 'at the end of that turn, retire that unit' = 65 amount 2 on the called unit (g-gaps-6: was 25 = end of BATTLE) (the card's existing hidden row #2: end of turn, retire the event card)",
+      "text": "{AUTO}{{RC}}:[Put this unit into your soul] When your vanguard with the dominate ability is placed on {VC}, you may pay the cost. If you do, draw a card, choose a card from your opponent's drop zone, your opponent calls that card to {RC}, and at the end of that turn, retire that unit.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]あなたの支配能力を持つヴァンガードが{VC}に登場した時、コストを払ってよい。払ったら、１枚引き、相手のドロップゾーンから１枚選び、相手はそのカードを自分の{RC}にコールし、そのターンの終了時、そのユニットを退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "super:17600#2",
+      "_note": "Super mod hidden row G-BT14/081#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT14_081EN",
+    "base_score": 203
+  }
+}

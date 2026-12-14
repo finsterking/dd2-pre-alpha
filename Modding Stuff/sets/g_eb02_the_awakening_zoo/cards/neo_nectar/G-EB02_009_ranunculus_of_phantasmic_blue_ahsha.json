@@ -1,0 +1,115 @@
+{
+  "code": "G-EB02/009",
+  "id": 26009,
+  "base": "BT05/009",
+  "ability_table": "BT09",
+  "name": "Ranunculus of Phantasmic Blue, Ahsha",
+  "name_jp": "幻蒼のラナンキュラス アーシャ",
+  "reading_jp": "幻蒼のラナンキュラス アーシャ",
+  "flavor": "",
+  "illustrator": "lack",
+  "art": "../../art/printed/G-EB02_009_en.png",
+  "art_jp": "../../art/printed/G-EB02_009_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 54,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17178#0",
+      "steps": {
+        "0": "super:17178#0:1",
+        "1": "super:17178#0:2",
+        "2": "super:17178#0:3"
+      },
+      "set": {
+        "steps[2].conditions[0].kind": 61,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].subject_value": 0,
+        "steps[3].conditions[0].kind": 61,
+        "steps[3].conditions[0].zone": 0,
+        "steps[3].conditions[0].subject_value": 0,
+        "steps": 3,
+        "steps[0].selects_count": 2,
+        "steps[0].effects_count": 2,
+        "steps[0].selects[0].zone": "0x30001",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].selects[1].zone": "0x60001",
+        "steps[0].selects[1].number": "0x10001",
+        "steps[0].selects[1].chooser": 256,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 41,
+        "steps[0].effects[1].target": "0x1c0000",
+        "steps[0].effects[1].action": 41,
+        "steps[1].conditions[0].kind": 61,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].subject_value": 0,
+        "steps[1].conditions[0].count": 2,
+        "steps[1].conditions[0].count_compare": 5,
+        "steps[2].conditions[0].count": 2,
+        "steps[2].conditions[0].count_compare": 5
+      },
+      "_note": "[AUTO](VC) at the beginning of your ride phase (event 9). Step 0 'choose up to one card each from your circle other than VC and your drop zone, put them on the bottom of your deck': two selects of the one step (0x30001 your rear-guards, 0x60001 your drop zone, each up to one: their 905 -7 mask 0x408 'one each') + 41 on select 0 and on select 1. Step 1 'if you put two cards, draw a card' and step 2 'choose up to one card from your hand, call it': retail condition 61 = this ability's ReturnDeck results == 2 (their 808 subject 41)",
+      "_close": "near: 'your circle other than VC' is read as your rear-guards (a locked card of yours cannot be chosen)",
+      "text": "{AUTO}{{VC}}:At the beginning of your ride phase, choose up to one card each from your circle other than {VC} and your drop zone, and put them on the bottom of your deck in any order. If you put two cards, draw a card, choose up to one card from your hand, and call it to {RC}.",
+      "text_jp": "{AUTO}【{VC}】：あなたのライドフェイズ開始時、{VC}以外のあなたの、サークルとドロップゾーンのカードをそれぞれ１枚まで選び、山札の下に好きな順番で置く。２枚置いたら、１枚引き、手札から１枚まで選び、{RC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:17178#1",
+      "clear": [
+        "steps[1].conditions[1]"
+      ],
+      "set": {
+        "steps[0].selects[0].filter": 8,
+        "steps[0].selects[0].filter_value": 52,
+        "steps[1].conditions[0].kind": 7,
+        "steps[1].conditions[0].zone": "0x1001f",
+        "steps[1].conditions[0].subject_value": 0,
+        "steps[1].conditions[0].count": 2,
+        "steps[1].conditions[0].count_compare": 1,
+        "steps[1].conditions_count": 1,
+        "steps[1].selects_count": 1,
+        "steps[1].effects_count": 2,
+        "steps[1].selects[0].zone": "0x70003",
+        "steps[1].selects[0].number": "0x10001",
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].action": 6,
+        "steps[1].effects[0].amount": 0,
+        "steps[1].effects[1].target": 1,
+        "steps[1].effects[1].action": 7,
+        "steps[1].effects[1].amount": 1
+      },
+      "_note": "[AUTO](VC) [CB1] when your G unit Strides (186), you may pay. Step 0: search your deck for up to one normal unit (4 = 1) with the bloom ability (8 = 52), call it (4), shuffle (12). Step 1 'if the number of your units with the same card name as that unit is two or more': kind 7 on 0x1001f = your units named as the last card chosen in select 0 (the called card; their filter 9 0x29010000), count 2 or more; then CC1 (select 0x70003 + 6) / SC1 (7)",
+      "_close": "exact",
+      "text": "{AUTO}{{VC}}:[{CB:1}] When your G unit {i:30}, you may pay the cost. If you do, search your deck for up to one normal unit with the bloom ability, call it to {RC}, shuffle your deck, and if the number of your units with the same card name as that unit is two or more, {CC:1}/{SC:1}.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]あなたのＧユニットが{i:30}した時、コストを払ってよい。払ったら、あなたの山札から開花能力を持つノーマルユニットを１枚まで探し、{RC}にコールし、山札をシャッフルし、そのユニットと同名のあなたのユニットが２枚以上なら、{CC:1}/{SC:1}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "geb02_009",
+    "base_score": 203
+  }
+}

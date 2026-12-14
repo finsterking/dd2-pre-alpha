@@ -19,7 +19,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 GAME = HERE.parents[2]
-EXTRA = GAME / "mods" / "shared" / "assets_extra"
+EXTRA = GAME / "Modding Stuff" / "source" / "mods" / "shared" / "assets_extra"
 sys.path.insert(0, str(HERE.parent / "donor_modtool"))
 import modtool  # noqa: E402
 import tbb  # noqa: E402

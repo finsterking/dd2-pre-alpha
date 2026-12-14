@@ -1,0 +1,79 @@
+{
+  "code": "G-EB02/014",
+  "id": 26014,
+  "base": "BT04/067",
+  "ability_table": "BT09",
+  "name": "Machining Snow Wing",
+  "name_jp": "マシニング・スノーウィング",
+  "reading_jp": "マシニング・スノーウィング",
+  "flavor": "",
+  "illustrator": "touge369",
+  "art": "../../art/printed/G-EB02_014_en.png",
+  "art_jp": "../../art/printed/G-EB02_014_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 23,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 3,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 2,
+    "trigger": 4
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17183#0",
+      "set": {
+        "triggers[0].event": 1963,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[0].subject": 0,
+        "steps[0].conditions[0].subject_value": 0,
+        "steps[0].costs[1].zone": "0x60006"
+      },
+      "_note": "Super row 17183#0 on event 1963 (discarded for a G guardian's call cost), no name filter; cost 1 zone 0x60006 = another Heal card (user bug 7)",
+      "_close": "exact (event 1963, gc1.c G guardian package)",
+      "text": "{AUTO}:[Bind this card face up & Choose another card with \"{i:4}Heal\" from your drop zone, and bind it face up] When this card is discarded from hand for the cost of calling a [G Guardian], you may pay the cost. If you do, {CC:1} or {SC:1}.",
+      "text_jp": "{AUTO}：[このカードを表でバインドする，あなたのドロップゾーンから他の{i:4}を１枚選び、表でバインドする]【Ｇガーディアン】をコールするコストで、このカードを手札から捨てた時、コストを払ってよい。払ったら、{CC:1}か{SC:1}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Insect"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Heal",
+    "rar": "RR",
+    "img": "geb02_014",
+    "base_score": 223
+  },
+  "choices": [
+    {
+      "ability": 0,
+      "step": 1,
+      "options": [
+        {
+          "en": "Counter Charge 1.",
+          "jp": "カウンターチャージ１"
+        },
+        {
+          "en": "Soul Charge 1.",
+          "jp": "ソウルチャージ１"
+        }
+      ]
+    }
+  ]
+}

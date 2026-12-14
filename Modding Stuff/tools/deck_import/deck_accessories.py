@@ -62,7 +62,7 @@ def main():
     print(f"{len(changed)} of {len(plan)} decks change")
     if dry or not changed:
         return
-    saves = savedata.save_paths(0)
+    saves = savedata.save_paths(dl.SLOT)
     backup = Path(__file__).resolve().parents[2] / "output" / "backups" / dt.datetime.now().strftime("decks_before_accessories_%Y%m%d-%H%M%S")
     backup.mkdir(parents=True, exist_ok=True)
     for p in (*saves, dl.LIBRARY):

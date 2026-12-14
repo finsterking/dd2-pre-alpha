@@ -1,0 +1,83 @@
+{
+  "code": "G-CB06/009",
+  "id": 24901,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Lady Fencer of Matter Transmission",
+  "name_jp": "質量転移のレディフェンサー",
+  "reading_jp": "質量転移のレディフェンサー",
+  "flavor": "",
+  "illustrator": "雅",
+  "art": "../../art/printed/G-CB06_009_en.png",
+  "art_jp": "../../art/printed/G-CB06_009_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 28,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16977#0",
+      "set": {
+        "triggers[0].join": 2,
+        "triggers[0].event": 2,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "triggers[1].event": 231,
+        "triggers[1].grade": 0,
+        "triggers[1].filters": 0,
+        "triggers[1].filter": 0,
+        "triggers[1].filter_value": 0
+      },
+      "_note": "Super row 16977#0: placed on RC (2) or unlocked during your turn (231), Messiah VG: +2000 EOT",
+      "_close": "INEXACT: 231 = this card unlocked during your turn: an unlock in your opponent's turn does not trigger it",
+      "text": "{AUTO}:When this unit is placed on {RC} or unlocked, if your vanguard is a <<Messiah>>, this unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時か、解呪された時、あなたのヴァンガードが〈メサイア〉なら、そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:16977#1",
+      "_note": "Super mod row G-CB06/009#1 (their card 16977), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002; GB gate -> condition 1095 (the game's GB count, VC G unit included; card-fixer 2026-12-05)",
+      "set": {
+        "steps[0].conditions[0].kind": 1095,
+        "steps[0].conditions[0].zone": "0x470002"
+      },
+      "text": "{AUTO}{{RC}}{GB:1}:{CB:1} When this unit attacks, if your vanguard is a <<Messiah>>, you may pay the cost. If you do, {SC:1}, this unit gets {POWER}5000 until end of that battle, and at the end of that battle, lock this unit.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[{CB:1}]このユニットがアタックした時、あなたのヴァンガードが〈メサイア〉なら、コストを払ってよい。払ったら、{SC:1}し、そのバトル中、このユニットの{POWER}5000し、そのバトルの終了時、このユニットを呪縛する。",
+      "_hand": true
+    },
+    {
+      "from": "super:16977#2",
+      "_note": "Super mod hidden row G-CB06/009#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyberoid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GCB06_009EN",
+    "base_score": 139
+  }
+}

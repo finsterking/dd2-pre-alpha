@@ -686,6 +686,8 @@ class TestMainPhase(unittest.TestCase):
         orders = [m for m in g.legal_moves() if m[0] == "order"]
         self.assertTrue(orders)
         g.apply(orders[0])
+        if g.pending and g.pending[1] == "ab_cost":       # the game asks which damage card pays the CB (softness item 2)
+            g.apply(next(m for m in g.legal_moves() if m[0] == "cost"))
         self.assertEqual(sum(1 for u in g.p[0].damage if g.inst[u].face_down), 1)   # CB1 paid
         self.assertFalse([m for m in g.legal_moves() if m[0] == "order"])
 

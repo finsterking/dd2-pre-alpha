@@ -65,7 +65,14 @@
     },
     {
       "from": "super:4864#3",
-      "_note": "Super mod hidden row G-BT02/008#3 (granted)",
+      "_note": "Super row 4864#3 (given by #1): your unit's attack hits a vanguard (event 307), this unit in the attacker's column (kind 5 on 0x210000, filter 917), attacker power 20000+: draw",
+      "set": {
+        "steps[0].conditions[1].zone": "0x210000",
+        "steps[0].conditions[1].filters": 1,
+        "steps[0].conditions[1].filter": 917,
+        "steps[0].conditions[1].filter_value": 0
+      },
+      "_close": "exact (test engine filter 917)",
       "text": "",
       "text_jp": "",
       "_hidden": true,

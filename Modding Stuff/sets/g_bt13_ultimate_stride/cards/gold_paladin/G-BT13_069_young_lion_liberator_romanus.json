@@ -1,0 +1,79 @@
+{
+  "code": "G-BT13/069",
+  "id": 25869,
+  "base": "BT09/038",
+  "ability_table": "BT09",
+  "name": "Young Lion Liberator, Romanus",
+  "name_jp": "若獅子の解放者 ロマヌス",
+  "reading_jp": "若獅子の解放者 ロマヌス",
+  "flavor": "",
+  "illustrator": "にいち",
+  "art": "../../art/printed/G-BT13_069_en.png",
+  "art_jp": "../../art/printed/G-BT13_069_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17111#0",
+      "_note": "Super mod row G-BT13/069#0 (their card 17111), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:17111#1",
+      "_note": "Super mod row G-BT13/069#1 (their card 17111), imported as is; remapped steps[0].conditions[1].filter_value = 193, steps[0].selects[0].filter_value = 193, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "steps[0].conditions[1].filter_value": 193,
+        "steps[0].selects[0].filter_value": 193,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{ACT}{{RC}}{GB:1}:[{CB:1} & Retire this unit] If you have a vanguard with \"Liberator\" in its card name, choose up to two of your units with \"Liberator\" in their card names, and until end of turn they get \"{AUTO}{{RC}}:When your other unit is placed on {RC} from your deck, this unit gets {POWER}3000 until end of turn.\".",
+      "text_jp": "{ACT}【{RC}】{GB:1}：[{CB:1}，このユニットを退却させる]あなたの「解放者」を含むヴァンガードがいるなら、あなたの「解放者」を含むユニットを２枚まで選び、そのターン中、『{AUTO}【{RC}】：あなたの他のユニットが山札から{RC}に登場した時、そのターン中、このユニットの{POWER}3000。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:17111#2",
+      "_note": "Super mod hidden row G-BT13/069#2 (granted)",
+      "set": {
+        "triggers[0].filter": 908,
+        "triggers[0].filter_value": 256,
+        "triggers[0].filter2": 907,
+        "triggers[0].filter2_value": 124
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT13_069EN",
+    "base_score": 209
+  }
+}

@@ -66,6 +66,9 @@ def deck(spec):
         if spec.startswith("sd:"):                       # a Super mod deck list (super_decks.py pool)
             from . import super_decks
             _DECKS[spec] = super_decks.deck(spec)
+        elif spec.startswith("file:"):                   # a deck list file (decklists.load format), e.g. vintage NPC decks
+            from . import decklists
+            _DECKS[spec] = decklists.load(Path(spec[5:]), db())
         elif spec.startswith("mine"):
             from . import decklists
             hits = [dk for did, dk in decklists.library_decks(db()) if did == spec or did.startswith(spec + "_")]
@@ -229,6 +232,7 @@ class Recorder:
         self._turn_offered = (None, set())
         self.other = None                              # the opponent's Recorder (play_one): the guard step reports attacks
         self._battle = None                            # the battle of the last guard decision
+        self._rerode = None                            # turn of the last G3 re-ride (Break Ride)
 
     def sample(self, what, g, text):
         s = self.samples[what]
@@ -247,6 +251,14 @@ class Recorder:
             if m[0] == "pass" and up and g.vg_grade(i) < 3:
                 self.c["ride up skipped"] += 1
                 self.sample("ride up skipped", g, f"kept {nm(g, up[0][1])} in hand at grade {g.vg_grade(i)}")
+            elif m[0] == "ride" and g.vg_grade(i) == 3:   # Break Ride decks (vintage NPC 2026-12-13): wanted at damage 4+
+                self.c["G3 re-ride at damage 4+" if len(pl.damage) >= 4 else "G3 re-ride at damage 0-3"] += 1
+                self._rerode = g.turn
+            elif m[0] == "ride" and g.vg_grade(i) == 2 and g.card(m[1]).grade == 3:
+                self.c[f"first G3 ride: {g.card(m[1]).name}"] += 1
+            elif m[0] == "ride" and g.vg_grade(i) == 1 and g.card(m[1]).grade == 2:
+                other = any(u != m[1] and g.card(u).grade == 2 and g.card(u).name != g.card(m[1]).name for u in pl.hand)
+                self.c[f"G2 ride: {g.card(m[1]).name}" + (" (another G2 in hand)" if other else "")] += 1
         elif kind == "main":
             key = (g.turn,)
             if self._turn_offered[0] != key:
@@ -268,6 +280,16 @@ class Recorder:
                     self.sample("non-booster called behind", g, f"{nm(g, m[1])} to {m[2]}")
                 if m[2] in FRONT and g.card(m[1]).skill == cdb.SK_BOOST and g.card(m[1]).grade <= 1:
                     self.c["booster called to the front"] += 1
+                # blunder_board: the same two, only when the right kind of card was callable to that circle instead
+                calls = [x[1] for x in moves if x[0] == "call" and x[2] == m[2] and x[1] != m[1]]
+                if m[2] in BACK and g.card(m[1]).skill != cdb.SK_BOOST and \
+                        any(g.card(u).skill == cdb.SK_BOOST for u in calls):
+                    self.c["non-booster behind, booster in hand"] += 1
+                    self.sample("non-booster behind, booster in hand", g, f"{nm(g, m[1])} to {m[2]}")
+                if m[2] in FRONT and m[2] != "VC" and g.card(m[1]).skill == cdb.SK_BOOST and g.card(m[1]).grade <= 1 \
+                        and any(g.card(u).skill != cdb.SK_BOOST and g.card(u).grade >= 2 for u in calls):
+                    self.c["booster to the front, attacker in hand"] += 1
+                    self.sample("booster to the front, attacker in hand", g, f"{nm(g, m[1])} to {m[2]}")
             elif m[0] == "order":
                 self.c["orders"] += 1
             elif m[0] == "swap":
@@ -300,7 +322,7 @@ class Recorder:
                                     ", ".join(sorted({f"{x[1]} {nm(g, pl.circles[x[1]])}" for x in hit})) + f" vs {vp}")
                 return
             self.c["attacks"] += 1
-            _, a, t, boost = m
+            _, a, t, boost = m[:4]   # action 254 (status 128) attacks carry the chosen RCs as a 5th field (hunt crash 2026-12-07)
             if not boost and any(x[:3] == m[:3] and x[3] for x in moves):
                 self.c["attack not boosted (boost possible)"] += 1
                 self.sample("attack not boosted (boost possible)", g, describe(g, m))
@@ -313,6 +335,12 @@ class Recorder:
                 self.c["attack below the target's power"] += 1
                 self.sample("attack below the target's power", g, f"{describe(g, m)}: {power} vs {g.power(tu, False)}")
             self.c["attacks on VG" if t in ("VC", "ALL") else "attacks on RG"] += 1
+            if a == "VC" and all(pl.circles[p] is not None for p in RCS):   # Alfred Exiv's +1 crit with 5 rear-guards
+                self.c["VC attack with 5 rear-guards"] += 1
+            if a == "VC":                                  # Negrobolt / Drion +3000 with a unit in the back centre
+                self.c["VC attack, back centre " + ("filled" if pl.circles["BC"] is not None else "empty")] += 1
+            if a == "VC" and power >= 30000:            # vintage NPC 2026-12-13: Legion 30k lock (Sin Buster / Drion)
+                self.c["VC attack at 30000+"] += 1
         elif kind == "guard":
             b = g.battle
             vg = g.vg(i)
@@ -336,13 +364,17 @@ class Recorder:
                 self.c["guardians placed"] += 1
                 if not on_vg:
                     self.c["guardians on a rear-guard"] += 1
+                # user 2026-12-03 "grade 3 to GC": a guardian that adds no shield and has no guard skill
+                if m[0] == "guard" and g.card(m[1]).is_unit and g.card(m[1]).shield == 0 and not g.card(m[1]).sentinel:
+                    self.c["guardian with 0 shield"] += 1
+                    self.sample("guardian with 0 shield", g, describe(g, m))
                 if g.card(m[1]).sentinel if m[0] == "guard" else False:
                     self.c["sentinels"] += 1
                     if len(pl.damage) <= 2:
                         self.c["sentinel at 0-2 damage"] += 1
                         self.sample("sentinel at 0-2 damage", g, describe(g, m))
                 return
-            if not on_vg or g.has_status(vg, "cant_be_hit"):
+            if not on_vg or g.flag(vg, "cant_be_hit"):   # status or CONT (action 13)
                 return
             atk, dfn = g.power(b.attacker), g.power(vg)
             lethal = len(pl.damage) + g.crit(b.attacker) >= 6
@@ -365,6 +397,18 @@ class Recorder:
                                 f"damage {len(pl.damage)}")
                 if len(pl.damage) <= 1:
                     self.c["guard at 0-1 damage"] += 1
+                # blunder_board: over-guard only when a smaller guard would have stopped it too
+                # a vanguard attacker keeps one drive trigger to spare (5000 vintage / 10000 standard), as players and
+                # guard_enough5 do: only the shield beyond that counts
+                spare = (10000 if g.reg == cdb.STANDARD else 5000) if b.attacker in g.inst and g.pos_of(b.attacker) == "VC" else 0
+                over -= spare
+                gsh = [g.shield(u) for u in pl.gc if u in g.inst]
+                hsh = [g.shield(u) for u in pl.hand if g.card(u).is_unit]
+                if over > 0 and gsh and not any(g.card(u).sentinel for u in pl.gc) and (
+                        (len(gsh) >= 2 and over > min(gsh)) or any(over - s + h > 0 for s in gsh for h in hsh if h < s)):
+                    self.c["over-guard (a smaller guard would do)"] += 1
+                    self.sample("over-guard (a smaller guard would do)", g,
+                                f"{atk} vs {dfn}, guardians {gsh}, hand shields {sorted(hsh)}")
             elif atk >= dfn and pl.gc:
                 self.c["guard that did not stop the hit"] += 1
                 self.sample("guard that did not stop the hit", g, f"{atk} vs {dfn} with {len(pl.gc)} guardians")
@@ -375,7 +419,25 @@ class Recorder:
                     and g.card(g.trig.uid).trigger_kind != cdb.TR_STAND:
                 self.c["trigger power to a unit that already attacked"] += 1
                 self.sample("trigger power to a unit that already attacked", g, describe(g, m))
+            # user 2026-12-03: a stand trigger stood a unit that was already standing while a rested front RG waited
+            if g.card(g.trig.uid).trigger_kind == cdb.TR_STAND and m[1] is not None and m[1] in g.inst \
+                    and not g.inst[m[1]].rested and any(
+                        x[1] in g.inst and g.inst[x[1]].rested and g.inst[x[1]].pos in FRONT and g.inst[x[1]].pos != "VC"
+                        for x in moves):
+                self.c["stand trigger to a standing unit"] += 1
+                self.sample("stand trigger to a standing unit", g, describe(g, m))
         elif kind == "ab_select":
+            f = ctx["frame"]
+            if (f.cid in (22729, 22735) and f.ab.index == 1 and m[0] == "pick"):
+                def stand_rank(u):
+                    unit = g.inst[u]
+                    return (1 + (unit.pos in ("FL", "FR"))) if unit.rested else 0
+
+                rank = stand_rank(m[1])
+                if any(x[0] == "pick" and stand_rank(x[1]) > rank for x in moves):
+                    key = "Fenrir stand skill skipped a better rested target"
+                    self.c[key] += 1
+                    self.sample(key, g, f"{ability_key(g, ctx)}: {describe(g, m)}")
             k = ability_key(g, ctx)
             if k and m == ("stop",) and not ctx["frame"].picks and any(x[0] == "pick" for x in moves):
                 self.empty_picks[k] += 1
@@ -383,7 +445,17 @@ class Recorder:
             k = ability_key(g, ctx)
             if k:
                 self.ab_use[f"{k} ({ctx.get('why', '')})"][0 if m[0] == "yes" else 1] += 1
-        elif kind == "ab_cost" and i == g.tp and g.phase in ("battle_start", "battle"):
+                if len(g.p[1 - i].damage) <= 2:
+                    self.ab_use[f"{k} ({ctx.get('why', '')}) at opponent damage 0-2"][0 if m[0] == "yes" else 1] += 1
+                if self._rerode == g.turn:
+                    self.ab_use[f"{k} ({ctx.get('why', '')}) on a Break Ride turn"][0 if m[0] == "yes" else 1] += 1
+        if kind == "ab_cost" and g.vg_grade(i) < 3:
+            # user 2026-12-03 "boss discarded": a cost took the only card of the next grade from the hand
+            nxt = [u for u in pl.hand if g.card(u).is_unit and g.card(u).grade == g.vg_grade(i) + 1]
+            if len(nxt) == 1 and len(m) > 1 and isinstance(m[1], (list, tuple)) and nxt[0] in m[1]:
+                self.c["cost paid with the only next-grade card"] += 1
+                self.sample("cost paid with the only next-grade card", g, f"{ability_key(g, ctx)}: {nm(g, nxt[0])}")
+        if kind == "ab_cost" and i == g.tp and g.phase in ("battle_start", "battle"):
             # testers 2026-11-15 (Ren, Raging Form): a cost that retires a front rear-guard before it attacked
             unswung = [u for u in m[1] if u in g.inst and g.inst[u].zone == "circle" and g.inst[u].pos in FRONT
                        and not g.inst[u].rested and not g.inst[u].locked and "cant_attack" not in g.cont_flags(u)]

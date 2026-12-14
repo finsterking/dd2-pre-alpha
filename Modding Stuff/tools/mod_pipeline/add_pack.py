@@ -24,7 +24,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 GAME = HERE.parents[2]
-SHARED = GAME / "mods" / "shared" / "resources"
+SHARED = GAME / "Modding Stuff" / "source" / "mods" / "shared" / "resources"
 sys.path[:0] = [str(HERE.parent / "donor_modtool")]
 import modtool  # noqa: E402
 import tbb  # noqa: E402
@@ -44,7 +44,7 @@ def main():
 
     modtool.set_home(tempfile.mkdtemp(prefix="add_pack_"), str(GAME))
     arc = modtool.Archive(modtool.APP_DIR)          # read-only: the game's rate file and texture templates
-    cards_path = Path(args.cards) if args.cards else GAME / "mods" / args.mod / "data" / "cards.json"
+    cards_path = Path(args.cards) if args.cards else GAME / "Modding Stuff" / "source" / "mods" / args.mod / "data" / "cards.json"
     cards = json.loads(cards_path.read_text(encoding="utf-8-sig"))
     in_pack = [c for c in cards if c["copies"] > 0]   # tokens (copies 0) are not in packs
     ids = {c["card_number"]: c["card_id"] for c in cards}

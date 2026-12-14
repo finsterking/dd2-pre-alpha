@@ -1,6 +1,6 @@
 """Sum the G-TD check fights (output/vgsim/g_td01_td03_vgsim/hunt/*.json, vgsim_fights.py) per G-TD01..03 ability: how often it
 triggered / started / completed / was cancelled, why it did not trigger when its event happened, unknown codes, crashes.
-Writes output/vgsim/g_td01_td03_vgsim/hunt_summary.json and prints the abilities that never completed. Needs VGSIM_EXTRA_MODS=vintage_g_td01_td03.
+Writes output/vgsim/g_td01_td03_vgsim/hunt_summary.json and prints the abilities that never completed. Needs VGSIM_EXTRA_MODS=vintage_g_td01_td02,vintage_g_td03.
 """
 import collections
 import json
@@ -12,7 +12,7 @@ WORK = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(WORK / "tools"))
 from vgsim import carddb as cdb  # noqa: E402
 
-assert "vintage_g_td01_td03" in os.environ.get("VGSIM_EXTRA_MODS", "")
+assert "vintage_g_td01_td02" in os.environ.get("VGSIM_EXTRA_MODS", ""), "set VGSIM_EXTRA_MODS=vintage_g_td01_td02,vintage_g_td03"
 HUNT = WORK / "output" / "vgsim" / "g_td01_td03_vgsim" / (sys.argv[1] if len(sys.argv) > 1 else "hunt")
 db = cdb.load_db()
 cards = db["cards"]
@@ -50,4 +50,4 @@ for r in sorted(never, key=lambda r: r["code"]):
           f" | why not: {r['why_not']}")
 
 from vgsim.gaps import print_gaps  # noqa: E402  (2026-11-09: the GUESS / APPROX / Not done list, so installs start with a test list)
-print_gaps(WORK / "sets" / "g_td01_td03" / "_data" / "hand_encodings.py", WORK.parent / "mods" / "shared" / "native" / "donor_bt10_111")
+print_gaps(WORK / "sets" / "g_td01_td03" / "_data" / "hand_encodings.py", WORK.parent / "Modding Stuff" / "engine" / "src")

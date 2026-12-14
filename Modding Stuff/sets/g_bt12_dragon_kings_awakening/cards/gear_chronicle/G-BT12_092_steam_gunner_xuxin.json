@@ -1,0 +1,60 @@
+{
+  "code": "G-BT12/092",
+  "id": 24842,
+  "base": "BT09/101",
+  "ability_table": "BT09",
+  "name": "Steam Gunner, Xuxin",
+  "name_jp": "スチームガンナー シュシン",
+  "reading_jp": "スチームガンナー シュシン",
+  "flavor": "",
+  "illustrator": "えびら",
+  "art": "../../art/printed/G-BT12_092_en.png",
+  "art_jp": "../../art/printed/G-BT12_092_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 14,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16893#0",
+      "_note": "Super mod row G-BT12/092#0 (their card 16893), imported as is; remapped steps[0].conditions[0].filter_value = 24838",
+      "set": {
+        "steps[0].conditions[0].filter_value": 24838
+      },
+      "text": "{CONT}{{RC}}:If you have a \"Steam Knight, Shulgi\" in the same column as this unit, this unit gets {POWER}3000.",
+      "text_jp": "{CONT}【{RC}】：このユニットと同じ縦列にあなたの「スチームナイト シュルギ」がいるなら、このユニットの{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "super:16893#1",
+      "_note": "Super mod row G-BT12/092#1 (their card 16893), imported as is",
+      "text": "{AUTO}{{RC}}{GB:1}:{SB:1} When an attack hits a vanguard during the battle that this unit boosted ({i:38}), you may pay the cost. If you do, choose one of your opponent's grade 1 or less rear-guards, and your opponent puts that unit on the bottom of his or her deck.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[{SB:1}]このユニットがブーストしたバトル中、アタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、相手のグレード１以下のリアガードを１枚選び、相手はそのユニットを自分の山札の下に置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gearoid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT12_092EN",
+    "base_score": 139
+  }
+}

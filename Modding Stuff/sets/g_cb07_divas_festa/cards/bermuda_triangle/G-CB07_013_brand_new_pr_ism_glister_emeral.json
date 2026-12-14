@@ -1,0 +1,80 @@
+{
+  "code": "G-CB07/013",
+  "id": 26713,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Brand-New-PR♥ISM, Glister Emeral",
+  "name_jp": "BN-PR♥ISM グリスター・エメラル",
+  "reading_jp": "BN-PR♥ISM グリスター・エメラル",
+  "flavor": "",
+  "illustrator": "GAN",
+  "art": "../../art/printed/G-CB07_013_en.png",
+  "art_jp": "../../art/printed/G-CB07_013_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17676#0",
+      "_note": "Super mod row G-CB07/013#0 (their card 17676); 2026-12-07 text_row_gate cost-only fix: the grant is back. Their effect = choose your vanguard (0x20001), action 88 on it giving row #2 until end of turn (duration 1), the retail AUTO 0x1b0000 / 88 shape (BT07/024#1); triggers 5 (rode upon) / 186 (your G unit strides, D-SS03/001; the heart hears it) are retail",
+      "_close": "exact (the granted AUTO #2 is rebuilt on retail / shipped engine numbers, see #2)",
+      "text": "{AUTO}{{VC}}:[{CB:1}] When your unit rides this unit, or when your G unit {i:30}, you may pay the cost. If you do, choose one of your vanguards, and until end of turn, it gets \"{AUTO}{{VC}}:When this unit attacks, choose up to two of your rear-guards, return them to your hand, and if you returned two cards, choose a card from your hand, and call it to {RC}.\".",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]このユニットがライドされた時か、あなたのＧユニットが{i:30}した時、コストを払ってよい。払ったら、あなたのヴァンガードを１枚選び、そのターン中、『{AUTO}【{VC}】：このユニットがアタックした時、あなたのリアガードを２枚まで選び、手札に戻し、２枚戻したら、手札から１枚選び、{RC}にコールする。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only: Super row 17676#1 flagged",
+      "_close": "INEXACT: text only (numbers our cards never use: action 1039)",
+      "text": "{CONT}{{VC}}{LB:4}:During your turn, all of your units with \"PR♥ISM\" in their card names get {POWER}4000 for each {i:12} of those units.",
+      "text_jp": "{CONT}【{VC}】{LB:4}：あなたのターン中、あなたの「PR♥ISM」を含むユニットすべては、そのユニットのクリティカル１につき、{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "super:17676#2",
+      "set": {
+        "steps[1].conditions[0].kind": 1094,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].subject_value": 0,
+        "steps[1].conditions[0].count": "0x1102",
+        "steps[1].conditions[0].count_compare": 5,
+        "steps[1].selects[0].number": "0x10002"
+      },
+      "_note": "the AUTO #0 gives (Super 17676#2): when this unit attacks (event 3), choose up to two of your rear-guards (0x30001, 0x20001 + chooser 256), return them to hand (28); if you returned two cards = gc1.c 1094 count 0x1102 (two ReturnHand 0x11 records) == (5), in place of their 808; call one card from hand with select mode 2 (0x10002: their 0x10001 chooses and calls nothing)",
+      "_close": "exact (event 3, action 28, gc1.c 1094, call mode 2)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GCB07_013EN",
+    "base_score": 183
+  }
+}

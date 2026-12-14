@@ -1,0 +1,71 @@
+{
+  "code": "G-EB03/060",
+  "id": 26260,
+  "base": "BT08/009",
+  "ability_table": "BT09",
+  "name": "Dimensional Robo, Daicrusher",
+  "name_jp": "次元ロボ ダイクラッシャー",
+  "reading_jp": "次元ロボ ダイクラッシャー",
+  "flavor": "",
+  "illustrator": "ろぼみすちゃ",
+  "art": "../../art/printed/G-EB03_060_en.png",
+  "art_jp": "../../art/printed/G-EB03_060_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17487#0",
+      "set": {
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[0].zone": "0x350000",
+        "steps[1].conditions[0].subject_value": 0,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 0
+      },
+      "_note": "Super row 17487#0: SC1 under a grade 3+ vanguard; their cond 808 (action 7 result) -> kind 5 on 0x350000 (this ability's soul-charged cards, result type 0x23, retail D-BT05/041) + part 127 Dimensional Robo",
+      "_close": "exact (2026-12-07, Super row + retail soul-charge result zone)",
+      "text": "{AUTO}:When this unit is placed on {RC}, if you have a grade 3 or greater vanguard, {SC:1}, and if the card [Soul-Charge] is a card with \"Dimensional Robo\" in its card name, this unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{AUTO}：このユニットが{RC}に登場した時、あなたのグレード３以上のヴァンガードがいるなら、{SC:1}し、【ソウルチャージ】されたカードが「次元ロボ」を含むカードなら、そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:17487#1",
+      "_note": "Super mod row G-EB03/060#1 (their card 17487), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{{RC}}{1/TURN}{GB:1}:When your drive check reveals a grade 3 card with \"Dimensional Robo\" in its card name, this unit gets {POWER}10000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】{1/TURN}{GB:1}：あなたのドライブチェックで「次元ロボ」を含むグレード３のカードがでた時、そのターン中、このユニットの{POWER}10000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "geb03_060",
+    "base_score": 208
+  }
+}

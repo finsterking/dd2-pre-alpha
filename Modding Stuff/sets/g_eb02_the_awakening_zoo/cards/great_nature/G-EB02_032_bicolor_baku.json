@@ -1,0 +1,93 @@
+{
+  "code": "G-EB02/032",
+  "id": 26032,
+  "base": "BT08/041",
+  "ability_table": "BT09",
+  "name": "Bicolor Baku",
+  "name_jp": "バイカラー・バク",
+  "reading_jp": "バイカラー・バク",
+  "flavor": "",
+  "illustrator": "kaworu",
+  "art": "../../art/printed/G-EB02_032_en.png",
+  "art_jp": "../../art/printed/G-EB02_032_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 2,
+    "power": 11000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17201#0",
+      "_note": "Super mod row G-EB02/032#0 (their card 17201), imported as is; remapped triggers[0].event = 946, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 26, triggers[0].filter_value = 20000, steps[0].effects[0].action = 88, steps[0].effects[0].amount = __STATE3__, steps[0].effects[0].duration = 1, steps[0].effects[0].target = 0x210000, steps[0].effects_count = 2, steps[0].effects[1].index = 1, steps[0].effects[1].action = 1949, steps[0].effects[1].target = 0x210000, steps[0].effects[1].amount = 0",
+      "set": {
+        "triggers[0].event": 946,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 26,
+        "triggers[0].filter_value": 20000,
+        "steps[0].effects[0].action": 88,
+        "steps[0].effects[0].amount": 2,
+        "steps[0].effects[0].duration": 1,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].action": 1949,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].amount": 0
+      },
+      "text": "{AUTO}{{VC}/{RC}}:Success 20000(When your rear-guard's {i:11} becomes 20000 or greater, this unit becomes successful until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：達成20000（あなたのリアガードがパワー20000以上になった時、そのあなたのターン中、このユニットを達成状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:17201#1",
+      "_note": "Super mod row G-EB02/032#1 (their card 17201), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].filters = 1, steps[0].conditions[0].filter = 8, steps[0].conditions[0].filter_value = 203, steps[0].conditions[0].count = 1, steps[0].conditions[0].count_compare = 1",
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 8,
+        "steps[0].conditions[0].filter_value": 203,
+        "steps[0].conditions[0].count": 1,
+        "steps[0].conditions[0].count_compare": 1
+      },
+      "text": "{AUTO}{{VC}/{RC}}:At the end of your turn, if this unit is not successful, choose one of your rear-guards, retire it, and put it on the bottom of your deck.",
+      "text_jp": "{AUTO}【{VC}/{RC}】：あなたのターンの終了時、このユニットが達成状態でないなら、あなたのリアガードを１枚選び、退却させ、山札の下に置く。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 203,
+        "kind": 0
+      },
+      "_note": "successful (Success, G-TCB02) marker row: keyword 203",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "geb02_032",
+    "base_score": 208
+  }
+}

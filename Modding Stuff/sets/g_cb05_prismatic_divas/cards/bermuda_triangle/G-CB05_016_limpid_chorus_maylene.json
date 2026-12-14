@@ -1,0 +1,62 @@
+{
+  "code": "G-CB05/016",
+  "id": 24566,
+  "base": "EB02/005",
+  "ability_table": "BT09",
+  "name": "Limpid Chorus, Maylene",
+  "name_jp": "リンピッドコーラス メイリーン",
+  "reading_jp": "リンピッドコーラス メイリーン",
+  "flavor": "",
+  "illustrator": "はま",
+  "art": "../../art/printed/G-CB05_016_en.png",
+  "art_jp": "../../art/printed/G-CB05_016_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16563#0",
+      "set": {
+        "steps[0].conditions[0].zone": "0x360006"
+      },
+      "_note": "Super row 16563#0: attacks a vanguard, Super Idol, Riviere on the VC circle (heart too, 0x360006) OR in the soul: +2000 EOB and the hit row (CC1 / SC1)",
+      "_close": "exact",
+      "text": "{AUTO}{{RC}}:When this unit attacks a vanguard, if you have a \"Super Idol, Riviere\" on your {VC} or in your soul, until end of that battle, this unit gets {POWER}2000, and \"{AUTO}{{RC}}:When this unit's attack hits, {CC:1}/{SC:1}.\".",
+      "text_jp": "{AUTO}【{RC}】：このユニットがヴァンガードにアタックした時、あなたの、{VC}かソウルに「スーパーアイドル リヴィエール」があるなら、そのバトル中、このユニットの{POWER}2000し、『{AUTO}【{RC}】：このユニットのアタックがヒットした時、{CC:1}/{SC:1}。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:16563#1",
+      "_note": "Super mod hidden row G-CB05/016#1 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GCB05_016EN",
+    "base_score": 203
+  }
+}

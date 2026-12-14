@@ -17,7 +17,7 @@ GAME = HERE.parents[3]
 PIPE = HERE.parents[2] / "tools" / "mod_pipeline"
 PY = [sys.executable, "-E", "-X", "utf8"]
 MOD_ID = "vintage_bt15"
-MOD = GAME / "mods" / MOD_ID / "mod.json"
+MOD = GAME / "Modding Stuff" / "source" / "mods" / MOD_ID / "mod.json"
 TD14 = HERE.parents[1] / "td14"                 # TD14 Seeker of Hope lives inside this mod (as TD13 inside vintage_bt13)
 TD14_LIST = ("TD14/001:1,TD14/002:2,TD14/003:4,TD14/004:4,TD14/005:1,TD14/006:1,TD14/007:4,TD14/008:2,TD14/009:4,TD14/010:4,"
              "TD14/011:4,TD14/012:2,TD14/013:1,TD14/014:4,TD14/015:4,TD14/016:4,TD14/017:4")   # en.cf-vanguard.com/products/td14
@@ -56,7 +56,7 @@ def main():
     run("build_mods.py", version)
     run("check_refs.py")              # a missing scheduled / granted row crashes the game
     pack = HERE.parent / "pack"
-    cards = GAME / "mods" / MOD_ID / "data" / "cards.json"
+    cards = GAME / "Modding Stuff" / "source" / "mods" / MOD_ID / "data" / "cards.json"
     run(str(PIPE / "add_deck.py"), "--code", "TD14", "--cards", str(cards), "--key", "TD14/001", "--first", "TD14/013",
         "--clan", "Royal Paladin", "--name-en", "[TD14] Seeker of Hope", "--name-jp", "【TD14】\\n希望の探索者",
         "--desc-en", "Trial deck with Royal Paladin: the first Legion. (fan-made)",

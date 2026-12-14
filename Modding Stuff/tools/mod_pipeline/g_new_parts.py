@@ -19,7 +19,7 @@ def main():
     parts = json.loads(gp.read_text(encoding="utf-8"))
     # every mod's parts (2026-11-17: dz_tb_buddyfight holds 600-631, and its "David" also matched G-BT03/052)
     other = {int(k): (mj.parent.name, v.get("en"), v.get("jp"))
-             for mj in [*(WORK.parent / "mods").glob("*/mod.json"), *(WORK / "output" / "test_mods").glob("*/mod.json")]
+             for mj in [*(WORK.parent / "Modding Stuff" / "source" / "mods").glob("*/mod.json"), *(WORK / "output" / "test_mods").glob("*/mod.json")]
              for k, v in (json.loads(mj.read_text(encoding="utf-8-sig")).get("name_parts") or {}).items()}
     nid = max(v[0] for k, v in parts.items() if not k.startswith("_")) + 1
     first = nid
@@ -31,7 +31,7 @@ def main():
         for k, (mod, oen, ojp) in other.items():
             if oen and (oen in en or en in oen) and not mod.startswith("vintage_g_"):
                 print(f"WARNING {en}: {mod} part {k} is {oen!r} = {ojp}: one may match the other's cards (name_part_not.h?)")
-        while (nid in other and not other[nid][0].startswith("vintage_g_")) or 488 <= nid <= 501:   # 488-501: the add-on's PART_REMAP targets (commander 2026-11-26)
+        while (nid in other and not other[nid][0].startswith("vintage_g_")) or 488 <= nid <= 501 or 510 <= nid <= 520:   # the add-on's PART_REMAP targets (make_tester_addon.py; 510-520 added 2026-11-28)
             nid += 1
         parts[en] = [nid, jp]
         new[en] = nid

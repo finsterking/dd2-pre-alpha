@@ -78,7 +78,8 @@ def head_on_figure(main, head, chin, clear=False):
     return out
 
 
-def build(key: str, folder: Path | None = None, only_story: bool = False) -> None:
+def build(key: str, folder: Path | None = None, only_story: bool = False, pages: set | None = None) -> None:
+    """pages (2026-12-02): write only these page names (e.g. {"status_face_CHR57_8888"}); None = every page."""
     folder = folder or T.WORK / "sets" / "fighters" / key
     src = folder / "art_src"
     spec = json.loads((folder / "fighter.json").read_text(encoding="utf-8"))
@@ -117,8 +118,12 @@ def build(key: str, folder: Path | None = None, only_story: bool = False) -> Non
              "CHR57_8888": (art["cface_eyes"], ({0: "main", 1: "blink", 2: "closed"}, {3: "main", 4: "surprised", 5: "shout"}))}
     story_scale = float(spec.get("story_scale", 0.92))
     for name, (eyes, (eye_roles, mouth_roles)) in plans.items():
-        if only_story and name != "ch_057_8888":
+        if only_story and name != "ch_057_8888" or pages is not None and name not in pages:
             continue
+        if name == "ch_057_8888" and spec.get("story_fit"):     # the author's storyfit.py page (bigger, grounded figure)
+            print(f"WARNING {key}: fighter.json has story_fit; run storyfit again on the new ch_057_8888 (rp_fighters_vs_cutins_20261202)")
+        if name == "CHR57_8888" and spec.get("cface_head"):    # the author's cfacefix.py page (head box grown over the hair)
+            print(f"WARNING {key}: fighter.json has cface_head; run cfacefix again on the new CHR57_8888 (rp_fighters_vs_cutins_20261202)")
         base, eye_art, mouth_art = body_set
         if head and name in head["pages"]:
             (base, eye_art, mouth_art), eyes = head_set, head["eyes"]
@@ -163,7 +168,7 @@ def build(key: str, folder: Path | None = None, only_story: bool = False) -> Non
             page.alpha_composite(piece.resize((a[2], a[3]), Image.Resampling.LANCZOS), (a[0], a[1]))
         page.save(folder / f"{name}.png")
         print(name, "written", len(boxes), "boxes", flush=True)
-    if only_story:
+    if only_story or pages is not None and "cutinchr_CHR57_8888" not in pages:
         return
 
     name = "cutinchr_CHR57_8888"
@@ -173,6 +178,9 @@ def build(key: str, folder: Path | None = None, only_story: bool = False) -> Non
     sprites = T.fanchars.gtsh_parts(gtx)[2]
     cut = Image.open(src / "cutin.png").convert("RGBA")
     sc = float(art["cutin_scale"])
+    fit = spec.get("cutin_fit")     # 2026-12-02: the author's cutinfit.py placement (ZERO sets x1.5, eyes near (1330, 440)), kept on reruns
+    if fit:
+        sc, anchor = float(fit["scale"]), tuple(fit["eyes_at"])
     big = cut.resize((round(cut.width * sc), round(cut.height * sc)), Image.Resampling.LANCZOS)
     ox, oy = anchor[0] - art["cutin_eyes"][0] * sc, anchor[1] - art["cutin_eyes"][1] * sc
     boxes = {}

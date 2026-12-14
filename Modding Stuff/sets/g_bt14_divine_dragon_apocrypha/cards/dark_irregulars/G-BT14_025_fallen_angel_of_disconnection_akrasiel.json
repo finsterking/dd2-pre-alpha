@@ -1,0 +1,84 @@
+{
+  "code": "G-BT14/025",
+  "id": 26425,
+  "base": "BT03/011",
+  "ability_table": "BT09",
+  "name": "Fallen Angel of Disconnection, Akrasiel",
+  "name_jp": "絶縁の堕天使 アクラシエル",
+  "reading_jp": "絶縁の堕天使 アクラシエル",
+  "flavor": "",
+  "illustrator": "あおじ",
+  "art": "../../art/printed/G-BT14_025_en.png",
+  "art_jp": "../../art/printed/G-BT14_025_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 9,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17544#0",
+      "_note": "Super mod row G-BT14/025#0 (their card 17544), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:17544#1",
+      "_note": "Super mod row G-BT14/025#1 (their card 17544), imported as is; remapped steps[0].selects[0].filter = 8, steps[0].selects[0].filter_value = 55",
+      "set": {
+        "steps[0].selects[0].filter": 8,
+        "steps[0].selects[0].filter_value": 55
+      },
+      "text": "{AUTO}:[Choose a card from your hand, and put it into your soul] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose one of your units with the darkness ability, and it cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}：[あなたの手札から１枚選び、ソウルに置く]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたの深闇能力を持つユニットを１枚選び、そのバトル中、ヒットされない。",
+      "_hand": true
+    },
+    {
+      "from": "super:17544#2",
+      "set": {
+        "steps[0].costs[1].filter2_value": 0,
+        "keyword": 16,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 1000,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].subject": 70,
+        "circle": 9,
+        "steps[0].costs[1].zone": "0x300082",
+        "steps[0].costs[1].filters": 0,
+        "steps[0].costs[1].filter": 0,
+        "steps[0].costs[1].filter_value": 0,
+        "steps[0].costs[1].filter2": 0
+      },
+      "_note": "[ACT](drop zone: header circle 9, retail D-BT02/110) GB2 (keyword 16) Darkness (1000 / 70); cost: CB1 + 'choose one of your other Akrasiel from your drop zone or soul, bind it' = cost 9 on zone 0x300082 (drop + soul, low 0x82 = other than this card with this card's name, exe oracle low, retail DZ-BT02/061); return this card to your hand (10 on 0x230000)",
+      "text": "{ACT}(Drop zone){GB:2} Darkness (Active if cards have been put into your soul during this turn):[{CB:1} & Choose one of your other \"Fallen Angel of Disconnection, Akrasiel\" from your drop zone or soul, and bind it face up] Return this card to your hand.",
+      "text_jp": "{ACT}【ドロップゾーン】{GB:2}深闇（このターン中、あなたのソウルにカードが置かれているなら有効）：[{CB:1}，あなたの、ドロップゾーンかソウルから他の「絶縁の堕天使 アクラシエル」を１枚選び、表でバインドする]このカードを手札に戻す。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT14_025EN",
+    "base_score": 203
+  }
+}

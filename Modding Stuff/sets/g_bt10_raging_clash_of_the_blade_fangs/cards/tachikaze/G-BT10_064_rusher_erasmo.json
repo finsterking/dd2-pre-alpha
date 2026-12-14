@@ -28,7 +28,7 @@
   "abilities": [
     {
       "from": "super:15726#0",
-      "_note": "Super mod row G-BT10/064#0 (their card 15726), imported as is; remapped steps[2].conditions[0].kind = 59, steps[2].conditions[0].zone = 0, steps[2].conditions[0].subject_value = 0, steps[2].conditions[0].count = 0, steps[2].conditions[0].count_compare = 0, steps[2].effects[0].action = 88, steps[2].effects[0].amount = __STATE1__, steps[2].effects_count = 2, steps[2].effects[1].index = 1, steps[2].effects[1].action = 919, steps[2].effects[1].target = 0x210000",
+      "_note": "Super mod row G-BT10/064#0 (their card 15726), imported as is; remapped steps[2].conditions[0].kind = 59, steps[2].conditions[0].zone = 0, steps[2].conditions[0].subject_value = 0, steps[2].conditions[0].count = 0, steps[2].conditions[0].count_compare = 0, steps[2].effects[0].action = 88, steps[2].effects[0].amount = __STATE1__, steps[2].effects_count = 2, steps[2].effects[1].index = 1, steps[2].effects[1].action = 919, steps[2].effects[1].target = 0x210000, steps[1].selects[0].chooser = 256",
       "clear": [
         "steps[0].effects[0]"
       ],
@@ -53,13 +53,11 @@
     },
     {
       "from": "super:15726#1",
-      "_note": "Super row 15726#1 (their cond 802 count 16 -> gc1.c 1074 'from RC'); the engorged part is lost",
-      "_close": "INEXACT: fires on any retire from RC; 'engorged' needs a g-engine piece (the state at the moment the unit left RC, e.g. 1078 count kept on the card's last instance)",
       "set": {
-        "steps[0].conditions[0].kind": 1074,
-        "steps[0].conditions[0].count": 0,
-        "steps[0].conditions[0].count_compare": 0
+        "steps[0].conditions_count": 0
       },
+      "_note": "Super row 15726#1 (retired from RC, event 144; their cond 802 count 16 'was engorged' dropped)",
+      "_close": "INEXACT: fires on any retire from RC; 'engorged' needs a g-engine piece (the state at the moment the unit left RC, e.g. 1078 count kept on the card's last instance)",
       "text": "{AUTO}:[{SB:1}] When this unit is engorged and retired from {RC}, you may pay the cost. If you do, call this card to an open {RC}.",
       "text_jp": "{AUTO}：[{SB:1}]暴喰状態のこのユニットが{RC}から退却した時、コストを払ってよい。払ったら、このカードをユニットのいない{RC}にコールする。",
       "_hand": true

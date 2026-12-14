@@ -209,9 +209,9 @@ def main():
                     else:
                         sets[key], sets[vk] = (v & 0xFFFF0000) | 2, mine
                 elif t == 9 and val == 0x18000000 and ".conditions[" in key and f.get(key.rsplit(".", 1)[0] + ".kind") == 5:
-                    # their "your vanguard is [Legion]" (kind 5 on 0x20001) -> condition 1006 (this unit, a VC row) / 1013 (G-CB04)
+                    # their "your vanguard is [Legion]" (kind 5 on 0x20001) -> condition 1006 (this unit, a VC row) / 1093 (G-CB04; 1013 = the author's Bomb GC since his 10.6.185, 2026-12-07)
                     b_ = key.rsplit(".", 1)[0]
-                    sets.update({b_ + ".kind": 1006 if f.get("circle") == 1 else 1013, b_ + ".zone": 0, b_ + ".filters": 0,
+                    sets.update({b_ + ".kind": 1006 if f.get("circle") == 1 else 1093, b_ + ".zone": 0, b_ + ".filters": 0,
                                  key: 0, vk: 0})
                 elif t == 9 and isinstance(val, int) and val >> 24 == 0x30:
                     # their "with the Legion ability" -> gc1.c filter 909 (gc1_legion_ids.h; test build) (G-CB02/019, G-EB01/011)
@@ -339,7 +339,7 @@ def main():
                         if n not in GB_KEYWORD:
                             sets["active_value"] = n
                     else:
-                        sets.update({key: 7, base + ".zone": "0x470002"})
+                        sets.update({key: 1095})   # card-fixer 2026-12-05: our GB count condition (kind 7 on 0x470002 missed the VC G unit)
                 else:
                     sets[key] = 1006 if f.get("circle") == 1 else 1093
         # G_GUARD (G-BT07 on, 2026-11-17): their call row (circle 22, event 446, cond 732 = both vanguards grade 3+ and 3 or less
@@ -374,15 +374,15 @@ def main():
             if key.endswith(".action") and v == 916:
                 sets[key] = 88
                 sets[key[:-len("action")] + "amount"] = f"__STATE{f.get(key[:-len('action')] + 'amount')}__"
-                if f.get(key[:-len("action")] + "amount") == 2:   # charging: + gc1.c action 949 amount 2 (events 948 / 949) on the same target
+                if f.get(key[:-len("action")] + "amount") == 2:   # charging: + gc1.c action 1949 amount 2 (events 948 / 949) on the same target
                     st_ = key.split(".effects[")[0]
                     k_ = f.get(st_ + ".effects_count", 1)
                     if k_ < 3:
-                        sets.update({st_ + ".effects_count": k_ + 1, f"{st_}.effects[{k_}].index": k_, f"{st_}.effects[{k_}].action": 949,
+                        sets.update({st_ + ".effects_count": k_ + 1, f"{st_}.effects[{k_}].index": k_, f"{st_}.effects[{k_}].action": 1949,
                                      f"{st_}.effects[{k_}].amount": 2,
                                      f"{st_}.effects[{k_}].target": hex(f.get(key[:-len("action")] + "target", 0x210000))})
                     else:
-                        bad.append("charging row with three effects: no slot for action 949")
+                        bad.append("charging row with three effects: no slot for action 1949")
                 if f.get(key[:-len("action")] + "amount") == 1:   # engorged: + gc1.c action 919 (count + event 915) in the next slot
                     st_ = key.split(".effects[")[0]
                     k_ = f.get(st_ + ".effects_count", 1)
@@ -398,9 +398,9 @@ def main():
                 k_ = f.get(st_ + ".effects_count", 1)
                 if k_ < 3:
                     sets.update({st_ + ".effects_count": k_ + 1, f"{st_}.effects[{k_}].index": k_,
-                                 f"{st_}.effects[{k_}].action": 949, f"{st_}.effects[{k_}].target": "0x210000", f"{st_}.effects[{k_}].amount": 0})   # 949 amount 0 = successful (2 = charging)
+                                 f"{st_}.effects[{k_}].action": 1949, f"{st_}.effects[{k_}].target": "0x210000", f"{st_}.effects[{k_}].amount": 0})   # 949 amount 0 = successful (2 = charging)
                 else:
-                    bad.append("success row with three effects: no slot for action 949")
+                    bad.append("success row with three effects: no slot for action 1949")
             if key.endswith(".kind") and ".conditions[" in key and v == 812:   # "this unit is successful" -> has marker kw 203
                 b_ = key[:-len(".kind")]
                 sets.update({key: 7, b_ + ".filters": 1, b_ + ".filter": 8, b_ + ".filter_value": 203,
@@ -564,7 +564,7 @@ def main():
                             if row_no in moved:
                                 enc.setdefault("set", {})[amt] = moved[row_no]
                                 enc["_note"] += f"; granted row {row_no} -> ours {moved[row_no]}"
-    (HERE / "super_rows.json").write_text(json.dumps(rows) + "\n", encoding="utf-8")
+    (HERE / "super_rows.json").write_text(json.dumps(__import__("author_kw").fix_rows(rows)) + "\n", encoding="utf-8")
     (HERE / "super_import_report.md").write_text(
         "# G-TD11 from the Super mod's rows\n\n" + ", ".join(f"{k}: {v}" for k, v in why.most_common()) + "\n\n"
         + "\n".join(f"- {r}" for r in report) + "\n", encoding="utf-8")
@@ -583,7 +583,7 @@ def main():
     for code in hand.pop("_g_guard", []):       # G guardians: back to the G zone face up after the battle (gguard_test shape)
         hand.setdefault("_hidden", {}).setdefault(code, []).append(G_GUARD_RETURN)
     # written after the STATES / G guardian passes (2026-11-17: written before them, their changes were lost)
-    (HERE / "super_hand.json").write_text(json.dumps(hand, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (HERE / "super_hand.json").write_text(json.dumps(__import__("author_kw").fix_hand(hand), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(", ".join(f"{k}: {v}" for k, v in why.most_common()), f"| {len(hand) - ('_hidden' in hand)} cards with drafts")
 
 

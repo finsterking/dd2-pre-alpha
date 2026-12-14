@@ -14,6 +14,7 @@ import struct
 from pathlib import Path
 
 from . import carddb as cdb
+from . import interp as ip
 
 EXE = cdb.GAME / "VGDD2.exe"
 STACK, STACK_SIZE = 0x7FFF00000000, 0x200000
@@ -146,7 +147,23 @@ def zone_low(exe, low, sel_extra=None):
     return {"low": low, "query_writes": flags, "select_reads": sel_reads, "calls": calls, "stopped": exe.stopped}
 
 
+def mod_unseen(mod):
+    """None, or why none of `mod`'s cards are mod cards in this pool (2026-12-11: a leftover VGSIM_POOL=author made all four exe
+    checks print '0 mod ...' as ok: the add-on pool does not mark our cards as mod cards, so every row was skipped)"""
+    import json
+    import os
+    ids = {x["card_id"] for x in json.loads((cdb.mod_dir(mod) / "data" / "cards.json").read_text(encoding="utf-8-sig"))}
+    if not ids or any(c.mod and c.id in ids for c in cdb.load_db()["cards"].values()):
+        return None
+    return (f"none of {mod}'s {len(ids)} cards is a mod card in this pool (VGSIM_POOL={os.environ.get('VGSIM_POOL') or 'plain'}, "
+            f"VGSIM_EXTRA_MODS={os.environ.get('VGSIM_EXTRA_MODS') or '-'}): nothing would be checked")
+
+
 def main(args):
+    why = mod_unseen(args.mod) if getattr(args, "mod", None) and args.what in ("conditions", "trigfilters", "triggers", "selects") else None
+    if why:
+        print(f"exe {args.what} check: ERROR {why}")
+        return 1
     if args.what == "conditions":
         n, out = check_conditions(getattr(args, "mod", None))
         print(f"exe condition check: {n} mod conditions, {len(out)} the exe does not read as written")
@@ -200,7 +217,7 @@ def main(args):
     return 1
 
 
-# ---- the check-timing gauge rule (2026-11-14, Buddyfight: the game drops every ownerless gauge card) -------------------
+# ---- the check-timing gauge rule (2026-11-14: the game drops every ownerless gauge card) -------------------
 GAUGE_RULE = 0x1400d5df0   # rule check state: fighter gauge list (fighter+0x9E8, 0x1401350d0) -> FightActPutDrop for the bad ones
 
 
@@ -217,7 +234,7 @@ def gauge_rule(exe):
         exe.uc.mem_write(c + 0x48, struct.pack("<Q", arr))
         return c
     rc_unit, dropped_unit = card(zone=3), card(zone=9)
-    cases = {"ownerless (Buddyfight action 314)": card(0x23), "linked to a rear-guard": card(0x23, [rc_unit]),
+    cases = {"ownerless (action 314)": card(0x23), "linked to a rear-guard": card(0x23, [rc_unit]),
              "linked to a unit in the drop": card(0x23, [dropped_unit])}
     lst = exe.alloc(0x20)
     arr = exe.alloc(8 * len(cases))
@@ -299,24 +316,29 @@ def dispatch_tables():
 
 # ---- 2026-11-09 check 1 (notes/vgsim/vgsim_exe_plan_20261109.md): which grade / filter pairs of a selector the exe really uses ----
 BUILD_QUERY, MARK = 0x1400b9740, 77
-QUERY_ADDS = {0x14011bd30, 0x14011bde0, 0x14011ae80, 0x1400bf8f0, 0x1400bf740, 0x14011aeb0}
+GRADE_FILTER_CMP = {18: 1, 19: 2, 20: 3, 21: 4, 22: 5, 23: 6}   # grade filters -> eCompare (>= <= > < == !=)
+QUERY_ADDS = {0x14011bd30, 0x14011bde0, 0x14011ae80, 0x1400bf8f0, 0x1400bf740, 0x14011aeb0,
+              0x14011af00}   # 2026-12-07: + the power criterion (filters 26-31; same shape as the grade one 0x14011aeb0,
+#                               criterion 3): without it every power filter read as dead (G-CMB01/016, G-FC01/050 ...)
 
 
 def selector_use(exe, sel):
     """Run build_card_query on one selector dict (zone, filters, filter[2,3](_value), grade, grade_compare): returns
     (grade used, number of filter pairs that added a criterion)."""
     pairs = [(sel.get(f"filter{s}", 0), sel.get(f"filter{s}_value", 0)) for s in ("", "2", "3")]
-    n = min(sel.get("filters", 0) or 0, 3)
+    n = min(sel.get("filters", 0) or 0, 4)                 # build_card_query loops [sel+4] pairs with no cap: a 4th pair is
+    pairs4 = pairs + [(sel.get("grade", 0), sel.get("grade_compare", 0))]   # the grade slot (interp._pairs; G-CB03/026)
     b = struct.pack("<Ii", sel.get("zone", 0) & 0xFFFFFFFF, n) + b"".join(struct.pack("<II", f & 0xFFFFFFFF, v & 0xFFFFFFFF)
                                                                         for f, v in pairs)
-    b += struct.pack("<ii", MARK, sel.get("grade_compare", 0))     # marker grade: is it handed to any exe helper?
+    b += struct.pack("<ii", sel.get("grade", 0) if n >= 4 else MARK,   # marker grade: is it handed to any exe helper? (a 4th
+                     sel.get("grade_compare", 0))                        # pair keeps its real type: the slot is that pair)
     p = exe.alloc(0x40)
     exe.uc.mem_write(p, b)
     exe.call(BUILD_QUERY, rcx=0, rdx=exe.alloc(0x400), r8=0, r9=p, stack_args=[exe.alloc(0x800)],
              follow=[0x1400b8980, 0x1400b5f50, 0x1400b9060])
     grade_used = any(MARK in regs[1:3] for _s, _t, regs in exe.calls)     # resolver (0x1403175e0) or grade helper (0x1400b1de0)
     adds = [t for _s, t, _r in exe.calls if t in QUERY_ADDS]
-    n -= sum(1 for f, _v in pairs[:n] if (f & 0xFFFF) >= 100)       # filter types 100+ are our engine's (DLL), not the exe's
+    n -= sum(1 for f, _v in pairs4[:n] if (f & 0xFFFF) >= 100)      # filter types 100+ are our engine's (DLL), not the exe's
     return grade_used, len(adds), n
 
 
@@ -342,8 +364,14 @@ def check_selects(mod=None):
                         exe.heap_top = HEAP                    # fresh heap per call: it is only scratch
                         g, adds, pairs = selector_use(exe, sel)
                         n += 1
-                        own_low = (sel.get("zone", 0) & 0xFFFF) >= 0xF2        # our engine's zone lows (DLL), unknown to the exe
-                        if sel.get("grade") and sel.get("grade_compare") and not g and not own_low:
+                        lo_ = sel.get("zone", 0) & 0xFFFF                  # our engine's zone lows (DLL), unknown to the exe:
+                        own_low = lo_ >= 0xF2 or "mod engine" in ip.ZONE_LO.get(lo_, ("",))[0]   # 0xF2+ and the registered
+                        #   ones below (0xE3 dzbt11_e5.c fixed total grade = the select's grade: BT15/007, G-FC03/007)
+                        same_pair = any((sel.get(f"filter{x}", 0) & 0xFFFF) in GRADE_FILTER_CMP and sel.get(f"filter{x}_value") ==
+                                        sel.get("grade") and GRADE_FILTER_CMP[sel.get(f"filter{x}", 0) & 0xFFFF] ==
+                                        sel.get("grade_compare") for x in ("", "2", "3"))   # a grade pair says it already
+                        fourth = (sel.get("filters", 0) or 0) >= 4    # the grade slot is the 4th filter pair, not a grade
+                        if sel.get("grade") and sel.get("grade_compare") and not g and not own_low and not same_pair and not fourth:
                             out.append((c.code, a.index, k, part, i, f"grade {sel.get('grade')} compare "
                                         f"{sel.get('grade_compare')} is never read (zone {sel.get('zone'):#x})"))
                         if adds < pairs:

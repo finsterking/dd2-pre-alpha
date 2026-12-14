@@ -475,7 +475,7 @@
   },
   "2": {
    "from": "super:14902#2",
-   "_note": "Super mod row G-CHB01/013#2 (their card 14902), imported as is; remapped steps[0].conditions[2].filter_value = 416, steps[1].conditions[2].filter_value = 416, keyword = 16, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[1].conditions[0].kind = 7, steps[1].conditions[0].zone = 0x470002",
+   "_note": "Super mod row G-CHB01/013#2 (their card 14902), imported as is; remapped steps[0].conditions[2].filter_value = 416, steps[1].conditions[2].filter_value = 416, keyword = 16, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[1].conditions[0].kind = 7, steps[1].conditions[0].zone = 0x470002; GB gate -> condition 1095 (the game's GB count, VC G unit included; card-fixer 2026-12-05)",
    "set": {
     "steps[0].conditions[2].filter_value": 416,
     "steps[1].conditions[2].filter_value": 416,
@@ -483,7 +483,7 @@
     "steps[0].conditions[0].kind": 0,
     "steps[0].conditions[0].count": 0,
     "steps[0].conditions[0].count_compare": 0,
-    "steps[1].conditions[0].kind": 7,
+    "steps[1].conditions[0].kind": 1095,
     "steps[1].conditions[0].zone": "0x470002"
    }
   }
@@ -1092,9 +1092,22 @@
  "G-CHB01/068": {
   "0": {
    "from": "super:14957#0",
-   "_note": "Super mod row G-CHB01/068#0 (their card 14957), imported as is; remapped steps[0].conditions[0].filter_value = 24168",
+   "_note": "Super mod row G-CHB01/068#0 (their card 14957), imported as is; remapped steps[0].conditions[0].filter_value = 24168; card-fixer 2026-12-06: boosted-unit filter moved from step-0 condition 0 (0x2B, never filtered by the exe) to triggers[0]",
    "set": {
-    "steps[0].conditions[0].filter_value": 24168
+    "steps[0].conditions[0].filter_value": 0,
+    "triggers[0].filters": 1,
+    "triggers[0].filter": 1,
+    "triggers[0].filter_value": 24168,
+    "steps[0].conditions[0].kind": 0,
+    "steps[0].conditions[0].zone": 0,
+    "steps[0].conditions[0].filters": 0,
+    "steps[0].conditions[0].filter": 0,
+    "steps[0].conditions[0].filter2": 0,
+    "steps[0].conditions[0].filter2_value": 0,
+    "steps[0].conditions[0].count": 0,
+    "steps[0].conditions[0].count_compare": 0,
+    "steps[0].conditions[0].grade": 0,
+    "steps[0].conditions[0].grade_compare": 0
    }
   }
  },

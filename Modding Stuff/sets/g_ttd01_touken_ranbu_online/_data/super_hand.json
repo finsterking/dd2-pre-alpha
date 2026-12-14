@@ -1,0 +1,159 @@
+{
+ "G-TTD01/001": {
+  "2": {
+   "from": "super:14723#2",
+   "_note": "Super mod row G-TTD01/001#2 (their card 14723), imported as is; remapped keyword = 148",
+   "set": {
+    "keyword": 148
+   }
+  }
+ },
+ "G-TTD01/002": {
+  "0": {
+   "from": "D-BT05/039#1",
+   "set": {
+    "keyword": 0
+   },
+   "_fallback": true,
+   "_note": "text only: Super row 14724#0 flagged",
+   "_close": "INEXACT: text only (filter 9 0x2000002 in steps[0].conditions[1]: by hand)"
+  }
+ },
+ "_flagged": {
+  "14724#0": {
+   "keyword": 148
+  },
+  "14728#0": {
+   "triggers[0].filter": 907,
+   "triggers[0].filter_value": 124,
+   "keyword": 148
+  }
+ },
+ "G-TTD01/003": {
+  "0": {
+   "from": "super:14725#0",
+   "_note": "Super mod row G-TTD01/003#0 (their card 14725), imported as is"
+  }
+ },
+ "G-TTD01/005": {
+  "0": {
+   "from": "super:14726#0",
+   "_note": "Super mod row G-TTD01/005#0 (their card 14726), imported as is; remapped keyword = 148",
+   "set": {
+    "keyword": 148
+   }
+  }
+ },
+ "_hidden": {
+  "G-TTD01/005": [
+   {
+    "from": "super:14726#1",
+    "_note": "Super mod hidden row G-TTD01/005#1 (granted)",
+    "set": {
+     "steps[0].selects[0].filter_value": 148
+    }
+   }
+  ],
+  "G-TTD01/009": [
+   {
+    "from": "super:14730#2",
+    "_note": "Super mod hidden row G-TTD01/009#2 (granted)",
+    "set": {
+     "steps[0].conditions[0].kind": 6,
+     "steps[0].conditions[0].zone": "0x20001",
+     "steps[0].conditions[0].filters": 1,
+     "steps[0].conditions[0].filter": 8,
+     "steps[0].conditions[0].filter_value": 204,
+     "steps[0].conditions[0].count": 0,
+     "steps[0].conditions[0].count_compare": 0,
+     "steps[1].conditions[0].kind": 6,
+     "steps[1].conditions[0].zone": "0x20001",
+     "steps[1].conditions[0].filters": 1,
+     "steps[1].conditions[0].filter": 8,
+     "steps[1].conditions[0].filter_value": 204,
+     "steps[1].conditions[0].count": 0,
+     "steps[1].conditions[0].count_compare": 0,
+     "steps[1].effects[0].action": 88,
+     "steps[1].effects[0].amount": 3,
+     "steps[1].effects[0].duration": 1,
+     "steps[1].effects[0].target": "0x20001",
+     "keyword": 149
+    }
+   },
+   {
+    "from": "D-BT05/039#1",
+    "set": {
+     "keyword": 204,
+     "kind": 0
+    },
+    "_note": "Homare paid this turn (Touken Ranbu) marker row: keyword 204"
+   }
+  ]
+ },
+ "G-TTD01/006": {
+  "0": {
+   "from": "super:14727#0",
+   "_note": "Super mod row G-TTD01/006#0 (their card 14727), imported as is; remapped keyword = 148",
+   "set": {
+    "keyword": 148
+   }
+  }
+ },
+ "G-TTD01/007": {
+  "0": {
+   "from": "D-BT05/039#1",
+   "set": {
+    "keyword": 0
+   },
+   "_fallback": true,
+   "_note": "text only: Super row 14728#0 flagged",
+   "_close": "INEXACT: text only (numbers our cards never use: event 131135)"
+  }
+ },
+ "G-TTD01/009": {
+  "0": {
+   "from": "super:14730#0",
+   "_note": "Super mod row G-TTD01/009#0 (their card 14730), imported as is"
+  },
+  "1": {
+   "from": "DZ-SS02/009#0",
+   "_note": "retail Masquerade Bunny's CONT hand row (action 206 amount 3): grade +2 while paying for Stride (their action 833)",
+   "_close": "exact: grade 1 + 2 = the retail row's 'as a grade 3'"
+  }
+ },
+ "G-TTD01/010": {
+  "0": {
+   "from": "super:14731#0",
+   "_note": "Super mod row G-TTD01/010#0 (their card 14731), imported as is; remapped keyword = 148",
+   "set": {
+    "keyword": 148
+   }
+  }
+ },
+ "G-TTD01/011": {
+  "0": {
+   "from": "super:14732#0",
+   "_note": "Super mod row G-TTD01/011#0 (their card 14732), imported as is"
+  },
+  "1": {
+   "from": "super:14732#1",
+   "_note": "Super mod row G-TTD01/011#1 (their card 14732), imported as is"
+  }
+ },
+ "G-TTD01/012": {
+  "0": {
+   "from": "super:14733#0",
+   "_note": "Super mod row G-TTD01/012#0 (their card 14733), imported as is"
+  },
+  "1": {
+   "from": "super:14733#1",
+   "_note": "Super mod row G-TTD01/012#1 (their card 14733), imported as is; remapped steps[1].selects[0].filter = 8, steps[1].selects[0].filter_value = 148, steps[2].conditions[0].filter = 913, steps[2].conditions[0].filter_value = 256",
+   "set": {
+    "steps[1].selects[0].filter": 8,
+    "steps[1].selects[0].filter_value": 148,
+    "steps[2].conditions[0].filter": 913,
+    "steps[2].conditions[0].filter_value": 256
+   }
+  }
+ }
+}

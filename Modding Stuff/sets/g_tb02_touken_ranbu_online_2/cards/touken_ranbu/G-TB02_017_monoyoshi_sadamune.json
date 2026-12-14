@@ -1,0 +1,113 @@
+{
+  "code": "G-TB02/017",
+  "id": 27717,
+  "base": "BT09/014",
+  "ability_table": "BT09",
+  "name": "Monoyoshi Sadamune",
+  "name_jp": "物吉貞宗",
+  "reading_jp": "物吉貞宗",
+  "flavor": "",
+  "illustrator": "(C)2015-2016 DMM GAMES/Nitroplus",
+  "art": "../../art/printed/G-TB02_017_en.png",
+  "art_jp": "../../art/printed/G-TB02_017_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 16,
+    "clan": 27,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 49,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14688#0",
+      "_note": "Super mod row G-TB02/017#0 (their card 14688), imported as is",
+      "text": "{CONT}:Sentinel(You may only have up to four cards with \"{CONT}:Sentinel\" in a deck.)",
+      "text_jp": "{CONT}：守護者（守護者はデッキに４枚までしか入れることができない）",
+      "_hand": true
+    },
+    {
+      "from": "super:14688#1",
+      "_note": "Super mod row G-TB02/017#1 (their card 14688), imported as is",
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose one of your vanguards that is being attacked, and that unit cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}：[手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされているヴァンガードを１枚選び、そのバトル中、そのユニットはヒットされない。",
+      "_hand": true
+    },
+    {
+      "from": "super:14688#2",
+      "set": {
+        "keyword": 148,
+        "steps": 3,
+        "steps[1].conditions[0].kind": 6,
+        "steps[1].conditions[0].zone": "0x1e0000",
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].filter": 4,
+        "steps[1].conditions[0].filter_value": 2,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 0,
+        "steps[1].selects_count": 1,
+        "steps[1].selects[0].zone": "0x70003",
+        "steps[1].selects[0].number": "0x10001",
+        "steps[1].effects_count": 1,
+        "steps[1].effects[0].cond_zone": 0,
+        "steps[1].effects[0].cond_filters": 0,
+        "steps[1].effects[0].cond_filter": 0,
+        "steps[1].effects[0].cond_filter_value": 0,
+        "steps[1].effects[0].cond_kind": 0,
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].action": 128,
+        "steps[2].effects_count": 2,
+        "steps[2].effects[0].cond_zone": "0x1e0000",
+        "steps[2].effects[0].cond_filters": 1,
+        "steps[2].effects[0].cond_filter": 4,
+        "steps[2].effects[0].cond_filter_value": 2,
+        "steps[2].effects[0].cond_kind": 5,
+        "steps[2].effects[0].target": "0x1e0000",
+        "steps[2].effects[0].action": 10,
+        "steps[2].effects[1].cond_zone": "0x1e0000",
+        "steps[2].effects[1].cond_filters": 1,
+        "steps[2].effects[1].cond_filter": 4,
+        "steps[2].effects[1].cond_filter_value": 2,
+        "steps[2].effects[1].cond_kind": 6,
+        "steps[2].effects[1].target": "0x1e0000",
+        "steps[2].effects[1].action": 41
+      },
+      "clear": [
+        "steps[1].effects[1]"
+      ],
+      "_note": "Super row 14688#2 rebuilt in three steps: reveal the top card; not a trigger unit -> counter charge 1; a trigger unit -> hand, else -> deck bottom (their action 909 = run row 3 is not ours)",
+      "_close": "exact",
+      "text": "{AUTO}Shinken Hissatsu (Active if you have three or more damage):[{CB:1} & {SB:1}] When this unit is placed on {GC}, you may pay the cost. If you do, reveal the top card of your deck, and if that card is a trigger unit, put it into your hand, and if it is not, put it on the bottom of your deck, and {CC:1}.",
+      "text_jp": "{AUTO}真剣必殺（あなたのダメージが３枚以上で有効）：[{CB:1}，{SB:1}]このユニットが{GC}に登場した時、コストを払ってよい。払ったら、山札の上から１枚公開し、そのカードがトリガーユニットなら、手札に加え、違うなら、そのカードを山札の下に置き、{CC:1}。",
+      "_hand": true
+    },
+    {
+      "from": "super:14688#3",
+      "_note": "Super mod hidden row G-TB02/017#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Touken Danshi - Wakizashi"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GTB02_017EN",
+    "base_score": 109
+  }
+}

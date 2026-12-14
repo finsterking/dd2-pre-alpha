@@ -1,0 +1,70 @@
+{
+  "code": "G-EB03/071",
+  "id": 26271,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Star-vader, Vela Junior Dragon",
+  "name_jp": "星輝兵 ベラジュニア・ドラゴン",
+  "reading_jp": "星輝兵 ベラジュニア・ドラゴン",
+  "flavor": "",
+  "illustrator": "yuukoo009",
+  "art": "../../art/printed/G-EB03_071_en.png",
+  "art_jp": "../../art/printed/G-EB03_071_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 25,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17498#0",
+      "set": {
+        "steps[0].effects[0].action": 281,
+        "steps[0].effects[0].amount": 0
+      },
+      "_note": "[AUTO](RC) when this unit attacks (3), if your opponent has two or more locked cards (kind 7 on 0x10065), your opponent (0x26000e) cannot call grade 0 cards from hand to GC until end of that battle (retail 281, amount = grade 0, duration 2; their 914)",
+      "_close": "exact",
+      "text": "{AUTO}{{RC}}:When this unit attacks, if the number of your opponent's locked cards is two or more, your opponent cannot call grade 0 cards from his or her hand to {GC} until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがアタックした時、相手の呪縛カードが２枚以上なら、そのバトル中、相手は自分の手札からグレード０のカードを{GC}にコールできない。",
+      "_hand": true
+    },
+    {
+      "from": "super:17498#1",
+      "set": {
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].action": 1982,
+        "steps[0].effects[0].target": "0x26000e"
+      },
+      "_note": "F4 rules 2026-12-07 (piece): Super row 17498#1 = CONT on RC, keyword 15 (GB1), their 1314 -> gx_rules.c 1982 on the opponent's player card (0x26000E) = status 627; can_intercept 0x140118650 says no for that player's unit when one of its RCs in the unit's column holds a locked card (+0x5C bit 0x400)",
+      "_close": "exact (checked by the tools, not seen in game)",
+      "text": "{CONT}{{RC}}{GB:1}:Your opponent's units in the same columns as his or her locked cards cannot intercept ({i:37}).",
+      "text_jp": "{CONT}【{RC}】{GB:1}：相手は、自分の呪縛カードと同じ縦列にいるユニットではインターセプトできない。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Dragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "geb03_071",
+    "base_score": 139
+  }
+}

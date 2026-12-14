@@ -28,11 +28,11 @@
   "abilities": [
     {
       "from": "super:7590#0",
-      "_note": "Super mod row G-BT05/058#0 (their card 7590), imported as is; remapped steps[0].conditions[1].filter_value = 291, steps[0].costs[0].filter_value = 291, steps[0].conditions[0].kind = 1013",
+      "_note": "Super mod row G-BT05/058#0 (their card 7590), imported as is; remapped steps[0].conditions[1].filter_value = 291, steps[0].costs[0].filter_value = 291, steps[0].conditions[0].kind = 1013 2026-12-07: Legion condition 1013 -> 1093 (1013 = the author's Bomb-GC count since his 10.6.185; renumber_cond_1013 missed this flat spec value)",
       "set": {
         "steps[0].conditions[1].filter_value": 291,
         "steps[0].costs[0].filter_value": 291,
-        "steps[0].conditions[0].kind": 1013
+        "steps[0].conditions[0].kind": 1093
       },
       "text": "{ACT}{{RC}}{1/TURN}:[{CB:1}-card with \"Brawler\" in its card name] If your vanguard with \"Brawler\" in its card name is Legion, until end of turn, this unit gets \"{AUTO}{{RC}}:When your vanguard's attack hits, this unit gets {POWER}5000 until end of turn.\".",
       "text_jp": "{ACT}【{RC}】{1/TURN}：[{CB:1}-「喧嘩屋」を含むカード]あなたの「喧嘩屋」を含むヴァンガードが双闘しているなら、そのターン中、このユニットは『{AUTO}【{RC}】：あなたのヴァンガードのアタックがヒットした時、そのターン中、このユニットの{POWER}5000。』を得る。",

@@ -1,0 +1,93 @@
+{
+  "code": "G-EB02/037",
+  "id": 26037,
+  "base": "BT05/009",
+  "ability_table": "BT09",
+  "name": "Sacred Tree Dragon, Breakweather Dragon",
+  "name_jp": "聖樹竜 ブレイクウェザー・ドラゴン",
+  "reading_jp": "聖樹竜 ブレイクウェザー・ドラゴン",
+  "flavor": "",
+  "illustrator": "前河悠一",
+  "art": "../../art/printed/G-EB02_037_en.png",
+  "art_jp": "../../art/printed/G-EB02_037_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 59,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:17206#1",
+      "steps": {
+        "0": "super:17206#1:1",
+        "1": "super:17206#1:2"
+      },
+      "set": {
+        "triggers[0].grade": 0,
+        "triggers[0].event": 1955,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps": 2,
+        "circle_count": 1,
+        "circle": 23,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "steps[0].selects[0].zone": "0x5E0001",
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 4,
+        "steps[0].selects[0].filter_value": 1,
+        "steps[1].conditions[0].kind": 61,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].subject_value": 0,
+        "steps[1].conditions[0].count": 5,
+        "steps[1].conditions[0].count_compare": 1,
+        "steps[1].selects_count": 1,
+        "steps[1].effects_count": 3,
+        "steps[1].selects[0].zone": "0x70003",
+        "steps[1].selects[0].number": "0x10001",
+        "steps[1].effects[1].target": "0x1b0000",
+        "steps[1].effects[1].action": 6,
+        "steps[1].effects[1].amount": 0,
+        "steps[1].effects[2].target": 1,
+        "steps[1].effects[2].action": 7,
+        "steps[1].effects[2].amount": 1
+      },
+      "_note": "[AUTO] 'when this unit is put into G zone from VC' = our event 1955 on circle 23 (the Super row's 0x2FC sub 9 is a data slip). Step 0 'choose any number of normal units with different card names from your RC and drop zone, return them to your deck, shuffle': select on zone high 0x5E (RC + drop; their 905 -7 mask 40) + filter 4 = 1, mode 27 (different card names), up to; 105 + 12. Step 1 'if you returned five or more cards' = retail condition 61 (ReturnDeck results >= 5; their kind 51): draw, CC1 (select 0x70003 + 6), SC1 (7)",
+      "_close": "exact",
+      "text": "{AUTO}:When this unit is put into G zone from {VC}, choose any number of normal units with different card names from your {RC} and drop zone, return them to your deck, and shuffle your deck. If you returned five or more cards, draw a card, and {CC:1}/{SC:1}.",
+      "text_jp": "{AUTO}：このユニットが{VC}からＧゾーンに置かれた時、あなたの、{RC}とドロップゾーンから、それぞれ別名のノーマルユニットを好きな枚数選び、山札に戻し、山札をシャッフルする。５枚以上戻したら、１枚引き、{CC:1}/{SC:1}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Forest Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "geb02_037",
+    "base_score": 203
+  }
+}

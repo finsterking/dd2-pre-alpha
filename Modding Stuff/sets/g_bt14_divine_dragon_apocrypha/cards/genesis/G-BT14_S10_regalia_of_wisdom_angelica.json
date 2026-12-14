@@ -1,0 +1,56 @@
+{
+  "code": "G-BT14/S10",
+  "id": 26610,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Regalia of Wisdom, Angelica",
+  "name_jp": "叡智の神器 アンジェリカ",
+  "reading_jp": "叡智の神器 アンジェリカ",
+  "flavor": "",
+  "illustrator": "百瀬寿",
+  "art": "../../art/printed/G-BT14_S10_en.png",
+  "art_jp": "../../art/printed/G-BT14_S10_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 52,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17539#0",
+      "_note": "Super mod row G-BT14/020#0 (their card 17539), imported as is; remapped steps[1].conditions[0].kind = 235, steps[1].conditions[0].zone = 0, steps[1].conditions[0].subject_value = 0",
+      "set": {
+        "steps[1].conditions[0].kind": 235,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].subject_value": 0
+      },
+      "text": "{AUTO}:When this unit is placed on {VC}, choose a normal unit with \"Regalia\" in its card name from your drop zone, and you may put it into your soul. If you do, draw a card.",
+      "text_jp": "{AUTO}：このユニットが{VC}に登場した時、あなたのドロップゾーンから「神器」を含むノーマルユニットを１枚選び、ソウルに置いてよい。置いたら、１枚引く。",
+      "_hand": true
+    },
+    {
+      "from": "super:17539#1",
+      "_note": "Super mod row G-BT14/020#1 (their card 17539), imported as is; remapped triggers[0].filter = 2, triggers[0].filter_value = 58",
+      "set": {
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 58,
+        "steps[1].effects[0].action": 10
+      },
+      "text": "{AUTO}{{VC}}:[{CB:1}] When your G unit with \"Regalia\" in its original card name {i:30}, you may pay the cost. If you do, look at four cards from the top of your deck, put one card from among them into your hand, put one card from among them into your soul, and put the rest into your drop zone.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]あなたの「神器」を元々含むＧユニットが{i:30}した時、コストを払ってよい。払ったら、あなたの山札の上から４枚見て、１枚を手札に加え、１枚をソウルに置き、残りのカードをドロップゾーンに置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT14/020"
+}

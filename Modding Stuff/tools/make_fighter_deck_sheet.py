@@ -17,7 +17,7 @@ import decklog_import as dl  # noqa: E402
 import modtool  # noqa: E402
 import tbb  # noqa: E402
 
-CACHE = GAME / "modloader" / "cache" / "overrides"
+PLAY = dl.GAME_DEFAULT            # 2026-12-02: the play install (its archive holds retail + author + our add-on)
 OUT = HERE.parent / "output" / "reports" / "cpu_fighter_decks.xlsx"
 LEVELS = ("Very Hard", "Hard", "Normal", "Easy")    # achievement.tbb slots [7..10]; Very Hard, Hard, Normal seen by the user, Easy inferred
 NATIONS = {v: k.title() for k, v in modtool.NATIONS.items()}
@@ -26,7 +26,7 @@ FAN = range(47, 57)
 
 
 def recipes(name):
-    t = tbb.Tbb((CACHE / f"table/common/deck_recipe/deck_recipe_{name}.tbb").read_bytes())
+    t = tbb.Tbb(dl.Archive(PLAY).by_path(f"table/common/deck_recipe/deck_recipe_{name}.tbb"))
     out = {}
     for k, r in enumerate(t.sections[0].rows):
         f = struct.unpack("<" + "H" * (len(r) // 2), r)
@@ -35,10 +35,10 @@ def recipes(name):
 
 
 def main():
-    db = dl.CardDB(GAME)
-    names = tbb.Tbb((CACHE / "language/en/table/common/common.mbb").read_bytes()).sections[1]
+    db = dl.CardDB(PLAY)
+    names = tbb.Tbb(dl.Archive(PLAY).by_path("language/en/table/common/common.mbb")).sections[1]
     person = lambda n: names.strings[n - names.first] if 0 <= n - names.first < len(names.strings) else f"Character {n}"
-    rows = [struct.unpack("<12H", r) for r in tbb.Tbb((CACHE / "table/achievement/achievement.tbb").read_bytes()).sections[1].rows]
+    rows = [struct.unpack("<12H", r) for r in tbb.Tbb(dl.Archive(PLAY).by_path("table/achievement/achievement.tbb")).sections[1].rows]
     unknown = set()
 
     def card(i):

@@ -1,0 +1,70 @@
+# G-BT14 from the Super mod's rows
+
+imported: 126, flagged: 61, hidden imported: 17, hidden flagged: 4, auto: stride grade +2: 3, kind count differs: 1
+
+- G-BT14/001 Dragon Deity of Destruction, Gyze: 1 paragraph(s) of kind 1, Super has 2: whole card by hand
+- G-BT14/002 #1 Zeroth Dragon of Zenith Peak, Ultima: 17521#1: numbers our cards never use: action 998, action 1040
+- G-BT14/003 #1 Zeroth Dragon of End of the World, Dust: 17522#1: numbers our cards never use: action 1026, action 1050
+- G-BT14/004 #1 Immortal Holy Sword, Fides: 17523#1: numbers our cards never use: action 1051
+- G-BT14/005 #1 Chronovisor Heritage: 17524#1: numbers our cards never use: action 1052, cost 1033
+- G-BT14/007 #1 Dragabyss, Luard: 17526#1: cond 808 subject_value 4 count 2 cmp 1: no mapping
+- G-BT14/008 #0 Dragfall, Luard: 17527#0: numbers our cards never use: action 936
+- G-BT14/008 #1 Dragfall, Luard: 17527#1: filter 9 value 0x16000001 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT14/010 #1 Evil-eye Vidya Emperor, Shiranui "Rinne": 17529#1: numbers our cards never use: action 921
+- G-BT14/010 #2 Evil-eye Vidya Emperor, Shiranui "Rinne": 17529#2: filter 9 value 0x6a000000 is not a card id (a Super-only meaning: G sentinels' 0x2000002); filter 9 value 0x6a000000 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT14/011 #0 Blazing Demon Stealth Dragon, Shiranui "Zanki": 17530#0: numbers our cards never use: cond 1015
+- G-BT14/011 #1 Blazing Demon Stealth Dragon, Shiranui "Zanki": 17530#1: numbers our cards never use: action 921
+- G-BT14/012 #1 One who Hunts Souls, Balaam: 17531#1: numbers our cards never use: action 1003, action 1027
+- G-BT14/012 #2 One who Hunts Souls, Balaam: 17531#2: numbers our cards never use: action 914
+- G-BT14/013 #0 One who Proceeds Towards Daybreak, Scharhrot: 17532#0: cond 808 subject_value 7 count 1 cmp 1: no mapping
+- G-BT14/014 #0 Chronojet Dragon Z: 17533#0: numbers our cards never use: action 936
+- G-BT14/014 #1 Chronojet Dragon Z: 17533#1: filter 9 value 0x6c000001 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT14/019 #2 Goddess of Mercy, Inanna: 17538#2: numbers our cards never use: action 1028
+- G-BT14/021 #2 Regalia of Frost, Jotun: 17540#2: name part 789 (Regalia of Frost, Jotun / 降霜の神器 ヨトゥン) not in ours
+- G-BT14/024 #1 Evil God Bishop, Gastille: 17543#1: numbers our cards never use: action 1035
+- G-BT14/025 #2 Fallen Angel of Disconnection, Akrasiel: 17544#2: zone low 0x6a: no card of ours uses it (their own meaning); name part 781 (Acrasiel / アクラシエル) not in ours
+- G-BT14/029 #0 Septgal: 17548#0: filter 9 value 0x69001b58 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT14/031 #0 Knight of Favorable Odds, Ascanius: 17550#0: filter 9 value 0x69001b58 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT14/035 #1 Ultimate Regalia of Crimson, Muspell: 17554#1: 905 count of action 981: no number, by hand; cond 808 subject_value 981 count 3 cmp 1: no mapping; numbers our cards never use: action 981
+- G-BT14/037 #1 Goddess of Karmic Wind, Ningal: 17556#1: their cond 1001 (a card was put into your soul this turn by an effect): the number is ours with another meaning, by hand; numbers our cards never use: cond 1001
+- G-BT14/042 #1 Stealth Rogue of Liquidation, Sadatsugu: 17561#1: event 499 with filter 9 0x78000312: no mapping (EV499; sub-event 0); filter 9 value 0x78000312 is not a card id (a Super-only meaning: G sentinels' 0x2000002); numbers our cards never use: action 921
+- G-BT14/043 #1 Darkness Unleashed, Freiheit: 17562#1: cond 808 subject_value 7 count 1 cmp 1: no mapping
+- G-BT14/048 #1 Pulsar, Metal Party Dragon: 17567#1: filter 9 value 0x6d00000a is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT14/052 #0 Knight of Connection, Pictus: 17571#0: their cond 1013 (this unit is on VC / RC): the number is ours with another meaning, by hand; their cond 1013 (this unit is on VC / RC): the number is ours with another meaning, by hand; numbers our cards never use: action 1029, cond 1013
+- G-BT14/053 #0 Big Sword Angel: 17572#0: action 912 amount 0x801 cond_kind 0x10007: no mapping
+- G-BT14/054 #0 Gyoonmy: 17573#0: numbers our cards never use: action 936
+- G-BT14/054 hidden row 1: name part 780 (Gyoonmy / ぎゅーんみー) not in ours
+- G-BT14/055 #1 Blinking Knight, Millius: 17574#1: event 499 with filter 9 0x27000039: no mapping (EV499; sub-event 0); filter 9 value 0x7800030f is not a card id (a Super-only meaning: G sentinels' 0x2000002); numbers our cards never use: action 1032
+- G-BT14/059 #1 Dragwizard, Iucharba: 17578#1: event 499 with filter 9 0x78000314: no mapping (EV499; sub-event 0); filter 9 value 0x78000314 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT14/062 #1 Dragwizard, Vicreau: 17581#1: event 499 with filter 9 0x78000315: no mapping (EV499; sub-event 0); filter 9 value 0x78000315 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT14/065 #1 Goddess of the Abyss, Ereshkigal: 17584#1: numbers our cards never use: action 1030
+- G-BT14/066 #0 Regalia of Poem, Bragi: 17585#0: action 912 amount 0x401 cond_kind 0x10007: no mapping; action 912 amount 0x401 cond_kind 0x10007: no mapping
+- G-BT14/068 #1 Deemed Angel: 17587#1: numbers our cards never use: cond 1017
+- G-BT14/071 #1 Regalia of Dawn, Daylight Angel: 17590#1: cond 808 subject_value 22 count 1 cmp 1: no mapping
+- G-BT14/072 #2 Tinkling Angel: 17591#2: numbers our cards never use: cond 1017
+- G-BT14/079 #0 Stealth Dragon, Ouzai: 17598#0: numbers our cards never use: cond 1014
+- G-BT14/084 #0 Baleful Repressor: 17603#0: numbers our cards never use: action 914
+- G-BT14/087 #0 Revolting Bolt: 17606#0: event 499 with filter 9 0x7800030c: no mapping (EV499; sub-event 0); filter 9 value 0x7800030c is not a card id (a Super-only meaning: G sentinels' 0x2000002); their cond 1001 (a card was put into your soul this turn by an effect): the number is ours with another meaning, by hand; numbers our cards never use: cond 1001
+- G-BT14/095 #1 Pulsar, Crash Monkey: 17614#1: event 499 with filter 9 0x7800030d: no mapping (EV499; sub-event 0); filter 9 value 0x7800030d is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT14/100 #0 Shadow Elemental, Bikkun: 17619#0: numbers our cards never use: cond 814
+- G-BT14/S02 #1 Dragabyss, Luard: 17624#1: cond 808 subject_value 4 count 2 cmp 1: no mapping
+- G-BT14/S03 #0 Dragfall, Luard: 17625#0: numbers our cards never use: action 936
+- G-BT14/S03 #1 Dragfall, Luard: 17625#1: filter 9 value 0x16000001 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT14/S05 #1 Evil-eye Vidya Emperor, Shiranui "Rinne": 17627#1: numbers our cards never use: action 921
+- G-BT14/S05 #2 Evil-eye Vidya Emperor, Shiranui "Rinne": 17627#2: filter 9 value 0x6a000000 is not a card id (a Super-only meaning: G sentinels' 0x2000002); filter 9 value 0x6a000000 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT14/S06 #0 Blazing Demon Stealth Dragon, Shiranui "Zanki": 17628#0: numbers our cards never use: cond 1015
+- G-BT14/S06 #1 Blazing Demon Stealth Dragon, Shiranui "Zanki": 17628#1: numbers our cards never use: action 921
+- G-BT14/S07 #1 One who Hunts Souls, Balaam: 17629#1: numbers our cards never use: action 1003, action 1027
+- G-BT14/S07 #2 One who Hunts Souls, Balaam: 17629#2: numbers our cards never use: action 914
+- G-BT14/S08 #0 One who Proceeds Towards Daybreak, Scharhrot: 17630#0: cond 808 subject_value 7 count 1 cmp 1: no mapping
+- G-BT14/S09 #0 Chronojet Dragon Z: 17631#0: numbers our cards never use: action 936
+- G-BT14/S09 #1 Chronojet Dragon Z: 17631#1: filter 9 value 0x6c000001 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT14/S11 #2 Regalia of Frost, Jotun: 17633#2: name part 789 (Regalia of Frost, Jotun / 降霜の神器 ヨトゥン) not in ours
+- G-BT14/S12 #1 Evil God Bishop, Gastille: 17634#1: numbers our cards never use: action 1035
+- G-BT14/SR01 #1 Zeroth Dragon of Zenith Peak, Ultima: 17635#1: numbers our cards never use: action 998, action 1040
+- G-BT14/SR02 #1 Zeroth Dragon of Inferno, Drachma: 17636#1: numbers our cards never use: action 1328
+- G-BT14/SR03 #1 Zeroth Dragon of Destroy Star, Stark: 17637#1: numbers our cards never use: action 687
+- G-BT14/SR03 hidden row 2: numbers our cards never use: cond 454
+- G-BT14/SR04 #1 Zeroth Dragon of End of the World, Dust: 17638#1: numbers our cards never use: action 1026, action 1050
+- G-BT14/SR06 hidden row 2: numbers our cards never use: action 1303
+- G-BT14/SR06 hidden row 3: numbers our cards never use: action 424

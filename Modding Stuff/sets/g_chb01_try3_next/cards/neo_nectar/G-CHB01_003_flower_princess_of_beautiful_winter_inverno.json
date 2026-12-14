@@ -36,13 +36,15 @@
     {
       "from": "super:14891#1",
       "set": {
-        "steps[0].effects_count": 0
+        "steps[0].effects_count": 0,
+        "steps[1].selects[0].zone": "0x5e0001",
+        "steps[2].effects[0].target": "0x1b0000",
+        "steps[2].effects[0].action": 6
       },
       "clear": [
         "steps[0].effects[0]"
       ],
-      "_note": "Super row 14891#1 without their 905 step: [SB1] up to five normal units from the drop zone to the deck, shuffle; if five were returned (cond 51 == 5) CC1 + SC1",
-      "_close": "INEXACT: only the drop zone is offered; the text's rear-guards cannot be chosen (no select over RC + drop zone)",
+      "_note": "[SB1] up to five normal units (filter 4 = 1) in total from your RC and drop zone (zone high 0x5E = RC + drop) back to the deck (105), shuffle; if five were returned (cond 51 == 5): CC1 (6 FightActCounterCharge on the chosen face-down damage card 0x70003, as retail BT02/048#0; the Super's 128 is not exe-proven) + SC1",
       "text": "{ACT}{{VC}}{1/TURN}:[{SB:1}] Choose up to five normal units in total from your {RC} and drop zone, return them to your deck, and shuffle your deck. If you returned five cards, {CC:1}/{SC:1}.",
       "text_jp": "{ACT}【{VC}】{1/TURN}：[{SB:1}]あなたの、{RC}とドロップゾーンからノーマルユニットを合計５枚まで選び、山札に戻し、山札をシャッフルする。５枚戻したら、{CC:1}/{SC:1}。",
       "_hand": true

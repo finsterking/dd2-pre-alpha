@@ -1,0 +1,102 @@
+{
+  "code": "G-BT11/018",
+  "id": 25518,
+  "base": "BT01/035",
+  "ability_table": "BT09",
+  "name": "Rikudo Stealth Dragon, Gehourakan",
+  "name_jp": "六道忍竜 ゲホウラカン",
+  "reading_jp": "六道忍竜 ゲホウラカン",
+  "flavor": "",
+  "illustrator": "タカヤマトシアキ",
+  "art": "../../art/printed/G-BT11_018_en.png",
+  "art_jp": "../../art/printed/G-BT11_018_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 2,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16179#0",
+      "_note": "Super mod row G-BT11/018#0 (their card 16179), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "[G Guardian](Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "【Ｇガーディアン】（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンに表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[あなたの手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:16179#1",
+      "set": {
+        "keyword": 0,
+        "steps[0].selects[0].zone": "0x30010",
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 22,
+        "steps[0].selects[0].filter_value": 1,
+        "steps[0].selects[0].filter2": 0,
+        "steps[0].selects[0].filter2_value": 0,
+        "steps[0].effects[0].action": 15,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].action": 2,
+        "steps[0].effects[1].amount": 5000,
+        "steps[0].effects[1].duration": 2
+      },
+      "_note": "2026-12-07 F6 flow (by hand; Super 16179#1's frame): AUTO on event 6 'this unit is placed on GC' (it is a G guardian), optional, cost CB1 + SB1. Choose one of your opponent's grade 1 rear-guards in the back row (0x30010 = RC + opponent's back row, filter 22 = grade 1) -> retire (15); this unit gets [Shield] +5000 until end of that battle (retail D-SD02/007). Row #3 is the Dominate marker (keyword 21). Exe: FightActMoveGuardian (176) moves a unit to its OWNER's GC (vgsim move_guardian; event 466 'your opponent's unit moves to GC'), so 290 + 176 would put the dominated unit on the attacker's own GC.",
+      "_close": "INEXACT (shortcut): the chosen unit is retired at once instead of being dominated onto your GC until the battle ends (it still leaves the back row, so its boost ends); its shield is counted as a fixed +5000 on this unit (a grade 1's usual shield). Checked by the tools, not seen in game",
+      "_hand": true,
+      "text": "Dominate-{AUTO}:[{CB:1} & {SB:1}] When this unit is placed on {GC}, you may pay the cost. If you do, choose one of your opponent's grade 1 rear-guards in his or her back row, dominate it, and move it to your {GC}. (It is regarded as your guardian until end of that battle)",
+      "text_jp": "支配-{AUTO}：[{CB:1}，{SB:1}]このユニットが{GC}に登場した時、コストを払ってよい。払ったら、相手の後列のグレード１のリアガードを１枚選び、支配し、あなたの{GC}に移動させる。（そのバトル中はあなたのガーディアンとして扱う）"
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 21
+      },
+      "_close": "exact",
+      "_note": "Dominate marker row: keyword 21 (filter 8 = 21 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT11_018EN",
+    "base_score": 163
+  }
+}

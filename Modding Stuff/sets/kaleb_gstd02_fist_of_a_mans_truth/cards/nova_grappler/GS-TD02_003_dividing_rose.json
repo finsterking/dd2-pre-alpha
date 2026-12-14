@@ -1,0 +1,116 @@
+{
+  "code": "GS-TD02/003",
+  "id": 27923,
+  "base": "BT09/034",
+  "ability_table": "BT09",
+  "name": "Dividing Rose",
+  "name_jp": "Dividing Rose",
+  "reading_jp": "Dividing Rose",
+  "flavor": "",
+  "illustrator": "天城望",
+  "art": "../../art/printed/GS-TD02_003_en.png",
+  "art_jp": "../../art/printed/GS-TD02_003_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 58,
+    "rarity": 7,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-PR/186#0",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "entries": {
+        "steps[1].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[1].effects[0]": "DZ-BT07/046#1:steps[0].effects[1]"
+      },
+      "set": {
+        "steps[0].conditions_count": 0,
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter": 932,
+        "steps[0].selects[0].filter_value": 0,
+        "steps": 2,
+        "steps[1].conditions_count": 1,
+        "steps[1].costs_count": 0,
+        "steps[1].selects_count": 0,
+        "steps[1].effects_count": 1,
+        "steps[1].conditions[0].kind": 59,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].filters": 0,
+        "steps[1].conditions[0].filter": 0,
+        "steps[1].conditions[0].filter_value": 0,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 0,
+        "steps[1].effects[0].target": "0x210000",
+        "steps[1].effects[0].action": 65,
+        "steps[1].effects[0].amount": 2,
+        "steps[1].effects[0].duration": 1
+      },
+      "_note": "D-PR/186#0 (RC, this unit's attack hits a vanguard: retire one of the opponent's rear-guards) without its soul condition, select filter 932 (kaleb_clan.c: the lowest power); step 1: kind 59 (this ability retired a card) -> action 65 schedules hidden row #2 (DZ-BT07/046#2: at the end of that turn, retire this unit)",
+      "_close": "exact (filter 932, kaleb_clan.c)",
+      "text": "{AUTO}{{RC}}:When this unit's attack hits a vanguard, choose one of your opponent's rear-guards with the lowest power, and retire it. If a unit was retired, at the end of the turn, retire this unit.",
+      "text_jp": "{AUTO}{{RC}}:When this unit's attack hits a vanguard, choose one of your opponent's rear-guards with the lowest power, and retire it. If a unit was retired, at the end of the turn, retire this unit.",
+      "_hand": true
+    },
+    {
+      "from": "D-BT04/001#2",
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "steps[0].effects_count": 1,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].conditions[0].kind": 2790,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 1,
+        "steps[0].conditions[0].count_compare": 1,
+        "keyword": 15,
+        "steps[0].conditions_count": 1
+      },
+      "_note": "D-BT04/001#2 (RC 1/Turn, your vanguard attacks: STAND this unit) with [CB1] instead of [SB1], without its +5000 per card; + condition 2790 (one or more Point Counters); Generation Break 1 = keyword 15",
+      "_close": "exact (condition 2790)",
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]"
+      },
+      "text": "{AUTO}{{RC}}{1/TURN}{GB:1}:When your vanguard attacks, if you have one or more Point Counters, {COST}[{CB:1}], {STAND} this unit.",
+      "text_jp": "{AUTO}{{RC}}{1/TURN}{GB:1}:When your vanguard attacks, if you have one or more Point Counters, {COST}[{CB:1}], {STAND} this unit.",
+      "_hand": true
+    },
+    {
+      "from": "DZ-BT07/046#2",
+      "_note": "row #2: scheduled by #0 (end of that turn, retire this unit)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid",
+      "Hero"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "",
+    "base_score": 209
+  }
+}

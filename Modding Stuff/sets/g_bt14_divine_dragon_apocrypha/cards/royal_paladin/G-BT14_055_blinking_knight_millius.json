@@ -1,0 +1,93 @@
+{
+  "code": "G-BT14/055",
+  "id": 26455,
+  "base": "BT03/036",
+  "ability_table": "BT09",
+  "name": "Blinking Knight, Millius",
+  "name_jp": "瞬きの騎士 ミーリウス",
+  "reading_jp": "瞬きの騎士 ミーリウス",
+  "flavor": "",
+  "illustrator": "増田幹生",
+  "art": "../../art/printed/G-BT14_055_en.png",
+  "art_jp": "../../art/printed/G-BT14_055_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17574#0",
+      "_note": "Super mod row G-BT14/055#0 (their card 17574), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:17574#1",
+      "steps": {
+        "2": "super:17574#1:1"
+      },
+      "clear": [
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "triggers[0].filter": 8,
+        "triggers[0].filter_value": 57,
+        "steps[1].selects[0].filter_value": 416,
+        "triggers[0].event": 28,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].kind": 0,
+        "steps[1].selects[0].number": "0x10001",
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].action": 11,
+        "steps[1].effects_count": 1,
+        "steps[2].selects[0].filter_value": 416,
+        "steps[2].selects[0].number": "0x10001",
+        "steps[2].effects[0].target": "0x1b0000",
+        "steps[2].effects[0].action": 22,
+        "steps[2].effects_count": 1,
+        "steps[3].effects[0].target": 1,
+        "steps[3].effects[0].action": 12,
+        "steps[3].effects_count": 1,
+        "steps": 4
+      },
+      "_note": "'When an attack hits during the battle that this unit boosted' = retail event 28; 'a unit with the brave ability' = kind 5 on 0x2b0000 (the boosted unit) + filter 8 = 57; cost: this unit into your soul; look at ten (9); their 1032 by hand: up to one Altmile card (part 416) of the looked cards revealed into your hand (11), up to one more into your soul (22); shuffle (12)",
+      "_close": "near: the two picks are separate 'up to one' choices (you may put the only revealed card into the soul instead of the hand)",
+      "text": "{AUTO}{{RC}}:[Put this unit into your soul] When an attack hits during the battle that this unit boosted ({i:38}) a unit with the brave ability, you may pay the cost. If you do, look at ten cards from the top of your deck, reveal up to two cards with \"Altmile\" in their card names from among them, put one of the revealed cards into your hand, put one of the revealed cards into your soul, and shuffle your deck. (If you revealed only one card, put it into your hand)",
+      "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]このユニットが勇敢能力を持つユニットをブーストしたバトル中、アタックがヒットした時、コストを払ってよい。払ったら、あなたの山札の上から10枚見て、「アルトマイル」を含むカードを２枚まで公開し、１枚を手札に加え、１枚をソウルに置き、山札をシャッフルする。（１枚だけ公開したなら、手札に加える）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT14_055EN",
+    "base_score": 203
+  }
+}

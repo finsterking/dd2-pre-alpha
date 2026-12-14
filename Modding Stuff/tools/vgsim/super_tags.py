@@ -3,7 +3,9 @@
 The DLL builds the Lua prelude `local A = { {id,"name",12 numbers,ty=..,...}, ... }` per deck (writer rva 0x234210,
 decompile in output/super_dll_re/out/root_typed.c). Part of each row comes from the game's card data and a text
 analyser (dynamic); this module rebuilds the STATIC part: every field the DLL copies from its own tables, in the
-order it prints them. Layout (Ghidra base 0x2b5e90000):
+order it prints them. Every build moves the tables, so locate() finds them by shape (lea target + sorted ids + the
+row count as a nearby imm32; ALIAS_SPAN from the repeated `x - 899 < SPAN` check). Layout of the 11-15 DLL
+(Ghidra base 0x2b5e90000; FIX54 12-02: same row formats, 28,196 ids, alias span 899..32767):
 
   T1 0x2b63124a0  6028 x 0x50  id u32; mu sx uc sb lk uf up mr mk bz bc u8 (+4..+0xe); sr lr pr cd s16 (+0x10..+0x16);
                                lg ul s8 (+0x18,+0x19); sc dd ts tp u16 (+0x1a..+0x20); ak[12] s8 (+0x22);
@@ -21,6 +23,7 @@ ru cr, cl, trp, dv, ra, dr, zr, vs, rf. `cs` is printed only in the DLL's second
 
     cd "Modding Stuff/tools"
     python -E -X utf8 -m vgsim.super_tags [dll] [out.json]   # -> output/super_dll_re/super_tags.json + .lua
+    python -E -X utf8 -m vgsim.super_tags "F:/DD2 Super mod/dinput8.dll" "F:/DD2 Super Mod Data/cpu_ai/card_tags/super_tags.json"
 """
 from __future__ import annotations
 
@@ -30,8 +33,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-DLL = ROOT / "output" / "super_dll_re" / "super_dinput8.dll"
-GB = 0x2b5e90000
+DLL = ROOT / "output" / "super_dll_re" / "super_dinput8.dll"  # the 11-15 DLL (super_ai.py emulates this one)
+GB = 0x2b5e90000  # its image base; the constants below are ITS layout, kept as the locate() regression reference
 
 T1, T1_N = 0x2b63124a0, 0x178c
 T2, T2_N = 0x2b62ec040, 0x703
@@ -50,14 +53,16 @@ class Image:
         raw = Path(path).read_bytes()
         pe = struct.unpack_from("<I", raw, 0x3c)[0]
         nsec, optsize = struct.unpack_from("<H", raw, pe + 6)[0], struct.unpack_from("<H", raw, pe + 20)[0]
-        self.secs = []
+        self.gb = struct.unpack_from("<Q", raw, pe + 24 + 24)[0]
+        self.secs, self.named = [], {}
         for i in range(nsec):
             o = pe + 24 + optsize + 40 * i
             vsize, va, rsize, roff = struct.unpack_from("<IIII", raw, o + 8)
             self.secs.append((va, max(vsize, rsize), raw[roff:roff + rsize]))
+            self.named[raw[o:o + 8].rstrip(b"\0").decode("latin1")] = self.secs[-1]
 
     def rd(self, va, n):
-        rva = va - GB
+        rva = va - self.gb
         for sva, size, data in self.secs:
             if sva <= rva < sva + size:
                 b = data[rva - sva:rva - sva + n]
@@ -70,6 +75,115 @@ class Image:
     def cstr(self, va):
         b = self.rd(va, 64)
         return b[:b.index(0)].decode("latin1")
+
+
+def locate(img):
+    """Find every table in THIS DLL by shape, not by fixed address (offsets move with each Super mod build).
+
+    A table = an .rdata address the code loads with `lea r, [rip+X]` whose rows (fixed stride) have sorted ids, and
+    whose row count n (or n-1, the binary search's hi) is an imm32 `mov` within 0x600 bytes of one of those leas."""
+    import bisect
+    from collections import defaultdict
+    tva, tsize, text = img.named[".text"]
+    rva_, rsize, _ = img.named[".rdata"]
+    lea, ipos, ival = defaultdict(list), [], []
+    for i in range(len(text) - 7):
+        b = text[i]
+        if b in (0x48, 0x4c) and text[i + 1] == 0x8d and (text[i + 2] & 0xc7) == 5:
+            t = tva + i + 7 + struct.unpack_from("<i", text, i + 3)[0]
+            if rva_ <= t < rva_ + rsize:
+                lea[t].append(tva + i)
+        if 0xb8 <= b <= 0xbf:
+            ipos.append(tva + i)
+            ival.append(struct.unpack_from("<I", text, i + 1)[0])
+    rd = lambda rva, fmt: struct.unpack_from(fmt, img.rd(img.gb + rva, struct.calcsize(fmt)))
+
+    def near_imm(t, vals, d=0x600):
+        for p in lea[t]:
+            for q in range(bisect.bisect_left(ipos, p - d), bisect.bisect_right(ipos, p + d)):
+                if ival[q] in vals:
+                    return True
+        return False
+
+    def run(t, stride, fmt, strict, maxid=65535):
+        prev = n = 0
+        while t + (n + 1) * stride <= rva_ + rsize:
+            v = rd(t + n * stride, fmt)[0]
+            if v > maxid or v < prev or (strict and (v == prev and n or v == 0)):
+                break
+            prev, n = v, n + 1
+        return n
+
+    def tables(stride, fmt, strict, ok=lambda t, n: True):
+        out = []
+        for t in sorted(lea):
+            n = run(t, stride, fmt, strict)
+            if n >= 200 and near_imm(t, (n - 1, n)) and ok(t, n):
+                out.append((t, n))
+        return out
+
+    def one(name, found):
+        if len(found) != 1:
+            raise ValueError(f"super_tags.locate: {name} candidates {[(hex(t), n) for t, n in found]}")
+        return found[0]
+
+    def contiguous(t, n):  # blob index rows: u16 id, u16 len, u32 off with off[k+1] >= off[k] + len[k]
+        rows = [rd(t + 8 * k, "<HHI") for k in range(n)]
+        return all(rows[k + 1][2] >= rows[k][2] + rows[k][1] for k in range(n - 1))
+
+    loc = {}
+    for name, stride in (("T1", 0x50), ("T2", 0x28), ("T3", 0xc), ("D_IDS", 4)):
+        found = tables(stride, "<I", True)
+        probed = [(t, n) for t, n in found if near_imm(t, (rd(t + (n - 1) // 2 * stride, "<I")[0],))]
+        loc[name] = one(name, probed if len(found) > 1 and probed else found)  # probe = the search's first mid key
+    d_ids, d_n = loc["D_IDS"]
+    cp = tables(4, "<H", False, lambda t, n: t != d_ids and run(t, 4, "<I", True, 1 << 31) < n)
+    loc["CPID"] = max(cp, key=lambda x: x[1])  # shortcut: biggest u16-pair table near its count, re-check if tags look off
+    blobs = tables(8, "<H", False, contiguous)
+    alias = [x for x in tables(8, "<I", False) if not contiguous(*x)]
+    a0 = max(alias, key=lambda x: x[1])
+    if any(img.rd(img.gb + t, 8 * n) != img.rd(img.gb + a0[0], 8 * a0[1]) for t, n in alias if n == a0[1]):
+        raise ValueError("super_tags.locate: alias table copies differ")
+    loc["ALIAS"] = a0
+    blob_rows = []
+    for t, n in sorted(blobs, key=lambda x: min(lea[x[0]])):  # A, B, C = the order the writer's code reads them
+        end = t + 8 * n
+        data = min(x for x in lea if x >= end)
+        last = rd(t + 8 * (n - 1), "<HHI")
+        assert data - end < 0x40 and data + last[2] + last[1] <= rva_ + rsize, hex(t)
+        blob_rows.append((t, n, data))
+    if len(blob_rows) != 3:
+        raise ValueError(f"super_tags.locate: {len(blob_rows)} blob tables, expected 3")
+    loc["BLOBS"] = blob_rows
+    near = sorted(lea)  # the offsets / data leas are not always close to the id search
+    offs = [x for x in near if x + 4 * d_n < rva_ + rsize and rd(x, "<I")[0] == 0 and rd(x + 4 * d_n, "<I")[0]
+            and all(rd(x + 4 * k, "<I")[0] <= rd(x + 4 * k + 4, "<I")[0] for k in range(d_n))]
+    d_off = one("D_OFF", [(x, d_n + 1) for x in offs])[0]
+    d_size = rd(d_off + 4 * d_n, "<I")[0]
+    d_data = one("D_DATA", [(x, d_size) for x in near if x + d_size <= d_off and d_off - (x + d_size) < 0x40])[0]
+    loc["D"] = (d_ids, d_off, d_data, d_n)
+    def tag_names_at(x):  # char *[26] whose entries 1..3 are "ax" "ay" "pa"
+        try:
+            return all(img.cstr(rd(x + 8 * k, "<Q")[0]) == s for k, s in ((1, "ax"), (2, "ay"), (3, "pa")))
+        except ValueError:
+            return False
+    names = [x for x in sorted(lea) if tag_names_at(x)]
+    loc["TAG_NAMES"] = one("TAG_NAMES", [(x, 26) for x in names])[0]
+    import re
+    from collections import Counter
+    span = Counter()  # alias ids: `lea r, [x - 899]; cmp r, SPAN-1` repeated at every id check
+    for m in re.finditer(re.escape(struct.pack("<i", -899)), text):
+        w = text[m.end():m.end() + 12]
+        for k in range(len(w) - 5):
+            o = k + 1 if w[k] == 0x3d else k + 2 if w[k] == 0x81 and w[k + 1] >= 0xf8 else None
+            if o is not None and o + 4 <= len(w):
+                span[struct.unpack_from("<I", w, o)[0]] += 1
+    g = img.gb
+    return {"ALIAS_SPAN": span.most_common(1)[0][0] + 1,
+            "T1": (g + loc["T1"][0], loc["T1"][1]), "T2": (g + loc["T2"][0], loc["T2"][1]),
+            "T3": (g + loc["T3"][0], loc["T3"][1]), "CPID": (g + loc["CPID"][0], loc["CPID"][1]),
+            "BLOBS": [(g + t, n, g + d) for t, n, d in loc["BLOBS"]],
+            "D": (g + d_ids, g + d_off, g + d_data, d_n), "ALIAS": (g + a0[0], a0[1]), "TAG_NAMES": g + loc["TAG_NAMES"]}
 
 
 def _varint(b, i):
@@ -206,7 +320,15 @@ def _bsearch(img, base, n, stride, cid, fmt="<I"):
 
 def extract(dll=DLL):
     img = Image(dll)
-    names = [None] + [img.cstr(img.u("<Q", TAG_NAMES + 8 * k)[0]) for k in range(1, 0x19)]
+    loc = locate(img)
+    T1, T1_N = loc["T1"]
+    T2, T2_N = loc["T2"]
+    T3, T3_N = loc["T3"]
+    CPID, CPID_N = loc["CPID"]
+    BLOBS = loc["BLOBS"]
+    D_IDS, D_OFF, D_DATA, D_N = loc["D"]
+    ALIAS, ALIAS_N = loc["ALIAS"]
+    names = [None] + [img.cstr(img.u("<Q", loc["TAG_NAMES"] + 8 * k)[0]) for k in range(1, 0x19)]
     cards = {}
 
     def card(cid):
@@ -292,7 +414,7 @@ def extract(dll=DLL):
         alias.setdefault(a, b & 0x7fffffff)
 
     def blob_d(cid):
-        for key in (cid, alias.get(cid) if 899 <= cid < 899 + 0x779e else None):
+        for key in (cid, alias.get(cid) if 899 <= cid < 899 + loc["ALIAS_SPAN"] else None):
             if key is None:
                 return None
             r = d_ids.get(key)

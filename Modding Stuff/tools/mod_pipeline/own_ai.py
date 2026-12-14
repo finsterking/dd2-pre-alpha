@@ -32,10 +32,15 @@ DECKS = {247: ("standard", 98), 248: ("standard", 99), 249: ("standard", 99), 29
          691: ("vintage", 99), 292: ("vintage", 99), 296: ("vintage", 99),     # 292 / 296: Misaki's Minerva / Yggdrasil
          720: ("vintage", 99), 721: ("vintage", 99),      # add_cpu_anime.py: Leon 69
          297: ("vintage", 99),     # Tristen 59 GoldenKnight (vintage G, RP DLC only: addon_fighters.RP_EXTRA)
-         722: ("vintage", 99)}     # Leon 69 Anger-boil (vintage G, Tristen's pack only: addon_fighters.ADDON_EXTRA)
-MOD = GAME / "mods" / "own_cpu_ai"
+         722: ("vintage", 99),     # Leon 69 Anger-boil (vintage G, Tristen's pack only: addon_fighters.ADDON_EXTRA)
+         # 1.8.41 deck trainer (RP DLC: addon_fighters.RP_EXTRA): Tristen 723-725, Matt 726-729, Hao 730-733
+         **{r: ("vintage", 99) for r in range(723, 734)},
+         # 2026-12-13 vintage NPCs (notes/ai/vintage_npc_decks_20261213.md): the user's real decks as extra CPU FIGHT decks,
+         # Kenji / Kamui / spare decks 734-741, story NPCs 742-755 (story decks 130-146 untouched; addon_fighters.ADDON_EXTRA)
+         **{r: ("vintage", 99) for r in range(734, 756)}}
+MOD = GAME / "Modding Stuff" / "source" / "mods" / "own_cpu_ai"
 OUT = MOD / "resources" / "lua" / "fight_ai"
-SHARED_AI = GAME / "mods" / "shared" / "resources" / "lua" / "fight_ai"
+SHARED_AI = GAME / "Modding Stuff" / "source" / "mods" / "shared" / "resources" / "lua" / "fight_ai"
 EXE_SHA = "e5a4d4bbecd8d403235b90e549beacaa0b1319f716b7398211070985bcf226e1"
 
 

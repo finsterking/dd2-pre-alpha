@@ -1,0 +1,76 @@
+{
+  "code": "G-BT11/075",
+  "id": 25575,
+  "base": "BT04/072",
+  "ability_table": "BT09",
+  "name": "Dragon Dancer, Nilda",
+  "name_jp": "ドラゴンダンサー ニルダ",
+  "reading_jp": "ドラゴンダンサー ニルダ",
+  "flavor": "",
+  "illustrator": "吉村健一郎",
+  "art": "../../art/printed/G-BT11_075_en.png",
+  "art_jp": "../../art/printed/G-BT11_075_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16350#0",
+      "_note": "Super mod row G-BT11/075#0 (their card 16350), imported as is",
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "text": "{AUTO}{{RC}}:Blaze (At the beginning of each of your attacks, if you have more rear-guards than your opponent, your vanguard becomes blazing until end of turn)",
+      "text_jp": "{AUTO}【{RC}】：竜炎（あなたの各アタックの開始時、リアガードが相手より多いなら、そのターン中、あなたのヴァンガードを竜炎状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:16350#1",
+      "_note": "Super mod row G-BT11/075#1 (their card 16350), imported as is; remapped triggers[0].filter = 8, triggers[0].filter_value = 53, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "triggers[0].filter": 8,
+        "triggers[0].filter_value": 53,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{{RC}}{GB:1}:[Put this unit on the bottom of your deck] When the attack of your unit with the blaze ability hits a vanguard, if your vanguard is blazing, you may pay the cost. If you do, {CC:1}, choose one of your opponent's rear-guards, and retire it.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[このユニットを山札の下に置く]あなたの竜炎能力を持つユニットのアタックがヴァンガードにヒットした時、あなたのヴァンガードが竜炎状態なら、コストを払ってよい。払ったら、{CC:1}し、相手のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "super:16350#2",
+      "_note": "Super mod hidden row G-BT11/075#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "GBT11_075EN",
+    "base_score": 243
+  }
+}

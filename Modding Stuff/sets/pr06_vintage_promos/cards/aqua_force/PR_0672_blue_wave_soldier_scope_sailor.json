@@ -28,13 +28,13 @@
   "abilities": [
     {
       "from": "super:17411#0",
-      "_note": "Super mod row PR/0672#0 (their card 17411), imported as is; remapped triggers[0].filter_value = 450, triggers[0].filter2 = 0, triggers[0].filter2_value = 0, steps[0].selects[0].filter_value = 450, steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002",
+      "_note": "Super mod row PR/0672#0 (their card 17411), imported as is; remapped triggers[0].filter_value = 450, triggers[0].filter2 = 0, triggers[0].filter2_value = 0, steps[0].selects[0].filter_value = 450, steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002; GB gate -> condition 1095 (the game's GB count, VC G unit included; card-fixer 2026-12-05)",
       "set": {
         "triggers[0].filter_value": 450,
         "triggers[0].filter2": 0,
         "triggers[0].filter2_value": 0,
         "steps[0].selects[0].filter_value": 450,
-        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].kind": 1095,
         "steps[0].conditions[0].zone": "0x470002"
       },
       "text": "{AUTO}{{RC}}{GB:1}:[{SB:1} & Return this unit to your hand] When your vanguard with \"Blue Wave\" in its card name {STAND}, you may pay the cost. If you do, choose one of your units with \"Blue Wave\" in its card name, and it gets {POWER}4000 until end of turn.",

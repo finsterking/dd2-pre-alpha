@@ -279,7 +279,7 @@ class FixedApproximations(unittest.TestCase):
 
 
 class LegionCampaignRest(unittest.TestCase):
-    def test_tester_fox_power_then_retired_at_end_of_turn(self):
+    def test_tester_fox_power_then_stays_at_end_of_turn(self):
         g = game(V)
         set_vg(g, 0, cid("PR/0140"))
         rg = put(g, 0, any_card(clan=24, grade=1), "BL")
@@ -291,7 +291,9 @@ class LegionCampaignRest(unittest.TestCase):
         self.assertEqual(g.power(rg, battle_bonus=False) - base, 4000)
         finish_battle(g)
         end_turn(g)
-        self.assertNotEqual(g.pos_of(rg), "BL")
+        # 2026-12-05 vgsim-lead: a delayed end-of-turn row's retire retired nobody in every game seen (165938 / 111835,
+        # test_oracle_20261204.DelayedRowRetiresNothing): the unit stays
+        self.assertEqual(g.pos_of(rg), "BL")
 
     def test_ohirume_declares_right_soul_charge_face_up_and_draw(self):
         g = game(V)

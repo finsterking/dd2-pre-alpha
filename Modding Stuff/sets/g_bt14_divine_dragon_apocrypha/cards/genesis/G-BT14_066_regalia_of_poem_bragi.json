@@ -1,0 +1,68 @@
+{
+  "code": "G-BT14/066",
+  "id": 26466,
+  "base": "BT09/029",
+  "ability_table": "BT09",
+  "name": "Regalia of Poem, Bragi",
+  "name_jp": "詩章の神器 ブラギ",
+  "reading_jp": "詩章の神器 ブラギ",
+  "flavor": "",
+  "illustrator": "喜久屋めがね",
+  "art": "../../art/printed/G-BT14_066_en.png",
+  "art_jp": "../../art/printed/G-BT14_066_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 52,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17585#0",
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002",
+        "steps[0].conditions[1].filter_value": 58,
+        "steps[0].selects[0].filter_value": 58,
+        "steps[1].effects[0].cond_zone": 0,
+        "steps[1].effects[0].cond_grade": 0,
+        "steps[1].effects[0].cond_kind": 0,
+        "steps[1].effects[0].action": 347,
+        "steps[1].effects[0].amount": 1,
+        "steps[1].effects[0].amount2": 3000,
+        "steps[1].effects[1].cond_zone": 0,
+        "steps[1].effects[1].cond_grade": 0,
+        "steps[1].effects[1].cond_kind": 0,
+        "steps[1].effects[1].action": 347,
+        "steps[1].effects[1].amount": 1,
+        "steps[1].effects[1].amount2": 3000
+      },
+      "_note": "GB1, placed on RC (2), Regalia vanguard: choose up to two Regalia cards from your drop zone, into your soul (22); choose one of your vanguards; 'that unit and this unit get +3000 until end of turn for each card put with this effect' = retail action 347 (power + amount2 per PutSoul result of this ability) on the chosen vanguard and on this unit",
+      "text": "{AUTO}{GB:1}:When this unit is placed on {RC}, if you have a vanguard with \"Regalia\" in its card name, choose up to two cards with \"Regalia\" in their card names from your drop zone, put them into your soul, choose one of your vanguards, and that unit and this unit get {POWER}3000 until end of turn for each card put with this effect.",
+      "text_jp": "{AUTO}{GB:1}：このユニットが{RC}に登場した時、あなたの「神器」を含むヴァンガードがいるなら、あなたのドロップゾーンから「神器」を含むカードを２枚まで選び、ソウルに置き、あなたのヴァンガードを１枚選び、この効果で置かれたカード１枚につき、そのターン中、そのユニットとこのユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT14_066EN",
+    "base_score": 139
+  }
+}

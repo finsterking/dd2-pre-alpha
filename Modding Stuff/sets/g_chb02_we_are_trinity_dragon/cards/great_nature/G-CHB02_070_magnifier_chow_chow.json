@@ -28,12 +28,13 @@
   "abilities": [
     {
       "from": "super:15533#0",
-      "_note": "Super mod row G-CHB02/070#0 (their card 15533), imported as is; remapped steps[0].conditions[0].kind = 1074, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "_note": "Super row 15533#0: [SB1] your unit retired from RC: draw (1/turn)",
       "set": {
-        "steps[0].conditions[0].kind": 1074,
+        "steps[0].conditions[0].kind": 0,
         "steps[0].conditions[0].count": 0,
         "steps[0].conditions[0].count_compare": 0
       },
+      "_close": "INEXACT: any of your units retired from RC counts; 'successful' (their 802 count 14) is not checked (the Success marker row leaves with the unit)",
       "text": "{AUTO}{{RC}}{1/TURN}:[{SB:1}] When your successful unit is retired from {RC}, you may pay the cost. If you do, draw a card.",
       "text_jp": "{AUTO}【{RC}】{1/TURN}：[{SB:1}]あなたの達成状態のユニットが{RC}から退却した時、コストを払ってよい。払ったら、１枚引く。",
       "_hand": true

@@ -1,0 +1,71 @@
+{
+  "code": "G-TB02/015",
+  "id": 27715,
+  "base": "BT09/021",
+  "ability_table": "BT09",
+  "name": "Hizamaru",
+  "name_jp": "膝丸",
+  "reading_jp": "膝丸",
+  "flavor": "",
+  "illustrator": "(C)2015-2016 DMM GAMES/Nitroplus",
+  "art": "../../art/printed/G-TB02_015_en.png",
+  "art_jp": "../../art/printed/G-TB02_015_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 16,
+    "clan": 27,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 45,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14686#0",
+      "_note": "Super mod row G-TB02/015#0 (their card 14686), imported as is; remapped keyword = 148, steps[0].conditions[1].kind = 1011, steps[0].conditions[1].count = 0, steps[0].conditions[1].count_compare = 0",
+      "set": {
+        "keyword": 148,
+        "steps[0].conditions[1].kind": 1011,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0
+      },
+      "text": "{CONT}{{RC}}Shinken Hissatsu (Active if you have three or more damage):During your turn, this unit gets {POWER}2000, and \"{AUTO}{{RC}}{1/TURN}{GB:2}:When your drive check reveals a grade 3 card, {STAND} this unit.\".",
+      "text_jp": "{CONT}【{RC}】真剣必殺（あなたのダメージが３枚以上で有効）：あなたのターン中、このユニットの{POWER}2000し、『{AUTO}【{RC}】{1/TURN}{GB:2}：あなたのドライブチェックでグレード３のカードがでた時、このユニットを{STAND}する。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:14686#1",
+      "_note": "Super mod hidden row G-TB02/015#1 (granted); card-fixer 2026-12-06 (alpha round 2): B7 triggers[0] event 269 (this unit's drive check) -> 303 (your drive check)",
+      "set": {
+        "keyword": 16,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "triggers[0].event": 327983
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Touken Danshi - Tachi"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GTB02_015EN",
+    "base_score": 109
+  }
+}

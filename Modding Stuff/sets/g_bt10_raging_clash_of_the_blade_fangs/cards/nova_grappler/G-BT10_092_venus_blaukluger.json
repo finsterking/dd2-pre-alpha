@@ -27,13 +27,32 @@
   "copies": 4,
   "abilities": [
     {
-      "from": "D-BT05/039#1",
+      "from": "super:15753#0",
       "set": {
-        "keyword": 0
+        "triggers[0].join": 1,
+        "triggers[0].scope": 1,
+        "triggers[0].event": 33,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 907,
+        "triggers[0].filter_value": 124,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].index": 0,
+        "steps[0].conditions[0].kind": 1026,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 2,
+        "steps[0].conditions[0].filter_value": 260,
+        "steps[0].conditions[0].filter2": 0,
+        "steps[0].conditions[0].filter2_value": 0,
+        "steps[0].conditions[0].subject": 0,
+        "steps[0].conditions[0].subject_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
       },
-      "_fallback": true,
-      "_note": "text only: Super row 15753#0 flagged",
-      "_close": "INEXACT: text only (event 499 with filter 9 0x780002fa: no mapping (EV499; sub-event 12); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002))",
+      "_note": "Super row 15753#0 (RC, GB1 = keyword 15, 1/turn = flags 1): 'when your other rear-guard {STAND}s' = event 33 (your OTHER unit stands by an ability; trigger filter 907 = 0x7C: it is on an RC); 'due to the effect of your vanguard with Blau' = condition 1026 (by your vanguard's ability, filter pair 2 = 260 on that vanguard); {STAND} this unit (17), +3000 until end of turn (1)",
       "text": "{AUTO}{{RC}}{1/TURN}{GB:1}:When your other rear-guard {STAND} due to the effect of your vanguard with \"Blau\" in its card name, {STAND} this unit, and it gets {POWER}3000 until end of turn.",
       "text_jp": "{AUTO}【{RC}】{1/TURN}{GB:1}：あなたの「ブラウ」を含むヴァンガードの効果で、他のあなたのリアガードが{STAND}した時、このユニットを{STAND}し、そのターン中、{POWER}3000。",
       "_hand": true

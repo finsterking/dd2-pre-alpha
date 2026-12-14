@@ -1,0 +1,88 @@
+{
+  "code": "G-EB02/041",
+  "id": 26041,
+  "base": "BT08/014",
+  "ability_table": "BT09",
+  "name": "Repeated Cultivation Maiden, Leslie",
+  "name_jp": "連作の乙女 レズリー",
+  "reading_jp": "連作の乙女 レズリー",
+  "flavor": "",
+  "illustrator": "菊屋シロウ",
+  "art": "../../art/printed/G-EB02_041_en.png",
+  "art_jp": "../../art/printed/G-EB02_041_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17210#0",
+      "_note": "Super mod row G-EB02/041#0 (their card 17210), imported as is; remapped triggers[0].event = 64, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 1, triggers[0].filter2 = 0, triggers[0].filter2_value = 0, triggers[0].filter_value = 26041",
+      "set": {
+        "triggers[0].event": 64,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[0].filter_value": 26041
+      },
+      "text": "Bloom-{AUTO}{{RC}}{1/TURN}:When your other unit with the same card name as this unit is placed on {RC}, you may {SC:1}.",
+      "text_jp": "開花-{AUTO}【{RC}】{1/TURN}：このユニットと同名のあなたの他のユニットが{RC}に登場した時、{SC:1}してよい。",
+      "_hand": true
+    },
+    {
+      "from": "super:17210#1",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 0,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 8,
+        "triggers[0].filter_value": 52,
+        "steps[0].selects_count": 1,
+        "steps[0].selects[0].zone": "0x2b0000",
+        "steps[0].selects[0].number": 5,
+        "steps[1].selects[0].zone": "0x5001f"
+      },
+      "_note": "[AUTO](RC) GB1 [SB2 & retire this unit] at the end of the battle this unit boosted (21) a unit with the bloom ability (kind 5 on the boosted unit 0x2b0000, filter 8 = 52), you may pay. 'Search your deck for up to one card with the same card name as the unit that was boosted': step 0 select = the boosted unit itself (0x2b0000, mode 5 all of them: no prompt), step 1 deck zone 0x5001f = the same name as the last card chosen in select 0 (their 905 -6); call it, shuffle",
+      "_close": "exact",
+      "text": "{AUTO}{{RC}}{GB:1}:[{SB:2} & Retire this unit] At the end of the battle that this unit boosted ({i:38}) a unit with the bloom ability, you may pay the cost. If you do, search your deck for up to one card with the same card name as the unit that was boosted ({i:38}), call it to {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[{SB:2}，このユニットを退却させる]このユニットが開花能力を持つユニットをブーストしたバトルの終了時、コストを払ってよい。払ったら、あなたの山札から、ブーストされたユニットと同名のカードを１枚まで探し、{RC}にコールし、山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "geb02_041",
+    "base_score": 208
+  }
+}

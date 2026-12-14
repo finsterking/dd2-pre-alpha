@@ -1,4 +1,4 @@
-"""vgsim.row_circles (gfix-checker-2 2026-11-21): a circle-22 row on event 955 (Thunderbolt's shape) is found; the G
+"""vgsim.row_circles (gfix-checker-2 2026-11-21): a circle-22 row on event 1955 (Thunderbolt's shape) is found; the G
 guardian call row (311) and a circle-23 row are not."""
 import unittest
 from types import SimpleNamespace as NS

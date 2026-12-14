@@ -1,0 +1,69 @@
+{
+  "code": "G-TB02/018",
+  "id": 27718,
+  "base": "BT09/002",
+  "ability_table": "BT09",
+  "name": "Tonbokiri Toku",
+  "name_jp": "蜻蛉切 特",
+  "reading_jp": "蜻蛉切 特",
+  "flavor": "",
+  "illustrator": "(C)2015-2016 DMM GAMES/Nitroplus",
+  "art": "../../art/printed/G-TB02_018_en.png",
+  "art_jp": "../../art/printed/G-TB02_018_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 16,
+    "clan": 27,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 48,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14689#0",
+      "_note": "Super row 14689#0 (GB1, Shinken Hissatsu, CB2: a vanguard of yours and this unit get row 1 until end of turn, action 88)",
+      "_close": "exact (row 1: retail action 281)",
+      "set": {
+        "keyword": 148,
+        "steps[0].conditions[0].kind": 1095,
+        "steps[0].conditions[0].zone": "0x470002"
+      },
+      "text": "{ACT}{{RC}}{GB:1}(Active if you have one or more face up G units in total on your {VC} or G zone)Shinken Hissatsu (Active if you have three or more damage):[{CB:2}] Choose one of your vanguards, until end of turn, that unit and this unit get \"{AUTO}{{VC}/{RC}}:When this unit attacks a vanguard, until end of that battle, your opponent cannot call grade 0 cards from hand to {GC}.\".",
+      "text_jp": "{ACT}【{RC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）真剣必殺（あなたのダメージが３枚以上で有効）：[{CB:2}]あなたのヴァンガードを１枚選び、そのターン中、そのユニットとこのユニットに『{AUTO}【{VC}/{RC}】：このユニットがヴァンガードにアタックした時、そのバトル中、相手はグレード０のカードを自分の手札から{GC}にコールできない。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:14689#1",
+      "set": {
+        "steps[0].effects[0].action": 281,
+        "steps[0].effects[0].amount": 0
+      },
+      "_note": "granted row 1 (VC / RC): when this unit attacks a vanguard, until end of that battle your opponent cannot call grade 0 cards from hand to GC: retail action 281 = status 0x96 CannotNormalCallGuardianGradeEqual (grade == amount 0, retail BT02/017#0), their target 0x26000e kept",
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Touken Danshi - Yari"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GTB02_018EN",
+    "base_score": 109
+  }
+}

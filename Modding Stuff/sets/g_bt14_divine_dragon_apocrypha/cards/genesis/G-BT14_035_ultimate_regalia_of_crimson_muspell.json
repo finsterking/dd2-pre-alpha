@@ -1,0 +1,86 @@
+{
+  "code": "G-BT14/035",
+  "id": 26435,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Ultimate Regalia of Crimson, Muspell",
+  "name_jp": "紅蓮の究極神器 ムスペル",
+  "reading_jp": "紅蓮の究極神器 ムスペル",
+  "flavor": "",
+  "illustrator": "タダ",
+  "art": "../../art/printed/G-BT14_035_en.png",
+  "art_jp": "../../art/printed/G-BT14_035_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 52,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:17554#1",
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "steps[0].effects[0].action": 20,
+        "steps[1].selects[0].number": "0x3bc0001",
+        "steps[2].conditions[0].kind": 1080,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].subject_value": 0,
+        "steps[2].conditions[0].count": 3,
+        "steps[2].conditions[0].count_compare": 1
+      },
+      "_note": "[ACT](VC) 1/turn, cost: a face-down G zone card face up; 'Soul Blast any number of cards' = choose any number of your soul (as the Super row) and put them into the drop zone (their 981 = retail 20); 'choose one of your rear-guards for each card' = select count number 956 (the cards this ability put into the drop zone), +4000 until end of turn; 'if you Soul Blast three or more' = our condition 1080 (those cards, three or more): draw or Counter Charge 1 (the Super row's choice)",
+      "_close": "near: the soul cards go to the drop zone by action 20, not as a Soul Blast (no Soul Blast act: Soul Blast events / history are not written, e.g. 'when this card is Soul-Blasted' AUTOs do not trigger)",
+      "text": "{ACT}{{VC}}{1/TURN}:[Choose a face down card from your G zone, and turn it face up] [Soul-Blast] any number of cards, choose one of your rear-guards for each card [Soul-Blast], and they get {POWER}4000 until end of turn. If you [Soul-Blast] three or more cards, draw a card or {CC:1}.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[あなたのＧゾーンから裏のカードを１枚選び、表にする]好きな枚数【ソウルブラスト】し、【ソウルブラスト】されたカード１枚につき、あなたのリアガードを１枚選び、そのターン中、{POWER}4000。３枚以上【ソウルブラスト】したら、１枚引くか{CC:1}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT14_035EN",
+    "base_score": 139
+  },
+  "choices": [
+    {
+      "ability": 1,
+      "step": 2,
+      "options": [
+        {
+          "en": "Draw a card.",
+          "jp": "１枚引く"
+        },
+        {
+          "en": "Counter Charge 1.",
+          "jp": "カウンターチャージ１"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "code": "G-BT11/098",
+  "id": 25598,
+  "base": "BT09/101",
+  "ability_table": "BT09",
+  "name": "Pulsar, Bling Hawk",
+  "name_jp": "刻獣 ブリング・ホーク",
+  "reading_jp": "刻獣 ブリング・ホーク",
+  "flavor": "",
+  "illustrator": "funbolt",
+  "art": "../../art/printed/G-BT11_098_en.png",
+  "art_jp": "../../art/printed/G-BT11_098_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 13,
+    "race2": 127,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16371#0",
+      "steps": {
+        "2": "super:16371#0:1"
+      },
+      "set": {
+        "steps[1].conditions[0].filter": 0,
+        "steps[1].conditions[0].filter_value": 0,
+        "steps": 3,
+        "steps[0].selects_count": 0,
+        "steps[0].effects[0].target": "0x190001",
+        "steps[0].effects[0].target_number": 1,
+        "steps[0].effects[0].action": 9,
+        "steps[0].effects[0].amount": 0,
+        "steps[1].conditions_count": 0,
+        "steps[1].costs_count": 0,
+        "steps[1].selects_count": 1,
+        "steps[1].selects[0].index": 0,
+        "steps[1].selects[0].zone": "0x1a0000",
+        "steps[1].selects[0].number": "0x10001",
+        "steps[1].effects_count": 1,
+        "steps[1].effects[0].index": 0,
+        "steps[1].effects[0].action": 49,
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].amount": 0,
+        "steps[1].effects[0].duration": 0,
+        "steps[2].conditions[0].zone": "0x1b0000",
+        "steps[2].conditions[0].filters": 1,
+        "steps[2].conditions[0].filter": 7,
+        "steps[2].conditions[0].filter_value": 127,
+        "steps[2].conditions[0].filter2": 0,
+        "steps[2].conditions[0].filter2_value": 0
+      },
+      "clear": [
+        "steps[0].selects[0]"
+      ],
+      "_note": "Super row 16371#0: bind the top card face up as look (9) + choose from the looked-at cards (0x1A) + bind (49); if it (0x1b) is a Zodiac Time Beast, their step 1 (now step 2)",
+      "_close": "exact",
+      "text": "{AUTO}:When this unit is placed on {GC}, you may bind the top card of your deck face up. If that card is a <<Zodiac Time Beast>>, choose up to one of your <<Gear Colossus>>, and it gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}：このユニットが{GC}に登場した時、あなたの山札の上から１枚を表でバインドしてよい。そのカードが〈十二支刻獣〉なら、あなたの〈ギアコロッサス〉を１枚まで選び、そのバトル中、{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Beast",
+      "Zodiac Time Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT11_098EN",
+    "base_score": 139
+  }
+}

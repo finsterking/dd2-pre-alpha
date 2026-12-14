@@ -45,7 +45,7 @@ def main():
         del args[k:k + 2]
     mod, target, *sets = args
     cid, idx = (int(x) for x in target.split("#"))
-    root = GAME / "mods" / mod
+    root = GAME / "Modding Stuff" / "source" / "mods" / mod
     path = root / "compiled" / "ability_rows.bin"
     data = bytearray(path.read_bytes())
     for k in range(0, len(data), ROW):

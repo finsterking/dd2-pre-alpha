@@ -1,0 +1,69 @@
+{
+  "code": "G-EB03/004",
+  "id": 26204,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Genesis Dragon, Integral Messiah",
+  "name_jp": "創世竜 インテグラル・メサイア",
+  "reading_jp": "創世竜 インテグラル・メサイア",
+  "flavor": "",
+  "illustrator": "百瀬寿",
+  "art": "../../art/printed/G-EB03_004_en.png",
+  "art_jp": "../../art/printed/G-EB03_004_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 62,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:17431#1",
+      "_note": "Super mod row G-EB03/004#1 (their card 17431), imported as is",
+      "text": "{AUTO}:When this unit is placed on {VC}, if the number of face up <<Messiah>> in your G zone is three or more, all fighters return all of the cards in their hands to their decks and shuffle them, and draw five cards.",
+      "text_jp": "{AUTO}：このユニットが{VC}に登場した時、あなたのＧゾーンに表の〈メサイア〉が３枚以上なら、すべてのファイターは手札すべてを山札に戻してシャッフルし、５枚引く。",
+      "_hand": true
+    },
+    {
+      "from": "super:17431#2",
+      "_note": "Super mod row G-EB03/004#2 (their card 17431), imported as is; remapped steps[1].conditions[0].kind = 1085, steps[1].conditions[0].zone = 0, steps[1].conditions[0].subject_value = 0",
+      "set": {
+        "steps[1].conditions[0].kind": 1085,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].subject_value": 0
+      },
+      "text": "{AUTO}{{VC}}:[{CB:1} & Choose a face down card from your G zone, and turn it face up] When this unit attacks, you may pay the cost. If you do, unlock all of your locked cards, and if you unlocked three or more, {SC:1}, draw a card, and this unit gets {POWER}10000.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}，あなたのＧゾーンから裏のカードを１枚選び、表にする]このユニットがアタックした時、コストを払ってよい。払ったら、あなたの呪縛カードすべてを解呪し、３枚以上解呪したら、{SC:1}し、１枚引き、このユニットの{POWER}10000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Messiah"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "geb03_004",
+    "base_score": 139
+  }
+}

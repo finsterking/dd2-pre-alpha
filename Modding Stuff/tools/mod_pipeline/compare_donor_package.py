@@ -14,7 +14,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 GAME = HERE.parents[2]
-MODS = GAME / "mods"
+MODS = GAME / "Modding Stuff" / "source" / "mods"
 CARD_ROW, ABILITY_ROW = 172, 7144
 
 

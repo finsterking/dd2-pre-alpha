@@ -1,0 +1,111 @@
+{
+  "code": "GS-TD02/017",
+  "id": 27937,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Uncanny Dragon King, Azhdabalk",
+  "name_jp": "Uncanny Dragon King, Azhdabalk",
+  "reading_jp": "Uncanny Dragon King, Azhdabalk",
+  "flavor": "",
+  "illustrator": "羽山晃平",
+  "art": "../../art/printed/GS-TD02_017_en.png",
+  "art_jp": "../../art/printed/GS-TD02_017_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 71,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}(Released when both fighters' vanguards are grade 3 or greater!)-Stride Step-[Choose cards from your hand with a total grade sum of 3 or greater, and discard them] {i:30} this card on your {VC} from face down. (When this card strides, it gains the power and card name of one heart card. At the end of the turn, return this unit face up)",
+      "text_jp": "{i:30}(Released when both fighters' vanguards are grade 3 or greater!)-Stride Step-[Choose cards from your hand with a total grade sum of 3 or greater, and discard them] {i:30} this card on your {VC} from face down. (When this card strides, it gains the power and card name of one heart card. At the end of the turn, return this unit face up)",
+      "_hand": true
+    },
+    {
+      "from": "D-BT07/090#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "DZ-BT06/FFR18#1:steps[0].costs[0]",
+        "steps[0].costs[1]": "DZ-BT06/FFR18#1:steps[0].costs[1]",
+        "steps[1].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[1].effects[0]": "BT09/012#1:steps[0].effects[0]",
+        "steps[2].effects[0]": "BT09/012#1:steps[0].effects[0]",
+        "steps[2].effects[1]": "D-BT07/090#0:steps[0].effects[0]"
+      },
+      "set": {
+        "circle_count": 1,
+        "circle": 1,
+        "flags": 1,
+        "steps[0].conditions_count": 1,
+        "steps[0].costs_count": 2,
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x30007",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 912,
+        "steps[0].conditions[0].filter_value": 1,
+        "steps[0].conditions[0].count": 1,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps[0].effects[0].target": 1,
+        "steps[0].effects[0].action": 2790,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].amount2": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps": 3,
+        "steps[1].conditions_count": 1,
+        "steps[1].effects_count": 1,
+        "steps[1].conditions[0].kind": 7,
+        "steps[1].conditions[0].zone": "0x30007",
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].filter": 912,
+        "steps[1].conditions[0].filter_value": 1,
+        "steps[1].conditions[0].count": 2,
+        "steps[1].conditions[0].count_compare": 1,
+        "steps[1].effects[0].target": 1,
+        "steps[1].effects[0].action": 2790,
+        "steps[1].effects[0].amount": 0,
+        "steps[1].effects[0].amount2": 0,
+        "steps[1].effects[0].duration": 0,
+        "steps[2].effects_count": 2,
+        "steps[2].effects[0].target": "0x200000",
+        "steps[2].effects[0].action": 17,
+        "steps[2].effects[0].amount": 0,
+        "steps[2].effects[0].amount2": 0,
+        "steps[2].effects[0].duration": 0,
+        "steps[2].effects[1].target": "0x200000",
+        "steps[2].effects[1].action": 1,
+        "steps[2].effects[1].amount": 2797,
+        "steps[2].effects[1].duration": 2
+      },
+      "_note": "D-BT07/090#0 (your rear-guard attacks: event 176; target 0x200000 = that unit) on VC, 1/Turn, [CB1 & turn a G zone card face up] (DZ-BT06/FFR18#1): one Point Counter per {REST} front row rear-guard, counted BEFORE the stand (steps 0 / 1: count >= 1 / >= 2 on zone 0x30007 + gc1.c filter 912 = {REST}); step 2: STAND it, number 2797 (3000 per Point Counter) until end of battle",
+      "_close": "exact (action 2790 + number 2797). shortcut: step 0's '>= 1 rested front row RG' cancels the ability when none is rested (a front row attacker is always rested; only a back row attacker could miss it)",
+      "text": "{AUTO}{{VC}}{1/TURN}:When your rear-guard attacks, {COST}[{CB:1} & Choose a face down card from your G zone, and turn it face up], put a Point Counter on one of your point keepers for each of your {REST} front row rear-guards. Then choose one of your attacking rear-guards, {STAND} it, and it gets {POWER}3000 for each of your Point Counters until end of battle.",
+      "text_jp": "{AUTO}{{VC}}{1/TURN}:When your rear-guard attacks, {COST}[{CB:1} & Choose a face down card from your G zone, and turn it face up], put a Point Counter on one of your point keepers for each of your {REST} front row rear-guards. Then choose one of your attacking rear-guards, {STAND} it, and it gets {POWER}3000 for each of your Point Counters until end of battle.",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Space Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "",
+    "base_score": 209
+  }
+}

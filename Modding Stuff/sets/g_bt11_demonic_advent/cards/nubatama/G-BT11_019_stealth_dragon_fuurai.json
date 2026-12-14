@@ -1,0 +1,89 @@
+{
+  "code": "G-BT11/019",
+  "id": 25519,
+  "base": "BT01/068",
+  "ability_table": "BT09",
+  "name": "Stealth Dragon, Fuurai",
+  "name_jp": "忍竜 フウライ",
+  "reading_jp": "忍竜 フウライ",
+  "flavor": "",
+  "illustrator": "lack",
+  "art": "../../art/printed/G-BT11_019_en.png",
+  "art_jp": "../../art/printed/G-BT11_019_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 2,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16180#0",
+      "_note": "Super mod row G-BT11/019#0 (their card 16180), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[2].conditions[0].kind = 45, steps[2].conditions[0].zone = 0, steps[2].conditions[0].subject_value = 0, steps[2].conditions[0].count = 0, steps[2].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[2].conditions[0].kind": 45,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].subject_value": 0,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].conditions[0].count_compare": 0
+      },
+      "text": "{ACT}{{RC}}{1/TURN}{GB:1}:{SB:1} Choose a card from your opponent's drop zone, your opponent calls that card to his or her open {RC}, and at the end of that turn, retire that unit.",
+      "text_jp": "{ACT}【{RC}】{1/TURN}{GB:1}：[{SB:1}]相手のドロップゾーンから１枚選び、相手はそのカードをユニットのいない自分の{RC}にコールし、そのターンの終了時、そのユニットを退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "super:16180#1",
+      "set": {
+        "steps[0].conditions[1].filter_value": 470,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "triggers[0].event": 63,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "_note": "Super row 16180#1 (their 499 sub-event 26) on event 63 (your other unit attacks): RC GB1, Shiranui vanguard: +2000 EOT",
+      "_close": "INEXACT: event 63 hears your own units only (a dominated opponent's unit attacking during your turn is not heard)",
+      "text": "{AUTO}{{RC}}{GB:1}:When another unit attacks during your turn, if you have a vanguard with \"Shiranui\" in its card name, this unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：あなたのターン中、他のユニットがアタックした時、あなたの「シラヌイ」を含むヴァンガードがいるなら、そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:16180#2",
+      "_note": "Super mod hidden row G-BT11/019#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT11_019EN",
+    "base_score": 183
+  }
+}

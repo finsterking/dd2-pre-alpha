@@ -27,13 +27,31 @@
   "copies": 4,
   "abilities": [
     {
-      "from": "D-BT05/039#1",
+      "from": "super:15705#0",
       "set": {
-        "keyword": 0
+        "steps[0].selects[0].filter_value": 25143,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "triggers[0].join": 2,
+        "triggers[0].event": 64,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter_value": 25143,
+        "triggers[1].join": 2,
+        "triggers[1].event": 910,
+        "triggers[1].filters": 1,
+        "triggers[1].filter": 1,
+        "triggers[1].filter_value": 25143,
+        "steps[0].selects[0].zone": "0x130001",
+        "steps[0].selects[0].filters": 1,
+        "steps[0].selects[0].filter2": 0,
+        "steps[0].selects[0].filter2_value": 0
       },
-      "_fallback": true,
-      "_note": "text only: Super row 15705#0 flagged",
-      "_close": "INEXACT: text only (event 499 with filter 9 0x780002fc: no mapping (EV499; sub-event 16); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002);)",
+      "_note": "Super row 15705#0 (Bloom RC/GC GB1: another Nicola placed on RC (64) or on GC from hand (910): up to two Nicola on your RC / GC +4000 / +5000 shield EOT)",
+      "_close": "INEXACT: GC = placed from HAND only (910; intercepts and GC calls from the deck miss) and Nicola itself guarding from hand also triggers it (no 'other than this' trigger filter)",
       "text": "Bloom-{AUTO}{{RC}}/{GC}{GB:1}:When your other unit with the same card name as this unit is placed on {RC} or {GC}, choose up to two \"Charming Maiden, Nicola\" on your {RC} or {GC}, and they get {POWER}4000/{SHIELD}5000 until end of turn.",
       "text_jp": "開花-{AUTO}【{RC}/{GC}】{GB:1}：このユニットと同名の他のあなたのユニットが、{RC}か{GC}に登場した時、あなたの、{RC}か{GC}の「愛嬌の乙女 ニコラ」を２枚まで選び、そのターン中、{POWER}4000/{SHIELD}5000。",
       "_hand": true

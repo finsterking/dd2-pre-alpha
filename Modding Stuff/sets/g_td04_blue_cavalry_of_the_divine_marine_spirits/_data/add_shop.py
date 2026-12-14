@@ -17,7 +17,7 @@ SET = HERE.parent
 GAME = HERE.parents[3]
 PIPE = HERE.parents[2] / "tools" / "mod_pipeline"
 MOD_ID = "vintage_g_td04"
-CARDS = GAME / "mods" / MOD_ID / "data" / "cards.json"
+CARDS = GAME / "Modding Stuff" / "source" / "mods" / MOD_ID / "data" / "cards.json"
 DECKS = {  # code: (deck file, clan, recipe id, EN name, JP name, EN description, JP description)
     "G-TD04": ("g_td04_aqua_force", "Aqua Force", 228, "[G-TD04] Blue Cavalry of the Divine Marine Spirits",
                "【G-TD04】\\n蒼騎天嵐", "G trial deck of Aqua Force with \"Marine General of the Heavenly Scales, Tidal Bore Dragon.\" (fan-made)",

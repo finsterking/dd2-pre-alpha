@@ -1,0 +1,91 @@
+{
+  "code": "G-TD14/001",
+  "id": 24701,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Chouchou, Lillinel",
+  "name_jp": "Chouchou リリーネル",
+  "reading_jp": "Chouchou リリーネル",
+  "flavor": "",
+  "illustrator": "叶之明",
+  "art": "../../art/printed/G-TD14_001_en.png",
+  "art_jp": "../../art/printed/G-TD14_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "(This card cannot be in your main deck)",
+      "text_jp": "（Ｇユニットはメインデッキに入れることができない）",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_note": "the Stride rule's text; its row (kind 8, cost 0x3001b, DZ-BT06/005#0) is on paragraph #0, as on retail DZ-BT06/005",
+      "_close": "exact: Stride works from the #0 row (engine gunits.c, user-confirmed 2026-10-30 on G-TD01/001)",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down. (When this card strides, it gains the power and card name of one heart. At the end of the turn, return it face up)",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。（超越した時、ハーツ１枚のパワーとカード名を得る。このユニットはターンの終わりに表で戻る）",
+      "_hand": true
+    },
+    {
+      "from": "super:16781#2",
+      "_note": "Super mod row G-TD14/001#2 (their card 16781), imported as is; remapped steps[2].conditions[0].kind = 28, steps[2].conditions[0].zone = 0, steps[2].conditions[0].subject_value = 0, steps[2].conditions[0].count = 0, steps[2].conditions[0].count_compare = 0",
+      "set": {
+        "steps[2].conditions[0].kind": 28,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].subject_value": 0,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{{VC}}:When this unit's attack hits a vanguard, choose up to one of your rear-guards, and return it to your hand or put it on the bottom of your deck. If you put a card on the bottom of your deck, draw two cards.",
+      "text_jp": "{AUTO}【{VC}】：このユニットのアタックがヴァンガードにヒットした時、あなたのリアガードを１枚まで選び、手札に戻すか山札の下に置く。１枚山札に置いたら、２枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD14_001EN",
+    "base_score": 183
+  },
+  "choices": [
+    {
+      "ability": 2,
+      "step": 1,
+      "options": [
+        {
+          "en": "Return it to your hand.",
+          "jp": "手札に戻す"
+        },
+        {
+          "en": "Put it on the bottom of the deck.",
+          "jp": "山札の下に置く"
+        }
+      ]
+    }
+  ]
+}

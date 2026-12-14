@@ -1,0 +1,69 @@
+{
+  "code": "G-BT11/055",
+  "id": 25555,
+  "base": "BT09/030",
+  "ability_table": "BT09",
+  "name": "Detect Angel",
+  "name_jp": "ディテクト・エンジェル",
+  "reading_jp": "ディテクト・エンジェル",
+  "flavor": "",
+  "illustrator": "ふーみ",
+  "art": "../../art/printed/G-BT11_055_en.png",
+  "art_jp": "../../art/printed/G-BT11_055_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 9,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16330#0",
+      "_note": "Super mod row G-BT11/055#0 (their card 16330), imported as is",
+      "text": "{AUTO}:Revelation-{RC}(When this unit is placed on the specified circle, look at the top card of your deck, and you may put that card into your soul. If you do, {REST} one of your {STAND} rear-guards)",
+      "text_jp": "{AUTO}：天啓-{RC}（指定サークルに登場時、山札の上を見て、そのカードをソウルに置いてよい。置いたら、あなたの{STAND}のリアガードを１枚{REST}する）",
+      "_hand": true
+    },
+    {
+      "from": "super:16330#1",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "triggers[0].event": 346,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "_note": "Super row 16330#1 (their 499 sub-event 28) on event 346 (your rear-guard rests): RC 1/turn GB1: +4000 EOT",
+      "_close": "INEXACT: event 346 = any rest of your rear-guard outside an attack (this unit, a cost rest, the opponent's card), not only your other rear-guard rested by your card's effect",
+      "text": "{AUTO}{{RC}}{1/TURN}{GB:1}:When your other rear-guard is {REST} due to the effect of your card, this unit gets {POWER}4000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】{1/TURN}{GB:1}：あなたのカードの効果で、あなたの他のリアガードが{REST}された時、そのターン中、このユニットの{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT11_055EN",
+    "base_score": 139
+  }
+}

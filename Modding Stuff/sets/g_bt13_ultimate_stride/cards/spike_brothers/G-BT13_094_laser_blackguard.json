@@ -1,0 +1,144 @@
+{
+  "code": "G-BT13/094",
+  "id": 25894,
+  "base": "BT01/074",
+  "ability_table": "BT09",
+  "name": "Laser Blackguard",
+  "name_jp": "レーザー・ブラッガード",
+  "reading_jp": "レーザー・ブラッガード",
+  "flavor": "",
+  "illustrator": "竜徹",
+  "art": "../../art/printed/G-BT13_094_en.png",
+  "art_jp": "../../art/printed/G-BT13_094_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 10,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17136#0",
+      "_note": "Super mod row G-BT13/094#0 (their card 17136), imported as is; remapped steps[0].effects[0].action = 88, steps[0].effects[0].amount = __STATE2__, steps[0].effects_count = 2, steps[0].effects[1].index = 1, steps[0].effects[1].action = 1949, steps[0].effects[1].amount = 2, steps[0].effects[1].target = 0x210000",
+      "set": {
+        "steps[0].effects[0].action": 88,
+        "steps[0].effects[0].amount": 3,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].action": 1949,
+        "steps[0].effects[1].amount": 2,
+        "steps[0].effects[1].target": "0x210000"
+      },
+      "text": "{AUTO}{{RC}}:Charge (During the turn this unit is placed on {RC} due to an effect, you may have it become charging. If you do, put it on the bottom of your deck at the end of its battle)",
+      "text_jp": "{AUTO}【{RC}】：突撃（効果で{RC}に登場したターン中、突撃状態にしてよい。そうしたら、参加したバトル終了時に山札の下に置く）",
+      "_hand": true
+    },
+    {
+      "from": "super:17136#1",
+      "_note": "Super mod row G-BT13/094#1 (their card 17136), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[1].kind = 7, steps[0].conditions[1].filters = 1, steps[0].conditions[1].filter = 8, steps[0].conditions[1].filter_value = 202, steps[0].conditions[1].subject_value = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 7,
+        "steps[0].conditions[1].filters": 1,
+        "steps[0].conditions[1].filter": 8,
+        "steps[0].conditions[1].filter_value": 202,
+        "steps[0].conditions[1].subject_value": 0
+      },
+      "text": "{CONT}{{RC}}{GB:1}:If this unit is charging, this unit gets {POWER}5000.",
+      "text_jp": "{CONT}【{RC}】{GB:1}：このユニットが突撃状態なら、このユニットの{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "super:17136#2",
+      "clear": [
+        "steps[1]",
+        "steps[0].conditions[1]",
+        "steps[0].conditions[0]",
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "steps[1].selects[0].filter": 8,
+        "steps[1].selects[0].filter_value": 63,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "triggers[0].event": 445,
+        "triggers[0].scope": 0,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 907,
+        "triggers[0].filter_value": "0x100",
+        "steps": 1,
+        "steps[0].selects_count": 1,
+        "steps[0].selects[0].zone": "0x50001",
+        "steps[0].selects[0].filters": 2,
+        "steps[0].selects[0].filter": 23,
+        "steps[0].selects[0].filter_value": 2,
+        "steps[0].selects[0].filter2": 8,
+        "steps[0].selects[0].filter2_value": 63,
+        "steps[0].selects[0].place": 1,
+        "steps[0].selects[0].number": "0x10002",
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[0].index": 0,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 4,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].target": 1,
+        "steps[0].effects[1].action": 12
+      },
+      "_note": "Super 17136#2 on event 445 + filter 907 0x100, GB1 keyword, step 0 = G-BT13/022 #1's search with grade != 2",
+      "_close": "near: fires on any put into your deck from RC, charging or not (the charging marker does not survive the move; Charge's own end-of-battle deck bottom is the usual way); may call to the RC it left",
+      "text": "{AUTO}{GB:1}:[{CB:1} & Choose a card from your hand, and put it into your soul] When this charging unit is put into your deck from {RC}, you may pay the cost. If you do, search your deck for up to one non-grade 2 card with the charge ability, call it to an open {RC} other than the {RC} this unit was on, and shuffle your deck.",
+      "text_jp": "{AUTO}{GB:1}：[{CB:1}，あなたの手札から１枚選び、ソウルに置く]突撃状態のこのユニットが{RC}から山札に置かれた時、コストを払ってよい。払ったら、あなたの山札からグレード２以外の突撃能力を持つカードを１枚まで探し、このユニットがいた{RC}以外のユニットのいない{RC}にコールし、山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "D-LBT03/001#1",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "keyword": 202,
+        "triggers[0].join": 3,
+        "triggers[0].event": 299,
+        "triggers[1].join": 2,
+        "triggers[1].event": 21,
+        "triggers[2].join": 2,
+        "triggers[2].event": 417
+      },
+      "_note": "charging (state 2) marker row: keyword 202, end of its battle -> deck bottom (D-LBT03/001#1)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Ogre"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT13_094EN",
+    "base_score": 203
+  }
+}

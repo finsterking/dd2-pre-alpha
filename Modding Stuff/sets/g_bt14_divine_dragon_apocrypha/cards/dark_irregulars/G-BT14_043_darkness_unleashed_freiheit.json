@@ -1,0 +1,62 @@
+{
+  "code": "G-BT14/043",
+  "id": 26443,
+  "base": "BT07/005",
+  "ability_table": "BT09",
+  "name": "Darkness Unleashed, Freiheit",
+  "name_jp": "解き放たれた闇 フライハイト",
+  "reading_jp": "解き放たれた闇 フライハイト",
+  "flavor": "",
+  "illustrator": "瞑丸イヌチヨ",
+  "art": "../../art/printed/G-BT14_043_en.png",
+  "art_jp": "../../art/printed/G-BT14_043_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 4,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only: Super row 17562#1 flagged",
+      "_close": "INEXACT: text only (cond 808 subject_value 7 count 1 cmp 1: no mapping)",
+      "text": "{AUTO}{{VC}}Darkness (Active if cards have been put into your soul during this turn):When this unit attacks, you may {SC:2}. If you do, choose one of your units for every four cards in your soul, and they get {POWER}5000 until end of turn. If the number of cards in your soul is thirteen or more, choose up to four cards from your soul with different grades, return them to your deck and shuffle it, and this unit gets {POWER}5000 for each card returned.",
+      "text_jp": "{AUTO}【{VC}】深闇（このターン中、あなたのソウルにカードが置かれているなら有効）：このユニットがアタックした時、{SC:2}してよい。そうしたら、あなたのソウル４枚につき、あなたのユニットを１枚選び、そのターン中、{POWER}5000。あなたのソウルが13枚以上なら、ソウルからそれぞれグレードが異なるカードを４枚まで選び、山札に戻してシャッフルし、戻したカード１枚につき、このユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Vampire"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT14_043EN",
+    "base_score": 207
+  }
+}

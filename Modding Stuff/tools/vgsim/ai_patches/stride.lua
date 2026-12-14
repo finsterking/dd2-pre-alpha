@@ -51,12 +51,55 @@ end
 -- GetRidePhaseStep is not 2 while the cost is asked, so this function never ran and the base AI's weights paid; retail 0098
 -- tests Ability.GetAbilityKind() == eAbilityKind_Stride. (2) the game asks for one more card after every pick, also past
 -- the total, and only stops when no weight is above 0: once the picked cards (SelectCardList) reach grade 3, all weights 0.
+-- 2026-11-26 (bug-desk; I: fight 11-26 07:44, AI 6722 WITH the fix above): still the whole hand (8 cards). ai_debug: the Stride
+-- pick had steep's weights, every Cost answer the base ones = stride_cost returned at its gate: in the game's Stride cost
+-- neither GetAbilityKind() == Stride nor GetRidePhaseStep() == Stride holds (a Stride is no ability). The game builds a NEW
+-- Lua state for every think ("AI loaded" before each call), so the mark lives in the engine's Fan memory (aibridge.c,
+-- per fight and AI player): the Stride pick sets it, every OTHER FightLuaUpdate_* hook clears it (Stride cancelled, Stride
+-- step over, turn change all reach another hook first). The grade paid = the cards that left the offered list since the
+-- first ask (kept in Fan memory too), or SelectCardList's, whichever is more (its content in this ask is not proven).
+local MARK, FIRST = "vgfix_striding", "vgfix_stride_first"
+local function mem_get(k)
+  if type(Fan) == "table" and Fan.Get then local ok, v = pcall(Fan.Get, k) if ok then return v end end
+  return nil
+end
+local function mem_set(k, v)
+  if type(Fan) == "table" and Fan.Set then pcall(Fan.Set, k, v) end
+end
+local function stride_end() mem_set(MARK, nil) mem_set(FIRST, nil) end
+
+local function offered()                         -- {[card id] = {n = copies offered, g = pay grade}}
+  local t = {}
+  for i = 0, LuaCardList.GetSize() - 1 do
+    local id = LuaCardList.GetCardId(i)
+    local e = t[id] or {n = 0, g = pay_grade(LuaCardList, i)}
+    e.n = e.n + 1
+    t[id] = e
+  end
+  return t
+end
+local function pack(t)
+  local s = {}
+  for id, e in pairs(t) do s[#s + 1] = id .. ":" .. e.n .. ":" .. e.g end
+  return table.concat(s, ";")
+end
+local function unpack_list(s)
+  local t = {}
+  for id, n, g in string.gmatch(s or "", "(%-?%d+):(%d+):(%-?%d+)") do t[tonumber(id)] = {n = tonumber(n), g = tonumber(g)} end
+  return t
+end
+
 local function stride_cost()
   local ok, kind = pcall(Ability.GetAbilityKind)
-  if not (ok and kind == eAbilityKind_Stride) and Command.GetRidePhaseStep() ~= eRidePhaseStep_Stride then return end
-  if LuaCard.GetSide(eLuaCard_AbilityPlayer) == eSide_Rival then return end
-  local paid = 0
-  for i = 0, SelectCardList.GetSize() - 1 do paid = paid + pay_grade(SelectCardList, i) end
+  if not (mem_get(MARK) or (ok and kind == eAbilityKind_Stride)
+          or Command.GetRidePhaseStep() == eRidePhaseStep_Stride) then return end
+  local now = offered()
+  local first = mem_get(FIRST)
+  if first then first = unpack_list(first) else first = now mem_set(FIRST, pack(now)) end
+  local left, sel = 0, 0
+  for id, e in pairs(first) do left = left + e.g * math.max(0, e.n - ((now[id] and now[id].n) or 0)) end
+  for i = 0, SelectCardList.GetSize() - 1 do sel = sel + pay_grade(SelectCardList, i) end
+  local paid = math.max(left, sel)
   if paid >= 3 then
     for i = 0, LuaCardList.GetSize() - 1 do LuaCardList.SetWeight(i, 0) end
     return
@@ -67,7 +110,30 @@ end
 
 if type(FightLuaUpdate_Stride) ~= "function" or not __vgfix_stride_ours then
   __vgfix_stride_ours = true
-  FightLuaUpdate_Stride = function(...) pcall(stride_pick) end
+  FightLuaUpdate_Stride = function(...)
+    pcall(stride_pick)
+    mem_set(MARK, "1") mem_set(FIRST, nil)
+  end
+end
+
+-- every other hook ends a Stride cost (a hook re-defined by a reloaded AI file is wrapped again; PhaseInit made if the AI
+-- lacks it: the game calls it each phase)
+__vgfix_stride_wrappers = __vgfix_stride_wrappers or setmetatable({}, {__mode = "k"})
+if type(FightLuaUpdate_PhaseInit) ~= "function" then FightLuaUpdate_PhaseInit = function() end end
+do
+  local names = {}
+  for name, fn in pairs(_G) do
+    if type(fn) == "function" and type(name) == "string" and name:sub(1, 15) == "FightLuaUpdate_"
+       and name ~= "FightLuaUpdate_Stride" and name ~= "FightLuaUpdate_Cost" and not __vgfix_stride_wrappers[fn] then
+      names[#names + 1] = name
+    end
+  end
+  for _, name in ipairs(names) do
+    local fn = _G[name]
+    local w = function(...) stride_end() return fn(...) end
+    __vgfix_stride_wrappers[w] = true
+    _G[name] = w
+  end
 end
 
 local cur = FightLuaUpdate_Cost

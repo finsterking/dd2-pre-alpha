@@ -1,0 +1,107 @@
+{
+  "code": "GS-TD01/003",
+  "id": 27903,
+  "base": "BT09/037",
+  "ability_table": "BT09",
+  "name": "Young Impatient Prince, Sora",
+  "name_jp": "Young Impatient Prince, Sora",
+  "reading_jp": "Young Impatient Prince, Sora",
+  "flavor": "",
+  "illustrator": "Mooshra",
+  "art": "../../art/printed/GS-TD01_003_en.png",
+  "art_jp": "../../art/printed/GS-TD01_003_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 9,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "EB03/014#1",
+      "set": {
+        "steps[0].effects[0].target_number": 4,
+        "steps[1].selects[0].number": "0x10002",
+        "steps[1].selects[0].place": 1,
+        "steps[1].selects[0].chooser": 256,
+        "steps[1].selects[0].filters": 1,
+        "steps[1].selects[0].filter": 16,
+        "steps[1].selects[0].filter_value": 28,
+        "steps[2].effects[0].target": 1,
+        "triggers[0].join": 1,
+        "triggers[0].event": 1,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "circle_count": 1,
+        "circle": 1,
+        "steps[1].selects[0].zone": "0x1a0009",
+        "steps[1].selects[0].grade": 2,
+        "steps[1].selects[0].grade_compare": 2,
+        "steps[1].effects[0].action": 29,
+        "triggers[0].scope": 1
+      },
+      "clear": [
+        "steps[0].conditions[0]",
+        "steps[0].costs[0]",
+        "steps[2].selects[0]"
+      ],
+      "entries": {
+        "steps[2].effects[0]": "BT04/002#0:steps[0].effects[1]"
+      },
+      "_note": "placed on VC (event 1, as BT03/026#1): EB03/014#1's three steps: look at the top 4, up to 2 grade 2 or less <<Tetsugai>> as REST called to open RCs, the rest stay (the deck is shuffled); call as REST = action 29 (D-BT05/081#0)",
+      "_close": "exact",
+      "text": "{AUTO}{{VC}}:When placed, look at the top four cards of your deck, call up to one grade 2 or less <<Tetsugai>> from among them to {RC} as {REST}, and shuffle your deck.",
+      "text_jp": "{AUTO}{{VC}}:When placed, look at the top four cards of your deck, call up to one grade 2 or less <<Tetsugai>> from among them to {RC} as {REST}, and shuffle your deck.",
+      "_hand": true
+    },
+    {
+      "from": "DZ-BT01/091#1",
+      "set": {
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 16,
+        "steps[0].conditions[0].filter_value": 28,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0,
+        "steps[0].effects[0].amount": 2000
+      },
+      "_note": "DZ-BT01/091#1 (attacks or boosts: you may +N, then at the end of that battle this into the soul) with a <<Tetsugai>> vanguard condition",
+      "_close": "exact",
+      "text": "{AUTO}{{RC}}:When this unit attacks or boosts, if you have a <<Tetsugai>> vanguard, you may have this unit get {POWER}2000. If you do, at the end of the battle, put this unit into your soul.",
+      "text_jp": "{AUTO}{{RC}}:When this unit attacks or boosts, if you have a <<Tetsugai>> vanguard, you may have this unit get {POWER}2000. If you do, at the end of the battle, put this unit into your soul.",
+      "_hand": true
+    },
+    {
+      "from": "DZ-BT04/081#2",
+      "_note": "DZ-BT04/081#2: at the end of that battle, put this unit into your soul (action 22; DZ-BT01/091#2 would BIND it, action 49)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "",
+    "base_score": 209
+  }
+}

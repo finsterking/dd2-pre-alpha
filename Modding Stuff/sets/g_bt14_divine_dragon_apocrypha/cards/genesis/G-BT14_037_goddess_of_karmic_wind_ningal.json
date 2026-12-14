@@ -1,0 +1,65 @@
+{
+  "code": "G-BT14/037",
+  "id": 26437,
+  "base": "BT09/019",
+  "ability_table": "BT09",
+  "name": "Goddess of Karmic Wind, Ningal",
+  "name_jp": "業風の女神 ニンガル",
+  "reading_jp": "業風の女神 ニンガル",
+  "flavor": "",
+  "illustrator": "雅",
+  "art": "../../art/printed/G-BT14_037_en.png",
+  "art_jp": "../../art/printed/G-BT14_037_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 2,
+    "power": 10000,
+    "shield": 5000,
+    "race": 52,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17556#0",
+      "_note": "Super mod row G-BT14/037#0 (their card 17556), imported as is",
+      "text": "{AUTO}:Revelation-{VC}/{RC}(When this unit is placed on the specified circle, look at the top card of your deck, and you may put that card into your soul. If you do, {REST} one of your {STAND} rear-guards)",
+      "text_jp": "{AUTO}：天啓-{VC}/{RC}（指定サークルに登場時、山札の上を見て、そのカードをソウルに置いてよい。置いたら、あなたの{STAND}のリアガードを１枚{REST}する）",
+      "_hand": true
+    },
+    {
+      "from": "super:17556#1",
+      "set": {
+        "steps[0].conditions[0].kind": 1001,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].subject": 70,
+        "steps[0].conditions[0].subject_value": "0x10",
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "_note": "[CONT](VC / RC) 'if no card was put into your soul during this turn due to card effects' = our condition 1001 (not 1000): no history record of type 70 (PutSoul) with flag 0x10 (by a card's effect); 'this unit cannot attack a vanguard' = retail 79 on this unit",
+      "text": "{CONT}{{VC}/{RC}}:If no card was put into your soul during this turn due to card effects, this unit cannot attack a vanguard.",
+      "text_jp": "{CONT}【{VC}/{RC}】：カードの効果で、このターンにあなたのソウルにカードが置かれていないなら、このユニットはヴァンガードにアタックできない。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT14_037EN",
+    "base_score": 139
+  }
+}

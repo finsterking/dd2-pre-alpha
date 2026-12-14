@@ -1,0 +1,77 @@
+{
+  "code": "G-CHB03/002",
+  "id": 24402,
+  "base": "BT06/013",
+  "ability_table": "BT09",
+  "name": "Pirate King of Redemption, Dragut",
+  "name_jp": "贖いの海賊王 ドラクート",
+  "reading_jp": "贖いの海賊王 ドラクート",
+  "flavor": "",
+  "illustrator": "白井秀実",
+  "art": "../../art/printed/G-CHB03_002_en.png",
+  "art_jp": "../../art/printed/G-CHB03_002_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 20,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 4,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:15793#1",
+      "set": {
+        "steps[1].effects[1].target_filter": 8,
+        "steps[1].effects[1].target_filter_value": 30,
+        "steps[0].effects_count": 0,
+        "steps[1].selects[0].number": "0x50002",
+        "steps[1].effects_count": 1,
+        "steps[2].conditions_count": 1,
+        "steps[2].conditions[0].kind": 7,
+        "steps[2].conditions[0].zone": "0x6b0000",
+        "steps[2].conditions[0].filters": 1,
+        "steps[2].conditions[0].filter": 8,
+        "steps[2].conditions[0].filter_value": 30,
+        "steps[2].conditions[0].count": 1,
+        "steps[2].conditions[0].count_compare": 1
+      },
+      "clear": [
+        "steps[0].effects[0]",
+        "steps[1].effects[1]"
+      ],
+      "_note": "Super row 15793#1 without their 905 counters: up to five drop cards to RC; a hollow one among the called (kind 7 on 0x6b0000, filter 8 30) -> the opponent retires one; no opponent rear-guard -> draw",
+      "_close": "INEXACT: up to five are called (the text: as many as your rear-guards) and the opponent retires one when any hollow card was called (the text: one per hollow card)",
+      "text": "{ACT}{{VC}}{1/TURN}{GB:2}:[{CB:2} & Choose a card from your hand, and discard it] Choose up to the same number of cards from your drop zone as the number of your rear-guards, call them to separate {RC}, and for each unit with the hollow ability that was called, your opponent chooses one of his or her rear-guards, and retires them. If your opponent has no rear-guards, you draw a card.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}{GB:2}：[{CB:2}，あなたの手札から１枚選び、捨てる]あなたのドロップゾーンから、あなたのリアガードと同じ枚数まで選び、別々の{RC}にコールし、コールされた亡霊能力を持つユニット１枚につき、相手は自分のリアガードを１枚選び、退却させる。相手のリアガードがいないなら、あなたは１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Vampire"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "GCHB03_002EN",
+    "base_score": 203
+  }
+}

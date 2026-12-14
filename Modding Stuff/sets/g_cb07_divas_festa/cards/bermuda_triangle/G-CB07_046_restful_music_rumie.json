@@ -1,0 +1,81 @@
+{
+  "code": "G-CB07/046",
+  "id": 26746,
+  "base": "EB02/014",
+  "ability_table": "BT09",
+  "name": "Restful Music, Rumie",
+  "name_jp": "レストフルミュージック ルミエ",
+  "reading_jp": "レストフルミュージック ルミエ",
+  "flavor": "",
+  "illustrator": "田所哲平",
+  "art": "../../art/printed/G-CB07_046_en.png",
+  "art_jp": "../../art/printed/G-CB07_046_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17713#0",
+      "_note": "Super mod row G-CB07/046#0 (their card 17713), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:17713#1",
+      "set": {
+        "steps[0].selects[0].filter_value": 478,
+        "triggers[0].event": 104
+      },
+      "_note": "Super row 17713#1: their event 269 (this UNIT's drive check, wrong for a rear-guard) -> retail 104 your drive check reveals a card, trigger filter 22 = 3 (grade 3) kept; up to one Raindear card (478) of your drop zone to hand (10)",
+      "text": "{AUTO}{{RC}}:When your drive check reveals a grade 3 card, choose one of your cards with \"Raindear\" in its card name from your drop zone, and you may return it to your hand.",
+      "text_jp": "{AUTO}【{RC}】：あなたのドライブチェックでグレード３のカードがでた時、ドロップゾーンから「レインディア」を含むカードを１枚選び、手札に戻してよい。",
+      "_hand": true
+    },
+    {
+      "from": "super:17713#2",
+      "_note": "Super mod row G-CB07/046#2 (their card 17713), imported as is; remapped steps[1].conditions[0].filter_value = 478, steps[2].conditions[0].kind = 235, steps[2].conditions[0].zone = 0, steps[2].conditions[0].subject_value = 0; card-fixer 2026-12-06 (alpha round 2): B11 steps[2].effects[0] CC1 on the player -> select 0 of 1 face-down damage + CC on the chosen",
+      "set": {
+        "steps[1].conditions[0].filter_value": 478,
+        "steps[2].conditions[0].kind": 235,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].subject_value": 0,
+        "steps[2].selects_count": 1,
+        "steps[2].selects[0].zone": "0x70003",
+        "steps[2].selects[0].number": "0x10001",
+        "steps[2].selects[0].cond_kind": 0,
+        "steps[2].selects[0].cond_count": 0,
+        "steps[2].effects[0].target": "0x1b0000",
+        "steps[2].effects[0].amount": 0
+      },
+      "text": "{ACT}{{RC}}{1/TURN}:[Choose a grade 3 card from your hand, and discard it] Draw a card. If you have a vanguard with \"Raindear\" in its card name, you may put this unit into your soul. If you do, {CC:1}.",
+      "text_jp": "{ACT}【{RC}】{1/TURN}：[あなたの手札からグレード３のカードを１枚選び、捨てる]１枚引く。あなたの「レインディア」を含むヴァンガードがいるなら、このユニットをソウルに置いてよい。置いたら、{CC:1}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCB07_046EN",
+    "base_score": 203
+  }
+}

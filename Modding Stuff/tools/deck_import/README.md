@@ -9,12 +9,15 @@ deck library file while the game is closed. No browser extension is needed.
 
 1. Close the game.
 2. Double-click `DD2 Deck Import.cmd`.
-3. Paste a Decklog code (`50Y33`) or deck link into the box (a code on the
-   clipboard is filled in for you) and press Import.
-4. A small Decklog window shows the deck for a few seconds and closes by
-   itself. The program then lists every card, how it was matched and any
-   problem, and adds the deck.
-5. Start the game: the deck is at the end of the ALL tab (and in its nation's).
+3. Paste a Decklog code (`50Y33`), Decklog link, official recipe URL, or Decklog JSON into the box (a code or link on the
+   clipboard is filled in for you).
+4. Optionally pick a Decklog site (`Auto`, `EN`, `JP`), enter a custom deck name (up to 21 characters), or click **Preview**
+   to inspect the deck before saving. Press **Import** to add it directly.
+5. For Decklog codes, a small Decklog window shows the deck for a few seconds and closes by
+   itself. The app then displays the deck's grade curve, trigger breakdown, card table, and any
+   notes or problems, and adds the deck.
+6. Switch to the **Library** tab anytime to browse, search, inspect, or safely delete decks already in your deck library.
+7. Start the game: the deck is at the end of the ALL tab (and in its nation's).
 
 A bare code tries the English site first, then the Japanese one; paste the
 link to pick the site.
@@ -23,9 +26,15 @@ Official deck recipes work too, from both sites: paste a link like
 `https://en.cf-vanguard.com/deckrecipe/detail/BSF2016_NAC_3` or
 `https://cf-vanguard.com/deckrecipe/events/areacup2026_s2_kumamoto_1st`. No
 window opens (the official sites serve plain JSON). A page can hold several
-decks (team events have Player 1-3); each one is checked and added, named
-after its deck name. G units go to the G zone; the Energy Generator is left
-out (the game adds it).
+decks (team events have Player 1-3); each one is checked and added. G units
+go to the G zone; the Energy Generator is left out (the game adds it).
+
+Every imported deck is named after its ride line: the grade 3 of its ride
+deck (vintage decks: their first grade 3, the deck picture too). A name over
+the game's 21 characters keeps its part after the comma ("Fated One of
+Unparalleled, Varga Dragres" -> "Varga Dragres"). Two decks on the same ride line get the same name: tick
+"Add even with problems" to keep both. Replace also finds decks imported
+before this under their Decklog title.
 
 Cards are checked against Tristen's pack (`I:\Dear Days 2 Author`) when it is
 there, otherwise against this Modded install. Both use the same deck library.
@@ -67,9 +76,7 @@ runtime (part of Windows 11).
   deck editor's FIRST VANGUARD (record +0x1AC) and the deck picture is its
   first grade 3. With several such grade 0s the first is used and a note says
   so. G units in Decklog's side list go to the G zone.
-- The window shows the deck as a table (ride deck, main deck, G zone; the
-  first vanguard is marked ★), notes in amber, problems in red. Colours are
-  vgsim Studio's.
+- The window is a native Edge WebView2 app (`pywebview`) with a local API server (`dd2_deck_import.pyw`) and a modern dark UI (`ui/index.html`, `ui/app.css`, `ui/app.js`) matching the `vgsim Studio` family. It shows the deck's grade curve, trigger breakdown, filterable card table (ride deck, main deck, G zone; ★ marks First Vanguard / Ace), notes in amber, problems in red, a multi-deck switcher for official team recipe pages, and a built-in Library browser with safe deletion.
 - Refuses a deck with problems (missing cards, not 50 main cards, ride deck not
   grades 3-2-1-0, a card whose mod is turned off) unless "Add even with
   problems" is ticked; refuses a deck that is already in the library.
@@ -86,10 +93,11 @@ Command line (same rules, deck JSON from a file or the clipboard):
 
 | file | what |
 | --- | --- |
-| `DD2 Deck Import.cmd` | starts the program |
-| `dd2_deck_import.pyw` | the program (window) |
+| `DD2 Deck Import.cmd` | starts the program (`pythonw -E -X utf8`) |
+| `dd2_deck_import.pyw` | native `pywebview` window + local HTTP API server + background worker |
+| `ui/index.html`, `ui/app.css`, `ui/app.js` | modern dark frontend (Import workspace, Grade/Trigger analytics, Library browser) |
 | `decklog_fetch.py` | reads one deck in a small Decklog window (pywebview) |
-| `decklog_import.py` | card matching, deck record, library file; also a command-line tool |
+| `decklog_import.py` | card matching, deck record, library file, inspection & removal; also a command-line tool |
 | `bookmarklet.txt`, `decklog_bookmarklet.js` | spare: a bookmark that copies a deck from its Decklog page; with deck JSON on the clipboard, Import uses it directly |
 
 ## Not done

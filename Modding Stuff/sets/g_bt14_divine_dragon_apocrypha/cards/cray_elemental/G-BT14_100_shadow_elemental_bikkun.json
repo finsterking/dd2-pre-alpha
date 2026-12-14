@@ -1,0 +1,57 @@
+{
+  "code": "G-BT14/100",
+  "id": 26500,
+  "base": "BT09/028",
+  "ability_table": "BT09",
+  "name": "Shadow Elemental, Bikkun",
+  "name_jp": "シャドウエレメンタル ビックン",
+  "reading_jp": "シャドウエレメンタル ビックン",
+  "flavor": "",
+  "illustrator": "獣道",
+  "art": "../../art/printed/G-BT14_100_en.png",
+  "art_jp": "../../art/printed/G-BT14_100_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 0,
+    "clan": 1,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 8,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17619#0",
+      "set": {
+        "steps[0].conditions[0].zone": "0x2000e",
+        "steps[0].conditions[0].kind": 86,
+        "steps[0].conditions[0].count": 2,
+        "steps[0].conditions[0].count_compare": 1
+      },
+      "_note": "placed on GC (6), 'if your opponent's vanguard attacked two or more times during this turn' = retail condition 86 (the selector's unit attacked N or more times this turn, history AttackNum) on 0x2000e; choose one of your units, it cannot be hit until end of that battle (13)",
+      "_close": "near: 86 counts the attacks of the card that is their vanguard NOW (attacks of an earlier vanguard, before a ride or Stride in the same turn, are not counted)",
+      "text": "{AUTO}:When this unit is placed on {GC}, if your opponent's vanguard attacked two or more times during this turn, choose one of your units, and it cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}：このユニットが{GC}に登場した時、このターンに相手のヴァンガードが２回以上アタックしているなら、あなたのユニットを１枚選び、そのバトル中、ヒットされない。（このカードはすべての、国家とクランに属する）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elemental"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT14_100EN",
+    "base_score": 109
+  }
+}

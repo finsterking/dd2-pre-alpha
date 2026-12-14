@@ -32,7 +32,7 @@ def texts_by_id():
             if isinstance(s, tbb.Mtbl) and s.get(cid):
                 parts.append(abilities.plain(s.get(cid)).replace("", ""))
         out[cid] = " / ".join(parts)
-    for f in GAME.glob("mods/*/data/abilities.json"):
+    for f in GAME.glob("Modding Stuff/source/mods/*/data/abilities.json"):
         d = json.loads(f.read_text(encoding="utf-8-sig"))
         items = d.items() if isinstance(d, dict) else [(x.get("card_id"), x) for x in d]
         for k, v in items:

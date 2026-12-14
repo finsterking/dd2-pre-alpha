@@ -1,0 +1,62 @@
+{
+  "code": "G-CB05/050",
+  "id": 24600,
+  "base": "EB02/004",
+  "ability_table": "BT09",
+  "name": "Faithful Follower, Lauroca",
+  "name_jp": "熱誠の信奉者 ロロカ",
+  "reading_jp": "熱誠の信奉者 ロロカ",
+  "flavor": "",
+  "illustrator": "木村樹祟",
+  "art": "../../art/printed/G-CB05_050_en.png",
+  "art_jp": "../../art/printed/G-CB05_050_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16714#0",
+      "entries": {
+        "steps[1].selects[1]": "BT03/026#1:steps[1].selects[0]",
+        "steps[1].effects[2]": "BT03/026#1:steps[1].effects[0]"
+      },
+      "set": {
+        "steps[0].costs[0].filter_value": 24600,
+        "steps": 2,
+        "steps[1].selects_count": 2,
+        "steps[1].effects_count": 3,
+        "steps[1].effects[2].target": "0x1c0000"
+      },
+      "_note": "Super row 16714#0: returned to hand from RC [a hand card not named Lauroca into the soul]: a unit +3000 EOT; if that unit has Coral (list 0 at step 1): CC1, draw, a hand card into the soul (second select)",
+      "_close": "INEXACT: the card put into the soul is chosen before the draw (one step)",
+      "text": "{AUTO}:[Choose a card not named \"Faithful Follower, Lauroca\" from your hand, and put it into your soul] When this unit is returned to your hand from {RC}, you may pay the cost. If you do, choose one of your units, and it gets {POWER}3000 until end of turn. If you chose a unit with \"Coral\" in its card name, {CC:1}, draw a card, choose a card from your hand, and put it into your soul.",
+      "text_jp": "{AUTO}：[あなたの手札から「熱誠の信奉者 ロロカ」以外のカードを１枚選び、ソウルに置く]このユニットが{RC}から手札に戻された時、コストを払ってよい。払ったら、あなたのユニットを１枚選び、そのターン中、{POWER}3000。「コーラル」を含むユニットを選んだら、{CC:1}し、１枚引き、あなたの手札から１枚選び、ソウルに置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCB05_050EN",
+    "base_score": 203
+  }
+}

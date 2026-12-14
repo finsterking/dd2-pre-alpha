@@ -45,8 +45,8 @@ def build(repo: Path):
     import cpu_deck_check as cdc
     import make_updated_fighters as muf
     plan = ai_training.plan()
-    vintage = cdc.recipes(muc.GAME / "modloader" / "cache" / "overrides" / muf.VINTAGE.relative_to(muf.VINTAGE.parents[3]))   # the live tables (691 is not in mod shared)
-    pool = cdc.load_pool()
+    vintage = cdc.our_recipes("vintage")   # our Kai 691 / Misaki 292 173 296 / Reverse Kai 290 291 decks (source/mods/our_cpu_decks)
+    pool = cdc.load_pool(play=True)
     cpus = repo / "packs" / "cpus"
     var = muc.SHARED_VAR.read_bytes()
     muc.write(cpus / AI_DIR / VAR, "-- Card table for the generic AI 0099 with rows for the cards of Tristen's CPU decks: the game's fight_ai_var_0099\n"

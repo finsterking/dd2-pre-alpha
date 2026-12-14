@@ -1,0 +1,97 @@
+{
+  "code": "G-CHB03/060",
+  "id": 24460,
+  "base": "BT02/053",
+  "ability_table": "BT09",
+  "name": "Screaming Banshee",
+  "name_jp": "絶叫するバンシー",
+  "reading_jp": "絶叫するバンシー",
+  "flavor": "",
+  "illustrator": "uni",
+  "art": "../../art/printed/G-CHB03_060_en.png",
+  "art_jp": "../../art/printed/G-CHB03_060_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 20,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 20,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15944#0",
+      "_note": "Super mod row G-CHB03/060#0 (their card 15944), imported as is",
+      "text": "{AUTO}:Hollow (When this unit is placed on {RC}, you may have it become hollowed. If you do, retire it at the end of turn)",
+      "text_jp": "{AUTO}：亡霊（{RC}に登場時、亡霊状態にしてよい。そうしたら、ターン終了時に退却）",
+      "_hand": true
+    },
+    {
+      "from": "super:15944#1",
+      "_note": "Super mod row G-CHB03/060#1 (their card 15944), imported as is",
+      "text": "{AUTO}{GB:1}:When this unit is placed on {RC}, choose one of your other rear-guards with the hollow ability, and you may have it become hollowed.",
+      "text_jp": "{AUTO}{GB:1}：このユニットが{RC}に登場した時、他のあなたの亡霊能力を持つリアガードを１枚選び、亡霊状態にしてよい。",
+      "_hand": true
+    },
+    {
+      "from": "super:15944#2",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "triggers[0].event": 412,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[1].zone": 0
+      },
+      "_note": "Super row 15944#2: GB1, this hollowed unit retired (412): may bind this card face up; if so draw",
+      "_close": "INEXACT (shortcut, as 013 #1): a hollowed unit retired by any other effect counts too",
+      "text": "{AUTO}{GB:1}:When this unit is retired from {RC} due to the effect of the hollow ability, you may bind this card face up. If you do, draw a card.",
+      "text_jp": "{AUTO}{GB:1}：亡霊能力の効果で、このユニットが{RC}から退却した時、このカードを表でバインドしてよい。そうしたら、１枚引く。",
+      "_hand": true
+    },
+    {
+      "from": "super:15944#3",
+      "_note": "Super mod hidden row G-CHB03/060#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 30
+      },
+      "_close": "exact",
+      "_note": "Hollow marker row: keyword 30 (filter 8 = 30 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Ghost"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "GCHB03_060EN",
+    "base_score": 223
+  }
+}

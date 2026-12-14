@@ -1,0 +1,97 @@
+{
+  "code": "G-FC04/006",
+  "id": 25306,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Goddess of Settlement, Pallas Athena",
+  "name_jp": "決着の女神 パラス・アテナ",
+  "reading_jp": "決着の女神 パラス・アテナ",
+  "flavor": "",
+  "illustrator": "あおじ",
+  "art": "../../art/printed/G-FC04_006_en.png",
+  "art_jp": "../../art/printed/G-FC04_006_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 52,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "kind": 2,
+        "circle_count": 1,
+        "circle": 1,
+        "triggers[0].join": 1,
+        "triggers[0].event": 12,
+        "keyword": 29,
+        "active_value": 8,
+        "steps": 2,
+        "steps[0].conditions_count": 0,
+        "steps[0].costs_count": 0,
+        "steps[0].selects_count": 1,
+        "steps[0].selects[0].zone": 524289,
+        "steps[0].selects[0].number": -65535,
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[0].target": 1769472,
+        "steps[0].effects[0].action": 20,
+        "steps[0].effects[1].target": 196609,
+        "steps[0].effects[1].action": 918,
+        "steps[0].effects[1].amount": 1,
+        "steps[0].effects[1].amount2": 2000,
+        "steps[0].effects[1].duration": 1,
+        "steps[0].effects[1].cond_count": 1937,
+        "steps[1].conditions_count": 1,
+        "steps[1].conditions[0].kind": 1094,
+        "steps[1].conditions[0].count": 9475,
+        "steps[1].conditions[0].count_compare": 1,
+        "steps[1].costs_count": 0,
+        "steps[1].selects_count": 0,
+        "steps[1].effects_count": 2,
+        "steps[1].effects[0].target": 2162688,
+        "steps[1].effects[0].action": 1,
+        "steps[1].effects[0].amount": 10000,
+        "steps[1].effects[0].duration": 1,
+        "steps[1].effects[1].target": 2162688,
+        "steps[1].effects[1].action": 3,
+        "steps[1].effects[1].amount": 1,
+        "steps[1].effects[1].duration": 1
+      },
+      "_note": "AUTO VC GB8, attacks a vanguard (12). Step 0: choose any number (-65535, up to = chooser 256, the Super row's select) of soul cards, put them into the drop zone (20 = Soul Blast as an effect); all your rear-guards (0x30001) +2000 until end of turn per card (918 power x number 1937 = the cards this ability Soul-Blasted). Step 1: three or more Soul-Blasted (1094 type 0x25): this unit +10000 and +1 critical until end of turn",
+      "text": "{AUTO}{{VC}}{GB:8}:When this unit attacks a vanguard, {i:9} any number of cards, and all of your rear-guards get {POWER}2000 until end of turn for each card [Soul-Blast]. If you [Soul-Blast] three or more cards, this unit gets {POWER}10000/{CRIT}1 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】{GB:8}：このユニットがヴァンガードにアタックした時、好きな枚数【ソウルブラスト】し、【ソウルブラスト】されたカード１枚につき、そのターン中、あなたのリアガードすべての{POWER}2000。３枚以上【ソウルブラスト】したら、そのターン中、このユニットの{POWER}10000/{CRIT}１。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "gfc04_006",
+    "base_score": 139
+  }
+}

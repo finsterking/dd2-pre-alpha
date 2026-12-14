@@ -1,0 +1,98 @@
+{
+  "code": "GS-TD01/008",
+  "id": 27908,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Royal Instructor, Yuma",
+  "name_jp": "Royal Instructor, Yuma",
+  "reading_jp": "Royal Instructor, Yuma",
+  "flavor": "",
+  "illustrator": "Mooshra",
+  "art": "../../art/printed/GS-TD01_008_en.png",
+  "art_jp": "../../art/printed/GS-TD01_008_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 9,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-BT02/104#1",
+      "entries": {
+        "steps[0].conditions[0]": "D-BT05/015#0:steps[0].conditions[0]"
+      },
+      "set": {
+        "circle_count": 2,
+        "circle": "0x20001",
+        "steps[0].conditions[0].filter_value": 567
+      },
+      "_note": "D-BT02/104#1 (CONT, during your turn: +2000) on VC/RC with D-BT05/015#0's condition (a rear-guard with the part) on \"Sora\" (567)",
+      "_close": "exact",
+      "text": "{CONT}{{VC}/{RC}}:During your turn, if you have a rear-guard with \"Sora\" in its card name, this unit gets {POWER}2000.",
+      "text_jp": "{CONT}{{VC}/{RC}}:During your turn, if you have a rear-guard with \"Sora\" in its card name, this unit gets {POWER}2000.",
+      "_hand": true
+    },
+    {
+      "from": "D-BT08/028#0",
+      "clear": [
+        "steps[0].selects[0]",
+        "steps[0].effects[0]"
+      ],
+      "entries": {
+        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[0].costs[0]": "D-BT10/074#1:steps[0].costs[0]",
+        "steps[1].conditions[0]": "D-LBT04/021#0:steps[1].conditions[0]",
+        "steps[1].selects[0]": "D-LBT04/021#0:steps[1].selects[0]",
+        "steps[1].effects[0]": "D-LBT04/021#0:steps[1].effects[0]"
+      },
+      "set": {
+        "flags": "0x10000",
+        "triggers[0].event": 123,
+        "steps[0].conditions[0].kind": 1077,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].selects_count": 0,
+        "steps[0].effects_count": 0,
+        "steps": 2,
+        "steps[1].conditions_count": 1,
+        "steps[1].costs_count": 0,
+        "steps[1].selects_count": 1,
+        "steps[1].effects_count": 1,
+        "steps[1].conditions[0].count_compare": 1,
+        "keyword": 15
+      },
+      "_note": "D-BT08/028#0 on event 123 (end of the battle this unit attacked a vanguard, D-BT10/074#1) with gc1.c condition 1077 (that attack did not hit), [retire this unit] (D-BT10/074#1); step 1: 3+ face down damage -> CC1 (D-LBT04/021#0); Generation Break 1 = keyword 15",
+      "_close": "exact (condition 1077, gc1.c)",
+      "text": "{AUTO}{{RC}}{GB:1}:At the end of the battle this unit attacked a vanguard, if the attack did not hit, {COST}[Retire this unit], if you have three or more face down cards in your damage zone, {CC:1}.",
+      "text_jp": "{AUTO}{{RC}}{GB:1}:At the end of the battle this unit attacked a vanguard, if the attack did not hit, {COST}[Retire this unit], if you have three or more face down cards in your damage zone, {CC:1}.",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "",
+    "base_score": 209
+  }
+}

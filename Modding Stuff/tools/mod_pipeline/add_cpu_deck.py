@@ -22,8 +22,8 @@ sys.path[:0] = [str(TOOLS), str(TOOLS / "donor_modtool"), str(HERE.parents[1] / 
 import make_top_decks  # noqa: E402
 import tbb  # noqa: E402
 
-RECIPES = GAME / "mods" / "shared" / "resources" / "table" / "common" / "deck_recipe" / "deck_recipe_vintage.tbb"
-ACHIEVEMENT = GAME / "mods" / "fighters" / "resources" / "table" / "achievement" / "achievement.tbb"
+RECIPES = GAME / "Modding Stuff" / "source" / "mods" / "shared" / "resources" / "table" / "common" / "deck_recipe" / "deck_recipe_vintage.tbb"
+ACHIEVEMENT = GAME / "Modding Stuff" / "source" / "mods" / "fighters" / "resources" / "table" / "achievement" / "achievement.tbb"
 BACKUP = HERE.parents[1] / "output" / "backups" / "before_cpu_test_20261030"
 RECIPE = 170
 CHARACTER = 50         # Ren Suzugamori: fan fighter (user, 2026-10-31). Eight fan fighters in the list crashed it; Chrono alone worked, and this keeps the list length
@@ -38,7 +38,7 @@ FIRST_VANGUARD = "BT12/023"
 def card_ids():
     ids = {}
     for mod in ("vintage_td10_td11", "vintage_bt12"):
-        for card in json.loads((GAME / "mods" / mod / "data" / "cards.json").read_text(encoding="utf-8-sig")):
+        for card in json.loads((GAME / "Modding Stuff" / "source" / "mods" / mod / "data" / "cards.json").read_text(encoding="utf-8-sig")):
             ids[card["card_number"]] = card["card_id"]
     return ids
 

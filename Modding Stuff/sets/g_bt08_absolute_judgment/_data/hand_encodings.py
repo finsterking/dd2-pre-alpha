@@ -148,23 +148,23 @@ OWN = {
     "G-BT08/018": {1: {"from": "super:14471#1", "set": {"steps[1].effects[1].target": "0x1f0000"},
                        "_note": "Super row 14471#1: magia GC AUTO, shield 5000, call up to one from soul, its end-of-turn soul "
                                 "return held by the called unit (0x1f0000; hidden row 2 on 0x210000)", "_close": "exact"}},
-    # 036 Barking Dragon Tamer (c2-engine-2 2026-11-20): action 950 = [Power] + amount x every card this resolution retired
+    # 036 Barking Dragon Tamer (c2-engine-2 2026-11-20): action 1950 = [Power] + amount x every card this resolution retired
     # (yours + the opponent's, the 1082 count), as 947 (dispatches as action 1); number 952 = your cards this resolution retired
     "G-BT08/036": {0: {"from": "super:14489#0",
                        "set": {"steps[0].effects_count": 1, "steps[1].selects[0].number": (952 << 16) | 1,
-                               "steps[2].effects[0].action": 950, "steps[2].effects[0].amount": 1000,
+                               "steps[2].effects[0].action": 1950, "steps[2].effects[0].amount": 1000,
                                "steps[2].effects[0].amount2": 0, "steps[2].effects[0].cond_kind": 0,
                                "steps[2].effects[0].cond_grade": 0},
                        "_note": "Super row 14489#0 (placed on VC, CB1 + SB1 + discard 1): retire all your RGs; the opponent "
                                 "chooses and retires the same number (952, FC03/010 shape); this unit +1000 per unit retired "
-                                "(action 950) EOT; your hand cards cannot be normal called (hidden row 1: 119 via 18) EOT",
+                                "(action 1950) EOT; your hand cards cannot be normal called (hidden row 1: 119 via 18) EOT",
                        "_close": "exact (950 / 952, G test engine)"}},
     "G-BT08/S10": {1: {"from": "super:14567#1", "set": {"steps[1].effects[1].target": "0x1f0000"},
                        "_note": "Super row 14567#1 (SP of 018): as OWN 018", "_close": "exact"}},
-    # 104 Pichan #0 (c2-engine-2 2026-11-20, user approved): ACT RC GB1 [CB1] -> test engine action 952 notes this unit's column;
+    # 104 Pichan #0 (c2-engine-2 2026-11-20, user approved): ACT RC GB1 [CB1] -> test engine action 1952 notes this unit's column;
     # status 8 (Resist, action 14) of every unit in that column (both sides) is skipped this turn, also Resist gained later
     "G-BT08/104": {0: {"from": "D-BT02/111#0",
-                       "set": {"keyword": 15, "steps[0].effects[0].action": 952, "steps[0].effects[0].target": 0,
+                       "set": {"keyword": 15, "steps[0].effects[0].action": 1952, "steps[0].effects[0].target": 0,
                                "steps[0].effects[0].amount": 0, "steps[0].effects[0].duration": 0},
                        "_note": "retail D-BT02/111#0 shape (ACT RC, CB1, one effect) with GB1 (keyword 15) and test engine action "
                                 "952: the units in this unit's column lose Resist and cannot gain it EOT",
@@ -267,13 +267,13 @@ _e080 = dict(HAND["G-BT08/080"][1])
 _e080["set"] = {**_e080["set"], "steps[0].conditions_count": 1}
 _e080["_close"] = "INEXACT: any placement on RC from the soul counts, not only one by a magia ability"
 HAND["G-BT08/080"][1] = _e080
-# 089 Carl the Ghostie #0 (c2-engine 2026-11-19): event 950 = this card is put into the drop zone from your deck, heard in the
+# 089 Carl the Ghostie #0 (c2-engine 2026-11-19): event 1950 = this card is put into the drop zone from your deck, heard in the
 # drop zone (circle 9, as builder B's 945 rows)
 HAND["G-BT08/089"][0] = {"from": "super:14541#0",
-    "set": {"circle_count": 1, "circle": 9, "triggers[0].event": 950, "triggers[0].grade": 0, "triggers[0].filters": 0,
+    "set": {"circle_count": 1, "circle": 9, "triggers[0].event": 1950, "triggers[0].grade": 0, "triggers[0].filters": 0,
             "triggers[0].filter": 0, "triggers[0].filter_value": 0},
-    "_note": "Super row 14541#0 on test event 950 (this card deck -> drop), heard in the drop zone: may CB1, call this card to an "
-             "open RC", "_close": "exact (test engine event 950)"}
+    "_note": "Super row 14541#0 on test event 1950 (this card deck -> drop), heard in the drop zone: may CB1, call this card to an "
+             "open RC", "_close": "exact (test engine event 1950)"}
 # 033 Nobelium #1 (c2-checker: 107x "delayed row held by a card that moved"): the guardian leaves GC before the end of the battle,
 # so the given end-of-battle row is lost with it; give row 2 to your unit being attacked (0x250000) instead: it is still on its
 # circle at the end of the battle exactly when the attack did not hit (row 2's own condition 1077)
@@ -379,7 +379,7 @@ HAND["G-BT08/001"][2] = {"from": "super:14288#2",
              "SC1, one of your rear-guards and this unit +3000 EOT",
     "_close": "INEXACT: the Soul Charge is not optional ('up to one'); exact otherwise"}
 
-# ---- 2026-11-21 gfix-sets-a, gfix-engine pieces (G test engine + vgsim): events 958 (your card into your soul, any cause) /
+# ---- 2026-11-21 gfix-sets-a, gfix-engine pieces (G test engine + vgsim): events 1958 (your card into your soul, any cause) /
 # 959 (... by a keyword-69 revelation row); event 346 (your RG becomes REST) + trigger filter 1
 def _soul_row(key, event, amount, gb, note):
     s = {"triggers[0].event": event, "triggers[0].scope": 0, "triggers[0].grade": 0, "triggers[0].filters": 0,
@@ -387,29 +387,29 @@ def _soul_row(key, event, amount, gb, note):
          **_cond(0, 0, kind=1011), "steps[0].effects[0].amount": amount}
     if gb:
         s["keyword"] = 15
-    return {"from": f"super:{key}", "set": s, "_note": note, "_close": "exact (test engine events 958 / 959)"}
+    return {"from": f"super:{key}", "set": s, "_note": note, "_close": "exact (test engine events 1958 / 959)"}
 # 056 Azusa #1 (VC/RC GB1) / 057 Kotonoha #1 (RC): +1000 on 958 during your turn; the 'if by revelation' extra (+2000 / +1000)
 # = a second always-on hidden row on 959 (both fire for a revelation put: +3000 / +2000 in all)
 for _c, _k, _gb, _x in (("G-BT08/056", "14508#1", True, 2000), ("G-BT08/057", "14509#1", False, 1000)):
-    HAND[_c][1] = _soul_row(_k, 958, 1000, _gb, f"Super row {_k}: your card into your soul during your turn (958, cond 1011) +1000")
-    HIDDEN[_c] = list(HIDDEN.get(_c) or []) + [_soul_row(_k, 959, _x, _gb,
+    HAND[_c][1] = _soul_row(_k, 1958, 1000, _gb, f"Super row {_k}: your card into your soul during your turn (958, cond 1011) +1000")
+    HIDDEN[_c] = list(HIDDEN.get(_c) or []) + [_soul_row(_k, 1959, _x, _gb,
         f"Super row {_k} step 1: put into your soul by your revelation ability (959) +{_x} more")]
 # 014 Verthandi #1: the grant (88 amount 3) kept; hidden row 3 = Super 14467#3 on 958 (their 499 sub 6): up to three Regalia
 # front row units +1000 EOT
-_e014 = dict(HAND["G-BT08/014"][1]); _e014.pop("clear", None); _e014["_close"] = "exact (test engine event 958)"
+_e014 = dict(HAND["G-BT08/014"][1]); _e014.pop("clear", None); _e014["_close"] = "exact (test engine event 1958)"
 HAND["G-BT08/014"][1] = _e014
 HIDDEN["G-BT08/014"] = list(HIDDEN.get("G-BT08/014") or []) + [{"from": "super:14467#3",
-    "set": {"triggers[0].event": 958, "triggers[0].grade": 0, "triggers[0].filters": 0, "triggers[0].filter": 0,
+    "set": {"triggers[0].event": 1958, "triggers[0].grade": 0, "triggers[0].filters": 0, "triggers[0].filter": 0,
             "triggers[0].filter_value": 0},
-    "_note": "Super row 14467#3 on event 958: your card into your soul -> up to three Regalia (part 58) front row units +1000",
-    "_close": "exact (test engine event 958)"}]
+    "_note": "Super row 14467#3 on event 1958: your card into your soul -> up to three Regalia (part 58) front row units +1000",
+    "_close": "exact (test engine event 1958)"}]
 # 061 Van #1: "this unit RESTs due to your card's effect" = native event 346 (your RG becomes REST) + trigger filter 1 = Van
 HAND["G-BT08/061"][1] = {"from": "super:14513#1",
-    "set": {"triggers[0].event": 961, "triggers[0].grade": 0, "triggers[0].filters": 0, "triggers[0].filter": 0,
+    "set": {"triggers[0].event": 1961, "triggers[0].grade": 0, "triggers[0].filters": 0, "triggers[0].filter": 0,
             "triggers[0].filter_value": 0},
-    "_note": "Super row 14513#1 on test event 961 (this unit RESTs while an ability of its owner resolves; gfix-engine 07:12, "
+    "_note": "Super row 14513#1 on test event 1961 (this unit RESTs while an ability of its owner resolves; gfix-engine 07:12, "
              "not 346 which also fires on its attack): one of your units +2000 EOT",
-    "_close": "exact (test engine event 961; shortcut: a REST paid as a cost of your ability may count)"}
+    "_close": "exact (test engine event 1961; shortcut: a REST paid as a cost of your ability may count)"}
 
 # gc1.c action 915 (G test engine): the targets are also regarded as select 0's first card (by name), for the duration
 # 042 Airi #0 (ACT RC 1/turn, CB1): select 0 = this unit, select 1 = one of your other rear-guards -> 915 on select 1 EOT;
@@ -423,14 +423,19 @@ HAND["G-BT08/042"][0] = {"from": "super:14495#0",
     "_note": "Super row 14495#0 rebuilt: one of your other rear-guards also regarded as this unit's name EOT (gc1.c 915 on "
              "select 1, select 0 = this unit); +2000 with a grade 3+ Arboros vanguard",
     "_close": "exact (gc1.c 915, G test engine)"}
+# 2026-12-11: the 915 part emptied (no select, action 0): gc1.c 915 crashes the game (status 119 with no name, user crash on
+# G-BT06/021 Thuria; notes/sets/g_parked_abilities.json). The +2000 (step 1) stays. Restore once an engine piece names it.
+HAND["G-BT08/042"][0]["set"].update({"steps[0].selects_count": 0, **at("steps[0].effects[0]", target=0, action=0, amount=0,
+                                                                        duration=0)})
+HAND["G-BT08/042"][0]["_close"] = ("INEXACT: the other rear-guard is not regarded as this unit's name (action 915 crashed the "
+                                   "game; parked); the +2000 exact")
 # 096 Plume #1 (Bloom): your other Plume (filter 1 = 22766) placed on RC (event 64, as 099): choose one of your units, this unit
 # also regarded as its name EOT (915 on 0x210000)
-HAND["G-BT08/096"][1] = {"from": "super:14548#1",
-    "set": {"triggers[0].event": 64, "triggers[0].grade": 0, "triggers[0].filters": 1, "triggers[0].filter": 1,
-            "triggers[0].filter_value": 22766, "triggers[0].filter2": 0, "triggers[0].filter2_value": 0,
-            "steps[0].effects[0].action": 915, "steps[0].effects[0].amount": 0},
-    "_note": "Super row 14548#1 on event 64 + filter 1 Plume: this unit also regarded as the chosen unit's name EOT (gc1.c 915)",
-    "_close": "exact (gc1.c 915, G test engine)"}
+# TEXT ONLY since 2026-12-11: it was super:14548#1 on event 64 + filter 1 Plume with gc1.c 915, which crashes the game
+# (status 119 with no name, user crash on G-BT06/021 Thuria; notes/sets/g_parked_abilities.json)
+HAND["G-BT08/096"][1] = {"from": "D-BT05/039#1", "set": {"keyword": 0}, "_fallback": True,
+    "_note": "text only (2026-12-11): it was super:14548#1 (event 64, Plume) + gc1.c action 915, which crashes the game",
+    "_close": "INEXACT: text only (action 915 crashed the game; needs an engine piece)"}
 
 # 032 Gieron #1: end of the battle your Deletor (406) vanguard attacked (129 + trigger filter) a VANGUARD (their filter 9
 # 0x2000002 on the attacked unit -> kind 5 on 0x25000e + filter 907 = 2, as G-BT09/069); the opponent picks a drop card
@@ -594,14 +599,14 @@ HAND["G-BT08/006"][1].update({"_note": HAND["G-BT08/006"][1]["_note"] + "; 1+ un
                               "_close": "exact (conditions 1085 + bt17.c 906, G test engine)"})
 
 # ---- 2026-11-21 gfix-sets-a ROUND 2c: gfix-engine-2 board 14:35 + C build 15:17
-# 041 Marjukka #0: event 962 (your card chosen by your OPPONENT's card effect, gc1.c) on VC, trigger filters bloom (keyword 52)
+# 041 Marjukka #0: event 1962 (your card chosen by your OPPONENT's card effect, gc1.c) on VC, trigger filters bloom (keyword 52)
 # + position mask RC (filter 907 = 0x7C, their 0x200007C); GB1 (keyword 15, their 699), [SB1] you may: draw 1
 HAND["G-BT08/041"][0] = {"from": "super:14494#0",
-    "set": {"keyword": 15, "triggers[0].event": 962, "triggers[0].grade": 0, "triggers[0].filters": 2,
+    "set": {"keyword": 15, "triggers[0].event": 1962, "triggers[0].grade": 0, "triggers[0].filters": 2,
             "triggers[0].filter": 8, "triggers[0].filter_value": 52, "triggers[0].filter2": 907, "triggers[0].filter2_value": "0x7c",
             "steps[0].conditions_count": 0, **_cond(0, 0)},
-    "_note": "Super row 14494#0 on test event 962: your bloom rear-guard chosen by the opponent's card effect -> SB1, draw 1",
-    "_close": "exact (event 962, gc1.c gfix round 2; INFERRED by gfix-engine-2: fires on effect selects, not costs)"}
+    "_note": "Super row 14494#0 on test event 1962: your bloom rear-guard chosen by the opponent's card effect -> SB1, draw 1",
+    "_close": "exact (event 1962, gc1.c gfix round 2; INFERRED by gfix-engine-2: fires on effect selects, not costs)"}
 # 001 Fenrir #1 (rough; gfix-engine-2 14:35): VC AUTO GB2 on 'your other unit placed on RC' (event 64) with the revelation
 # keyword (trigger filter 8 = 69): look at two (D-TD02/017#0), up to one into the soul, the rest on top in any order (select
 # number 5 + 39, D-BT05/075#0 step 2)
@@ -650,7 +655,7 @@ HAND["G-BT08/010"][1]["set"].update({"steps[0].selects[0].filters": 1, "steps[0]
 
 # ---- 2026-11-21 gfix-sets-a ROUND 2i: 001 Fenrir #1 EXACT as built (gfix-engine-4 vt61: table_ability_can_trigger vetoes your
 # rear-guards' PRINTED keyword-69 rows while Fenrir 22671 is your vanguard with GB2, so this row replaces them)
-HAND["G-BT08/001"][1]["_close"] = ("exact (vt61 Fenrir veto: printed revelation rows on your RCs do not trigger; shortcut: event 959 "
+HAND["G-BT08/001"][1]["_close"] = ("exact (vt61 Fenrir veto: printed revelation rows on your RCs do not trigger; shortcut: event 1959 "
                                    "'by Revelation' does not see this row as Revelation)")
 
 # ---- 2026-11-25 g-engine (C2 cleanup, notes/sets/c2_inexact_by_piece_20261125.md) ------------------------------------------
@@ -709,3 +714,63 @@ for _c, _i, _from, _fx1 in (("G-BT08/037", 1, "super:14490#1", None),
                 "triggers[0].filters": 1, "triggers[0].filter": 918, "triggers[0].filter_value": 28},
         "_note": f"g-engine P4: the 'if placed due to your magia ability' half of {_c} #{_i} (trigger filter 918 / 28)",
         "_close": "exact (trigger filter 918, G test engine)"}]
+
+# 2026-11-26 c3-builder-b (commander's chooser round): the Super's "any number" selects (number -65535) had no chooser 256,
+# so they took EVERY card (G-BT10 Engorge finding): 030 #2 "choose any number of cards from your soul, put them into your
+# drop zone" dumped the WHOLE soul (top priority); 006 hidden row #2 "choose any number of locked cards, they cannot be
+# unlocked" (S04 #2 follows via make_sp). Probe c3b_chooser_round_probe.py: partial soul choice
+HAND["G-BT08/030"][2] = {**HAND["G-BT08/030"][2],
+                         "set": {**HAND["G-BT08/030"][2]["set"], "steps[0].selects[0].chooser": 256},
+                         "_close": HAND["G-BT08/030"][2].get("_close", "exact") + "; chooser 256: the player picks how many soul cards"}
+HIDDEN["G-BT08/006"][0] = {**HIDDEN["G-BT08/006"][0],
+                           "set": {**HIDDEN["G-BT08/006"][0].get("set", {}), "steps[0].selects[0].chooser": 256},
+                           "_close": "exact (bt17.c 906; chooser 256 on the 'any number' locked-card select, 2026-11-26)"}
+
+# g-gaps-6 2026-11-30 (never_fired list): 005 #1 Urth "until end of turn, this unit gets '{ACT}(VC):[SB6] +10000 / crit +1
+# until end of turn'" kept the Super's action 25 (= OUR delayed end-of-battle row): nothing was given. Ours: action 363 (status
+# 154 AppendStartupAbility, the retail "gets an ACT" shape: BT06/059, BT07/102, G-BT04/035 Balih) gives hidden row 2 (kept
+# kind 0 with its SB6 cost, as retail) to this unit until end of turn. S03 follows via make_sp.
+# Forced test vgsim tests/test_g_gaps6_urth_20261130.py.
+HAND["G-BT08/005"][1] = {**HAND["G-BT08/005"][1],
+                         "set": {**HAND["G-BT08/005"][1]["set"], "steps[1].effects[0].action": 363,
+                                 "steps[1].effects[0].target": "0x210000", "steps[1].effects[0].amount": 2,
+                                 "steps[1].effects[0].duration": 1},
+                         "_close": "exact (action 363 gives the ACT row 2 until end of turn; g-gaps-6 forced test)"}
+
+# card-fixer 2026-12-03 (vgsim lead 2; user replay 20261203-085259 #87-#90 on 1.8.41-T: Kotonoha did not fire when Leyding went to
+# the soul): the installed engine has no events 1958 / 1959 (bench_genginee gc1.c gfix E4 is built only with GC1_SOUL_EVENTS_ON,
+# never in a vt), so these rows never triggered. They move to the game's own FightActPutSoul events (fire_event_source: the
+# trigger filters test the SOURCE card, vgsim Engine._put_soul_events).
+# 222 = your card is put into your soul by your card's ability (to the owner's cards; retail DZ-BT02/047#1); the 959 rows "by
+# your revelation ability" = 222 + trigger filter 8 keyword 69 on the source (our revelation rows carry keyword 69)
+def _to222(e, reveal):
+    s = {**e["set"], "triggers[0].event": 222}
+    if reveal:
+        s.update({"triggers[0].filters": 1, "triggers[0].filter": 8, "triggers[0].filter_value": 69})
+    return {**e, "set": s, "_close": "INEXACT: retail 222 = put into your soul by your card's ability or cost (a ride's old vanguard may not count)"
+            + ("; 'by your revelation ability' = by a card that has a revelation row" if reveal else "")}
+for _c in ("G-BT08/056", "G-BT08/057"):
+    HAND[_c][1] = _to222(HAND[_c][1], False)
+for _c in ("G-BT08/014", "G-BT08/056", "G-BT08/057"):
+    HIDDEN[_c] = [_to222(_e, _e["set"]["triggers[0].event"] == 1959)
+                  if isinstance(_e, dict) and _e.get("set", {}).get("triggers[0].event") in (1958, 1959) else _e for _e in HIDDEN[_c]]
+# card-fixer 2026-12-03 (vgsim lead 2 filter-pair guard): 091 call target pair 2 (Super filter 9) past target_filters = 0; the game
+# ignores it, the select already tests the same grade -> cleared (no change in game)
+HAND["G-BT08/091"][0]["set"].update({"steps[1].effects[0].target_filter2": 0, "steps[1].effects[0].target_filter2_value": 0})
+
+# 2026-12-09 (vgsim delayed-self-move): 083 Novelty Introductor #0 puts itself into soul as cost and calls from soul; Super's
+# action 65 held #1 on this card (0x230000), which already left RC (lost in game). Grant #1 onto the called unit (0x6b0000)
+# with event 70 scope 2 on RC acting on "this unit" (0x210000), matching g_grants / time_leap grant=True.
+HAND["G-BT08/083"][0] = {**HAND["G-BT08/083"][0],
+                         "set": {**HAND["G-BT08/083"][0].get("set", {}),
+                                 "steps[0].effects[1].action": 88, "steps[0].effects[1].target": "0x6b0000",
+                                 "steps[0].effects[1].duration": 1},
+                         "_note": HAND["G-BT08/083"][0].get("_note", "") + "; grant #1 to called unit (88 on 0x6b0000)",
+                         "_close": "exact (action 88 grants EOT soul-put to called unit; self moved as cost)"}
+HIDDEN["G-BT08/083"][0] = {**HIDDEN["G-BT08/083"][0],
+                           "set": {**HIDDEN["G-BT08/083"][0].get("set", {}),
+                                   "kind": 0, "circle_count": 1, "circle": 2,
+                                   "triggers[0].event": 70, "triggers[0].scope": 2,
+                                   "steps[0].effects[0].target": "0x210000"},
+                           "_note": HIDDEN["G-BT08/083"][0].get("_note", "") + "; granted EOT row on RC acting on self (0x210000)",
+                           "_close": "exact"}

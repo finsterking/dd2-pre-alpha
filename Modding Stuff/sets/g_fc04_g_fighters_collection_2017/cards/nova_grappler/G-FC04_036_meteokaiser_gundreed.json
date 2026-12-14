@@ -1,0 +1,80 @@
+{
+  "code": "G-FC04/036",
+  "id": 25336,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Meteokaiser, Gundreed",
+  "name_jp": "メテオカイザー ガンドリード",
+  "reading_jp": "メテオカイザー ガンドリード",
+  "flavor": "",
+  "illustrator": "ToMo",
+  "art": "../../art/printed/G-FC04_036_en.png",
+  "art_jp": "../../art/printed/G-FC04_036_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16120#0",
+      "_note": "Super mod row G-FC04/036#0 (their card 16120), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "[G Guardian](Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "【Ｇガーディアン】（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンに表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[あなたの手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only (2026-12-07 text_row_gate cost-only fix): it was super:16120#1 with its grant cleared, so it paid 'turn a face down G guardian face up' for nothing. The effect gives the vanguard an AUTO from the GC (action 88). A G guardian's 88 grant dies once the guardian leaves the GC (replay 165938 Kundalini G-FC03/047; vgsim Engine.grant_alive), and guardians leave before the close step's 417 (PR/0316 Bellog's same row checked in vgsim: dead). Retail never grants from the GC to another unit",
+      "_close": "INEXACT: text only (a GC -> vanguard grant cannot fire in game; parked)",
+      "text": "{AUTO}{GB:1}:[Choose a face down G guardian from your G zone, and turn it face up] When this unit is placed on {GC}, you may pay the cost. If you do, choose one of your vanguards, and until end of turn, it gets \"{AUTO}{{VC}}:At the end of the battle that this unit was attacked, if the attack did not hit, {CC:1}.\".",
+      "text_jp": "{AUTO}{GB:1}：[あなたのＧゾーンから裏の【Ｇガーディアン】を１枚選び、表にする]このユニットが{GC}に登場した時、コストを払ってよい。払ったら、あなたのヴァンガードを１枚選び、そのターン中、『{AUTO}【{VC}】：このユニットがアタックされたバトルの終了時、アタックがヒットしていなかったら、{CC:1}。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "RRR",
+    "img": "gfc04_036",
+    "base_score": 189
+  }
+}

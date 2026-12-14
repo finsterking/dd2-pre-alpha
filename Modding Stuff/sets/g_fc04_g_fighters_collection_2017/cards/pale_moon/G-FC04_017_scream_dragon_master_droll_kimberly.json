@@ -1,0 +1,80 @@
+{
+  "code": "G-FC04/017",
+  "id": 25317,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Scream Dragon Master, Droll Kimberly",
+  "name_jp": "叫喚の神竜使い ドロール・キンバリー",
+  "reading_jp": "叫喚の神竜使い ドロール・キンバリー",
+  "flavor": "",
+  "illustrator": "碧風羽",
+  "art": "../../art/printed/G-FC04_017_en.png",
+  "art_jp": "../../art/printed/G-FC04_017_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 7,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:15987#1",
+      "set": {
+        "keyword": 29,
+        "active_value": 8,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[2].action": 1988
+      },
+      "_note": "Super row 15987#1: AUTO VC GB8 (header keyword 29, active value 8, as G-FC04/006 #1), this unit attacks a vanguard (12). Step 0: up to five soul cards (0x80001, number 0x50002 = up to 5 + call, chooser 256), called to separate RC (4); every unit this ability called (0x6b0000) +5000 and gx_cardmods.c 1988 (status 633 = race 2 Abyss Dragon, read in the query criteria hook 0x14011cb70 for criterion 7) until end of turn. Step 1: hidden #2 granted until end of that battle (18, duration 2) = 918 +10000 per Abyss Dragon (filter 7 = 2) on your RC (cond zone 0x30001)",
+      "_close": "exact for card queries (selects, costs, conditions, 918 counts); shortcut: a trigger / history filter (record pair 0x1400b1e20) does not see the given race. Checked by the tools, not seen in game",
+      "text": "{AUTO}{{VC}}{GB:8}:When this unit attacks a vanguard, choose up to five cards from your soul, call them to separate {RC}, and until end of turn, they get {POWER}5000, and <<Abyss Dragon>>. Until end of that battle, this unit gets \"{CONT}{{VC}}:This unit gets {POWER}10000 for each <<Abyss Dragon>> on your {RC}.\".",
+      "text_jp": "{AUTO}【{VC}】{GB:8}：このユニットがヴァンガードにアタックした時、あなたのソウルから５枚まで選び、別々の{RC}にコールし、そのターン中、{POWER}5000し、追加で〈アビスドラゴン〉を与える。そのバトル中、このユニットは『{CONT}【{VC}】：あなたの{RC}の〈アビスドラゴン〉１枚につき、このユニットの{POWER}10000。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:15987#2",
+      "_note": "Super mod hidden row G-FC04/017#2 (granted)",
+      "set": {
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].while_value": 0,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "gfc04_017",
+    "base_score": 209
+  }
+}

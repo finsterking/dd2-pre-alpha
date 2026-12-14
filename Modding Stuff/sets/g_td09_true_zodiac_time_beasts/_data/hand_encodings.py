@@ -117,7 +117,7 @@ import sys as _sys
 _sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "tools" / "mod_pipeline"))
 from time_leap import time_leap  # noqa: E402
 
-GEAR_DRAGON, ZODIAC = 12, 34          # races (filter 7), as the Super rows
+GEAR_DRAGON, ZODIAC = 12, 127         # races (filter 7); ZTB = our race 127 (g_era_race_fix_20261202, game 34 = Pastel*Palettes)
 _tl2, _tl2_d = time_leap("14592#1", 2, step=1)       # 002 #1: hand -> RC (step 0), then time leap up to one rear-guard
 _tl2["set"].update({
     # "your <<Gear Dragon>> OR <<Zodiac Time Beast>> G unit strides": the exe ANDs a trigger's filter pairs -> two event-186

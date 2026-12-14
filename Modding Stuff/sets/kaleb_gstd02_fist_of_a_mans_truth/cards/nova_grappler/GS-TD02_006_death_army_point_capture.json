@@ -1,0 +1,94 @@
+{
+  "code": "GS-TD02/006",
+  "id": 27926,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Death Army Point Capture",
+  "name_jp": "Death Army Point Capture",
+  "reading_jp": "Death Army Point Capture",
+  "flavor": "",
+  "illustrator": "Houli Passix",
+  "art": "../../art/printed/GS-TD02_006_en.png",
+  "art_jp": "../../art/printed/GS-TD02_006_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 56,
+    "race2": 58,
+    "rarity": 7,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT01/029#1",
+      "entries": {
+        "steps[0].costs[0]": "DZ-BT03/028#0:steps[0].costs[0]",
+        "steps[1].conditions[0]": "BT02/056#0:steps[0].conditions[0]",
+        "steps[1].effects[0]": "BT01/029#1:steps[0].effects[0]",
+        "steps[2].conditions[0]": "BT02/056#0:steps[0].conditions[0]",
+        "steps[2].effects[0]": "BT09/012#1:steps[0].effects[0]"
+      },
+      "set": {
+        "flags": 1,
+        "steps[0].effects[0].target": 1,
+        "steps[0].effects[0].action": 2790,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].amount2": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps": 3,
+        "steps[1].conditions_count": 1,
+        "steps[1].effects_count": 1,
+        "steps[1].conditions[0].zone": "0x1000a",
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].filter": 2,
+        "steps[1].conditions[0].filter_value": 535,
+        "steps[1].conditions[0].grade": 0,
+        "steps[1].conditions[0].grade_compare": 0,
+        "steps[1].effects[0].target": "0x210000",
+        "steps[1].effects[0].action": 17,
+        "steps[1].effects[0].amount": 0,
+        "steps[1].effects[0].amount2": 0,
+        "steps[1].effects[0].duration": 0,
+        "steps[2].conditions_count": 1,
+        "steps[2].effects_count": 1,
+        "steps[2].conditions[0].zone": "0x20001",
+        "steps[2].conditions[0].kind": 5,
+        "steps[2].conditions[0].filters": 1,
+        "steps[2].conditions[0].filter": 1,
+        "steps[2].conditions[0].filter_value": 27926,
+        "steps[2].conditions[0].grade": 0,
+        "steps[2].conditions[0].grade_compare": 0,
+        "steps[2].effects[0].target": 1,
+        "steps[2].effects[0].action": 5,
+        "steps[2].effects[0].amount": 1
+      },
+      "_note": "BT01/029#1 (ACT {VC}/{RC}) 1/Turn, [{REST} this unit] (DZ-BT03/028#0's cost): action 2790; step 1: another of your units with \"Death Army\" in this unit's column (zone 0x1000a + part 535) -> STAND this unit; step 2: your vanguard is named Death Army Point Capture -> draw",
+      "_close": "APPROX: 'if this unit is on VC' = your vanguard has this card's name (another copy as vanguard would let the RC one draw too)",
+      "text": "{ACT}{{VC}/{RC}}{1/TURN}:{COST}[{REST} this unit], put a Point Counter on one of your point keepers. Then if there is another \"Death Army\" unit in the same column as this unit, {STAND} this unit. Then if this unit is on {VC}, draw a card.",
+      "text_jp": "{ACT}{{VC}/{RC}}{1/TURN}:{COST}[{REST} this unit], put a Point Counter on one of your point keepers. Then if there is another \"Death Army\" unit in the same column as this unit, {STAND} this unit. Then if this unit is on {VC}, draw a card.",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid",
+      "Hero"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "",
+    "base_score": 209
+  }
+}

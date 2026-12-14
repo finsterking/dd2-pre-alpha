@@ -1,0 +1,89 @@
+{
+  "code": "G-BT14/S09",
+  "id": 26609,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Chronojet Dragon Z",
+  "name_jp": "クロノジェット・ドラゴン・Z",
+  "reading_jp": "クロノジェット・ドラゴン・Z",
+  "flavor": "",
+  "illustrator": "DaisukeIzuka",
+  "art": "../../art/printed/G-BT14_S09_en.png",
+  "art_jp": "../../art/printed/G-BT14_S09_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 12,
+    "race2": 127,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17533#0",
+      "set": {
+        "steps[0].effects[0].action": 1972,
+        "steps[0].effects[0].amount": 2,
+        "steps[0].effects[0].amount2": 0
+      },
+      "_close": "exact (gc1.c P2 1972 / 623: the Stride asks which cost to pay; checked by the tools, not seen in game)",
+      "text": "{CONT}{{VC}}:You may pay \"Choose a grade 3 <<Zodiac Time Beast>> from your drop zone, and bind it face up\" as the cost for {i:30}.",
+      "text_jp": "{CONT}【{VC}】：あなたは{i:30}のコストを『あなたのドロップゾーンからグレード３の〈十二支刻獣〉を１枚選び、表でバインドする』でも払える。",
+      "_hand": true
+    },
+    {
+      "from": "super:17533#1",
+      "set": {
+        "steps[1].conditions[0].kind": 28,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].subject_value": 0,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 0,
+        "steps[1].selects[0].zone": "0x50089",
+        "steps[1].selects[0].filters": 1,
+        "steps[1].selects[0].filter": 7,
+        "steps[1].selects[0].filter_value": 127,
+        "steps[1].selects[0].filter2": 0,
+        "steps[1].selects[0].filter2_value": 0,
+        "steps[1].selects[0].grade_compare": 5
+      },
+      "_note": "your G unit Strides (186), [SB1] you may pay: choose up to one of any player's rear-guards (0x30019), bottom of the deck (41); 'if you put one card' = retail condition 28 (this ability put a card into the deck); 'search for up to one <Zodiac Time Beast> with grade +1 than the card put' = deck zone low 0x89 grade compare 5 (grade == 1 + the last card this ability chose: retail D-PR/676 Chronojet's order, same bottom-then-call shape) + race 34; call (4), shuffle (12)",
+      "text": "{AUTO}{{VC}}:[{SB:1}] When your G unit {i:30}, you may pay the cost. If you do, choose up to one of any players' rear-guards, and put it on the bottom of the deck. If you put one card, search your deck for up to one <<Zodiac Time Beast>> with grade +1 than the card put due to this effect, call it to {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}【{VC}】：[{SB:1}]あなたのＧユニットが{i:30}した時、コストを払ってよい。払ったら、いずれかのリアガードを１枚まで選び、山札の下に置く。１枚置いたら、あなたの山札から、この効果で山札に置かれたカードのグレード＋１の〈十二支刻獣〉を１枚まで探し、{RC}にコールし、山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "super:17533#2",
+      "_note": "Super mod hidden row G-BT14/014#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "choices": [
+    {
+      "ability": 2,
+      "step": 0,
+      "options": [
+        {
+          "en": "Discard cards from hand with a total\ngrade of 3 or greater.",
+          "jp": "手札からグレードの合計が3以上に\nなるようにカードを捨てる"
+        },
+        {
+          "en": "Bind a grade 3 <<Zodiac Time Beast>>\nfrom your drop face up.",
+          "jp": "ドロップゾーンからグレード３の\n〈十二支刻獣〉を表でバインドする"
+        }
+      ]
+    }
+  ],
+  "_printing_of": "G-BT14/014"
+}

@@ -1,0 +1,68 @@
+{
+  "code": "G-FC04/072",
+  "id": 25372,
+  "base": "BT08/072",
+  "ability_table": "BT09",
+  "name": "Cherry & Blossom",
+  "name_jp": "チェリー＆ブロッサム",
+  "reading_jp": "チェリー＆ブロッサム",
+  "flavor": "",
+  "illustrator": "海鵜げそ",
+  "art": "../../art/printed/G-FC04_072_en.png",
+  "art_jp": "../../art/printed/G-FC04_072_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 51,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 2,
+    "trigger": 4
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/060#0",
+      "text": "(You may only have up to four cards with \"{i:4}HEAL\" in a deck.)",
+      "text_jp": "({i:4}はデッキに４枚までしか入れることができない)",
+      "_todo": true,
+      "_preview": "same text as BT06/060#0"
+    },
+    {
+      "from": "super:16156#1",
+      "_note": "Super mod row G-FC04/072#1 (their card 16156), imported as is; remapped triggers[0].event = 1963, triggers[0].filters = 1, triggers[0].filter = 1, triggers[0].filter_value = 25348, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[0].subject = 0, steps[0].conditions[0].subject_value = 0",
+      "set": {
+        "triggers[0].event": 1963,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter_value": 25348,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[0].subject": 0,
+        "steps[0].conditions[0].subject_value": 0
+      },
+      "text": "{AUTO}: When this card is discarded from hand for the cost of calling \"Flower Princess of Cherry, Kosterina\" from the G zone, choose a normal unit from your drop zone, and you may put it on the bottom of your deck.",
+      "text_jp": "{AUTO}：Ｇゾーンから「桜桃の花乙姫 コスチェリナ」をコールするコストで、このカードを手札から捨てた時、あなたのドロップゾーンからノーマルユニットを１枚選び、山札の下に置いてよい。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Dryad"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Heal",
+    "rar": "RR",
+    "img": "gfc04_072",
+    "base_score": 228
+  }
+}

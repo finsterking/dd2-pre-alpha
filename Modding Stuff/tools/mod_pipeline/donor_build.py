@@ -53,7 +53,7 @@ def overlay_files(arc, files: dict) -> None:
 
 
 sys.path.insert(0, str(HERE))
-from g_grants import legion_heart_row  # noqa: E402  (2026-11-19: Stride onto Legion, the heart choice)
+from g_grants import eot_target_rows, legion_heart_row  # noqa: E402  (2026-11-19: Stride onto Legion, the heart choice)
 
 
 def build_specs(spec_paths, game_dir, scratch_dir, art=True, log=print, overlay=None, helpers=()):
@@ -80,7 +80,9 @@ def build_specs(spec_paths, game_dir, scratch_dir, art=True, log=print, overlay=
     for path in spec_paths:
         spec, ns = modtool.load_spec(str(path))
         if legion_heart_row(ns):                   # 2026-11-19: the hidden "choose the heart" row of a Legion leader (g_grants.py)
-            log(f"{spec['code']}: + Legion heart row (action 948)")
+            log(f"{spec['code']}: + Legion heart row (action 1948)")
+        if eot_target_rows(ns, spec["code"]):       # 2026-12-05: delayed end-of-turn rows on 0x86 -> retail 0x7b / 0x6b (g_grants.py)
+            log(f"{spec['code']}: end-of-turn row target 0x86 -> retail (EOT_TARGETS)")
         ns.keep_art = not art
         image = modtool.Image.open(ns.image).convert("RGBA")
         out, lines, new_id = modtool.build_card(arc, ns, image)

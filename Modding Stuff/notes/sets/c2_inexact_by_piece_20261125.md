@@ -337,3 +337,137 @@ AUTO stopgap (not ours). name_parts fails on builder B's G-BT10 parts (036 "Love
   `#ifdef GC1_P7 if (place && *place == 39 && gc1_place(player, place, cs, &mk_r)) return mk_r; #endif` before the 37 / 38 line;
   gc1.c whole. Testers: nothing. C1 FC01/006 Glendios (tester pack) can reuse place 39 later (port as you go, not now).
 - In-game steps: test sheet T3.
+
+### 2026-11-26: Ultimate Stride gate built in the bench (own flag GU_ULTIMATE)
+- gunits.c: rides E22's hook on 0x140115710: for the first kind-8 row asked from the can-Stride loop (ret 0x140166d96), Stride
+  step state 4 (0x1400dde43) or the think list filter (0x1401289b8), a row whose step-0 condition 0 is kind 7 on 0x470002
+  (face-up G zone) >= N (cmp 1) is withheld (NULL) while the owner has fewer face-up G zone cards; the human Stride list (our
+  gu_hid code, state 3) hides it too (gu_stride_row_shown). No new number: the row carries the condition. Bench self test 0 failed
+  (5 new checks; E22 hooks still on). Patch bench_genginee/engine_g/ultimate.patch (gunits.c only).
+- vgsim (bench): engine._stride_moves skips such a card (engine._ult_withheld, g_test); tests/test_genginee_ultimate_20261126.py.
+- Checks: bench suite 910 (the same 6 + 2 bench-path errors); FC03 bench fights 7500 / 0 crashes / 154 of 154 (Sebreeze shares the hook).
+- Data recipe for G-BT13/001 / 002 (+ SP), builder B: kind-8 row = cost 0x10003 discard 1 from zone 0x4002E (same name as your
+  vanguard) + step-0 condition kind 7 zone 0x470002 count 3 cmp 1 (their kind 734 count 3); hidden AUTO on event 955 (this unit put
+  into the G zone from VC, gc1.c) with a select of ALL your G zone cards (number mode 5) and retail action 164 (FightActRemoval) =
+  "remove your G zone". Add-on (later, Tristen first): GU_ULTIMATE in the CL; gunits.c travels as a G_FILES copy.
+
+### Earlier-step references (GC1_913_IS) + builder A's two importer bugs (g-engine 2026-11-26, bench; waiting for push OK)
+- Meaning (from the Super's rows + texts): their filter 9 0x29 S NN = low byte NN = STEP number, 0x80 in the high byte = NOT.
+  0x290000NN = "a card chosen in step N" (G-BT12/008 retire then bind "that card"; G-BT11/096 "if that card is a ..."),
+  0x298000NN = NOT (our 913). 0x2901xxxx / 0x2902xxxx / 0x2904xxxx / 0x2981xxxx / 0x29000101 = other meanings: flagged.
+- Our game keeps per-SELECT lists 0..2 (ability store +0xBB0); the next select overwrites list 0, and chosen_lists_purge_moved
+  drops moved cards before every select. So the importer maps only where list 0 still holds step N's pick
+  (import_super.chosen_step_filter): step N has exactly one select; no select between; a select use only if no chosen card moved.
+- Engine: gc1.c gc1_not_chosen_filter, value | 0x100 = IS (GC1_913_IS, CL flag), fails closed (no list / empty / bad value ->
+  nothing passes). Reached from conditions too: condition_dispatcher -> build_card_query -> query_filter_pair 0x1400b9060.
+  Patch: bench_genginee/engine_g/913is.patch (gc1.c only) + /DGC1_913_IS on build_g_test.ps1. Bench self test 0 failed (4 new).
+  PORT TRAP: an engine without GC1_913_IS reads value 0x100 as "list 256" = NOT with no list = EVERY card passes.
+- vgsim (bench): interp.filter_ok 913 IS bit (fails closed; NOT with a bad value now passes, as the engine; was clamped to list 2);
+  tests/test_genginee_913is_20261126.py (4).
+- C3: 66 uses in 49 rows; 39 mapped (34 IS, 5 NOT), 27 flagged; 28 rows get every use mapped.
+- Bug (a) cond 802: their 802 is a family keyed by count (~20 sub-conditions); only count 5 (G-BT05, event 128) = 1074.
+  import_super.map_802: others flagged with builder A's hints (10 placed by your card's effect, 11 time leap, 13 / 14 successful);
+  an effect's own cond_kind 802 (G-BT08/037, 082) flagged too (it passed silently before).
+  Built card files that hold 1074 next to a Super 802 row whose count isn't 5 (re-audit list, per row to confirm): G-BT06 7, G-BT08 1,
+  G-BT09 5, G-BT10 4, G-CB04 4, G-CHB01 4, G-CHB02 2, G-CHB03 3, G-TD08 1, G-TD10 1, PR06 3.
+- Bug (b) hidden rows: the import loop stopped at the first flagged hidden row, so the later ones were neither imported nor
+  cleared, and their grants kept their old numbers, which could equal the STATE marker's slot (G-CHB02/009: hidden 3 flagged,
+  4 / 5 dropped, marker at 3). import_super.hidden_slots: flagged rows are left out, the later ones close up (moved map).
+- Tests: tools/vgsim/tests/test_import_template_20261126.py (+8: 802, hidden slots, 6 shape cases).
+- G-FC03 0.1.18 (2026-11-26): 015 #1 chooser 256 on the any-number retire (FC03 hand_encodings). Build ok; bench scenario 015 #1
+  resolved; bench fights 7500 / 0 crashes / 154 of 154 / never completed 2 (004 #1, 017 #1, as before). The scenario can't tell
+  "chose all" from "retired all"; builder B's BT10 probe proved the same shape. PR06 PR/0578 #0 has the same gap (not mine).
+- PUSHED 2026-11-26 (commander OK): 913is.patch into engine_g_test (originals bench_genginee/engine_g_test_before_913is/) +
+  /DGC1_913_IS; vgsim (interp.py, 2 test files) via bench push. Port-trap guard: tools/addon/make_tester_addon.py gate_913_is
+  (refuses 913 IS rows unless the add-on dll has the "913 IS:" self test) + tests/test_addon_913is_gate_20261126.py (3).
+  NOTE: my sed -i on the bench interp.py stripped its CRLF and the bench push carried LF into main; restored to CRLF.
+
+### 802 re-audit, g-engine's sets (2026-11-26, commander routing)
+- G-BT06 7 rows OK: sub 3 x4 on event 34 (retired for the cost of your card's ability: 1074 redundant but true), 079 sub 8 (rear-guard
+  into soul = from RC), 019 / 029 / 065 #0 hold no 1074. G-CB04 4 rows OK (time leap filter 915, no 1074).
+- G-BT09 029 / S14 / 060 + G-TD10/013 (sub 9 "for the effect or cost of your card"): events 199 + 34 (join 2: the
+  exe ORs trigger entries) + 1074 = exact. G-TD08/014 (sub 2 "by the hollow ability"): event 412, no 1074 (INEXACT shortcut as
+  G-BT06/019 #3). Builds: BT09 0.1.15, TD08 0.1.1, TD10 0.1.1 (test_mods).
+
+- G-BT09/064's GRANTED row stays event 144 + 1074, now labelled INEXACT: 199 / 34 fire after the unit left RC (engine.py retire
+  order: 144 before the move, the 'by your card' events after), when a row given on RC is gone (0.1.15 fights 10 -> 0
+  completions). BT09 0.1.15 fights: 029 #1 153, S14 #1 318, 060 #0 113 completed, each with 17-22 non-'your card' retires
+  rejected. TD08/014 218 completed (412), TD10/013 1040 (81 rejected). Scenario harness can't stage 199 / 34 + 1074 ('1074
+  not set up'). BT09 0.1.16 = the 064 revert.
+
+### Piece 1: grade while paying the Stride cost (template, data; 2026-11-26)
+- Their 833: amount2 1 = "as grade N" (absolute), else "+N"; a replace filter = only for some G units. The template made EVERY
+  printed 833 the grade-1 +2 row (STRIDE_GRADE_ROW), dropping conditions and other amounts. Now: the shortcut only when exact
+  (stride_grade_plain); else the Super row with 833 -> retail 206 amount = the absolute grade (map_833). Flagged: granted rows
+  (kind 0, CHB02/009 + S06: an absolute grade can't follow each hand card = engine piece, like gc1.c +2 / +3 statuses 592 / 593)
+  and replace-limited rows (CB06/027, 029, THD01/02, EB03).
+- C3 text: 25 "+2" (24 plain = unchanged, BT10/093 + 3 others keep their condition now), CB06 x2 "as grade 3" (Star-vader G units
+  only: flagged), CHB01/027 +1 -> 206 amount 2. Built rows wrong under the old shortcut (owners' sets): BT06/100, CHB01/027,
+  PR/0448 (grade 0 +2 -> was 3), BT10/093, BT12/041 (conditions dropped).
+- Tests: test_import_template_20261126.py StrideGrade833 (3).
+
+### 2026-11-26 night: answers + ranked list v2 (g-engine)
+- Filter 917 (gc1.c DD2_GFIX, same column as the event card): live in the -T add-on engines since vt60 (I:\Dear Days 2 Author vt76
+  has its self test); not in the loader / main engine, not in the testers' profile. Action 917 / event 917 are separate spaces.
+- History 50 (EntryRearguard): written only by FightActCall (0x1403308a0 -> 0x14032fd20 / 0x14032faf0) and FightActAbilityOverDress
+  (0x14032310d). FightActCallGuardian (0x14032e440), FightActPutGuardian (0x140335340), FightActIntercept (0x140332790): no
+  history writes (one call deep). Unite on GC needs a GC-call count piece.
+- BT09 0.1.16: 5400 fights / 0 crashes / 13 never (0 new); 064 granted row 21 completions.
+- Their 905 count helper: 72 C3 rows (32 on 0x470002 = face-up G zone). Ranked list v2 sent to the commander.
+- Piece 2 "units called by this effect" = DATA, no engine part (plan sent 2026-11-26): zone 0x1F0000 (units this ability called;
+  the exe's own zone, same build_card_query path as targets), numbers 958-962 on a step condition 0 with that zone, 952 (your
+  retired cards), 918 (AUTO / ACT) with cond_zone 0x1F0000, delayed rows target 0x87. Recipes per row in the commander message
+  (BT11/003 + S01, CHB01/001 + SGR, FC04/004). Bench proof: bench_genginee/vgsim/tests/test_genginee_called_count_20261126.py (3).
+- BT06/100: already right (206 amount 2 + condition); stale _close label fixed (one-spot), rides the next BT06 build.
+- Ranked list add: granted "grade +1 while paying Stride" to every hand card = 2 rows (CHB02/009, S06), small engine piece.
+
+### Item A, the Super's 905 count helper: data step (g-engine 2026-11-26 night; commander now c3-commander-3 local_f3cccadf)
+- Their 905 on 0x470002 = "store the number of face up cards in your G zone" as the count of step `amount`'s select; a filter
+  narrows it, replace_value 2 = x2 ("two for each"), while_value 1 = +1.
+- Ours: gc1.c number 954 (cq_zone 0x10 + face-up flag) in the select's count word. Template map import_super.map_905_gzone gives
+  byte-identical output to the hand-proven G-BT08/004, 008, G-CB03/001, G-CHB02/008. C3: 14 of 32 uses mapped (12 of 30 rows
+  fully); flagged: 9 x2, 2 +1 (proposed gc1.c numbers 963 / 964), 7 filtered (proposed 958+step data). Tests GZoneCount905 (2).
+- 2026-11-26 late: piece 2 probe PASSED 12 / 12 (bench_genginee/probes/probe_called_counts_20261126.py). Template: map_905_results
+  (called -> 958+ on kind 5 zone 0x1F0000; retired -> 952 / 955), map_912_called (-> 918 zone 0x1F0000), map_905_gzone filtered
+  (958+ on an always-true kind 7 count 0 >= condition; G zone 21 / 32 mapped). Tests (bench, awaiting push OK): CountMaps905 +
+  called_count. (b) gc1.c numbers 963 / 964 (GC1_GZ_COUNTS) built in the bench, engine build queued. Main suite 936 / 7 failures:
+  the 7th = test_unlock_writes_1e, from builder B's action-247 double-append fix (not mine).
+- 2026-11-27 early: BT03 regression look: hidden Legion heart rows (015 #4 / S10 #4 / 040 #3) "condition false" = the 2026-11-22
+  heart-AUTO stopgap (LEGION_HEART_AUTO_OFF = gunits.c gu_heart_row_off, in engine_g_test + -T add-on): right for the game. 016 #1
+  scenario = builder B's chooser 256 (player picks 0-2); vgsim's default picker stops after one pick on chooser-256 selects (note).
+- Template tests pushed (main suite 945 / 7 failures = 6 + builder B's unlock test). (b) evidence: CB05 bench 6000 fights / 0 crashes
+  / 213 of 213 / never 29 (= main); probe_gz_counts_20261126.py 2 / 2. Push requested.
+- Data extensions (template): any-zone counts (map_905_gzone + _count_condition; part / id maps), map_938_count (their 938 store;
+  our 938 = Buddyfight damage cut, never as is), map_912_called action 20 -> 918 on 956. Tests DataExtensions (3), bench.
+
+### 2026-11-27: GZ counts PUSHED (engine_g_test sha1 29d26084..., GC1_GZ_COUNTS) + data extensions + heart bug
+- Main suite 954 / 6 failures / 0 errors. Template: x2 -> 963, +1 -> 964; any-zone counts; map_938_count; 912 per action 20 -> 956;
+  vc_or_soul_zones ("<X> on your VC or in your soul" 0x20001 -> 0x360006; C3 5 rows, mine 0). Add-on gate_gz_counts + test.
+- C3 uses mapped: 0x29 39/66, 905 zone 50/80, 905 results 4/5, 938 4/22, 912 per result 5/11, 833 29/33, VC-or-soul 5/5.
+- Kept 0x20001 on purpose: G-BT08/031 #1 (names a G unit) and G-TCB02/054 #1 (rides the found card = means the vanguard).
+- Later notes: Dynast #2 (G-BT10) "call that card" from hand when it left the drop (exe re-check of 0x2E); vgsim number mode 5 on
+  0x1B ("in any order") picks nothing - check vs the exe; G-BT10 0.1.10 has a 913 IS row (pack guard covers it).
+- lane.py "bench push" also waits on the engine / addon targets: bug-desk's add-on builds can block a vgsim push.
+- 2026-11-27: map_905_gzone now flags a non-plain amount2 (their select modes: -9 lowest grade G-BT10/049, -5 / -6 / -8 / -13):
+  12 C3 uses, 10 had been wrongly mapped as counts; test NotACount905. 905 zone counts mapped 40 / 80.
+- 946_off_without_test_engine passes only with VGSIM_G_TEST unset (g_test() falls back to the env var after the test's mock stop).
+- #9 rear-guard difference (G-CHB01/055 #0) = data: 5 kind-43 steps (count k, compare >), recipe to builder A.
+- 2026-11-27 RULING "a vanguard with X" on 0x20001: right. CR 4.45 6.5 (G unit takes the name of one non-G heart) = exe (heart
+  pointer card +0xE4 read by power 0x1401163a0 and card_extra_names 0x1403128b0) = vgsim names(). Legion stride: only the chosen
+  heart lends its name. "A card on your VC" (heart included) = 0x360006 (vc_or_soul_zones).
+
+### Piece C: Stride by an effect (gunits.c action 968, GU_STRIDE_EFFECT) - bench 2026-11-27, push requested
+- The exe builds fight::FightActStride only in the Stride step (FightStrideStep vf38 0x1400de080, 0x1400de2b0-0x1400de374).
+  968 builds it the same way for select 0's card and returns it (FightActAbilityActivate state 7 0x14031c23d only waits on the
+  returned act's task handle). Install byte check passes on the real exe image. Bench sha1 214338e6..., self test 0 failed.
+- vgsim 968 = g.stride(); template: their 950 after a face-down G zone select -> 968 (5 C3 rows), rows no longer dropped as
+  THEIR_STRIDE. Probe probe_stride_effect_20261127.py (CHB02/019) 3 / 3. In-game test: T5 in g_ingame_test_sheet_20261126.md.
+- 2026-11-27 PIECE C PUSHED: engine_g_test sha1 96898855... (GU_STRIDE_EFFECT), suite 962 / 6 named failures / 0 errors; add-on
+  gate_stride_effect. 968 free in ours + the author's 3.4. CLASH: action 966 = pr04.c (add-on vt77, VZ/001) AND P3 status 620
+  (engine_g_test); proposed P3 -> 969 / 970 (waiting OK). CB05/046 Subaru: not a bug (board lacks an in-harmony GB2 unit).
+- Next: G guardian call-cost discard event (FC04/049-072): ride discard_hook, fire_event_src with the G guardian as source.
+- 2026-11-27 P3 MOVED to actions 969 / 970 (pr04.c keeps 966): engine_g_test sha1 4f5cc80c..., G-TCB02 0.1.17 (3300 fights /
+  0 crashes / 227 of 227), suite 964 / baseline 6. New tests/test_number_clash_20261127.py (no action claimed by two pieces).
+- Next: G guardian package = (1) event "discarded for the cost of calling a G guardian" (discard_hook + fire_event_src, source =
+  the G guardian; FC04/049-072 #1) + (2) filter 919 "is a G guardian" (no kind-8 row, as gunits.c gb_available; FC04/025-048 #1
+  cost filter 0x1e000002).

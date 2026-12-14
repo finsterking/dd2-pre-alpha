@@ -44,10 +44,18 @@
     },
     {
       "from": "super:15103#1",
-      "_note": "Super mod hidden row G-TD12/009#1 (granted)",
+      "_note": "Super mod hidden row G-TD12/009#1 (granted); card-fixer 2026-12-06: boosted-unit filter (bloom, keyword 52) moved from step-0 condition 0 (0x2B, never filtered by the exe) to triggers[0]",
       "set": {
-        "steps[0].conditions[0].filter": 8,
-        "steps[0].conditions[0].filter_value": 52
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 8,
+        "triggers[0].filter_value": 52,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
       },
       "text": "",
       "text_jp": "",

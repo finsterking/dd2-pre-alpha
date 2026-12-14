@@ -1,0 +1,85 @@
+{
+  "code": "G-FC04/027",
+  "id": 25327,
+  "base": "BT09/005",
+  "ability_table": "BT09",
+  "name": "Black Seraph, Eleleth",
+  "name_jp": "聖黒熾天使 エレレート",
+  "reading_jp": "聖黒熾天使 エレレート",
+  "flavor": "",
+  "illustrator": "めろん22",
+  "art": "../../art/printed/G-FC04_027_en.png",
+  "art_jp": "../../art/printed/G-FC04_027_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 4,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 9,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15997#0",
+      "_note": "Super mod row G-FC04/027#0 (their card 15997), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "[G Guardian](Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "【Ｇガーディアン】（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンに表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[あなたの手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:15997#1",
+      "_note": "Super mod row G-FC04/027#1 (their card 15997), imported as is; remapped steps[0].costs[1].filter = 919, steps[0].costs[1].filter_value = 0, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].effects[0].action = 918, steps[0].effects[0].cond_kind = 0",
+      "set": {
+        "steps[0].costs[1].filter": 919,
+        "steps[0].costs[1].filter_value": 0,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "{AUTO}{GB:1}:[{SB:1} & Choose a face down G guardian from your G zone, and turn it face up] When this unit is placed on {GC}, you may pay the cost. If you do, this unit gets {SHIELD}5000 until end of that battle for each face up card in your damage zone.",
+      "text_jp": "{AUTO}{GB:1}：[{SB:1}，あなたのＧゾーンから裏の【Ｇガーディアン】を１枚選び、表にする]このユニットが{GC}に登場した時、コストを払ってよい。払ったら、あなたのダメージゾーンの表のカード１枚につき、そのバトル中、このユニットの{SHIELD}5000。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "RRR",
+    "img": "gfc04_027",
+    "base_score": 169
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "code": "G-BT12/050",
+  "id": 24800,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Miko of the Morning Moon, Haruzuki",
+  "name_jp": "残月の斎女 ハルヅキ",
+  "reading_jp": "残月の斎女 ハルヅキ",
+  "flavor": "",
+  "illustrator": "COGA",
+  "art": "../../art/printed/G-BT12_050_en.png",
+  "art_jp": "../../art/printed/G-BT12_050_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16852#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 427,
+        "steps[0].conditions[1].filter_value": 427,
+        "steps[0].conditions[0].zone": "0x360006"
+      },
+      "_note": "Super row 16852#0: discarded for the Stride cost (187), a Tsukuyomi card on the VC circle (heart included, 0x360006) OR in the soul: draw, a Noble unit +5000 and the hit row EOT",
+      "_close": "exact",
+      "text": "{AUTO}:When this card is discarded from hand for the cost of {i:30}, if you have a card with \"Tsukuyomi\" on your {VC} or in your soul, draw a card, choose one of your <<Noble>> units, and until end of turn, it gets {POWER}5000, and \"{AUTO}{{VC}/{RC}}:When this unit's attack hits a vanguard, choose a grade 3 card from your drop zone, and you may return it to your hand.\".",
+      "text_jp": "{AUTO}：{i:30}のコストで、このカードを手札から捨てた時、あなたの、{VC}かソウルに「ツクヨミ」を含むカードがあるなら、１枚引き、あなたの〈ノーブル〉のユニットを１枚選び、そのターン中、{POWER}5000し、『{AUTO}【{VC}/{RC}】：このユニットのアタックがヴァンガードにヒットした時、あなたのドロップゾーンからグレード３のカードを１枚選び、手札に戻してよい。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:16852#1",
+      "_note": "Super mod hidden row G-BT12/050#1 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT12_050EN",
+    "base_score": 209
+  }
+}

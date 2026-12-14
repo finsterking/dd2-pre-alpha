@@ -1,0 +1,101 @@
+{
+  "code": "G-CHB03/054",
+  "id": 24454,
+  "base": "BT01/078",
+  "ability_table": "BT09",
+  "name": "Matt the Ghostie",
+  "name_jp": "お化けのまっと",
+  "reading_jp": "お化けのまっと",
+  "flavor": "",
+  "illustrator": "はま",
+  "art": "../../art/printed/G-CHB03_054_en.png",
+  "art_jp": "../../art/printed/G-CHB03_054_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 20,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 20,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15938#0",
+      "_note": "Super mod row G-CHB03/054#0 (their card 15938), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:15938#1",
+      "steps": {
+        "2": "super:15938#1:1",
+        "3": "super:15938#1:2"
+      },
+      "set": {
+        "steps[1].conditions[0].filter_value": 475,
+        "steps[2].conditions[0].filter_value": 475,
+        "steps": 4,
+        "steps[0].effects[0].action": 8,
+        "steps[1].conditions_count": 0,
+        "steps[1].selects_count": 0,
+        "steps[1].effects_count": 1,
+        "steps[1].effects[0].target": "0x1e0000",
+        "steps[1].effects[0].action": 20,
+        "steps[1].effects[0].amount": 0,
+        "steps[1].effects[0].amount2": 0,
+        "steps[1].effects[0].duration": 0,
+        "steps[1].effects[0].target_number": 0,
+        "steps[1].effects[0].target_filters": 0,
+        "steps[1].effects[0].target_filter": 0,
+        "steps[1].effects[0].target_filter_value": 0,
+        "steps[1].effects[0].cond_zone": 0,
+        "steps[1].effects[0].cond_grade": 0,
+        "steps[1].effects[0].cond_kind": 0,
+        "steps[1].effects[0].cond_filters": 0,
+        "steps[1].effects[0].cond_filter": 0,
+        "steps[1].effects[0].cond_filter_value": 0,
+        "steps[2].conditions[0].kind": 7,
+        "steps[2].conditions[0].zone": "0x560000",
+        "steps[2].conditions[0].filters": 1,
+        "steps[2].conditions[0].filter": 2,
+        "steps[2].conditions[0].filter2": 0,
+        "steps[2].conditions[0].filter2_value": 0,
+        "steps[3].conditions[0].kind": 7,
+        "steps[3].conditions[0].zone": "0x560000",
+        "steps[3].conditions[0].filters": 1,
+        "steps[3].conditions[0].filter": 2,
+        "steps[3].conditions[0].filter_value": 475,
+        "steps[3].conditions[0].filter2": 0,
+        "steps[3].conditions[0].filter2_value": 0,
+        "steps[3].effects[0].target": "0x1b0000",
+        "steps[3].effects[0].action": 6
+      },
+      "_note": "[this unit into the soul] reveal the top two (8 on 0x190001 x2) and put them into the drop (20 on 0x1E0000); one or more Ghostie among them (kind 7 on 0x560000 = the revealed cards, result type 0x1C; part 475, >= 1): SC1; then two (>= 2): CC1 (6 FightActCounterCharge on the chosen face-down damage card 0x70003, as retail BT02/048#0; the Super's 128 is not exe-proven)",
+      "_close": "exact: the cards are shown before they go to the (public) drop zone, no game difference",
+      "text": "{ACT}{{RC}}:[Put this unit into your soul] Put two cards from the top of your deck into the drop zone. If you put a card with \"Ghostie\" in its card name, {SC:1}, then, if you put two cards with \"Ghostie\" in their card names, {CC:1}.",
+      "text_jp": "{ACT}【{RC}】：[このユニットをソウルに置く]あなたの山札の上から２枚をドロップゾーンに置く。「お化け」を含むカードを置いたら、{SC:1}し、さらに、２枚置いたら、{CC:1}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Ghost"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCHB03_054EN",
+    "base_score": 203
+  }
+}

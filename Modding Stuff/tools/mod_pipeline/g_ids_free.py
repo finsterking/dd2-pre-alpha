@@ -22,7 +22,7 @@ def used(own=None):
     out = {struct.unpack_from("<I", bytes(r), 0)[0]: "retail" for r in modtool.master_rows(arc)}
     for pkg in sorted(WORK.glob("references/donor_*/data/package.json")):   # all of them: folder names do not sort by release
         out.update({c["id"]: pkg.parts[-3] for c in json.loads(pkg.read_text(encoding="utf-8"))["cards"]})
-    for cj in [*(GAME / "mods").glob("*/data/cards.json"), *(WORK / "output" / "test_mods").glob("*/data/cards.json")]:
+    for cj in [*(GAME / "Modding Stuff" / "source" / "mods").glob("*/data/cards.json"), *(WORK / "output" / "test_mods").glob("*/data/cards.json")]:
         out.update({c["card_id"]: cj.parts[-3] for c in json.loads(cj.read_text(encoding="utf-8-sig"))})
     for p in WORK.glob("sets/*/cards/**/*.json"):
         if p.relative_to(WORK / "sets").parts[0] == own:

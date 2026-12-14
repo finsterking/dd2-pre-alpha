@@ -15,11 +15,11 @@ sys.path[:0] = [str(HERE), str(HERE.parent / 'donor_modtool')]
 import comp, lpkg, tbb, xtx  # noqa: E402
 
 GAME = HERE.parents[2]
-MOD = GAME / 'mods/fighters'
+MOD = GAME / 'Modding Stuff/source/mods/fighters'
 RES = MOD / 'resources'
 IDS = list(range(47, 58)) + [61]          # 61 Reverse Kai: 1-57 + 61 = 58 navigator rows, the game's limit
 KEEP = set(range(1, 58)) | {61}
-SHARED = GAME / 'mods/shared/resources'
+SHARED = GAME / 'Modding Stuff/source/mods/shared/resources'
 SUPPLY_DECKS = ['table/common/supply/supply_list.tbb', 'table/shop/shop_buy.tbb']   # section 1 = the shop's decks
 RECIPES = ['table/common/deck_recipe/deck_recipe_standard.tbb', 'table/common/deck_recipe/deck_recipe_vintage.tbb']
 FAN_RECIPES = {247, 170, 173, 292, 296, 290, 291}   # the fan CPU decks the self check looks at (Chrono; Ren; Misaki; Reverse Kai)
@@ -102,7 +102,7 @@ def cpu_recipes(retail_of, master_rows):
     -> ({path: bytes}, our recipe ids, report)"""
     out, added, report = {}, set(), []
     pc_rows = {}   # every mod card's master row (a card the Switch build lacks is described by its PC row)
-    for f in GAME.glob('mods/*/compiled/card_rows.bin'):
+    for f in GAME.glob('Modding Stuff/source/mods/*/compiled/card_rows.bin'):
         d = f.read_bytes()
         pc_rows.update({struct.unpack_from('<I', d, k)[0]: d[k:k + 172] for k in range(0, len(d), 172)})
     pc_rows.update(master_rows)

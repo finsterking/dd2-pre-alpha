@@ -15,8 +15,8 @@ HERE = Path(__file__).resolve().parent
 WORK = HERE.parents[1]
 GAME = HERE.parents[2]
 PACKAGE = Path(sys.argv[1]) if len(sys.argv) > 1 else WORK / "references" / "donor_dzbt12_1_3"
-SHEET = GAME / "mods" / "shared" / "resources" / "ui" / "fight" / "fight"
-TITLE = GAME / "mods" / "shared" / "resources" / "ui" / "title" / "title"
+SHEET = GAME / "Modding Stuff" / "source" / "mods" / "shared" / "resources" / "ui" / "fight" / "fight"
+TITLE = GAME / "Modding Stuff" / "source" / "mods" / "shared" / "resources" / "ui" / "title" / "title"
 sys.path.insert(0, str(PACKAGE / "source"))
 import atlas  # noqa: E402
 import modtool  # noqa: E402

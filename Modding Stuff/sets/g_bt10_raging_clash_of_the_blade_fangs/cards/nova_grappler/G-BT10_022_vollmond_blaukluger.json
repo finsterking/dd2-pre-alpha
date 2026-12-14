@@ -27,24 +27,28 @@
   "copies": 4,
   "abilities": [
     {
-      "from": "D-BT05/039#1",
+      "from": "super:15592#0",
       "set": {
-        "keyword": 0
+        "triggers[0].filter_value": 260
       },
-      "_fallback": true,
-      "_note": "text only: Super row 15592#0 flagged",
-      "_close": "INEXACT: text only (numbers our cards never use: event 173)",
+      "_note": "Super row 15592#0 as it is (LB4 = keyword 26 1/4, may CB1): event 173 = the exe's own 'this unit is rode upon' (retail D-BT09/075; the trigger filter reads the RIDER: name part 260 Blau); choose one of your vanguards (0x20001): +10000 until end of turn (1) and the AUTO of hidden row 2 (88 amount 2 = the card's existing hidden row 'attacks a vanguard, three or more {STAND} rear-guards: no sentinels to GC', 144)",
       "text": "{AUTO}{LB:4}:[{CB:1}] When your unit with \"Blau\" in its card name rides this unit, you may pay the cost. If you do, choose one of your vanguards, until end of turn, it gets {POWER}10000, and \"{AUTO}{{VC}}:When this unit attacks a vanguard, if the number of {STAND} rear-guards you have is three or more, until end of that battle, your opponent cannot call sentinels from hand to {GC}.\".",
       "text_jp": "{AUTO}{LB:4}：[{CB:1}]あなたの「ブラウ」を含むユニットがこのユニットにライドした時、コストを払ってよい。払ったら、あなたのヴァンガードを１枚選び、そのターン中、{POWER}10000し、『{AUTO}【{VC}】：このユニットがヴァンガードにアタックした時、あなたの{STAND}しているリアガードが３枚以上なら、そのバトル中、相手は自分の手札から守護者を{GC}にコールできない。』を与える。",
       "_hand": true
     },
     {
       "from": "super:15592#1",
-      "_note": "Super mod row G-BT10/022#1 (their card 15592), imported as is; remapped triggers[0].filter_value = 260, triggers[1].filter_value = 260, steps[0].costs[0].filter_value = 260",
+      "_note": "Super mod row G-BT10/022#1 (their card 15592), imported as is; remapped triggers[0].filter_value = 260, triggers[1].filter_value = 260, steps[0].costs[0].filter_value = 260; CC in the retail shape (select 0x70003 + action 6 on 0x1b, alone in its step)",
       "set": {
         "triggers[0].filter_value": 260,
         "triggers[1].filter_value": 260,
-        "steps[0].costs[0].filter_value": 260
+        "steps[0].costs[0].filter_value": 260,
+        "steps[0].selects[0].index": 0,
+        "steps[0].selects[0].zone": "0x70003",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects_count": 1,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].amount": 0
       },
       "text": "{AUTO}{{VC}}:[{SB:1}]‐card with \"Blau\" in its card name] When the attack of your unit with \"Blau\" in its card name hits a vanguard, you may pay the cost. If you do, {CC:1}.",
       "text_jp": "{AUTO}【{VC}】：[{SB:1}-「ブラウ」を含むカード]あなたの「ブラウ」を含むユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、{CC:1}。",

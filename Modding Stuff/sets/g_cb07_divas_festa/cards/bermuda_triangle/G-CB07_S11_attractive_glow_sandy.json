@@ -1,0 +1,44 @@
+{
+  "code": "G-CB07/S11",
+  "id": 26771,
+  "base": "EB02/005",
+  "ability_table": "BT09",
+  "name": "Attractive Glow, Sandy",
+  "name_jp": "照り映える輝石 サンディー",
+  "reading_jp": "照り映える輝石 サンディー",
+  "flavor": "",
+  "illustrator": "にもし",
+  "art": "../../art/printed/G-CB07_S11_en.png",
+  "art_jp": "../../art/printed/G-CB07_S11_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-SS03/009#0",
+      "set": {
+        "steps[0].effects[0].action": 1990,
+        "steps[0].effects[0].amount": 0
+      },
+      "_note": "{Hand} CONT (circle 6, the retail D-SS03/009 #0 shape) on this card (0x230000): gx_cardmods.c 1990 = status 635; the query criteria hook passes criterion 13 (trigger type, filter 17) value 4 (Heal) for a card with a live 635 in its owner's hand: the G guardian call cost 'discard a Heal' (filter 17 = 4) can take it",
+      "_close": "INEXACT (shortcut): regarded as a Heal for EVERY card query on the hand (any 'Heal from hand' cost or select), not only the G guardian cost; NOT-Heal filters (0x8004) are not changed. Checked by the tools, not seen in game",
+      "text": "{CONT}(Hand):This card may be regarded as a card with \"{i:4}Heal\" for the cost to call a [G Guardian].",
+      "text_jp": "{CONT}【手札】：このカードは{i:4}であるかのように【Ｇガーディアン】をコールするコストにできる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-CB07/015"
+}

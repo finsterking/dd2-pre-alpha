@@ -1,0 +1,72 @@
+{
+  "code": "G-BT12/026",
+  "id": 24776,
+  "base": "BT09/029",
+  "ability_table": "BT09",
+  "name": "One Advantage Miko, Nanase",
+  "name_jp": "一利の斎女 ナナセ",
+  "reading_jp": "一利の斎女 ナナセ",
+  "flavor": "",
+  "illustrator": "海鵜げそ",
+  "art": "../../art/printed/G-BT12_026_en.png",
+  "art_jp": "../../art/printed/G-BT12_026_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16828#0",
+      "_note": "Super mod row G-BT12/026#0 (their card 16828), imported as is",
+      "text": "{AUTO}{{RC}}:[{CB:1} & {SB:1}] When this unit's attack hits a vanguard, you may pay the cost. If you do, look at two cards from the top of your deck, put one card from among them into your hand, and put one card from among them on the bottom of your deck.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}，{SB:1}]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、あなたの山札の上から２枚見て、１枚を手札に加え、１枚を山札の下に置く。",
+      "_hand": true
+    },
+    {
+      "from": "super:16828#1",
+      "set": {
+        "keyword": 16,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].while_value": 0,
+        "steps[0].effects[0].cond_kind": 0,
+        "steps[0].conditions[2].kind": 1011,
+        "steps[0].conditions[2].zone": 0,
+        "steps[0].conditions[2].count": 0,
+        "steps[0].conditions[2].count_compare": 0
+      },
+      "_note": "Super row 16828#1: CONT RC GB2 Oracle, your turn: +1000 per hand card (gc1.c 918 on cond zone 0x40001)",
+      "_close": "exact (test engine action 918)",
+      "text": "{CONT}{{RC}}{GB:2} Oracle (Active when you have five or more cards in your hand):During your turn, this unit gets {POWER}1000 for each card in your hand.",
+      "text_jp": "{CONT}【{RC}】{GB:2}神託（あなたの手札が５枚以上で有効）：あなたのターン中、あなたの手札１枚につき、このユニットの{POWER}1000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT12_026EN",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "code": "G-EB03/035",
+  "id": 26235,
+  "base": "BT08/047",
+  "ability_table": "BT09",
+  "name": "Dimensional Robo, Daisupporter",
+  "name_jp": "次元ロボ ダイサポーター",
+  "reading_jp": "次元ロボ ダイサポーター",
+  "flavor": "",
+  "illustrator": "funbolt",
+  "art": "../../art/printed/G-EB03_035_en.png",
+  "art_jp": "../../art/printed/G-EB03_035_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-SS03/009#0",
+      "_note": "retail D-SS03/009 #0 (Steam Breath Dragon): CONT circle 6 (hand), action 206 amount 3 on 0x230000 = status 104 StrideCostDiscardGrade (read 0x140161ffb / 0x1403170d5, Stride cost sum 0x1400c0cb4): 'may be discarded as a grade 3 while paying the cost for Stride'. The Super's 833 + replace 9 0x2000007f (Dimensional Robo G units only) has no exe reader; gc1.c 1973 (status 624, G unit part filter) knows only parts 531 / 217 / 406 by id lists, not 127",
+      "_close": "INEXACT (shortcut): any G unit's Stride (not only a 'Dimensional Robo' G unit); the drop-zone half ('may be chosen as a grade 3 for a drop-zone cost') is NOT done (status 133 TreatGrade has no reader in the exe's status calls)",
+      "text": "{CONT}:While you are paying the cost for {i:30} of your card with \"Dimensional Robo\" in its original card name, and while you are choosing a card from your drop zone for the cost of your card's ability, this card may be chosen as a grade 3.",
+      "text_jp": "{CONT}：あなたが「次元ロボ」を元々含むカードの、{i:30}のコストを手札から払う際と、能力のコストをドロップゾーンから選ぶ際、このカードはグレード３としても選べる。",
+      "_hand": true
+    },
+    {
+      "from": "super:17462#1",
+      "_note": "Super mod row G-EB03/035#1 (their card 17462), imported as is",
+      "text": "{AUTO}:When this card is discarded from hand for the cost of {i:30}, choose one of your units with \"Dimensional Robo\" in its card name, it gets {POWER}4000 until end of turn, choose up to one card with \"Dimensional Robo\" from your drop zone, and put it into your soul.",
+      "text_jp": "{AUTO}：{i:30}のコストで、このカードを手札から捨てた時、あなたの「次元ロボ」を含むユニットを１枚選び、そのターン中、{POWER}4000し、ドロップゾーンから「次元ロボ」を含むカードを１枚まで選び、ソウルに置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "geb03_035",
+    "base_score": 208
+  }
+}

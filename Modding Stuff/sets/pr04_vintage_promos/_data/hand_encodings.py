@@ -191,29 +191,28 @@ for _code, _spec in {"PR/0117": "bt11/cards/genesis/BT11_055_crimson_witch_radis
 OWN["PR/0153"] = {0: {"from": "super:2679#0", "set": {"steps[0].effects[0].action": 915, "steps[0].effects[0].amount": 0},
                       "_note": "Super 2679#0 (choose your Narukami Noble VG) + gc1.c 915 on this unit (0x210000) until end of turn",
                       "_close": "exact (gc1.c 915: also regarded as the chosen vanguard's card, as G-BT04/042)"}}
-# PR/0076 Silvest #0: a deck-building date rule; a fight has nothing to do for it (the deck builder does not check dates)
-OWN["PR/0076"] = {0: {**TEXT_ROW_PR04, "_note": "deck-building date rule: no row needed in a fight",
-                      "_close": "APPROX: nothing to do in a fight; the deck builder does not enforce the date"},
-                  1: {"from": "super:21104#1", "_note": "Super 21104#1 (VC attacks a VG, 3+ Great Nature (clan 24) rear-guards: +10000 "
+# PR/0076 Silvest: the deck-building date CONT is gone (errata'd away in G; user 2026-12-04 asked: text + row removed from the
+# card file, card-fixer 2026-12-05); the AUTO is now row 0
+OWN["PR/0076"] = {0: {"from": "super:21104#1", "_note": "Super 21104#1 (VC attacks a VG, 3+ Great Nature (clan 24) rear-guards: +10000 "
                                                        "until end of that battle; the importer skipped it: their date rule is a kind-0 row)",
                       "_close": "exact"}}
 # VZ/001 Blaster Blade Burst #1 (user 2026-11-24 "fix the text only"): Super 873#1 (VC, attacks a vanguard, CB2-Royal Paladin,
-# may pay) with our engine's action 966 (pr04.c: + the ORIGINAL power of your front-row units of clan replace_value) on THIS
+# may pay) with our engine's action 1966 (pr04.c: + the ORIGINAL power of your front-row units of clan replace_value) on THIS
 # unit until end of that battle, for their action 513 + power step
 ROYAL_PALADIN = 2
 OWN["VZ/001"] = {1: {"from": "super:873#1", "clear": ["steps[0].effects[1]"],
-                     "set": {"steps[0].effects_count": 1, "steps[0].effects[0].action": 966, "steps[0].effects[0].target": "0x210000",
+                     "set": {"steps[0].effects_count": 1, "steps[0].effects[0].action": 1966, "steps[0].effects[0].target": "0x210000",
                              "steps[0].effects[0].target_filters": 0, "steps[0].effects[0].target_filter": 0,
                              "steps[0].effects[0].target_filter_value": 0, "steps[0].effects[0].replace_value": ROYAL_PALADIN,
                              "steps[0].effects[0].duration": 2},
-                     "_note": "Super 873#1 frame + engine pr04.c action 966 (front-row Royal Paladin units' original power) on this "
+                     "_note": "Super 873#1 frame + engine pr04.c action 1966 (front-row Royal Paladin units' original power) on this "
                               "unit until end of that battle",
-                     "_close": "exact (engine pr04.c action 966; add-on engines only, from the engine build that ships pr04.c)"}}
+                     "_close": "exact (engine pr04.c action 1966; add-on engines only, from the engine build that ships pr04.c)"}}
 # PR/0236 Dandelion Musketeer, Mirkka (user 2026-11-24): Super 4275#0 (RC, boosts a Neo Nectar, Neo Nectar vanguard) with our
 # engine's history 370 (pr04.c: your deck was shuffled by your card's effect this turn) through condition 1000, for their 817
 OWN["PR/0236"] = {0: {"from": "super:4275#0",
                       "set": {"steps[0].conditions[1].kind": 1000, "steps[0].conditions[1].zone": 0,
-                              "steps[0].conditions[1].index": 0, "steps[0].conditions[1].subject": 370,
+                              "steps[0].conditions[1].index": 0, "steps[0].conditions[1].subject": 1370,
                               "steps[0].conditions[1].subject_value": 1, "steps[0].conditions[1].count": 0,
                               "steps[0].conditions[1].count_compare": 0},
                       "_note": "Super 4275#0 + condition 1000 subject 370 (engine pr04.c: your deck shuffled by your card's effect "

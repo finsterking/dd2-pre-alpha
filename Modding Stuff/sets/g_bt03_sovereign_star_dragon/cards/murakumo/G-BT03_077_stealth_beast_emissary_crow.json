@@ -28,10 +28,17 @@
   "abilities": [
     {
       "from": "super:5677#0",
-      "_note": "Super mod row G-BT03/077#0 (their card 5677), imported as is; remapped steps[0].selects[0].filter_value = 31607",
+      "_note": "Super mod row G-BT03/077#0 (their card 5677), imported as is; remapped steps[0].selects[0].filter_value = 31607 | 2026-12-07 night gc-grant review: steps[0].effects[1] (88 = the called Crows' 'retired from GC -> deck bottom') emptied (action 0): a G guardian's / guardian's action-88 grant to another unit dies once the guardian leaves the GC (replay 165938 Kundalini G-FC03/047; vgsim Engine.grant_alive) and guardians leave at the retire stage; retail never grants from the GC to another unit (all GC grants target the guardian itself, DZ-BT06/048)",
       "set": {
-        "steps[0].selects[0].filter_value": 31607
+        "steps[0].selects[0].filter_value": 31607,
+        "steps[0].effects[1].action": 0,
+        "steps[0].effects[1].target": 0,
+        "steps[0].effects[1].amount": 0,
+        "steps[0].effects[1].duration": 0,
+        "steps[0].effects[1].cond_kind": 0,
+        "steps[0].effects[1].cond_count": 0
       },
+      "_close": "INEXACT: the called Crows' 'retired from GC -> deck bottom' is not built (a GC -> other unit grant cannot fire in game; parked); the rest exact",
       "text": "{AUTO}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):When this unit intercepts ({i:37}) search your deck for up to three \"Stealth Beast, Emissary Crow\", call them to {GC} as {REST}, shuffle your deck, until end of that battle, those units get \"{AUTO}:When this unit is put into the drop zone from {GC}, put this card on the bottom of your deck.\".",
       "text_jp": "{AUTO}{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットが１枚以上で有効）：このユニットが{i:37}（インターセプト）した時、あなたの山札から「忍獣 エミッサリークロウ」を３枚まで探し、{GC}に{REST}でコールし、その山札をシャッフルし、そのバトル中、そのユニットに『{AUTO}：このユニットが{GC}からドロップゾーンに置かれた時、このカードを山札の下に置く。』を与る。",
       "_hand": true

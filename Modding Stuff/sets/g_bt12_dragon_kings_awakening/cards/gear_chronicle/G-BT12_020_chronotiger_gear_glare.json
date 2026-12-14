@@ -1,0 +1,68 @@
+{
+  "code": "G-BT12/020",
+  "id": 24770,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Chronotiger Gear Glare",
+  "name_jp": "クロノタイガー・GG",
+  "reading_jp": "クロノタイガー・GG",
+  "flavor": "",
+  "illustrator": "羽山晃平",
+  "art": "../../art/printed/G-BT12_020_en.png",
+  "art_jp": "../../art/printed/G-BT12_020_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 13,
+    "race2": 127,
+    "rarity": 4,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_close": "INEXACT: text only: any number of the opponent's rear-guards with a grade sum <= your bind zone count (their 905)",
+      "text": "{ACT}{{VC}}{1/TURN}:[{SB:1} & Choose a face down card with the same card name as this unit from your G zone, and turn it face up] If your heart card is <<Gear Beast>>, choose any number of your opponent's rear-guards with the sum of their grades being less than or equal to the number of cards in your bind zone, and your opponent puts them on the bottom of his or her deck in any order.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{SB:1}，あなたのＧゾーンからこのユニットと同名の裏のカードを１枚選び、表にする]あなたのハーツカードが〈ギアビースト〉なら、相手のリアガードを、グレードの合計があなたのバインドゾーンの枚数以下になるように好きな枚数選び、相手はそれらを山札の下に好きな順番で置く。",
+      "_hand": true
+    },
+    {
+      "from": "super:16822#2",
+      "_note": "Super mod row G-BT12/020#2 (their card 16822), imported as is",
+      "text": "{CONT}{{VC}}{GB:3}:If the number of cards in your bind zone is five or more, this unit gets {POWER}10000, then, if it is seven or more, it gets {CRIT}1, then, if it is nine or more, it gets drive +1.",
+      "text_jp": "{CONT}【{VC}】{GB:3}：あなたのバインドゾーンが５枚以上なら、このユニットの{POWER}10000し、さらに、７枚以上なら、{CRIT}１し、さらに、９枚以上なら、ドライブ＋１。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Beast",
+      "Zodiac Time Beast"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT12_020EN",
+    "base_score": 139
+  }
+}

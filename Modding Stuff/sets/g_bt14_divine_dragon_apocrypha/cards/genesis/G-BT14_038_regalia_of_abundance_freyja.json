@@ -1,0 +1,61 @@
+{
+  "code": "G-BT14/038",
+  "id": 26438,
+  "base": "BT09/029",
+  "ability_table": "BT09",
+  "name": "Regalia of Abundance, Freyja",
+  "name_jp": "潤沢の神器 フレイヤ",
+  "reading_jp": "潤沢の神器 フレイヤ",
+  "flavor": "",
+  "illustrator": "椿春雨",
+  "art": "../../art/printed/G-BT14_038_en.png",
+  "art_jp": "../../art/printed/G-BT14_038_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 52,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17557#0",
+      "_note": "Super mod row G-BT14/038#0 (their card 17557), imported as is",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {RC}, if you have a grade 3 or greater vanguard with \"Regalia\" in its card name, you may pay the cost. If you do, draw a card, choose up to two cards with \"Regalia\" in their card names from your drop zone, and put them into your soul.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{RC}に登場した時、あなたの「神器」を含むグレード３以上のヴァンガードがいるなら、コストを払ってよい。払ったら、１枚引き、あなたのドロップゾーンから「神器」を含むカードを２枚まで選び、ソウルに置く。",
+      "_hand": true
+    },
+    {
+      "from": "super:17557#1",
+      "_note": "Super mod row G-BT14/038#1 (their card 17557), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002; GB gate -> condition 1095 (the game's GB count, VC G unit included; card-fixer 2026-12-05)",
+      "set": {
+        "steps[0].conditions[0].kind": 1095,
+        "steps[0].conditions[0].zone": "0x470002"
+      },
+      "text": "{AUTO}{{RC}}{GB:2}:When your vanguard with \"Regalia\" in its card name attacks, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】{GB:2}：あなたの「神器」を含むヴァンガードがアタックした時、そのターン中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT14_038EN",
+    "base_score": 139
+  }
+}

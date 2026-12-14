@@ -1,0 +1,117 @@
+{
+  "code": "G-BT13/001",
+  "id": 25801,
+  "base": "BT09/008",
+  "ability_table": "BT09",
+  "name": "Zeroth Dragon of Inferno, Drachma",
+  "name_jp": "獄炎のゼロスドラゴン ドラクマ",
+  "reading_jp": "獄炎のゼロスドラゴン ドラクマ",
+  "flavor": "",
+  "illustrator": "タカヤマトシアキ",
+  "art": "../../art/printed/G-BT13_001_en.png",
+  "art_jp": "../../art/printed/G-BT13_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 0,
+    "grade": 4,
+    "power": 4294942295,
+    "shield": 0,
+    "race": 128,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "set": {
+        "steps[0].costs[0].zone": "0x4002E",
+        "steps[0].costs[0].cost": "0x10003",
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002",
+        "steps[0].conditions[0].count": 3,
+        "steps[0].conditions[0].count_compare": 1
+      },
+      "_note": "Ultimate Stride: kind 8, cost discard 1 with the vanguard's name (0x4002E), gate 3+ face-up G zone cards (GU_ULTIMATE) | 2026-12-08: clear Heartblaze costs[1..2] on DZ-BT06/005#0",
+      "_close": "exact: the gate and cost here; 'when it returns to the G zone, remove your G zone' = the hidden REMOVE_GZONE row (event 1955 on circle 23 + action 164 on 0x470001; g-gaps 2026-11-29)",
+      "clear": [
+        "steps[0].costs[1]",
+        "steps[0].costs[2]"
+      ],
+      "text": "Ultimate {i:30}(Released when the number of face up cards in your G zone is three or more! When it returns to the G zone, remove your G zone!)-Stride Step-[Choose a card with the same card name as your vanguard from your hand, and discard it] {i:30} this card on your {VC} from face down.",
+      "text_jp": "【究極超越】（あなたの表のＧゾーン３枚以上で解放！Ｇゾーンに戻る際、Ｇゾーンを除外！）-ストライドステップ-[あなたのヴァンガードと同名のカードを手札から１枚選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:17043#1",
+      "set": {
+        "steps": 4,
+        "steps[0].effects[0].action": 49,
+        "steps[0].effects[0].target": "0xe000e",
+        "steps[0].effects[0].amount": 0,
+        "steps[1].selects_count": 1,
+        "steps[1].selects[0].zone": "0x4000e",
+        "steps[1].selects[0].number": "0x30001",
+        "steps[1].selects[0].chooser": 1,
+        "steps[1].effects_count": 1,
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].action": 174,
+        "steps[2].selects_count": 1,
+        "steps[2].selects[0].zone": "0x3f0000",
+        "steps[2].selects[0].number": "0x20001",
+        "steps[2].selects[0].chooser": 1,
+        "steps[2].effects_count": 1,
+        "steps[2].effects[0].target": "0x1b0000",
+        "steps[2].effects[0].action": 27,
+        "steps[3].selects_count": 1,
+        "steps[3].selects[0].zone": "0x3f0000",
+        "steps[3].selects[0].number": "0x10001",
+        "steps[3].selects[0].chooser": 1,
+        "steps[3].selects[0].filters": 1,
+        "steps[3].selects[0].filter": 913,
+        "steps[3].selects[0].filter_value": 0,
+        "steps[3].effects_count": 1,
+        "steps[3].effects[0].target": "0x1b0000",
+        "steps[3].effects[0].action": 132
+      },
+      "_note": "Super row 17043#1 (their 1328) from retail numbers: CB2; bind opponent's RGs (49 on 0xE000E); opponent picks 3 (174), discards 2 (27), rides 1 as {STAND} (132)",
+      "_close": "INEXACT (shortcut): rear-guards are bound straight from RC (no 'retired' events); the old vanguard goes to soul by ride, not bind zone; with no hand card nothing is ridden",
+      "text": "{AUTO}:[{CB:2}] When this unit is placed on {VC}, you may pay the cost. If you do, retire all of your opponent's units, bind them face up, your opponent chooses three cards from his or her hand, discards two cards from among them, and rides one card from among them on {VC} as {STAND}. (Retire the vanguard, and if your opponent has no cards in his or her hand, he or she rides from the soul. If your opponent has no cards in his or her hand and soul, your opponent loses)",
+      "text_jp": "{AUTO}：[{CB:2}]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、相手のユニットすべてを退却させ、表でバインドし、相手は自分の手札から３枚選び、２枚を捨て、１枚を{VC}に{STAND}でライドする。（ヴァンガードも退却し、手札がないならソウルからライドする。どれもできないなら敗北）",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 23,
+        "triggers[0].event": 1955,
+        "steps[0].effects[0].target": "0x470001",
+        "steps[0].effects[0].action": 164
+      },
+      "_note": "Ultimate Stride: when this card is put into the G zone from VC (event 1955, circle 23 = G zone), remove every card of your G zone from the game (164 on 0x470001, this card too)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Zeroth Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "ZR",
+    "img": "GBT13_001EN",
+    "base_score": 139
+  }
+}

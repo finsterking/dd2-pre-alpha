@@ -27,9 +27,14 @@
   "copies": 4,
   "abilities": [
     {
-      "from": "DZ-SS02/009#0",
-      "_note": "retail Masquerade Bunny's CONT hand row (action 206 amount 3): grade +2 while paying for Stride (their action 833)",
-      "_close": "exact: grade 1 + 2 = the retail row's 'as a grade 3'",
+      "from": "super:15754#0",
+      "_note": "Super mod row G-BT10/093#0 (their card 15754), imported as is; remapped steps[0].conditions[0].filter_value = 260, steps[0].effects[0].action = 206, steps[0].effects[0].amount = 3, steps[0].effects[0].amount2 = 0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 260,
+        "steps[0].effects[0].action": 206,
+        "steps[0].effects[0].amount": 3,
+        "steps[0].effects[0].amount2": 0
+      },
       "text": "{CONT}(Hand):If you have a grade 3 card with \"Blau\" in its card name in your soul, while you are paying the cost for {i:30}, this card gets grade +2.",
       "text_jp": "{CONT}【手札】：あなたのソウルに「ブラウ」を含むグレード３のカードがあるなら、あなたが{i:30}のコストを払う際、このカードのグレード＋２。",
       "_hand": true

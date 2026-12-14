@@ -173,10 +173,6 @@ class GreedyPlayer:
                 best = (score, m)
         if best is not None and len(hand_units) > 1:
             return best[1]
-        buddy = [m for m in moves if m[0] == "buddy_call"]   # PRIVATE Buddyfight model: Buddy Call (1/fight) onto an empty
-        if buddy:                                             # front circle first, else over the weakest unit
-            return min(buddy, key=lambda m: (m[2] not in ("FL", "FR"), g.p[i].circles.get(m[2]) is not None,
-                                             g.power(g.p[i].circles[m[2]]) if g.p[i].circles.get(m[2]) is not None else 0))
         if ("crest_draw",) in moves and len(pl.hand) < 8:
             return ("crest_draw",)                # energy comes back every turn: a card for 7 of it
         orders = [m for m in moves if m[0] == "order"]
@@ -201,7 +197,7 @@ class GreedyPlayer:
         target_pow = g.power(g.vg(op))
         best = None
         for m in attacks:
-            _, a, t, boost = m
+            _, a, t, boost = m[:4]   # action 254 (status 128) attacks carry the chosen RCs as a 5th field (hunt crash 2026-12-07)
             if t not in ("VC", "ALL"):
                 continue
             u = g.p[i].circles[a]
@@ -218,7 +214,7 @@ class GreedyPlayer:
         b = g.battle
         pl = g.p[i]
         vg = g.vg(i)
-        if vg not in b.target_uids() or g.has_status(vg, "cant_be_hit"):
+        if vg not in b.target_uids() or g.flag(vg, "cant_be_hit"):   # status or CONT (action 13)
             return ("done",)                      # let rear-guards die
         atk = g.power(b.attacker)
         tgt = g.power(vg)
@@ -244,7 +240,7 @@ class GreedyPlayer:
         if pgs and need >= big and len(pl.hand) >= 2:
             return pgs[0]
         options = [(g.shield(pl.circles[m[1]]), 0, m) for m in inter] + \
-                  [(g.shield(m[1]) or bf_gc_shield(g, m[1]), keep_value(g, m[1]), m) for m in guards if not g.card(m[1]).sentinel]
+                  [(g.shield(m[1]), keep_value(g, m[1]), m) for m in guards if not g.card(m[1]).sentinel]
         options = [o for o in options if o[0] > 0]
         if not options:
             return pgs[0] if pgs else ("done",)
@@ -306,8 +302,9 @@ class GreedyPlayer:
         return max(moves, key=score)
 
     def _ab_cost(self, g, i, moves, ctx):
-        return min(moves, key=lambda m: sum(keep_value(g, u) if g.zone_of(u) in ("hand", "soul")
-                                            else g.power(u, battle_bonus=False) for u in m[1]))
+        return min((m for m in moves if m[0] == "cost"),     # ask_single adds ("no",): greedy still pays
+                   key=lambda m: sum(keep_value(g, u) if g.zone_of(u) in ("hand", "soul")
+                                     else g.power(u, battle_bonus=False) for u in m[1]))
 
     def _ab_option(self, g, i, moves, ctx):
         return moves[-1]
@@ -456,8 +453,3 @@ class CuriousPlayer(GreedyPlayer):
 
 
 PLAYERS = {"random": RandomPlayer, "greedy": GreedyPlayer, "curious": CuriousPlayer}
-
-
-def bf_gc_shield(g, u):
-    """an order "called to {GC} as a trigger unit" guards for 15000 (its GC row; Game.gc_order)"""
-    return 15000 if g.gc_order(g.card(u)) else 0

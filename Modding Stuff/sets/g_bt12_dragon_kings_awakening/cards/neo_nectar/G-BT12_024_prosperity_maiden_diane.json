@@ -1,0 +1,83 @@
+{
+  "code": "G-BT12/024",
+  "id": 24774,
+  "base": "BT08/014",
+  "ability_table": "BT09",
+  "name": "Prosperity Maiden, Diane",
+  "name_jp": "盛運の乙女 ディアン",
+  "reading_jp": "盛運の乙女 ディアン",
+  "flavor": "",
+  "illustrator": "あおじ",
+  "art": "../../art/printed/G-BT12_024_en.png",
+  "art_jp": "../../art/printed/G-BT12_024_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16826#0",
+      "_note": "Super mod row G-BT12/024#0 (their card 16826), imported as is; remapped steps[0].conditions[0].filter_value = 426, steps[0].conditions[1].filter = 8, steps[0].conditions[1].filter_value = 52",
+      "set": {
+        "steps[0].conditions[0].filter_value": 426,
+        "steps[0].conditions[1].filter": 8,
+        "steps[0].conditions[1].filter_value": 52
+      },
+      "text": "{CONT}{{RC}}:If you have a vanguard with \"Ranunculus\" in its card name or the bloom ability, this unit gets {POWER}1000, and \"{CONT}{{RC}}:Resist\".",
+      "text_jp": "{CONT}【{RC}】：あなたの、「ラナンキュラス」を含むか、開花能力を持つヴァンガードいるなら、このユニットの{POWER}1000し、『{CONT}【{RC}】：抵抗』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:16826#1",
+      "_note": "Super mod row G-BT12/024#1 (their card 16826), imported as is; remapped triggers[0].event = 64, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 1, triggers[0].filter2 = 0, triggers[0].filter2_value = 0, triggers[0].filter_value = 24774, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "triggers[0].event": 64,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[0].filter_value": 24774,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "Bloom-{AUTO}{{RC}}{1/TURN}{GB:1}:When your other unit with the same card name as this unit is placed on {RC}, this unit gets {POWER}10000 until end of turn, and at the end of that turn, you may {SB:1}. If you do, return this card to your hand.",
+      "text_jp": "開花-{AUTO}【{RC}】{1/TURN}{GB:1}：このユニットと同名のあなたの他のユニットが{RC}に登場した時、そのターン中、このユニットの{POWER}10000し、そのターンの終了時、{SB:1}してよい。そうしたら、このユニットを手札に戻す。",
+      "_hand": true
+    },
+    {
+      "from": "super:16826#2",
+      "_note": "Super mod hidden row G-BT12/024#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT12_024EN",
+    "base_score": 208
+  }
+}

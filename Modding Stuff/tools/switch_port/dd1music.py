@@ -11,7 +11,7 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 GAME = HERE.parents[2]
-DD1 = GAME / 'mods/shared/assets_extra/sound/bgm'
+DD1 = GAME / 'Modding Stuff/source/mods/shared/assets_extra/sound/bgm'
 RETAIL = Path(r'F:/eden/user/dump/0100B6F01DAF6000/romfs/app/sound')   # portable Eden (2026-11-11)
 B = 14336                     # samples per block
 JINGLES = ('WINNER', 'LOSER')

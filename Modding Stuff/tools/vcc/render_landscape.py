@@ -493,7 +493,7 @@ def main():
     ap.add_argument('out')
     ap.add_argument('--preview')
     a = ap.parse_args()
-    cards = json.load(open(os.path.join(ROOT, 'mods', a.mod, 'data', 'cards.json'), encoding='utf-8-sig'))
+    cards = json.load(open(os.path.join(ROOT, 'Modding Stuff', 'source', 'mods', a.mod, 'data', 'cards.json'), encoding='utf-8-sig'))
     card = next(c for c in cards if c['card_number'] == a.code)
     out, notes, info = render(card, Image.open(a.scan), a.preview)
     out.save(a.out)

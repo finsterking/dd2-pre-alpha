@@ -1,0 +1,63 @@
+# G-BT13 from the Super mod's rows
+
+imported: 159, flagged: 57, hidden imported: 40, auto: stride grade +2: 4, hidden flagged: 2
+
+- G-BT13/001 #1 Zeroth Dragon of Inferno, Drachma: 17043#1: numbers our cards never use: action 1328
+- G-BT13/003 #1 Supreme Heavenly Emperor Dragon, Dragonic Overlord "The Purge": 17045#1: numbers our cards never use: action 964
+- G-BT13/003 #2 Supreme Heavenly Emperor Dragon, Dragonic Overlord "The Purge": 17045#2: numbers our cards never use: action 1329
+- G-BT13/005 #2 Fanatic Seraph, Gavrail Eden: 17047#2: their 938 (a count store) in another shape: by hand; numbers our cards never use: action 938
+- G-BT13/006 #1 Black Shock, Gavrail Prim: 17048#1: numbers our cards never use: action 936
+- G-BT13/008 #0 Dragonic Overlord "The Destiny": 17050#0: numbers our cards never use: action 1058
+- G-BT13/009 #2 New Destruction Emperor, Gaia Devastate: 17051#2: numbers our cards never use: action 1334, cond 762
+- G-BT13/010 #1 Dharma Deity of the Five Precepts, Yasuie Genma: 17052#1: action 905 amount 1 / -7: no mapping
+- G-BT13/013 #1 Blue Wave Marshal, Valeos: 17055#1: numbers our cards never use: action 1336
+- G-BT13/014 #2 Black Prepare, Arakiba: 17056#2: filter 9 0x29000000 (a card chosen in an earlier step) in steps[3].conditions[0]: shape not provable, by hand
+- G-BT13/015 #0 Eradicate Celestial, Raviel: 17057#0: event 1963: named G guardian (no name in the text) not found
+- G-BT13/017 #0 Liberator, Shaggy Rabbit: 17059#0: event 1963: named G guardian (no name in the text) not found
+- G-BT13/018 #0 Dragon Dancer, Tara: 17060#0: event 1963: named G guardian (no name in the text) not found
+- G-BT13/019 #0 Convalesce Aunis: 17061#0: event 1963: named G guardian (no name in the text) not found
+- G-BT13/020 #0 Stealth Fiend, Tamayuki: 17062#0: event 1963: named G guardian (no name in the text) not found
+- G-BT13/023 #0 Dudley Cheers, Linsey: 17065#0: event 1963: named G guardian (no name in the text) not found
+- G-BT13/024 #1 Blue Storm Breaking Dragon, Engulf Maelstrom: 17066#1: numbers our cards never use: action 1337
+- G-BT13/027 #0 Blue Wave Engineer, Refit Sailor: 17069#0: event 1963: named G guardian (no name in the text) not found
+- G-BT13/028 #1 Holy Celestial, Raguel: 17070#1: 905 on zone 0x10001 with amount2 -6: a select mode, not a count, by hand
+- G-BT13/039 #2 Heavy Bullet Dragon, Diablocannon: 17081#2: cond 802 sub-condition 16: no mapping; numbers our cards never use: cond 1338
+- G-BT13/043 #1 Stealth Rogue of Revenge, Ooboshi: 17085#1: numbers our cards never use: cond 1340
+- G-BT13/046 #3 Cold-blooded Advisor, Cunning Brain: 17088#3: event 499 with filter 9 0x780002fa: no mapping (EV499; sub-event 22); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT13/047 #2 Blue Wave Armor General, Galfilia: 17089#2: numbers our cards never use: action 1306
+- G-BT13/055 #0 Thermic Shot Nurse: 17097#0: cond 802 sub-condition 4: no mapping
+- G-BT13/057 #0 Black Talent, Lyla: 17099#0: numbers our cards never use: cond 1341
+- G-BT13/059 #1 Initial Celestial, Ruhiel: 17101#1: event 499 with filter 9 0x780002fa in slot 2: no mapping (sub-event 8); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT13/062 #0 Nutrient Angel: 17104#0: action 905 amount 1 / -7: no mapping
+- G-BT13/065 #0 Ajargal Liberator: 17107#0: their cond 1061 (by the effect of your card with <part> in its original name): the number is ours with another meaning, by hand; numbers our cards never use: cond 1061
+- G-BT13/066 #1 Easgal Liberator: 17108#1: numbers our cards never use: action 936
+- G-BT13/067 #1 Knight of Insolation, Carinus: 17109#1: filter 9 0x29810100 (a card chosen in an earlier step) in steps[1].selects[0]: shape not provable, by hand
+- G-BT13/071 #1 Dragon Knight, Ysaar: 17113#1: name part 773 (Blademaster / ブレードマスター) not in ours
+- G-BT13/074 #1 Dragon Knight, Naim: 17116#1: name part 773 (Blademaster / ブレードマスター) not in ours
+- G-BT13/075 #1 Recuperate Dracokid: 17117#1: steps[0].effects[0].amount = 8193 is a Super G card id; action 912 amount 0x2001 cond_kind 0x10007: no mapping
+- G-BT13/077 #0 Fire Chase Dragon: 17119#0: event 499 with filter 9 0x78000301: no mapping (EV499; sub-event 0); filter 9 value 0x78000301 is not a card id (a Super-only meaning: G sentinels' 0x2000002); numbers our cards never use: action 1062
+- G-BT13/078 #1 Great Cannon Dragon, Heavy Arzene: 17120#1: event 499 with filter 9 0x7800031b: no mapping (EV499; sub-event 0); filter 9 value 0x7800031b is not a card id (a Super-only meaning: G sentinels' 0x2000002); numbers our cards never use: cond 1060
+- G-BT13/079 #0 Savage Ranger: 17121#0: event 499 with filter 9 0x780002ff: no mapping (EV499; sub-event 0); filter 9 value 0x780002ff is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT13/080 #1 Gliding Dragon, Dimorglide: 17122#1: cond 802 sub-condition 10: no mapping (placed by your card's effect (events 223 / 220))
+- G-BT13/081 #0 Buckshot Dragon, Spread Amarga: 17123#0: cond 802 sub-condition 20: no mapping
+- G-BT13/082 #1 Black Wing Dragon, Raven Ptera: 17124#1: event 499 with filter 9 0x7800031b: no mapping (EV499; sub-event 0); filter 9 value 0x7800031b is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT13/084 #1 Child Dragon, Little Tyranno: 17126#1: event 499 with filter 9 0x7800031b: no mapping (EV499; sub-event 0); filter 9 value 0x7800031b is not a card id (a Super-only meaning: G sentinels' 0x2000002); filter 9 value 0x380042e6 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT13/085 #1 Furious Hair Stealth Rogue, Ikkaku: 17127#1: action 905 amount 131073 / None: no mapping
+- G-BT13/088 #0 Stealth Rogue of Entertainment, Senbei: 17130#0: filter 9 0x29000000 (a card chosen in an earlier step) in steps[2].effects[0]: shape not provable, by hand
+- G-BT13/092 #0 Power Flicker: 17134#0: filter 9 0x2000002 in steps[1].conditions[0]: by hand
+- G-BT13/094 #2 Laser Blackguard: 17136#2: event 499 with filter 9 0x780002fa: no mapping (EV499; sub-event 22); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002); filter 9 value 0x2b800002 is not a card id (a Super-only meaning: G sentinels' 0x2000002); action 905 amount 131073 / None: no mapping; numbers our cards never use: cond 1064
+- G-BT13/098 hidden row 3: event 499 with filter 9 0x780002fa: no mapping (EV499; sub-event 22); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT13/101 #1 Mecha Instructor: 17143#1: event 499 with filter 9 0x780002fa: no mapping (EV499; sub-event 22); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT13/102 #1 Blue Wave Dragon, Arsenal Fleet Dragon: 17144#1: cond 802 sub-condition 6: no mapping
+- G-BT13/103 #1 Battle Siren, Cipla: 17145#1: cond 892 mask 0xe (several battles): by hand (1125 twice)
+- G-BT13/105 #0 Blue Wave Soldier Senior, Beragios: 17147#0: action 905 amount 8388610 / 3: no mapping
+- G-BT13/106 #1 Dragon Rider, Dinos: 17148#1: cond 892 mask 0x9 (several battles): by hand (1125 twice)
+- G-BT13/110 #0 Blue Wave Soldier, Twinhead Shark: 17152#0: numbers our cards never use: action 1059
+- G-BT13/Re:03 hidden row 2: numbers our cards never use: cond 826
+- G-BT13/S01 #2 Fanatic Seraph, Gavrail Eden: 17158#2: their 938 (a count store) in another shape: by hand; numbers our cards never use: action 938
+- G-BT13/S02 #1 Black Shock, Gavrail Prim: 17159#1: numbers our cards never use: action 936
+- G-BT13/S04 #0 Dragonic Overlord "The Destiny": 17161#0: numbers our cards never use: action 1058
+- G-BT13/S05 #2 New Destruction Emperor, Gaia Devastate: 17162#2: numbers our cards never use: action 1334, cond 762
+- G-BT13/S06 #1 Dharma Deity of the Five Precepts, Yasuie Genma: 17163#1: action 905 amount 1 / -7: no mapping
+- G-BT13/S09 #1 Blue Wave Marshal, Valeos: 17166#1: numbers our cards never use: action 1336
+- G-BT13/S12 #1 Blue Storm Breaking Dragon, Engulf Maelstrom: 17169#1: numbers our cards never use: action 1337

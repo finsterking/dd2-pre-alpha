@@ -42,7 +42,27 @@
     },
     {
       "from": "super:15591#1",
-      "_note": "Super mod row G-BT10/021#1 (their card 15591), imported as is",
+      "_note": "Super mod row G-BT10/021#1 (their card 15591), imported as is; CC in the retail shape (select 0x70003 + action 6 on 0x1b, alone in its step)",
+      "set": {
+        "steps": 2,
+        "steps[0].effects_count": 1,
+        "steps[1].conditions_count": 0,
+        "steps[1].costs_count": 0,
+        "steps[1].selects_count": 1,
+        "steps[1].effects_count": 1,
+        "steps[1].selects[0].index": 0,
+        "steps[1].selects[0].zone": "0x70003",
+        "steps[1].selects[0].number": "0x20001",
+        "steps[1].effects[0].index": 0,
+        "steps[1].effects[0].action": 6,
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].amount": 0,
+        "steps[0].effects[0].index": 0,
+        "steps[0].effects[0].action": 2,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].amount": 5000,
+        "steps[0].effects[0].duration": 2
+      },
       "text": "{AUTO}:When this unit is placed on {GC}, if you do not have any face up cards in your damage zone, {CC:2}, and this unit gets {SHIELD}5000 until end of that battle.",
       "text_jp": "{AUTO}：このユニットが{GC}に登場した時、あなたのダメージゾーンに表のカードがないなら、{CC:2}し、そのバトル中、このユニットの{SHIELD}5000。",
       "_hand": true

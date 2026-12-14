@@ -61,7 +61,7 @@ def main():
                                    .encode("utf-8"))
     # --test-mods (gfix 2026-11-22): build into Modding Stuff/output/test_mods/ for the adoption install, no merge_shared
     test = "--test-mods" in sys.argv
-    target = (GAME / "Modding Stuff" / "output" / "test_mods" / MOD_ID) if test else (GAME / "mods" / MOD_ID)
+    target = (GAME / "Modding Stuff" / "output" / "test_mods" / MOD_ID) if test else (GAME / "Modding Stuff" / "source" / "mods" / MOD_ID)
     target.parent.mkdir(parents=True, exist_ok=True)
     if target.exists():
         shutil.rmtree(target)

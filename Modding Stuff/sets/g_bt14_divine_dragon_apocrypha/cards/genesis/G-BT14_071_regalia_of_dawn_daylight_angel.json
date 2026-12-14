@@ -1,0 +1,80 @@
+{
+  "code": "G-BT14/071",
+  "id": 26471,
+  "base": "BT09/038",
+  "ability_table": "BT09",
+  "name": "Regalia of Dawn, Daylight Angel",
+  "name_jp": "暁の神器 デイライト・エンジェル",
+  "reading_jp": "暁の神器 デイライト・エンジェル",
+  "flavor": "",
+  "illustrator": "眠介",
+  "art": "../../art/printed/G-BT14_071_en.png",
+  "art_jp": "../../art/printed/G-BT14_071_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 9,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17590#0",
+      "_note": "Super mod row G-BT14/071#0 (their card 17590), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:17590#1",
+      "clear": [
+        "steps[2]",
+        "steps[3]"
+      ],
+      "set": {
+        "steps": 3,
+        "steps[2].effects_count": 2,
+        "steps[2].effects[0].target": "0x1e0000",
+        "steps[2].effects[0].action": 27,
+        "steps[2].effects[0].target_filters": 1,
+        "steps[2].effects[0].target_filter": 913,
+        "steps[2].effects[0].target_filter_value": 0,
+        "steps[2].effects[1].target": "0x1",
+        "steps[2].effects[1].action": 5,
+        "steps[2].effects[1].amount": 1,
+        "steps[2].effects[1].cond_zone": "0x1b0000",
+        "steps[2].effects[1].cond_filters": 1,
+        "steps[2].effects[1].cond_filter": 2,
+        "steps[2].effects[1].cond_filter_value": 58,
+        "steps[2].effects[1].cond_kind": 5,
+        "steps[2].effects[1].cond_count": 1
+      },
+      "_note": "2026-12-07 F6 flow (by hand; Super 17590#1's frame): RC ACT, cost CB1 + this unit into soul (cost 4). Step 0 reveals the top three (8 on 0x190001, target_number 3); step 1 chooses up to one of them (0x1e0000, chooser 256) and puts it into the soul (22); step 2: the revealed cards NOT chosen in select 0 (target 0x1e0000 + gc1.c filter 913 value 0) into the drop zone (27, as retail D-BT02/104), then draw 1 if the chosen card has 'Regalia' (name part 58, 神器): an entry condition kind 5 on 0x1b0000 = step 1's chosen list (no select in step 2; retail reads 0x1b0000 a step later, DZ-BT04/002). The Super's 808 read the put-into-soul RESULT list, which also holds the cost card (itself a Regalia), so it always drew; the chosen list never holds the cost card. Filter 913 keeps the soul card out of 27 (vgsim's 0x1e keeps a card that went to the soul).",
+      "_close": "exact (checked by the tools, not seen in game)",
+      "_hand": true,
+      "text": "{ACT}{{RC}}:[{CB:1} & Put this unit into your soul] Reveal three cards from the top of your deck, put up to one card from among them into your soul, put the rest into your drop zone, and if you put a card with \"Regalia\" in its card name into your soul, draw a card.",
+      "text_jp": "{ACT}【{RC}】：[{CB:1}，このユニットをソウルに置く]あなたの山札の上から３枚公開し、１枚までソウルに置き、残りのカードをドロップゾーンに置き、「神器」を含むカードをソウルに置いたら、１枚引く。"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT14_071EN",
+    "base_score": 139
+  }
+}

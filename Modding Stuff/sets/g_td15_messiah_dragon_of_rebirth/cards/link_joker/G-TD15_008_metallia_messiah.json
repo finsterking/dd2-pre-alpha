@@ -1,0 +1,101 @@
+{
+  "code": "G-TD15/008",
+  "id": 24734,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Metallia Messiah",
+  "name_jp": "メタレイア・メサイア",
+  "reading_jp": "メタレイア・メサイア",
+  "flavor": "",
+  "illustrator": "石田バル",
+  "art": "../../art/printed/G-TD15_008_en.png",
+  "art_jp": "../../art/printed/G-TD15_008_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 62,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14635#0",
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "set": {
+        "keyword": 0,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions_count": 0,
+        "steps[0].effects_count": 1,
+        "steps[0].effects[0].target": "0x230000",
+        "steps[0].effects[0].action": 1974,
+        "steps[0].effects[0].amount": 4,
+        "steps[0].effects[0].amount2": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[0].effects[0].replace": 0,
+        "steps[0].effects[0].replace_value": 0
+      },
+      "_note": "CONT RC: action 1974 kind 4 on this card -> status 625: cannot be locked (Super 935 amount 4; their FIX64 freeze is their DLL's)",
+      "_close": "exact (G test engine action 1974 / status 625, 2026-12-07); shortcut: costs count too (as the Super's)",
+      "text": "{CONT}{{RC}}:This unit cannot be locked by card effects.",
+      "text_jp": "{CONT}【{RC}】：カードの効果で、このユニットは呪縛されない。",
+      "_hand": true
+    },
+    {
+      "from": "super:17032#1",
+      "set": {
+        "triggers[0].event": "0x1030396",
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002",
+        "triggers[0].join": 3,
+        "triggers[0].grade": 0,
+        "triggers[0].scope": 1,
+        "triggers[1].event": 233,
+        "triggers[1].grade": 0,
+        "triggers[1].filters": 0,
+        "triggers[1].filter": 0,
+        "triggers[1].filter_value": 0,
+        "triggers[1].scope": 1,
+        "triggers[2].event": 242,
+        "triggers[2].grade": 0,
+        "triggers[2].filters": 0,
+        "triggers[2].filter": 0,
+        "triggers[2].filter_value": 0,
+        "triggers[2].scope": 1
+      },
+      "_note": "Super row 17032#1: RC GB1, another rear-guard locked (gc1.c 918 + 0x103) or another card unlocked (233 yours / 242 the opponent's): +3000 EOT",
+      "_close": "exact (locks: test engine event 918; the end-phase unlock fires 233 / 242 as the exe, vgsim fixed 2026-11-27)",
+      "text": "{AUTO}{{RC}}{GB:1}(Active if you have one or more face up G units in total on your {VC} or G zone):When another card is locked or unlocked, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットがあるなら有効）：他のカードが、呪縛された時か、解呪された時、そのターン中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Messiah"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD15_008EN",
+    "base_score": 139
+  }
+}

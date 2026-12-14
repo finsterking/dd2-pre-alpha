@@ -24,7 +24,7 @@ import modtool  # noqa: E402
 import fanchars  # noqa: E402
 import lpkg  # noqa: E402
 
-MOD = GAME / "mods" / "fighters"
+MOD = GAME / "Modding Stuff" / "source" / "mods" / "fighters"
 RESOURCE_TABLES = [fanchars.SND, fanchars.FIGHT_VOICE, fanchars.FIGHTERS_NOTE, fanchars.ACHIEVEMENT, fanchars.CHARA_COLOR,
                    *fanchars.COMMON_MBB.values()]
 

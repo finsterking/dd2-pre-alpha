@@ -1,0 +1,60 @@
+{
+  "code": "G-TTD01/002",
+  "id": 27602,
+  "base": "BT09/002",
+  "ability_table": "BT09",
+  "name": "Akashi Kuniyuki",
+  "name_jp": "明石国行",
+  "reading_jp": "明石国行",
+  "flavor": "",
+  "illustrator": "(C)2015-2016 DMM GAMES/Nitroplus",
+  "art": "../../art/printed/G-TTD01_002_en.png",
+  "art_jp": "../../art/printed/G-TTD01_002_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 16,
+    "clan": 27,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 45,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14724#0",
+      "set": {
+        "keyword": 148,
+        "triggers[0].event": 12,
+        "steps[0].conditions[1].kind": 5,
+        "steps[0].conditions[1].zone": "0x320000",
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0
+      },
+      "_note": "Super row 14724#0 on event 12 (attacks a vanguard) + boosted (kind 5 on 0x320000): Shinken Hissatsu, SB1, +3000 until end of that battle",
+      "_close": "exact",
+      "text": "{AUTO}{{VC}/{RC}}Shinken Hissatsu (Active if you have three or more damage):[{SB:1}] When this unit attacks a vanguard, if this unit is boosted ({i:38}), you may pay the cost. If you do, this unit gets {POWER}3000 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}/{RC}】真剣必殺（あなたのダメージが３枚以上で有効）：[{SB:1}]このユニットがヴァンガードにアタックした時、このユニットがブーストされているなら、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Touken Danshi - Tachi"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTTD01_002EN",
+    "base_score": 109
+  }
+}

@@ -34,13 +34,15 @@
       "_hand": true
     },
     {
-      "from": "D-BT05/039#1",
+      "from": "super:15757#1",
       "set": {
-        "keyword": 0
+        "steps[1].effects[0].cond_filter": 8,
+        "steps[1].effects[0].cond_filter_value": 51,
+        "steps[1].selects[1].filter": 913,
+        "steps[1].selects[1].filter_value": 256,
+        "steps[1].selects[1].number": 1
       },
-      "_fallback": true,
-      "_note": "text only: Super row 15757#1 flagged",
-      "_close": "INEXACT: text only (filter 9 value 0x29000000 is not a card id (a Super-only meaning: G sentinels' 0x2000002))",
+      "_note": "Super row 15757#1 (ACT RC, GB1 = keyword 15, CB1 + {REST} this unit): step 0 choose one of your rear-guards, {STAND} it (17); step 1 select 0 = this unit, select 1 = the unit chosen in step 0 (filter 913 value 0x100 = IS a card of the previous select 0; number 1 = all of them, no prompt); if select 1's unit has rush (entry condition 5 + filter 8 = 51) it gets the power of select 0's unit = this unit (retail action 135) until end of turn; retire this unit (15)",
       "text": "{ACT}{{RC}}{GB:1}:[{CB:1} & Rest] this unit] Choose one of your rear-guards, {STAND} it, and if that unit has the rush ability, increase its {i:11} by this unit's {i:11} until end of turn. Retire this unit.",
       "text_jp": "{ACT}【{RC}】{GB:1}：[{CB:1}，このユニットを{REST}する]あなたのリアガードを１枚選び、{STAND}し、そのユニットが闘魂能力を持つなら、そのターン中、パワーを増やす。増やす数値は、このユニットのパワーである。このユニットを退却させる。",
       "_hand": true

@@ -1,6 +1,6 @@
 # G-BT06 ability checklist
 
-hand: 150, exact: 2
+hand: 152
 
 ## G-BT06/001 Transcending the Heavens, Altmile (royal_paladin, G4)
 - [hand] #0 {i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} fro
@@ -58,7 +58,7 @@ hand: 150, exact: 2
 ## G-BT06/014 Extreme Battler, Headstrong-battle (nova_grappler, G1)
 - [hand] #0 {CONT}:Sentinel
 - [hand] #1 {AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose up to one of your vang
-- [hand] #2 {AUTO}{GB:1}:When this unit is placed on {GC}, if there is a card named "Extreme Battler, Gachibatall" in your drop zone, choose up to one of your rear-guards, 
+- [hand] #2 {AUTO}{GB:1}:When this unit is placed on {GC}, if there is a card named "Extreme Battler, Gachibatall" in your drop zone, choose up to one of your rear-guards,   -- INEXACT: text only (a GC -> other unit grant cannot fire in game; parked)
 
 ## G-BT06/015 Extreme Battler, Break-pass (nova_grappler, G0)
 - [hand] #0 {AUTO}{{RC}}:[Put this unit into your soul] When your vanguard attacks, if you have a vanguard with "Victor" in its card name, you may pay the cost. If you do,   -- exact
@@ -73,7 +73,7 @@ hand: 150, exact: 2
 ## G-BT06/018 Hoop Master (pale_moon, G1)
 - [hand] #0 {CONT}:Sentinel
 - [hand] #1 {AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose up to one of your vang
-- [hand] #2 Magia-{AUTO}{GB:1}:{CB:1} When this unit is placed on {GC}, if there is a card named "Hoop Master" in your drop zone, you may pay the cost. If you do, {SC:1}, c  -- exact (place 38)
+- [hand] #2 Magia-{AUTO}{GB:1}:{CB:1} When this unit is placed on {GC}, if there is a card named "Hoop Master" in your drop zone, you may pay the cost. If you do, {SC:1}, c  -- INEXACT: the called unit's 'end of turn -> soul' is not built (a GC -> other unit grant cannot fire in game; parked); the rest exact
 
 ## G-BT06/019 Witch Doctor of Languor, Negrolazy (granblue, G2)
 - [hand] #0 {AUTO}:Hollow (When this unit is placed on {RC}, you may have it become hollowed. If you do, retire it at the end of turn)
@@ -84,7 +84,7 @@ hand: 150, exact: 2
 - [hand] #1 {AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose up to one of your vang
 
 ## G-BT06/021 Ideal Maiden, Thuria (neo_nectar, G2)
-- [hand] #0 {CONT}{{RC}}{GB:1}:When this card would be placed on {RC}, choose up to one of your units. If you have a vanguard with "Ranunculus" in its card name, this unit   -- INEXACT: applies after the placement, not 'when it would be placed'; Thuria keeps its own name too
+- [hand] #0 {CONT}{{RC}}{GB:1}:When this card would be placed on {RC}, choose up to one of your units. If you have a vanguard with "Ranunculus" in its card name, this unit   -- INEXACT: text only (action 915 crashed the game; needs an engine piece)
 - [hand] #1 {AUTO}{{RC}}{GB:1}:[Choose a card with the same card name as this unit from your drop zone, and put it on the top of your deck] At the beginning of your main ph
 
 ## G-BT06/022 Cherry Blossom Blizzard Maiden, Lilga (neo_nectar, G1)
@@ -222,7 +222,7 @@ hand: 150, exact: 2
 - [hand] #1 {AUTO}:When this unit is put into the drop zone from {RC} for the cost of your unit's ability, if you have a vanguard with "Blaster" in its card name, search yo
 
 ## G-BT06/064 Illegal Alchemist (shadow_paladin, G0)
-- [exact] #0 (You may only have up to four cards with "{i:4}HEAL" in a deck.)
+- [hand] #0 (You may only have up to four cards with "{i:4}HEAL" in a deck.)  -- exact: HEAL deck-limit text row (no effect), retail BT06/060#0
 
 ## G-BT06/065 Mage of the Rogue Eye, Arsur (shadow_paladin, G0)
 - [hand] #0 {CONT}{{RC}}{GB:1}:While you are retiring your rear-guards for the cost of your unit's ability, retiring this unit may be regarded as retiring two rear-guards.  -- exact: action 68 amount 2 (retail cost_weight)
@@ -258,7 +258,7 @@ hand: 150, exact: 2
 - [hand] #1 {ACT}{{RC}}:[{CB:1} & Retire this unit] If you have a vanguard with "Raizer" in its card name, choose up to one of your other rear-guards with "Raizer" in its c
 
 ## G-BT06/076 Training Therapist (nova_grappler, G0)
-- [exact] #0 (You may only have up to four cards with "{i:4}HEAL" in a deck.)
+- [hand] #0 (You may only have up to four cards with "{i:4}HEAL" in a deck.)  -- exact: HEAL deck-limit text row (no effect), retail BT06/060#0
 
 ## G-BT06/077 Beast Deity, Great Eater (nova_grappler, G0)
 - [hand] #0 {AUTO}{{RC}}:[Put this unit on the top of your deck] When your other rear-guard with "Beast Deity" in its card name {STAND} during your battle phase, you may pa  -- exact: battle-phase gate = condition 152
@@ -268,7 +268,7 @@ hand: 150, exact: 2
 
 ## G-BT06/079 Artilleryman (pale_moon, G3)
 - [hand] #0 {AUTO}{{VC}}{1/TURN}{GB:1}:When your rear-guard is put into your soul, you may put that card into your drop zone. If you do, choose up to one of your opponent's  -- exact (E16 event 916 + E17 zone low 0xE5)
-- [hand] #1 {AUTO}{{VC}}{1/TURN}:When your rear-guard is put into your soul, increase this unit's {i:11} by the original {i:11} of the card put into your soul until end of   -- exact (test engine action 944)
+- [hand] #1 {AUTO}{{VC}}{1/TURN}:When your rear-guard is put into your soul, increase this unit's {i:11} by the original {i:11} of the card put into your soul until end of   -- exact (test engine action 1944)
 
 ## G-BT06/080 Dreaming Pegasus (pale_moon, G2)
 - [hand] #0 {AUTO}{GB:1}:When this unit is placed on {RC}, look at three cards from the top of your deck, search for a card from among them, put it into your soul, and put 
@@ -323,7 +323,7 @@ hand: 150, exact: 2
 - [hand] #0 {AUTO}{{VC}/{RC}}:[{CB:1}-card with "Maiden of" in its card name] When this unit's attack hits a vanguard, you may pay the cost. If you do, search your deck for
 
 ## G-BT06/097 Cropmaker Dragon (neo_nectar, G2)
-- [hand] #0 {AUTO}{GB:1}:{CB:1} When this unit is placed on {RC}, you may pay the cost. If you do, choose up to one of your other rear-guards with the bloom ability, retire  -- INEXACT until probed (gfix-engine-5: not read whether the 0x3F read tests card versions; the record is made after the retire, so it should match)
+- [hand] #0 {AUTO}{GB:1}:{CB:1} When this unit is placed on {RC}, you may pay the cost. If you do, choose up to one of your other rear-guards with the bloom ability, retire  -- exact: exe 0x3F read pinned by gfix-engine-6 2026-11-22 (mode 2 drops a remembered card that moved after 174; 174 runs after the retire, so the drop copy passes); vgsim mirrors the version check, scenario on 0.1.12 = retire, call, +3000 (c2-builder 2026-11-25)
 
 ## G-BT06/098 Af Roccoli (neo_nectar, G1)
 - [hand] #0 {AUTO}{{RC}}{GB:1}:[Retire this unit] When an attack hits a vanguard during the battle that this unit boosted ({i:38}), you may pay the cost. If you do, choose 
@@ -332,7 +332,7 @@ hand: 150, exact: 2
 - [hand] #0 {ACT}{{RC}}{1/TURN}:[Choose a normal unit from your drop zone, and put it on the top of your deck] Choose up to one of your units with the bloom ability, until   -- exact (row 1: other same-name rear-guards, counts 1..4)
 
 ## G-BT06/100 Maiden of Rambler (neo_nectar, G1)
-- [hand] #0 {CONT}{Hand}:While you are paying the cost for {i:30}, if you have a vanguard with "Maiden of" in its card name, this card gets grade +1.  -- exact in the game (the CONT's condition gates the status); vgsim's stride_grade ignores CONT conditions (noted in the team plan)
+- [hand] #0 {CONT}{Hand}:While you are paying the cost for {i:30}, if you have a vanguard with "Maiden of" in its card name, this card gets grade +1.  -- exact (the CONT's condition gates the status; vgsim stride_grade reads it too, g-engine 2026-11-26 833 re-check)
 - [hand] #1 {AUTO}:When this unit is put into the drop zone from hand for the cost of {i:30}, if you have a vanguard with "Maiden of" in its card name, call this card to {R
 
 ## G-BT06/101 Maiden of Noisette (neo_nectar, G0)
@@ -343,7 +343,7 @@ hand: 150, exact: 2
 - [hand] #0 Bloom-{AUTO}{{RC}}{GB:1}:When your other "Cosmos Pixy, Lizbeth" is placed on {RC}, choose up to five of your "Cosmos Pixy, Lizbeth" on {RC}, and until end of tu
 
 ## G-BT06/104 Air Elemental, Twitterun (cray_elemental, G1)
-- [hand] #0 {ACT}{{RC}}:[{REST} this unit] If you have a grade 3 vanguard, and there are no face up cards in your G zone, and no unit was placed on your opponent's {VC} dur  -- exact (test engine condition 1081 + action 946)
+- [hand] #0 {ACT}{{RC}}:[{REST} this unit] If you have a grade 3 vanguard, and there are no face up cards in your G zone, and no unit was placed on your opponent's {VC} dur  -- exact (test engine condition 1081 + action 1946)
 - [hand] #1 {CONT}[G zone]:This card is regarded as a G unit.  -- INEXACT (shortcut): only Generation Break sees it as a G unit
 - [hand] #2 {AUTO}G zone:When a grade 3 or greater unit is placed on your opponent's {VC}, put this card into your drop zone from face up.  -- exact in vgsim (test engine event 941 + circle 23; exe target 0x23 for a G-zone card inferred)
 - [hand] #3 {CONT}:This card is from all clans and nations.

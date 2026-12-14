@@ -1,0 +1,57 @@
+{
+  "code": "G-BT11/S06",
+  "id": 25626,
+  "base": "BT01/035",
+  "ability_table": "BT09",
+  "name": "Enma Stealth Rogue, Mujinlord",
+  "name_jp": "閻魔忍鬼 ムジンロード",
+  "reading_jp": "閻魔忍鬼 ムジンロード",
+  "flavor": "",
+  "illustrator": "伊藤未生",
+  "art": "../../art/printed/G-BT11_S06_en.png",
+  "art_jp": "../../art/printed/G-BT11_S06_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 42,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:16169#1",
+      "_note": "Super mod row G-BT11/008#1 (their card 16169), imported as is; remapped steps[0].costs[1].filter_value = 25508, steps[2].effects[0].target_filter = 913, steps[2].effects[0].target_filter_value = 256, steps[2].effects[1].target_filter = 913, steps[2].effects[1].target_filter_value = 256, steps[1].selects[0].number = 62521345",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "steps[0].costs[1].filter_value": 25508,
+        "steps[2].effects[0].target_filter": 913,
+        "steps[2].effects[0].target_filter_value": 256,
+        "steps[2].effects[1].target_filter": 913,
+        "steps[2].effects[1].target_filter_value": 256,
+        "steps[1].selects[0].number": 62521345
+      },
+      "text": "Dominate-{ACT}{{VC}}{1/TURN}:[{CB:1} & Choose a face down card with the same card name as this unit from your G zone, and turn it face up] Choose up to the same number of any players' rear-guards as the number of face up cards in your G zone, and they get {POWER}4000 until end of turn. {STAND} all of your opponent's rear-guards that were chosen and dominate them, and each attacks your opponent's vanguard one at a time. (You may use its abilities if you pay the cost)",
+      "text_jp": "支配-{ACT}【{VC}】{1/TURN}：[{CB:1}，あなたのＧゾーンからこのユニットと同名の裏のカードを１枚選び、表にする]いずれかのリアガードを、あなたのＧゾーンの表のカードと同じ枚数まで選び、そのターン中、{POWER}4000。選ばれた相手のユニットすべてを{STAND}して支配し、それぞれ１枚ずつ、相手のヴァンガードにアタックする。（あなたがコストを払えば能力も使える）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT11/008"
+}

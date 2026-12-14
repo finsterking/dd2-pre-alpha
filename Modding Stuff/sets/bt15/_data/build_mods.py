@@ -59,7 +59,7 @@ def main():
     info["notes"] = [f"{version}: checklist in Modding Stuff/sets/bt15/_data/coverage.md. Name parts 281+ are this project's."]
     (out / "mod.json").write_bytes((json.dumps(info, indent=2, ensure_ascii=False) + "\n").replace("\n", "\r\n")
                                    .encode("utf-8"))
-    target = GAME / "mods" / MOD_ID
+    target = GAME / "Modding Stuff" / "source" / "mods" / MOD_ID
     if target.exists():
         shutil.rmtree(target)
     shutil.copytree(out, target)

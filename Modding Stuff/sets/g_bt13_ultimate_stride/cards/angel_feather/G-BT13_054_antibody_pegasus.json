@@ -1,0 +1,73 @@
+{
+  "code": "G-BT13/054",
+  "id": 25854,
+  "base": "BT09/076",
+  "ability_table": "BT09",
+  "name": "Antibody Pegasus",
+  "name_jp": "アンチボディ・ペガサス",
+  "reading_jp": "アンチボディ・ペガサス",
+  "flavor": "",
+  "illustrator": "ウスダヒロ",
+  "art": "../../art/printed/G-BT13_054_en.png",
+  "art_jp": "../../art/printed/G-BT13_054_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 4,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17096#0",
+      "_note": "Super mod row G-BT13/054#0 (their card 17096), imported as is",
+      "text": "{CONT}{{VC}/{RC}}/{GC}:Resist (This unit cannot be chosen by the effects of your opponent's cards)",
+      "text_jp": "{CONT}【{VC}/{RC}/{GC}】：抵抗（相手のカードの効果で選ばれない）",
+      "_hand": true
+    },
+    {
+      "from": "super:17096#1",
+      "_note": "Super mod row G-BT13/054#1 (their card 17096), imported as is; remapped triggers[0].grade = 0, triggers[0].event = 944, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0, steps[0].conditions[2].filter_value = 446, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[1].kind = 1011, steps[0].conditions[1].zone = 0, steps[0].conditions[1].count = 0, steps[0].conditions[1].count_compare = 0",
+      "set": {
+        "triggers[0].grade": 0,
+        "triggers[0].event": 944,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].conditions[2].filter_value": 446,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 1011,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0
+      },
+      "text": "{AUTO}{{RC}}{GB:1}:[{CB:1} & {SB:1}] When your card is put into the drop zone from your damage zone during your turn, if you have a vanguard with \"Gavrail\" in its card name, you may pay the cost. If you do, choose a face up card from your damage zone, call it to {RC}, and put the top card of your deck into your damage zone face up.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[{CB:1}，{SB:1}]あなたのターン中、あなたのカードがダメージゾーンからドロップゾーンに置かれた時、あなたの「ガウリール」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、あなたのダメージゾーンから表のカードを１枚選び、{RC}にコールし、山札の上から１枚をダメージゾーンに表で置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT13_054EN",
+    "base_score": 209
+  }
+}

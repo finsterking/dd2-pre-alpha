@@ -27,20 +27,24 @@
   "copies": 4,
   "abilities": [
     {
-      "from": "D-BT05/039#1",
+      "from": "super:15500#0",
       "set": {
-        "keyword": 0
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].action": 1981
       },
-      "_close": "INEXACT: text only: no row for 'if this unit is hit, it does not retire' (their 435)",
+      "_note": "F4 rules 2026-12-07 (piece): Super row 15500#0 = CONT on RC, header keyword 16 (GB2; their cond 699 -> kind 0 true), effect on this unit (0x210000): their 435 -> gx_rules.c 1981 = status 626; FightBtlDamageStep state 5 skips the retire-list append for a hit unit holding it (mid hook 0x1400d1de2)",
+      "_close": "exact (checked by the tools, not seen in game)",
       "text": "{CONT}{{RC}}{GB:2}:If this unit is hit, it does not retire.",
       "text_jp": "{CONT}【{RC}】{GB:2}：このユニットはヒットされても退却しない。",
       "_hand": true
     },
     {
       "from": "super:15500#1",
-      "_note": "Super mod row G-CHB02/037#1 (their card 15500), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002",
+      "_note": "Super mod row G-CHB02/037#1 (their card 15500), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002; GB gate -> condition 1095 (the game's GB count, VC G unit included; card-fixer 2026-12-05)",
       "set": {
-        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].kind": 1095,
         "steps[0].conditions[0].zone": "0x470002"
       },
       "text": "{CONT}{{RC}}{GB:1}:Resist (This unit cannot be chosen by the effects of your opponent's cards)",

@@ -44,10 +44,10 @@ import openpyxl  # noqa: E402
 from openpyxl.styles import Alignment, Font, PatternFill  # noqa: E402
 import lupa.lua53 as lua53  # noqa: E402
 
-MOD = GAME / "mods" / "updated_fighters"
+MOD = GAME / "Modding Stuff" / "source" / "mods" / "updated_fighters"
 VERSIONS = MOD / "data" / "versions.json"
-RECIPES = GAME / "mods" / "shared" / "resources" / "table" / "common" / "deck_recipe" / "deck_recipe_standard.tbb"
-VINTAGE = GAME / "mods" / "shared" / "resources" / "table" / "common" / "deck_recipe" / "deck_recipe_vintage.tbb"
+RECIPES = GAME / "Modding Stuff" / "source" / "mods" / "shared" / "resources" / "table" / "common" / "deck_recipe" / "deck_recipe_standard.tbb"
+VINTAGE = GAME / "Modding Stuff" / "source" / "mods" / "shared" / "resources" / "table" / "common" / "deck_recipe" / "deck_recipe_vintage.tbb"
 XLSX = WORK / "output" / "reports" / "updated_fighters.xlsx"
 NATIONS = {1: "Dragon Empire", 2: "Dark States", 3: "Brandt Gate", 4: "Keter Sanctuary", 5: "Stoicheia", 6: "Lyrical Monasterio"}
 SLOTS = {"very_hard": 0, "hard": 1, "normal": 2, "easy": 3}     # CPU list deck columns 7..10
@@ -161,7 +161,7 @@ def lua_table(values: dict) -> str:
 
 def owners() -> dict:
     out = {}
-    for p in (GAME / "mods").glob("*/data/cards.json"):
+    for p in (GAME / "Modding Stuff" / "source" / "mods").glob("*/data/cards.json"):
         if (p.parents[1] / "compiled" / "card_rows.bin").exists():
             for c in json.loads(p.read_text(encoding="utf-8-sig")):
                 out[c["card_id"]] = p.parents[1].name
@@ -333,8 +333,8 @@ def deck_tables(pool, cards, ride) -> dict:
     finally:
         Path(f.name).unlink()
     return json.loads(out.stdout)
-OWN_AI = GAME / "mods" / "own_cpu_ai" / "resources" / "lua" / "fight_ai"
-LIVE_ACH = GAME / "modloader" / "cache" / "overrides" / "table" / "achievement" / "achievement.tbb"
+OWN_AI = GAME / "Modding Stuff" / "source" / "mods" / "own_cpu_ai" / "resources" / "lua" / "fight_ai"
+LIVE_ACH = "table/achievement/achievement.tbb"     # in the play install's archive (cdc.play_read)
 
 
 def same_character(pool) -> str:
@@ -400,7 +400,9 @@ def fan_brain(number: int, base: int, same: str, logic: bytes, extra: dict = Non
 def fan_ai_versions(entries, table_of, taken, own, pool, out_recipes, rows_out, tsv, resources, lua_dir, group, problems):
     """`fan_ai`: a FAN AI version of a fan fighter = a copy of the fighter's CPU list row whose decks are copies of its decks
     (recipe ids from `recipes`) on the author's fan AI, AI number 9000 + the copy's recipe id (never ending in 3)."""
-    live = [struct.unpack("<12H", bytes(r)[:24]) for r in tbb.Tbb(LIVE_ACH.read_bytes()).sections[1].rows]
+    if not entries:                   # user 2026-11-21: no FAN AI versions any more (versions.json fan_ai is empty)
+        return group
+    live = [struct.unpack("<12H", bytes(r)[:24]) for r in tbb.Tbb(cdc.play_read(LIVE_ACH)).sections[1].rows]
     same = same_character(pool)
     for e in entries:
         group += 1
@@ -417,7 +419,7 @@ def fan_ai_versions(entries, table_of, taken, own, pool, out_recipes, rows_out, 
             if src is None or rid is None or rid in taken or str(rid) in out_recipes or (9000 + rid) % 10 == 3:
                 problems.append(f"{e['fighter']}: deck {row[k]} -> {rid} (no source / no copy id / taken / AI ending in 3)")
                 continue
-            number, base = 9000 + rid, int(json.loads((GAME / "mods" / "own_cpu_ai" / "data" / "own_ai.json")
+            number, base = 9000 + rid, int(json.loads((GAME / "Modding Stuff" / "source" / "mods" / "own_cpu_ai" / "data" / "own_ai.json")
                                                        .read_text(encoding="utf-8-sig"))["recipes"][str(row[k])])
             header = list(src["header"])
             header[0], header[14] = rid, number
@@ -492,7 +494,7 @@ def author_cpus(entries, arc, std, vin, taken, own, pool, card, out_recipes, row
 def main():
     data_in = json.loads(VERSIONS.read_text(encoding="utf-8"))
     versions = data_in["versions"]
-    pool = cdc.load_pool()            # sets the modtool home; retail sets 1-84 + the mods that are on
+    pool = cdc.load_pool(play=True)            # sets the modtool home; retail sets 1-84 + the mods that are on
     arc = modtool.Archive(modtool.APP_DIR)
     own = owners()
     std, vin = cdc.recipes(RECIPES), cdc.recipes(VINTAGE)

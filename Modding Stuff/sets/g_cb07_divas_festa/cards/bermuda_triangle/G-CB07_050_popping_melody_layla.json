@@ -1,0 +1,74 @@
+{
+  "code": "G-CB07/050",
+  "id": 26750,
+  "base": "EB02/027",
+  "ability_table": "BT09",
+  "name": "Popping Melody, Layla",
+  "name_jp": "ポッピングメロディー レイラ",
+  "reading_jp": "ポッピングメロディー レイラ",
+  "flavor": "",
+  "illustrator": "mado*pen",
+  "art": "../../art/printed/G-CB07_050_en.png",
+  "art_jp": "../../art/printed/G-CB07_050_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 0,
+    "power": 0,
+    "shield": 10000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 1
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17717#0",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "keyword": 16,
+        "steps": 2,
+        "steps[0].effects[0].target": "0x200000",
+        "steps[0].effects[0].action": 37,
+        "steps[0].effects[0].amount": 2,
+        "steps[0].effects[0].duration": 2,
+        "steps[1].conditions_count": 1,
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[0].zone": "0x2c0001",
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].filter": 8,
+        "steps[1].conditions[0].filter_value": 16,
+        "steps[1].conditions[0].count": 1,
+        "steps[1].effects_count": 1,
+        "steps[1].effects[0].target": "0x200000",
+        "steps[1].effects[0].action": 3,
+        "steps[1].effects[0].amount": 1,
+        "steps[1].effects[0].duration": 2
+      },
+      "_note": "2026-12-07 F6 flow (by hand; Super 17717#0's frame): RC AUTO on event 7 'this unit boosts' (retail D-SD06/007), optional, GB2 = keyword 16, cost CB1 + return this unit to hand (cost 26 on 0x210000, as G-CB07/034 #1). Step 0: the boosted unit (the battle's attacker, 0x200000) gets action 37 amount 2 until end of that battle (retail Eldobreath D-BT01/019's 'double the power (increase to double it when activated)' status, generic status case 0x1402f60dc). Step 1: your attacking unit (0x2c0001, the query takes filters, retail DZ-BT05/121) has a GB2 row (filter 8 = keyword 16, as D-SS04/017) -> [Critical] +1 until end of that battle.",
+      "_close": "INEXACT (shortcut): 'has GB2' = a row with header keyword 16; a G unit whose GB2 was imported as condition 1095 (keyword slot taken) does not count. Checked by the tools, not seen in game",
+      "_hand": true,
+      "text": "{AUTO}{{RC}}{GB:2}:[{CB:1} & Return this unit to your hand] When this unit boosts ({i:38}), you may pay the cost. If you do, until end of that battle, double the {i:11} of the boosted ({i:38}) unit, if that unit has {GB:2}, it gets {CRIT}1. (Increase by its {i:11} when it is boosted ({i:38}))",
+      "text_jp": "{AUTO}【{RC}】{GB:2}：[{CB:1}，このユニットを手札に戻す]このユニットがブーストした時、コストを払ってよい。払ったら、そのバトル中、ブーストされたユニットのパワーを２倍に増やし、そのユニットが{GB:2}を持つなら、{CRIT}１。（ブーストされた時のパワー分、増加する）"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Critical",
+    "rar": "C",
+    "img": "GCB07_050EN",
+    "base_score": 223
+  }
+}

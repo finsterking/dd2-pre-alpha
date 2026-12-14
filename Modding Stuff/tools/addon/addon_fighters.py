@@ -44,8 +44,8 @@ NEW_FIGHTERS = [("misaki_tokura", 57, 57), ("matt", 58, 58), ("tristen", 59, 59)
 # 1.8.12 (task 2026-11-18): RP / friends' fighters are a private extra, never in the shared tester pack (fighters, CPU rows,
 # versions); see feedback-rp-fighters-last
 RP_FIGHTERS = {58, 59, 60, 62}
-LIVE = GAME / "modloader" / "cache"
-SHARED = GAME / "mods" / "shared" / "resources"
+LIVE = GAME / "Modding Stuff" / "source" / "loader_cache_frozen"
+SHARED = GAME / "Modding Stuff" / "source" / "mods" / "shared" / "resources"
 PLATE = (380, 136)
 
 
@@ -112,6 +112,26 @@ def their_spec(key, spec, number):
             "navigator": True, "recipes": [], "color": spec["color"]}
 
 
+def is_zero_set(spec):
+    """A Vanguard ZERO page set on Yuki's layout (the author's cutinfit.is_zero_set): zero_skin_set.py / source_art.py sets."""
+    src = spec.get("source")
+    return isinstance(src, dict) and str(src.get("game", "")).startswith("Vanguard ZERO") and spec.get("layout_from", 1) == 1
+
+
+def author_art_files(author: Path, folder: Path, number: int):
+    """{in-game path: bytes} of a page set through the author's fanpages.set_art (author_set_art.py in its own process: his
+    fanchars / modtool share names with tools/donor_modtool's older copies). Needs his source/ of DZ-BT13.2.4+."""
+    import subprocess
+    out = Path(tempfile.mkdtemp(prefix="author_set_art_"))
+    try:
+        subprocess.run([sys.executable, "-E", "-X", "utf8", str(HERE / "author_set_art.py"), str(author / "source"), str(GAME),
+                        str(folder), str(number), str(out)], check=True)
+        index = json.loads((out / "index.json").read_text(encoding="utf-8"))
+        return {path: (out / name).read_bytes() for path, name in index.items()}
+    finally:
+        shutil.rmtree(out, ignore_errors=True)
+
+
 def export_fighters(addon_data: Path, author: Path, rp=False):
     """author = the author's package: since DZ-BT12.1.3 it ships Misaki 57 / Reverse Kai 61 (our PR 10) and CPU entries
     (data/packs/cpus: Chrono, Ren, Kai, Misaki, Reverse Kai); the add-on leaves those fighters, CPU rows and recipes to them."""
@@ -129,12 +149,19 @@ def export_fighters(addon_data: Path, author: Path, rp=False):
     for key, old, new in mine:
         folder = WORK / "sets" / "fighters" / key
         spec = json.loads((folder / "fighter.json").read_text(encoding="utf-8"))
-        if isinstance(spec.get("source"), dict):     # source_art.py sets: Vanguard EX / ZERO art, personal use, never in the add-on
+        # source_art.py sets: Vanguard EX / ZERO art, personal use, never in the shared add-on; the private RP DLC (Tristen's own
+        # pack) may carry them since 2026-12-01 (user: the RP fighters become ZERO characters, voices + lip sync included)
+        if isinstance(spec.get("source"), dict) and not rp:
             raise SystemExit(f"{key}: made from {spec['source'].get('game')} art, which stays out of the add-on")
         mcf.NUMBER = new
-        main_art = Image.open(folder / "main.png").convert("RGBA")
-        face = main_art.crop(tuple(spec["face_box"]))
-        new_files = mcf.art_files(arc, folder, spec, main_art, face)
+        if rp and is_zero_set(spec):
+            # 2026-12-02 (user: "u dint do the new npcs like the auther did ... there animanions when they stide and there vs
+            # pictures"): the ZERO RP sets are built by the author's own fanpages.set_art, as his ZERO fan fighters 120 / 153
+            new_files = author_art_files(author, folder, new)
+        else:
+            main_art = Image.open(folder / "main.png").convert("RGBA")
+            face = main_art.crop(tuple(spec["face_box"]))
+            new_files = mcf.art_files(arc, folder, spec, main_art, face)
         vo, lip = voices(folder, spec, old, new)
         new_files.update(vo)
         for path, data in sorted(new_files.items()):
@@ -217,7 +244,7 @@ def export_cpu(cpu_dir: Path, author: Path, rp=False):
     # 2026-11-18: old references/ copies were moved out; the same file in this author package then
     theirs = [json.loads(((WORK / e["spec"]) if (WORK / e["spec"]).exists() else
                           author / "data" / "packs" / "cpus" / Path(e["spec"]).name).read_text(encoding="utf-8")) for e in json.loads(
-        (GAME / "mods" / "updated_fighters" / "data" / "versions.json").read_text(encoding="utf-8")).get("author_cpus", [])]
+        (GAME / "Modding Stuff" / "source" / "mods" / "updated_fighters" / "data" / "versions.json").read_text(encoding="utf-8")).get("author_cpus", [])]
     their_recipes = {d["id"] for t in theirs for d in t["decks"]} | \
         {d["id"] for c in their_cpus for d in c.get("decks", []) if isinstance(d, dict) and "id" in d}
     their_ai = {a["number"] for t in theirs for a in t.get("ai_scripts", [])}
@@ -240,22 +267,24 @@ def export_cpu(cpu_dir: Path, author: Path, rp=False):
             continue
         achievement.append({"fields": list(v), "append": again})
     used = {rid for a in achievement for rid in a["fields"][7:11] if rid}
-    recipes = []
+    recipes, known = [], set()
+    ours = json.loads(OUR_DECKS.read_text(encoding="utf-8"))   # 2026-12-02: our recipe rows, saved from the frozen loader cache
     for reg in ("standard", "vintage"):
         rel = f"table/common/deck_recipe/deck_recipe_{reg}.tbb"
         retail_ids = {struct.unpack_from("<H", bytes(r))[0] for r in tbb.Tbb(arc.read(arc.by_path(rel))).sections[0].rows}
-        t = tbb.Tbb((LIVE / "overrides" / rel).read_bytes())
-        for i, r in enumerate(t.sections[0].rows):
-            rid = struct.unpack_from("<H", bytes(r))[0]
-            if rid in used and rid not in retail_ids:
-                recipes.append({"id": rid, "table": reg, "row": bytes(r).hex(), "deck": [bytes(x).hex() for x in t.sections[1 + i].rows]})
+        known |= retail_ids
+        for e in ours[reg]:              # the frozen tables' non-retail rows, in their order
+            known.add(e["id"])
+            if e["id"] in used and e["id"] not in retail_ids:
+                recipes.append({"id": e["id"], "table": reg, "row": e["row"], "deck": e["deck"]})
     arc.close()
-    missing = used - {r["id"] for r in recipes} - {struct.unpack_from("<H", bytes(r))[0] for reg in ("standard", "vintage")
-                                                    for r in tbb.Tbb((LIVE / "overrides" / f"table/common/deck_recipe/deck_recipe_{reg}.tbb").read_bytes()).sections[0].rows}
+    missing = used - {r["id"] for r in recipes} - known
     if missing:
         raise SystemExit(f"CPU rows use recipes that are in no table: {sorted(missing)}")
     lua = []
-    for f in sorted((LIVE / "overrides" / "lua" / "fight_ai").glob("*.bla")):
+    live_ai = {f.name: f for f in (LIVE / "overrides" / "lua" / "fight_ai").glob("*.bla")}
+    live_ai.update({f.name: f for f in OWN_AI_DIR.glob("*.bla")})   # own AI 6NNN: the source wins over the frozen cache
+    for f in [live_ai[k] for k in sorted(live_ai)]:
         if rp or int(f.stem.rsplit("_", 1)[1]) in their_ai | fan_ai:   # the RP DLC uses the main pack's AI files; 1.8.17: no FAN AI
             continue
         rel = f"lua/fight_ai/{f.name}"
@@ -307,10 +336,12 @@ def export_cpu(cpu_dir: Path, author: Path, rp=False):
                                                      or members[r[1]] < 2)}
     versions = b"".join(b"\t".join(r) + b"\n" for r in rows if not (r[0] == b"v" and r[1] in gone) and (r[0] == b"v" or not rp))
     (cpu_dir / "cpu_versions.tsv").write_bytes(versions)
-    if rp:                                       # 1.8.23-T: RP CPU decks of add-on-only cards (vintage G sets)
+    # 1.8.41 (commander 2026-12-03): Tristen's pack only, like ADDON_EXTRA. shortcut: all 12 RP_EXTRA decks use Tristen-only G
+    # sets (G-BT05+, G-FC03...; the testers' 1.8.36 DLC shipped 297 without its cards); a testers-legal deck needs a per-card check
+    if rp and _os.environ.get("VGDD2_ADDON_PROFILE", "tester").strip().lower() == "tristen":   # 1.8.23-T: RP CPU decks of add-on-only cards
         extra = rp_extra_cpus(cpu_dir)
         recipes += extra["recipes"]
-        achievement += extra["achievement"]
+        fill_columns(achievement, extra["achievement"])   # 1.8.42: one row per fighter (1.8.41-T's rows replaced each other)
         lua += extra["lua"]
         # cpuversion.c loads an AI file 6NNN only when the versions list names it ("ai N"); the DLC's list is appended
         versions += b"".join(b"ai\t%d\n" % ai for *_, ai in RP_EXTRA)
@@ -321,18 +352,12 @@ def export_cpu(cpu_dir: Path, author: Path, rp=False):
         recipes += extra["recipes"]
         have = {e["path"] for e in lua}
         lua += [e for e in extra["lua"] if e["path"] not in have]
-        for new in extra["achievement"]:            # the fighter's CPU list row exists (his other decks): fill the column
-            row = next((a for a in achievement if a["fields"][:2] == new["fields"][:2] and not a["append"]), None)
-            if row is None:
-                achievement.append(new)
-            else:
-                col = next(k for k in range(7, 11) if new["fields"][k])
-                if row["fields"][col] not in (0, new["fields"][col]):
-                    raise SystemExit(f"CPU row {new['fields'][:2]}: column {col} already holds recipe {row['fields'][col]}")
-                row["fields"][col] = new["fields"][col]
+        fill_columns(achievement, extra["achievement"])
         listed = {r for r in versions.splitlines() if r.startswith(b"ai\t")}
         versions += b"".join(b"ai\t%d\n" % ai for *_, ai in ADDON_EXTRA if b"ai\t%d" % ai not in listed)
         (cpu_dir / "cpu_versions.tsv").write_bytes(versions)
+    versions += deck_name_lines(achievement)   # 2026-12-03: our fighters' deck names (cpudecknames.c)
+    (cpu_dir / "cpu_versions.tsv").write_bytes(versions)
     (cpu_dir / "cpu.json").write_text(json.dumps({"recipes": recipes, "achievement": achievement, "lua": lua,
                                                   "versions": "cpu_versions.tsv" if versions else None}, indent=1) + "\n",
                                       encoding="utf-8")
@@ -346,11 +371,68 @@ def export_cpu(cpu_dir: Path, author: Path, rp=False):
 # come from the live tables. (character, deck file under sets/fighters, recipe, CPU list column 7-10 = Very Hard .. Easy,
 # clan, key card id, AI number). Card ids are the installed ones ("# <id>" on each deck line); the AI files are own_ai.py's
 # (mods/own_cpu_ai, AI 6000 + recipe). The RP DLC only.
-RP_EXTRA = [(59, "tristen/deck_goldenknight.txt", 297, 7, 6, 23214, 6297)]
+RP_EXTRA = [(59, "tristen/deck_goldenknight.txt", 297, 7, 6, 23214, 6297),
+            # 1.8.41 (deck trainer 2026-12-03, output/rp_vintage_decks_20261202/port/HANDOVER.md): 11 vintage decks, columns by strength
+            (59, "tristen/deck_sisters.txt", 723, 8, 3, 24762, 6723),
+            (59, "tristen/deck_bigbelly.txt", 724, 9, 24, 26007, 6724),
+            (59, "tristen/deck_fenrir.txt", 725, 10, 7, 31747, 6725),
+            (58, "matt/deck_sparking.txt", 726, 7, 12, 24758, 6726),
+            (58, "matt/deck_altmile.txt", 727, 9, 2, 26406, 6727),
+            (58, "matt/deck_kouen.txt", 728, 8, 8, 25507, 6728),
+            (58, "matt/deck_claret.txt", 729, 10, 5, 24764, 6729),
+            (60, "hao/deck_nubatama.txt", 730, 7, 9, 22215, 6730),
+            (60, "hao/deck_blau.txt", 731, 8, 13, 14753, 6731),
+            (60, "hao/deck_bluish.txt", 732, 9, 6, 17804, 6732),
+            (60, "hao/deck_luard.txt", 733, 10, 5, 26408, 6733)]
 # Same layout for the main vintage add-on, Tristen's pack only (its G sets): Leon 69's Anger-boil G deck, column 7 = Very Hard
 # next to his 720 (column 9) / 721 (column 8). Aqua Force = clan 22 (add_cpu_anime.py), key card Anger-boil 21103.
-ADDON_EXTRA = [(69, "leon_soryu/deck_leon_angerboil.txt", 722, 7, 22, 21103, 6722)]
-OWN_AI_DIR = GAME / "mods" / "own_cpu_ai" / "resources" / "lua" / "fight_ai"
+ADDON_EXTRA = [(69, "leon_soryu/deck_leon_angerboil.txt", 722, 7, 22, 21103, 6722),
+               # vintage NPC CPU Fight decks (2026-12-13): the user's real decks in the NORMAL column 9 (user: never Hard / Very
+               # Hard); story decks stay in column 10
+               (6, "vintage_npc/deck_masaru_dudley.txt", 747, 9, 16, 32020, 6747),   # Masaru: DUDLEY (Spike Brothers), Normal
+               (9, "vintage_npc/deck_kana_reit.txt", 750, 9, 21, 16802, 6750),       # Kana: Reit (Bermuda Triangle), Normal
+               (72, "vintage_npc/deck_kenji_truedai.txt", 734, 9, 14, 32079, 6734),  # Kenji (EX, new row): TRUE dai (DP), Normal
+               (8, "vintage_npc/deck_doshi_metalborg.txt", 749, 9, 14, 12705, 6749),  # Doshi: metalborgh (DP Metalborg), Normal
+               (1, "vintage_npc/deck_yuki_seeker.txt", 742, 9, 2, 17802, 6742),       # Yuki: seeker (Royal Paladin), Normal
+               (2, "vintage_npc/deck_rasen_asura.txt", 743, 9, 13, 14751, 6743),      # Rasen: asura kaiser (Nova Grappler), Normal
+               (3, "vintage_npc/deck_gosetsu_roberto.txt", 744, 9, 20, 12751, 6744),  # Gosetsu: ROBERTO (Granblue), Normal
+               (4, "vintage_npc/deck_kanji_amon.txt", 745, 9, 17, 32080, 6745),       # Kanji: AMON (Dark Irregulars), Normal
+               (5, "vintage_npc/deck_tatsuki_machining.txt", 746, 9, 23, 17619, 6746)]  # Tatsuki: machining (Megacolony), Normal
+# 2026-12-03 (user, tester add-on by Tristen): our fighters' CPU decks show these names instead of EASY / NORMAL / HARD /
+# VERY HARD (engine cpudecknames.c reads the "name" lines of vgdd2_cpu_versions.tsv). Key = (character, recipe): the same recipe
+# id can be another fighter's deck in the other regulation's table (297 = Yuki's Angelica in our live tables, Tristen's
+# GoldenKnight in RP_EXTRA). Short: the opponent panel shrinks a long name, the Change Difficulty popup does not.
+DECK_NAMES = {(58, 248): "Greedon", (59, 294): "Silhouette", (60, 295): "Shojodoji", (62, 249): "Alestiel",   # standard
+              (62, 293): "Dungaree", (61, 290): "Chaos Breaker", (61, 291): "THE BLOOD",
+              (59, 297): "GoldenKnight", (59, 723): "Battle Sisters", (59, 724): "Big Belly", (59, 725): "Fenrir",
+              (58, 726): "Sparking", (58, 727): "Altmile", (58, 728): "Kouen", (58, 729): "Claret Sword",
+              (60, 730): "Nubatama", (60, 731): "Blaukluger", (60, 732): "Bluish Flame", (60, 733): "Luard",
+              (69, 720): "Maelstrom", (69, 721): "Tetra-drive", (69, 722): "Anger-boil",
+              (6, 747): "DUDLEY", (9, 750): "Reit", (72, 734): "TRUE dai", (8, 749): "metalborgh", (1, 742): "seeker", (2, 743): "asura kaiser", (3, 744): "ROBERTO", (4, 745): "AMON", (5, 746): "machining"}                                              # vintage NPC decks
+DECK_NAME_MAX = 14
+if any(not 0 < len(n) <= DECK_NAME_MAX or "\t" in n for n in DECK_NAMES.values()):
+    raise SystemExit(f"DECK_NAMES: every name 1-{DECK_NAME_MAX} characters, no tab")
+
+
+def deck_name_lines(achievement):
+    """vgdd2_cpu_versions.tsv "name <TAB> character <TAB> recipe <TAB> label" lines for the CPU list rows we ship; a deck of
+    one of our fighters (57+) without a name is reported (it keeps the game's difficulty label)."""
+    out, missing = {}, set()
+    for a in achievement:
+        chara = a["fields"][0]
+        for rid in a["fields"][7:11]:
+            if rid and (chara, rid) in DECK_NAMES:
+                out[(chara, rid)] = b"name\t%d\t%d\t%s\n" % (chara, rid, DECK_NAMES[(chara, rid)].encode("utf-8"))
+            elif rid and chara >= 57:
+                missing.add((chara, rid))
+    if missing:
+        print(f"CPU deck names: no name for (character, recipe) {sorted(missing)}: the game's difficulty label (add to DECK_NAMES)")
+    print(f"CPU deck names: {len(out)} name lines")
+    return b"".join(out[k] for k in sorted(out))
+
+
+OWN_AI_DIR = GAME / "Modding Stuff" / "source" / "mods" / "own_cpu_ai" / "resources" / "lua" / "fight_ai"
+OUR_DECKS = GAME / "Modding Stuff" / "source" / "mods" / "our_cpu_decks" / "data" / "recipes.json"   # our CPU deck recipes
 
 
 def rp_deck(path):
@@ -366,13 +448,27 @@ def rp_deck(path):
     return cards, ids.get(first)
 
 
+def fill_columns(achievement, new_rows):
+    """Each new deck fills its column of the fighter's ONE CPU list row: addon_install replaces a (character, regulation) row
+    with a non-append row, so two rows of one fighter keep only the last (1.8.41-T showed one RP deck per fighter)."""
+    for new in new_rows:
+        row = next((a for a in achievement if a["fields"][:2] == new["fields"][:2] and not a["append"]), None)
+        if row is None:
+            achievement.append(new)
+            continue
+        col = next(k for k in range(7, 11) if new["fields"][k])
+        if row["fields"][col] not in (0, new["fields"][col]):
+            raise SystemExit(f"CPU row {new['fields'][:2]}: column {col} already holds recipe {row['fields'][col]}")
+        row["fields"][col] = new["fields"][col]
+
+
 def rp_extra_cpus(cpu_dir: Path, extra=None):
     recipes, achievement, lua = [], [], []
     for chara, deck, rid, column, clan, key, ai in (RP_EXTRA if extra is None else extra):
         cards, first = rp_deck(WORK / "sets" / "fighters" / deck)
         total = sum(n for _, n in cards)
-        if first is None or not 50 < total <= 66 or any(c > 0xFFFF for c, _ in cards):
-            raise SystemExit(f"{deck}: {total} cards, first vanguard {first}: not a vintage 50 + G deck")
+        if first is None or not 50 <= total <= 66 or any(c > 0xFFFF for c, _ in cards):   # 50 = no G zone (2026-12-13 NPC decks)
+            raise SystemExit(f"{deck}: {total} cards, first vanguard {first}: not a vintage 50 (+ G) deck")
         row = struct.pack("<18H", rid, 0, clan, key, chara, 11, 88, 42, chara, first, 0, 0, 0, 0, ai, chara << 8 | 1, chara, 0)
         recipes.append({"id": rid, "table": "vintage", "row": row.hex(), "deck": [struct.pack("<HH", c, n).hex() for c, n in cards]})
         fields = [chara, 2] + [0] * 10
@@ -579,7 +675,7 @@ def pack_skins(pack_dir: Path):
     arc.close()
     if sum(1 for x in rows if x[0] == "1") > bs.ENGINE_ROWS:
         raise SystemExit(f"more outfit files than skins.c reads ({bs.ENGINE_ROWS})")
-    friends = json.loads((GAME / "mods" / "dd2_rp_fighters" / "data" / "characters.json").read_text(encoding="utf-8-sig"))["specs"]
+    friends = json.loads((GAME / "Modding Stuff" / "source" / "mods" / "dd2_rp_fighters" / "data" / "characters.json").read_text(encoding="utf-8-sig"))["specs"]
     rows += [f"l\t{s['id']}\n" for s in friends] + bs.voice_rows()
     (pack_dir / "skins.tsv").write_text("".join(rows), encoding="ascii", newline="\n")
     (pack_dir / "chars_pack.json").write_text(json.dumps(index, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
@@ -587,7 +683,7 @@ def pack_skins(pack_dir: Path):
     pack.update(skins="addon/fighter_pack/skins.tsv", hidden=sorted(hidden))   # hidden: off the navigator list (outfits only)
     (pack_dir / "pack.json").write_text(json.dumps(pack, indent=1) + "\n", encoding="utf-8")
     skipped = {str(num) for num, _, rv in bs.CROSS if bs.spec(rv).get("number") in PACK_SKIP}     # our game keeps those outfits
-    ours = sorted(x for x in (GAME / "mods" / "skins" / "skins.tsv").read_text(encoding="ascii").splitlines()
+    ours = sorted(x for x in (GAME / "Modding Stuff" / "source" / "mods" / "skins" / "skins.tsv").read_text(encoding="ascii").splitlines()
                   if x.split("\t")[1] not in skipped)
     print("skins.tsv:", len(rows), "rows,", "SAME as our installed mods/skins/skins.tsv" if sorted("".join(rows).splitlines()) == ours
           else "DIFFERS from our installed mods/skins/skins.tsv")

@@ -32,6 +32,11 @@ HERE = Path(__file__).resolve().parent
 WORK = HERE.parents[1]                       # Modding Stuff
 GAME = WORK.parent                           # I:\Dear Days 2 Modded
 TEST_MODS = WORK / "output" / "test_mods"    # mods built for vgsim only (2026-11-13): outside mods/, so no install picks them up
+# 2026-12-02 cut-over (migration lead "flip now"): the ModLoader folders mods/ + modloader/ moved into Modding Stuff
+MODS_ROOT = WORK / "source" / "mods"          # was GAME / "mods" (same shape)
+LOADER_CACHE = WORK / "source" / "loader_cache_frozen"   # was GAME / "modloader" / "cache" (frozen copy)
+ENGINE_SRC = WORK / "engine" / "src"          # was mods/shared/native/donor_bt10_111 (our engine source)
+LOADER_REF = WORK / "engine" / "loader_ref"   # was modloader/native (dd2_modloader.cpp, card_text_markup.h, ...)
 EXTRA_MODS = tuple(m.strip() for m in os.environ.get("VGSIM_EXTRA_MODS", "").replace(";", ",").split(",") if m.strip())
 # VGSIM_POOL=super: the DD2 Super mod's own card pool (its archive only, no mods; ids are ITS ids), own cache file
 POOL = os.environ.get("VGSIM_POOL", "").strip().lower()
@@ -47,28 +52,28 @@ if len(_EXTRA_KEY) > 120:                    # 2026-11-17: 16 G overlay mods pas
     _EXTRA_KEY = f"{len(EXTRA_MODS)}mods_" + hashlib.sha1(_EXTRA_KEY.encode()).hexdigest()[:16]
 CACHE = HERE / "cache" / ("carddb_super.pkl" if POOL == "super" else "carddb_author.pkl" if POOL == "author" else
                           "carddb_" + _EXTRA_KEY + ".pkl" if EXTRA_MODS else "carddb.pkl")
-RUNTIME = GAME / "modloader" / "cache" / "runtime"
+RUNTIME = LOADER_CACHE / "runtime"
 RUNS = HERE / "runs" / "author" if POOL == "author" else HERE / "runs"   # run outputs: author mode never overwrites ours
 def mod_dir(m):
     """mods/<m>, or output/test_mods/<m> for a mod built for vgsim only (not installed, kept out of mods/);
     VGSIM_PREFER_TEST_MODS=<m>[,..] (2026-11-22, checker-4) takes output/test_mods/<m> even when mods/<m> is installed"""
-    if m in PREFER_TEST and (TEST_MODS / m).exists():
+    if (m in PREFER_TEST or POOL == "author") and (TEST_MODS / m).exists():   # author pool: the built sets live in test_mods
         return TEST_MODS / m
-    p = GAME / "mods" / m
+    p = MODS_ROOT / m
     return p if p.exists() or not (TEST_MODS / m).exists() else TEST_MODS / m
 
 
 def mod_dirs():
     """every installed-style mod folder, plus the test-only ones named in VGSIM_EXTRA_MODS"""
-    out = sorted(p for p in (GAME / "mods").iterdir() if p.is_dir())
+    out = sorted(p for p in MODS_ROOT.iterdir() if p.is_dir())
     out = [TEST_MODS / p.name if p.name in PREFER_TEST and (TEST_MODS / p.name).exists() else p for p in out]
-    return out + [TEST_MODS / m for m in EXTRA_MODS if not (GAME / "mods" / m).exists() and (TEST_MODS / m).exists()]
+    return out + [TEST_MODS / m for m in EXTRA_MODS if not (MODS_ROOT / m).exists() and (TEST_MODS / m).exists()]
 
 
 test_part_jp = {}                             # test mods (output/test_mods): part id -> their mod.json Japanese spelling
 mod_jp_names = {}                             # overlay mods (VGSIM_EXTRA_MODS): card id -> Japanese name, for has_name_part
-RECIPE_DIRS = (GAME / "modloader" / "cache" / "overrides" / "table" / "common" / "deck_recipe",
-               GAME / "mods" / "shared" / "resources" / "table" / "common" / "deck_recipe")
+RECIPE_DIRS = (LOADER_CACHE / "overrides" / "table" / "common" / "deck_recipe",
+               MODS_ROOT / "shared" / "resources" / "table" / "common" / "deck_recipe")
 ROW = 7144
 CACHE_VERSION = 14
 
@@ -169,7 +174,7 @@ class Card:
     @property
     def trigger_kind(self):
         if self.type != T_TRIGGER and not (self.type == 4 and self.trigger):   # a normal order with a trigger icon
-            return 0                                     # (Buddyfight trigger orders) checks as a trigger in the game
+            return 0                                     # checks as a trigger in the game
         return TR_OVER if self.trigger_power >= OVER_POWER else self.trigger
 
     @property
@@ -337,7 +342,14 @@ def build_super_db(game=SUPER_GAME, pool="super"):
             h = struct.unpack_from("<18H", r, 0)
             recipes[reg][h[0]] = {"header": h, "cards": [struct.unpack_from("<HH", x, 0) for x in t.sections[k + 1].rows],
                                   "source": pool}
-    db = {"version": CACHE_VERSION, "cards": cards, "recipes": recipes, "name_parts": parts, "pool": pool}
+    choice_rows = set()                       # fight_ability_select.tbb: an option select (number mode 4) prompts only when
+    for r in tbb.Tbb(arc.read(arc.by_path(modtool.CHOICE_TABLE))).sections[0].rows:   # a row names (card or reprint,
+        r = bytes(r)                          # ability, step); else no option (vf37 0x1400b0820 -> choice_row_lookup)
+        ids = struct.unpack_from("<4I", r, 0)
+        ab_no, step = struct.unpack_from("<HH", r, 0x10)
+        choice_rows |= {(c, ab_no, step) for c in ids if c}
+    db = {"version": CACHE_VERSION, "cards": cards, "recipes": recipes, "name_parts": parts, "pool": pool,
+          "choice_rows": choice_rows}
     CACHE.parent.mkdir(parents=True, exist_ok=True)
     with open(CACHE, "wb") as f:
         pickle.dump(db, f, protocol=pickle.HIGHEST_PROTOCOL)
@@ -422,7 +434,7 @@ def build_db():
     for pid, (jp, _en, _who) in addon_part_text().items():   # the add-on's ONE text per part (its installer, last set wins)
         if pid >= 204 and jp:
             parts.setdefault(pid, {})["addon_jp"] = jp
-    for cj in sorted((GAME / "mods").glob("*/data/cards.json")):      # installed mods: the Japanese names of their cards
+    for cj in sorted(MODS_ROOT.glob("*/data/cards.json")):      # installed mods: the Japanese names of their cards
         if cj.parent.parent.name in AUTHORS_MODS:
             continue                                          # (their cards match on the English name: see AUTHORS_MODS)
         for c_ in json.loads(cj.read_text(encoding="utf-8-sig")):
@@ -461,7 +473,7 @@ DONOR_PARTS = {184: "Nebula Knight", 185: "Skyruler", 186: "Daikaiser", 187: "Sy
 def donor_name_parts():
     """Name parts 184-203: the loader publishes them from dd2_modloader.cpp kDonorNameFragments (the table is read
     from the loader source when it is there, else this copy of it, 2026-11-04)."""
-    src = GAME / "modloader" / "native" / "dd2_modloader.cpp"
+    src = LOADER_REF / "dd2_modloader.cpp"
     if src.exists():
         import re
         text = src.read_text(encoding="utf-8", errors="replace")
@@ -479,7 +491,7 @@ def loader_name_parts():
     game only has in English (dd2_modloader.cpp, the name-fragment target filter repair)."""
     import re
     pat = r'\{\s*(0x[0-9A-Fa-f]+|\d+)\s*,\s*u"([^"]*)"\s*\}'
-    src = GAME / "modloader" / "native" / "dd2_modloader.cpp"
+    src = LOADER_REF / "dd2_modloader.cpp"
     custom, english = {}, {}
     if src.exists():
         text = src.read_text(encoding="utf-8", errors="replace")
@@ -487,7 +499,7 @@ def loader_name_parts():
             m = re.search(name + r"\[\]\s*=\s*\{(.*?)\n\};", text, re.S)
             if m:
                 out.update({int(k, 0): v for k, v in re.findall(pat, m.group(1))})
-    hdr = GAME / "modloader" / "native" / "retail_fragment_english_all.h"
+    hdr = LOADER_REF / "retail_fragment_english_all.h"
     if hdr.exists():
         for k, v in re.findall(pat, hdr.read_text(encoding="utf-8", errors="replace")):
             english.setdefault(int(k, 0), v)
@@ -497,7 +509,7 @@ def loader_name_parts():
 def nations_with_cards(db, reg=STANDARD):
     """The nations a new deck of `reg` could pick: every nation >= 1 with cards. PRIVATE collab nation selector
     framework (2026-11-14, notes/sets/collab_nation_selector_20261114.md): the retail page lists 1-6 only; the planned
-    page (N2, not built) lists these, so Buddyfight (19) shows once its test mod is loaded."""
+    page (N2, not built) lists these."""
     return sorted({c.nation for c in db["cards"].values() if c.reg == reg and c.nation >= 1})
 
 
@@ -529,7 +541,7 @@ def cache_sources():
     texts (mods/<m> or output/test_mods/<m>)."""
     out = [RUNTIME / n for n in ("ability_rows.bin", "card_registry.bin", "name_parts.tsv",
                                  "donor_v30_retail_additions.bin", "donor_v30_retail_replacements.bin")]
-    out += sorted((GAME / "mods").glob("*/data/cards.json"))
+    out += sorted(MODS_ROOT.glob("*/data/cards.json"))
     for m in EXTRA_MODS:
         d = mod_dir(m)
         out += [d / "compiled" / "ability_rows.bin", d / "compiled" / "card_rows.bin",
@@ -549,7 +561,7 @@ def load_db(rebuild=False):
         p.exists() and p.stat().st_mtime > CACHE.stat().st_mtime for p in cache_sources())
     rt = RUNTIME / "ability_rows.bin"                   # 2026-11-22: the base pool is the LOADER RUNTIME; a mod rebuilt in
     if POOL not in ("super", "author") and rt.exists():   # mods/ after the last loader run is not in it (EB10 0.1.3 Darling)
-        newer = [p.parts[-3] for p in (GAME / "mods").glob("*/compiled/ability_rows.bin") if p.stat().st_mtime > rt.stat().st_mtime]
+        newer = [p.parts[-3] for p in MODS_ROOT.glob("*/compiled/ability_rows.bin") if p.stat().st_mtime > rt.stat().st_mtime]
         if newer:
             print(f"vgsim WARNING: loader runtime {rt} is older than mods/{', '.join(sorted(newer))}: the plain pool has their OLD "
                   f"rows (re-run the loader / quick_install, or VGSIM_EXTRA_MODS={','.join(sorted(newer))})", file=sys.stderr)
@@ -558,11 +570,94 @@ def load_db(rebuild=False):
     if not rebuild and CACHE.exists() and not stale:
         with open(CACHE, "rb") as f:
             db = pickle.load(f)
-        if db.get("version") == CACHE_VERSION:
-            _DB = db
-            return db
-    _DB = build_db()
+        if db.get("version") == CACHE_VERSION and (POOL not in ("super", "author") or "choice_rows" in db):   # (2026-12-01)
+            _DB = _author_overlay(db)
+            return _DB
+    _DB = _author_overlay(build_db())
     return _DB
+
+
+def _part_remap():
+    """the add-on's name-part moves (make_tester_addon.PART_REMAP: ours -> the numbers it ships, author first)"""
+    sys.path[:0] = [str(WORK / "tools" / "addon"), str(WORK / "tools")]
+    import make_tester_addon
+    return dict(make_tester_addon.PART_REMAP)
+
+
+def _race_remap():
+    """the add-on's G race moves (make_tester_addon.RACE_REMAP, 1.8.42: ours 127-133 -> 129-135 after his 127 / 128)"""
+    _part_remap()                                   # same import path
+    import make_tester_addon
+    return dict(getattr(make_tester_addon, "RACE_REMAP", {}))
+
+
+def _spec_choices():
+    """{card id: {(ability, step)}} of every set spec's "choices" (the add-on installs fight_ability_select rows only from them)"""
+    out = {}
+    for p in (WORK / "sets").glob("*/cards/**/*.json"):
+        try:
+            spec = json.loads(p.read_text(encoding="utf-8-sig"))
+        except (ValueError, OSError):
+            continue
+        if isinstance(spec, dict) and spec.get("id") and spec.get("choices"):
+            out[int(spec["id"])] = {(int(c.get("ability", 0)), int(c.get("step", 0))) for c in spec["choices"]}
+    return out
+
+
+def _author_overlay(db):
+    """VGSIM_POOL=author + VGSIM_EXTRA_MODS (2026-12-01, commander: fixes go green on the BUILT sets before an install): the
+    output/test_mods/<m> builds replace their cards' master rows, names, texts and ability rows in the author pool AS THE ADD-ON
+    WOULD SHIP THEM: name-part filter values (type 2 / 15 / 33, any join half) through make_tester_addon.PART_REMAP, the mod's
+    name parts under the shipped numbers (installed texts win), choice rows from the set specs' "choices".
+    shortcut: the add-on's Legion heart row and badge shifts are not applied (no rule effect / text only)."""
+    if POOL != "author" or not EXTRA_MODS:
+        return db
+    sys.path[:0] = [str(WORK / "tools" / "re"), str(WORK / "tools"), str(WORK / "tools" / "donor_modtool")]
+    import abilities as ab
+    import cpu_deck_check as cdc
+    remap, rremap = _part_remap(), _race_remap()
+    db = dict(db, cards=dict(db["cards"]), name_parts=dict(db["name_parts"]), choice_rows=set(db.get("choice_rows") or ()))
+    raw, pool, parts = _extra_mod_cards(cdc)
+    rows = {}
+    for m in EXTRA_MODS:
+        b = (mod_dir(m) / "compiled" / "ability_rows.bin").read_bytes()
+        for k in range(0, len(b) - ROW + 1, ROW):
+            r = b[k:k + ROW]
+            rows.setdefault(struct.unpack_from("<I", r, 0)[0], []).append(r)
+    choices = _spec_choices()
+    name_types = (2, 15, 33)
+
+    def fix(d):
+        for k in list(d):
+            if "filter" in k and not k.endswith(("_value", "filters")) and k + "_value" in d:
+                m = remap if d[k] & 0xFFFF in name_types else rremap if d[k] & 0xFFFF == 7 else {}   # 7 = race filter
+                d[k + "_value"] = m.get(d[k + "_value"], d[k + "_value"])
+    for cid, c in pool.items():
+        old = db["cards"].get(cid)
+        card = Card(id=cid, code=c.code, name=c.name, reg=c.reg, nation=c.nation, clan=c.clan, type=c.type, grade=c.grade,
+                    trigger=c.trigger, trigger_power=c.tpower, limit=c.limit, text=c.text, mod=False, **_row_extra(raw[cid]))
+        card.jp_name = mod_jp_names.get(cid) or (old.jp_name if old else "")
+        card.races = tuple(rremap.get(v, v) for v in card.races)
+        for r in sorted(rows.get(cid, []), key=lambda r: struct.unpack_from("<I", r, 4)[0]):
+            a = _decode_ability(r, "test_mod", ab)
+            for t in a.trig:
+                fix(t)
+            for st_ in a.st:
+                for lst in st_.values():
+                    for e in lst:
+                        fix(e)
+            a.steps = [dict(s_, costs=[(t_, n_, f_, remap.get(v_, v_) if f_ & 0xFFFF in name_types
+                                        else rremap.get(v_, v_) if f_ & 0xFFFF == 7 else v_)
+                                       for t_, n_, f_, v_ in s_["costs"]]) for s_ in a.steps]
+            card.abilities.append(a)
+        db["cards"][cid] = card
+        db["choice_rows"] = {x for x in db["choice_rows"] if x[0] != cid} | {(cid, a_, s_) for a_, s_ in choices.get(cid, ())}
+    for pid, en in parts.items():
+        q = remap.get(pid, pid)
+        if q not in db["name_parts"]:
+            db["name_parts"][q] = {"en": en, **({"jp": test_part_jp[pid]} if pid in test_part_jp else {})}
+    print(f"vgsim: author pool + test mods {', '.join(EXTRA_MODS)} ({len(pool)} cards as the add-on ships them)", file=sys.stderr)
+    return db
 
 
 # our loader's recipe id -> the author install's id with the same card list (2026-11-18, DZ-BT12.1.5 + tester pack
@@ -625,7 +720,7 @@ def addon_part_text():
 def mod_part_japanese(h=None):
     """{English needle: [Japanese text]} of the engine's name_part_mod_jp.h (name_parts_en.c tries every entry)."""
     import re
-    h = h or GAME / "mods" / "shared" / "native" / "donor_bt10_111" / "name_part_mod_jp.h"
+    h = h or ENGINE_SRC / "name_part_mod_jp.h"
     if not h.exists():
         return {}
     un = lambda s: re.sub(r"\\u([0-9a-fA-F]{4})", lambda m: chr(int(m.group(1), 16)), s).replace('\\"', '"')   # noqa: E731
@@ -644,7 +739,7 @@ def by_accident(needle, name):
     global _ACCIDENTS
     if _ACCIDENTS is None:
         import re
-        hs = (GAME / "mods" / "shared" / "native" / "donor_bt10_111" / "name_part_not.h",
+        hs = (ENGINE_SRC / "name_part_not.h",
               TEST_MODS / "_test_name_part_not.h")                       # + the test sets' private lines
         _ACCIDENTS = [m for h in hs if h.exists() for m in re.findall(r'\{L"([^"]+)", L"([^"]+)"\}', h.read_text(encoding="utf-8"))]
     hit = False

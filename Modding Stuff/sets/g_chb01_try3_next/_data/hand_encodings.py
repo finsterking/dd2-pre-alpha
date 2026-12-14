@@ -216,6 +216,15 @@ OWN["G-CHB01/016"] = {1: {"from": "super:14905#1",
             **at("steps[0].effects[2]", amount=2)},
     "_note": "ACT RC 1/turn: two Chronojet (part 53) in hand -> choose two, return them to the deck (105), shuffle, draw two",
     "_close": "INEXACT: the two Chronojet cards go back as an effect after a 'two in hand' check, not as a cost, and are not revealed"}}
+# 015 #1 / 016 #0 (0.1.4, C3 builder A 2026-11-27): 'a "Grey Exhaust Dragon" on your VC or in your soul': their VC zone 0x20001
+# is the vanguard only, so the Grey Exhaust that became the heart under a G unit did not count; 0x360006 = any card on the VC
+# circle, heart too (as G-BT12/050 #0). Grey Exhaust Dragon = our id 24131 (the importer's remap); their OR join kept
+for _n, _i, _k in (("015", 1, "14904#1"), ("016", 0, "14905#0")):
+    OWN.setdefault(f"G-CHB01/{_n}", {})[_i] = {"from": f"super:{_k}",
+        "set": {"steps[0].conditions[0].filter_value": 24131, "steps[0].conditions[1].filter_value": 24131,
+                "steps[0].conditions[0].zone": "0x360006"},
+        "_note": f"Super row {_k}: Grey Exhaust Dragon (24131) on the VC circle (heart too, 0x360006) OR in the soul",
+        "_close": "exact"}
 # 022 Emit Hammer Dragon #0: their 905 step dropped (step 2 moved up); their 802 'a unit was called this turn by an effect of your
 # vanguard with Alfred' = condition 1025 (history type 50 EntryRearguard, the filter on the SOURCE card, dzbt10_e4.c);
 # 'another RC in the same column' = place 3
@@ -242,17 +251,17 @@ _ge_main["_close"] = "exact (time_leap.py; trigger filter 908 0x200 = from hand)
 OWN["G-CHB01/031"] = {1: _ge_main}
 HIDDEN_OWN["G-CHB01/031"] = [_ge_delayed]
 # 033 Farm Peacock: #0 'placed on RC from your deck due to time leap' = event 210 + trigger filter 915 value 0 (as G-CB04/006);
-# its granted CONT row 1 (their 935 'cannot be put into your deck by card effects') = action 961 (status 594, as G-CB04/040)
+# its granted CONT row 1 (their 935 'cannot be put into your deck by card effects') = action 1961 (status 594, as G-CB04/040)
 OWN["G-CHB01/033"] = {0: {"from": "super:14922#0",
     "set": {"triggers[0].filters": 1, "triggers[0].filter": 915, "triggers[0].filter_value": 0,
             **at("steps[0].conditions[0]", kind=0, zone=0, count=0, count_compare=0)},
     "_note": "Super row 14922#0 on event 210 + trigger filter 915 (placed by the resolving time leap, from the deck): may grant "
              "row #1 until end of turn", "_close": "exact (test engine filter 915, as G-CB04/006)"}}
 HIDDEN_OWN["G-CHB01/033"] = [{"from": "super:14922#1",
-    "set": {**at("steps[0].effects[0]", target="0x230000", action=961, amount=0, amount2=0, duration=0)},
-    "_note": "granted CONT RC: action 961 on this card -> status 594, not put into your deck by your cards' effects",
+    "set": {**at("steps[0].effects[0]", target="0x230000", action=1961, amount=0, amount2=0, duration=0)},
+    "_note": "granted CONT RC: action 1961 on this card -> status 594, not put into your deck by your cards' effects",
     "_close": "INEXACT: 961 stops your own cards' effects only; an opponent's effect that would put it into your deck is not "
-              "stopped (G test engine action 961 / status 594)"}]
+              "stopped (G test engine action 1961 / status 594)"}]
 # 042 Sweet Berry #0: the '?' cost has no row (declaring it pays nothing); filter 3 'not named Sweet Berry' = our id
 OWN["G-CHB01/042"] = {0: {"from": "super:14931#0", "set": {"steps[0].costs_count": 0, "steps[0].selects[0].filter_value": 24142},
     "clear": ["steps[0].costs[0]"],
@@ -274,15 +283,26 @@ OWN["G-CHB01/052"] = {0: {"from": "super:14941#0", "entries": {"steps[0].conditi
     "_note": "Super row 14941#0 on event 25 + your vanguard Alfred grade 3: [this unit into soul] CC2",
     "_close": "exact"}}
 # 055 Nagish #0: +2000 per rear-guard more than the opponent: no count of a difference -> +2000 when you have more (kind 43)
-OWN["G-CHB01/055"] = {0: {"from": ATTACK_VG, "entries": {"steps[0].conditions[0]": MORE_RG},
-    "set": {"circle_count": 2, "circle": "0x20001", "steps[0].effects[0].amount": 2000},
-    "_note": "BT04/018#1 (attacks a vanguard, +N EOB) on VC / RC with condition 43 (more rear-guards than the opponent): +2000",
-    "_close": "INEXACT: +2000 once when you have more rear-guards, not +2000 for each one more (needs a 'difference' count)"}}
-# 069 / 070: their 902 'also regarded as the same card name as the chosen unit' = gc1.c action 915 (as G-BT04/042)
+# 0.1.6 (g-engine recipe 2026-11-27, as G-FC03/015 #2's five steps): kind 43 = (yours - count) <cmp> theirs over the same query, so
+# five steps, step k: 'you have at least k+1 more rear-guards' (count k, compare 3 '>') + 2000 EOB. A false step-0 condition cancels
+# the AUTO (difference 0: nothing to give), a false later step skips only itself: difference d gives d x 2000 (5 covers 5 vs 0)
+_naga = {"from": ATTACK_VG, "steps": {str(k): f"{ATTACK_VG}:0" for k in range(1, 5)},
+         "entries": {f"steps[{k}].conditions[0]": MORE_RG for k in range(5)},
+         "set": {"circle_count": 2, "circle": "0x20001", "steps": 5}}
+for _k in range(5):
+    _naga["set"].update({f"steps[{_k}].conditions_count": 1, f"steps[{_k}].conditions[0].count": _k,
+                         f"steps[{_k}].conditions[0].count_compare": 3, f"steps[{_k}].effects[0].amount": 2000})
+OWN["G-CHB01/055"] = {0: {**_naga,
+    "_note": "BT04/018#1 (attacks a vanguard, +N EOB) on VC / RC, five steps: step k needs k+1 more rear-guards than the opponent "
+             "(condition 43 count k, '>'): +2000 each = +2000 per rear-guard more",
+    "_close": "exact (g-engine recipe: five kind-43 steps)"}}
+# 069 / 070: their 902 'also regarded as the same card name as the chosen unit'. TEXT ONLY since 2026-12-11: gc1.c action 915
+# crashes the game (status 119 with no name, user crash on G-BT06/021 Thuria; notes/sets/g_parked_abilities.json). Restore
+# super:{key} + 915 once an engine piece names that status.
 for _c, _i, _k in (("G-CHB01/069", 0, "14958#0"), ("G-CHB01/070", 1, "14959#1")):
-    OWN.setdefault(_c, {})[_i] = {"from": f"super:{_k}", "set": {"steps[0].effects[0].action": 915, "steps[0].effects[0].amount": 0},
-        "_note": f"Super row {_k}: their 902 -> gc1.c action 915 (also regarded as the chosen unit's name) until end of turn",
-        "_close": "exact (test engine action 915, as G-BT04/042)"}
+    OWN.setdefault(_c, {})[_i] = {"from": "D-BT05/039#1", "set": {"keyword": 0}, "_fallback": True,
+        "_note": f"text only (2026-12-11): it was super:{_k} + gc1.c action 915, which crashes the game",
+        "_close": "INEXACT: text only (action 915 crashed the game; needs an engine piece)"}
 # 075 Watering Elf (not in the Super pool): ACT RC [this unit into soul] up to one Neo Nectar +3000 EOT (retail BT09/092#0)
 OWN["G-CHB01/075"] = {0: {"from": "BT09/092#0",
     "set": {"steps[0].selects[0].filter_value": NEO_NECTAR_CLAN},   # chooser 256 = up to one
@@ -304,6 +324,13 @@ OWN["G-CHB01/027"] = {1: {"from": "super:14916#1",
             **at("steps[0].effects[2]", target=1, action=5, amount=1, duration=0)},
     "_note": "Super row 14916#1 (event 187: discarded for the Stride cost; Energetic Knight, Romus on RC): call this card, it "
              "+3000 EOT (0x1f0000 right after the call), draw", "_close": "exact"}}
+# 027 #0 (0.1.5, commander / g-engine map_833 2026-11-27): 'while paying for Stride, with an Alfred vanguard, this card gets grade +1'
+# was built as the retail grade-1 'as a grade 3' row (+2, condition dropped). Now the Super row (CONT hand, Alfred VG part 143)
+# with its 833 -> retail action 206 at the ABSOLUTE grade: 1 + 1 = 2 (the retail effect entry of DZ-SS02/009 #0)
+OWN["G-CHB01/027"][0] = {"from": "super:14916#0", "entries": {"steps[0].effects[0]": "DZ-SS02/009#0:steps[0].effects[0]"},
+    "set": {"steps[0].conditions[0].filter_value": ALFRED, "steps[0].effects[0].amount": 2},
+    "_note": "Super row 14916#0: CONT hand, Alfred VG (143): counts as grade 2 while paying for Stride (retail 206 amount 2)",
+    "_close": "exact (map_833: absolute grade 1 + 1)"}
 # 071 #1: the +3000 'if you have another unit with the called unit's name' moves into step 1 after the call (0x1f0000 with an
 # entry condition: your units named as the last chosen card (0x1001f) >= 2), shuffle last; step 2 dropped
 OWN["G-CHB01/071"] = {1: {"from": "super:14960#1",
@@ -339,6 +366,16 @@ for _kw, _name, _nums in ((57, "Brave", ("001", "005", "011", "012", "013", "024
             {"from": "D-BT05/039#1", "set": {"keyword": _kw}, "_close": "exact",
              "_note": f"{_name} marker row: keyword {_kw} (filter 8 = {_kw} reads it)"})
 
+# g-gaps 2026-11-30 (helper h-rough-a, lead g-gaps-4): ROUGH rows made exact / closer, proven by forced tests (vgsim
+# tests/test_g_gaps_rough_chb01_20261129.py; report bench_ggaps/rows/g_chb01_try3_next_rough_report.md). They replace the built rows. 
+import g_gaps_rough_rows as _GR   # noqa: E402
+_GR_SKIP = set()
+for _c, _e in _GR.ROWS.items():
+    OWN.setdefault(_c, {}).update({_i: _r for _i, _r in _e.items() if f"{_c}#{_i}" not in _GR_SKIP})
+for _t, _b in getattr(_GR, "TWINS", {}).items():
+    if _b in _GR.ROWS:
+        OWN.setdefault(_t, {}).update({_i: _r for _i, _r in _GR.ROWS[_b].items() if f"{_b}#{_i}" not in _GR_SKIP})
+
 HAND = {}
 for src in (_super(), _auto_legion(), _g_units(), _with_remaps(OWN)):
     for code, encs in src.items():
@@ -372,4 +409,57 @@ def _source_rows():
 
 
 _source_rows()
+# 035 Flower Pistol copies PR/0327's row (reprints.py), which uses gc1.c 915: TEXT ONLY here since 2026-12-11 (915 crashes the
+# game, user crash on G-BT06/021 Thuria; notes/sets/g_parked_abilities.json). PR/0327 itself ships in the author's package.
+HAND["G-CHB01/035"][0] = {"from": "D-BT05/039#1", "set": {"keyword": 0}, "_fallback": True,
+                          "_note": "text only (2026-12-11): PR/0327's row (super:26042#0 + gc1.c action 915) crashes the game",
+                          "_close": "INEXACT: text only (action 915 crashed the game; needs an engine piece)"}
 STATS = {}
+
+# card-fixer 2026-12-03 (vgsim lead 2 grade-low guard): the exe reads a selector's grade / grade_compare only through some
+# zone lows (zone_low_qualifiers 0x1400b5f50: 9, 0x11, 0x1B ...); with low 0 / 1 / 6 / 0xE the grade test is dropped.
+# "your other grade 2 or greater / grade 2 rear-guards" took any: keep low 6 (other than this unit) + a grade filter pair (retail DZ-LBT01/006#1: 0x30001 + filter 18)
+for _c, _i, _f in (("G-CHB01/030", 0, 18), ("G-CHB01/031", 1, 22)):
+    _e = HAND[_c][_i]
+    HAND[_c][_i] = {**_e, "set": {**_e.get("set", {}), "steps[0].selects[0].filters": 1, "steps[0].selects[0].filter": _f,
+                                  "steps[0].selects[0].filter_value": 2, "steps[0].selects[0].grade": 0, "steps[0].selects[0].grade_compare": 0}}
+# card-fixer 2026-12-03 (vgsim lead 2 filter-pair guard): 052 trigger pair 2 (grade 18 == 3) past filters = 0; the game ignores it,
+# the condition (0x20009, low 9 reads grade 3 ==, + Alfred) already tests it -> cleared (no change in game)
+HAND["G-CHB01/052"][0] = {**HAND["G-CHB01/052"][0], "set": {**HAND["G-CHB01/052"][0].get("set", {}), "triggers[0].filter2": 0,
+                                                           "triggers[0].filter2_value": 0}}
+
+# ---- 2026-12-11 spec-move: rows that 2026-12-07/08 sessions (the Super FIX6x sweep, the Free Stride name filters stage_free_stride_filters.py) wrote into the SPECS only, so a FULL run_set
+# (apply_preview / apply_same_shape / apply_hand) undid them (G-BT06, G-CHB01, G-EB02 on 2026-12-11). Copied as they are from
+# the specs that 1.8.54-T shipped (fix_card.py --parity: same), so a full rebuild gives the same rows. Fix these rows HERE.
+HAND.setdefault("G-CHB01/022", {})[0] = {'from': 'super:14911#0',
+ 'steps': {'1': 'super:14911#0:2'},
+ 'set': {'steps[1].conditions[0].kind': 1025,
+         'steps[1].conditions[0].count': 1,
+         'steps[1].conditions[0].count_compare': 1,
+         'steps[2].conditions[0].kind': 1074,
+         'steps[2].conditions[0].count': 0,
+         'steps[2].conditions[0].count_compare': 0,
+         'steps': 2,
+         'steps[1].conditions[0].zone': 0,
+         'steps[1].conditions[0].subject': 50,
+         'steps[1].conditions[0].subject_value': 0,
+         'steps[1].conditions[0].filters': 1,
+         'steps[1].conditions[0].filter': 2,
+         'steps[1].conditions[0].filter_value': 143,
+         'steps[1].selects[0].place': 3,
+         'steps[1].selects[0].filters': 1,
+         'steps[1].selects[0].filter': 18,
+         'steps[1].selects[0].filter_value': 1},
+ '_note': 'Super row 14911#0: [SB1]; if a call this turn came from a card with Alfred (cond 1025 type 50, source part 143): '
+          "deck grade >= 1 to an RC in this unit's column (place 3), shuffle. 2026-12-07 (Super FIX6x sweep): zone low 1 "
+          'ignores grade / grade_compare, so the grade >= 1 is the filter pair 18 / 1 (any card could be called before)',
+ '_close': 'INEXACT: the calling card only needs Alfred in its name (the text: your vanguard with Alfred)'}
+HAND.setdefault("G-CHB01/040", {})[0] = {'from': 'super:14929#0',
+ 'set': {'steps[0].effects[0].replace': 2, 'steps[0].effects[0].replace_value': 167},
+ '_note': 'Super mod row G-CHB01/040#0: RC AUTO at the beginning of your ride phase (9), cost retire this unit, action 312 = '
+          "player status 168 CanNextStrideWithoutPayingCost until end of turn, filter replace 2 = name part 167 'Musketeer' "
+          "(the Super's pair). The exe asks 168 with no card (0x140112a30(.., 0xA8, NULL, 1)), so a filtered status never "
+          'matched (user 2026-12-07, G-BT13/073 High Flame: retired, the Stride still cost; filter cleared for vt126); gc1.c '
+          'install_gc1_free_stride passes the striding G unit at the four Stride sites (FS_CARD_MARK), so the pair works',
+ '_close': "exact with the engine's free-Stride piece (only a 'Musketeer' G unit's next Stride is free); checked by the tools, "
+           'not seen in game'}

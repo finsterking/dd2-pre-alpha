@@ -1,0 +1,78 @@
+{
+  "code": "G-BT12/075",
+  "id": 24825,
+  "base": "BT01/070",
+  "ability_table": "BT09",
+  "name": "Stealth Beast, Kazemomo",
+  "name_jp": "忍獣 カゼモモ",
+  "reading_jp": "忍獣 カゼモモ",
+  "flavor": "",
+  "illustrator": "獣道",
+  "art": "../../art/printed/G-BT12_075_en.png",
+  "art_jp": "../../art/printed/G-BT12_075_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16876#0",
+      "_note": "Super mod row G-BT12/075#0 (their card 16876), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:16876#1",
+      "_note": "Super mod row G-BT12/075#1 (their card 16876), imported as is; remapped triggers[0].event = 914, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0",
+      "set": {
+        "triggers[0].event": 914,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0
+      },
+      "text": "{AUTO}{{RC}}:Afterimage (When your opponent puts a bound card into his or her hand, if your hand has six or less cards, you may return this unit to your hand)",
+      "text_jp": "{AUTO}【{RC}】：残影（バインドされているカードが相手の手札に加えられた時、あなたの手札が６枚以下なら、このユニットを手札に戻してよい）",
+      "_hand": true
+    },
+    {
+      "from": "super:16876#2",
+      "_note": "Super mod row G-BT12/075#2 (their card 16876), imported as is",
+      "text": "{ACT}{{RC}}{GB:1}:",
+      "text_jp": "{ACT}【{RC}】{GB:1}：[このユニットを{REST}する]相手のリアガードを１枚選び、表でバインドし、そのターンの終了時、相手はそのカードを自分の手札に加える。",
+      "_hand": true
+    },
+    {
+      "from": "super:16876#3",
+      "_note": "Super mod hidden row G-BT12/075#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT12_075EN",
+    "base_score": 203
+  }
+}

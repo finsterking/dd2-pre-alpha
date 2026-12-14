@@ -176,7 +176,8 @@ Bloom (Neo Nectar 43), Burst (Dimension Police 35), Magia (Pale Moon 34), Rescue
 Bloom = event 499 sub-event (41 cards: "when your other <same name> is placed on RC"), Shadowstitch = cond 376 (22: "if the
 attack did not hit"), Dominate = action 921 (4: control the opponent's unit; retail dominate exists, D-SS09 Mukuro).
 
-## Super sub-events (event 499 + 0x780002fa, the trigger's grade = which one) still without our event
+## Super sub-events (event 499 + 0x780002fa, the trigger's grade = which one) - DONE 2026-11-17 (table kept for history)
+g-gaps-8 2026-11-30: all six rows below are mapped by hand in sets/g_bt05_moonlit_dragonfang/_data/hand_encodings.py ~147-200 (sub 18 -> 919, sub 17 -> 918 + 0x103, sub 5 -> 916, sub 4 -> 212 + 264, sub 7 -> 318, sub 14 -> placed events + trigger check); they are NOT in import_super EV2FA (later sets meet them as flagged rows: copy G-BT05's _event rows). Sub 22 / 11 "put into your deck from RC" = 445 + filter 907 0x100 (g_bt13 + g_cb07 importers). NOTE the same sub number means different things in other carriers (G-BT12/046 "18", 104 "17" are not these).
 | sub | text | first card | plan |
 |---|---|---|---|
 | 4 | when this card is put into your soul | G-BT05/090 | event 216 is order zone only: find the exe put-soul fire site |
@@ -204,4 +205,114 @@ test 0 failed) and vgsim; the shipped engine is byte-identical to 10.6.194.
 
 ## Order to build (by first set)
 G-BT05 now: Time Leap "this unit", sub-events 4 / 5 / 7 / 14 / 17 / 18, Dogetts.  G-BT06: Hollow, Bloom sub-event.
-Left: none. Dark Device (zone low 0xE4) and Afterimage (event 914) built 2026-11-17. Charge / Engorge to be run on G-TCB01 / G-BT09 cards. Touken Ranbu (Hissatsu, Shinken Hissatsu, Homare, Nitou Kaigan) left out unless the user asks.
+Left: none. Dark Device (zone low 0xE4) and Afterimage (event 914) built 2026-11-17. Charge / Engorge to be run on G-TCB01 / G-BT09 cards. Touken Ranbu: the user asked 2026-11-29, see "Touken Ranbu keywords" at the end.
+
+## C3 keyword sweep (g-engine 2026-11-26; source: the Super's C3 texts H:\claude\c3_texts.tsv = G-BT10..13, G-CB05 / 06, G-CHB01-03,
+G-FC04, G-LD03, G-TD10-15) - user: "dominate, ritual, magia and hallow are already in the game" = reuse the standard rows
+Sweep = every "Keyword (reminder)", "Keyword-{AUTO}/{ACT}/{CONT}", "the X ability" and every new {i:N} icon. Everything found is
+below; nothing else is missing from this catalogue. Any header keyword > 34 must sit in the gate's 46-99 / 200-255.
+
+### Ritual N (Shadow Paladin) - NATIVE, ours already match
+Standard: D-PR/1038 "Ritual 5": header keyword 22, active_kind 1, active_value N (the exe counts grade 1 cards in your drop,
+0x14016a1d0). With GB: the exe's own combined keyword 23, active_kind 2, active_value = GB N, active_extra = Ritual N.
+Checked 2026-11-26: all 28 built C1 / C2 Ritual rows already use 22 (1/N) or 23 (2/GB, extra 3) (G-BT09 x15, G-BT10 x6 of
+builder B's, G-TD10 x6). C3: G-BT10/001 #1 "Ritual 5" is still a text-only row (builder B): encode as keyword 22, active 1/5.
+### Magia (Pale Moon) - NATIVE, ours already match
+Standard: DZ-SS02 (Harri cards) header keyword 28 on the Magia row. Ours: G-BT08 magia rows keyword 28; "placed by your magia
+ability" = our filter 918 value 28 (P4). C3: 12 rows (G-CHB03 first).
+### Hollow (Granblue) - NATIVE, ours already match
+Standard: DZ-SS03 keyword 30, action 379 (become hollowed, a "you may" select) + 65 (retire at end of turn), condition 321
+(this unit is hollowed). Ours: G-BT06 the same. C3: 9 rows (G-CHB03/013 first; "effect of the hollow" = the same rows).
+### Dominate (Nubatama) - NATIVE: reuse D-SS09's rows (NOT the Super's 921)
+Standard: D-SS09/001 #1 header keyword 21, trigger event 300 (your G unit strides), select an opponent's rear-guard, action 290
+(FightActDominate: it stands and is dominated by you, rules 7.39), optional power (action 1), action 291 (attack request: the
+dominated unit attacks its own side's other unit, no guard step); D-SS09/005 condition 219 = a unit dominated by you attacked
+this turn. CORRECTED 2026-11-26: the Super's Dominate rows ALREADY use keyword 21 + 290 / 291 (27 rows kw 21, 290 x25, 291 x28;
+their 921 is an unrelated action: G-FC02/041, G-CB05/007, G-CHB03/012, G-BT14/010), so the importer needs NO map (test:
+tools/vgsim/tests/test_import_template_20261126.py). 21 of 25 targets are 0x1B0000 (the chosen unit), 4 the remembered 0x3F0000.
+Only G-BT11/008 + S06 are blocked: their 905 count helper (-> select number (954 << 16) | 1, data) and target "the opponent's
+rear-guards chosen in step 1" (zone 0x3000E + their filter 9 0x29000001) = the "earlier-step references" gap below.
+### Earlier-step references (the Super's filter 9 0x29xxxxxx) - BUILT 2026-11-26 (GC1_913_IS, engine_g_test + vgsim + template)
+Their 0x29 S NN: low byte NN = STEP number; 0x290000NN = "a card chosen in step N", 0x298000NN = NOT chosen (our 913).
+0x2901xxxx / 0x2902xxxx / 0x2904xxxx / 0x2981xxxx / 0x29000101 = other meanings: flagged. Ours: filter 913 value | 0x100 = IS one
+of the cards in select list `value & 0xFF` (fails closed). Our lists are per SELECT, overwritten by the next select and purged of
+moved cards before every select, so the importer (sets/g_bt01 template chosen_step_filter) maps only provable shapes. C3: 39 of 66
+uses mapped (28 of 49 rows fully).
+**PORT TRAP**: an engine WITHOUT GC1_913_IS reads 913 | 0x100 as "NOT chosen, no list" = EVERY card passes. Guard:
+tools/addon/make_tester_addon.py gate_913_is refuses a set with 913 IS rows unless the add-on dll holds the "913 IS:" self test
+(test: tools/vgsim/tests/test_addon_913is_gate_20261126.py). An add-on port must define GC1_913_IS with gc1.c.
+### Rush (Nova Grappler) - NATIVE (builder B's G-BT10 import already does it)
+The AUTO "when this unit {STAND}s due to the effect of your card" = retail event 76; "has the rush ability" = a hidden kind-1
+marker row with keyword 51 (a printed ability: always-on marker is right here) + filter 8 = 51. 7 rows, G-BT10 (009, 040,
+090, 091, 094, S07; 041 reads it). Keyword 51 is inside the gate range. No piece.
+### Ultimate Stride (G-BT13/001, /002 + SP; the "Zeroth Dragon" cards: "Zeroth" is only in their NAMES) - NEW, small piece
+Text: "Ultimate {i:30} (Released when the number of face up cards in your G Zone is three or more! When it returns to the G
+Zone, remove your G Zone!) - Stride Step - [Choose a card with the same card name as your vanguard from your hand, and discard
+it] Stride this card from face down".
+1. Stride Step offer only while your G zone has 3+ face-up cards -> engine: gunits.c's Stride offer reads no row condition
+   (E22 found the same): a gate for a marked (2nd kind-8 / keyword-marked) Ultimate row, as E22 did for Sebreeze. Piece.
+2. Cost: discard one card with the same name as your vanguard -> data (discard cost, zone low 0x2E = same name as your vanguard).
+3. When it returns to the G zone at end of turn: remove your G zone -> event 955 (gc1.c gfix E3: this unit put into the G zone
+   from VC) + remove-from-game on the G zone cards (check which retail action removes; data if one does).
+Ultimate Stride BUILT 2026-11-26 in the bench (gunits.c GU_ULTIMATE: the Stride row's own "kind 7 on 0x470002 >= 3" condition
+gates the offer; cost + "remove your G zone" (event 955 + action 164) = data). Push waits for the commander.
+### Not keywords: new {i:9} / {i:12} / {i:13} / {i:19} icons in C3 texts (stat / action icons: G-FC04/006, 013, G-BT11/005,
+G-BT13/013) - for the builders' text markup check, no rule.
+### Already here and proven or ready: Engorge (re-proven 2026-11-26 with the marker fix), Success, Charge (G-BT13/022), Harmony
+(G-CB05 13 rows: recheck queued), Afterimage (G-BT12, 5 rows: real-card proof queued), Brave, Oracle, Bloom, Burst, Shadowstitch,
+Unite, Darkness, Blaze, Revelation, Rescue (bug-desk), Thunderstrike, Wave, Time Leap, Forerunner, Lord, Sentinel, Resist, Deity.
+### Order (commander): Dominate (importer map, builder B) -> Rush (done) -> Harmony recheck -> Afterimage -> Ultimate Stride.
+
+## Touken Ranbu keywords (touken-builder 2026-11-29; G-TB01 / G-TTD01 / G-TB02; user asked for the sets 2026-11-29)
+Source: every card text + Super row of F:\DD2 Super Mod Data\sets\2_G_era\G-TB01 / G-TTD01 / G-TB02 (113 cards). The clan has
+three keywords. "Hissatsu" alone is NOT a keyword on any card: the printed keyword is 真剣必殺 = "Shinken Hissatsu" (one word).
+Cards: nation 16 (Touken Ranbu, collab nation selector), clan 27, Vintage regulation, races 43-49 (the game's own Touken Danshi
+race rows; 76 Tsurugi is not used by these three sets) - the same marks as the Super mod. The author's 13.1.2 has no Touken card.
+Header keywords: the Super's 48 / 49 sit right after the author's 45 / 46 / 47 (his next numbers) and outside our gate
+(50-99 / 146-255), so they move +100 as Harmony did: **148 Shinken Hissatsu, 149 Homare**; 70 Nitou Kaigan stays (in the gate,
+no other use). New marker keyword **204 = "a Homare cost was paid this turn"** (after the state markers 201-203).
+
+### Shinken Hissatsu (真剣必殺, 36 abilities, G-TB01) - ready (map)
+1. Count the cards in your damage zone.
+2. The ability works only while that count is 3 or more.
+3. Other cards read "a unit / card with the Shinken Hissatsu ability".
+- Step 2 = native condition kind 7 on the damage zone 0x70001, count 3, >= (the Super row has it as is).
+- Step 3 = filter 8 on header keyword 148 (importer: keyword 48 -> 148, their 0x27 + 48 -> filter 8 = 148; 148 in KEEP_KEYWORDS so
+  a GB row keeps it and GB becomes the G-zone count condition). No engine piece.
+
+### Homare (誉, 14 abilities + 4 granted, G-TB01) - ready (map, native rows only)
+1. A Homare ability is an AUTO with a cost ("when this unit's attack hits a vanguard, you may pay the cost").
+2. You may pay the cost of only ONE Homare ability in a turn (all your units together).
+3. Other cards read "a rear-guard with the Homare ability".
+- Super: condition 897 (no Homare cost paid yet this turn) on every step + action 997 (mark it paid) as the last step.
+- Ours, the Blaze shape: 997 -> action 88 = grant the hidden marker row (keyword 204, empty, kind 0) to your vanguard until end
+  of turn; 897 -> condition kind 6 "no card on your VC has a row with keyword 204" (filter 8 = 204). The game drops granted rows
+  at end of turn. Step 3 = filter 8 on header keyword 149 (a granted Homare row counts, as the text wants).
+- Shortcut: the marker sits on the vanguard, so a vanguard that leaves VC in the same turn after a Homare payment would lose
+  it (no Touken card rides or strides in the battle phase). Two Homare abilities of one unit triggering together (019 / TTD01-009
+  Imanotsurugi gives the vanguard a second one): the 2nd is refused because step-0 conditions are checked again when a
+  waiting AUTO resolves. PROVEN 2026-11-29 on the built cards (output/touken/probes/homare_probe.py, 0 failed: paid once ->
+  the next Homare is refused; two waiting together -> exactly one pays; the marker lasts until the end of the turn) and by
+  output/touken/probes/touken_scan.py (207 built rows: 40 x 148, 19 x 149, 7 x 70, 18 x 204, 0 findings).
+- Status after the build (2026-11-29): all three keywords run on real cards in G-TB01 0.1.1 / G-TTD01 0.1.0 / G-TB02 (test builds,
+  0 crashes); hand-off notes/handoffs/handoff-touken-builder-20261129.md.
+
+### Nitou Kaigan (二刀開眼, 7 abilities, G-TB02) - ready (name-only keyword)
+1. The words mark one ability of an Uchigatana: "when this unit is boosted by a <Touken Danshi - Wakizashi>, this unit gets
+   power +N until end of that battle" (plain event 54 boosted + race filter).
+2. Other cards read "if that unit has the Nitou Kaigan ability" = filter 8 on header keyword 70.
+- No rule of its own, no engine piece.
+
+### Other Super numbers of the three sets
+| their number | cards | ours |
+|---|---|---|
+| cond 699 GB, 733 heart, 382 your turn, 376 did not hit, 393 in Legion | many | importer maps (15 / 16 / 31, kind 5 on 0x360006, 1011, 1077, native) |
+| action 460 / 821 + cond 392 Legion (G-TB02/012, 013) | 2 | hand_encodings `_auto_legion` + legion.c |
+| action 832 + cond 732 G guardian (G-TB02/001, 009, S01) | 3 | G_GUARD map (event 311, action 299, return row) |
+| action 833 this card grade +2 while paying Stride (G-TB01/019, G-TTD01/009) | 2 | retail DZ-SS02/009#0 (action 206 amount 3) |
+| action 912 power per card (G-TB02/006 AUTO, 031 CONT) | 2 | 918 (AUTO); the CONT one flagged -> by hand or park |
+| action 984 "the cards in your hand get grade 2 while paying Stride for a Taroutachi G unit" (G-TB01/015) | 1 | **missing**: gunits.c's Stride cost reads only a card's own 206 row; park (text only) + engine wish |
+| action 909 theirs (G-TB02/017: not a trigger -> deck bottom) | 1 | NOT our 909; by hand (retail put-on-bottom action) |
+| action 914 theirs (G-TB02/018: opponent cannot call grade 0 to GC) | 1 | NOT our Time Leap 914; retail action 281 (cannot call guardians of grade == amount) |
+| events 150 / 63 with high half 2 (G-TB01/031, G-TTD01/007) | 2 | trigger grade / side flags: by hand |
+Engine pieces really missing: only 984 (one card). Everything else is a map or hand row.

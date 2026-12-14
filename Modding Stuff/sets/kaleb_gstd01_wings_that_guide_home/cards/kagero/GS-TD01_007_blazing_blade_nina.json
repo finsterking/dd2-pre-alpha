@@ -1,0 +1,80 @@
+{
+  "code": "GS-TD01/007",
+  "id": 27907,
+  "base": "BT01/014",
+  "ability_table": "BT09",
+  "name": "Blazing Blade, Nina",
+  "name_jp": "Blazing Blade, Nina",
+  "reading_jp": "Blazing Blade, Nina",
+  "flavor": "",
+  "illustrator": "Mooshra",
+  "art": "../../art/printed/GS-TD01_007_en.png",
+  "art_jp": "../../art/printed/GS-TD01_007_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 9,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-BT03/065#0",
+      "set": {
+        "circle_count": 2,
+        "circle": "0x20001",
+        "steps[0].conditions[0].count": 1,
+        "steps[0].effects[0].amount": 3000
+      },
+      "_note": "D-BT03/065#0 (CONT, your turn, opponent has N or less rear-guards) on VC/RC, 1 or less -> +3000",
+      "_close": "exact",
+      "text": "{CONT}{{VC}/{RC}}:During your turn, if your opponent has one or less rear-guards, this unit gets {POWER}3000.",
+      "text_jp": "{CONT}{{VC}/{RC}}:During your turn, if your opponent has one or less rear-guards, this unit gets {POWER}3000.",
+      "_hand": true
+    },
+    {
+      "from": "DZ-BT08/020#0",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "flags": "0x10000",
+        "circle_count": 1,
+        "circle": 1,
+        "triggers[0].join": 1,
+        "triggers[0].scope": 1,
+        "triggers[0].event": 1,
+        "steps[0].conditions_count": 0,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].selects[0].zone": "0x30018",
+        "steps[0].selects[0].chooser": 257
+      },
+      "_note": "DZ-BT08/020#0 (retire one; kind 69 = nothing retired -> draw) on event 1 scope 1 (placed on VC), [CB1], the opponent may choose one of their rear-guards (zone 0x30018, chooser 257 = opponent, up to)",
+      "_close": "exact (chooser 257 on rear-guards is composed: retail uses it on the hand)",
+      "text": "{AUTO}{{VC}}:When placed, {COST}[{CB:1}], your opponent may choose one of their rear-guards, and retire it. If a rear-guard was not retired, draw a card.",
+      "text_jp": "{AUTO}{{VC}}:When placed, {COST}[{CB:1}], your opponent may choose one of their rear-guards, and retire it. If a rear-guard was not retired, draw a card.",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "",
+    "base_score": 203
+  }
+}

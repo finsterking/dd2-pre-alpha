@@ -1,0 +1,62 @@
+{
+  "code": "G-BT13/059",
+  "id": 25859,
+  "base": "BT09/081",
+  "ability_table": "BT09",
+  "name": "Initial Celestial, Ruhiel",
+  "name_jp": "初診の守護天使 ルヒエル",
+  "reading_jp": "初診の守護天使 ルヒエル",
+  "flavor": "",
+  "illustrator": "齋藤タヶオ",
+  "art": "../../art/printed/G-BT13_059_en.png",
+  "art_jp": "../../art/printed/G-BT13_059_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 4,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 9,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17101#0",
+      "_note": "Super mod row G-BT13/059#0 (their card 17101), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_fallback": true,
+      "_note": "text only: Super row 17101#1 flagged",
+      "_close": "INEXACT: text only (event 499 with filter 9 0x780002fa in slot 2: no mapping (sub-event 8); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002)",
+      "text": "{AUTO}{{RC}}:[Put this unit into your soul] When your unit with \"Celestial\" in its card name is placed on {VC}, you may pay the cost. If you do, {CC:1}. If you have a face up card in your damage zone with the same card name as the card on your {VC}, draw a card",
+      "text_jp": "{AUTO}【{RC}】：[このユニットをソウルに置く]あなたの「守護天使」を含むユニットが{VC}に登場した時、コストを払ってよい。払ったら、{CC:1}。あなたのダメージゾーンに、あなたの{VC}のカードと同名の表のカードがあるなら、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT13_059EN",
+    "base_score": 209
+  }
+}

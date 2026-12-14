@@ -14,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from vgsim import carddb as cdb  # noqa: E402
 from vgsim.legion_text import has_legion_act  # noqa: E402
 
-OUT = Path(__file__).resolve().parents[3] / "mods" / "shared" / "native" / "donor_bt10_111" / "gc1_legion_ids.h"
+OUT = Path(__file__).resolve().parents[3] / "Modding Stuff" / "engine" / "src" / "gc1_legion_ids.h"
 
 
 def legion_ids(db):

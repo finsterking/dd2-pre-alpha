@@ -35,16 +35,17 @@
     },
     {
       "from": "super:15704#1",
-      "_note": "Super mod row G-BT10/042#1 (their card 15704), imported as is; remapped triggers[0].event = 64, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 1, triggers[0].filter2 = 0, triggers[0].filter2_value = 0, triggers[0].filter_value = 25142",
       "set": {
         "triggers[0].event": 64,
         "triggers[0].grade": 0,
         "triggers[0].filters": 1,
-        "triggers[0].filter": 1,
+        "triggers[0].filter": 910,
         "triggers[0].filter2": 0,
         "triggers[0].filter2_value": 0,
-        "triggers[0].filter_value": 25142
+        "triggers[0].filter_value": 0
       },
+      "_note": "Super row 15704#1 (Bloom, VC: your other unit sharing this unit's name (filter 910 = a name of your vanguard, heart included) placed on RC (64): it and this unit +8000 EOT)",
+      "_close": "exact (test engine filter 910 as a trigger filter; probe c3b_bt10_017_probe.py)",
       "text": "Bloom-{AUTO}{{VC}}:When your other unit with the same card name as this unit is placed on {RC}, that unit and this unit get {POWER}8000 until end of turn.",
       "text_jp": "開花-{AUTO}【{VC}】：このユニットと同名の他のあなたのユニットが{RC}に登場した時、そのターン中、そのユニットとこのユニットの{POWER}8000。",
       "_hand": true

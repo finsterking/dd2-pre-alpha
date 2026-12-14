@@ -44,7 +44,7 @@ def bump(v):
 
 
 def stage(mod):
-    src = GAME / "mods" / mod
+    src = GAME / "Modding Stuff" / "source" / "mods" / mod
     dst = OUT / mod
     if dst.exists():
         shutil.rmtree(dst)

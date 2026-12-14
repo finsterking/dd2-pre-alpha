@@ -15,8 +15,8 @@ GAME = HERE.parents[2]
 sys.path[:0] = [str(HERE.parent / "donor_modtool")]
 import modtool  # noqa: E402
 
-FIXES = GAME / "mods" / "shared" / "data" / "text_fixes.json"
-RESOURCES = GAME / "mods" / "shared" / "resources"
+FIXES = GAME / "Modding Stuff" / "source" / "mods" / "shared" / "data" / "text_fixes.json"
+RESOURCES = GAME / "Modding Stuff" / "source" / "mods" / "shared" / "resources"
 
 
 def main():
@@ -61,7 +61,7 @@ def main():
         for path, group in groups.items():
             if not path.endswith("common/common.mbb"):
                 continue
-            target = (GAME / "mods" / mod / "resources").joinpath(*path.split("/"))
+            target = (GAME / "Modding Stuff" / "source" / "mods" / mod / "resources").joinpath(*path.split("/"))
             if not target.exists():
                 continue
             table, n = tbb.Tbb(target.read_bytes()), 0

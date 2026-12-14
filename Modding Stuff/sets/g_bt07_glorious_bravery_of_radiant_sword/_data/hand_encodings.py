@@ -171,14 +171,14 @@ OWN = {
                        "_note": "Super row 31184#0 (GB1 + Darkness, soul 6+ +5000 EOB); soul 15+: retail action 281 amount 0 "
                                 "(opponent cannot call grade 0 from hand to GC) on 0x26000e until end of that battle",
                        "_close": "exact"}},
-    # 054 #0 Bradott: their 983 (power + the revealed card's power) = test action 944 on select 0 = the revealed card
+    # 054 #0 Bradott: their 983 (power + the revealed card's power) = test action 1944 on select 0 = the revealed card
     "G-BT07/054": {0: {"from": "super:31197#0",
                        "set": {"steps[1].selects_count": 1, **at("steps[1].selects[0]", zone="0x1e0000", number="0x10001"),
                                "steps[1].effects_count": 1,
-                               **at("steps[1].effects[0]", action=944, target="0x210000", amount=0, duration=1)},
+                               **at("steps[1].effects[0]", action=1944, target="0x210000", amount=0, duration=1)},
                        "_note": "Super row 31197#0: Unite (1000), SB1, reveal the deck top; select 0 = the revealed card, "
-                                "action 944 (test engine: + its original power) EOT; unite (filter 8 = 59) -> call, else bottom",
-                       "_close": "exact (test engine action 944)"}},
+                                "action 1944 (test engine: + its original power) EOT; unite (filter 8 = 59) -> call, else bottom",
+                       "_close": "exact (test engine action 1944)"}},
     # sub-event 11 "your other unit is placed in the same column as this unit" = 114 (RC) + 591 (VC), as G-BT06/048
     "G-BT07/032": {1: {**_event("31177#1", [114, 591], "events 114 / 591 (your other unit placed in this unit's column)"),
                        "_close": "exact: 114 (RC) + 591 (VC)"}},
@@ -240,8 +240,9 @@ HIDDEN_OWN = {
     # the battle this unit attacked a vanguard) + 121 (... boosted a vanguard), retail D-BT07/014 / 017; their 0x2000002 dropped
     "G-BT07/025": [{"from": "super:31171#1",
                     "set": {"triggers[0].event": 123, "triggers[1].event": 121, "triggers[0].scope": 0, "triggers[1].scope": 0,
-                            # their 699 = GB1 as "1+ face-up cards in your G zone" (kind 7 on 0x470002): header keyword 56 (Rescue) stays
-                            **at("steps[0].conditions[0]", kind=7, zone="0x470002", count=1, count_compare=1),
+                            # their 699 = GB1: header keyword 56 (Rescue) stays, so the gate is our condition 1095 (the game's GB count,
+                            # VC G unit included; card-fixer 2026-12-05: kind 7 on 0x470002 counted the G zone only)
+                            **at("steps[0].conditions[0]", kind=1095, zone=0, count=1, count_compare=1),
                             **at("steps[0].conditions[1]", kind=0, zone=0, filters=0, filter=0, filter_value=0)},
                     "_note": "row 1: Rescue 1 on events 123 / 121 (end of the battle this unit attacked / boosted a vanguard)",
                     "_close": "exact: action 26 deals the damage with a damage check outside the battle (retail DZ-BT04/002 #1, c2-engine 2026-11-19)"}],
@@ -343,19 +344,19 @@ OWN["G-BT07/010"] = {1: {"from": "super:31156#1", "steps": {"1": "D-PR/676#0:1"}
                                   "(41)) + step 1 = D-PR/676 #0 step 1 on 0x500EF: the opponent calls up to one grade -2 card, "
                                   "shuffles their deck (12 target 14)",
                          "_close": "exact (test engine 0xEF; deck high 5 with the owner switch INFERRED, check in vgsim)"}}
-# 010 #0 Chronofang Tiger (c2-engine-2 2026-11-20, user approved, G test engine gc1.c action 951): CONT VC GB2 builds status
+# 010 #0 Chronofang Tiger (c2-engine-2 2026-11-20, user approved, G test engine gc1.c action 1951): CONT VC GB2 builds status
 # 591 on your player card (0x260001, the 945 shape): Stride-cost discards (cost 27) count grade +3 and go to bind face up
 OWN["G-BT07/010"][0] = {"from": "super:31156#0",
-                        "set": {**at("steps[0].effects[0]", action=951, target="0x260001", amount=0, amount2=0, duration=0)},
+                        "set": {**at("steps[0].effects[0]", action=1951, target="0x260001", amount=0, amount2=0, duration=0)},
                         "_note": "Super row 31156#0 (CONT VC GB2, their action 907) -> test engine 951: status 591, Stride "
                                  "discards count grade +3 and are bound face up",
                         "_close": "exact except: the 'may' is always taken; a Stride paid with a cost-3 discard (Sebreeze) "
                                   "is not bound (test engine 951, INFERRED in exe)"}
-# 104 #0 Snow Elemental, Hyakko (c2-engine-2 2026-11-20, user approved, G test engine action 953): ACT RC GB1, cost = bind two
+# 104 #0 Snow Elemental, Hyakko (c2-engine-2 2026-11-20, user approved, G test engine action 1953): ACT RC GB1, cost = bind two
 # of your RC "Snow Elemental, Hyakko" (Super cost 0x20009 + name filter, remapped to 23104); arms the vanguard's next CB4+/SB6+
 # ability this turn to pay nothing
 OWN["G-BT07/104"] = {0: {"from": "super:31246#0",
-                         "set": {**at("steps[0].effects[0]", action=953, target=0, amount=0, amount2=0, duration=0)},
+                         "set": {**at("steps[0].effects[0]", action=1953, target=0, amount=0, amount2=0, duration=0)},
                          "_note": "Super row 31246#0 (ACT RC GB1, bind two Hyakko; their action 925) -> test engine 953: "
                                   "the vanguard's next ability with CB 4+ and SB 6+ this turn pays nothing",
                          "_close": "exact except: 'choose one' = the first such ability you use (test engine 953, INFERRED: "
@@ -376,7 +377,10 @@ OWN["G-BT07/039"] = {0: {"from": "super:31183#0", "steps": {"1": "BT07/017#1:1"}
 # the Super row's shape is already the engine's (VC select, 0x5001F same name, 137 + shuffle, then heal 31): their 905 dropped,
 # their 227 (PutSoul count) -> 1084
 OWN["G-BT07/050"] = {0: {"from": "super:31193#0",
-                         "set": {"steps[0].effects_count": 0, "steps[3].conditions[0].kind": 1084},
+                         "set": {"steps[0].effects_count": 0, "steps[3].conditions[0].kind": 1084,
+                                 # "choose a card on your VC" ({VC}にあるカード) = the VC circle, heart too (g-engine ruling;
+                                 # 047's "choose your vanguard" stays 0x20001), c3-builder-b-2 2026-11-28
+                                 "steps[1].selects[0].zone": "0x360006"},
                          "_note": "Super row 31193#0 (placed on GC, Celestial VG: choose your VC card, up to one same-name card "
                                   "from the deck into damage face up (137), shuffle; if you did (1084 >= 1): heal one damage card)",
                          "_close": "exact (test engine condition 1084; shortcut: a damage check in the same resolution counts too)"}}
@@ -384,20 +388,20 @@ OWN["G-BT07/050"] = {0: {"from": "super:31193#0",
 # keyword-54 grant per player per turn), 952 any fighter's card put into the bind zone (both players), 953 your opponent's
 # rear-guard put into the drop by a card's effect (177 re-fired to the other player). Their 499 + Super-only filter 9 dropped.
 _NO_TFILT = {"triggers[0].grade": 0, "triggers[0].filters": 0, "triggers[0].filter": 0, "triggers[0].filter_value": 0}
-OWN["G-BT07/072"] = {1: {"from": "super:31215#1", "set": {"triggers[0].event": 951, **_NO_TFILT},
-                         "_note": "Super row 31215#1 on event 951 (your vanguard becomes blazing): RC GB1, may put this on the "
-                                  "deck bottom: draw, a unit +5000 EOT, shuffle", "_close": "exact (test engine event 951)"}}
-OWN["G-BT07/068"] = {1: {"from": "super:31211#1", "set": {"triggers[0].event": 953, **_NO_TFILT},
-                         "_note": "Super row 31211#1 on event 953 (your opponent's RG put into the drop by a card's effect): RC "
+OWN["G-BT07/072"] = {1: {"from": "super:31215#1", "set": {"triggers[0].event": 1951, **_NO_TFILT},
+                         "_note": "Super row 31215#1 on event 1951 (your vanguard becomes blazing): RC GB1, may put this on the "
+                                  "deck bottom: draw, a unit +5000 EOT, shuffle", "_close": "exact (test engine event 1951)"}}
+OWN["G-BT07/068"] = {1: {"from": "super:31211#1", "set": {"triggers[0].event": 1953, **_NO_TFILT},
+                         "_note": "Super row 31211#1 on event 1953 (your opponent's RG put into the drop by a card's effect): RC "
                                   "1/turn, Dragonic Blademaster VG -> this unit gets row 3 EOT",
-                         "_close": "exact (test engine event 953; shortcut: retires only, a non-retire move to the drop is not seen)"}}
+                         "_close": "exact (test engine event 1953; shortcut: retires only, a non-retire move to the drop is not seen)"}}
 HIDDEN_OWN_ITEM2 = {
-    "G-BT07/068": [{"from": "super:31211#3", "set": {"triggers[0].event": 951, **_NO_TFILT},
-                    "_note": "row 3 (given by #1): on event 951 (your vanguard becomes blazing): CC1, this unit +4000 EOT",
-                    "_close": "exact (test engine event 951)"}]}
-OWN["G-BT07/101"] = {0: {"from": "super:31244#0", "set": {"triggers[0].event": 952, **_NO_TFILT},
-                         "_note": "Super row 31244#0 on event 952 (any fighter's card put into the bind zone): RC, +4000 EOT",
-                         "_close": "exact (test engine event 952)"}}
+    "G-BT07/068": [{"from": "super:31211#3", "set": {"triggers[0].event": 1951, **_NO_TFILT},
+                    "_note": "row 3 (given by #1): on event 1951 (your vanguard becomes blazing): CC1, this unit +4000 EOT",
+                    "_close": "exact (test engine event 1951)"}]}
+OWN["G-BT07/101"] = {0: {"from": "super:31244#0", "set": {"triggers[0].event": 1952, **_NO_TFILT},
+                         "_note": "Super row 31244#0 on event 1952 (any fighter's card put into the bind zone): RC, +4000 EOT",
+                         "_close": "exact (test engine event 1952)"}}
 # 069 Doskin: no new piece: retail event 74 (your opponent's unit placed on RC) + trigger filters grade >= 2 (18) AND <= 2 (19);
 # the importer already maps their 912 -> 918 (+2000 per opponent's grade 2 unit, cond zone 0x10011 grade == 2, cond_kind 0)
 OWN["G-BT07/069"] = {0: {"from": "super:31212#0",
@@ -562,3 +566,22 @@ HAND["G-BT07/039"][0]["_note"] = ("Super row 31183#0 (placed on RC, GB1, up to t
                                   "put into soul (347) EOT")
 HAND["G-BT07/039"][0]["_close"] = ("exact (three per chosen name: two selects, the second name gated on 2+ chosen; g-engine P5; "
                                    "shortcut: two chosen units with the same name may offer the same deck card twice)")
+
+# 2026-11-26 c3-builder-b (commander's chooser round): the Super's "any number" / "one or more" selects (number -65535) had no
+# chooser 256, so they took EVERY card (G-BT10 Engorge finding): 009 #1 step 1 "choose one or more of your rear-guards, bind
+# them" (bound ALL rear-guards), 020 #1 step 1 "choose any number of your units" (Resist), 042 #1 step 2 "choose any number
+# of your grade 3 guardians". SP copies (S07, S30) follow via make_sp
+for _c, _i, _s in (("G-BT07/009", 1, 1), ("G-BT07/020", 1, 1), ("G-BT07/042", 1, 2)):
+    _e = HAND[_c][_i]
+    HAND[_c][_i] = {**_e, "set": {**_e.get("set", {}), f"steps[{_s}].selects[0].chooser": 256},
+                    "_close": (_e.get("_close") or "exact") + "; chooser 256 on the player's 'any number' select (2026-11-26)"}
+
+# 2026-12-01 card-fixer, user bug 1 (Denial Griffin retired the attacking VANGUARD): select zone high 0x20 = the battle's attacker,
+# appended by target_collect 0x1400b3491 with NO query (low and filters ignored), so filter 907 0x7C never ran. High 0x8c
+# (0x1400b3569) = the attacker only while on an RC (0x1401190b0) = retail DZ-BT06/086 #0 "opponent's attacking rear-guards".
+for _c in ("G-BT07/016", "G-BT07/S21"):
+    _e = HAND[_c][1]
+    HAND[_c][1] = {**_e, "set": {**_e.get("set", {}), "steps[0].selects[0].zone": "0x8c000e", "steps[0].selects[0].filters": 0,
+                                 "steps[0].selects[0].filter": 0, "steps[0].selects[0].filter_value": 0},
+                   "_note": _e.get("_note", "") + "; select = retail 0x8c000e (attacking rear-guard), 907 dropped (user bug 1)",
+                   "_close": "exact (retail DZ-BT06/086 select shape)"}

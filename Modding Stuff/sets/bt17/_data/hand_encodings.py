@@ -342,6 +342,12 @@ DISC = lambda **f: (DISCARD, f)                                        # noqa: E
 SOUL_THIS = (SOUL_COST, {})
 PART = lambda p: {"filters": 1, "filter": 2, "filter_value": p}        # noqa: E731
 NAMES2 = lambda a, b: {"filters": 2, "filter": "0x20001", "filter_value": a, "filter2": 1, "filter2_value": b}   # noqa: E731
+# a trigger's "A or B": the exe ANDs trigger pairs and never reads the join (notes/vgsim/trigger_filter_join_20261112.md), so
+# two trigger records on one event, one name each, join 2 (retail DZ-BT08/038 Cephis; bt16 hand_encodings NAMES2_TRIGGERS)
+NAMES2_TRIGGERS = lambda event, a, b, **kw: {  # noqa: E731
+    **{f"triggers[{t}].{k}": v for t, n in ((0, a), (1, b))
+       for k, v in {"join": 2, "event": event, **kw, "filters": 1, "filter": 1, "filter_value": n, "filter2": 0,
+                    "filter2_value": 0}.items()}}
 
 
 def middle_column_attack(amount=3000):
@@ -600,7 +606,8 @@ def blackboi():
     for k, (lead, mate) in enumerate(((5, 39), (19, 40), (103, 104)), 2):
         ent(enc, f"steps[{k}].conditions[0]", COUNT, **cond(5, zone="0x20001", filters=1, filter=1, filter_value=cid(lead)))
         ent(enc, f"steps[{k}].conditions[1]", COUNT, **cond(7, zone="0x80001", filters=1, filter=1, filter_value=cid(mate), count=1, count_compare=1))
-        ent(enc, f"steps[{k}].selects[0]", SOUL_SELECT, zone="0x80001", filters=1, filter=1, filter_value=cid(mate), number="0x10001", chooser=0)
+        ent(enc, f"steps[{k}].selects[0]", SOUL_SELECT, zone="0x80001", filters=1, filter=1, filter_value=cid(mate), number="0x10001", chooser=0,
+            filter2=0, filter2_value=0, filter3=0, filter3_value=0)   # 2026-12-04: SOUL_SELECT's pairs 2-3 past filters 1 (ignored) cleared
         ent(enc, f"steps[{k}].effects[0]", POWER_EOT, target="0x3b0000", action=442, amount=0, duration=0)
         ent(enc, f"steps[{k}].effects[1]", CALL, target="0x1b0000", action=441)
     return enc
@@ -769,7 +776,8 @@ HAND = {
                            "(another unit in this unit's column)",
                   "entries": {"steps[0].conditions[0]": COUNT},
                   "set": {**at("steps[0].costs[0]", cost=CB1, **PART(STAR_VADER)), **at("steps[0].conditions[0]", **cond(*[7], **col_other()[1]))}},
-                 other("BT12/005", 1))},
+                 other("BT12/005", 1),
+                 {"set": at("steps[0].costs[0]", cost=CB1, **PART(STAR_VADER))})},   # 2026-12-05: BT12/005's own CB2 must not win (0.1.16 diff)
     "BT17/008": {
         1: fr(VC_RETIRE, event=483, flags="0x10000", cost=[CB(1)], eff=[E_OMEGA], clear=["steps[0].selects[0]"],
               note="BT01/033#1's VC frame on event 483 [CB1] (may pay): action 900 (nounlock.c, BT15/000): all of your opponent's "
@@ -956,11 +964,12 @@ HAND = {
 
     # ---- Tachikaze ----
     "BT17/015": {
-        1: fr(RC_EVENT_POWER, event=298, circle=1, flags=1, conds=[C_LEGION, C_BATTLE], eff=[E_SELF(5000), (CRIT_EOT, {})],
-              sets=at("triggers[0]", **NAMES2(12715, 12734)),
+        1: fr(RC_EVENT_POWER, circle=1, flags=1, conds=[C_LEGION, C_BATTLE], eff=[E_SELF(5000), (CRIT_EOT, {})],
+              sets=NAMES2_TRIGGERS(298, 12715, 12734, scope=1),   # card-fixer 2026-12-04: was event=298 + NAMES2 on triggers[0];
+              # with_header(event=) zeroed pair 1 after the sets -> filters 0 + a lone pair 2 = any rear-guard into the drop fired it
               note="D-LBT01/053#0's frame on VC, event 298 (your rear-guard put into the drop zone during your turn, PR/0140) with "
-                   "the card named Tyrannoquake or Tyrannobite, 1006 and 1067 (your battle phase, engine bt17.c), once per turn: "
-                   "+5000 / +1 critical EOT")},
+                   "the card named Tyrannoquake or Tyrannobite (two trigger records, one name each), 1006 and 1067 (your battle "
+                   "phase, engine bt17.c), once per turn: +5000 / +1 critical EOT")},
     "BT17/033": {
         1: fr("BT07/001#0", event=298, cost=[CB(1), SB(1)], conds=[C_LEGION, C_BATTLE], sets={**NO_LB, "steps[0].effects[0].target": "0x1b0000"},
               note="BT07/001#0 ([CB1] your rear-guard put into the drop zone: call that card to an open RC) without LB / clan (the call on the chosen card, 0x1b0000, as D-BT08/027#1), on "

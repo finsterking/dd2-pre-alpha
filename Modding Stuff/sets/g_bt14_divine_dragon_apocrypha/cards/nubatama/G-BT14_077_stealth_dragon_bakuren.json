@@ -1,0 +1,72 @@
+{
+  "code": "G-BT14/077",
+  "id": 26477,
+  "base": "BT01/068",
+  "ability_table": "BT09",
+  "name": "Stealth Dragon, Bakuren",
+  "name_jp": "忍竜 バクレン",
+  "reading_jp": "忍竜 バクレン",
+  "flavor": "",
+  "illustrator": "song qijin",
+  "art": "../../art/printed/G-BT14_077_en.png",
+  "art_jp": "../../art/printed/G-BT14_077_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 2,
+    "power": 8000,
+    "shield": 5000,
+    "race": 2,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17596#0",
+      "set": {
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002",
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": "0x0",
+        "steps[0].effects[1].action": 65,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].selects[0].zone": "0x40018"
+      },
+      "_note": "Super row 17596#0 (GB1 remap kept), its delayed 'end of that turn' on action 65 (was 25 = end of battle), the opponent's hand (0x40018)",
+      "_close": "exact (65 amount 1 = hidden row 1 at end of turn; forced test test_g_gaps6_end_of_turn_20261130)",
+      "text": "{AUTO}{GB:1}:When this unit is placed on {RC} from hand, if your opponent has no cards in his or her bind zone, your opponent chooses one card from his or her hand, binds it face down, and at the end of that turn, your opponent puts that card into his or her hand.",
+      "text_jp": "{AUTO}{GB:1}：このユニットが手札から{RC}に登場した時、相手のバインドゾーンにカードがないなら、相手は自分の手札から１枚選び、裏でバインドし、そのターンの終了時、相手はそのカードを自分の手札に加える。",
+      "_hand": true
+    },
+    {
+      "from": "super:17596#1",
+      "set": {
+        "steps[0].effects[0].target": "0x4b000e"
+      },
+      "_note": "Super hidden row 17596#1: the opponent's cards bound by this ability -> hand (retail BT05/019 #1)",
+      "_close": "exact (g-gaps-6 forced test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT14_077EN",
+    "base_score": 203
+  }
+}

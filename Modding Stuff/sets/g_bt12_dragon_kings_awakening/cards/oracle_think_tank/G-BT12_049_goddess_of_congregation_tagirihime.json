@@ -1,0 +1,65 @@
+{
+  "code": "G-BT12/049",
+  "id": 24799,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Goddess of Congregation, Tagirihime",
+  "name_jp": "結集の女神 タギリヒメ",
+  "reading_jp": "結集の女神 タギリヒメ",
+  "flavor": "",
+  "illustrator": "xiaji",
+  "art": "../../art/printed/G-BT12_049_en.png",
+  "art_jp": "../../art/printed/G-BT12_049_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 52,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16851#0",
+      "_note": "Super mod row G-BT12/049#0 (their card 16851), imported as is",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {VC}, if the number of cards in your hand is five or less, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{VC}に登場した時、あなたの手札が５枚以下なら、コストを払ってよい。払ったら、１枚引く。",
+      "_hand": true
+    },
+    {
+      "from": "super:16851#1",
+      "_note": "Super mod row G-BT12/049#1 (their card 16851), imported as is; remapped steps[1].selects[0].filter = 8, steps[1].selects[0].filter_value = 61, keyword = 16, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "steps[1].selects[0].filter": 8,
+        "steps[1].selects[0].filter_value": 61,
+        "keyword": 16,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{{VC}}{GB:2} Oracle (Active when you have five or more cards in your hand):[{CB:1}] At the end of your turn, you may pay the cost. If you do, look at four cards from the top of your deck, reveal up to one card with the oracle ability from among them, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}【{VC}】{GB:2}神託（あなたの手札が５枚以上で有効）：[{CB:1}]あなたのターンの終了時、コストを払ってよい。払ったら、あなたの山札の上から４枚見て、神託能力を持つカードを１枚まで公開し、手札に加え、山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT12_049EN",
+    "base_score": 209
+  }
+}

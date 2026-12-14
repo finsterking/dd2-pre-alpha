@@ -1,0 +1,73 @@
+{
+  "code": "G-BT12/087",
+  "id": 24837,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Pulsar, Obstinacy Ox",
+  "name_jp": "刻獣 オビュラシー・オックス",
+  "reading_jp": "刻獣 オビュラシー・オックス",
+  "flavor": "",
+  "illustrator": "funbolt",
+  "art": "../../art/printed/G-BT12_087_en.png",
+  "art_jp": "../../art/printed/G-BT12_087_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 13,
+    "race2": 127,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16888#0",
+      "set": {
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].while_value": 0,
+        "steps[0].effects[0].cond_kind": 0,
+        "steps[0].conditions[0].kind": 1011,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "_note": "Super row 16888#0: CONT VC / RC, your turn: +1000 per face-up G-zone card (918 on cond zone 0x470002)",
+      "_close": "exact (test engine action 918)",
+      "text": "{CONT}{{VC}/{RC}}:During your turn, this unit gets {POWER}1000 for each face up card in your G zone.",
+      "text_jp": "{CONT}【{VC}/{RC}】：あなたのターン中、あなたのＧゾーンの表のカード１枚につき、このユニットの{POWER}1000。",
+      "_hand": true
+    },
+    {
+      "from": "super:16888#1",
+      "_note": "Super mod row G-BT12/087#1 (their card 16888), imported as is; remapped steps[0].effects[0].action = 918, steps[0].effects[0].cond_kind = 0",
+      "set": {
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "{ACT}{{VC}/{RC}}{1/TURN}:[{CB:1}] This unit gets {POWER}1000 for each face up card in your G zone.",
+      "text_jp": "{ACT}【{VC}/{RC}】{1/TURN}：[{CB:1}]あなたのＧゾーンの表のカード１枚につき、そのターン中、このユニットの{POWER}1000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Beast",
+      "Zodiac Time Beast"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT12_087EN",
+    "base_score": 139
+  }
+}

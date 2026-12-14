@@ -1,0 +1,79 @@
+{
+  "code": "G-EB02/073",
+  "id": 26073,
+  "base": "BT05/026",
+  "ability_table": "BT09",
+  "name": "Planting Maiden, Ozu",
+  "name_jp": "栽植の乙女 オズ",
+  "reading_jp": "栽植の乙女 オズ",
+  "flavor": "",
+  "illustrator": "かわすみ",
+  "art": "../../art/printed/G-EB02_073_en.png",
+  "art_jp": "../../art/printed/G-EB02_073_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17242#0",
+      "_note": "Super mod row G-EB02/073#0 (their card 17242), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:17242#1",
+      "_note": "Super mod row G-EB02/073#1 (their card 17242), imported as is; remapped triggers[0].event = 64, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 1, triggers[0].filter2 = 0, triggers[0].filter2_value = 0, triggers[0].filter_value = 26073",
+      "set": {
+        "triggers[0].event": 64,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[0].filter_value": 26073
+      },
+      "text": "Bloom-{AUTO}{{RC}}{1/TURN}:When your other unit with the same card name as this unit is placed on {RC}, this unit gets {POWER}2000 until end of turn.",
+      "text_jp": "開花-{AUTO}【{RC}】{1/TURN}：このユニットと同名のあなたの他のユニットが{RC}に登場した時、そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:17242#2",
+      "_note": "Super mod row G-EB02/073#2 (their card 17242), imported as is; remapped triggers[0].filter2 = 8, triggers[0].filter2_value = 52, triggers[1].filter2 = 8, triggers[1].filter2_value = 52",
+      "set": {
+        "triggers[0].filter2": 8,
+        "triggers[0].filter2_value": 52,
+        "triggers[1].filter2": 8,
+        "triggers[1].filter2_value": 52
+      },
+      "text": "{AUTO}{{RC}}:[{CB:1} & Put this unit into your soul] When your grade 1 or greater card with the bloom ability is placed on {RC}, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}，このユニットをソウルに置く]あなたのグレード１以上の開花能力を持つユニットが{RC}に登場した時、コストを払ってよい。払ったら、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "geb02_073",
+    "base_score": 203
+  }
+}

@@ -7,7 +7,7 @@ mods/shared or mods/):
 
 PACK_CODES (45 cards) = CODES (34 new, mod vintage_pr04, ids 27101-27134, codes.py)
                       + KEPT (5 of vintage_pr: PR/0154 Jetraizer, PR/0155 Daibarrett, PR/0156 Pansy Musketeer, PR/0157 Taping Cat,
-                        PR/0235 Detonix Drill Dragon; D-PR/1347 Kaisergrader, the author's)
+                        PR/0235 Detonix Drill Dragon; D-PR/1347 dropped 2026-11-26: MB/005 Kaisergrader is in CODES now)
                       + FC02_LISTED (5 FC02 EN promos, listed only, specs stay in vintage_fc02: PR/0089EN Binary Star Twin Gunner,
                         PR/0098EN Star-vader Multiverse Dragon, PR/0101EN Chain Blast Dragon, PR/0119EN Gust Blaster Dragon,
                         PR/0126EN Knight of Extravagance Toulouse). Drop FC02_LISTED if a card must sit in one pack only.
@@ -66,12 +66,12 @@ def main():
         raise SystemExit("Close the game first.")
     pack = HERE.parent / "pack"
     cards = {}                                  # the pack's cards live in several mods (vintage_pr04, vintage_pr, vintage_fc02, ...)
-    for cj in sorted((GAME / "mods").glob("*/data/cards.json")):
+    for cj in sorted((GAME / "Modding Stuff" / "source" / "mods").glob("*/data/cards.json")):
         for c in json.loads(cj.read_text(encoding="utf-8-sig")):
             if c["card_number"] in PACK_CODES:
                 cards.setdefault(c["card_number"], c)
     missing = [c for c in PACK_CODES if c not in cards]
-    if missing:                                 # the author's D-PR/1347 is in his data, not a mods/ cards.json: add it by hand then
+    if missing:                                 # every code is in a mods/ cards.json since D-PR/1347 left KEPT (2026-11-26)
         raise SystemExit(f"not in any mods/*/data/cards.json: {missing}")
     with tempfile.TemporaryDirectory(prefix="pr04_pack_") as assets:
         only = Path(assets) / "cards_of_pack.json"

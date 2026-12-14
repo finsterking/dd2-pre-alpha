@@ -52,7 +52,7 @@ class StrideOntoLegion(unittest.TestCase):
             self.assertEqual(g.zone_of(mate), "heart")
             self.assertEqual(g.zone_of(leader), "heart")
             self.assertIsNone(g.legion_of(0))                             # nothing is in Legion while they are hearts
-            self.assertFalse(ip.condition(g, None, {"kind": 1013}, owner=0, holder=None))
+            self.assertFalse(ip.condition(g, None, {"kind": 1093}, owner=0, holder=None))
             self.assertEqual(g.heart_of(gunit), leader)                   # the stronger leader
             self.assertIn(g.card(leader).name, g.names(gunit))
             self.assertNotIn(g.card(mate).name, g.names(gunit) - {g.card(leader).name})
@@ -93,7 +93,7 @@ ROW_SEL = {"zone": 0x360000, "filters": 1, "filter": 19, "filter_value": 3, "num
 
 
 class HeartPick948(unittest.TestCase):
-    """action 948 + the hidden row g_grants.legion_heart_row adds to Legion leaders (user 2026-11-19: "You pick it")."""
+    """action 1948 + the hidden row g_grants.legion_heart_row adds to Legion leaders (user 2026-11-19: "You pick it")."""
 
     def _strode(self, cpu=False):
         g, leader, mate, gunit = StrideOntoLegion._board(None)
@@ -107,10 +107,10 @@ class HeartPick948(unittest.TestCase):
         self.assertTrue(ip.condition(g, f, ROW_COND))                   # leader + mate (the G unit is grade 4)
         self.assertEqual(set(ip.select_cands(g, f, ROW_SEL)), {leader, mate})
         f.sel[0] = [choice]
-        ip.effect(g, f, {"action": 948, "target": 0x1b0000})
+        ip.effect(g, f, {"action": 1948, "target": 0x1b0000})
         return g.heart_of(gunit)
 
-    @ti.covers(("action", 948))
+    @ti.covers(("action", 1948))
     def test_human_picks_the_mate(self):
         with mock.patch.object(ip, "g_test", return_value=True):
             g, leader, mate, gunit = self._strode()

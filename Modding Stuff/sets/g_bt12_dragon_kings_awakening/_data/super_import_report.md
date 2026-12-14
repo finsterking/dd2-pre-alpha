@@ -1,0 +1,50 @@
+# G-BT12 from the Super mod's rows
+
+imported: 152, flagged: 38, hidden imported: 19, hidden flagged: 7, auto: stride grade +2: 3, not in pool: 1
+
+- G-BT12/001 #1 Dragstrider, Luard: 16801#1: action 912 amount 0x401 cond_kind 0x10007: no mapping; cond 808 subject_value 27 count 2 cmp 1: no mapping; numbers our cards never use: action 914
+- G-BT12/003 #1 Excite Battle Sister, Stollen: 16805#1: numbers our cards never use: action 938
+- G-BT12/004 #2 Still Water Festival Deity, Ichikishima: 16806#2: numbers our cards never use: action 914, action 935
+- G-BT12/005 #1 Supremacy True Dragon, Claret Sword Helheim: 16807#1: filter 9 value 0x27004000 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT12/009 hidden row 3: action 905 amount 1 / -7: no mapping; cond 808 subject_value 41 count 3 cmp 5: no mapping
+- G-BT12/010 #1 Midsummer Flower Princess, Lieta: 16812#1: numbers our cards never use: action 909
+- G-BT12/010 hidden row 2: numbers our cards never use: action 902
+- G-BT12/011 #0 Plumeria Flower Maiden, Sharl: 16813#0: 905 on zone 0x10001 with amount2 -6: a select mode, not a count, by hand
+- G-BT12/014 #0 Supremacy Dragon, Claret Sword Dragon Revolt: 16816#0: filter 9 0x29800002 (a card chosen in an earlier step) in steps[3].selects[0]: shape not provable, by hand; their 938 (a count store) in another shape: by hand; numbers our cards never use: action 938
+- G-BT12/016 #1 Stealth Beast, Tamahagane "Metsu": 16818#1: filter 9 value 0x28000002 is not a card id (a Super-only meaning: G sentinels' 0x2000002); numbers our cards never use: cond 369
+- G-BT12/018 #0 Circular Blade of Strong Lightning, Grizel: 16820#0: filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT12/018 #1 Circular Blade of Strong Lightning, Grizel: 16820#1: numbers our cards never use: cond 369
+- G-BT12/018 hidden row 2: numbers our cards never use: action 924
+- G-BT12/020 #1 Chronotiger Gear Glare: 16822#1: action 905 amount 524290 / -1: no mapping
+- G-BT12/021 hidden row 1: count with filter 7 0x22: no mapping, by hand; numbers our cards never use: action 938
+- G-BT12/022 #0 Pulsar, Duplex Dragon: 16824#0: 905 on zone 0x90001 with amount2 -8: a select mode, not a count, by hand
+- G-BT12/023 #1 Maiden of Fertility Governing Lily: 16825#1: their 938 (a count store) in another shape: by hand; their 938 (a count store) in another shape: by hand; 905 on zone 0x10001 with amount2 -6: a select mode, not a count, by hand; numbers our cards never use: action 938
+- G-BT12/026 #1 One Advantage Miko, Nanase: 16828#1: numbers our cards never use: cond 369
+- G-BT12/035 #0 Stealth Dragon, Ungai: 16837#0: numbers our cards never use: action 921, cond 369
+- G-BT12/036 #1 Stealth Beast, Meimoudanuki: 16838#1: numbers our cards never use: cond 369
+- G-BT12/043 #0 Steam Lynx, Adadoapura: 16845#0: cond 808 subject_value 41 count 0 cmp 5: no mapping
+- G-BT12/044 #0 Forward-pressing Gear Tiger: 16846#0: filter 9 value 0x28000003 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT12/045 hidden row 2: action 905 amount 1 / -3: no mapping
+- G-BT12/046 #1 Sacred Tree Dragon, Rainbow Cycle Dragon: 16848#1: event 499 with filter 9 0x780002fc: no mapping (EV499; sub-event 18); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT12/048 #2 Resistant Lemone: 16850#2: filter 9 value 0x2000080 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT12/065 #0 Dragwizard, Enid: 16867#0: cond 802 sub-condition 9: no mapping; numbers our cards never use: cond 369
+- G-BT12/066 #0 Blue Espada Dragon: 16868#0: numbers our cards never use: action 936
+- G-BT12/067 #1 Difarbau: 16869#1: cond 802 sub-condition 9: no mapping
+- G-BT12/070 #1 Stealth Rogue of Repudiation, Yorihira: 16872#1: numbers our cards never use: cond 369
+- G-BT12/074: not in the Super pool
+- G-BT12/082 #1 Hardrod Dracokid: 16883#1: cond 808 subject_value 49 count 0 cmp 5: no mapping; cond 808 subject_value 49 count 0 cmp 5: no mapping
+- G-BT12/087 #0 Pulsar, Obstinacy Ox: 16888#0: numbers our cards never use: cond 369
+- G-BT12/088 #0 Steam Knight, Shulgi: 16889#0: numbers our cards never use: action 914
+- G-BT12/095 #1 Knight of Deliberation, Memoreem: 16896#1: event 499 with filter 9 0x780002fc: no mapping (EV499; sub-event 16); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT12/099 #1 Knight of Prudence, Memoreed: 16900#1: event 499 with filter 9 0x780002fc: no mapping (EV499; sub-event 16); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT12/103 #0 Lupinus Knight: 16904#0: event 499 with filter 9 0x780002fc: no mapping (EV499; sub-event 16); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT12/104 #0 Air Elemental, Bluroon: 16905#0: event 499 with filter 9 0x780002fc: no mapping (EV499; sub-event 17); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT12/S01 #1 Excite Battle Sister, Stollen: 16908#1: numbers our cards never use: action 938
+- G-BT12/S02 #2 Still Water Festival Deity, Ichikishima: 16909#2: numbers our cards never use: action 914, action 935
+- G-BT12/S03 #1 Supremacy True Dragon, Claret Sword Helheim: 16910#1: filter 9 value 0x27004000 is not a card id (a Super-only meaning: G sentinels' 0x2000002)
+- G-BT12/S07 hidden row 3: action 905 amount 1 / -7: no mapping; cond 808 subject_value 41 count 3 cmp 5: no mapping
+- G-BT12/S08 #1 Midsummer Flower Princess, Lieta: 16915#1: numbers our cards never use: action 909
+- G-BT12/S08 hidden row 2: numbers our cards never use: action 902
+- G-BT12/S09 #0 Plumeria Flower Maiden, Sharl: 16916#0: 905 on zone 0x10001 with amount2 -6: a select mode, not a count, by hand
+- G-BT12/S10 #0 Supremacy Dragon, Claret Sword Dragon Revolt: 16917#0: filter 9 0x29800002 (a card chosen in an earlier step) in steps[3].selects[0]: shape not provable, by hand; their 938 (a count store) in another shape: by hand; numbers our cards never use: action 938
+- G-BT12/S12 #1 Chronotiger Gear Glare: 16919#1: action 905 amount 524290 / -1: no mapping

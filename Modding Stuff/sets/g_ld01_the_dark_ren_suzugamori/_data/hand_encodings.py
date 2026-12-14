@@ -114,10 +114,10 @@ def on_legion(super_key, note):
 
 
 OWN = {
-    # gfix-engine E2 (2026-11-21, G test engine gc1.c): action 956 = status 593 on your player card: Stride-cost discards
+    # gfix-engine E2 (2026-11-21, G test engine gc1.c): action 1956 = status 593 on your player card: Stride-cost discards
     # count grade +3 (not bound); VC CONT GB2 (their 984 on the hand -> 956 on 0x260001, the Chronofang 951 shape)
     "G-LD01/003": {0: {"from": "super:5199#0",
-                       "set": at("steps[0].effects[0]", action=956, target="0x260001", amount=0, amount2=0, replace=0,
+                       "set": at("steps[0].effects[0]", action=1956, target="0x260001", amount=0, amount2=0, replace=0,
                                  replace_value=0, duration=0),
                        "_note": "Super row 5199#0 (CONT VC GB2, their 984) -> test engine 956: Stride-cost discards count grade +3",
                        "_close": "exact (956 checks the Blaster G unit: gfix-engine 2026-11-21; G test engine)"}},

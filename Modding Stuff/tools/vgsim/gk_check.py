@@ -191,7 +191,7 @@ def lists(per=2, patches=None, opp="greedy", only=None):
     print(f"think time: {1000 * THINK[0] / max(1, THINK[1]):.2f} ms per decision ({THINK[1]} decisions, opponents' AI included)")
     if errors:
         print("fights that broke:", sum(errors.values()), dict(errors.most_common(6)))
-    out = cdb.WORK / "tools" / "vgsim" / "runs" / ("gk_lists.csv" if not TAG else f"gk_lists_{TAG}.csv")
+    out = cdb.HERE / "runs" / ("gk_lists.csv" if not TAG else f"gk_lists_{TAG}.csv")
     with open(out, "w", newline="", encoding="utf-8") as fh:
         wr = csv.writer(fh)
         wr.writerow(["source", "list", "won", "played"])

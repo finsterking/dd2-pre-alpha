@@ -40,18 +40,37 @@
         "steps[0].effects[1]",
         "steps[0].effects[2]"
       ],
-      "text": "{AUTO}:[{CB:2}-cards with \"Deletor\" in its card name & choose two cards from your hand, and discard them] When this unit is placed on {VC}, you may pay the cost. If you do, delete all of your opponent's vanguards, choose up to two of your opponent's rear-guards, and lock them.",
+      "text": "{AUTO}:[{CB:2}-cards with \"Deletor\" in its card name & choose two cards from your hand, and discard them] When this unit is placed on {VC}, you may pay the cost. If you do, delete all of your opponent's vanguards, choose up to two of your opponent's rear-guards, and lock them. (The deleted unit is turned face down, its power becomes 0 and it loses all text. It turns face up at end of the owner's turn) (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
       "text_jp": "{AUTO}：[{CB:2}-カード名に「根絶者」を含むカード，あなたの手札から２枚選び、捨てる]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、相手のヴァンガードをすべてデリートし、相手のリアガードを２枚まで選び、呪縛する。（デリートされたユニットは裏向きにし、パワーが０でテキストを失う。持ち主のターンの終わりに表に戻る）（呪縛されたカードは、裏向きになり何もできない。持ち主のターンの終わりに表に戻る）",
       "_hand": true
     },
     {
-      "from": "D-BT05/039#1",
+      "from": "BT01/073#0",
       "set": {
-        "keyword": 0
+        "kind": 2,
+        "circle_count": 1,
+        "circle": 1,
+        "keyword": 0,
+        "flags": 0,
+        "triggers[0].join": 1,
+        "triggers[0].event": 12,
+        "triggers[0].scope": 0,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "steps": 1,
+        "steps[0].conditions_count": 0,
+        "steps[0].costs_count": 0,
+        "steps[0].selects_count": 0,
+        "steps[0].effects_count": 1,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 1,
+        "steps[0].effects[0].amount": 2000,
+        "steps[0].effects[0].amount2": 0,
+        "steps[0].effects[0].duration": 2
       },
-      "_note": "reminder text (deleted / locked)",
-      "_close": "reminder (deleted / locked rules text): not an ability, no row needed",
-      "text": "(The deleted unit is turned face down, its power becomes 0 and it loses all text. It turns face up at end of the owner's turn) (The locked card is turned face down, and cannot do anything. It turns face up at end of the owner's turn.)",
+      "_note": "the Super row 5455#1 rebuilt on the BT01/073#0 base (all exe numbers; 5455#1 is not in the importer's row store): AUTO VC, this unit attacks a vanguard (12): this unit +2000 until end of that battle (1, duration 2). The spec's #1 text (reminder) moves to #0; this is the printed 2nd ability",
+      "_close": "exact (retail event 12 + action 1 duration 2)",
+      "text": "{AUTO}{{VC}}:When this unit attacks a vanguard, this unit gets {POWER}2000 until end of that battle.",
       "text_jp": "{AUTO}【{VC}】：このユニットがヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}2000。",
       "_hand": true
     }

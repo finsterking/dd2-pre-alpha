@@ -19,7 +19,7 @@ SET = HERE.parent
 GAME = HERE.parents[3]
 PIPE = HERE.parents[2] / "tools" / "mod_pipeline"
 MOD_ID = "vintage_mt01"
-CARDS = GAME / "mods" / MOD_ID / "data" / "cards.json"
+CARDS = GAME / "Modding Stuff" / "source" / "mods" / MOD_ID / "data" / "cards.json"
 REPRINTS = {"BT10/021": 10021, "TD01/002": 14001, "EB03/033": 19232, "BT01/021": 15020, "BT02/056": 15255,   # vintage_bt10 / retail
             "BT01/042": 15041, "TD01/013": 14008, "BT01/045": 15044, "BT01/046": 15045, "BT01/047": 15046}
 

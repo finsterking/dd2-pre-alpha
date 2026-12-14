@@ -15,7 +15,7 @@ GAME = HERE.parents[2]
 sys.path[:0] = [str(HERE.parent / "donor_modtool")]
 import tbb  # noqa: E402
 
-TEXTS = GAME / "mods" / "shared" / "data" / "shop_texts.json"
+TEXTS = GAME / "Modding Stuff" / "source" / "mods" / "shared" / "data" / "shop_texts.json"
 FILES = {"jp": "table/common/supply/supply_list.mbb", "en": "language/en/table/common/supply/supply_list.mbb"}
 FAN_MADE = (" (fan-made)", "(fan-made)", "（ファンメイド）")
 BREAK = ""
@@ -41,7 +41,7 @@ def apply(data: bytes, lang: str) -> bytes:
 
 
 def main():
-    root = GAME / "mods" / "shared" / "resources"
+    root = GAME / "Modding Stuff" / "source" / "mods" / "shared" / "resources"
     for lang, rel in FILES.items():
         p = root / rel
         old = p.read_bytes()

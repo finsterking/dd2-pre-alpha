@@ -35,12 +35,18 @@
     },
     {
       "from": "super:14881#1",
-      "_note": "Super mod row G-TD10/013#1 (their card 14881), imported as is; remapped steps[0].conditions[0].kind = 1074, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "_note": "Super mod row G-TD10/013#1 (their card 14881), imported as is; remapped steps[0].conditions[0].kind = 1074, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0; events 199 + 34 (join 2) for 'by the effect or cost of your card'",
       "set": {
         "steps[0].conditions[0].kind": 1074,
         "steps[0].conditions[0].count": 0,
-        "steps[0].conditions[0].count_compare": 0
+        "steps[0].conditions[0].count_compare": 0,
+        "triggers[0].event": 199,
+        "triggers[0].join": 2,
+        "triggers[1].event": 34,
+        "triggers[1].join": 2,
+        "triggers[1].index": 1
       },
+      "_close": "exact: events 199 + 34 (join 2) + condition 1074 (from RC)",
       "text": "{AUTO}{GB:1}(Active if you have one or more face up G units in total on your {VC} or G zone):[{CB:1} & Put this card into your soul] When this unit is retired from {RC} for the effect or cost of your card, you may pay the cost. If you do, choose one of your units, and it gets {POWER}5000 until end of turn.",
       "text_jp": "{AUTO}{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットがあるなら有効）：[{CB:1}，このカードをソウルに置く]あなたのカードの、効果かコストで、このユニットが{RC}から退却した時、コストを払ってよい。払ったら、あなたのユニットを１枚選び、そのターン中、{POWER}5000。",
       "_hand": true

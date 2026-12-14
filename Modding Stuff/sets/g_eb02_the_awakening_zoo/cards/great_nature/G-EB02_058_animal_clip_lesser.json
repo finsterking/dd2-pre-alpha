@@ -1,0 +1,110 @@
+{
+  "code": "G-EB02/058",
+  "id": 26058,
+  "base": "BT09/088",
+  "ability_table": "BT09",
+  "name": "Animal Clip Lesser",
+  "name_jp": "アニマルクリップ・レッサー",
+  "reading_jp": "アニマルクリップ・レッサー",
+  "flavor": "",
+  "illustrator": "古賀あずさ",
+  "art": "../../art/printed/G-EB02_058_en.png",
+  "art_jp": "../../art/printed/G-EB02_058_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17227#0",
+      "_note": "Super mod row G-EB02/058#0 (their card 17227), imported as is; remapped triggers[0].event = 946, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 26, triggers[0].filter_value = 20000, steps[0].effects[0].action = 88, steps[0].effects[0].amount = __STATE3__, steps[0].effects[0].duration = 1, steps[0].effects[0].target = 0x210000, steps[0].effects_count = 2, steps[0].effects[1].index = 1, steps[0].effects[1].action = 1949, steps[0].effects[1].target = 0x210000, steps[0].effects[1].amount = 0",
+      "set": {
+        "triggers[0].event": 946,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 26,
+        "triggers[0].filter_value": 20000,
+        "steps[0].effects[0].action": 88,
+        "steps[0].effects[0].amount": 3,
+        "steps[0].effects[0].duration": 1,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].action": 1949,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].amount": 0
+      },
+      "text": "{AUTO}{{RC}}:Success 20000(When your rear-guard's {i:11} becomes 20000 or greater, this unit becomes successful until end of turn)",
+      "text_jp": "{AUTO}【{RC}】：達成20000（あなたのリアガードがパワー20000以上になった時、そのあなたのターン中、このユニットを達成状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:17227#1",
+      "_note": "Super mod row G-EB02/058#1 (their card 17227), imported as is",
+      "set": {
+        "steps[0].effects[1].action": 88
+      },
+      "text": "{AUTO}{{RC}}:When this unit boosts ({i:38}), you may have this unit get {POWER}4000 until end of that battle. If you do, until end of turn, this unit gets \"{AUTO}{{RC}}:At the end of your turn, retire this unit. If you have a face up card in your G zone, and this unit is retired while successful, draw a card, and {CC:1}.\".",
+      "text_jp": "{AUTO}【{RC}】：このユニットがブーストした時、そのバトル中、このユニットの{POWER}4000してよい。そうしたら、そのターン中、このユニットは『{AUTO}【{RC}】：ターンの終了時、このユニットを退却させる。あなたのＧゾーンに表のカードがあり、達成状態で退却したなら、１枚まで引き、{CC:1}。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:17227#2",
+      "_note": "Super mod hidden row G-EB02/058#2 (granted)",
+      "set": {
+        "steps[1].conditions[1].kind": 7,
+        "steps[1].conditions[1].filters": 1,
+        "steps[1].conditions[1].filter": 8,
+        "steps[1].conditions[1].filter_value": 203,
+        "steps[1].conditions[1].count": 1,
+        "steps[1].conditions[1].count_compare": 1,
+        "steps[2].conditions[1].kind": 7,
+        "steps[2].conditions[1].filters": 1,
+        "steps[2].conditions[1].filter": 8,
+        "steps[2].conditions[1].filter_value": 203,
+        "steps[2].conditions[1].count": 1,
+        "steps[2].conditions[1].count_compare": 1
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 203,
+        "kind": 0
+      },
+      "_note": "successful (Success, G-TCB02) marker row: keyword 203",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "geb02_058",
+    "base_score": 209
+  }
+}

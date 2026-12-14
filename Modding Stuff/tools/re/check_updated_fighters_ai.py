@@ -19,7 +19,7 @@ sys.path[:0] = [str(HERE.parent), str(HERE.parent / "donor_modtool"), str(HERE /
 import modtool  # noqa: E402
 import lupa.lua53 as L53  # noqa: E402
 
-MOD = GAME / "mods" / "updated_fighters"
+MOD = GAME / "Modding Stuff" / "source" / "mods" / "updated_fighters"
 FAKE = r"""
 Enum = function(...) local t = {} for i, n in ipairs({...}) do t[n] = i end return t end
 eWentSelect_First = 0

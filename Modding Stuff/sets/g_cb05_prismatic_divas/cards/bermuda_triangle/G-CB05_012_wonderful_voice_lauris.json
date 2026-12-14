@@ -1,0 +1,90 @@
+{
+  "code": "G-CB05/012",
+  "id": 24562,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Wonderful Voice, Lauris",
+  "name_jp": "喝采の美声 ローリス",
+  "reading_jp": "喝采の美声 ローリス",
+  "flavor": "",
+  "illustrator": "碧風羽",
+  "art": "../../art/printed/G-CB05_012_en.png",
+  "art_jp": "../../art/printed/G-CB05_012_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16558#0",
+      "_note": "Super mod row G-CB05/012#0 (their card 16558), imported as is; remapped triggers[0].event = 159, triggers[0].filters = 0, triggers[0].filter = 0, triggers[0].filter_value = 0, steps = 1",
+      "clear": [
+        "steps[1].effects[0]",
+        "steps[1].effects[1]"
+      ],
+      "set": {
+        "triggers[0].event": 159,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps": 1
+      },
+      "text": "{AUTO}{{VC}/{RC}}:Harmony (When your other unit is placed in the same column as this unit, both units become in harmony until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：♪♪（あなたの他のユニットが同じ縦列に登場した時、そのターン中、双方を♪♪状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:16558#1",
+      "set": {
+        "steps[1].conditions[1].kind": 254,
+        "steps[1].conditions[1].filters": 0,
+        "steps[1].conditions[1].filter": 0,
+        "steps[1].conditions[1].filter_value": 0
+      },
+      "_note": "Super row 16558#1: CONT VC / RC GB2, in harmony (filter 8 = 147): +5000; and on VC (254): +1 critical",
+      "_close": "exact (Harmony pieces as G-CB03; g-engine's Harmony recheck pending)",
+      "text": "{CONT}{{VC}/{RC}}{GB:2}:If this unit is in harmony, this unit gets {POWER}5000. Then, if this unit is on {VC}, {CRIT}1.",
+      "text_jp": "{CONT}【{VC}/{RC}】{GB:2}：このユニットが♪♪状態なら、このユニットの{POWER}5000。さらに、{VC}にこのユニットがいるなら、{CRIT}１。",
+      "_hand": true
+    },
+    {
+      "from": "super:16558#2",
+      "_note": "Super mod row G-CB05/012#2 (their card 16558), imported as is",
+      "text": "{AUTO}{{VC}}:[{CB:1} & {SB:1}] When your G unit {i:30}, you may pay the cost. If you do, draw a card, choose up to two of your rear-guards, and return them to your hand.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}，{SB:1}]あなたのＧユニットが{i:30}した時、コストを払ってよい。払ったら、１枚引き、あなたのリアガードを２枚まで選び、手札に戻す。",
+      "_hand": true
+    },
+    {
+      "from": "super:16558#3",
+      "_note": "Super mod hidden row G-CB05/012#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GCB05_012EN",
+    "base_score": 183
+  }
+}

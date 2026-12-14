@@ -1,0 +1,80 @@
+{
+  "code": "G-EB03/025",
+  "id": 26225,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Extreme Battler, Sever-temper",
+  "name_jp": "メチャバトラー ブッタギル",
+  "reading_jp": "メチャバトラー ブッタギル",
+  "flavor": "",
+  "illustrator": "ヨシモト",
+  "art": "../../art/printed/G-EB03_025_en.png",
+  "art_jp": "../../art/printed/G-EB03_025_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17452#0",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].selects_count": 1,
+        "steps[0].selects[0].zone": "0x210000",
+        "steps[0].selects[0].number": 5,
+        "steps[1].selects[0].filters": 1,
+        "steps[1].selects[0].filter": 903,
+        "steps[1].selects[0].filter_value": 0
+      },
+      "_note": "[AUTO](RC) GB1 (keyword 15) when your drive check reveals a grade 3 (303, grade 3). Step 0 select 0 = this unit (mode 5, no prompt). Step 1 'choose one of your opponent's front row rear-guards (0x3000f) with power equal to or less than this unit's power' = our filter 903 (power <= select 0's first card; their 905 -16), retire it",
+      "_close": "exact",
+      "text": "{AUTO}{{RC}}{GB:1}:When your drive check reveals a grade 3 card, choose one of your opponent's front row rear-guards with {i:11} equal to or less than this unit's {i:11} , and retire it.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：あなたのドライブチェックでグレード３のカードがでた時、このユニットのパワー以下のパワーの相手の前列のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "super:17452#1",
+      "_note": "Super mod row G-EB03/025#1 (their card 17452), imported as is; remapped steps[0].conditions[1].filter_value = 419, keyword = 16, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "steps[0].conditions[1].filter_value": 419,
+        "keyword": 16,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "Rush-{AUTO}{{RC}}{GB:2}:When this unit {STAND} due to the effect of your card, if you have a vanguard with \"Victor\" in its card name, this unit gets {POWER}5000 until end of turn.",
+      "text_jp": "闘魂-{AUTO}【{RC}】{GB:2}：あなたのカードの効果で、このユニットが{STAND}した時、あなたの「ビクトール」を含むヴァンガードがいるなら、そのターン中、このユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "geb03_025",
+    "base_score": 209
+  }
+}

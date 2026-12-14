@@ -35,7 +35,7 @@ hand: 94, exact: 1
 ## G-CB03/008 Great Ascent, Liddy (bermuda_triangle, G3)
 - [hand] #0 {AUTO}{{VC}/{RC}}:Harmony (When your other unit is placed in the same column as this unit, both units become in harmony until end of turn)
 - [hand] #1 {CONT}{{VC}}{GB:2}:All of your units in harmony get {POWER}2000.
-- [hand] #2 {AUTO}{{VC}}:[{CB:1} & {SB:1}] When this unit is attacked, you may pay the cost. If you do, choose one of your {RC}. If there is a unit on that {RC}, return tha  -- INEXACT: the call may go to an occupied RC (the old unit is retired), the card says the chosen RC is empty
+- [hand] #2 {AUTO}{{VC}}:[{CB:1} & {SB:1}] When this unit is attacked, you may pay the cost. If you do, choose one of your {RC}. If there is a unit on that {RC}, return tha  -- exact (G test engine piece GC1_P7, in the add-on engine by addon_gpieces.C3_FLAGS)
 
 ## G-CB03/009 Brand-New-PR♥ISM, Garnet (bermuda_triangle, G3)
 - [hand] #0 {AUTO}{{VC}}{LB:4}:When this unit attacks a vanguard, choose up to three cards with "PR♥ISM" in its card name from your hand, and call them to separate {RC}. If
@@ -179,7 +179,7 @@ hand: 94, exact: 1
 
 ## G-CB03/040 Brand-New-PR♥ISM, Sapphire (bermuda_triangle, G0)
 - [hand] #0 {AUTO}:Forerunner
-- [hand] #1 {AUTO}{{RC}}:When your grade 3 or greater unit with "PR♥ISM" in its original card name is placed on {VC}, choose one of your other rear-guards with "PR♥ISM" in   -- INEXACT: the CURRENT name is read (a G unit striding over a PR♥ISM heart also counts)
+- [hand] #1 {AUTO}{{RC}}:When your grade 3 or greater unit with "PR♥ISM" in its original card name is placed on {VC}, choose one of your other rear-guards with "PR♥ISM" in 
 
 ## G-CB03/041 Tiny Precious, May (bermuda_triangle, G0)
 - [hand] #0 {AUTO}:Forerunner

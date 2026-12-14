@@ -1,0 +1,68 @@
+{
+  "code": "G-EB03/036",
+  "id": 26236,
+  "base": "BT04/014",
+  "ability_table": "BT09",
+  "name": "Dimensional Robo, Daimagnel",
+  "name_jp": "次元ロボ ダイマグネル",
+  "reading_jp": "次元ロボ ダイマグネル",
+  "flavor": "",
+  "illustrator": "song qijin",
+  "art": "../../art/printed/G-EB03_036_en.png",
+  "art_jp": "../../art/printed/G-EB03_036_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17463#0",
+      "_note": "Super mod row G-EB03/036#0 (their card 17463), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:17463#1",
+      "_note": "Super mod row G-EB03/036#1 (their card 17463), imported as is",
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC}, you may pay the cost. If you do, choose one of your units with \"Dimensional Robo\" in its card name, and it cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}：[あなたの手札から１枚選び、捨てる]このユニットが{GC}に登場した時、コストを払ってよい。払ったら、あなたの「次元ロボ」を含むユニットを１枚選び、そのバトル中、ヒットされない。",
+      "_hand": true
+    },
+    {
+      "from": "super:17463#2",
+      "_note": "Super mod row G-EB03/036#2 (their card 17463), imported as is; remapped steps[0].effects[0].action = 918, steps[0].effects[0].cond_kind = 0",
+      "set": {
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "{AUTO}:When this unit is placed on {GC}, choose one of your vanguards with \"Dimensional Robo\" in its card name, and it gets {POWER}4000 until end of that battle for each card with \"Dimensional Robo\" in its card name in your soul.",
+      "text_jp": "{AUTO}：このユニットが{GC}に登場した時、あなたの「次元ロボ」を含むヴァンガードを１枚選び、あなたのソウルの「次元ロボ」を含むカード１枚につき、そのバトル中、{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "geb03_036",
+    "base_score": 203
+  }
+}

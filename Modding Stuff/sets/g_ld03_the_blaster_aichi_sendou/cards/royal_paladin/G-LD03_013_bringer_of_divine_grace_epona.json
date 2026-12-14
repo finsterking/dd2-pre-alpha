@@ -1,0 +1,60 @@
+{
+  "code": "G-LD03/013",
+  "id": 24533,
+  "base": "BT01/011",
+  "ability_table": "BT09",
+  "name": "Bringer of Divine Grace, Epona",
+  "name_jp": "天祐の運び手 エポナ",
+  "reading_jp": "天祐の運び手 エポナ",
+  "flavor": "",
+  "illustrator": "安達洋介",
+  "art": "../../art/printed/G-LD03_013_en.png",
+  "art_jp": "../../art/printed/G-LD03_013_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 35,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15966#0",
+      "_note": "Super mod row G-LD03/013#0 (their card 15966), imported as is",
+      "text": "{CONT}:Sentinel(You may only have up to four cards with \"{CONT}:Sentinel\" in a deck.)",
+      "text_jp": "{CONT}：守護者（守護者はデッキに４枚までしか入れることができない）",
+      "_hand": true
+    },
+    {
+      "from": "super:15966#1",
+      "_note": "Super mod row G-LD03/013#1 (their card 15966), imported as is; remapped steps[1].conditions[0].filter_value = 24533",
+      "set": {
+        "steps[1].conditions[0].filter_value": 24533
+      },
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose one of your vanguards that is being attacked, and it cannot be hit until end of that battle. If there is a \"Bringer of Divine Grace, Epona\" in your drop zone, {CC:1}.",
+      "text_jp": "{AUTO}：[あなたの手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされているヴァンガードを１枚選び、そのバトル中、ヒットされない。あなたのドロップゾーンに「天祐の運び手 エポナ」があるなら、{CC:1}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Sylph"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GLD03_013EN",
+    "base_score": 203
+  }
+}

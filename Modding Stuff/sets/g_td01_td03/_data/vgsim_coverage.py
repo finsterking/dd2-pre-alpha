@@ -1,7 +1,7 @@
-"""vgsim coverage of the G-TD01..03 rows (mods/vintage_g_td01_td03, not installed): every code of every row, mirrored / inferred /
-missing (vgsim.inventory's statuses). Needs VGSIM_EXTRA_MODS=vintage_g_td01_td03 (the overlay cache).
+"""vgsim coverage of the G-TD01..03 rows (mods/vintage_g_td01_td02 + vintage_g_td03, not installed): every code of every row, mirrored / inferred /
+missing (vgsim.inventory's statuses). Needs VGSIM_EXTRA_MODS=vintage_g_td01_td02,vintage_g_td03 (the overlay cache).
 
-cd "Modding Stuff/tools" && VGSIM_EXTRA_MODS=vintage_g_td01_td03 python -E -X utf8 ../sets/g_td01_td03/_data/vgsim_coverage.py [--out FILE]
+cd "Modding Stuff/tools" && VGSIM_EXTRA_MODS=vintage_g_td01_td02,vintage_g_td03 python -E -X utf8 ../sets/g_td01_td03/_data/vgsim_coverage.py [--out FILE]
 """
 import collections
 import json
@@ -12,7 +12,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "tools"))
 from vgsim import carddb as cdb, inventory as inv  # noqa: E402
 
-assert "vintage_g_td01_td03" in os.environ.get("VGSIM_EXTRA_MODS", ""), "set VGSIM_EXTRA_MODS=vintage_g_td01_td03"
+assert "vintage_g_td01_td02" in os.environ.get("VGSIM_EXTRA_MODS", ""), "set VGSIM_EXTRA_MODS=vintage_g_td01_td02,vintage_g_td03 (G-TD03 is its own mod)"
 db = cdb.load_db()
 cards = [c for cid, c in sorted(db["cards"].items()) if c.code.split("/")[0] in ("G-TD01", "G-TD02", "G-TD03")]
 rows = covered = 0

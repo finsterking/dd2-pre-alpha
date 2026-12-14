@@ -18,7 +18,7 @@ import lupa.lua53 as lua53  # noqa: E402
 import modtool  # noqa: E402
 
 LOGICAL = "lua/fight_ai/fight_ai_0099.bla"
-OUT = GAME / "mods" / "shared" / "resources" / LOGICAL
+OUT = GAME / "Modding Stuff" / "source" / "mods" / "shared" / "resources" / LOGICAL
 WRAPPER = r'''
 local log = LOGGING and io and io.open("vgdd2_ai_debug.log", "a")
 local function w(...)

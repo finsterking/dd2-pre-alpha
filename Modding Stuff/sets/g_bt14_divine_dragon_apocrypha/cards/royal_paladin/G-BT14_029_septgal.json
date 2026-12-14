@@ -1,0 +1,73 @@
+{
+  "code": "G-BT14/029",
+  "id": 26429,
+  "base": "BT01/002",
+  "ability_table": "BT09",
+  "name": "Septgal",
+  "name_jp": "せぷとがる",
+  "reading_jp": "せぷとがる",
+  "flavor": "",
+  "illustrator": "kutay",
+  "art": "../../art/printed/G-BT14_029_en.png",
+  "art_jp": "../../art/printed/G-BT14_029_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17548#0",
+      "set": {
+        "steps[0].costs[1].filter_value": 416,
+        "steps[0].selects[0].filter": 8,
+        "steps[0].selects[0].filter_value": 57,
+        "steps[0].selects[0].filters": 3,
+        "steps[0].selects[0].filter2": 26,
+        "steps[0].selects[0].filter2_value": 7000,
+        "steps[0].selects[0].filter3": 27,
+        "steps[0].selects[0].filter3_value": 7000
+      },
+      "_note": "placed on VC (1) or placed on RC from hand (19), [SB1 + reveal] you may pay; cost part 2: reveal an Altmile card (part 416) from your hand; 'search your deck for up to one {POWER}7000 card with the brave ability' = filter 8 = 57 and power >= 7000 (26) and <= 7000 (27); call (4), shuffle (12)",
+      "text": "{AUTO}:[{SB:1} & Choose a card with \"Altmile\" in its card name from your hand, and reveal it] When this unit is placed on {VC}, or placed on {RC} from hand, you may pay the cost. If you do, search your deck for up to one {POWER}7000 card with the brave ability, call it to {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}：[{SB:1}，あなたの手札から「アルトマイル」を含むカードを１枚選び、公開する]このユニットが{VC}に登場した時か、手札から{RC}に登場した時、コストを払ってよい。払ったら、あなたの山札からパワー7000の勇敢能力を持つカードを１枚まで探し、{RC}にコールし、山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "super:17548#1",
+      "_note": "Super mod row G-BT14/029#1 (their card 17548), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{{RC}}{GB:1} Brave (Active when you have three or less cards in your hand):When this unit attacks, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}勇敢（あなたの手札が３枚以下で有効）：このユニットがアタックした時、そのバトル中、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT14_029EN",
+    "base_score": 203
+  }
+}

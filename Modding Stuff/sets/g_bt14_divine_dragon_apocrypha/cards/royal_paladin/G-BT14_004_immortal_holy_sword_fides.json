@@ -1,0 +1,124 @@
+{
+  "code": "G-BT14/004",
+  "id": 26404,
+  "base": "BT03/018",
+  "ability_table": "BT09",
+  "name": "Immortal Holy Sword, Fides",
+  "name_jp": "不滅の聖剣 フィデス",
+  "reading_jp": "不滅の聖剣 フィデス",
+  "flavor": "",
+  "illustrator": "風間雷太",
+  "art": "../../art/printed/G-BT14_004_en.png",
+  "art_jp": "../../art/printed/G-BT14_004_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "kind": 3,
+        "circle_count": 1,
+        "circle": 1,
+        "flags": 1,
+        "keyword": 0,
+        "steps": 1,
+        "triggers[0].join": 0,
+        "triggers[0].event": 0,
+        "steps[0].costs_count": 2,
+        "steps[0].costs[0].cost": 65537,
+        "steps[0].costs[1].zone": "0x470003",
+        "steps[0].costs[1].cost": 65564,
+        "steps[0].effects_count": 1,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 18,
+        "steps[0].effects[0].amount": 3,
+        "steps[0].effects[0].duration": 1
+      },
+      "_note": "F4 rules 2026-12-07 (by hand): VC ACT 1/turn, cost CB1 + any face-down G zone card face up (0x470003, cost 0x1001C, G-BT03/007 #1 shape); grants hidden CONT row #3 to this unit until end of turn (18 = AppendContAbility, retail D-BT12/005 #1 -> #3 kind-0 row)",
+      "_close": "exact (the grant; see #3). Checked by the tools, not seen in game",
+      "text": "{ACT}{{VC}}{1/TURN}:[{CB:1} & Choose a face down card from your G zone, and turn it face up] Until end of turn, this unit gets \"{CONT}{{VC}}:If your opponent has only one guardian, the attacks of your units with the brave ability will hit regardless of {i:11} .\".",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{CB:1}，あなたのＧゾーンから裏のカードを１枚選び、表にする]そのターン中、このユニットは『{CONT}【{VC}】：相手のガーディアンが１枚なら、勇敢能力を持つユニットのアタックはパワーに関係なくヒットする。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:17523#2",
+      "_note": "Super mod row G-BT14/004#2 (their card 17523), imported as is; remapped steps[0].conditions[2].filter_value = 416, keyword = 29, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, active_value = 4, steps[0].conditions[2].kind = 5, steps[0].conditions[2].zone = 0x360006",
+      "set": {
+        "steps[0].conditions[2].filter_value": 416,
+        "keyword": 29,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "active_value": 4,
+        "steps[0].conditions[2].kind": 5,
+        "steps[0].conditions[2].zone": "0x360006"
+      },
+      "text": "{AUTO}{{VC}}{GB:4} Brave:When this unit attacks, if you have a heart card with \"Altmile\" in its card name, search your deck for up to three cards, call them to separate {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}【{VC}】{GB:4}勇敢：このユニットがアタックした時、あなたの「アルトマイル」を含むハーツカードがあるなら、山札から３枚まで探し、別々の{RC}にコールし、山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "kind": 0,
+        "circle_count": 1,
+        "circle": 1,
+        "keyword": 0,
+        "steps": 1,
+        "triggers[0].join": 0,
+        "triggers[0].event": 0,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x5f000e",
+        "steps[0].conditions[0].count": 1,
+        "steps[0].conditions[0].count_compare": 5,
+        "steps[0].effects_count": 1,
+        "steps[0].effects[0].target": "0x10001",
+        "steps[0].effects[0].target_filters": 1,
+        "steps[0].effects[0].target_filter": 8,
+        "steps[0].effects[0].target_filter_value": 57,
+        "steps[0].effects[0].action": 194,
+        "steps[0].effects[0].amount": 99
+      },
+      "_note": "F4 rules 2026-12-07: #1's granted CONT (VC, kind 0 as retail granted rows): while the opponent's GC holds exactly one card (kind 7 on 0x5F000E == 1), your units with a Brave row (filter 8 = keyword 57) get 194 amount 99 = status 96 HitNotOpponentGuardianTotalGradeGE: hit check 0x140169880 (attacker's list) hits when the sum of the opponent's guardians' grades < 99, i.e. always",
+      "_close": "INEXACT: filter 8 finds Brave rows with header keyword 57; a 'GB N Brave' row carries the GB keyword (15/16/31/29) instead, so those units are missed. Checked by the tools, not seen in game",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "GBT14_004EN",
+    "base_score": 203
+  }
+}

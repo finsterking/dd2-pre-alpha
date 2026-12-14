@@ -18,8 +18,8 @@ import make_ai_table as ai  # noqa: E402
 import modtool  # noqa: E402
 import tbb  # noqa: E402
 
-TABLES = GAME / "mods" / "shared" / "resources" / "table" / "common" / "deck_recipe"
-ACHIEVEMENT = GAME / "mods" / "dd2_rp_fighters" / "resources" / "table" / "achievement" / "achievement.tbb"
+TABLES = GAME / "Modding Stuff" / "source" / "mods" / "shared" / "resources" / "table" / "common" / "deck_recipe"
+ACHIEVEMENT = GAME / "Modding Stuff" / "source" / "mods" / "dd2_rp_fighters" / "resources" / "table" / "achievement" / "achievement.tbb"
 CHARACTER, AI, COLUMN = 59, 99, 9
 RECIPE, DECK, NATION, SLEEVE, KEY = 294, "tristen_silhouette", 3, 1, "DZ-BT12/008"          # nation 3 = Brandt Gate
 RIDE = ("D-BT11/083", "D-BT11/082", "D-BT11/077", "DZ-BT12/008")                            # G0 first vanguard .. G3

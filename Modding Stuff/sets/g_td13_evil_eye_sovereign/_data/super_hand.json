@@ -1,0 +1,162 @@
+{
+ "G-TD13/002": {
+  "1": {
+   "from": "super:16531#1",
+   "_note": "Super mod row G-TD13/002#1 (their card 16531), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+   "clear": [
+    "steps[0].conditions[0]"
+   ],
+   "set": {
+    "triggers[0].event": 311,
+    "steps[0].effects[0].action": 299
+   }
+  },
+  "2": {
+   "from": "super:16531#2",
+   "_note": "Super mod row G-TD13/002#2 (their card 16531), imported as is"
+  }
+ },
+ "G-TD13/003": {
+  "0": {
+   "from": "super:16532#0",
+   "_note": "Super mod row G-TD13/003#0 (their card 16532), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002; GB gate -> condition 1095 (the game's GB count, VC G unit included; card-fixer 2026-12-05)",
+   "set": {
+    "steps[0].conditions[0].kind": 1095,
+    "steps[0].conditions[0].zone": "0x470002"
+   }
+  }
+ },
+ "G-TD13/004": {
+  "0": {
+   "from": "D-BT05/039#1",
+   "set": {
+    "keyword": 0
+   },
+   "_fallback": true,
+   "_note": "text only: Super row 16533#0 flagged",
+   "_close": "INEXACT: text only (numbers our cards never use: cond 369)"
+  },
+  "1": {
+   "from": "D-BT05/039#1",
+   "set": {
+    "keyword": 0
+   },
+   "_fallback": true,
+   "_note": "text only: Super row 16533#1 flagged",
+   "_close": "INEXACT: text only (event 499 with filter 9 0x780002fc: no mapping (EV499; sub-event 14); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002))"
+  }
+ },
+ "G-TD13/005": {
+  "0": {
+   "from": "super:31439#0",
+   "_note": "Super mod row G-TD13/005#0 (their card 31439), imported as is"
+  },
+  "1": {
+   "from": "super:31439#1",
+   "_note": "Super mod row G-TD13/005#1 (their card 31439), imported as is"
+  }
+ },
+ "_hidden": {
+  "G-TD13/005": [
+   {
+    "from": "super:31439#2",
+    "_note": "Super mod hidden row G-TD13/005#2 (granted)"
+   }
+  ],
+  "G-TD13/002": [
+   {
+    "from": "BT01/073#0",
+    "set": {
+     "circle_count": 1,
+     "circle": 9,
+     "steps[0].effects[0].action": 207
+    },
+    "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)"
+   }
+  ]
+ },
+ "G-TD13/007": {
+  "0": {
+   "from": "D-BT05/039#1",
+   "set": {
+    "keyword": 0
+   },
+   "_fallback": true,
+   "_note": "text only: Super row 16535#0 flagged",
+   "_close": "INEXACT: text only (numbers our cards never use: cond 369)"
+  }
+ },
+ "_flagged": {
+  "16535#0": {
+   "steps[0].conditions[1].filter_value": 470
+  }
+ },
+ "G-TD13/008": {
+  "0": {
+   "from": "super:16536#0",
+   "_note": "Super mod row G-TD13/008#0 (their card 16536), imported as is"
+  }
+ },
+ "G-TD13/009": {
+  "0": {
+   "from": "super:16537#0",
+   "_note": "Super mod row G-TD13/009#0 (their card 16537), imported as is"
+  }
+ },
+ "G-TD13/011": {
+  "0": {
+   "from": "D-BT05/039#1",
+   "set": {
+    "keyword": 0
+   },
+   "_fallback": true,
+   "_note": "text only: Super row 16539#0 flagged",
+   "_close": "INEXACT: text only (numbers our cards never use: cond 369)"
+  }
+ },
+ "G-TD13/012": {
+  "0": {
+   "from": "super:16540#0",
+   "_note": "Super mod row G-TD13/012#0 (their card 16540), imported as is; remapped steps[0].selects[0].filter_value = 470",
+   "set": {
+    "steps[0].selects[0].filter_value": 470
+   }
+  },
+  "1": {
+   "from": "DZ-SS02/009#0",
+   "_note": "retail Masquerade Bunny's CONT hand row (action 206 amount 3): grade +2 while paying for Stride (their action 833)",
+   "_close": "exact: grade 1 + 2 = the retail row's 'as a grade 3'"
+  }
+ },
+ "G-TD13/013": {
+  "0": {
+   "from": "super:16541#0",
+   "_note": "Super mod row G-TD13/013#0 (their card 16541), imported as is"
+  },
+  "1": {
+   "from": "super:16541#1",
+   "_note": "Super mod row G-TD13/013#1 (their card 16541), imported as is"
+  }
+ },
+ "G-TD13/014": {
+  "0": {
+   "from": "super:16542#0",
+   "_note": "Super mod row G-TD13/014#0 (their card 16542), imported as is"
+  },
+  "1": {
+   "from": "D-BT05/039#1",
+   "set": {
+    "keyword": 0
+   },
+   "_fallback": true,
+   "_note": "text only: Super row 16542#1 flagged",
+   "_close": "INEXACT: text only (numbers our cards never use: cond 369)"
+  }
+ },
+ "G-TD13/018": {
+  "0": {
+   "from": "super:16546#0",
+   "_note": "Super mod row G-TD13/018#0 (their card 16546), imported as is"
+  }
+ }
+}

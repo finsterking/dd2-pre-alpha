@@ -1,0 +1,97 @@
+{
+  "code": "G-TB01/006",
+  "id": 27506,
+  "base": "BT09/002",
+  "ability_table": "BT09",
+  "name": "Tsurumaru Kuninaga",
+  "name_jp": "鶴丸国永",
+  "reading_jp": "鶴丸国永",
+  "flavor": "",
+  "illustrator": "©2015 DMMgames/Nitroplus",
+  "art": "../../art/printed/G-TB01_006_en.png",
+  "art_jp": "../../art/printed/G-TB01_006_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 16,
+    "clan": 27,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 45,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:5782#0",
+      "_note": "Super mod row G-TB01/006#0 (their card 5782), imported as is; remapped steps[0].conditions[0].kind = 6, steps[0].conditions[0].zone = 0x20001, steps[0].conditions[0].filters = 1, steps[0].conditions[0].filter = 8, steps[0].conditions[0].filter_value = 204, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[1].conditions[0].kind = 6, steps[1].conditions[0].zone = 0x20001, steps[1].conditions[0].filters = 1, steps[1].conditions[0].filter = 8, steps[1].conditions[0].filter_value = 204, steps[1].conditions[0].count = 0, steps[1].conditions[0].count_compare = 0, steps[2].conditions[0].kind = 6, steps[2].conditions[0].zone = 0x20001, steps[2].conditions[0].filters = 1, steps[2].conditions[0].filter = 8, steps[2].conditions[0].filter_value = 204, steps[2].conditions[0].count = 0, steps[2].conditions[0].count_compare = 0, steps[2].effects[0].action = 88, steps[2].effects[0].amount = __STATE4__, steps[2].effects[0].duration = 1, steps[2].effects[0].target = 0x20001, keyword = 149",
+      "set": {
+        "steps[0].conditions[0].kind": 6,
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 8,
+        "steps[0].conditions[0].filter_value": 204,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[1].conditions[0].kind": 6,
+        "steps[1].conditions[0].zone": "0x20001",
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].filter": 8,
+        "steps[1].conditions[0].filter_value": 204,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 0,
+        "steps[2].conditions[0].kind": 6,
+        "steps[2].conditions[0].zone": "0x20001",
+        "steps[2].conditions[0].filters": 1,
+        "steps[2].conditions[0].filter": 8,
+        "steps[2].conditions[0].filter_value": 204,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].conditions[0].count_compare": 0,
+        "steps[2].effects[0].action": 88,
+        "steps[2].effects[0].amount": 2,
+        "steps[2].effects[0].duration": 1,
+        "steps[2].effects[0].target": "0x20001",
+        "keyword": 149
+      },
+      "text": "{AUTO}{{VC}}Homare (You can only pay the cost for one Homare ability per turn):[{SB:1}] When this unit's attack hits a vanguard, you may pay the cost. If you do, {CC:1}, choose a grade 3 card from your drop zone, and return it to your hand.",
+      "text_jp": "{AUTO}【{VC}】誉（各ターン、あなたは全体で１回だけ誉のコストを払える）：[{SB:1}]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、{CC:1}し、あなたのドロップゾーンからグレード３のカードを１枚選び、手札に戻す。",
+      "_hand": true
+    },
+    {
+      "from": "super:5782#1",
+      "_note": "Super mod row G-TB01/006#1 (their card 5782), imported as is",
+      "text": "{AUTO}{{VC}}:During your turn, when your G unit {i:30}, {SC:1}, choose two of your units, and they get {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】：あなたのターン中、あなたのＧユニットが{i:30}した時、{SC:1}し、あなたのユニットを２枚選び、そのターン中、{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 204,
+        "kind": 0
+      },
+      "_note": "Homare paid this turn (Touken Ranbu) marker row: keyword 204",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Touken Danshi - Tachi"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GTB01_006EN",
+    "base_score": 109
+  }
+}

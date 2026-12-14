@@ -198,3 +198,10 @@ for src in (_super(), _auto_legion(), _g_units(), _with_remaps(OWN)):
 
 HIDDEN = _super_hidden()
 STATS = {}
+
+# g-gaps-6 2026-11-30: "your opponent chooses one of his or her ..." rows from the Super kept their chooser 1 + zone low 0xE.
+# chooser 1 already makes the query the opponent's, and low 0xE flips it back (retail D-BT06/045: chooser 1 + 0x11000e =
+# YOUR Prison), so these chose from the ability owner's side (vgsim: Chaos Breaker Crisis locked its own rear-guard).
+# Retail writes it as chooser 1 + low 0x18 (BT01/035, BT03/002, DZ-BT02/039 ...). SP copies follow via make_sp.
+# Forced test vgsim tests/test_g_gaps6_chooser_20261130.py.
+HAND["G-CMB01/001"][1] = {**HAND["G-CMB01/001"][1], "set": {**HAND["G-CMB01/001"][1].get("set", {}), "steps[2].selects[0].zone": "0x60018"}}

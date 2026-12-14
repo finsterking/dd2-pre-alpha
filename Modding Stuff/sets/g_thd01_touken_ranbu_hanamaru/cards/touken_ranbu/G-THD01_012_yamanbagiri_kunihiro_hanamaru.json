@@ -1,0 +1,61 @@
+{
+  "code": "G-THD01/012",
+  "id": 26812,
+  "base": "BT09/027",
+  "ability_table": "BT09",
+  "name": "Yamanbagiri Kunihiro -Hanamaru-",
+  "name_jp": "山姥切国広 -花丸-",
+  "reading_jp": "山姥切国広 -花丸-",
+  "flavor": "",
+  "illustrator": "©2016 アニメ「刀剣乱舞-花丸-」製作委員会",
+  "art": "../../art/printed/G-THD01_012_en.png",
+  "art_jp": "../../art/printed/G-THD01_012_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 16,
+    "clan": 27,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 43,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16931#0",
+      "set": {
+        "steps[0].conditions[1].filter_value": 531,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x25000e",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 907,
+        "steps[0].conditions[0].filter_value": 2,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "_note": "Super row 16931#0: attacks (3) or boosts (7), the attacked unit is a vanguard (kind 5 on 0x25000e, filter 907 = 2) and a grade 3+ Hanamaru vanguard: +2000 until end of that battle",
+      "_close": "exact",
+      "text": "{AUTO}{{RC}}:When this unit attacks or boosts, if the attack is attacking the vanguard and you have a grade 3 or greater vanguard with \"Hanamaru\" in its card name, this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがアタックかブーストした時、そのアタックがヴァンガードにアタックしており、あなたの「花丸」を含むグレード３以上のヴァンガードがいるなら、そのバトル中、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Touken Danshi - Uchigatana"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "",
+    "base_score": 109
+  }
+}

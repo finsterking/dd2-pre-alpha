@@ -1,0 +1,63 @@
+{
+  "code": "G-TB01/008",
+  "id": 27508,
+  "base": "BT09/002",
+  "ability_table": "BT09",
+  "name": "Taroutachi",
+  "name_jp": "太郎太刀",
+  "reading_jp": "太郎太刀",
+  "flavor": "",
+  "illustrator": "©2015 DMMgames/Nitroplus",
+  "art": "../../art/printed/G-TB01_008_en.png",
+  "art_jp": "../../art/printed/G-TB01_008_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 16,
+    "clan": 27,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 44,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:5784#1",
+      "_note": "Super mod row G-TB01/008#1 (their card 5784), imported as is; remapped steps[1].conditions[0].filter_value = 524, steps[0].effects[0].target_filter_value = 148, steps[1].conditions[0].kind = 5, steps[1].conditions[0].zone = 0x360006",
+      "set": {
+        "steps[1].conditions[0].filter_value": 524,
+        "steps[0].effects[0].target_filter_value": 148,
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[0].zone": "0x360006"
+      },
+      "text": "{CONT}{{VC}}:During your turn, all of your rear-guards with the Shinken Hissatsu ability in the front row get {POWER}3000, and if you have a heart card with \"Jiroutachi\" in its card name, this unit gets {POWER}5000.",
+      "text_jp": "{CONT}【{VC}】：あなたのターン中、あなたの前列の真剣必殺の能力を持つリアガードすべての{POWER}3000し、あなたのカード名に「次郎太刀」を含むハーツカードがあるなら、このユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Touken Danshi - Ootachi"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GTB01_008EN",
+    "base_score": 109
+  }
+}

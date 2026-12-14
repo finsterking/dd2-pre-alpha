@@ -1,0 +1,62 @@
+{
+  "code": "G-BT13/042",
+  "id": 25842,
+  "base": "BT09/009",
+  "ability_table": "BT09",
+  "name": "Six Flowers of Phantasms, Shirayuki",
+  "name_jp": "幻夢の六花 シラユキ",
+  "reading_jp": "幻夢の六花 シラユキ",
+  "flavor": "",
+  "illustrator": "伊咲ウタ",
+  "art": "../../art/printed/G-BT13_042_en.png",
+  "art_jp": "../../art/printed/G-BT13_042_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 20,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17084#0",
+      "_note": "Super mod row G-BT13/042#0 (their card 17084), imported as is",
+      "text": "{CONT}Deck/Hand:This card is also regarded as \"Fantasy Petal Storm, Shirayuki\".",
+      "text_jp": "{CONT}【山札/手札】：このカードは「夢幻の風花 シラユキ」としても扱う。",
+      "_hand": true
+    },
+    {
+      "from": "super:17084#1",
+      "_note": "Super mod row G-BT13/042#1 (their card 17084), imported as is; remapped steps[0].effects[0].cond_filter_value = 430, steps[0].effects[0].action = 918, steps[0].effects[0].cond_kind = 0",
+      "set": {
+        "steps[0].effects[0].cond_filter_value": 430,
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "{AUTO}{{VC}}:[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] When this unit attacks or is attacked, you may pay the cost. If you do, choose one of your opponent's vanguards, and it gets {i:11}10000 until end of that battle for each of your units with \"Shirayuki\" in its card name. (The value may even be negative)",
+      "text_jp": "{AUTO}【{VC}】：[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]このユニットがアタックするかアタックされた時、コストを払ってよい。払ったら、相手のヴァンガードを１枚選び、あなたの「シラユキ」を含むユニット１枚につき、そのバトル中、{i:11}10000。（マイナスの値にもなる）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Ghost"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT13_042EN",
+    "base_score": 209
+  }
+}

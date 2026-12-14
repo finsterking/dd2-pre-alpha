@@ -1,0 +1,78 @@
+{
+  "code": "G-BT13/017",
+  "id": 25817,
+  "base": "TD05/018",
+  "ability_table": "BT09",
+  "name": "Liberator, Shaggy Rabbit",
+  "name_jp": "解放者 シャギー・ラビット",
+  "reading_jp": "解放者 シャギー・ラビット",
+  "flavor": "",
+  "illustrator": "TODEE",
+  "art": "../../art/printed/G-BT13_017_en.png",
+  "art_jp": "../../art/printed/G-BT13_017_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 2,
+    "trigger": 4
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17059#0",
+      "set": {
+        "triggers[0].event": 1963,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[0].subject": 0,
+        "steps[0].conditions[0].subject_value": 0
+      },
+      "_note": "Super row 17059#0 on event 1963 (discarded for a G guardian's call cost), no name filter",
+      "_close": "exact (event 1963, gc1.c G guardian package)",
+      "text": "{AUTO}:[Bind this card face up & Choose another card with \"{i:4}Heal\" from your drop zone, and bind it face up] When this card is discarded for the cost of calling a [G Guardian], you may pay the cost. If you do, {CC:1} or {SC:1}.",
+      "text_jp": "{AUTO}：[このカードを表でバインドする，あなたのドロップゾーンから他の{i:4}を１枚選び、表でバインドする]【Ｇガーディアン】をコールするコストで、このカードを手札から捨てた時、コストを払ってよい。払ったら、{CC:1}か{SC:1}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Heal",
+    "rar": "RR",
+    "img": "GBT13_017EN",
+    "base_score": 223
+  },
+  "choices": [
+    {
+      "ability": 0,
+      "step": 0,
+      "options": [
+        {
+          "en": "Counter Charge 1.",
+          "jp": "カウンターチャージ１"
+        },
+        {
+          "en": "Soul Charge 1.",
+          "jp": "ソウルチャージ１"
+        }
+      ]
+    }
+  ]
+}

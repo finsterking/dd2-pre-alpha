@@ -1,0 +1,69 @@
+{
+  "code": "G-TD14/011",
+  "id": 24711,
+  "base": "EB02/004",
+  "ability_table": "BT09",
+  "name": "Chouchou, Clenes",
+  "name_jp": "Chouchou クレネス",
+  "reading_jp": "Chouchou クレネス",
+  "flavor": "",
+  "illustrator": "花咲まひる",
+  "art": "../../art/printed/G-TD14_011_en.png",
+  "art_jp": "../../art/printed/G-TD14_011_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16791#0",
+      "set": {
+        "steps[1].selects[0].filter_value": 509,
+        "steps[1].effects_count": 2,
+        "steps[2].selects[0].number": "0x10001"
+      },
+      "clear": [
+        "steps[1].effects[2]"
+      ],
+      "_note": "Super row 16791#0: placed on RC from hand: look at seven, a Tirua (part 509) to hand, shuffle; if one went to hand (cond 19): discard",
+      "_close": "INEXACT: discards one card, not 'one or more cards with a total grade of 3 or more'",
+      "text": "{AUTO}:When this unit is placed on {RC} from hand, look at seven cards from the top of your deck, reveal up to one card with \"Tirua\" in its card name from among them, put it into your hand, and shuffle your deck. If you put a card into your hand, choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them.",
+      "text_jp": "{AUTO}：このユニットが手札から{RC}に登場した時、あなたの山札の上から７枚見て、「ティルア」を含むカードを１枚まで公開し、手札に加え、山札をシャッフルする。１枚加えたら、あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる。",
+      "_hand": true
+    },
+    {
+      "from": "super:16791#1",
+      "_note": "Super mod row G-TD14/011#1 (their card 16791), imported as is; remapped steps[0].conditions[0].filter_value = 509",
+      "set": {
+        "steps[0].conditions[0].filter_value": 509
+      },
+      "text": "{AUTO}{{RC}}:[{SB:1} & Put this unit on the bottom of your deck] At the end of your turn, if you have a vanguard with \"Tirua\" in its card name, you may pay the cost. If you do, {CC:1}.",
+      "text_jp": "{AUTO}【{RC}】：[{SB:1}，このユニットを山札の下に置く]あなたのターンの終了時、あなたの「ティルア」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、{CC:1}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD14_011EN",
+    "base_score": 203
+  }
+}

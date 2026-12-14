@@ -1,0 +1,122 @@
+{
+  "code": "G-FC04/038",
+  "id": 25338,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Darkness that Lights Up Demise, Lacus Carina",
+  "name_jp": "終焉に灯る闇 ラクスカリーナ",
+  "reading_jp": "終焉に灯る闇 ラクスカリーナ",
+  "flavor": "",
+  "illustrator": "やまだ六角",
+  "art": "../../art/printed/G-FC04_038_en.png",
+  "art_jp": "../../art/printed/G-FC04_038_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 28,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16122#0",
+      "_note": "Super mod row G-FC04/038#0 (their card 16122), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "[G Guardian](Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "【Ｇガーディアン】（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンに表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[あなたの手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "kind": 2,
+        "circle_count": 0,
+        "circle": 0,
+        "triggers[0].join": 1,
+        "triggers[0].event": 6,
+        "keyword": 15,
+        "flags": 65536,
+        "steps": 2,
+        "steps[0].conditions_count": 0,
+        "steps[0].costs_count": 2,
+        "steps[0].costs[0].cost": 65537,
+        "steps[0].costs[1].zone": 4653059,
+        "steps[0].costs[1].filters": 1,
+        "steps[0].costs[1].filter": 919,
+        "steps[0].costs[1].filter_value": 0,
+        "steps[0].costs[1].cost": 65564,
+        "steps[0].selects_count": 2,
+        "steps[0].selects[0].zone": 2162688,
+        "steps[0].selects[0].number": 65537,
+        "steps[0].selects[1].zone": 196609,
+        "steps[0].selects[1].number": 196609,
+        "steps[0].selects[1].chooser": 256,
+        "steps[0].effects_count": 0,
+        "steps[1].conditions_count": 1,
+        "steps[1].conditions[0].kind": 7,
+        "steps[1].conditions[0].zone": 1835008,
+        "steps[1].conditions[0].count": 1,
+        "steps[1].conditions[0].count_compare": 1,
+        "steps[1].costs_count": 0,
+        "steps[1].selects_count": 1,
+        "steps[1].selects[0].zone": 196632,
+        "steps[1].selects[0].filters": 1,
+        "steps[1].selects[0].filter": 907,
+        "steps[1].selects[0].filter_value": 100,
+        "steps[1].selects[0].number": 62849025,
+        "steps[1].selects[0].chooser": 1,
+        "steps[1].effects_count": 2,
+        "steps[1].effects[0].target": 1835008,
+        "steps[1].effects[0].action": 242,
+        "steps[1].effects[1].target": 1769472,
+        "steps[1].effects[1].action": 242
+      },
+      "_note": "G guardian AUTO GB1, placed on GC (6), may pay [CB1 + a face-down G guardian face up]. Step 0: select 0 = this unit (a fixed pick: it keeps select 0 free for step 1), select 1 = up to three of your rear-guards. Step 1 (one or more chosen): your opponent (chooser 1) chooses as many of their back-row units (0x30018 + filter 907 mask 0x64 = BC / BL / BR) as you chose (select count 959 = the cards condition 0 of step 1 finds = step 0's select 1), then yours (0x1c0000) and theirs (0x1b0000) are locked (242). The locks come after the count: a locked card leaves the chosen list (vgsim _purge_moved_chosen = the exe's ability_select_state)",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "_close": "near: your units are locked after your opponent chose, and the count is the rear-guards you chose (a unit that cannot be locked still counts)",
+      "text": "{AUTO}{GB:1}:[{CB:1} & Choose a face down G guardian from your G zone, and turn it face up] When this unit is placed on {GC}, you may pay the cost. If you do, choose up to three of your rear-guards, lock them, and your opponent chooses one of his or her units in the back row for each card that was locked, and locks them.",
+      "text_jp": "{AUTO}{GB:1}：[{CB:1}，あなたのＧゾーンから裏の【Ｇガーディアン】を１枚選び、表にする]このユニットが{GC}に登場した時、コストを払ってよい。払ったら、あなたのリアガードを３枚まで選び、呪縛し、呪縛されたカード１枚につき、相手は自分の後列のユニットを１枚選び、呪縛する。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyberoid"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "RRR",
+    "img": "gfc04_038",
+    "base_score": 119
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "code": "G-BT14/079",
+  "id": 26479,
+  "base": "BT01/069",
+  "ability_table": "BT09",
+  "name": "Stealth Dragon, Ouzai",
+  "name_jp": "忍竜 オウザイ",
+  "reading_jp": "忍竜 オウザイ",
+  "flavor": "",
+  "illustrator": "HMK84",
+  "art": "../../art/printed/G-BT14_079_en.png",
+  "art_jp": "../../art/printed/G-BT14_079_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 2,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17598#0",
+      "set": {
+        "steps[0].conditions[0].kind": 1011,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].zone": "0x25000e",
+        "steps[0].conditions[1].filters": 1,
+        "steps[0].conditions[1].filter": 907,
+        "steps[0].conditions[1].filter_value": 2,
+        "steps[0].conditions[1].kind": 5
+      },
+      "_note": "'When other dominated units attack' (302, as the built 076 / 078 / 080) 'a vanguard' = kind 5 on 0x25000e (the opponent's units being attacked) + filter 907 = 2 (on VC) 'during your turn' (1011); [SB1] you may pay: that unit +3000 until end of that battle; step 2 'if you have a grade 4 vanguard' (0x20001, filter 18 = 4): this unit +3000 until end of turn",
+      "text": "{AUTO}{{RC}}:[{SB:1}] When other dominated units attack a vanguard during your turn, you may pay the cost. If you do, that unit gets {POWER}3000 until end of that battle. If you have a grade 4 vanguard, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】：[{SB:1}]あなたのターン中、支配されている他のユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、そのバトル中、そのユニットの{POWER}3000。あなたのグレード４のヴァンガードがいるなら、そのターン中、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT14_079EN",
+    "base_score": 203
+  }
+}

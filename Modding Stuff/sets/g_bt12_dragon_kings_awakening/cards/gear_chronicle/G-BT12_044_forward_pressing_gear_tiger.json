@@ -1,0 +1,90 @@
+{
+  "code": "G-BT12/044",
+  "id": 24794,
+  "base": "BT09/042",
+  "ability_table": "BT09",
+  "name": "Forward-pressing Gear Tiger",
+  "name_jp": "推し進めるギアタイガー",
+  "reading_jp": "推し進めるギアタイガー",
+  "flavor": "",
+  "illustrator": "Moopic",
+  "art": "../../art/printed/G-BT12_044_en.png",
+  "art_jp": "../../art/printed/G-BT12_044_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 13,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "kind": 2,
+        "circle_count": 0,
+        "circle": 0,
+        "triggers[0].join": 1,
+        "triggers[0].event": 128,
+        "flags": 65536,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 908,
+        "triggers[0].filter_value": 2147483390,
+        "steps": 1,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": 131073,
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 2,
+        "steps[0].conditions[0].filter_value": 487,
+        "steps[0].costs_count": 1,
+        "steps[0].costs[0].zone": 1638401,
+        "steps[0].costs[0].grade": 1,
+        "steps[0].costs[0].cost": 65545,
+        "steps[0].selects_count": 0,
+        "steps[0].effects_count": 1,
+        "steps[0].effects[0].target": 1,
+        "steps[0].effects[0].action": 7,
+        "steps[0].effects[0].amount": 1
+      },
+      "_note": "AUTO, this card is bound (128) and its previous position was NOT the deck (our trigger filter 908, mask of every position but bit 8; the importer's 0x800100 = 'from the deck', its NOT flag is not read), a Chronofang vanguard, may pay [bind the top card of your deck face up]: Soul Charge 1",
+      "_close": "near: 128 also fires for a face-down bind (no G-era card binds a Gear Tiger face down from hand / RC)",
+      "text": "{AUTO}:[Bind the top card of your deck face up] When this card is bound face up not from your deck, if you have a vanguard with \"Chronofang\" in its card name, you may pay the cost. If you do, {SC:1}.",
+      "text_jp": "{AUTO}：[あなたの山札の上から１枚を表でバインドする]このカードが山札以外から表でバインドされた時、あなたの「クロノファング」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、{SC:1}。",
+      "_hand": true
+    },
+    {
+      "from": "super:16846#1",
+      "_note": "Super mod row G-BT12/044#1 (their card 16846), imported as is; remapped steps[0].conditions[0].filter_value = 487, steps[0].effects[0].action = 918, steps[0].effects[0].cond_kind = 0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 487,
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "{AUTO}{GB:2}:When this unit is placed on {RC}, if you have a vanguard with \"Chronofang\" in its card name, this unit gets {POWER}1000 until end of turn for each card in your bind zone.",
+      "text_jp": "{AUTO}{GB:2}：このユニットが{RC}に登場した時、あなたの「クロノファング」を含むヴァンガードがいるなら、あなたのバインドゾーン１枚につき、そのターン中、このユニットの{POWER}1000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gear Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT12_044EN",
+    "base_score": 139
+  }
+}

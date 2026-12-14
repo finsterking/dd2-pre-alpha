@@ -217,6 +217,19 @@ OWN["G-RC01/013"] = {
     1: _arc1,
 }
 
+# g-gaps 2026-11-30 (helper h-misc, lead g-gaps-4): hand rows proven by forced tests (vgsim tests/test_g_gaps_rc01_20261129.py;
+# report bench_ggaps/rows/g_rc01_revival_collection_report.md). 
+import g_gaps_rows as _GH   # noqa: E402
+_GH_SKIP = set()
+_GH_ONLY = ''
+for _c, _e in _GH.ROWS.items():
+    if _GH_ONLY and not _c.startswith(_GH_ONLY):
+        continue
+    OWN.setdefault(_c, {}).update({_i: _r for _i, _r in _e.items() if f"{_c}#{_i}" not in _GH_SKIP})
+for _t, _b in getattr(_GH, "TWINS", {}).items():
+    if _b in _GH.ROWS and (not _GH_ONLY or _b.startswith(_GH_ONLY)):
+        OWN.setdefault(_t, {}).update({_i: _r for _i, _r in _GH.ROWS[_b].items() if f"{_b}#{_i}" not in _GH_SKIP})
+
 HAND = {}
 for src in (_super(), _auto_legion(), _g_units(), _with_remaps(OWN)):
     for code, encs in src.items():
@@ -251,6 +264,10 @@ def _source_rows():
 
 
 _source_rows()
+# g-gaps-5 2026-11-30: the g-gaps proven rows win over a reprint source's rows (_source_rows replaced 002 / 014 / 017 with the
+# pr06 promos' text rows, so 0.1.3 shipped them text only although un-parked; commander re-parked them for 1.8.34-T)
+for _c, _e in _with_remaps({_c: OWN[_c] for _c in list(_GH.ROWS) + list(getattr(_GH, "TWINS", {})) if _c in OWN}).items():
+    HAND.setdefault(_c, {}).update(_e)
 # 026 Mike the Shipwright: up to sixteen in a deck = card stat deck_limit 16 (master +0x64) + the no-effect text row, as
 # G-BT06/042 / BT11/102 (the pr06 source PR/0481 still has the Super text row and no deck_limit: reported 2026-11-26)
 HAND["G-RC01/026"][0] = {"from": "D-BT03/094#1", "_note": "the 16-copies text row (kind 1, no effect); limit = stat deck_limit 16",
@@ -264,3 +281,10 @@ HAND["G-RC01/002"][1] = {"from": "DZ-BT06/044#0", "set": {"steps": 1},
                          "_note": "DZ-BT06/044#0 step 0 only: action 389 on this card (status 215); its step 1 (token Momokke) cleared",
                          "_close": "INEXACT: action 389 (status 215) stops the normal call only; a call by another card's effect "
                                    "(superior call) is not stopped (vgsim's exe reading, Game.can_call)"}
+
+# card-fixer 2026-12-03 (vgsim lead 2 grade-low guard): the exe reads a selector's grade / grade_compare only through some
+# zone lows (zone_low_qualifiers 0x1400b5f50: 9, 0x11, 0x1B ...); with low 0 / 1 / 6 / 0xE the grade test is dropped.
+# "if that card is a grade 3" was true for any card: grade filter 22 (= 3) on the chosen card (retail DZ-BT01/120#0: condition 0x1b0000 + filter 0x10013)
+HAND["G-RC01/038"][0] = {**HAND["G-RC01/038"][0], "set": {**HAND["G-RC01/038"][0].get("set", {}),
+    "steps[1].conditions[0].filters": 1, "steps[1].conditions[0].filter": "0x10016", "steps[1].conditions[0].filter_value": 3,
+    "steps[1].conditions[0].grade": 0, "steps[1].conditions[0].grade_compare": 0}}

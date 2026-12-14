@@ -54,7 +54,7 @@ def merge(mod_dir: Path, shared: Path, dry_run: bool = False) -> list[str]:
 def main():
     p = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     p.add_argument("mod_dir", type=Path)
-    p.add_argument("--shared", type=Path, default=GAME / "mods" / "shared" / "resources")
+    p.add_argument("--shared", type=Path, default=GAME / "Modding Stuff" / "source" / "mods" / "shared" / "resources")
     p.add_argument("--dry-run", action="store_true")
     args = p.parse_args()
     print("\n".join(merge(args.mod_dir, args.shared, args.dry_run)))

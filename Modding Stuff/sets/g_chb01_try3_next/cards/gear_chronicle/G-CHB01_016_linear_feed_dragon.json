@@ -28,11 +28,13 @@
   "abilities": [
     {
       "from": "super:14905#0",
-      "_note": "Super mod row G-CHB01/016#0 (their card 14905), imported as is; remapped steps[0].conditions[0].filter_value = 24131, steps[0].conditions[1].filter_value = 24131",
       "set": {
         "steps[0].conditions[0].filter_value": 24131,
-        "steps[0].conditions[1].filter_value": 24131
+        "steps[0].conditions[1].filter_value": 24131,
+        "steps[0].conditions[0].zone": "0x360006"
       },
+      "_note": "Super row 14905#0: Grey Exhaust Dragon (24131) on the VC circle (heart too, 0x360006) OR in the soul",
+      "_close": "exact",
       "text": "{AUTO}{{RC}}:When this unit attacks a vanguard, if you have a \"Grey Exhaust Dragon\" on your {VC} or in your soul, this unit gets {POWER}2000 until end of that battle.",
       "text_jp": "{AUTO}【{RC}】：このユニットがヴァンガードにアタックした時、あなたの、{VC}かソウルに「グレイエギゾス・ドラゴン」があるなら、そのバトル中、このユニットの{POWER}2000。",
       "_hand": true
@@ -40,37 +42,28 @@
     {
       "from": "super:14905#1",
       "entries": {
-        "steps[0].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
-        "steps[0].selects[0]": "D-LBT04/007#1:steps[0].selects[0]",
         "steps[0].effects[0]": "BT04/002#0:steps[0].effects[1]",
-        "steps[0].effects[1]": "BT04/002#0:steps[0].effects[1]",
-        "steps[0].effects[2]": "BT09/012#1:steps[0].effects[0]"
+        "steps[0].effects[1]": "BT09/012#1:steps[0].effects[0]"
       },
       "set": {
-        "steps[0].conditions[0].kind": 7,
-        "steps[0].conditions[0].zone": "0x40001",
-        "steps[0].conditions[0].filters": 1,
-        "steps[0].conditions[0].filter": 2,
-        "steps[0].conditions[0].filter_value": 53,
-        "steps[0].conditions[0].count": 2,
-        "steps[0].conditions[0].count_compare": 1,
-        "steps[0].selects[0].zone": "0x40001",
-        "steps[0].selects[0].filters": 1,
-        "steps[0].selects[0].filter": 2,
-        "steps[0].selects[0].filter_value": 53,
-        "steps[0].selects[0].filter2": 0,
-        "steps[0].selects[0].filter2_value": 0,
-        "steps[0].selects[0].number": "0x20001",
-        "steps[0].selects[0].place": 0,
-        "steps[0].selects[0].chooser": 256,
-        "steps[0].effects[0].target": "0x1b0000",
-        "steps[0].effects[0].action": 105,
+        "steps[0].conditions_count": 0,
+        "steps[0].selects_count": 0,
+        "steps[0].costs_count": 1,
+        "steps[0].costs[0].zone": "0x40001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 53,
+        "steps[0].costs[0].cost": 131083,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[0].target": 1,
+        "steps[0].effects[0].action": 12,
+        "steps[0].effects[0].amount": 0,
         "steps[0].effects[1].target": 1,
-        "steps[0].effects[1].action": 12,
-        "steps[0].effects[2].amount": 2
+        "steps[0].effects[1].action": 5,
+        "steps[0].effects[1].amount": 2
       },
-      "_note": "ACT RC 1/turn: two Chronojet (part 53) in hand -> choose two, return them to the deck (105), shuffle, draw two",
-      "_close": "INEXACT: the two Chronojet cards go back as an effect after a 'two in hand' check, not as a cost, and are not revealed",
+      "_note": "ACT RC 1/turn [choose two Chronojet (part 53) from your hand and put them into the deck: cost type 11 x2 on the hand] shuffle (12), draw two (5)",
+      "_close": "near: the two cards are not revealed (the cost's name filter already proves they are Chronojet; only the opponent's sight of them is missing)",
       "text": "{ACT}{{RC}}{1/TURN}:[Choose two cards with \"Chronojet\" in their card names from your hand, reveal them, and return them to your deck] Shuffle your deck, and draw two cards.",
       "text_jp": "{ACT}【{RC}】{1/TURN}：[あなたの手札から「クロノジェット」を含むカードを２枚選び、公開し、山札に戻す]あなたの山札をシャッフルし、２枚引く。",
       "_hand": true

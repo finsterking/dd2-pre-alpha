@@ -35,7 +35,8 @@ BUILD = ["fix_texts", "apply_preview", "apply_same_shape", "apply_hand", "make_s
          "vgsim_visual", "vgsim_describe", "vgsim_exe_selects", "vgsim_exe_triggers", "vgsim_exe_trigfilters", "vgsim_exe_conditions"]   # faces + text markup; rows read back to text vs the printed text (2026-11-09)
 VGSIM = ["name_parts",     # '"X" in its card name' as both installs match it, incl. the add-on's one text per part (2026-11-11, Deletor)
          "vgsim_coverage", "vgsim_checks", "fights", "fights_legion", "hunt_report", "hunt_report_legion",
-         "text_gate"]      # G sets: FAILS on a text-only / TODO row not parked with a reason (text_only_gate.py, 2026-11-21)
+         "text_gate",      # G sets: FAILS on a text-only / TODO row not parked with a reason (text_only_gate.py, 2026-11-21)
+         "never_fired"]    # G sets: WARNING list of built AUTO / ACT rows that never fired in the hunts (never_fired.py, 2026-11-30)
 # lines of a step's output shown on screen (the rest stays in its log); detail lines ("  ...") are diffed instead
 KEY = {
     "coverage": r"^\S.*\d",
@@ -56,13 +57,14 @@ KEY = {
     "hunt_report": r"decks, .* fights|never completed|known gaps",
     "hunt_report_legion": r"decks, .* fights|never completed|known gaps",
     "text_gate": r"^text-only gate:",
+    "never_fired": r"^never fired:",
 }
 
 
 def mod_path(m):
     """mods/<m>, or Modding Stuff/output/test_mods/<m> for a set built for vgsim only (kept out of mods/: every install builds
     presets from what is in mods/; 2026-11-13, G-BT01)"""
-    p = WORK.parent / "mods" / m
+    p = WORK.parent / "Modding Stuff" / "source" / "mods" / m
     return p if p.exists() or not (WORK / "output" / "test_mods" / m).exists() else WORK / "output" / "test_mods" / m
 
 
@@ -79,6 +81,8 @@ def command(step, data, a):
               "hunt_report_legion": "vgsim_hunt_report"}.get(step, step)
     if step == "text_gate":
         return py + [str(TOOLS / "mod_pipeline" / "text_only_gate.py"), "--set", data.parent.name] if data.parent.name.startswith("g_") else None
+    if step == "never_fired":
+        return py + [str(TOOLS / "mod_pipeline" / "never_fired.py"), "--set", data.parent.name] if data.parent.name.startswith("g_") else None
     if step == "name_parts":
         return py + [str(TOOLS / "mod_pipeline" / "check_name_parts.py")]
     if step == "vgsim_shapes":
@@ -149,6 +153,8 @@ def main():
     a.out = runs / time.strftime("%Y%m%d_%H%M%S")
     a.out.mkdir(parents=True)
     env = dict(os.environ, VGSIM_EXTRA_MODS=",".join(dict.fromkeys(extra + [mod])))
+    if env.pop("VGSIM_POOL", None):   # 2026-12-11: a shell's leftover VGSIM_POOL=author made the exe checks see 0 of the set's rows
+        print("run_set: VGSIM_POOL from the shell ignored (the set checks run on the plain pool + the overlay)")
     if a.set.startswith("g_") or cfg.get("g_test"):         # G test sets (or run_set.json "g_test": true, e.g. the G-era
         # promo set pr_vintage_promos): + the DD2_G_TEST engine pieces (vgsim ip.g_test)
         env["VGSIM_G_TEST"] = "1"

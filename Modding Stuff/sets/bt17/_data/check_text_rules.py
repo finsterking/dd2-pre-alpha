@@ -211,7 +211,7 @@ def main():
     clans = clan_ids()
     if "--retail" in sys.argv:
         return retail(clans)
-    rows = rows_of(GAME / "mods/vintage_bt17/compiled/ability_rows.bin")
+    rows = rows_of(GAME / "Modding Stuff/source/mods/vintage_bt17/compiled/ability_rows.bin")
     n = bad = 0
     for d in ("bt17",):
         if not (GAME / "Modding Stuff/sets" / d / "cards").exists():

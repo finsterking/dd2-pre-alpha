@@ -316,3 +316,10 @@ HAND["G-FC01/005"][1] = {**HAND["G-FC01/005"][1], "set": {**HAND["G-FC01/005"][1
     "steps[1].effects[0].duration": 1},
     "_note": "Super row 5375#1 + step 1: with 2+ heart cards status 128 amount 5 (the exe reads the max status 128 value)",
     "_close": "exact for 1 or 2 hearts (3+ hearts cannot happen: the max is VC + 5 RCs); shortcut kept: status 128 always includes the VC"}
+# card-fixer 2026-12-02 (vgsim text-number guard): G-FC01/050 Peaker #0 (Super row) gave +2000 until end of turn when an attacker
+# with power <= 11000 attacked. Text (EN + JP): choose one of your vanguards; if its power is 10000 or less, +1000 until end of battle.
+HAND["G-FC01/050"][0] = {**HAND["G-FC01/050"][0], "set": {
+    "triggers[0].filters": 0, "triggers[0].filter": 0, "triggers[0].filter_value": 0,
+    "steps[0].selects[0].filters": 1, "steps[0].selects[0].filter": 27, "steps[0].selects[0].filter_value": 10000,
+    "steps[0].effects[0].amount": 1000, "steps[0].effects[0].duration": 2},
+    "_close": "exact (power filter 27 <= 10000 on the chosen vanguard, +1000 until end of battle)"}

@@ -138,6 +138,10 @@ def main():
     sup = pickle.load(open(TOOLS / "vgsim/cache/carddb_super.pkl", "rb"))
     ours = pickle.load(open(TOOLS / "vgsim/cache/carddb.pkl", "rb"))["cards"]
     our_codes = {c.code.upper() for c in ours.values()}
+    # 2026-12-03: our players run the author's package (+ our tester pack): its cards are not "missing" either
+    author = TOOLS / "vgsim/cache/carddb_author.pkl"
+    if author.exists():
+        our_codes |= {c.code.upper() for c in pickle.load(open(author, "rb"))["cards"].values() if c.code}
     retail, mod = set(), set()
     for c in ours.values():
         for a in c.abilities:
@@ -216,7 +220,7 @@ def main():
         label = name or f"no product name in their data; first card: {cards[0].name}"
         md = [f"# {sc} - {label} (from the DD2 Super mod)", "",
               f"- Era: {ERA_DIR[era(sc)][2:].replace('_', ' ')}; type: {kind(sc)}.",
-              f"- Cards in the Super mod: {len(cards)}; we lack {len(missing)} (the rest have the same code in our install).",
+              f"- Cards in the Super mod: {len(cards)}; we lack {len(missing)} (the rest have the same code in our install or the author package our players run).",
               f"- Our test build: {built.get(sc, 'none')}" + (" (vgsim only, not in the game)" if sc in built else ""),
               f"- Of the cards we lack: {cnt['ready']} ready (their rows use only event / condition / cost / action numbers our "
               f"own cards already use), {cnt['needs']} need numbers we do not have, "
@@ -277,11 +281,15 @@ def main():
                     img.crop(img.getchannel("A").getbbox() or (0, 0, img.width, img.height)).save(f, optimize=False)
                 except Exception as ex:          # noqa: BLE001 (an odd texture: listed, run goes on)
                     print("face failed", c.code, ex)
+            keep = {c.code.replace("/", "_").replace(":", "-") + ".png" for c in missing}
+            for f in fd.glob("*.png"):          # a card we have since the last pull
+                if f.name not in keep:
+                    f.unlink()
             print(sc, "faces", len(list(fd.glob("*.png"))), "/", len(missing), flush=True)
 
     made = {r[4] for r in index}
     for p in (OUT / "sets").glob("*/*"):        # a product whose only missing cards moved to its -PR folder: nothing left
-        if p.relative_to(OUT).as_posix() not in made and not any(p.glob("faces/*.png")):
+        if p.relative_to(OUT).as_posix() not in made:   # -PR faces were moved above; the rest are cards we now have
             shutil.rmtree(p)
     for p in (OUT / "sets").iterdir():          # era folders of an older layout, emptied by set_dir
         if p.is_dir() and not any(p.iterdir()):
@@ -289,7 +297,7 @@ def main():
     head = "set\tname\tera\ttype\tfolder\tmissing\ttotal\tready\tneeds_numbers\ttext_or_vanilla\tour_test_build\ttop_new_numbers"
     (OUT / "sets_index.tsv").write_text(head + "\n" + "".join("\t".join(map(str, r)) + "\n" for r in index), encoding="utf-8")
     md = ["# DD2 Super mod: sets we do not have", "",
-          f"Extracted 2026-11-14 by `Modding Stuff/tools/super_extract.py` from F:\\DD2 Super mod (read-only). "
+          f"Extracted {__import__('datetime').date.today()} by `Modding Stuff/tools/super_extract.py` from F:\\DD2 Super mod (read-only). "
           f"{len(index)} sets, {sum(r[5] for r in index)} cards we lack. Features: see [features/INDEX.md](features/INDEX.md).", "",
           "Folders: `sets/<n_era>/<CODE> - <product name>/`. Names are the game's own (their supply_list); sets it does not "
           "list say what their cards are. \"ready\" = its rows only use numbers our own cards already use; it does NOT prove "

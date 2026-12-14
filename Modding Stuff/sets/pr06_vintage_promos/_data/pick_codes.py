@@ -35,7 +35,7 @@ def taken():
     db = pickle.load(open(WORK / "tools/vgsim/cache/carddb.pkl", "rb"))
     for c in db["cards"].values():
         out.setdefault(c.code.upper(), f"carddb {c.id}")
-    for cj in [*(WORK.parent / "mods").glob("*/data/cards.json"), *(WORK / "output/test_mods").glob("*/data/cards.json")]:
+    for cj in [*(WORK.parent / "Modding Stuff" / "source" / "mods").glob("*/data/cards.json"), *(WORK / "output/test_mods").glob("*/data/cards.json")]:
         if cj.parent.parent.name == "vintage_pr06":
             continue
         for c in json.loads(cj.read_text(encoding="utf-8-sig")):

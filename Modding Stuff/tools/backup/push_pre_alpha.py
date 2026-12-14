@@ -16,13 +16,16 @@ REMOTE = "https://github.com/finsterking/dd2-pre-alpha.git"
 MAX_BYTES = 2_000_000
 
 INCLUDE_DIRS = ("Modding Stuff/tools/", "Modding Stuff/notes/", "Modding Stuff/sets/", "Modding Stuff/decks/",
-                "modloader/", "mods/")
+                "Modding Stuff/source/", "modloader/", "mods/")   # source/ = our mods/ copy since the 2026-12-02 cut-over
 INCLUDE_FILES = {".gitignore", ".gitattributes", "Start-Set-Mods.cmd", ".claude/launch.json"}
 EXTS = {".py", ".pyw", ".ps1", ".psm1", ".cmd", ".bat", ".sh", ".c", ".h", ".def", ".lua", ".md", ".txt", ".json",
         ".toml", ".yml", ".yaml", ".tsv", ".csv", ".patch", ".ini"}
 # author's work + bulky / private stuff, matched per path segment
 EXCLUDE_PREFIXES = ("mods/dz", "mods/shared/", "mods/skins/", "Modding Stuff/sets/dz", "Modding Stuff/sets/author",
-                    "modloader/presets/", "modloader/backups/", "modloader/cache/", "Modding Stuff/tools/runs")
+                    "modloader/presets/", "modloader/backups/", "modloader/cache/", "Modding Stuff/tools/runs",
+                    # the same rules for the cut-over copy (engine/ stays out: his code)
+                    "Modding Stuff/source/mods/dz", "Modding Stuff/source/mods/shared/", "Modding Stuff/source/mods/skins/",
+                    "Modding Stuff/source/loader_cache_frozen/")
 EXCLUDE_SEGMENTS = re.compile(r"^(author.*|donor(?!_modtool$).*|__pycache__|graphify-out|bench_.*|_old|native)$", re.I)
 SECRET = re.compile(rb"gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|sk-[A-Za-z0-9_-]{20,}|AKIA[0-9A-Z]{16}"
                     rb"|-----BEGIN [A-Z ]*PRIVATE KEY|finsterking[@](?!users[.]noreply)", re.I)  # [@] / [.]: so this file doesn't match itself

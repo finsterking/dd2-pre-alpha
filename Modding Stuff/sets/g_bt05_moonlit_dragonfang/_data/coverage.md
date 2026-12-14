@@ -4,7 +4,7 @@ hand: 138
 
 ## G-BT05/001 Genesis Dragon, Excelics Messiah (link_joker, G4)
 - [hand] #0 {i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} fro
-- [hand] #1 {AUTO}{{VC}}:[{CB:1} & Choose a face down card named "Genesis Dragon, Amnesty Messiah" from your G zone, and turn it face up] When this unit attacks a vanguard,
+- [hand] #1 {AUTO}{{VC}}:[{CB:1} & Choose a face down card named "Genesis Dragon, Amnesty Messiah" from your G zone, and turn it face up] When this unit attacks a vanguard,  -- exact (chooser 256 on the 'any number' unlock select, c3-builder-b 2026-11-26)
 
 ## G-BT05/002 Dragon Masquerade, Harri (pale_moon, G4)
 - [hand] #0 {i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} fro

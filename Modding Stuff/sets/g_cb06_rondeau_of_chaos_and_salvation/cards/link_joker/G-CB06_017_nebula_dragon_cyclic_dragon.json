@@ -1,0 +1,68 @@
+{
+  "code": "G-CB06/017",
+  "id": 24909,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Nebula Dragon, Cyclic Dragon",
+  "name_jp": "星雲竜 サイクリック・ドラゴン",
+  "reading_jp": "星雲竜 サイクリック・ドラゴン",
+  "flavor": "",
+  "illustrator": "KAZTO FURUYA",
+  "art": "../../art/printed/G-CB06_017_en.png",
+  "art_jp": "../../art/printed/G-CB06_017_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 25,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:16985#1",
+      "_note": "Super mod row G-CB06/017#1 (their card 16985), imported as is",
+      "set": {
+        "steps[0].effects[0].action": 88
+      },
+      "text": "{ACT}{{VC}}{1/TURN}:[Choose a face down card from your G zone, and turn it face up] Until end of turn, this unit gets \"{AUTO}{{VC}}:[{CB:1} & {SB:1}] When this unit's attack hits a vanguard, you may pay the cost. If you do, choose a rear-guard from your opponent's front row and back row, and lock them.\".",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[あなたのＧゾーンから裏のカードを１枚選び、表にする]そのターン中、このユニットは『{AUTO}【{VC}】：[{CB:1}，{SB:1}]このユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、相手の、前列と後列のリアガードを１枚ずつ選び、呪縛する。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:16985#2",
+      "_note": "Super mod hidden row G-CB06/017#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCB06_017EN",
+    "base_score": 139
+  }
+}

@@ -1,6 +1,6 @@
 # PR ability checklist
 
-hand: 29
+hand: 28, approx: 1
 
 ## PR/0080EN Pentagonal Magus (oracle_think_tank, G3)
 - [hand] #0 {AUTO}{{VC}}{LB:4}(This ability is active if you have four or more damage):When this unit attacks a vanguard, declare an <<Oracle Think Tank>> card name, and re  -- exact in play: the declaration picks an Oracle Think Tank card of your deck (EB07/FC02's declare.c form; a name not in the deck can never be revealed)
@@ -53,7 +53,7 @@ hand: 29
 - [hand] #0 {CONT}{{RC}}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G Zone):During your turn, if the number of rear-guard
 
 ## PR/0316 Lizard Soldier, Bellog (kagero, G1)
-- [hand] #0 {AUTO}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G Zone):When this unit is placed on {GC}, choose one of you  -- exact
+- [approx] #0 {AUTO}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G Zone):When this unit is placed on {GC}, choose one of you  -- APPROX: the effect runs when Bellog is retired from GC (retire stage), not from the vanguard at the close step; an effect that removes Bellog from GC before the damage step fires it early (no hit yet) or not at all (not retired)
 
 ## PR/0318 Dark Metal Chameleon (link_joker, G1)
 - [hand] #0 {AUTO}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G Zone):When this unit is unlocked, choose a card from your

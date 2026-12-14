@@ -1,5 +1,5 @@
 """Hand encodings for the G-TD01 / G-TD02 / G-TD03 trial decks (Gear Chronicle, Royal Paladin, Neo Nectar; Feb 2015) in mod
-vintage_g_td01_td03. Same format as sets/bt17/_data/hand_encodings.py (its helpers are in encode_lib.py); apply_hand.py writes
+vintage_g_td01_td02 + vintage_g_td03. Same format as sets/bt17/_data/hand_encodings.py (its helpers are in encode_lib.py); apply_hand.py writes
 these into the specs, the printed texts stay. G-TD02/001 and G-TD03/001 use their OLD printed text (make_specs.OLD_TEXT).
 
 Facts used (show_rows.py, 2026-11-12): Stride = kind 8 row with cost 0x3001b (DZ-BT06/005#0, on the "(cannot be in your main

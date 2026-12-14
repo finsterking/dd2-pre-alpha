@@ -1,0 +1,96 @@
+{
+  "code": "GS-TD02/019",
+  "id": 27939,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Meteokaiser, Stiffneid",
+  "name_jp": "Meteokaiser, Stiffneid",
+  "reading_jp": "Meteokaiser, Stiffneid",
+  "flavor": "",
+  "illustrator": "石田バル",
+  "art": "../../art/printed/GS-TD02_019_en.png",
+  "art_jp": "../../art/printed/GS-TD02_019_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:31157#0",
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "_note": "G guardian call row, as G-BT07/011 Holy Seraph Suriel #0",
+      "text": "{i:60}(Released when both fighters' vanguards are grade 3 or greater and the number of face up G guardians in your G zone is three or less!)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}HEAL\" from your hand, and discard it] Call this card to your {GC} from face down. (When this unit is retired from {GC}, return it to your G zone face up.)",
+      "text_jp": "{i:60}(Released when both fighters' vanguards are grade 3 or greater and the number of face up G guardians in your G zone is three or less!)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}HEAL\" from your hand, and discard it] Call this card to your {GC} from face down. (When this unit is retired from {GC}, return it to your G zone face up.)",
+      "_hand": true
+    },
+    {
+      "from": "BT02/019#1",
+      "clear": [
+        "steps[0].costs[0]",
+        "steps[0].selects[0]"
+      ],
+      "entries": {
+        "steps[1].conditions[0]": "BT06/089#0:steps[0].conditions[0]",
+        "steps[1].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[1].effects[0]": "BT09/012#1:steps[0].effects[0]"
+      },
+      "set": {
+        "steps[0].costs_count": 0,
+        "steps[0].selects_count": 0,
+        "steps[0].effects[0].target": 1,
+        "steps[0].effects[0].action": 2790,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].amount2": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps": 2,
+        "steps[1].conditions_count": 1,
+        "steps[1].costs_count": 1,
+        "steps[1].effects_count": 1,
+        "steps[1].conditions[0].kind": 7,
+        "steps[1].conditions[0].zone": "0x40001",
+        "steps[1].conditions[0].filters": 0,
+        "steps[1].conditions[0].filter": 0,
+        "steps[1].conditions[0].filter_value": 0,
+        "steps[1].conditions[0].count": 4,
+        "steps[1].conditions[0].count_compare": 2,
+        "steps[1].costs[0].cost": "0x10001",
+        "steps[1].effects[0].target": 1,
+        "steps[1].effects[0].action": 5,
+        "steps[1].effects[0].amount": 1
+      },
+      "_note": "BT02/019#1's trigger (placed on GC: event 6 scope 1) -> action 2790; step 1 (cost in the step, as DZ-BT01/055#2): 4 or fewer cards in hand -> [CB1], draw",
+      "_close": "exact (action 2790)",
+      "text": "{AUTO}:When this unit is placed on {GC}, put a Point Counter on one of your point keepers. Then if the number of cards in your hand is four or less, {COST}[{CB:1}], draw a card.",
+      "text_jp": "{AUTO}:When this unit is placed on {GC}, put a Point Counter on one of your point keepers. Then if the number of cards in your hand is four or less, {COST}[{CB:1}], draw a card.",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [],
+    "trig": null,
+    "rar": "TD",
+    "img": "",
+    "base_score": 189
+  }
+}

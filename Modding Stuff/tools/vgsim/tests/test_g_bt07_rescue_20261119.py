@@ -49,7 +49,7 @@ class Rescue(unittest.TestCase):
             self.assertFalse(ip.filter_ok(g, b, 914, 0))
         g.fire = real
 
-    @ti.covers(("event", 950))
+    @ti.covers(("event", 1950))
     def test_deck_to_drop(self):
         g = ti.game(ti.V)
         top = g.p[0].deck[-1]
@@ -59,7 +59,7 @@ class Rescue(unittest.TestCase):
         with mock.patch.object(ip, "g_test", return_value=True):
             g.move(top, "drop")
         g.fire = real
-        self.assertIn((950, top), fired)
+        self.assertIn((1950, top), fired)
         self.assertNotIn(944, [e for e, _ in fired])          # a mill is no damage -> drop
 
     @ti.covers(("number", 953))

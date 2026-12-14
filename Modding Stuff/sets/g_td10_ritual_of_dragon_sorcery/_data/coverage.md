@@ -44,7 +44,7 @@ hand: 21, exact: 1
 
 ## G-TD10/013 Dragprince, Rute (shadow_paladin, G0)
 - [hand] #0 {AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})
-- [hand] #1 {AUTO}{GB:1}(Active if you have one or more face up G units in total on your {VC} or G zone):[{CB:1} & Put this card into your soul] When this unit is retired f
+- [hand] #1 {AUTO}{GB:1}(Active if you have one or more face up G units in total on your {VC} or G zone):[{CB:1} & Put this card into your soul] When this unit is retired f  -- exact: events 199 + 34 (join 2) + condition 1074 (from RC)
 
 ## G-TD10/017 Abyss Grail (shadow_paladin, G0)
 - [exact] #0 (You may only have up to four cards with "{i:4}HEAL" in a deck.)

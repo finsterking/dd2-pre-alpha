@@ -15,7 +15,7 @@ import abilities  # noqa: E402
 from find_rows import compact  # noqa: E402
 
 ROW = 7144
-data = (GAME / "mods/vintage_eb12/compiled/ability_rows.bin").read_bytes()
+data = (GAME / "Modding Stuff/source/mods/vintage_eb12/compiled/ability_rows.bin").read_bytes()
 rows = defaultdict(dict)
 for k in range(0, len(data), ROW):
     f = abilities.decode(data[k:k + ROW])

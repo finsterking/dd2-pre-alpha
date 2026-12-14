@@ -28,12 +28,24 @@
   "abilities": [
     {
       "from": "super:14993#0",
-      "_note": "Super mod row G-TD11/009#0 (their card 14993), imported as is; remapped steps[0].conditions[0].filter = 8, steps[0].conditions[0].filter_value = 57, steps[0].selects[0].filter = 8, steps[0].selects[0].filter_value = 57",
+      "_note": "Super mod row G-TD11/009#0 (their card 14993), imported as is; remapped steps[0].conditions[0].filter = 8, steps[0].conditions[0].filter_value = 57, steps[0].selects[0].filter = 8, steps[0].selects[0].filter_value = 57; card-fixer 2026-12-06: boosted-unit filter moved from step-0 condition 0 (0x2B, never filtered by the exe) to triggers[0]",
       "set": {
-        "steps[0].conditions[0].filter": 8,
-        "steps[0].conditions[0].filter_value": 57,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter_value": 0,
         "steps[0].selects[0].filter": 8,
-        "steps[0].selects[0].filter_value": 57
+        "steps[0].selects[0].filter_value": 57,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 8,
+        "triggers[0].filter_value": 57,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter2": 0,
+        "steps[0].conditions[0].filter2_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0
       },
       "text": "{AUTO}{{RC}}:[{CB:1} & Retire this unit] When an attack hits a vanguard during the battle that this unit boosted ({i:38}) a unit with the brave ability, you may pay the cost. If you do, search your deck for up to one card with the brave ability, call it to {RC}, and shuffle your deck.",
       "text_jp": "{AUTO}【{RC}】：[{CB:1}，このユニットを退却させる]このユニットが勇敢能力を持つユニットをブーストしたバトル中、アタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、あなたの山札から勇敢能力を持つカードを１枚まで探し、{RC}にコールし、山札をシャッフルする。",

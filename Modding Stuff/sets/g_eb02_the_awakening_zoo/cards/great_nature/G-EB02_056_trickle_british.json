@@ -1,0 +1,64 @@
+{
+  "code": "G-EB02/056",
+  "id": 26056,
+  "base": "BT09/085",
+  "ability_table": "BT09",
+  "name": "Trickle British",
+  "name_jp": "トリクル・ブリティッシュ",
+  "reading_jp": "トリクル・ブリティッシュ",
+  "flavor": "",
+  "illustrator": "筒井海砂",
+  "art": "../../art/printed/G-EB02_056_en.png",
+  "art_jp": "../../art/printed/G-EB02_056_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17225#0",
+      "_note": "Super mod row G-EB02/056#0 (their card 17225), imported as is; remapped triggers[0].filter_value = 467",
+      "set": {
+        "triggers[0].filter_value": 467
+      },
+      "text": "{AUTO}{{RC}}{1/TURN}:When this unit is chosen for the effect of your vanguard with \"Honorary Professor\" in its card name, until end of turn, this unit gets {POWER}4000, and \"{AUTO}:When this unit is retired from {RC} during your end phase, choose up to one card with \"Honorary Professor\" from your drop zone, and return it to your hand.\".",
+      "text_jp": "{AUTO}【{RC}】{1/TURN}：あなたの「特別名誉博士」を含むヴァンガードの効果で、このユニットが選ばれた時、そのターン中、このユニットの{POWER}4000し、『{AUTO}：あなたのエンドフェイズにこのユニットが{RC}から退却した時、ドロップゾーンから「特別名誉博士」を含むカードを１枚まで選び、手札に戻す。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:17225#1",
+      "_note": "Super mod hidden row G-EB02/056#1 (granted)",
+      "set": {
+        "steps[0].selects[0].filter_value": 467
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "geb02_056",
+    "base_score": 209
+  }
+}

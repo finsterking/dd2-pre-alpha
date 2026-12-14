@@ -261,7 +261,7 @@ def main():
                         if n not in GB_KEYWORD:
                             sets["active_value"] = n
                     else:
-                        sets.update({key: 7, base + ".zone": "0x470002"})
+                        sets.update({key: 1095})   # card-fixer 2026-12-05: our GB count condition (kind 7 on 0x470002 missed the VC G unit)
                 else:
                     sets[key] = 1006 if f.get("circle") == 1 else 1093
         # (their own keywords stay: the exe's gate is open for them, and filter 8 reads them: 47 = in harmony, G-CB01)
@@ -404,8 +404,8 @@ def main():
                             if row_no in moved:
                                 enc.setdefault("set", {})[amt] = moved[row_no]
                                 enc["_note"] += f"; granted row {row_no} -> ours {moved[row_no]}"
-    (HERE / "super_hand.json").write_text(json.dumps(hand, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    (HERE / "super_rows.json").write_text(json.dumps(rows) + "\n", encoding="utf-8")
+    (HERE / "super_hand.json").write_text(json.dumps(__import__("author_kw").fix_hand(hand), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (HERE / "super_rows.json").write_text(json.dumps(__import__("author_kw").fix_rows(rows)) + "\n", encoding="utf-8")
     (HERE / "super_import_report.md").write_text(
         "# MT01 from the Super mod's rows\n\n" + ", ".join(f"{k}: {v}" for k, v in why.most_common()) + "\n\n"
         + "\n".join(f"- {r}" for r in report) + "\n", encoding="utf-8")

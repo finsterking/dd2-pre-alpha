@@ -1,0 +1,75 @@
+{
+  "code": "G-EB02/045",
+  "id": 26045,
+  "base": "BT02/076",
+  "ability_table": "BT09",
+  "name": "Machining Princess",
+  "name_jp": "マシニング・プリンセス",
+  "reading_jp": "マシニング・プリンセス",
+  "flavor": "",
+  "illustrator": "yashoo",
+  "art": "../../art/printed/G-EB02_045_en.png",
+  "art_jp": "../../art/printed/G-EB02_045_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 23,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 3,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17214#0",
+      "_note": "Super mod row G-EB02/045#0 (their card 17214), imported as is",
+      "text": "{ACT}{{RC}}:[{REST} this unit] Choose one of your units with \"Machining\" in its card name, and it gets {POWER}3000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】：[このユニットを{REST}する]あなたの「マシニング」を含むユニットを１枚選び、そのターン中、{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "super:17214#1",
+      "_note": "Super mod row G-EB02/045#1 (their card 17214), imported as is; remapped keyword = 16, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 16,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{ACT}{{RC}}{1/TURN}{GB:2}:{CB:1} {STAND} this unit, and until end of turn, it gets \"{AUTO}{{RC}}{1/TURN}:At the end of the battle that this unit attacked a vanguard, if the number of your opponent's {STAND} units is zero, choose one of your other rear-guards with \"Machining\" in its card name, and {STAND} it.\".",
+      "text_jp": "{ACT}【{RC}】{1/TURN}{GB:2}：[{CB:1}]このユニットを{STAND}し、そのターン中、『{AUTO}【{RC}】{1/TURN}：このユニットがヴァンガードにアタックしたバトルの終了時、相手の{STAND}しているユニットが０枚なら、あなたの他の「マシニング」を含むリアガードを１枚選び、{STAND}する。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:17214#2",
+      "_note": "Super mod hidden row G-EB02/045#2 (granted)",
+      "set": {
+        "steps[0].conditions[0].filter": 912,
+        "steps[0].conditions[0].filter_value": 0
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Insect"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "geb02_045",
+    "base_score": 203
+  }
+}

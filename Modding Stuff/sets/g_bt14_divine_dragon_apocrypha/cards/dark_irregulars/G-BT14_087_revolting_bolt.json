@@ -1,0 +1,89 @@
+{
+  "code": "G-BT14/087",
+  "id": 26487,
+  "base": "BT07/019",
+  "ability_table": "BT09",
+  "name": "Revolting Bolt",
+  "name_jp": "リボルティング・ボルト",
+  "reading_jp": "リボルティング・ボルト",
+  "flavor": "",
+  "illustrator": "桂福蔵",
+  "art": "../../art/printed/G-BT14_087_en.png",
+  "art_jp": "../../art/printed/G-BT14_087_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 42,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17606#0",
+      "clear": [
+        "steps[0].conditions[1]",
+        "steps[0].conditions[2]"
+      ],
+      "set": {
+        "steps[0].conditions[2].filter": 8,
+        "steps[0].conditions[2].filter_value": 55,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "triggers[0].event": 191,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 8,
+        "steps[0].conditions[0].filter_value": 55
+      },
+      "_note": "'When this card is put into your soul due to effects of a card during your turn' = retail event 191 (your turn and 'by your card's ability' are in the event: their conditions 369 and 1001 go); 'if you have a vanguard with the darkness ability' = kind 5 on 0x20001 + filter 8 = 55; 'choose one of your units, +4000 until end of turn' as the Super row",
+      "_close": "near: 191 hears your own cards' abilities only (a card of your opponent putting it into your soul is not heard)",
+      "text": "{AUTO}:When this card is put into your soul due to effects of a card during your turn, if you have a vanguard with the darkness ability, choose one of your units, and it gets {POWER}4000 until end of turn.",
+      "text_jp": "{AUTO}：あなたのターン中、カードの効果で、このカードがソウルに置かれた時、あなたの深闇能力を持つヴァンガードがいるなら、あなたのユニットを１枚選び、そのターン中、{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "super:17606#1",
+      "_note": "Super mod row G-BT14/087#1 (their card 17606), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[1].kind = 1000, steps[0].conditions[1].zone = 0, steps[0].conditions[1].subject = 70",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 1000,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].subject": 70
+      },
+      "text": "{CONT}{{RC}}{GB:1} Darkness (Active if cards have been put into your soul during this turn):Resist (This unit cannot be chosen by the effects of your opponent's cards)",
+      "text_jp": "{CONT}【{RC}】{GB:1}深闇（このターン中、あなたのソウルにカードが置かれているなら有効）：抵抗（相手のカードの効果で選ばれない）",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT14_087EN",
+    "base_score": 207
+  }
+}

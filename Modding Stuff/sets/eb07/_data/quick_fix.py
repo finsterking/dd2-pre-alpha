@@ -5,6 +5,7 @@ quick_install.
 python -E quick_fix.py
 """
 import json
+import os
 import subprocess
 import sys
 import tempfile
@@ -16,7 +17,7 @@ GAME = HERE.parents[3]
 PIPE = HERE.parents[2] / "tools" / "mod_pipeline"
 PY = [sys.executable, "-E", "-X", "utf8"]
 MOD_ID = "vintage_eb07_eb08_td12"
-MOD = GAME / "mods" / MOD_ID / "mod.json"
+MOD = GAME / "Modding Stuff" / "source" / "mods" / MOD_ID / "mod.json"
 PACKS = {
     "EB07": {"sort": "1106", "featured": ["EB07/001", "EB07/002", "EB07/003"],
              "name_en": "[EB07] Mystical Magus", "name_jp": "【EB07】\\n神秘の預言者",
@@ -52,7 +53,7 @@ def main():
     run("build_mods.py", version)
     run("check_refs.py")              # a missing scheduled / granted row crashes the game
     pack = HERE.parent / "pack"
-    cards = GAME / "mods" / MOD_ID / "data" / "cards.json"
+    cards = GAME / "Modding Stuff" / "source" / "mods" / MOD_ID / "data" / "cards.json"
     run(str(PIPE / "add_deck.py"), "--code", "TD12", "--cards", str(cards), "--key", "TD12/001", "--first", "TD12/013",
         "--clan", "Dimension Police", "--name-en", "[TD12] Dimensional Brave Kaiser", "--name-jp", "【TD12】\\n超次元の勇者",
         "--desc-en", "Trial deck with Dimension Police. (fan-made)",
@@ -71,6 +72,9 @@ def main():
                 "--desc-en", p["desc_en"], "--desc-jp", p["desc_jp"], "--assets-out", assets, cwd=PIPE)
         run(str(PIPE / "replace_pack_art.py"), "--mod", MOD_ID, "--code", code, "--logo", str(pack / f"{low}_logo.png"),
             "--art", str(pack / f"{low}_pack.png"), "--rates-from", "EB05", cwd=PIPE)
+    if os.environ.get("QUICK_FIX_NO_INSTALL"):      # build only (as bt11 / fc02): shared + install left to the caller
+        print("eb07 built with its pack; make_shared_assets + quick_install left to the caller")
+        return
     run(str(PIPE / "make_shared_assets.py"), cwd=PIPE)
     run(str(PIPE / "quick_install.py"), "--changed", MOD_ID, cwd=PIPE)
     print(f"\nTD12 + EB07 + EB08 {version} is in the game ({time.time() - t0:.0f} s). Checklist: {HERE / 'coverage.md'}")

@@ -1,0 +1,73 @@
+{
+  "code": "G-CB05/002",
+  "id": 24552,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Fantastic Passion☆, Pacifica",
+  "name_jp": "ファンタスティックパッション☆ パシフィカ",
+  "reading_jp": "ファンタスティックパッション☆ パシフィカ",
+  "flavor": "",
+  "illustrator": "藤真拓哉",
+  "art": "../../art/printed/G-CB05_002_en.png",
+  "art_jp": "../../art/printed/G-CB05_002_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:16548#1",
+      "_note": "Super mod row G-CB05/002#1 (their card 16548), imported as is",
+      "clear": [
+        "steps[1].effects[2]"
+      ],
+      "_close": "INEXACT: the granted / scheduled row is left out (its Super row was flagged)",
+      "text": "{AUTO}{{VC}}:[{CB:1} & Choose three cards from your hand with \"Pacifica\" in their different card names, and reveal them] When this unit attacks, you may pay the cost. If you do, return all of your rear-guards to your hand, choose up to five cards with \"Pacifica\" in their card names, call them to separate {RC}, and until end of turn, they get {POWER}5000, and \"{CONT}{{RC}}{GB:2}:This unit can attack a vanguard from the back row.\".",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}，あなたの手札から「パシフィカ」を含むそれぞれ別名のカードを３枚選び、公開する]このユニットがアタックした時、コストを払ってよい。払ったら、あなたのリアガードすべてを手札に戻し、手札から「パシフィカ」を含むカードを５枚まで選び、別々の{RC}にコールし、そのターン中、{POWER}5000し、『{CONT}【{RC}】{GB:2}：このユニットは後列からヴァンガードにアタックできる。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 0
+      },
+      "_note": "row 2: their 924 CONT (text row)",
+      "_close": "INEXACT: the granted 'can attack from the back row' row (their 924) is a text row",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "GCB05_002EN",
+    "base_score": 183
+  }
+}

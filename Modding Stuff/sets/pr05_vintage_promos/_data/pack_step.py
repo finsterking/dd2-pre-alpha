@@ -60,7 +60,7 @@ def main():
         raise SystemExit("Close the game first.")
     pack = HERE.parent / "pack"
     cards = [c for m in (MOD_ID, *OTHER_MODS)
-             for c in json.loads((GAME / "mods" / m / "data" / "cards.json").read_text(encoding="utf-8-sig"))
+             for c in json.loads((GAME / "Modding Stuff" / "source" / "mods" / m / "data" / "cards.json").read_text(encoding="utf-8-sig"))
              if c["card_number"] in CODES]
     missing = set(CODES) - {c["card_number"] for c in cards}
     if missing:

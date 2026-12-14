@@ -1,0 +1,87 @@
+{
+  "code": "G-EB02/006",
+  "id": 26006,
+  "base": "EB03/004",
+  "ability_table": "BT09",
+  "name": "Evil Governor, Darkface Gredora",
+  "name_jp": "百害女王 ダークフェイス・グレドーラ",
+  "reading_jp": "百害女王 ダークフェイス・グレドーラ",
+  "flavor": "",
+  "illustrator": "田島 幸枝",
+  "art": "../../art/printed/G-EB02_006_en.png",
+  "art_jp": "../../art/printed/G-EB02_006_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 23,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 3,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17175#0",
+      "set": {
+        "triggers[1].join": 2,
+        "steps[0].selects[0].zone": 0,
+        "steps[0].selects[0].number": 65539,
+        "steps[0].effects[0].target": "0x26000e",
+        "steps[0].effects[0].action": 1983,
+        "steps[0].effects[0].amount": 137,
+        "steps[0].effects[0].duration": 4
+      },
+      "_note": "F4 rules 2026-12-07 (piece): Super row 17175#0 = VC AUTO 1/turn, optional (flags 0x10001), events 1 (placed on VC) / 186 (your G unit strides; both trigger records join 2 as the 246 retail two-event rows), cost CB1. Select number mode 3 = choose a column (retail BT17/002 #1, request kind 0x13: the clicked circle at the store +0xC10 / +0xC12), then gx_rules.c 1983 on the opponent (amount 137, duration 4 = until end of the opponent's next turn) = status 628; the may-call-to-circle test 0x140114d70 refuses that player's RCs in the noted column (normal and ability calls; superior calls choose their circle through the same test)",
+      "_close": "INEXACT: the ban lasts the rest of this turn too (duration 4), harmless (the opponent rarely calls on your turn). Checked by the tools, not seen in game",
+      "text": "{AUTO}{{VC}}{1/TURN}:[{CB:1}] When this unit is placed on {VC}, or when your G unit {i:30}, you may pay the cost. If you do, choose a column, and your opponent cannot call cards to the {RC} in that column during the next turn. (No superior call either)",
+      "text_jp": "{AUTO}【{VC}】{1/TURN}：[{CB:1}]このユニットが{VC}に登場した時か、あなたのＧユニットが{i:30}した時、コストを払ってよい。払ったら、縦列を１つ選び、次のターン中、相手はその縦列の{RC}にカードをコールできない。（スペリオルコールもできない）",
+      "_hand": true
+    },
+    {
+      "from": "super:17175#1",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].selects[0].zone": "0x70002",
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].selects[0].chooser": 1,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 142,
+        "steps[1].selects[0].zone": "0x70003",
+        "steps[1].selects[0].number": "0x10001",
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].action": 6,
+        "steps[1].effects[0].amount": 0
+      },
+      "_note": "[AUTO](VC) GB1 (keyword 15) [SB1] at the beginning of your ride phase (event 9), you may pay. Step 0 'your opponent chooses a face up card in his or her damage zone, turns it face down': chooser 1 = the opponent chooses from THEIR side, so the zone is 0x70002 (damage zone, face up; the Super's filter 9 0x28000003 on 0x7000e), 142 turns it over. Step 1 'you Counter-Charge 1': the retail shape, select a face-down damage card (0x70003) + action 6 (their 128)",
+      "_close": "exact",
+      "text": "{AUTO}{{VC}}{GB:1}:{SB:1} At the beginning of your ride phase, you may pay the cost. If you do, your opponent chooses a face up card in his or her damage zone, turns it face down, and you {CC:1}.",
+      "text_jp": "{AUTO}【{VC}】{GB:1}：[{SB:1}]あなたのライドフェイズ開始時、コストを払ってよい。払ったら、相手は自分のダメージゾーンから表のカードを１枚選び、裏にし、あなたは{CC:1}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Insect"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "geb02_006",
+    "base_score": 203
+  }
+}

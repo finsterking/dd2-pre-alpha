@@ -17,7 +17,7 @@ SET = HERE.parent
 GAME = HERE.parents[3]
 PIPE = HERE.parents[2] / "tools" / "mod_pipeline"
 MOD_ID = "vintage_g_td05"
-CARDS = GAME / "mods" / MOD_ID / "data" / "cards.json"
+CARDS = GAME / "Modding Stuff" / "source" / "mods" / MOD_ID / "data" / "cards.json"
 DECKS = {  # code: (deck file, clan, recipe id, EN name, JP name, EN description, JP description)
     "G-TD05": ("g_td05_link_joker", "Link Joker", 229, "[G-TD05] Fateful Star Messiah",
                "【G-TD05】\\n運命の星輝", "G trial deck of Link Joker with \"Genesis Dragon, Judgement Messiah.\" (fan-made)",

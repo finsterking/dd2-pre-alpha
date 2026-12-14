@@ -145,28 +145,30 @@ def merged_chars(pkg, addon):
     sources = expanded
     out_dir = os.path.join(DATA, 'addon', 'chars')
     out_json, out_bin, stamp_path = (os.path.join(out_dir, n) for n in ('chars.json', 'chars.bin', 'merged.stamp'))
-    stamp = ':'.join(f'{os.path.getsize(b)}:{os.path.getmtime(b)}' for _, b in sources) + \
+    # DZ-BT13.3.3: no joined chars.bin on disk any more (it was his 8.5 GB copied + ours). His chars.bin is read out of
+    # chars.bin.xz (packblob.Blob); the joined chars.json's offsets point into JoinedBlob, which his export_updates gets
+    # from packblob.open_blob(out_bin).
+    sys.path.insert(0, SOURCE)
+    import packblob
+    if os.path.exists(out_bin):
+        size = os.path.getsize(out_bin)
+        os.remove(out_bin)
+        print(f'Removed the old joined fighters file ({size / 1e9:.1f} GB): the fighters are read from their own files now')
+    parts = [packblob.open_blob(b) for _, b in sources]
+    on_disk = [b if os.path.isfile(b) else b + '.xz' for _, b in sources]
+    stamp = 'joined2:' + ':'.join(f'{p.size}:{os.path.getmtime(f)}' for p, f in zip(parts, on_disk)) + \
         (f":{os.path.getmtime(PACK)}" if pack else '')                # pack.json's hidden list changes the specs
     if not (os.path.exists(out_json) and os.path.exists(stamp_path) and open(stamp_path).read() == stamp):
-        need = sum(os.path.getsize(b) for _, b in sources)
-        free = shutil.disk_usage(out_dir).free + (os.path.getsize(out_bin) if os.path.exists(out_bin) else 0)
-        if need > free - (1 << 30):
-            sys.exit(f'Joining the fan fighters needs {need / 1e9:.1f} GB free on this drive ({free / 1e9:.1f} GB free)')
-        print('Joining the fan fighters: ' + ' + '.join(f'{os.path.getsize(b) / 1e6:.0f} MB' for _, b in sources) +
-              ' (once per version)...')
+        print('Joining the fan fighters: ' + ' + '.join(f'{p.size / 1e6:.0f} MB' for p in parts) + ' (once per version)...')
         a = load(theirs_json)
-        files, lips, specs, shift = list(a['files']), dict(a['lips']), list(a['specs']), 0
-        with open(out_bin, 'wb') as out:
-            for k, (js, src) in enumerate(sources):
-                with open(src, 'rb') as f:
-                    shutil.copyfileobj(f, out, 16 << 20)
-                if k:
-                    b = load(js)
-                    files += [[p, at + shift if at >= 0 else at, size, digest, *rest] for p, at, size, digest, *rest in b['files']]
-                    lips.update({n: [at + shift, size] for n, (at, size) in b['lips'].items()})
-                    keys = {s['id'] for s in specs}
-                    specs += [s for s in b['specs'] if s['id'] not in keys]
-                shift += os.path.getsize(src)
+        files, lips, specs, shift = list(a['files']), dict(a['lips']), list(a['specs']), parts[0].size
+        for (js, _), part in zip(sources[1:], parts[1:]):
+            b = load(js)
+            files += [[p, at + shift if at >= 0 else at, size, digest, *rest] for p, at, size, digest, *rest in b['files']]
+            lips.update({n: [at + shift, size] for n, (at, size) in b['lips'].items()})
+            keys = {s['id'] for s in specs}
+            specs += [s for s in b['specs'] if s['id'] not in keys]
+            shift += part.size
         last = {p.lower(): k for k, (p, *_) in enumerate(files)}         # a path given twice: the later source's file only
         files = [f for k, f in enumerate(files) if last[f[0].lower()] == k]
         hidden = set(pack.get('hidden', [])) if pack else set()   # pack 1.1.0: Reverse fighters that are outfits only (skins.c)
@@ -174,7 +176,55 @@ def merged_chars(pkg, addon):
         save(out_json, {**a, 'specs': specs, 'files': files, 'lips': lips})
         with open(stamp_path, 'w') as f:
             f.write(stamp)
+    # his export_updates skips its own sha256 pass when the reader is packed (his part is): check our unpacked parts here
+    import hashlib
+    for (js, b), part in zip(sources[1:], parts[1:]):
+        if not part.packed:
+            for p, at, size, digest, *_ in load(js)['files']:
+                if at >= 0 and (at + size > part.size or hashlib.sha256(part.read(at, size)).hexdigest() != digest):
+                    sys.exit(f'{p} is damaged in {os.path.relpath(b, PKG_DIR)}: extract the add-on / DLC zip again')
+    JoinedBlob.register(packblob, out_bin, parts)
     return os.path.relpath(out_json, DATA).replace('\\', '/')
+
+
+class JoinedBlob:
+    """DZ-BT13.3.3: the author's chars.bin (read out of its .xz) and ours, read as one file at the offsets merged_chars
+    gives (part k starts where part k-1 ends), so no joined copy is written."""
+    JOINED = {}
+
+    def __init__(self, parts):
+        self.parts, self.starts, at = parts, [], 0
+        for p in parts:
+            self.starts.append(at)
+            at += p.size
+        self.size, self.packed = at, any(p.packed for p in parts)
+
+    def read(self, at, n):
+        import bisect
+        out = []
+        while n > 0:
+            k = bisect.bisect_right(self.starts, at) - 1
+            part, off = self.parts[k], at - self.starts[k]
+            take = min(n, part.size - off)
+            if take <= 0:
+                raise ValueError('joined fighters: read past the end')
+            out.append(bytes(part.read(off, take)))
+            at, n = at + take, n - take
+        return b''.join(out)
+
+    def close(self):
+        pass
+
+    @classmethod
+    def register(cls, packblob, path, parts):
+        cls.JOINED[os.path.normcase(os.path.abspath(path))] = cls(parts)
+        if not getattr(packblob.open_blob, 'dd2_joined', False):
+            orig = packblob.open_blob
+
+            def open_blob(p):
+                return cls.JOINED.get(os.path.normcase(os.path.abspath(p))) or orig(p)
+            open_blob.dd2_joined = True
+            packblob.open_blob = open_blob
 
 
 def merged_text_fixes(pkg, addon):
@@ -188,6 +238,46 @@ def merged_text_fixes(pkg, addon):
     theirs['fixes'] = theirs['fixes'] + ours
     save(os.path.join(DATA, 'addon', 'text_fixes_merged.json'), theirs)
     return 'addon/text_fixes_merged.json'
+
+
+def pair_lookup_patch(modtool):
+    """Ours 2026-11-27: two archive files may share h1 when h2 differs (G-BT11/102's illustration vs a stock pack-44
+    file). Every archive lookup in the exe bsearches the pair (h1, h2) (comparator 0x1403aed00); their lpkg looked at h1
+    only, so entry_for stopped the install with "hash collision". Same fix as our tools/donor_modtool (PR candidate)."""
+    arc_cls = modtool.Archive
+    if getattr(arc_cls, 'dd2_pairs', False):
+        return
+
+    def by_h1(self, h1):
+        if self._by_h1 is None:
+            self._by_h1, self._by_key = {}, {}
+            for e in self.entries:
+                self._by_h1.setdefault(e.h1, e)
+                self._by_key[(e.h1, e.h2)] = e
+        return self._by_h1.get(h1)
+
+    def by_path(self, path):
+        h1, h2 = modtool.path_hash(path)
+        e = self.by_h1(h1)
+        return e if self.version == sys.modules[arc_cls.__module__].INDEX_VERSION_DD1 else self._by_key.get((h1, h2))
+
+    def entry_for(arc, path):
+        e = arc.by_path(path)
+        if e:
+            return e
+        e = modtool.Entry(*modtool.path_hash(path), 0, 0, 0, 0)
+        arc.entries.append(e)
+        # 1.8.32 (his DZ-BT13.1.2 entry_for): the lookups gain the new entry instead of being dropped; a full install adds
+        # ~33000 new paths and rebuilding ~83000 entries after each one "took longer than everything else" (his note)
+        if arc._by_h1 is not None and getattr(arc, '_by_key', None) is not None:
+            arc._by_h1.setdefault(e.h1, e)
+            arc._by_key[(e.h1, e.h2)] = e
+        else:
+            arc._by_h1 = None
+        return e
+
+    arc_cls.by_h1, arc_cls.by_path, arc_cls.dd2_pairs = by_h1, by_path, True
+    modtool.entry_for = entry_for
 
 
 def token_rows_patch(modtool, rows):
@@ -273,6 +363,107 @@ def nation_icons_step(modtool, addon):
         modtool.commit(arc, mod_pack, reps)
     print(f'Buddyfight flag: icon sheet sprites {ni["first_sprite"]}-{ni["first_sprite"] + len(ni["sprites"]) - 1}: '
           f'{len(reps)} file(s) written' + (' (' + '; '.join(notes) + ')' if notes else ''))
+
+
+CLAN_LIKE = 190    # Cray Elemental's clan logo on UI sheet 9: one 246 x 48 part (clans 2-25 = 166-189, same shape)
+
+
+def add_clan_logo(gtx_data, tpc_data, page, image, replace=None):
+    """One language's ui/common/icon/icon_language pair (UI sheet 9) + a clan logo on a new page: a new last sprite = a copy of
+    sprite 190 on it, or (replace = a clan sprite, 166-190) that sprite pointed at it, so the sprite count stays. Returns
+    (gtx, tpc), or why not (str). No new sprite number is fixed: the author's grade icon sets come first (194+), and the engine
+    (cardfilter.c) finds the Touken logo as the first single-part 246 x 48 sprite past the game's 194."""
+    import atlas
+    gtx, nbf = atlas.Gtsf(gtx_data), atlas.Nbf(tpc_data)
+    dds = page + '.dds'
+    if any(p[0].lower() == dds.lower() for p in nbf.pages):
+        return 'already there'
+    ats = gtx.sprite_parts(CLAN_LIKE) if gtx.nsprites > CLAN_LIKE else []
+    if len(ats) != 1 or tuple(gtx.part(ats[0])[4:6]) != image.size:
+        return f'sprite {CLAN_LIKE} is not a {image.size[0]} x {image.size[1]} clan logo'
+    pic, rects = atlas.pack_page([image], 1, 2)
+    nbf.pages.insert(next((i for i, x in enumerate(nbf.pages) if x[0].lower() > dds.lower()), len(nbf.pages)),
+                     [dds, atlas.dds_rgba(pic)])
+    if len(nbf.pages) > atlas.UI_SHEET_MAX_PAGES:
+        return f'{len(nbf.pages)} texture pages, the game loads {atlas.UI_SHEET_MAX_PAGES}'
+    new_page = gtx.add_page(page, rects)
+    if replace is not None:
+        ats = gtx.sprite_parts(replace) if 166 <= replace <= CLAN_LIKE else []
+        if len(ats) != 1:
+            return f'sprite {replace} is not a clan logo'
+        at = ats[0]
+        _, _, x, y, w, h = gtx.part(at)
+        if (w, h) != image.size:
+            return f'sprite {replace} is not a {image.size[0]} x {image.size[1]} clan logo'
+        gtx.set_part(at, new_page, 0, x, y, w, h)
+        return gtx.build(), nbf.build()
+    part = bytearray(gtx.gtsh[ats[0]:ats[0] + 52])
+    part[0:4] = new_page.to_bytes(4, 'little')
+    part[4:8] = (0).to_bytes(4, 'little')
+    gtx.append_sprite([part], gtx.record(CLAN_LIKE)[2:], [gtx.colour_record(ats[0])])
+    gtx.check_colours()
+    return gtx.build(), nbf.build()
+
+
+def add_clan_logos(gtx, tpc, logos):
+    """add_clan_logo for each of `logos` (one pair) in turn; (gtx, tpc) if any changed it, else why not (str)"""
+    from PIL import Image
+    changed, why = False, []
+    for lg in logos:
+        r = add_clan_logo(gtx, tpc, lg['page'], Image.open(os.path.join(DATA, lg['image'])).convert('RGBA'), lg.get('replace'))
+        if isinstance(r, str):
+            why.append(f'{lg["page"]}: {r}')
+        else:
+            (gtx, tpc), changed = r, True
+    return (gtx, tpc) if changed else '; '.join(why)
+
+
+def clan_logo_step(modtool, addon):
+    """2026-11-30 card filter: the Touken Ranbu clan logo (clan 27, engine cardfilter.c) on every language copy of UI sheet 9,
+    after the author's grade icon sets, and the English copy's Cray Elemental logo (the game's sprite 190 says "Clay";
+    "replace": 190 = that sprite pointed at our page). Each copy = the standalone pair and the COMP bundle pair the game
+    preloads, each built from its OWN current bytes (as nation_icons_step); a page a copy already has is left."""
+    logos = addon.get('clan_logos')
+    if not logos:
+        return
+    import comp
+    arc, mod_pack = modtool.open_for_modding()
+    pairs = {}                              # one job per sheet copy: two logos on one copy must build on each other
+    for lg in logos:
+        pairs.setdefault((lg['lang'] + lg['sheet'] + '.gtx', lg['lang'] + lg['sheet'] + '.tpc'), []).append(lg)
+    jobs = [(list(names), lambda g, t, lgs=lgs: add_clan_logos(g, t, lgs)) for names, lgs in pairs.items()]
+    holding = modtool.bundles_holding(arc, [n for names, _ in jobs for n in names])   # {bundle h1: [member names]}
+    reps, notes, bundles, touched = [], [], {}, set()
+    for names, add in jobs:
+        entries = [arc.by_path(n) for n in names]
+        if None in entries:
+            notes.append(f'{names[0]}: not in the game')
+            continue
+        r = add(arc.read(entries[0]), arc.read(entries[1]))
+        if isinstance(r, str):
+            notes.append(f'{names[0]}: {r}')
+        else:
+            reps += [(e, modtool.stored(arc, e, d)) for e, d in zip(entries, r)]
+        where = {n: next((b for b, ms in holding.items() if n in ms), None) for n in names}
+        if None in where.values():
+            notes.append(f'{names[0]}: no COMP bundle holds it')
+            continue
+        for b in set(where.values()):
+            if b not in bundles:
+                bundles[b] = comp.Bundle(arc.read(arc.by_h1(b)))
+        r = add(*(next(m[1] for m in bundles[where[n]].members if m[0] == n) for n in names))
+        if isinstance(r, str):
+            notes.append(f'{names[0]} (bundled): {r}')
+            continue
+        for n, d in zip(names, r):
+            bundles[where[n]].replace(n, d)
+            touched.add(where[n])
+    for b in touched:
+        e = arc.by_h1(b)
+        reps.append((e, modtool.stored(arc, e, bundles[b].build())))
+    if reps:
+        modtool.commit(arc, mod_pack, reps)
+    print(f'clan logos (Touken Ranbu, English Cray Elemental): {len(reps)} file(s) written' + (' (' + '; '.join(notes) + ')' if notes else ''))
 
 
 def merged_icons(pkg, addon):
@@ -413,6 +604,16 @@ def run_theirs_here(args, inplace=False):
     sys.path.insert(0, SOURCE)
     import modtool
     from PIL import Image
+    import abilities
+    # 1.8.30 (ids-sprites 2026-11-28): his line wrap measures card-text badges by abilities.BADGE_PX (his 50-64 only;
+    # modtool.load_icons warns on a missing one): ours get his own formula (atlas.add_badges: drawn 35 px high, box = width
+    # + 1). 13.1.0: G Guardian 65 = 134. PACKAGE (saved before this call) names merged_icons' icons_addon.json
+    icons_json = os.path.join(DATA, load(PACKAGE).get('icons') or 'icons/icons.json')
+    if os.path.exists(icons_json):
+        for b in load(icons_json).get('badges', []):
+            if b['code'] not in abilities.BADGE_PX:
+                with Image.open(os.path.join(os.path.dirname(icons_json), b['image'])) as im:
+                    abilities.BADGE_PX[b['code']] = round(im.width * 35 / im.height) + 1
 
     def load_nav_pictures(path=None):
         path = path or modtool.ICONS_FILE
@@ -427,9 +628,9 @@ def run_theirs_here(args, inplace=False):
         return out
     modtool.load_nav_pictures = load_nav_pictures
     super_rows_patch(modtool)
-    # Buddyfight cards set a third race (u32 @0x38, filter 7 reads it); the author's apply_stats knows race / race2 only
-    modtool.RAW_STATS.setdefault('race3', (0x38, 'I'))
+    # (1.8.47: the Buddyfight third race 'race3' @0x38 is gone with Buddyfight, 2026-12-06; no card we ship sets it)
     token_rows_patch(modtool, load(ADDON).get('token_rows', []))
+    pair_lookup_patch(modtool)
     seed_bundle_map(modtool)
     raise_atlas_limit()
     raise_nav_menu_limit()
@@ -456,7 +657,11 @@ def run_theirs_here(args, inplace=False):
         fanmod_install.load_manifest = load_manifest
     sys.argv =[os.path.join(SOURCE, 'fanmod_install.py'), 'install', '--no-pause', *args]
     # card pictures on every core (addon_textures.py); an in-place update renders almost none, so it runs as theirs
-    stop = None if inplace else addon_textures.install(modtool, SOURCE, PACKAGE, DATA)
+    # 1.8.29 (bug-desk-3): his 13.0.x renders ahead on 16 threads (cards_ahead) and keeps unchanged textures (TextureKeep).
+    # Our prebuilt textures skipped TextureKeep's signature (1.8.28-T: 1 kept, 6693 rendered) and rendered every card twice;
+    # his threads alone render 20.9 cards/s vs 7.8 for both (bench_bugdesk/bench_render_20261128.log). Ours only for old authors.
+    own = hasattr(modtool, 'cards_ahead') and hasattr(fanmod_install, 'TextureKeep')
+    stop = None if inplace or own else addon_textures.install(modtool, SOURCE, PACKAGE, DATA)
     try:
         fanmod_install.main()
     except SystemExit as e:
@@ -883,9 +1088,21 @@ def install_mode(merged, args):
         return 'fresh', why.strip(', ') or 'other cards installed'
     arc = modtool.Archive(modtool.APP_DIR)
     modded = modtool.is_mod_pack(arc.pack_path(arc.npacks - 1))
+    plain_art = None
+    if modded and merged.get('chars') and getattr(modtool, 'LCD1', None):
+        # DZ-BT13.3.3: our in-place path keeps fighter files already in the game, so art an older installer stored plain
+        # (~7.7 GB) is only stored compressed by the author's own update path (his InPlace / rebuild)
+        import fanchars
+        for path, at, size, *_ in load(os.path.join(DATA, merged['chars']))['files']:
+            e = arc.by_path(path) if fanchars.stored_packed(path) else None
+            if e is not None:
+                plain_art = arc.read(e, False)[:4] != modtool.LCD1
+                break
     arc.close()
     if not modded:
         return 'fresh', 'the game files are unmodded'
+    if plain_art:
+        return 'fresh', 'fan fighter art is stored plain (older installer): stored compressed once'
     return 'inplace', 'the same cards are installed already'
 
 
@@ -900,7 +1117,9 @@ def unpack_first(pkg, addon):
     pack = fighter_pack(addon)
     if pack:
         ours.update(pack.get('packed') or {})
-    problems = fanmod_install.prepare_folder(pkg) + packblob.unpack_all({'packed': ours}, PKG_DIR)
+    # DZ-BT13.3.3: ours are read out of their .xz too (packblob.prepare registers them for open_blob), not unpacked
+    problems = fanmod_install.prepare_folder(pkg) + packblob.prepare({'packed': ours}, PKG_DIR)
+    packblob.drop_unpacked({'packed': ours}, PKG_DIR)       # what an older install-addon unpacked of ours
     if problems:
         sys.exit('This package folder is not ready:\n  ' + '\n  '.join(problems))
 
@@ -1066,6 +1285,7 @@ def cmd_install(args):
     friends_last_step(modtool, addon)   # after skins_step: it may add to the pack's outfit list
     steam_appid_step(modtool)
     nation_icons_step(modtool, addon)
+    clan_logo_step(modtool, addon)
 
 
 def cmd_remove(args):

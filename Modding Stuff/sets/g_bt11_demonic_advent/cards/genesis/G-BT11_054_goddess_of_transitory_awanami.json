@@ -1,0 +1,67 @@
+{
+  "code": "G-BT11/054",
+  "id": 25554,
+  "base": "BT09/030",
+  "ability_table": "BT09",
+  "name": "Goddess of Transitory, Awanami",
+  "name_jp": "泡沫の女神 アワナミ",
+  "reading_jp": "泡沫の女神 アワナミ",
+  "flavor": "",
+  "illustrator": "眠介",
+  "art": "../../art/printed/G-BT11_054_en.png",
+  "art_jp": "../../art/printed/G-BT11_054_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 52,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16329#0",
+      "_note": "Super mod row G-BT11/054#0 (their card 16329), imported as is",
+      "text": "{AUTO}:Revelation-{RC}(When this unit is placed on the specified circle, look at the top card of your deck, and you may put that card into your soul. If you do, {REST} one of your {STAND} rear-guards)",
+      "text_jp": "{AUTO}：天啓-{RC}（指定サークルに登場時、山札の上を見て、そのカードをソウルに置いてよい。置いたら、あなたの{STAND}のリアガードを１枚{REST}する）",
+      "_hand": true
+    },
+    {
+      "from": "super:16329#1",
+      "_note": "Super mod row G-BT11/054#1 (their card 16329), imported as is; remapped steps[1].conditions[1].filter = 8, steps[1].conditions[1].filter_value = 69, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[1].conditions[0].kind = 7, steps[1].conditions[0].zone = 0x470002; GB gate -> condition 1095 (the game's GB count, VC G unit included; card-fixer 2026-12-05)",
+      "set": {
+        "steps[1].conditions[1].filter": 8,
+        "steps[1].conditions[1].filter_value": 69,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[1].conditions[0].kind": 1095,
+        "steps[1].conditions[0].zone": "0x470002"
+      },
+      "text": "{AUTO}{GB:1}:When this card is put from your soul into the drop zone, you may {SC:1}. Then, if you have a vanguard with the revelation ability, you may {SC:1}.",
+      "text_jp": "{AUTO}{GB:1}：このカードがソウルからドロップゾーンに置かれた時、{SC:1}してよい。さらに、あなたの天啓能力を持つヴァンガードがいるなら、{SC:1}してよい。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT11_054EN",
+    "base_score": 139
+  }
+}

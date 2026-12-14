@@ -1,0 +1,91 @@
+{
+  "code": "G-EB02/003",
+  "id": 26003,
+  "base": "BT09/013",
+  "ability_table": "BT09",
+  "name": "Omniscience Dragon, Balaurl",
+  "name_jp": "全智竜 バラウール",
+  "reading_jp": "全智竜 バラウール",
+  "flavor": "",
+  "illustrator": "TODEE",
+  "art": "../../art/printed/G-EB02_003_en.png",
+  "art_jp": "../../art/printed/G-EB02_003_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 66,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:17172#1",
+      "set": {
+        "steps[0].effects[2].target_filter": 0,
+        "steps[0].effects[2].target_filter_value": 0,
+        "steps[0].effects[1].action": 918,
+        "steps[0].effects[1].cond_kind": 0,
+        "steps[0].effects[2].target": "0x210000",
+        "steps[0].effects[2].target_filters": 0,
+        "steps[0].effects[2].action": 65,
+        "steps[0].effects[2].amount": 3
+      },
+      "_note": "[ACT](VC) 1/Turn [SB1 & turn a face-down G zone card face up] choose all of the units in your front row (0x10007, mode 5): until end of turn they get the hidden AUTO row 2 (88) and +4000 for each face-up card in your G zone (our 918 on cond zone 0x470002); 'at the end of that turn, retire those rear-guards' = 65 on this unit, hidden row 3",
+      "_close": "exact",
+      "text": "{ACT}{{VC}}{1/TURN}:[{SB:1} & Choose a face down card from your G zone, and turn it face up] Choose all of the units in your front row, until end of turn, they get \"{AUTO}{{VC}/{RC}}{1/TURN}:When this unit's attack hits a vanguard, draw a card.\", and {POWER}4000 for each face up card in your G zone. At the end of that turn, retire those rear-guards.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{SB:1}，あなたのＧゾーンから裏のカードを１枚選び、表にする]あなたの前列のユニットをすべて選び、そのターン中、『{AUTO}【{VC}/{RC}】{1/TURN}：このユニットのアタックがヴァンガードにヒットした時、１枚引く。』を与え、あなたのＧゾーンの表のカード１枚につき、{POWER}4000。そのターンの終了時、それらのリアガードを退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "super:17172#2",
+      "_note": "hidden, granted by #1: [AUTO](VC/RC) 1/Turn when this unit's attack hits a vanguard (14), draw a card",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:17172#3",
+      "set": {
+        "steps[0].effects[0].target": "0x860000",
+        "steps[0].effects[0].target_filters": 1,
+        "steps[0].effects[0].target_filter": 907,
+        "steps[0].effects[0].target_filter_value": 124,
+        "steps[0].effects[0].action": 15
+      },
+      "_note": "hidden, scheduled by #1: at the end of the turn (35) retire those units (0x86 = the units #1 chose) that are rear-guards (filter 907, mask 0x7C = on an RC): the vanguard stays",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Wild Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "geb02_003",
+    "base_score": 189
+  }
+}

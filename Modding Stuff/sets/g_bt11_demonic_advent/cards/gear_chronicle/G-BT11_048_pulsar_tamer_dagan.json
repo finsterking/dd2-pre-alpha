@@ -1,0 +1,73 @@
+{
+  "code": "G-BT11/048",
+  "id": 25548,
+  "base": "BT02/010",
+  "ability_table": "BT09",
+  "name": "Pulsar Tamer, Dagan",
+  "name_jp": "刻獣使い ダガン",
+  "reading_jp": "刻獣使い ダガン",
+  "flavor": "",
+  "illustrator": "篠丸峰山",
+  "art": "../../art/printed/G-BT11_048_en.png",
+  "art_jp": "../../art/printed/G-BT11_048_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 14,
+    "race2": 127,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16323#0",
+      "_note": "Super mod row G-BT11/048#0 (their card 16323), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:16323#1",
+      "_note": "Super mod row G-BT11/048#1 (their card 16323), imported as is; CC in the retail shape (select 0x70003 + action 6 on 0x1b, alone in its step)",
+      "set": {
+        "steps[2].selects_count": 1,
+        "steps[2].selects[0].index": 0,
+        "steps[2].selects[0].zone": "0x70003",
+        "steps[2].selects[0].number": "0x10001",
+        "steps[2].effects[0].target": "0x1b0000",
+        "steps[2].effects[0].amount": 0
+      },
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {GC} from hand during the battle that your <<Gear Colossus>> was attacked, you may pay the cost. If you do, call five cards from the top of your deck to {GC}, and if the number of cards in your bind zone is seven or more, {CC:1}.",
+      "text_jp": "{AUTO}：[{CB:1}]あなたの〈ギアコロッサス〉がアタックされたバトル中、このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたの山札の上から５枚を{GC}にコールし、あなたのバインドゾーンが７枚以上なら、{CC:1}。",
+      "_hand": true
+    },
+    {
+      "from": "super:16323#2",
+      "_note": "Super mod row G-BT11/048#2 (their card 16323), imported as is",
+      "text": "{CONT}{{GC}}:All of your other <<Zodiac Time Beast>> guardians get {SHIELD}10000.",
+      "text_jp": "{CONT}【{GC}】：あなたの他の〈十二支刻獣〉のガーディアンすべての{SHIELD}10000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gearoid",
+      "Zodiac Time Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT11_048EN",
+    "base_score": 133
+  }
+}

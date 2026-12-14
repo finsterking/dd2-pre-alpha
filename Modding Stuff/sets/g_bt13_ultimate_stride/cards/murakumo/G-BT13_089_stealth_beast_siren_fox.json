@@ -1,0 +1,99 @@
+{
+  "code": "G-BT13/089",
+  "id": 25889,
+  "base": "BT09/047",
+  "ability_table": "BT09",
+  "name": "Stealth Beast, Siren Fox",
+  "name_jp": "忍獣 サイレンフォックス",
+  "reading_jp": "忍獣 サイレンフォックス",
+  "flavor": "",
+  "illustrator": "kutay",
+  "art": "../../art/printed/G-BT13_089_en.png",
+  "art_jp": "../../art/printed/G-BT13_089_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 11,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 65,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17131#0",
+      "_note": "Super mod row G-BT13/089#0 (their card 17131), imported as is; remapped triggers[0].filter_value = 442, steps[0].conditions[2].filter_value = 442, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[1].kind = 1077, steps[0].conditions[1].zone = 0, steps[0].conditions[1].count = 0, steps[0].conditions[1].count_compare = 0; card-fixer 2026-12-06: 0x2B condition 2: filter cleared (trigger filters already); 909 slot 2 on step 0 + 914 remember called on step 1 (Gadriel shape)",
+      "set": {
+        "triggers[0].filter_value": 442,
+        "steps[0].conditions[2].filter_value": 0,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 1077,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].conditions[2].filters": 0,
+        "steps[0].conditions[2].filter": 0,
+        "steps[0].conditions[2].filter2": 0,
+        "steps[0].conditions[2].filter2_value": 0,
+        "steps[0].effects_count": 1,
+        "steps[0].effects[0].action": 909,
+        "steps[0].effects[0].target": "0x230000",
+        "steps[0].effects[0].amount": 2,
+        "steps[1].effects[2].action": 914,
+        "steps[1].effects[2].target": 0,
+        "steps[1].effects[2].amount": 0
+      },
+      "_close": "exact (action 914 + approxfix slot 2 + always-on event 35 row in soul/drop)",
+      "text": "Shadowstitch-{AUTO}{{RC}}{GB:1}:[{CB:1} & Put this unit into your soul] At the end of the battle that your unit with \"Yasuie\" in its card name attacked a vanguard, if that attack did not hit, if this unit boosted ({i:38}), you may pay the cost. If you do, choose one of your units, search your deck for up to two cards with the same card name as that unit, call them to separate {RC}, shuffle your deck, and at the end of that turn, return one of those called units to your hand, and put one card from among them on the bottom of your deck.",
+      "text_jp": "影縫-{AUTO}【{RC}】{GB:1}：[{CB:1}，このユニットをソウルに置く]あなたの「ヤスイエ」を含むユニットがヴァンガードにアタックし、ヒットしなかったバトルの終了時、このユニットがブーストしていたら、コストを払ってよい。払ったら、あなたのユニットを１枚選び、山札からそのユニットと同名のカードを２枚まで探し、別々の{RC}にコールし、山札をシャッフルし、そのターンの終了時、そのコールされたユニットの中から１枚を手札に戻し、１枚を山札の下に置く。",
+      "_hand": true
+    },
+    {
+      "from": "super:17131#1",
+      "_note": "Super mod hidden row G-BT13/089#1 (granted); always-on soul/drop EOT row (cond 1069 slot 2, filter 905)",
+      "set": {
+        "steps[0].selects[0].filter": 905,
+        "steps[0].selects[0].filter_value": 0,
+        "steps[1].selects[0].filter": 905,
+        "steps[1].selects[0].filter_value": 0,
+        "kind": 2,
+        "circle_count": 2,
+        "circle": "0x90007",
+        "triggers[0].event": 35,
+        "triggers[0].scope": 2,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].kind": 1069,
+        "steps[0].conditions[0].count": 2,
+        "steps[0].selects[0].zone": "0x30001",
+        "steps[1].selects[0].zone": "0x30001"
+      },
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT13_089EN",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "code": "G-CHB03/006",
+  "id": 24406,
+  "base": "BT06/013",
+  "ability_table": "BT09",
+  "name": "Vampire Princess of Starlight, Nightrose",
+  "name_jp": "星影の吸血姫 ナイトローゼ",
+  "reading_jp": "星影の吸血姫 ナイトローゼ",
+  "flavor": "",
+  "illustrator": "touge369",
+  "art": "../../art/printed/G-CHB03_006_en.png",
+  "art_jp": "../../art/printed/G-CHB03_006_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 20,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 4,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15799#0",
+      "_note": "Super mod row G-CHB03/006#0 (their card 15799), imported as is",
+      "text": "{AUTO}:Hollow",
+      "text_jp": "{AUTO}：亡霊",
+      "_hand": true
+    },
+    {
+      "from": "super:15799#1",
+      "set": {
+        "triggers[0].filter": 908,
+        "triggers[0].filter_value": 2048,
+        "steps[0].effects_count": 0,
+        "steps[0].conditions[0].kind": 1011,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "_note": "Super row 15799#1: your unit placed on RC from the drop zone (event 120 + filter 908 0x800), your turn, GB2 1/turn [SB1]: a grade 1 from the drop zone to an RC in this unit's column (place 3)",
+      "_close": "exact",
+      "text": "{AUTO}{{VC}/{RC}}{1/TURN}{GB:2}:{SB:1} When your unit is placed on another {RC} from drop zone during your turn, you may pay the cost. If you do, choose a grade 1 card from your drop zone, and call it to another {RC} in the same column as this unit.",
+      "text_jp": "{AUTO}【{VC}/{RC}】{1/TURN}{GB:2}：[{SB:1}]あなたのターン中、あなたのユニットがドロップゾーンから他の{RC}に登場した時、コストを払ってよい。払ったら、あなたのドロップゾーンからグレード１のカードを１枚選び、このユニットと同じ縦列の他の{RC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:15799#2",
+      "_note": "Super mod row G-CHB03/006#2 (their card 15799), imported as is; remapped steps[2].effects[1].target_filter = 8, steps[2].effects[1].target_filter_value = 30",
+      "set": {
+        "steps[2].effects[1].target_filter": 8,
+        "steps[2].effects[1].target_filter_value": 30
+      },
+      "text": "{AUTO}{{VC}}:[{CB:1}] When your G unit {i:30} during your turn, you may pay the cost. If you do, put up to three cards from the top of your deck into your drop zone, choose a card from your drop zone, call it to {RC}, and if that unit has the hollow ability, it gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]あなたのターン中、あなたのＧユニットが{i:30}した時、コストを払ってよい。払ったら、あなたの山札の上から３枚までドロップゾーンに置き、ドロップゾーンから１枚選び、{RC}にコールし、そのユニットが亡霊能力を持つなら、そのターン中、{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "super:15799#3",
+      "_note": "Super mod hidden row G-CHB03/006#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 30
+      },
+      "_close": "exact",
+      "_note": "Hollow marker row: keyword 30 (filter 8 = 30 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Vampire"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GCHB03_006EN",
+    "base_score": 203
+  },
+  "choices": [
+    {
+      "ability": 2,
+      "step": 0,
+      "options": [
+        {
+          "en": "Put no cards into the drop zone.",
+          "jp": "ドロップゾーンに置かない"
+        },
+        {
+          "en": "Put 1 card into the drop zone.",
+          "jp": "１枚ドロップゾーンに置く"
+        },
+        {
+          "en": "Put 2 cards into the drop zone.",
+          "jp": "２枚ドロップゾーンに置く"
+        },
+        {
+          "en": "Put 3 cards into the drop zone.",
+          "jp": "３枚ドロップゾーンに置く"
+        }
+      ]
+    }
+  ]
+}

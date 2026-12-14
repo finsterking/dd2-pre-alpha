@@ -455,11 +455,17 @@ def entry_for(arc, path):
     if e:
         return e
     h1, h2 = path_hash(path)
-    if arc.by_h1(h1):
-        raise ValueError(f'hash collision for new path {path}')
+    # a stock file with the same h1 but another h2 is fine (G-BT11/102 vs pack 44): every archive lookup in the exe
+    # (0x1403af4f0 / archive_exists 0x1403af5d0 / 0x1403af730) bsearches h1 AND h2 (comparator 0x1403aed00)
     e = Entry(h1, h2, 0, 0, 0, 0)
     arc.entries.append(e)
-    arc._by_h1 = None
+    # 2026-12-11 (speed): the lookups gain the new entry (as his DZ-BT13.1.2 entry_for / addon_install's patch) instead of
+    # being dropped: the rebuild after every new path was ~half of check_addon_build's 43 minutes (cProfile, lpkg.by_h1)
+    if arc._by_h1 is not None and getattr(arc, '_by_key', None) is not None:
+        arc._by_h1.setdefault(e.h1, e)
+        arc._by_key[(e.h1, e.h2)] = e
+    else:
+        arc._by_h1 = None
     return e
 
 
@@ -936,6 +942,23 @@ def cmd_my_cards(_args):
 # u32 0x30 race id (+ u32 0x34 second race) = index into language/en/table/common/common.mbb section 9
 # (57 Human, 42 Demon, 56 Battleroid, 94 Unison Dragon = wiki "Drago-Unison"); filter 7 in abilities = race.
 # u16 0x42 trigger type (1 critical, 2 draw, 4 heal, 6 stand; read off BT09/TD05 triggers, 0 on non-triggers).
+# FIGHTER ICONS (his DZ-BT13.3.0 modtool, DZ-SS13 / DZ-SS14 start decks): master u32 0x38 (race3) holds the icon as a race id
+# of its own (common.mbb section 9: 127 Aichi Icon, 128 Kai Icon); filter 7 reads all three race slots.
+FIGHTER_ICONS = {'aichi': 127, 'kai': 128}
+FIGHTER_ICON_NAMES = {v: k.title() for k, v in FIGHTER_ICONS.items()}
+
+
+def fighter_icon(value):
+    """Spec 'fighter_icon' value -> race id: "Aichi" / "Kai" (any case, "Aichi icon" too), a number, or 0 = none."""
+    if isinstance(value, int) or str(value).strip().isdigit():
+        return int(value)
+    key = str(value).strip().lower().removesuffix(' icon').strip()
+    if key not in FIGHTER_ICONS:
+        sys.exit(f'unknown fighter icon {value!r} (use one of: {", ".join(k.title() for k in FIGHTER_ICONS)}, '
+                 f'or a race id; 0 = none)')
+    return FIGHTER_ICONS[key]
+
+
 RAW_STATS = {'type': (0x3C, 'B'), 'skill': (0x3E, 'B'), 'persona': (0x3F, 'B'), 'rarity': (0x40, 'B'), 'race': (0x30, 'I'), 'race2': (0x34, 'I'),
              'race3': (0x38, 'I'),   # third race (filter 7 reads all three, vgsim carddb races); Super Buddyfight cards use it
              'trigger': (0x42, 'H'),
@@ -944,6 +967,8 @@ RAW_STATS = {'type': (0x3C, 'B'), 'skill': (0x3E, 'B'), 'persona': (0x3F, 'B'), 
              # u8 0x64 max copies in a deck when not 4 (0 = the usual 4): 16 on the 6 real 16-copy cards
              # (D-BT03/094, DZ-BT07/116 ...), 1 on 51 one-per-deck cards (DZ-SS01/001 ...). Checked 2026-10-31.
              'deck_limit': (0x64, 'B'),
+             'ace_unit': (0x68, 'B'),   # u8 Ace Unit flag, one per deck (his DZ-BT14.0.0 modtool: DZ-BT14/EX11 Yakuza; adopt-1400 port)
+             'regalis': (0x6D, 'B'),   # u8 Regalis Piece flag (his DZ-BT13.0.3 modtool; adopt-13-b 2026-11-28 port)
              # u32 0x54 = 1 on every card with "{CONT}:Sentinel" (all 114 real ones, 0 on the 8002 others; checked
              # 2026-11-02): the deck builder's "up to four Sentinels" counts this, not the ability row. Copied from the
              # base, so a sentinel built on a non-sentinel base needs "sentinel": 1 (2025 promo D-PR/1107 had 0).
@@ -1005,9 +1030,9 @@ def apply_stats(row, stats):
     @0x2C; plus RAW_STATS."""
     out = []
     for key, value in (stats or {}).items():
-        if key == 'nation':
+        if key in ('nation', 'nation2'):   # u32 0x20 = second nation of a two-nation card (his DZ-BT13.0.3 modtool)
             value = NATIONS[value.lower()] if isinstance(value, str) else int(value)
-            struct.pack_into('<I', row, 0x1C, value)
+            struct.pack_into('<I', row, 0x1C if key == 'nation' else 0x20, value)
         elif key == 'clan':
             if isinstance(value, str) and value.lower() not in CLANS and not value.strip().isdigit():
                 sys.exit(f'unknown clan {value!r} (use one of: {", ".join(CLANS)}, or a number; 0 = none)')
@@ -1017,6 +1042,10 @@ def apply_stats(row, stats):
             value = attack_type(value)
             struct.pack_into('<I', row, 0x58, value)
             value = f'{value} {ATTACK_TYPES[value]}'
+        elif key == 'fighter_icon':   # his DZ-BT13.3.0 modtool (adopt-13.3.1 port): the icon = race3 (0x38) 127 Aichi / 128 Kai
+            value = fighter_icon(value)
+            struct.pack_into('<I', row, 0x38, value)
+            value = f'{value} {FIGHTER_ICON_NAMES.get(value, "race " + str(value))} icon' if value else '0 (none)'
         elif key == 'grade':
             row[0x3D] = int(value)
         elif key in ('power', 'shield'):
@@ -1025,7 +1054,7 @@ def apply_stats(row, stats):
             off, fmt = RAW_STATS[key]
             struct.pack_into('<' + fmt, row, off, _value(value))
         else:
-            sys.exit(f'unknown stat {key!r} (use nation, grade, power, shield, clan, attack, {", ".join(RAW_STATS)})')
+            sys.exit(f'unknown stat {key!r} (use nation, nation2, grade, power, shield, clan, attack, fighter_icon, {", ".join(RAW_STATS)})')
         out.append(f'{key} = {value}')
     return out
 
@@ -1072,6 +1101,56 @@ def _entry_ref(text):
     if not m:
         sys.exit(f'expected steps[k].conditions|costs|selects|effects[i], got {text!r}')
     return int(m.group(1)), m.group(2), int(m.group(3))
+
+
+GB_KEYWORDS = {15: 1, 16: 2, 31: 3}   # header keyword -> Generation Break N (exe gate 0x140169670 counts the VC G unit + face-up G zone)
+
+
+def _gb_single_gate(row, notes):
+    """g-gaps-9 2026-11-30 (commander: ONE shared rule for every set): a header GB N keyword plus a step condition kind 7 on
+    0x470002 (face-up cards in the G zone, VC G unit NOT counted) with count N is a second, stricter GB gate (Super import of
+    their cond 699; the ability waited one Stride longer than printed). The keyword replaces it: that condition -> kind 0 (true).
+    Skipped when the step ORs conditions (count_compare high half 2), where a true entry would change the logic."""
+    n = GB_KEYWORDS.get(abilities.get(row, 'keyword'))
+    if not n:
+        return row
+    for k in range(abilities.STEPS):
+        cnt = abilities.get(row, f'steps[{k}].conditions_count')
+        if any(abilities.get(row, f'steps[{k}].conditions[{i}].count_compare') >> 16 == 2 for i in range(cnt)):
+            continue
+        for i in range(cnt):
+            c = f'steps[{k}].conditions[{i}]'
+            if (abilities.get(row, c + '.kind') == 7 and abilities.get(row, c + '.zone') == 0x470002
+                    and abilities.get(row, c + '.count') == n):
+                join = abilities.get(row, c + '.count_compare') & ~0xFFFF   # keep the AND join to the next condition
+                for f, v in (('kind', 0), ('zone', 0), ('count', 0), ('count_compare', join)):
+                    row = abilities.put(row, f'{c}.{f}', v)
+                notes.append(f'GB{n} single gate: {c} (face-up G zone >= {n}) -> true')
+    return row
+
+
+def _cc_on_selected(row, notes):
+    """g-gaps-9 2026-11-30: Counter Charge (action 6) on target 1 (the player) + amount N does nothing in the exe: the action-6
+    case (0x1402f5208 -> 0x1402fac40) builds FightActCounterCharge from the resolved target list ONLY and never reads the
+    amount (action 5 draw / 7 Soul Charge read it via 0x1402f6780). Retail (210 rows) chooses N face-down damage cards first: a
+    select 0x70003 number N<<16 | 1 (retail: 210 rows, all CC1 = 0x10001), effect target 0x1b0000 + select index. Rewritten here for every set (Super imports)."""
+    for k in range(abilities.STEPS):
+        for i in range(abilities.get(row, f'steps[{k}].effects_count')):
+            e = f'steps[{k}].effects[{i}]'
+            if abilities.get(row, e + '.action') != 6 or abilities.get(row, e + '.target') != 1:
+                continue
+            s = abilities.get(row, f'steps[{k}].selects_count')
+            if s >= 3:
+                sys.exit(f'{e}: Counter Charge on the player in a step with 3 selects: by hand')
+            n = abilities.get(row, e + '.amount') or 1
+            row = abilities.put(row, f'steps[{k}].selects_count', s + 1)
+            row = abilities.put(row, f'steps[{k}].selects[{s}].zone', 0x70003)
+            row = abilities.put(row, f'steps[{k}].selects[{s}].number', n << 16 | 1)   # count N, mode 1 (mode 2 = a call's circle pick)
+            for c in ('.cond_kind', '.cond_count'):   # card-fixer 2026-12-02 (Tara G-BT13/018): an option's CC picks only on that option (retail D-BT03/105)
+                row = abilities.put(row, f'steps[{k}].selects[{s}]' + c, abilities.get(row, e + c))
+            row = abilities.put(abilities.put(row, e + '.target', (0x1B + s) << 16), e + '.amount', 0)
+            notes.append(f'CC{n}: {e} target 1 -> select {s} of {n} face-down damage')
+    return row
 
 
 def build_ability(arc, spec, new_id, index):
@@ -1129,6 +1208,7 @@ def build_ability(arc, spec, new_id, index):
     for path, v in (spec.get('set') or {}).items():
         row = abilities.put(row, path, _value(v))
         notes.append(f'set {path} = {v}')
+    row = _cc_on_selected(_gb_single_gate(row, notes), notes)
     row = abilities.put(abilities.put(row, 'card_id', new_id), 'index', index)
     # every entry carries (card, ability number, step, position); fix them for where the copies now sit
     row = abilities.normalize_owner(abilities.tidy(row), new_id, index)

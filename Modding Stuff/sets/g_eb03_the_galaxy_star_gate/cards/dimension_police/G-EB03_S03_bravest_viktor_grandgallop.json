@@ -1,0 +1,62 @@
+{
+  "code": "G-EB03/S03",
+  "id": 26303,
+  "base": "BT08/001",
+  "ability_table": "BT09",
+  "name": "Bravest Viktor, Grandgallop",
+  "name_jp": "勝利を呼ぶ英機 グランギャロップ",
+  "reading_jp": "勝利を呼ぶ英機 グランギャロップ",
+  "flavor": "",
+  "illustrator": "安達洋介",
+  "art": "../../art/printed/G-EB03_S03_en.png",
+  "art_jp": "../../art/printed/G-EB03_S03_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 3,
+    "power": 13000,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17434#0",
+      "set": {
+        "steps[0].conditions_count": 2,
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].filters": 2,
+        "steps[0].conditions[0].filter_value": 421,
+        "steps[0].conditions[0].filter3": 0,
+        "steps[0].conditions[0].filter3_value": 0,
+        "steps[0].conditions[1].kind": 6,
+        "steps[0].conditions[1].zone": "0x470002",
+        "steps[0].conditions[1].filters": 2,
+        "steps[0].conditions[1].filter": 2,
+        "steps[0].conditions[1].filter_value": 421,
+        "steps[0].conditions[1].filter2": 22,
+        "steps[0].conditions[1].filter2_value": 4
+      },
+      "_note": "Super row 17434#0: hand CONT action 189 (no normal call) while there is NO grade 4 Gallop (part 421, filter 22 = 4) on your VC (0x20001) AND none face up in your G zone (0x470002); their VC+G zone filter 0x2040002 -> two kind 6 checks",
+      "_close": "exact (2026-12-07, Super row split into two retail kind-6 checks)",
+      "text": "{CONT}(Hand):If you do not have a grade 4 face up card with \"Gallop\" in its card name on your {VC} or G zone, this card cannot be normal called to {RC}.",
+      "text_jp": "{CONT}【手札】：あなたの、{VC}かＧゾーンに表の「ギャロップ」を含むグレード４のカードがないなら、このカードは{RC}にノーマルコールできない。",
+      "_hand": true
+    },
+    {
+      "from": "super:17434#1",
+      "_note": "Super mod row G-EB03/007#1 (their card 17434), imported as is",
+      "text": "{AUTO}{{VC}}:[{SB:1}] When your G unit {i:30}, you may pay the cost. If you do, choose one of your vanguards, and it gets {POWER}12000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】：[{SB:1}]あなたのＧユニットが{i:30}した時、コストを払ってよい。払ったら、あなたのヴァンガードを１枚選び、そのターン中、{POWER}12000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-EB03/007"
+}

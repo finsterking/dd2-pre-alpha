@@ -57,12 +57,22 @@
     },
     {
       "from": "super:14768#1",
-      "_note": "Super mod row G-BT09/029#1 (their card 14768), imported as is; remapped steps[0].conditions[0].kind = 1074, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "_note": "Super mod row G-BT09/029#1 (their card 14768), imported as is; remapped steps[0].conditions[0].kind = 1074, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0; event 199 for 'by the effect or cost of your card' (exe: costs too)",
       "set": {
         "steps[0].conditions[0].kind": 1074,
         "steps[0].conditions[0].count": 0,
-        "steps[0].conditions[0].count_compare": 0
+        "steps[0].conditions[0].count_compare": 0,
+        "triggers[0].event": 199,
+        "triggers[0].join": 1,
+        "triggers[1].event": 0,
+        "triggers[1].join": 0,
+        "triggers[1].index": 0,
+        "triggers[1].scope": 0,
+        "triggers[1].filters": 0,
+        "triggers[1].filter": 0,
+        "triggers[1].filter_value": 0
       },
+      "_close": "exact: event 199 (any retire by your card's ability, cost included) + condition 1074 (from RC)",
       "text": "{AUTO}Ritual 3 (Active if there are three or more grade 1 cards in your drop zone):When this unit is retired from {RC} for the effect or cost of your card with \"Luard\" in its card name, {CC:1}. (Include this card in the number of cards for ritual too)",
       "text_jp": "{AUTO}儀式３（あなたのドロップゾーンにグレード１が３枚以上で有効）：あなたの「ルアード」を含むカードの、効果かコストで、このユニットが{RC}から退却した時、{CC:1}。（このカードも儀式の枚数に含む）",
       "_hand": true

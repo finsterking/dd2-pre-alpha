@@ -4,11 +4,11 @@ hand: 173, exact: 5
 
 ## G-BT10/001 Draganger, Ogma (shadow_paladin, G4)
 - [hand] #0 {i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} fro
-- [hand] #1 {ACT}{{VC}}{1/TURN}Ritual 5 (Active if there are five or more grade 1 cards in your drop zone):[[{CB:1} & {SB:1} & Choose a face down card from your G zone, and  -- INEXACT: text only (cond 808 subject_value 15 count 3 cmp 1: no mapping; numbers our cards never use: action 909)
+- [hand] #1 {ACT}{{VC}}{1/TURN}Ritual 5 (Active if there are five or more grade 1 cards in your drop zone):[[{CB:1} & {SB:1} & Choose a face down card from your G zone, and  -- exact (keyword 22 1/5; 952 / 1082 G test engine, FC03/010 shape; zone 0x7D0018 RC + hand probed in vgsim, not yet in game)
 
 ## G-BT10/002 Favorite Champ, Victor (nova_grappler, G4)
 - [hand] #0 {i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} fro
-- [hand] #1 {AUTO}{{VC}}{GB:2}:[{CB:2} & Choose a card from your hand, and discard it] At the end of the battle that this unit attacked, you may pay the cost. If you do, ch  -- INEXACT: text only (action 905 amount 1 / 1: no mapping; cond 808 subject_value 17 count 3 cmp 1: no mapping; action 905 amount 65539 / -3: no mapping; cond 808 subject_value 17 co)
+- [hand] #1 {AUTO}{{VC}}{GB:2}:[{CB:2} & Choose a card from your hand, and discard it] At the end of the battle that this unit attacked, you may pay the cost. If you do, ch  -- near: 'choose three, you may discard them' is 'discard up to three' (one or two discarded: nothing more happens)
 
 ## G-BT10/003 Holy Dragon, Luminous Hope Dragon (royal_paladin, G4)
 - [hand] #0 {i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} fro
@@ -17,7 +17,7 @@ hand: 173, exact: 5
 
 ## G-BT10/004 Golden Knight of Gleaming Fang, Garmore (gold_paladin, G4)
 - [hand] #0 {i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} fro
-- [hand] #1 {ACT}{{VC}}{1/TURN}{GB:2}:[Choose a card from your drop zone, and put it on the bottom of your deck] Reveal six cards from the top of your deck, choose the same  -- INEXACT: text only (action 905 amount 2 / 1: no mapping)
+- [hand] #1 {ACT}{{VC}}{1/TURN}{GB:2}:[Choose a card from your drop zone, and put it on the bottom of your deck] Reveal six cards from the top of your deck, choose the same
 - [hand] #2 {ACT}{{VC}}:[{CB:1} & {SB:1}] If you have a heart card with "Garmore" in its card name, look at three cards from the top of your deck, call a card from among th
 - [hand] #3 {CONT}:This card is also a <<Royal Paladin>>.
 
@@ -32,7 +32,7 @@ hand: 173, exact: 5
 ## G-BT10/007 Great Emperor Dragon, Gaia Dynast (tachikaze, G4)
 - [hand] #0 {i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} fro
 - [hand] #1 {AUTO}{{VC}}:Engorge  -- exact (Engorge as G-TCB01: chooser 256 = choose one or more; probe c3b_bt10_engorge_probe.py)
-- [hand] #2 {AUTO}{{VC}}{GB:3}:When your rear-guard is retired by this unit, you may {CB:1}. If you do, call that card to {RC}, that unit and this unit get {POWER}3000 unti
+- [hand] #2 {AUTO}{{VC}}{GB:3}:When your rear-guard is retired by this unit, you may {CB:1}. If you do, call that card to {RC}, that unit and this unit get {POWER}3000 unti  -- exact (cond 55 = by your vanguard's ability; the row works on VC only = this unit)
 - [hand] #3 {AUTO}{{VC}}:[Choose a face down "Great Emperor Dragon, Gaia Dynast" from your G zone, and turn it face up] When this unit becomes engorged, you may pay the cos
 
 ## G-BT10/008 Rogue Deity of the Third Realm, Yasuie Gouma (murakumo, G4)
@@ -46,11 +46,11 @@ hand: 173, exact: 5
 
 ## G-BT10/010 Governing Flower Princess, Selfina (neo_nectar, G4)
 - [hand] #0 {i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} fro
-- [hand] #1 {ACT}{{VC}}{1/TURN}:[[{CB:1} & Choose a face down card from your G zone, and turn it face up] Choose the same number of your rear-guards as the number of face u  -- INEXACT: text only (filter 9 value 0x29010001 is not a card id (a Super-only meaning: G sentinels' 0x2000002); action 905 amount 1 / 1: no mapping; action 905 amount 2 / 1: no mapp)
+- [hand] #1 {ACT}{{VC}}{1/TURN}:[[{CB:1} & Choose a face down card from your G zone, and turn it face up] Choose the same number of your rear-guards as the number of face u
 
 ## G-BT10/011 Belial Owl (shadow_paladin, G0)
 - [hand] #0 {AUTO}(Drop zone){GB:1} Ritual 3 (Active if there are three or more grade 1 cards in your drop zone):At the end of your turn, if you have a vanguard with "Luard
-- [hand] #1 {AUTO}:When this unit is retired from {RC} for the effect or cost of your card, if you have a vanguard with "Luard" in its card name, draw a card.
+- [hand] #1 {AUTO}:When this unit is retired from {RC} for the effect or cost of your card, if you have a vanguard with "Luard" in its card name, draw a card.  -- exact (cond 125: an effect or a cost of your card)
 
 ## G-BT10/012 Knight of Daylight, Kinarius (gold_paladin, G2)
 - [hand] #0 {CONT}{{RC}}Unite (Active if you have called two or more cards to {RC} or {GC} during this turn):If you have a vanguard with "Gurguit" in its card name, this un
@@ -59,11 +59,11 @@ hand: 173, exact: 5
 ## G-BT10/013 Holy Mage, Alessia (gold_paladin, G1)
 - [hand] #0 {CONT}:Sentinel
 - [hand] #1 {AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC}, you may pay the cost. If you do, choose one of your vanguards that is be
-- [hand] #2 {AUTO}Unite (Active if you have called two or more cards to {RC} or {GC} during this turn):[Choose one of your rear-guards, and put it on the bottom of your dec
+- [hand] #2 {AUTO}Unite (Active if you have called two or more cards to {RC} or {GC} during this turn):[Choose one of your rear-guards, and put it on the bottom of your dec  -- INEXACT: Unite counts EntryRearguard (history 50) only and a guard writes none (exe: FightActCallGuardian / PutGuardian / Intercept write no record, g-engine 2026-11-26; vgsim matches), so it cannot be true on GC: waits for a GC-call count piece
 
 ## G-BT10/014 Cliff Authority Retainer, Blockade Ganga (tachikaze, G4)
 - [hand] #0 [G Guardian](Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's
-- [hand] #1 {AUTO}:[Choose one of your rear-guards, and retire it] When this unit is placed on {GC}, you may pay the cost. If you do, this unit gets {SHIELD}10000 until end
+- [hand] #1 {AUTO}:[Choose one of your rear-guards, and retire it] When this unit is placed on {GC}, you may pay the cost. If you do, this unit gets {SHIELD}10000 until end  -- INEXACT: the two rear-guards' 'retired -> hand' is not built (a GC -> other unit grant cannot fire in game; parked); the rest exact
 
 ## G-BT10/015 Frenzy Emperor Dragon, Gaia Desperado (tachikaze, G3)
 - [hand] #0 {AUTO}{{VC}/{RC}}:Engorge (When this unit attacks, you may retire one or more of your other rear-guards. If you do, it is engorged until end of turn)  -- exact (Engorge as G-TCB01: chooser 256 = choose one or more; probe c3b_bt10_engorge_probe.py)
@@ -97,7 +97,7 @@ hand: 173, exact: 5
 - [hand] #2 {AUTO}:When this unit is placed on {GC}, if you do not have any cards in your soul, {SC:2}, and this unit gets {SHIELD}5000 until end of that battle.
 
 ## G-BT10/022 Vollmond Blaukluger (nova_grappler, G3)
-- [hand] #0 {AUTO}{LB:4}:[{CB:1}] When your unit with "Blau" in its card name rides this unit, you may pay the cost. If you do, choose one of your vanguards, until end of t  -- INEXACT: text only (numbers our cards never use: event 173)
+- [hand] #0 {AUTO}{LB:4}:[{CB:1}] When your unit with "Blau" in its card name rides this unit, you may pay the cost. If you do, choose one of your vanguards, until end of t
 - [hand] #1 {AUTO}{{VC}}:[{SB:1}]‐card with "Blau" in its card name] When the attack of your unit with "Blau" in its card name hits a vanguard, you may pay the cost. If you
 
 ## G-BT10/023 Holy Dragon, Attract Rune Dragon (royal_paladin, G4)
@@ -105,7 +105,7 @@ hand: 173, exact: 5
 - [hand] #1 {ACT}{{VC}}{1/TURN}Brave (Active when you have three or less cards in your hand):[{CB:1}] Search your deck for up to one grade 2 card with the brave ability, ca
 
 ## G-BT10/024 Knight of Encouragement, Hallborn (royal_paladin, G1)
-- [hand] #0 {AUTO}{{RC}}{GB:1}:[{SB:1} & Retire this unit] When your grade 2 unit with the brave ability is retired from {RC} or {GC}, you may pay the cost. If you do, retu
+- [hand] #0 {AUTO}{{RC}}{GB:1}:[{SB:1} & Retire this unit] When your grade 2 unit with the brave ability is retired from {RC} or {GC}, you may pay the cost. If you do, retu  -- INEXACT: 'or GC' is missing (their event 499 sub-event; no native 'your unit retired from GC' event, g-engine)
 
 ## G-BT10/025 Dark Dragon, Animus Pile Dragon (shadow_paladin, G4)
 - [hand] #0 {i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} fro
@@ -118,7 +118,7 @@ hand: 173, exact: 5
 
 ## G-BT10/027 Golden Dragon, Build Peak Dragon (gold_paladin, G4)
 - [hand] #0 {i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} fro
-- [hand] #1 {AUTO}Unite (Active if you have called two or more cards to {RC} or {GC} during this turn):When this unit is put into your G zone from {VC}, {CC:1}/{SC:1}.  -- INEXACT: text only (event 499 with filter 9 0x780002fc: no mapping (EV499; sub-event 12); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002))
+- [hand] #1 {AUTO}Unite (Active if you have called two or more cards to {RC} or {GC} during this turn):When this unit is put into your G zone from {VC}, {CC:1}/{SC:1}.  -- exact (test engine event 1955; Unite = history 50 >= 2 as 012 #0)
 - [hand] #2 {CONT}{{VC}}:This unit gets {POWER}3000 for each of your rear-guards.
 
 ## G-BT10/028 Teaching Knight, Hudon (gold_paladin, G3)
@@ -137,7 +137,7 @@ hand: 173, exact: 5
 - [hand] #0 {AUTO}{{RC}}:[Retire this unit] At the beginning of your ride phase, you may pay the cost. If you do, until end of turn, you may {i:30} without paying the cost 
 
 ## G-BT10/032 Savage Mystique (tachikaze, G1)
-- [hand] #0 {AUTO}{{RC}}{1/TURN}{GB:1}:When your other rear-guard is retired for the effect or cost of your card, you may bind that card face up. (This can only be played t
+- [hand] #0 {AUTO}{{RC}}{1/TURN}{GB:1}:When your other rear-guard is retired for the effect or cost of your card, you may bind that card face up. (This can only be played t  -- exact (802 count 9 = cond 125)
 - [hand] #1 {AUTO}{{RC}}{GB:1}:[Put this unit into your soul] At the beginning of the guard step of the battle that your vanguard was attacked, you may pay the cost. If you
 
 ## G-BT10/033 Covert Demonic Dragon, Hyakki Zora (murakumo, G3)
@@ -155,14 +155,14 @@ hand: 173, exact: 5
 ## G-BT10/036 Loveholic Stealth Rogue, Tamanoi (murakumo, G1)
 - [hand] #0 {CONT}:Sentinel
 - [hand] #1 {AUTO}:[{CB:1} & {SB:1}] When this unit is placed on {GC} from hand, you may pay the cost. If you do, call five cards from the top of your deck to {GC}, and if 
-- [hand] #2 {CONT}{{GC}}:All of your other grade 3 or less guardians get "{AUTO}:When this unit is retired from {GC}, you may put this card on the bottom of your deck.".
+- [hand] #2 {CONT}{{GC}}:All of your other grade 3 or less guardians get "{AUTO}:When this unit is retired from {GC}, you may put this card on the bottom of your deck.".  -- INEXACT: text only (a GC -> other unit grant cannot fire in game; parked)
 
 ## G-BT10/037 Vertex Giant, Moai The Supreme (nova_grappler, G4)
 - [hand] #0 {i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} fro
 - [hand] #1 {AUTO}{{VC}}:When your drive check reveals a grade 3 card, choose one of your rear-guards, {STAND} it, and it gets {POWER}5000 until end of turn.
 
 ## G-BT10/038 Uranus Blaukluger (nova_grappler, G2)
-- [hand] #0 {AUTO}{{RC}}:When your unit with "Blau" in its card name is placed on {VC} by riding or {i:30} from a grade 3 unit, until end of turn, this unit gets {POWER}500  -- INEXACT: text only (filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002))
+- [hand] #0 {AUTO}{{RC}}:When your unit with "Blau" in its card name is placed on {VC} by riding or {i:30} from a grade 3 unit, until end of turn, this unit gets {POWER}500  -- near: a Stride over a grade 4 heart (does not exist in this pool) would also count
 
 ## G-BT10/039 Bare Knuckle, Arnest (nova_grappler, G2)
 - [hand] #0 {ACT}{{RC}}{GB:1}:[Retire this unit] Choose one of your rear-guards, and {STAND} it.
@@ -177,10 +177,10 @@ hand: 173, exact: 5
 
 ## G-BT10/042 Sacred Tree Dragon, Resonate Dragon (neo_nectar, G4)
 - [hand] #0 {i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} fro
-- [hand] #1 Bloom-{AUTO}{{VC}}:When your other unit with the same card name as this unit is placed on {RC}, that unit and this unit get {POWER}8000 until end of turn.
+- [hand] #1 Bloom-{AUTO}{{VC}}:When your other unit with the same card name as this unit is placed on {RC}, that unit and this unit get {POWER}8000 until end of turn.  -- exact (test engine filter 910 as a trigger filter; probe c3b_bt10_017_probe.py)
 
 ## G-BT10/043 Charming Maiden, Nicola (neo_nectar, G2)
-- [hand] #0 Bloom-{AUTO}{{RC}}/{GC}{GB:1}:When your other unit with the same card name as this unit is placed on {RC} or {GC}, choose up to two "Charming Maiden, Nicola" on  -- INEXACT: text only (event 499 with filter 9 0x780002fc: no mapping (EV499; sub-event 16); filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002);)
+- [hand] #0 Bloom-{AUTO}{{RC}}/{GC}{GB:1}:When your other unit with the same card name as this unit is placed on {RC} or {GC}, choose up to two "Charming Maiden, Nicola" on  -- INEXACT: GC = placed from HAND only (910; intercepts and GC calls from the deck miss) and Nicola itself guarding from hand also triggers it (no 'other than this' trigger filter)
 
 ## G-BT10/044 Heat Elemental, Bobo (cray_elemental, G2)
 - [hand] #0 {AUTO}{GB:1}:When this unit is placed on {RC} from hand, if the number of cards in your damage zone is three or less, {CC:1}/{SC:1}, choose one of your vanguard
@@ -203,7 +203,7 @@ hand: 173, exact: 5
 - [hand] #1 {AUTO}:[Choose one of your grade 1 rear-guards, and retire it] When this unit is placed on {VC} or {RC}, you may pay the cost. If you do, draw a card.
 
 ## G-BT10/049 Knight of Selection, Fergus (shadow_paladin, G2)
-- [hand] #0 {AUTO}:[Choose a grade 1 or less card from your hand, and discard it] When this unit is placed on {RC}, you may pay the cost. If you do, reveal three cards from  -- INEXACT: text only (action 905 amount 1 / -9: no mapping)
+- [hand] #0 {AUTO}:[Choose a grade 1 or less card from your hand, and discard it] When this unit is placed on {RC}, you may pay the cost. If you do, reveal three cards from  -- INEXACT: 'one of the cards with the LOWEST grade' is not checked (any revealed card; their 905 amount2 -9 = lowest grade, no piece; the template's 959 took every revealed card)
 
 ## G-BT10/050 Dragwizard, Midir (shadow_paladin, G1)
 - [hand] #0 {ACT}{{RC}}{1/TURN}{GB:1} Ritual 3 (Active if there are three or more grade 1 cards in your drop zone):[{CB:1}] Until end of turn, this unit gets {POWER}1000 fo
@@ -217,13 +217,13 @@ hand: 173, exact: 5
 - [hand] #0 {ACT}{{RC}}{GB:1} Unite (Active if you have called two or more cards to {RC} or {GC} during this turn):[{CB:1}] Choose one of your other units, that unit and th
 
 ## G-BT10/054 Liberator, Stiletto Hawk (gold_paladin, G2)
-- [hand] #0 {AUTO}{GB:1}:When this unit is placed on {RC} due to the effect of a card, you may have this unit get {i:11}2000 until end of turn. If you do, until end of tur
+- [hand] #0 {AUTO}{GB:1}:When this unit is placed on {RC} due to the effect of a card, you may have this unit get {i:11}2000 until end of turn. If you do, until end of tur  -- exact (cond 125 = caused by your card's ability)
 
 ## G-BT10/055 Holy Mage, Marlene (gold_paladin, G2)
 - [hand] #0 {CONT}{{RC}}/{GC}{GB:1} Unite (Active if you have called two or more cards to {RC} or {GC} during this turn):This unit gets {POWER}2000/{SHIELD}5000.
 
 ## G-BT10/056 Chaesgal Liberator (gold_paladin, G1)
-- [hand] #0 {AUTO}{GB:1}:{SB:1} When this unit is retired from {GC}, if cards were not put into your damage zone this turn, you may pay the cost. If you do, draw a card.  -- INEXACT: text only (numbers our cards never use: cond 370)
+- [hand] #0 {AUTO}{GB:1}:{SB:1} When this unit is retired from {GC}, if cards were not put into your damage zone this turn, you may pay the cost. If you do, draw a card.  -- exact (test engine condition 1088)
 
 ## G-BT10/057 Burnegal Liberator (gold_paladin, G1)
 - [hand] #0 {AUTO}{{RC}}:[{CB:1} & {SB:1}] When your unit is placed on {RC} from your deck, you may pay the cost. If you do, until end of turn, that unit gets "Boost ({i:38
@@ -260,11 +260,11 @@ hand: 173, exact: 5
 
 ## G-BT10/068 Ancient Dragon, Pterakid (tachikaze, G0)
 - [hand] #0 {AUTO}:Forerunner
-- [hand] #1 {AUTO}:[{CB:1}] When this unit is retired from {RC} for the effect or cost of your card with "Ancient Dragon" in its card name during your turn, you may pay the  -- INEXACT: text only (numbers our cards never use: cond 369)
+- [hand] #1 {AUTO}:[{CB:1}] When this unit is retired from {RC} for the effect or cost of your card with "Ancient Dragon" in its card name during your turn, you may pay the  -- INEXACT: retired for a COST is missed (367 = by an effect) and the source's 'Ancient Dragon' name is not checked (no condition with filters on any source; 1026 = vanguard only)
 
 ## G-BT10/069 Rupture Dragon, Minirex (tachikaze, G0)
 - [hand] #0 {AUTO}:Forerunner
-- [hand] #1 {AUTO}:[{CB:2}] When this unit is retired from {RC} for the effect or cost of your card with "Rex" in its card name, you may pay the cost. If you do, choose one  -- INEXACT: text only (action 905 amount 1 / -11: no mapping)
+- [hand] #1 {AUTO}:[{CB:2}] When this unit is retired from {RC} for the effect or cost of your card with "Rex" in its card name, you may pay the cost. If you do, choose one  -- INEXACT: text only (cond 802 sub-condition 9: no mapping; action 905 amount 1 / -11: no mapping)
 
 ## G-BT10/070 Child Dragon, Dinobaby (tachikaze, G0)
 - [hand] #0 {AUTO}:Forerunner
@@ -278,18 +278,18 @@ hand: 173, exact: 5
 - [hand] #0 {ACT}{{RC}}:[Put this unit into your soul] If you have a <<Tachikaze>> vanguard, choose up to one card from your damage zone, and turn it face up.
 
 ## G-BT10/074 Louder Ammonite (tachikaze, G0)
-- [hand] #0 {AUTO}{GB:1}:{CB:1} When this unit is retired from {RC} for the effect or cost of your card, you may pay the cost. If you do, return this card to your hand, and
+- [hand] #0 {AUTO}{GB:1}:{CB:1} When this unit is retired from {RC} for the effect or cost of your card, you may pay the cost. If you do, return this card to your hand, and  -- INEXACT: the CC1 half checks a VANGUARD's Engorge only (1026); a rear-guard's Engorge (Desperado / Savage Head on RC) gives no CC (no condition with filters on any source)
 
 ## G-BT10/075 Scheming Stealth Rogue, Taemahime (murakumo, G3)
 - [hand] #0 {AUTO}{{VC}/{RC}}{GB:1}:When this unit attacks a vanguard, this unit gets {POWER}4000 until end of that battle.
 - [hand] #1 {CONT}{{VC}/{RC}}:During your turn, if you have another "Scheming Stealth Rogue, Taemahime" on your {RC}, this unit gets {POWER}2000.
 
 ## G-BT10/076 Stealth Fiend, Murder Andon (murakumo, G2)
-- [hand] #0 {AUTO}{GB:1}:When this unit is placed on {RC} due to the effect of a card, you may have this unit get {i:11}2000 until end of turn. If you do, until end of tur
+- [hand] #0 {AUTO}{GB:1}:When this unit is placed on {RC} due to the effect of a card, you may have this unit get {i:11}2000 until end of turn. If you do, until end of tur  -- exact (cond 125 = caused by your card's ability)
 
 ## G-BT10/077 Stealth Dragon, Katonslayer (murakumo, G2)
 - [hand] #0 {AUTO}{{RC}}:When this unit attacks a vanguard, if you have a vanguard with "Hyakki" in its card name, this unit gets {POWER}2000 until end of that battle.
-- [hand] #1 {AUTO}{{RC}}:[Put this unit into your soul & Choose a card from your drop zone, and put it on the bottom of your deck] When your unit with "Hyakki" in its card   -- INEXACT: text only (filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002))
+- [hand] #1 {AUTO}{{RC}}:[Put this unit into your soul & Choose a card from your drop zone, and put it on the bottom of your deck] When your unit with "Hyakki" in its card 
 
 ## G-BT10/078 Stealth Rogue of Nirvana, Yaegaki (murakumo, G1)
 - [hand] #0 {ACT}{{RC}}{1/TURN}:[{CB:1} & {SB:1}] Choose one of your other units in the same column as this unit, search your deck for up to one card with the same card nam  -- INEXACT: the granted / scheduled row is left out (its Super row was flagged)
@@ -306,7 +306,7 @@ hand: 173, exact: 5
 
 ## G-BT10/082 Stealth Dragon, Hitodama Handler (murakumo, G0)
 - [hand] #0 {AUTO}:Forerunner
-- [hand] #1 {AUTO}{{RC}}:[Choose this unit and a "Covert Demonic Dragon, Hyakki Vogue "Яeverse"" on your {RC}, and put them into your soul] When your vanguard attacks, you 
+- [hand] #1 {AUTO}{{RC}}:[Choose this unit and a "Covert Demonic Dragon, Hyakki Vogue "Яeverse"" on your {RC}, and put them into your soul] When your vanguard attacks, you   -- exact (action 88 grants EOT deck-bottom to called unit; self moved as cost)
 
 ## G-BT10/083 Robust Stealth Rogue, Terukage (murakumo, G0)
 - [hand] #0 {AUTO}:Forerunner
@@ -333,10 +333,10 @@ hand: 173, exact: 5
 - [hand] #0 Rush‐{AUTO}{{RC}}:When this unit {STAND} due to the effect of your card, until end of turn, this unit gets "{AUTO}{{RC}}:When this unit's attack hits a vanguard  -- INEXACT: the granted / scheduled row is left out (its Super row was flagged)
 
 ## G-BT10/092 Venus Blaukluger (nova_grappler, G1)
-- [hand] #0 {AUTO}{{RC}}{1/TURN}{GB:1}:When your other rear-guard {STAND} due to the effect of your vanguard with "Blau" in its card name, {STAND} this unit, and it gets {P  -- INEXACT: text only (event 499 with filter 9 0x780002fa: no mapping (EV499; sub-event 12); filter 9 value 0x780002fa is not a card id (a Super-only meaning: G sentinels' 0x2000002))
+- [hand] #0 {AUTO}{{RC}}{1/TURN}{GB:1}:When your other rear-guard {STAND} due to the effect of your vanguard with "Blau" in its card name, {STAND} this unit, and it gets {P
 
 ## G-BT10/093 Neptune Blaukluger (nova_grappler, G1)
-- [hand] #0 {CONT}(Hand):If you have a grade 3 card with "Blau" in its card name in your soul, while you are paying the cost for {i:30}, this card gets grade +2.  -- exact: grade 1 + 2 = the retail row's 'as a grade 3'
+- [hand] #0 {CONT}(Hand):If you have a grade 3 card with "Blau" in its card name in your soul, while you are paying the cost for {i:30}, this card gets grade +2.
 - [hand] #1 {AUTO}:When this card is discarded from hand for the cost of {i:30}, if you have a grade 3 card with "Blau" in its card name in your soul, you may call this car
 
 ## G-BT10/094 Furious Puncher (nova_grappler, G1)
@@ -348,7 +348,7 @@ hand: 173, exact: 5
 
 ## G-BT10/096 Petit Ace (nova_grappler, G0)
 - [hand] #0 {AUTO}:Forerunner
-- [hand] #1 {ACT}{{RC}}{GB:1}:[{CB:1} & Rest] this unit] Choose one of your rear-guards, {STAND} it, and if that unit has the rush ability, increase its {i:11} by this unit  -- INEXACT: text only (filter 9 value 0x29000000 is not a card id (a Super-only meaning: G sentinels' 0x2000002))
+- [hand] #1 {ACT}{{RC}}{GB:1}:[{CB:1} & Rest] this unit] Choose one of your rear-guards, {STAND} it, and if that unit has the rush ability, increase its {i:11} by this unit
 - [hand] #2 {ACT}{{RC}}:[Choose one of your other rear-guards, and {REST} it] This unit gets {POWER}3000 until end of turn.
 
 ## G-BT10/098 Toughness Jane (nova_grappler, G0)
@@ -362,13 +362,13 @@ hand: 173, exact: 5
 
 ## G-BT10/101 Alstroemeria Flower Maiden, Elana (neo_nectar, G3)
 - [hand] #0 Bloom-{AUTO}{{VC}/{RC}}:When your other unit with the same card name as this unit is placed on {RC}, choose all of your units with the bloom ability, and until 
-- [hand] #1 {AUTO}{{VC}}{1/TURN}:When your unit is placed on {RC}, if you have another unit with the same card name as that unit, this unit gets {POWER}3000 until end of tu  -- INEXACT: text only (filter 9 value 0x29800000 is not a card id (a Super-only meaning: G sentinels' 0x2000002))
+- [hand] #1 {AUTO}{{VC}}{1/TURN}:When your unit is placed on {RC}, if you have another unit with the same card name as that unit, this unit gets {POWER}3000 until end of tu
 
 ## G-BT10/102 Assistance Maiden, Lucie (neo_nectar, G1)
 - [hand] #0 {AUTO}{{RC}}{GB:1}:[{SB:1} & Retire this unit] When an attack hits a vanguard during the battle that this unit boosted ({i:38}), you may pay the cost. If you do
 
 ## G-BT10/103 Maiden of Cucumber (neo_nectar, G1)
-- [hand] #0 {AUTO}{{RC}}:[{CB:1}] When your grade 1 or greater unit with the bloom ability is placed on {VC} or {RC}, you may pay the cost. If you do, choose a card from yo  -- INEXACT: text only (event 499 with filter 9 0x27000034: no mapping (EV499; sub-event 14); action 905 amount 1 / -6: no mapping)
+- [hand] #0 {AUTO}{{RC}}:[{CB:1}] When your grade 1 or greater unit with the bloom ability is placed on {VC} or {RC}, you may pay the cost. If you do, choose a card from yo
 
 ## G-BT10/104 Ringer Paprika (neo_nectar, G0)
 - [hand] #0 {AUTO}:Forerunner

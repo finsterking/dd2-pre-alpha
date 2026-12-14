@@ -1,0 +1,93 @@
+{
+  "code": "G-CB07/045B",
+  "id": 26745,
+  "base": "EB02/014",
+  "ability_table": "BT09",
+  "name": "Duo Minimum Truth, Rhone",
+  "name_jp": "Duo 秘する真実 ローヌ",
+  "reading_jp": "Duo 秘する真実 ローヌ",
+  "flavor": "",
+  "illustrator": "Nardack",
+  "art": "../../art/printed/G-CB07_045B_en.png",
+  "art_jp": "../../art/printed/G-CB07_045B_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17711#0",
+      "_note": "Super mod row G-CB07/045B#0 (their card 17711), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:17711#1",
+      "steps": {
+        "1": "super:17711#1:2"
+      },
+      "clear": [
+        "steps[0].selects[0]",
+        "steps[1].conditions[0]"
+      ],
+      "set": {
+        "steps[0].selects[0].filter_value": 0,
+        "steps": 2,
+        "flags": 65536,
+        "triggers[0].event": 30,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "steps[0].selects_count": 0,
+        "steps[0].costs_count": 1,
+        "steps[0].costs[0].zone": "0x30001",
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 2,
+        "steps[0].costs[0].filter_value": 407,
+        "steps[0].costs[0].cost": "0x1001a",
+        "steps[0].effects_count": 1,
+        "steps[0].effects[0].target": "0x190001",
+        "steps[0].effects[0].target_number": 7,
+        "steps[0].effects[0].action": 9,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[1].conditions_count": 0,
+        "steps[1].selects[0].zone": "0x1a0028",
+        "steps[1].effects[0].action": 11
+      },
+      "_note": "Super row 17711#1, their timing 765 = retail event 30 (an attack this unit boosted hits a vanguard). 'Choose a Duo rear-guard, you may return it to hand. If you do' = a 'you may pay' cost (flags 0x10000): return one Duo rear-guard (407) to hand (cost 0x1A); look at seven (9); up to seven of them with the same name as a card paid for this cost (zone low 0x28, exe case 40) revealed into the hand (11); shuffle (12)",
+      "_close": "near: the return is a cost, not an effect (a 'when returned by an effect' ability would not hear it); the seven cards are looked at, not revealed",
+      "text": "{AUTO}{{RC}}:When an attack hits a vanguard during the battle that this unit boosted ({i:38}), choose one of your rear-guards with \"Duo\" in its card name, and you may return it to your hand. If you do, reveal seven cards from the top of your deck, choose any number of cards with the same card name as the card returned from among them, put them into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがブーストしたバトル中、アタックがヴァンガードにヒットした時、あなたの「Duo」を含むリアガードを１枚選び、手札に戻してよい。戻したら、あなたの山札の上から７枚公開し、戻されたカードと同名のカードを好きな枚数選び、手札に加え、山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCB07_045EN-B",
+    "base_score": 203
+  }
+}

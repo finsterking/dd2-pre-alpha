@@ -19,6 +19,7 @@ import re
 import traceback
 
 from . import carddb as cdb
+from . import engine
 from . import interp as ip
 from .engine import Game
 from .hunt import Probe, generate
@@ -92,8 +93,8 @@ def board(db, deck, card, ab, seed):
     h = _take(g, 0, card.id)
     circles = set(ab.circles)
     ev = (ab.events[0] & 0xFFFF) if ab.events else None
-    if card.type == cdb.T_G:
-        pass                                              # G units: _g_era strides them (or leaves the Stride row's card)
+    if card.type == cdb.T_G or (card.id == engine.NEON_GYZE and (ab.kind == 8 or ev == 1976)):
+        pass                                              # G units (and Neon Gyze G-zone/Stride rows): staged by _g_era
     elif 1 in circles or (not circles and ev in (5, 4, 1, 117, 330) and card.grade == 3):
         if ev in (1, 117):
             g.move(h, "hand")
@@ -260,7 +261,21 @@ def _g_era(g, card, ab, h):
     other rows run with it strided on VC (the vanguard becomes its heart). Face-up G cards for GB / "face up in your G zone"
     conditions: G-zone cards of player 0 other than the tested one turned face up (new G units when there are too few)."""
     pl = g.p[0]
-    if card.type == cdb.T_G and any(22 in a.circles for a in card.abilities):   # a G guardian (circle 22 row): waits face
+    if card.id == engine.NEON_GYZE and ab.kind == 8:
+        if g.vg(0) is None or g.grade(g.vg(0)) < 3:
+            g3 = next((u for u in pl.deck if g.card(u).is_unit and g.card(u).type != cdb.T_G and g.card(u).grade >= 3), None)
+            if g3 is not None:
+                _set_vg(g, 0, g3)
+        if g.inst[h].zone != "gzone":
+            g._remove_from_zones(h)
+            pl.gzone.append(h)
+        g.inst[h].zone, g.inst[h].face_down = "gzone", True
+    elif card.id == engine.NEON_GYZE and ab.events and (ab.events[0] & 0xFFFF) == 1976:
+        if g.inst[h].zone != "gzone":
+            g._remove_from_zones(h)
+            pl.gzone.append(h)
+        g.inst[h].zone, g.inst[h].face_down = "gzone", False
+    elif card.type == cdb.T_G and any(22 in a.circles for a in card.abilities):   # a G guardian (circle 22 row): waits face
         if g.inst[h].zone != "gzone":                      # down in the G zone; 311 = the opponent's attack (_event_place)
             g._remove_from_zones(h)
             pl.gzone.append(h)
@@ -272,6 +287,22 @@ def _g_era(g, card, ab, h):
             pl.gzone.append(h)
         g.inst[h].zone, g.inst[h].face_down = "gzone", True
         g.stride(0, h)
+    if any(c.get("kind") == 1096 for st in ab.st for c in st["conditions"]):   # Gyze Ultimate Stride (cond 1096):
+        if g.vg(0) is None or g.grade(g.vg(0)) < 3:         # grade 3 VG + 5 different Zeroth Dragons in bind
+            g3 = next((u for u in pl.deck if g.card(u).is_unit and g.card(u).type != cdb.T_G and g.card(u).grade >= 3), None)
+            if g3 is not None:
+                _set_vg(g, 0, g3)
+        seen_z = {engine.ZEROTH_NAME[g.inst[u].cid] for u in pl.bind if g.inst[u].cid in engine.ZEROTH_NAME}
+        for zcid, zgrp in sorted(engine.ZEROTH_NAME.items()):
+            if zgrp not in seen_z and zcid in g.db:
+                u = g._new(zcid, 0)
+                pl.bind.append(u)
+                g.inst[u].zone = "bind"
+                seen_z.add(zgrp)
+    if any(c.get("kind") == 1555 for st in ab.st for c in st["conditions"]):   # back-face row (Gyze): show back face
+        bk = next((b for b, fr in engine.FLIP_BACK.items() if fr == card.id), None)
+        if bk is not None:
+            g.inst[h].cid = bk
     need = _face_up_g_needed(card, ab) - (1 if g.vg(0) is not None and g.card(g.vg(0)).type == cdb.T_G else 0)
     others = [u for u in pl.gzone if u != h]
     while len(others) < need:
@@ -362,6 +393,16 @@ def _event_place(g, h, ev):
         return True
     gguard = g.card(h).type == cdb.T_G and any(22 in a.circles for a in g.card(h).abilities)
     if (ev == 311 or (ev == 6 and gguard)) and g.vg(1) is not None and g.vg(0) is not None:   # 2026-11-19 (G-FC03 G
+        for side in (0, 1):                               # 2026-12-07: a G guard needs both vanguards grade 3+ (gunits.c
+            if g.grade(g.vg(side)) < 3:                   # gb_available; circle 22 opens only then since Engine._zone_ok's
+                g3 = next((u for u in g.p[side].deck if g.card(u).is_unit and g.card(u).type != cdb.T_G   # 2026-12-07 fix:
+                           and g.card(u).grade >= 3), None)                                               # 20 G guardian rows
+                if g3 is not None:                                                                        # "did not start")
+                    _set_vg(g, side, g3)
+        for u in [x for x in g.p[0].gzone if x != h and g.inst[x].face_down]:   # every other G guardian gets its own cost
+            for a in g.card(u).abilities:                 # (a Heal), so it cannot use up the forced one's (G-BT07/016 #1 never
+                if 22 in a.circles:                       # started); they all stay (test_gguard_spec #7: two in one battle)
+                    _meet_more(g, {"cards": g.db, "name_parts": g.parts}, g.card(u), a, u)
         g.tp, g.phase = 1, "battle"                       # guardians): the guard step comes from a real attack of the
         g.inst[g.vg(1)].rested = False                    # opponent's vanguard on yours; its own 311 row calls it (6)
         if ev == 6:                                       # its call row's cost (a Heal to discard) in hand

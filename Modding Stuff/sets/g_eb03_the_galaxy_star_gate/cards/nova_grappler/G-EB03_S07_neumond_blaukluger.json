@@ -1,0 +1,55 @@
+{
+  "code": "G-EB03/S07",
+  "id": 26307,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Neumond Blaukluger",
+  "name_jp": "ノイモーント・ブラウクリューガー",
+  "reading_jp": "ノイモーント・ブラウクリューガー",
+  "flavor": "",
+  "illustrator": "安達洋介",
+  "art": "../../art/printed/G-EB03_S07_en.png",
+  "art_jp": "../../art/printed/G-EB03_S07_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17439#0",
+      "_note": "Super mod row G-EB03/012#0 (their card 17439), imported as is; remapped triggers[0].filter = 2, triggers[0].filter_value = 260, steps[0].selects[0].filter_value = 260",
+      "set": {
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 260,
+        "steps[0].selects[0].filter_value": 260
+      },
+      "text": "{AUTO}{{VC}}:When your G unit with \"Blau\" in its original card name {i:30}, choose one of your units with \"Blau\" in its card name, and it gets {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】：あなたの「ブラウ」を元々含むＧユニットが{i:30}した時、あなたの「ブラウ」を含むユニットを１枚選び、そのターン中、{POWER}5000。",
+      "_hand": true
+    },
+    {
+      "from": "super:17439#1",
+      "_note": "Super mod row G-EB03/012#1 (their card 17439), imported as is; remapped triggers[0].filter_value = 260, steps[0].selects[0].filter_value = 260",
+      "set": {
+        "triggers[0].filter_value": 260,
+        "steps[0].selects[0].filter_value": 260
+      },
+      "text": "{AUTO}:[{CB:1}] When your unit with \"Blau\" in its card name rides this unit, you may pay the cost. If you do, choose up to four of your units with \"Blau\" in their card names, {STAND} them, and they get {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}：[{CB:1}]あなたの「ブラウ」を含むユニットがこのユニットにライドした時、コストを払ってよい。払ったら、あなたの「ブラウ」を含むユニットを４枚まで選び、{STAND}し、そのターン中、{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-EB03/012"
+}

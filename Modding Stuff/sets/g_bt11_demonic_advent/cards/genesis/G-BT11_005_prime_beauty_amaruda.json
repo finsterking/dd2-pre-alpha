@@ -1,0 +1,101 @@
+{
+  "code": "G-BT11/005",
+  "id": 25505,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Prime Beauty, Amaruda",
+  "name_jp": "崇高なる美貌 アマルーダ",
+  "reading_jp": "崇高なる美貌 アマルーダ",
+  "flavor": "",
+  "illustrator": "yuukoo009",
+  "art": "../../art/printed/G-BT11_005_en.png",
+  "art_jp": "../../art/printed/G-BT11_005_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 52,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16166#0",
+      "_note": "Super mod row G-BT11/005#0 (their card 16166), imported as is",
+      "text": "{AUTO}:Revelation-{VC}/{RC}(When this unit is placed on the specified circle, look at the top card of your deck, and you may put that card into your soul. If you do, {REST} one of your {STAND} rear-guards)",
+      "text_jp": "{AUTO}：天啓-{VC}/{RC}（指定サークルに登場時、山札の上を見て、そのカードをソウルに置いてよい。置いたら、あなたの{STAND}のリアガードを１枚{REST}する）",
+      "_hand": true
+    },
+    {
+      "from": "super:16166#1",
+      "set": {
+        "steps[0].effects[0].action": 1972,
+        "steps[0].effects[0].amount": 3,
+        "steps[0].effects[0].amount2": 0
+      },
+      "_close": "exact (gc1.c P2 1972 / 623: the Stride asks which cost to pay; checked by the tools, not seen in game)",
+      "text": "{CONT}{{VC}}:You may pay \"{SB:3}-cards with the revelation ability\" as the cost for {i:30}.",
+      "text_jp": "{CONT}【{VC}】：あなたは{i:30}のコストを『{SB:3}-天啓能力を持つカード』でも払える。",
+      "_hand": true
+    },
+    {
+      "from": "super:16166#2",
+      "_note": "Super mod row G-BT11/005#2 (their card 16166), imported as is; remapped steps[1].conditions[0].filter = 8, steps[1].conditions[0].filter_value = 69",
+      "set": {
+        "steps[1].conditions[0].filter": 8,
+        "steps[1].conditions[0].filter_value": 69
+      },
+      "text": "{AUTO}{{VC}}:[{CB:1}] When your G unit {i:30}, you may pay the cost. If you do, {SC:2}. If a card with the revelation ability was [Soul-Charge] by this effect, draw a card, choose up to two of your units, and they get {POWER}4000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]あなたのＧユニットが{i:30}した時、コストを払ってよい。払ったら、{SC:2}。この効果で天啓能力を持つカードが【ソウルチャージ】されていたら、１枚引き、あなたのユニットを２枚まで選び、そのターン中、{POWER}4000。",
+      "_hand": true
+    },
+    {
+      "from": "super:16166#3",
+      "_note": "Super mod hidden row G-BT11/005#3 (granted)",
+      "set": {
+        "steps[0].costs[0].filter": 8,
+        "steps[0].costs[0].filter_value": 69
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GBT11_005EN",
+    "base_score": 139
+  },
+  "choices": [
+    {
+      "ability": 3,
+      "step": 0,
+      "options": [
+        {
+          "en": "Discard cards from hand with a total\ngrade of 3 or greater.",
+          "jp": "手札からグレードの合計が3以上に\nなるようにカードを捨てる"
+        },
+        {
+          "en": "Soul Blast 3 (cards with\nthe revelation ability).",
+          "jp": "{SB:3}-天啓能力を持つカード"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "code": "G-CB07/037",
+  "id": 26737,
+  "base": "EB02/005",
+  "ability_table": "BT09",
+  "name": "Interesting Hope, Shiratsuyu",
+  "name_jp": "華ある新鋭 シラツユ",
+  "reading_jp": "華ある新鋭 シラツユ",
+  "flavor": "",
+  "illustrator": "斯比",
+  "art": "../../art/printed/G-CB07_037_en.png",
+  "art_jp": "../../art/printed/G-CB07_037_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17703#0",
+      "_note": "Super mod row G-CB07/037#0 (their card 17703), imported as is; remapped steps[0].selects[0].filter_value = 508; card-fixer 2026-12-06 (alpha round 2): B11 steps[1].effects[0] CC1 on the player -> select 0 of 1 face-down damage + CC on the chosen",
+      "set": {
+        "steps[0].selects[0].filter_value": 508,
+        "steps[1].selects_count": 1,
+        "steps[1].selects[0].zone": "0x70003",
+        "steps[1].selects[0].number": "0x10001",
+        "steps[1].selects[0].cond_kind": 0,
+        "steps[1].selects[0].cond_count": 0,
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].amount": 0
+      },
+      "text": "{ACT}{{VC}/{RC}}{1/TURN}:[{SB:1}] Choose up to one card from your soul with \"Shizuku\" in its card name, and put it into your hand. If you put a grade 0 card, {CC:1}/{SC:1}, and this unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{ACT}【{VC}/{RC}】{1/TURN}：[{SB:1}]あなたのソウルから「シズク」を含むカードを１枚まで選び、手札に加える。グレード０のカードを加えたら、{CC:1}/{SC:1}し、そのターン中、このユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCB07_037EN",
+    "base_score": 203
+  }
+}

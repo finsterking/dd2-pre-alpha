@@ -26,11 +26,11 @@ KEEP = ("code", "id", "base", "ability_table", "name", "name_jp", "reading_jp", 
         "illust_crop", "stats", "copies", "_printing_of", "name_parts", "abilities")
 ABILITY_KEEP = ("from", "steps", "entries", "clear", "set", "kind", "text", "text_jp", "_note", "_close")
 NATION_NAMES = {v: k.title() for k, v in modtool.NATIONS.items()}
-ENGINE = GAME / "mods" / "shared" / "native" / "donor_bt10_111"
+ENGINE = GAME / "Modding Stuff" / "engine" / "src"
 
 
 def versions():
-    return {m: json.loads((GAME / "mods" / m / "mod.json").read_text(encoding="utf-8-sig"))["version"] for m in SETS.values()}
+    return {m: json.loads((GAME / "Modding Stuff" / "source" / "mods" / m / "mod.json").read_text(encoding="utf-8-sig"))["version"] for m in SETS.values()}
 
 
 def assignment(path, name):
@@ -227,7 +227,7 @@ def main():
         for n in names:
             shutil.copyfile(WORK / "sets" / key / "pack" / n, packs_dir / n)
     (out / "engine").mkdir()
-    shutil.copyfile(GAME / "mods" / "shared" / "native" / "donor_bt10_111" / "declare.c", out / "engine" / "declare.c")
+    shutil.copyfile(GAME / "Modding Stuff" / "engine" / "src" / "declare.c", out / "engine" / "declare.c")
     (out / "CARDS.txt").write_text("code        id    grade/clan          name                                           abilities\n" + "\n".join(lines) + "\n", encoding="utf-8")
     (out / "README.txt").write_text(README.format(
         date=datetime.date.today().isoformat(), bt12=ver["vintage_bt12"], eb07=ver["vintage_eb07_eb08_td12"], n_cards=len(files),

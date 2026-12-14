@@ -1,0 +1,68 @@
+{
+  "code": "G-BT12/016",
+  "id": 24766,
+  "base": "BT01/068",
+  "ability_table": "BT09",
+  "name": "Stealth Beast, Tamahagane \"Metsu\"",
+  "name_jp": "忍獣 タマハガネ “滅”",
+  "reading_jp": "忍獣 タマハガネ “滅”",
+  "flavor": "",
+  "illustrator": "羽山晃平",
+  "art": "../../art/printed/G-BT12_016_en.png",
+  "art_jp": "../../art/printed/G-BT12_016_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 65,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16818#0",
+      "_note": "Super mod row G-BT12/016#0 (their card 16818), imported as is",
+      "text": "{AUTO}:When this unit is placed on {VC} or {RC}, bind up to one card from the top of your deck face down. (Only the owner may look at their cards bound face down)",
+      "text_jp": "{AUTO}：このユニットが{VC}か{RC}に登場した時、あなたの山札の上から１枚までを裏でバインドする。（裏でバインドされているカードは、その持ち主のみ表を見てよい）",
+      "_hand": true
+    },
+    {
+      "from": "super:16818#1",
+      "set": {
+        "steps[0].conditions[0].kind": 1011,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].selects[0].zone": "0x90003",
+        "steps[0].selects[0].filters": 0,
+        "steps[0].selects[0].filter": 0,
+        "steps[0].selects[0].filter_value": 0
+      },
+      "_note": "Super row 16818#1: GB1 1/turn [CB1] a dominated unit attacks (302), your turn: a face-down bind card (0x90003) may go to hand; if so +10000",
+      "_close": "exact",
+      "text": "{AUTO}{{RC}}{1/TURN}{GB:1}:{CB:1} When a dominated unit attacks during your turn, you may pay the cost. If you do, choose one face down card from your bind zone, and you may put it into your hand. If you do, this unit gets {POWER}10000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】{1/TURN}{GB:1}：[{CB:1}]あなたのターン中、支配されているユニットがアタックした時、コストを払ってよい。払ったら、あなたのバインドゾーンから裏のカードを１枚選び、手札に加えてよい。加えたら、そのターン中、このユニットの{POWER}10000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Warbeast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT12_016EN",
+    "base_score": 183
+  }
+}

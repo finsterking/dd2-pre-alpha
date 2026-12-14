@@ -1,0 +1,80 @@
+{
+  "code": "G-BT11/063",
+  "id": 25563,
+  "base": "BT01/004",
+  "ability_table": "BT09",
+  "name": "Seal Dragon, Seersucker",
+  "name_jp": "封竜 シアサッカー",
+  "reading_jp": "封竜 シアサッカー",
+  "flavor": "",
+  "illustrator": "Moopic",
+  "art": "../../art/printed/G-BT11_063_en.png",
+  "art_jp": "../../art/printed/G-BT11_063_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 60,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16338#0",
+      "_note": "Super mod row G-BT11/063#0 (their card 16338), imported as is; remapped steps[0].costs[0].filter_value = 215, steps[2].conditions[0].kind = 45, steps[2].conditions[0].zone = 0, steps[2].conditions[0].subject_value = 0, steps[2].conditions[0].count = 0, steps[2].conditions[0].count_compare = 0",
+      "set": {
+        "steps[0].costs[0].filter_value": 215,
+        "steps[2].conditions[0].kind": 45,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].subject_value": 0,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}:[{CB:1}-card with \"Seal Dragon\" in its card name] When this unit is placed on {VC} or {RC}, you may pay the cost. If you do, choose one of your opponent's grade 1 or greater rear-guards, and retire it. Your opponent searches his or her deck for up to one grade 2 card, calls it to {RC}, and shuffles his or her deck. If he or she called a card, you draw a card, and {CC:1}/{SC:1}.",
+      "text_jp": "{AUTO}：[{CB:1}-「封竜」を含むカード]このユニットが{VC}か{RC}に登場した時、コストを払ってよい。払ったら、相手のグレード１以上のリアガードを１枚選び、退却させる。相手は自分の山札からグレード２のカードを１枚まで探し、{RC}にコールし、山札をシャッフルする。１枚コールしたら、あなたは１枚引き、{CC:1}/{SC:1}。",
+      "_hand": true
+    },
+    {
+      "from": "super:16338#1",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].while_value": 0,
+        "steps[0].effects[0].cond_kind": 0,
+        "steps[0].conditions[1].kind": 1011,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0
+      },
+      "_note": "Super row 16338#1: CONT VC / RC GB1, your turn: +3000 per opponent's grade 2 unit (918 on cond zone 0x1000e)",
+      "_close": "exact (test engine action 918)",
+      "text": "{CONT}{{VC}/{RC}}{GB:1}:During your turn, this unit gets {POWER}3000 for each of your opponent's grade 2 units.",
+      "text_jp": "{CONT}【{VC}/{RC}】{GB:1}：あなたのターン中、相手のグレード２のユニット１枚につき、このユニットの{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Flame Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT11_063EN",
+    "base_score": 203
+  }
+}

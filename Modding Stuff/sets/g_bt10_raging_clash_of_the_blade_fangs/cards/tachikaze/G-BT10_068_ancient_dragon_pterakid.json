@@ -34,13 +34,20 @@
       "_hand": true
     },
     {
-      "from": "D-BT05/039#1",
+      "from": "super:15730#1",
+      "clear": [
+        "steps[0].conditions[1]"
+      ],
       "set": {
-        "keyword": 0
+        "steps[1].selects[0].filter_value": 219,
+        "triggers[0].event": 367,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].kind": 125,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
       },
-      "_fallback": true,
-      "_note": "text only: Super row 15730#1 flagged",
-      "_close": "INEXACT: text only (numbers our cards never use: cond 369)",
+      "_note": "Super row 15730#1 (retired from RC by your card's effect during your turn (367 + 125), CB1: look at 3, an Ancient Dragon called to an open RC, the rest to the deck bottom)",
+      "_close": "INEXACT: retired for a COST is missed (367 = by an effect) and the source's 'Ancient Dragon' name is not checked (no condition with filters on any source; 1026 = vanguard only)",
       "text": "{AUTO}:[{CB:1}] When this unit is retired from {RC} for the effect or cost of your card with \"Ancient Dragon\" in its card name during your turn, you may pay the cost. If you do, look at three cards from the top of your deck, search for up to one card with \"Ancient Dragon\" in its card name from among them, call it to an open {RC}, and put the rest on the bottom of your deck in any order.",
       "text_jp": "{AUTO}：[{CB:1}]あなたのターン中、あなたの「古代竜」を含むカードの、効果かコストで、このユニットが{RC}から退却した時、コストを払ってよい。払ったら、あなたの山札の上から３枚見て、「古代竜」を含むカードを１枚まで探し、ユニットのいない{RC}にコールし、残りのカードを山札の下に好きな順番で置く。",
       "_hand": true

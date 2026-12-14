@@ -1,0 +1,67 @@
+{
+  "code": "G-TTD01/005",
+  "id": 27605,
+  "base": "BT09/021",
+  "ability_table": "BT09",
+  "name": "Izuminokami Kanesada",
+  "name_jp": "和泉守兼定",
+  "reading_jp": "和泉守兼定",
+  "flavor": "",
+  "illustrator": "(C)2015-2016 DMM GAMES/Nitroplus",
+  "art": "../../art/printed/G-TTD01_005_en.png",
+  "art_jp": "../../art/printed/G-TTD01_005_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 16,
+    "clan": 27,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 43,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:5787#0",
+      "_note": "Super mod row G-TB01/011#0 (their card 5787), imported as is; remapped keyword = 148",
+      "set": {
+        "keyword": 148
+      },
+      "_source": "G-TB01/011 #0 (g_tb01_touken_ranbu_online)",
+      "text": "{AUTO}{{RC}}Shinken Hissatsu (Active if you have three or more damage):[{SB:1}] When this unit is boosted ({i:38}), you may pay the cost. If you do, until end of that battle, this unit gets {POWER}3000, and \"{AUTO}{{RC}}:At the end of the battle that this unit attacked, choose one of your units with the Shinken Hissatsu ability in the back row, and you may return it to hand.\".",
+      "text_jp": "{AUTO}【{RC}】真剣必殺（あなたのダメージが３枚以上で有効）：[{SB:1}]このユニットがブーストされた時、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}3000し、『{AUTO}【{RC}】：このユニットがアタックしたバトルの終了時、あなたの後列の真剣必殺の能力を持つユニットを１枚まで選び、手札に戻してよい。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:5787#1",
+      "_note": "Super mod hidden row G-TB01/011#1 (granted)",
+      "set": {
+        "steps[0].selects[0].filter_value": 148
+      },
+      "_source": "G-TB01/011 hidden (g_tb01_touken_ranbu_online)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Touken Danshi - Uchigatana"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTTD01_005EN",
+    "base_score": 999
+  },
+  "_source": "g_tb01_touken_ranbu_online G-TB01/011"
+}

@@ -1,0 +1,81 @@
+{
+  "code": "G-BT11/035",
+  "id": 25535,
+  "base": "BT01/015",
+  "ability_table": "BT09",
+  "name": "Seal Dragon Prison Guard, Atar",
+  "name_jp": "封竜の獄卒 アータル",
+  "reading_jp": "封竜の獄卒 アータル",
+  "flavor": "",
+  "illustrator": "I☆LA",
+  "art": "../../art/printed/G-BT11_035_en.png",
+  "art_jp": "../../art/printed/G-BT11_035_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 30,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16196#0",
+      "_note": "Super mod row G-BT11/035#0 (their card 16196), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:16196#1",
+      "_note": "Super mod row G-BT11/035#1 (their card 16196), imported as is; remapped steps[0].costs[0].filter_value = 215",
+      "set": {
+        "steps[0].costs[0].filter_value": 215
+      },
+      "text": "{AUTO}:[{CB:1}-card with \"Seal Dragon\" in its card name] When this unit is placed on {GC} from hand, you may pay the cost. If you do, call five cards from the top of your deck to {GC}.",
+      "text_jp": "{AUTO}：[{CB:1}-「封竜」を含むカード]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたの山札の上から５枚を{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:16196#2",
+      "set": {
+        "steps[0].costs[0].filter": 8,
+        "steps[0].costs[0].filter_value": 1,
+        "triggers[0].event": 425,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 22,
+        "triggers[0].filter_value": 2,
+        "steps[0].conditions_count": 0
+      },
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "_note": "Super row 16196#2 (their event 482 grade 2 + 802 sub 10) on event 425 (opponent's unit placed on RC by a card's effect during your turn) + trigger filter grade 2: drop zone [another sentinel to the deck bottom]: this card to hand",
+      "_close": "INEXACT: event 425 = by any card's effect and during your turn only (text: by your card's effect, any turn)",
+      "text": "{AUTO}(Drop zone):[Choose one of your other sentinels from your drop zone, and put it on the bottom of your deck] When your opponent's grade 2 unit is placed on {RC} due to the effects of your card, you may pay the cost. If you do, return this card to your hand.",
+      "text_jp": "{AUTO}【ドロップゾーン】：[あなたのドロップゾーンから他の守護者を１枚選び、山札の下に置く]あなたのカードの効果で、相手のグレード２のユニットが{RC}に登場した時、コストを払ってよい。払ったら、このカードを手札に戻す。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Salamander"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT11_035EN",
+    "base_score": 203
+  }
+}

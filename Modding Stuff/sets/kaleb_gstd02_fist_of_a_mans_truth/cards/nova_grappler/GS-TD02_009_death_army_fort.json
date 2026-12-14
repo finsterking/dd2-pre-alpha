@@ -1,0 +1,72 @@
+{
+  "code": "GS-TD02/009",
+  "id": 27929,
+  "base": "BT01/029",
+  "ability_table": "BT09",
+  "name": "Death Army Fort",
+  "name_jp": "Death Army Fort",
+  "reading_jp": "Death Army Fort",
+  "flavor": "",
+  "illustrator": "Mooshra",
+  "art": "../../art/printed/GS-TD02_009_en.png",
+  "art_jp": "../../art/printed/GS-TD02_009_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 2,
+    "power": 11000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 58,
+    "rarity": 7,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT01/029#0",
+      "_note": "Restraint (BT01/029#0)",
+      "text": "{CONT}{{VC}/{RC}}:Restraint (This unit cannot attack)",
+      "text_jp": "{CONT}{{VC}/{RC}}:Restraint (This unit cannot attack)",
+      "_hand": true
+    },
+    {
+      "from": "BT01/029#1",
+      "entries": {
+        "steps[0].costs[0]": "D-SD05/015#0:steps[0].costs[0]",
+        "steps[0].effects[1]": "BT01/029#1:steps[0].effects[0]"
+      },
+      "set": {
+        "flags": 1,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].target": 1,
+        "steps[0].effects[1].action": 2790,
+        "steps[0].effects[1].amount": 0,
+        "steps[0].effects[1].amount2": 0,
+        "steps[0].effects[1].duration": 0
+      },
+      "_note": "BT01/029#1 (ACT {VC}/{RC}: this unit loses Restraint until end of turn, action 271) 1/Turn with [{REST} one of your units] (D-SD05/015#0's cost) + action 2790",
+      "_close": "exact (action 2790)",
+      "text": "{ACT}{{VC}/{RC}}{1/TURN}:{COST}[{REST} one of your units], this unit loses \"Restraint\" until end of turn. Then put a Point Counter on one of your point keepers.",
+      "text_jp": "{ACT}{{VC}/{RC}}{1/TURN}:{COST}[{REST} one of your units], this unit loses \"Restraint\" until end of turn. Then put a Point Counter on one of your point keepers.",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid",
+      "Hero"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "",
+    "base_score": 203
+  }
+}

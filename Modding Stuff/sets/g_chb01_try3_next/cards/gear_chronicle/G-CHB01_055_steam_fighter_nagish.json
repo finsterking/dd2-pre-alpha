@@ -28,16 +28,46 @@
   "abilities": [
     {
       "from": "BT04/018#1",
+      "steps": {
+        "1": "BT04/018#1:0",
+        "2": "BT04/018#1:0",
+        "3": "BT04/018#1:0",
+        "4": "BT04/018#1:0"
+      },
       "entries": {
-        "steps[0].conditions[0]": "BT06/079#0:steps[0].conditions[0]"
+        "steps[0].conditions[0]": "BT06/079#0:steps[0].conditions[0]",
+        "steps[1].conditions[0]": "BT06/079#0:steps[0].conditions[0]",
+        "steps[2].conditions[0]": "BT06/079#0:steps[0].conditions[0]",
+        "steps[3].conditions[0]": "BT06/079#0:steps[0].conditions[0]",
+        "steps[4].conditions[0]": "BT06/079#0:steps[0].conditions[0]"
       },
       "set": {
         "circle_count": 2,
         "circle": "0x20001",
-        "steps[0].effects[0].amount": 2000
+        "steps": 5,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 3,
+        "steps[0].effects[0].amount": 2000,
+        "steps[1].conditions_count": 1,
+        "steps[1].conditions[0].count": 1,
+        "steps[1].conditions[0].count_compare": 3,
+        "steps[1].effects[0].amount": 2000,
+        "steps[2].conditions_count": 1,
+        "steps[2].conditions[0].count": 2,
+        "steps[2].conditions[0].count_compare": 3,
+        "steps[2].effects[0].amount": 2000,
+        "steps[3].conditions_count": 1,
+        "steps[3].conditions[0].count": 3,
+        "steps[3].conditions[0].count_compare": 3,
+        "steps[3].effects[0].amount": 2000,
+        "steps[4].conditions_count": 1,
+        "steps[4].conditions[0].count": 4,
+        "steps[4].conditions[0].count_compare": 3,
+        "steps[4].effects[0].amount": 2000
       },
-      "_note": "BT04/018#1 (attacks a vanguard, +N EOB) on VC / RC with condition 43 (more rear-guards than the opponent): +2000",
-      "_close": "INEXACT: +2000 once when you have more rear-guards, not +2000 for each one more (needs a 'difference' count)",
+      "_note": "BT04/018#1 (attacks a vanguard, +N EOB) on VC / RC, five steps: step k needs k+1 more rear-guards than the opponent (condition 43 count k, '>'): +2000 each = +2000 per rear-guard more",
+      "_close": "exact (g-engine recipe: five kind-43 steps)",
       "text": "{AUTO}{{VC}/{RC}}:When this unit attacks a vanguard, for each rear-guard you have more than your opponent, this unit gets {POWER}2000 until end of that battle.",
       "text_jp": "{AUTO}【{VC}/{RC}】：このユニットがヴァンガードにアタックした時、あなたの、相手のリアガードより多いリアガード１枚につき、そのバトル中、このユニットの{POWER}2000。",
       "_hand": true

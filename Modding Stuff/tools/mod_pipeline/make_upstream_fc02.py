@@ -2,7 +2,7 @@
 repo, worktree authors_repo/wt-fc02, branch vintage-fc02 (cut from his origin/main = DZ-BT12.2.9, engine 10.6.191). User
 2026-11-23: "get fc02 ready for github with all the engine pieces and stuff it needs to work". Nothing is pushed.
 
-Cards as the tester add-on converts them (make_tester_addon.convert) WITHOUT the add-on's hidden Legion heart rows (action 948 =
+Cards as the tester add-on converts them (make_tester_addon.convert) WITHOUT the add-on's hidden Legion heart rows (action 1948 =
 our G engine's heart pick, not part of this PR). Ids 32001-32100 = our numbers since the DZ-BT12.2.7 move (his V series has
 30001+). Pack: tile 72 after his EB10 (D-PR-2025 / CUSTOM move to 73 / 74), the add-on's FC02 list of codes.
 
@@ -231,7 +231,7 @@ def patch_engine():
 
 
 def proof(rows):
-    """His build_ability on the retail archive == our build's rows (heart rows, action 948, are ours only and skipped)."""
+    """His build_ability on the retail archive == our build's rows (heart rows, action 1948, are ours only and skipped)."""
     arc = modtool.Archive(str(PRISTINE))
     size = 7144
     rb = (BUILT / "compiled" / "ability_rows.bin").read_bytes()
@@ -242,7 +242,7 @@ def proof(rows):
     same = diff = skipped = 0
     bad = []
     for code, cid, conv in rows:
-        mine = [r for r in ours.get(cid, []) if "action 948" not in modtool.engine_features(bytearray(r))]
+        mine = [r for r in ours.get(cid, []) if "action 1948" not in modtool.engine_features(bytearray(r))]
         for index, a in enumerate(conv.get("abilities") or []):
             row, _ = modtool.build_ability(arc, a, cid, index)
             if index >= len(mine):

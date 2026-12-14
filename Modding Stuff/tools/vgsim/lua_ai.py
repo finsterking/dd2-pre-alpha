@@ -37,12 +37,23 @@ from . import carddb as cdb
 from . import interp as ip
 
 CACHE_DIR = cdb.HERE / "cache" / "lua_ai"
-OVERRIDES = cdb.GAME / "modloader" / "cache" / ("overrides_off" if __import__("os").environ.get("VGSIM_MOD_SOURCE") else "overrides")   # VGSIM_MOD_SOURCE=1: read built-not-installed mod sources
+OVERRIDES = cdb.LOADER_CACHE / ("overrides_off" if __import__("os").environ.get("VGSIM_MOD_SOURCE") else "overrides")   # VGSIM_MOD_SOURCE=1: read built-not-installed mod sources
 NONE_ID = 0xFFFFFFFF           # the pseudo entry after the last card of a list
 COMFILES = "table/fight/fight_ai_comfiles.tbb"
 ENERGY_GENERATOR = 511         # DZ-SD01/005, the crest; its ACT is vgsim's ("crest_draw",)
 INSTRUCTION_LIMIT = 20_000_000
 SAMPLES = 5                    # error / took-nothing examples kept per hook
+
+
+def strict():
+    """VGSIM_STRICT=1: fail where the game fails. An AI hook error = the exe gets no answer and asks again forever
+    (1.8.43-T Kouen crash 2026-12-04: retail Common_StandTrigger threw, decision kind 14 open 78 s, then the hang).
+    shortcut: opt-in while the 1.8.44-T AI round runs (its numbers must stay comparable); make it the default after"""
+    return __import__("os").environ.get("VGSIM_STRICT") == "1"
+
+
+class AIHang(RuntimeError):
+    """strict(): an AI hook failed where the game would freeze"""
 
 CIRC_POS = {"VC": 1, "BC": 2, "FL": 3, "FR": 4, "BL": 5, "BR": 6}
 POS_CIRC = {v: k for k, v in CIRC_POS.items()}
@@ -202,6 +213,8 @@ class Ctx:
         self.main_lists = {}                   # eMainPhaseSelect_* -> [card ids] (Command.GetMainPhaseCardListSize ...)
         self.up_to = None                      # Command.IsUpTo: fewer / none may be picked (pick_one: not forced)
         self.return_pos = []                   # ReturnPosList: circles already chosen in this command (multi-card call)
+        self.ride_step = None                  # Command.GetRidePhaseStep override for this ask (None: from the phase)
+        self.stride_cost = False               # the game's Stride cost ask (no PhaseInit before it, see _phase_init)
 
 
 def argmax(ws, n=None):
@@ -686,9 +699,10 @@ class Host:
                 "GetSoulNum": lambda *a: len(p().soul),
                 "GetEnergyNum": lambda *a: p().energy,
                 "GetGbreakNum": lambda *a: g.generation_break(H.me if side == 0 else 1 - H.me),   # exe 0x140169670 (was 0 until 2026-11-23)
-                "GetLoseDamageNum": lambda *a: 6,
+                # status 55 LoseDamageNum (action 102): the same number the engine's loss check uses (softness 8)
+                "GetLoseDamageNum": lambda *a: (g.pstatus(H.me if side == 0 else 1 - H.me, "lose_damage") or (6,))[0] or 6,
                 "GetDriveCheckNum": lambda *a: drive_checks_done(),    # exe 0x140174f20 -> drive_checks_done
-                "GetGaugeNum": lambda *a: 0,
+                "GetGaugeNum": lambda *a: len(p().gauge),             # the gauge zone (was always 0, softness 8)
                 "GetFirstSide": lambda *a: first_side(),
                 "IsFirstSide": lambda *a: g.first == (H.me if side == 0 else 1 - H.me),
                 "GetTurn": lambda *a: g.turn,
@@ -711,16 +725,28 @@ class Host:
                 "GetPositionStandTrigger": lambda *a: 0,
                 # status 22 GuardianCallLowerLimit (Engine.guard_min): function_guard.lua asks IsAdditional + the max
                 # value before it plans guardians; a stub 0 let it plan one card under "two or more at once" and answer
-                # "done" (2026-11-18 fallback guard x89, AI 6248 / 4500). Other kinds stay unmodelled (False / 0)
-                "GetAdditionalMaxValue": lambda kind=0, *a: (g.guard_min(H.me if side == 0 else 1 - H.me)
-                                                             if int(kind or 0) == e.eAdditionalKind_GuardianCallLowerLimit else 0),
-                "GetAdditionalMinValue": lambda kind=0, *a: (g.guard_min(H.me if side == 0 else 1 - H.me)
-                                                             if int(kind or 0) == e.eAdditionalKind_GuardianCallLowerLimit else 0),
+                # "done" (2026-11-18 fallback guard x89, AI 6248 / 4500). Status 161 NotGuardianGCallEachDiffGradeLowerLimit
+                # (Engine.guard_diff) similarly asks IsAdditional + GetAdditionalMaxValue for different-grade GC limits.
+                "GetAdditionalMaxValue": lambda kind=0, *a: (
+                    g.guard_min(H.me if side == 0 else 1 - H.me)
+                    if int(kind or 0) == e.eAdditionalKind_GuardianCallLowerLimit
+                    else g.guard_diff(H.me if side == 0 else 1 - H.me)
+                    if int(kind or 0) == getattr(e, "eAdditionalKind_NotGuardianGCallEachDiffGradeLowerLimit", 161)
+                    else 0),
+                "GetAdditionalMinValue": lambda kind=0, *a: (
+                    g.guard_min(H.me if side == 0 else 1 - H.me)
+                    if int(kind or 0) == e.eAdditionalKind_GuardianCallLowerLimit
+                    else g.guard_diff(H.me if side == 0 else 1 - H.me)
+                    if int(kind or 0) == getattr(e, "eAdditionalKind_NotGuardianGCallEachDiffGradeLowerLimit", 161)
+                    else 0),
                 # exe 0x140187740: the grade of a card some effect looks for, 7 when there is none. AddShield
                 # (function_guard.lua) takes 5000 off every guardian of that grade, so 0 cost all grade 0s 5000 shield
                 "GetGradeThisUnitOriginalAutoAbilityPutSoul": lambda *a: 7,
-                "IsAdditional": lambda kind=0, *a: (int(kind or 0) == e.eAdditionalKind_GuardianCallLowerLimit
-                                                    and g.guard_min(H.me if side == 0 else 1 - H.me) > 1),
+                "IsAdditional": lambda kind=0, *a: (
+                    (int(kind or 0) == e.eAdditionalKind_GuardianCallLowerLimit
+                     and g.guard_min(H.me if side == 0 else 1 - H.me) > 1)
+                    or (int(kind or 0) == getattr(e, "eAdditionalKind_NotGuardianGCallEachDiffGradeLowerLimit", 161)
+                        and g.guard_diff(H.me if side == 0 else 1 - H.me) > 1)),
                 "IsFirstAction": lambda *a: g.turn == 1,
                 # true = "this target cannot be attacked by that attacker" (IsHitRivalUnitFromPos: true -> no hit)
                 "IsNotAttacked": lambda *a: False,
@@ -780,7 +806,8 @@ class Host:
             # g_game +0x33e8 (eRidePhaseStep: 1 ride, 2 stride); vgsim: 2 while a Stride frame pays its cost (2026-11-23)
             # 2026-11-25 (user's fight log): NOT 2 while the Stride cost is asked in the game (stride.lua's test on it never
             # passed there); the cost hook tells a Stride by Ability.GetAbilityKind, as retail 0098 does
-            "GetRidePhaseStep": lambda *a: 2 if g.phase == "stride_step" else (1 if g.phase == "ride" else 0),
+            "GetRidePhaseStep": lambda *a: (H.ctx.ride_step if H.ctx.ride_step is not None
+                                            else 2 if g.phase == "stride_step" else (1 if g.phase == "ride" else 0)),
             "SetIndex": lambda v=0, *a: setattr(H.ctx, "cmd_index", int(v or 0)),
             "SelectMainPhaseType": setter("main_type"),
             "GetMainPhaseCardListSize": lambda k=0, *a: len(H.ctx.main_lists.get(int(k or 0), ())),
@@ -939,6 +966,13 @@ class LuaAIPlayer:
 
     def __init__(self, ai_no, seed=0, reload_each_call=True, patch=None, fresh_state=True):
         self.ai_no = ai_no
+        # tools/mod_pipeline/ai_debug.py wrapped(): every FightLuaUpdate_* hook xpcall-wrapped when the game can open the
+        # log (it always can: I: vgdd2_ai_debug.log). An error is logged and the list stays as it was, no freeze
+        # (0099, our 62xx / 67xx AIs; not retail ai_training overrides like 1101 / 3000, not 6247). Read from the files.
+        try:
+            self.wrapped = any(b"^FightLuaUpdate_" in d and b"  ERROR" in d for _p, d, _s in ai_files(ai_no))
+        except Exception:                               # noqa: BLE001 - no files: _start reports it
+            self.wrapped = False
         # exe: FighterThinkAI vf51 (0x14013fb50) destroys the FightLua and builds a new one (0x140173450 -> 0x140173950:
         # new heap, every AI file loaded again) after each finished think, so no Lua global outlives a decision. One
         # think can make several calls (the real log: Call_Card answers right after SelectMainPhase, and "AI loaded"
@@ -979,6 +1013,7 @@ class LuaAIPlayer:
     def _start(self, g, me):
         import lupa.lua53 as L53
         self.g, self.me = g, me
+        g.ask_single = True          # the exe asks one-option prompts too (0x14031ce00): the CPU's hook runs on them
         self.host = Host(self, g)
         self._drop, self._ordered = set(), None          # AUTO answers carried from _auto_order to _ab_use
         L = L53.LuaRuntime(unpack_returned_tuples=True, register_eval=False, register_builtins=False)
@@ -1119,7 +1154,7 @@ return out""")
         self._apply_patch()
 
     def call(self, hook, ctx, rec=None):
-        """Run FightLuaUpdate_<hook> with ctx; returns 'ok' / 'missing' / 'error'. Never raises."""
+        """Run FightLuaUpdate_<hook> with ctx; returns 'ok' / 'missing' / 'error'. Raises AIHang on an error only in strict()."""
         self.host.ctx = ctx
         self._phase_init()
         self.host.ctx = ctx
@@ -1136,6 +1171,9 @@ return out""")
         elif status == "error":
             msg = r[1] if isinstance(r, tuple) else "?"
             self.count("errors", hook, self._short_err(msg))
+            if strict() and (not getattr(self, "wrapped", False) or "instruction limit" in str(msg)):
+                # instruction limit too: an endless Lua loop freezes the game (xpcall in ai_debug does not stop it)
+                raise AIHang(f"AI HANG (the game asks again forever): FightLuaUpdate_{hook}: {self._short_err(msg)}")
         if rec is not None:
             rec["status"] = status
         return status
@@ -1156,6 +1194,10 @@ return out""")
 
     def _phase_init(self):
         g = self.g
+        if self.host.ctx.stride_cost:
+            # the game asks the Stride cost inside the ride phase (I: ai_debug 2026-11-26: Stride, Cost x8, THEN PhaseInit);
+            # vgsim's phase is already main_start here, so its PhaseInit waits for the next hook (stride.lua's mark)
+            return
         key = (g.turn, PHASES.get(g.phase, 4))
         if key != self._phase_seen:
             self._phase_seen = key
@@ -1182,10 +1224,14 @@ return out""")
         handler = getattr(self, "_" + kind, None)
         try:
             m = handler(g, i, moves, ctx) if handler else None
-        except Exception as ex:                        # a bug on the vgsim side of the API: recorded, never fatal
+        except AIHang:
+            raise
+        except Exception as ex:                        # a bug on the vgsim side of the API: recorded (fatal in strict())
             import traceback
             tb = traceback.extract_tb(ex.__traceback__)[-1]
             self.count("errors", f"player:{kind}", f"{type(ex).__name__}: {ex} (lua_ai.py:{tb.lineno})")
+            if strict():
+                raise
             m = None
         # a Stride cost the game let the script overpay (_stride_cost) holds a legal payment: pay_entry takes any set >= N
         overpaid = m is not None and m[0] == "cost" and any(set(o[1]) <= set(m[1]) for o in moves if o[0] == "cost")
@@ -1667,8 +1713,10 @@ return out""")
         chosen = []
         while len(chosen) < len(cands):
             done = sum(ip.stride_grade(g, u, f) for u in chosen) >= n
-            c = self._abil_ctx(ctx, cards=self.entries(sorted(u for u in cands if u not in chosen)),
-                               selected=self.entries(chosen), state=len(chosen))
+            # as the game asks it (I: ai_debug 2026-11-26, stride.lua's gates all failed there): no ability (a Stride is
+            # none: GetAbilityKind 0, no AbilityPlayer), ride step not 2. INFERRED worst case: SelectCardList empty
+            c = Ctx(cards=self.entries(sorted(u for u in cands if u not in chosen)), state=len(chosen))
+            c.ride_step, c.stride_cost = 0, True
             for k, x in enumerate(c.cards):
                 c.w[k] = self.pre(x[1], "HandCost")
             k = self.pick_one("Cost", c, forced=not done)
@@ -1681,7 +1729,7 @@ return out""")
         f = ctx["frame"]
         if f.kind == "stride" and ctx.get("entry") is not None and ip.cost_parts(ctx["entry"])[0] == 27:
             return self._stride_cost(g, f, ctx)
-        opts = [m[1] for m in moves]
+        opts = [m[1] for m in moves if m[0] == "cost"]   # ask_single adds ("no",) (back out): the CPU still pays
         cands = sorted({u for o in opts for u in o})
         need = max(len(o) for o in opts)
         exact = len({len(o) for o in opts}) == 1
@@ -1703,7 +1751,8 @@ return out""")
         want = tuple(sorted(chosen))
         if ("cost", want) in moves:
             return ("cost", want)
-        best = max(moves, key=lambda m: (len(set(m[1]) & set(chosen)), -abs(len(m[1]) - len(chosen))))
+        best = max((m for m in moves if m[0] == "cost"),
+                   key=lambda m: (len(set(m[1]) & set(chosen)), -abs(len(m[1]) - len(chosen))))
         self.count("fallback", "Cost", f"picked {want} not an option")
         return best
 
@@ -1725,12 +1774,9 @@ return out""")
         e = _e()
         f = ctx["frame"]
         circles = [m[1] for m in moves if m[0] == "circle"]
-        card0 = ctx.get("card")
-        rival = isinstance(card0, int) and card0 in g.inst and g.inst[card0].owner != i
-        if (f.owner != i or rival) and circles:          # a circle on the OTHER side (D-SS09/001 "your opponent calls
-            self.count("host_gaps", "AbilityCall_Position on the rival's field")   # that card": its owner picks the
-            front = [c for c in circles if c in ("FL", "FR")]                      # rival's RC): the AI's call hook
-            return ("circle", (front or circles)[0])     # reads its own field and indexes nil (2026-11-18 AI 1800)
+        # a circle on the OTHER side (D-SS09/001 "your opponent calls that card") goes to the hook too, as the exe asks any
+        # circle select (softness item 3, 2026-12-05; was a quiet FL / FR). If the hook errors there (2026-11-18 AI 1800
+        # indexed nil), that is the game's re-ask freeze: AIHang in strict mode, the usual fallback otherwise
         card = ctx.get("card")
         u = card if isinstance(card, int) and card in g.inst else None
         tmp = None

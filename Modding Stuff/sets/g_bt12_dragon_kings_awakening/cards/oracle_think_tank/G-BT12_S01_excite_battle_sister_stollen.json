@@ -1,0 +1,92 @@
+{
+  "code": "G-BT12/S01",
+  "id": 24871,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Excite Battle Sister, Stollen",
+  "name_jp": "エキサイトバトルシスター しゅとれん",
+  "reading_jp": "エキサイトバトルシスター しゅとれん",
+  "flavor": "",
+  "illustrator": "やまだ六角",
+  "art": "../../art/printed/G-BT12_S01_en.png",
+  "art_jp": "../../art/printed/G-BT12_S01_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 7,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:16805#1",
+      "set": {
+        "steps[0].costs[1].filter_value": 24753,
+        "steps[1].conditions_count": 1,
+        "steps[1].conditions[0].kind": 7,
+        "steps[1].conditions[0].zone": 196609,
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 1,
+        "steps[1].conditions[0].filter": 2,
+        "steps[1].conditions[0].filter_value": 169,
+        "steps[1].effects[0].target_number": 959,
+        "steps[0].selects[0].zone": 1,
+        "steps[0].selects[0].number": "0x10004",
+        "steps[0].selects[0].chooser": 0,
+        "steps[0].effects[0].cond_kind": 18,
+        "steps[0].effects[0].cond_count": 0,
+        "steps[2].selects[0].number": -65535,
+        "steps[2].selects[0].chooser": 256
+      },
+      "_note": "Super row 16805#1 with the importer's own remaps (super_hand.json _flagged: G zone flip filter 1 = 24753, their 938 -> step 1 condition 7 on 0x30001 + part 169 Battle Sister, look (9) target_number 959 = the cards condition 0 of step 1 finds). ACT VC 1/turn [CB1 + a face-down same-name G card face up]. Step 0 'you may SC1' = an option select (zone 1, mode 4, as G-CB07 Coral): option 0 runs the Soul Charge (cond_kind 18 / 0), option 1 nothing. Step 1: look at as many deck-top cards as your Battle Sister rear-guards. Step 2: choose any number of them (any number, -65535) and put them on the bottom (41); the rest stay on top",
+      "_close": "near: the cards left on top keep their order and the bottom ones go in the order chosen (no free 'any order' for the top)",
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "text": "{ACT}{{VC}}{1/TURN}:[{CB:1} & Choose a face down card with the same card name as this unit from your G zone, and turn it face up] You may {SC:1}. Then, look at the same number of cards from the top of your deck as the number of your rear-guards with \"Battle Sister\" in their card names, and put each of them on the top or bottom of your deck in any order.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{CB:1}，あなたのＧゾーンからこのユニットと同名の裏のカードを１枚選び、表にする]{SC:1}してよい。さらに、あなたの山札の上から、あなたの「バトルシスター」を含むリアガードと同じ枚数見て、見たカードをそれぞれ山札の上か下に好きな順番で置く。",
+      "_hand": true
+    },
+    {
+      "from": "super:16805#2",
+      "_note": "Super mod row G-BT12/003#2 (their card 16805), imported as is",
+      "text": "{CONT}{{VC}}{GB:3}:All of your rear-guards with \"Battle Sister\" in their card names get {POWER}3000.",
+      "text_jp": "{CONT}【{VC}】{GB:3}：あなたの「バトルシスター」を含むリアガードすべての{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "choices": [
+    {
+      "ability": 1,
+      "step": 0,
+      "options": [
+        {
+          "en": "Soul Charge 1.",
+          "jp": "ソウルチャージ１"
+        },
+        {
+          "en": "Do not Soul Charge.",
+          "jp": "ソウルチャージしない"
+        }
+      ]
+    }
+  ],
+  "_printing_of": "G-BT12/003"
+}

@@ -1,6 +1,6 @@
 """Every built BT17 row beside its printed text, to compare them by eye: python -E -X utf8 review_rows.py [clan ...] > review.txt
 
-Reads the compiled rows of mods/vintage_g_td01_td03 (run build_mods.py first).
+Reads the compiled rows of mods/vintage_g_td01_td02 (run build_mods.py first).
 """
 import json
 import sys
@@ -15,7 +15,7 @@ import abilities  # noqa: E402
 from find_rows import compact  # noqa: E402
 
 ROW = 7144
-data = (GAME / "mods/vintage_g_td01_td03/compiled/ability_rows.bin").read_bytes()
+data = (GAME / "Modding Stuff/source/mods/vintage_g_td01_td02/compiled/ability_rows.bin").read_bytes()
 rows = defaultdict(dict)
 for k in range(0, len(data), ROW):
     f = abilities.decode(data[k:k + ROW])

@@ -1,0 +1,84 @@
+{
+  "code": "G-BT13/071",
+  "id": 25871,
+  "base": "BT01/014",
+  "ability_table": "BT09",
+  "name": "Dragon Knight, Ysaar",
+  "name_jp": "ドラゴンナイト イウサール",
+  "reading_jp": "ドラゴンナイト イウサール",
+  "flavor": "",
+  "illustrator": "いけだ",
+  "art": "../../art/printed/G-BT13_071_en.png",
+  "art_jp": "../../art/printed/G-BT13_071_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17113#0",
+      "_note": "Super mod row G-BT13/071#0 (their card 17113), imported as is",
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "text": "{AUTO}{{VC}/{RC}}:Blaze (At the beginning of each of your attacks, if you have more rear-guards than your opponent, your vanguard becomes blazing until end of turn)",
+      "text_jp": "{AUTO}【{VC}/{RC}】：竜炎（あなたの各アタックの開始時、リアガードが相手より多いなら、そのターン中、あなたのヴァンガードを竜炎状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:17113#1",
+      "set": {
+        "keyword": 16,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].filter2_value": 534
+      },
+      "_note": "Super row 17113#1: Blazing Blademaster (part 534), GB2 -> keyword 16",
+      "_close": "exact (Blademaster part 534, G test engine)",
+      "text": "{AUTO}{{RC}}{GB:2}:{SB:1} When this unit attacks, if you have a blazing vanguard with \"Blademaster\" in its card name, you may pay the cost. If you do, until end of that battle, this unit gets {POWER}5000, and your opponent cannot intercept ({i:37}). At the end of that battle, you may retire all rear-guards in the same column as this unit.",
+      "text_jp": "{AUTO}【{RC}】{GB:2}：[{SB:1}]このユニットがアタックした時、あなたの竜炎状態の「ブレードマスター」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、そのバトル中、このユニットの{POWER}5000し、相手はインターセプトできない。そのバトルの終了時、このユニットと同じ縦列にいるリアガードすべてを退却させてよい。",
+      "_hand": true
+    },
+    {
+      "from": "super:17113#2",
+      "_note": "Super mod hidden row G-BT13/071#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:17113#3",
+      "_note": "Super mod hidden row G-BT13/071#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT13_071EN",
+    "base_score": 203
+  }
+}

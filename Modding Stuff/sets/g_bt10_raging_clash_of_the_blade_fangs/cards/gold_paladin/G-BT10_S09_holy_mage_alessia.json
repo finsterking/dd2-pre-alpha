@@ -42,7 +42,8 @@
     },
     {
       "from": "super:15583#2",
-      "_note": "Super mod row G-BT10/013#2 (their card 15583), imported as is; remapped steps[0].conditions[0].kind = 1000, steps[0].conditions[0].zone = 0, steps[0].conditions[0].subject = 50",
+      "_note": "Super row 15583#2 (Unite, placed on GC, may put a RG on the deck bottom: +15000 shield)",
+      "_close": "INEXACT: Unite counts EntryRearguard (history 50) only and a guard writes none (exe: FightActCallGuardian / PutGuardian / Intercept write no record, g-engine 2026-11-26; vgsim matches), so it cannot be true on GC: waits for a GC-call count piece",
       "set": {
         "steps[0].conditions[0].kind": 1000,
         "steps[0].conditions[0].zone": 0,

@@ -1,0 +1,69 @@
+{
+  "code": "G-BT13/034",
+  "id": 25834,
+  "base": "BT09/036",
+  "ability_table": "BT09",
+  "name": "Knight of Sunny Day, Salonius",
+  "name_jp": "陽日の騎士 サロニウス",
+  "reading_jp": "陽日の騎士 サロニウス",
+  "flavor": "",
+  "illustrator": "瞑丸イヌチヨ",
+  "art": "../../art/printed/G-BT13_034_en.png",
+  "art_jp": "../../art/printed/G-BT13_034_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17076#0",
+      "_note": "Super mod row G-BT13/034#0 (their card 17076), imported as is; remapped steps[0].conditions[1].filter_value = 441, steps[0].conditions[0].kind = 1000, steps[0].conditions[0].zone = 0, steps[0].conditions[0].subject = 50",
+      "set": {
+        "steps[0].conditions[1].filter_value": 441,
+        "steps[0].conditions[0].kind": 1000,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].subject": 50
+      },
+      "text": "{CONT}{{RC}}Unite (Active if you have called two or more cards during this turn):If you have a grade 4 vanguard with \"Gurguit\" in its card name, all of your units get {POWER}2000.",
+      "text_jp": "{CONT}【{RC}】結束（このターンにあなたがユニットを２枚以上コールしていれば有効）：あなたの「グルグウィント」を含むグレード４のヴァンガードがいるなら、あなたのユニットすべての{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:17076#1",
+      "_note": "Super mod row G-BT13/034#1 (their card 17076), imported as is; remapped steps[0].conditions[0].filter_value = 441, steps[1].conditions[0].kind = 235, steps[1].conditions[0].zone = 0, steps[1].conditions[0].subject_value = 0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 441,
+        "steps[1].conditions[0].kind": 235,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].subject_value": 0
+      },
+      "text": "{AUTO}{{RC}}:At the beginning of the guard step that your vanguard with \"Gurguit\" in its card name is attacked, you may put this card into your soul. If you do, call two cards from the top of your deck to {GC}.",
+      "text_jp": "{AUTO}【{RC}】：あなたの「グルグウィント」を含むヴァンガードがアタックされたガードステップ開始時、このユニットをソウルに置いてよい。置いたら、あなたの山札の上から２枚を{GC}にコールする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT13_034EN",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "code": "G-EB03/S01",
+  "id": 26301,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Zubat Battler, Victor",
+  "name_jp": "ズバットバトラー ビクトール",
+  "reading_jp": "ズバットバトラー ビクトール",
+  "flavor": "",
+  "illustrator": "たにめそ",
+  "art": "../../art/printed/G-EB03_S01_en.png",
+  "art_jp": "../../art/printed/G-EB03_S01_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17432#0",
+      "_note": "Super mod row G-EB03/005#0 (their card 17432), imported as is",
+      "text": "{AUTO}{{VC}}:[{CB:1}] When your G unit {i:30}, you may pay the cost. If you do, draw a card, choose a card from your hand, call it to {RC}, choose one of your units, and until end of turn, it gets \"{AUTO}{{VC}/{RC}}{1/TURN}:When this unit attacks, choose one of your other rear-guards, and {STAND} it.\".",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]あなたのＧユニットが{i:30}した時、コストを払ってよい。払ったら、１枚引き、あなたの手札から１枚選び、{RC}にコールし、あなたのユニットを１枚選び、そのターン中、『{AUTO}【{VC}/{RC}】{1/TURN}：このユニットがアタックした時、あなたの他のリアガードを１枚選び、{STAND}する。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:17432#1",
+      "set": {
+        "steps[2].conditions[0].filter": 0,
+        "steps[2].conditions[0].filter_value": 0,
+        "steps[2].conditions[0].kind": 1094,
+        "steps[2].conditions[0].zone": 0,
+        "steps[2].conditions[0].filters": 0,
+        "steps[2].conditions[0].count": 11777,
+        "steps[2].conditions[0].count_compare": 1,
+        "steps[2].conditions[1].kind": 1094,
+        "steps[2].conditions[1].zone": 0,
+        "steps[2].conditions[1].subject": 0,
+        "steps[2].conditions[1].subject_value": 0,
+        "steps[2].conditions[1].count": 8961,
+        "steps[2].conditions[1].count_compare": 1
+      },
+      "_note": "[AUTO](VC) at the end of your turn (70). Step 0 'if the number of face up cards in your damage zone is one or less, CC1' (the select's own condition kind 7 compare <= 1 on 0x70002; select 0x70003 + 6), step 1 'if the number of cards in your soul is one or less, SC1' (the effect's own condition), step 2 'if you Counter-Charged and Soul-Charged, draw' = two conditions 1094: Counter Charge results (type 0x2E) >= 1 AND Soul Charge results (0x23) >= 1 (their 913 / 808 subject 7)",
+      "_close": "exact",
+      "text": "{AUTO}{{VC}}:At the end of your turn, if the number of face up cards in your damage zone is one or less, {CC:1}. If the number of cards in your soul is one or less, {SC:1}. If you [Counter-Charge] and [Soul-Charge], draw a card.",
+      "text_jp": "{AUTO}【{VC}】：あなたのターンの終了時、あなたのダメージゾーンに表のカードが１枚以下なら、{CC:1}。あなたのソウルが１枚以下なら、{SC:1}。【カウンターチャージ】と【ソウルチャージ】したなら、１枚引く。",
+      "_hand": true
+    },
+    {
+      "from": "super:17432#2",
+      "_note": "Super mod hidden row G-EB03/005#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-EB03/005"
+}

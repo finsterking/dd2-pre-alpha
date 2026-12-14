@@ -1,0 +1,72 @@
+{
+  "code": "G-EB02/S09",
+  "id": 26109,
+  "base": "BT09/013",
+  "ability_table": "BT09",
+  "name": "Honorary Professor, Chaverite",
+  "name_jp": "特別名誉博士 シャヴェリーテ",
+  "reading_jp": "特別名誉博士 シャヴェリーテ",
+  "flavor": "",
+  "illustrator": "榊原璃子",
+  "art": "../../art/printed/G-EB02_S09_en.png",
+  "art_jp": "../../art/printed/G-EB02_S09_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 55,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17185#0",
+      "_note": "Super mod row G-EB02/016#0 (their card 17185), imported as is; remapped steps[0].selects[0].filter_value = 467",
+      "set": {
+        "steps[0].selects[0].filter_value": 467
+      },
+      "text": "{AUTO}:[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] When this unit is placed on {VC}, you may pay the cost. If you do, search your deck for up to two cards with \"Honorary Professor\" in their different card names, put them into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}：[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]このユニットが{VC}に登場した時、コストを払ってよい。払ったら、あなたの山札からそれぞれ別名の「特別名誉博士」を含むカードを２枚まで探し、公開し、手札に加え、山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "super:17185#1",
+      "set": {
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 467,
+        "steps[1].conditions[0].filter": 913,
+        "steps[1].conditions[0].filter_value": 256,
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[0].zone": "0x360006",
+        "triggers[0].filters": 1,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x360006",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 33,
+        "steps[0].conditions[0].filter_value": 467,
+        "steps[0].conditions[0].count": 1,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps[0].selects[0].filter": 22,
+        "steps[0].selects[0].filter_value": 3,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 1963,
+        "steps[1].conditions[0].filters": 1
+      },
+      "_note": "[AUTO](VC: this card is the heart) [CB1] when your G unit with Honorary Professor in its ORIGINAL card name Strides (186 + trigger filter 2 = part 467; no retail trigger uses filter 33 (original name), so the exe's trigger filter switch is not known to read it), you may pay: search your deck for up to one grade 3 card (22 = 3), put it on your VC as a heart (our 1963, gunits.c; their 979), shuffle. Step 1 'if you put a card' (kind 5 on 0x360006 = the cards on your VC other than the G unit, filter 913 0x100 = IS the card chosen in select 0): this card returns to your hand (10 on 0x230000)",
+      "_close": "exact (step-0 condition: the striding G unit's ORIGINAL name, filter 33; was 'near': every G unit striding onto this heart has its name and fired it)",
+      "text": "{AUTO}{{VC}}:[{CB:1}] When your G unit with \"Honorary Professor\" in its original card name {i:30}, you may pay the cost. If you do, search your deck for up to one grade 3 card, put it on your {VC} as a heart, shuffle your deck, and if you put a card, return this card to your hand.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]あなたの「特別名誉博士」を元々含むＧユニットが{i:30}した時、コストを払ってよい。払ったら、あなたの山札からグレード３のカードを１枚まで探し、{VC}にハーツ状態で置き、山札をシャッフルし、１枚置いたら、このカードを手札に戻す。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-EB02/016"
+}

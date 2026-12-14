@@ -1,0 +1,109 @@
+{
+  "code": "G-FC04/024",
+  "id": 25324,
+  "base": "BT05/009",
+  "ability_table": "BT09",
+  "name": "Flower Princess of Candor, Lindroos Premier",
+  "name_jp": "真心の花乙姫 リンドロース・プレミア",
+  "reading_jp": "真心の花乙姫 リンドロース・プレミア",
+  "flavor": "",
+  "illustrator": "叶之明",
+  "art": "../../art/printed/G-FC04_024_en.png",
+  "art_jp": "../../art/printed/G-FC04_024_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 54,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "kind": 2,
+        "circle_count": 1,
+        "circle": 1,
+        "triggers[0].join": 1,
+        "triggers[0].event": 12,
+        "flags": 65536,
+        "keyword": 29,
+        "active_value": 8,
+        "steps": 3,
+        "steps[0].conditions_count": 0,
+        "steps[0].costs_count": 1,
+        "steps[0].costs[0].zone": 393217,
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 4,
+        "steps[0].costs[0].filter_value": 1,
+        "steps[0].costs[0].cost": 196619,
+        "steps[0].selects_count": 1,
+        "steps[0].selects[0].zone": 65537,
+        "steps[0].selects[0].number": 65537,
+        "steps[0].effects_count": 0,
+        "steps[1].conditions_count": 0,
+        "steps[1].costs_count": 0,
+        "steps[1].selects_count": 1,
+        "steps[1].selects[0].zone": 327711,
+        "steps[1].selects[0].number": 196610,
+        "steps[1].selects[0].chooser": 256,
+        "steps[1].effects_count": 3,
+        "steps[1].effects[0].target": 1769472,
+        "steps[1].effects[0].action": 4,
+        "steps[1].effects[1].target": 2031616,
+        "steps[1].effects[1].action": 918,
+        "steps[1].effects[1].amount": 1,
+        "steps[1].effects[1].amount2": 10000,
+        "steps[1].effects[1].duration": 1,
+        "steps[1].effects[1].cond_zone": 2031616,
+        "steps[1].effects[2].target": 2162688,
+        "steps[1].effects[2].action": 918,
+        "steps[1].effects[2].amount": 1,
+        "steps[1].effects[2].amount2": 10000,
+        "steps[1].effects[2].duration": 1,
+        "steps[1].effects[2].cond_zone": 2031616,
+        "steps[2].conditions_count": 0,
+        "steps[2].costs_count": 0,
+        "steps[2].selects_count": 0,
+        "steps[2].effects_count": 1,
+        "steps[2].effects[0].target": 1,
+        "steps[2].effects[0].action": 12
+      },
+      "_note": "AUTO VC GB8, attacks a vanguard (12), may pay [three normal units from the drop zone to the deck]. Step 0: choose one of your units. Step 1: search the deck for up to three cards with its name (zone low 0x1f), call them to separate RC; the called units and this unit +10000 until end of turn per called unit (918 counting 0x1f0000 = the units this ability called). Step 2: shuffle",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "text": "{AUTO}{{VC}}{GB:8}:[Choose three normal units from your drop zone, and return them to your deck] When this unit attacks a vanguard, you may pay the cost. If you do, choose one of your units, search your deck for up to three cards with the same card name as that unit, call them to separate {RC}, and the units called with this effect and this unit get {POWER}10000 for each called unit until end of turn. Shuffle your deck.",
+      "text_jp": "{AUTO}【{VC}】{GB:8}：[あなたのドロップゾーンからノーマルユニットを３枚選び、山札に戻す]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、あなたのユニットを１枚選び、山札からそのユニットと同名のカードを３枚まで探し、別々の{RC}にコールし、コールされたユニット１枚につき、そのターン中、この効果でコールされたユニットとこのユニットの{POWER}10000。山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "gfc04_024",
+    "base_score": 203
+  }
+}

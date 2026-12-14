@@ -50,4 +50,4 @@ for r in sorted(never, key=lambda r: r["code"]):
           f" | why not: {r['why_not']}")
 
 from vgsim.gaps import print_gaps  # noqa: E402  (2026-11-09: the GUESS / APPROX / Not done list, so installs start with a test list)
-print_gaps(WORK / "sets" / "g_chb02_we_are_trinity_dragon" / "_data" / "hand_encodings.py", WORK.parent / "mods" / "shared" / "native" / "donor_bt10_111")
+print_gaps(WORK / "sets" / "g_chb02_we_are_trinity_dragon" / "_data" / "hand_encodings.py", WORK.parent / "Modding Stuff" / "engine" / "src")

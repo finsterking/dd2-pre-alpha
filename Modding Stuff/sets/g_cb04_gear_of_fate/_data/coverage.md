@@ -142,7 +142,7 @@ hand: 66
 - [hand] #0 {AUTO}{{RC}}:[Put this unit into your soul] When your opponent's rear-guard is put into his or her deck from {RC}, if your vanguard is Legion, you may pay the c
 
 ## G-CB04/040 Progress Second Dragon (gear_chronicle, G1)
-- [hand] #0 {CONT}{{RC}}:This unit cannot be put into your deck by the effect of your cards with "Chronoscommand" in its card name.  -- exact (G test engine action 961 / status 594); a granted / delayed row counts its holder as the source (gfix-engine-3 shortcut)
+- [hand] #0 {CONT}{{RC}}:This unit cannot be put into your deck by the effect of your cards with "Chronoscommand" in its card name.  -- exact (G test engine action 1961 / status 594); a granted / delayed row counts its holder as the source (gfix-engine-3 shortcut)
 - [hand] #1 Time Leap-{AUTO}{{RC}}{GB:1}:When your opponent's unit is put into his or her deck due to the effect of your card, if you have a vanguard with "Chronoscommand"   -- exact (time_leap.py, test engine 914 / 905)
 
 ## G-CB04/041 Voltaro Idea-drone (gear_chronicle, G1)

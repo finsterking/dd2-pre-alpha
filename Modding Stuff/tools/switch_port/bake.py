@@ -108,7 +108,7 @@ def main():
     p.add_argument('--skip-art', action='store_true', help='tables only (art from an earlier run stays)')
     a = p.parse_args()
     # only sets the PC install has registered (a set built for vgsim only, e.g. G-TD01-03 before its install, stays out)
-    mods = a.mods or sorted(m.name for m in (GAME / 'mods').glob('vintage_*')
+    mods = a.mods or sorted(m.name for m in (GAME / 'Modding Stuff/output/test_mods').glob('vintage_*')
                             if (m / 'compiled').exists() and stock_check.registered(m.name)) + STANDARD
     out = Path(a.out) / 'romfs/app'
     sw = Path(a.switch_romfs)
@@ -120,7 +120,7 @@ def main():
     parts = japanese_parts()
     cards, rows, assets, skipped = [], [], {}, {}
     for m in mods:
-        mod = GAME / 'mods' / m
+        mod = GAME / 'Modding Stuff/output/test_mods' / m
         by_id = {}
         d = (mod / 'compiled/card_rows.bin').read_bytes()
         for k in range(0, len(d), 172):
@@ -204,7 +204,7 @@ def main():
 
     # DLC grants: the shared mod's table already lists our cards (dlc number, card id, copies); keep the baked ones
     ids = {struct.unpack_from('<I', r)[0] for _, _, r in cards}
-    t = tbb.Tbb((GAME / 'mods/shared/resources' / DLC).read_bytes())
+    t = tbb.Tbb((GAME / 'Modding Stuff/source/mods/shared/resources' / DLC).read_bytes())
     r0 = retail(DLC)
     retail_rows = set(r0.sections[0].rows)
     t.sections[0].rows = [r for r in t.sections[0].rows if r in retail_rows or struct.unpack_from('<I', r, 4)[0] in ids]
@@ -216,7 +216,7 @@ def main():
     granted = sum(r not in retail_rows for r in t.sections[0].rows)
 
     ids = {struct.unpack_from('<I', r)[0] for _, _, r in cards}
-    shared = GAME / 'mods/shared/resources'
+    shared = GAME / 'Modding Stuff/source/mods/shared/resources'
     pl = retail(PACK_LIST)
 
     # our packs: own supply rows (tile + shop), names, card lists, featured cards, rate files (PC data re-indexed)
@@ -280,7 +280,7 @@ def main():
     # the PC shared mod's text tables (retail tables are identical on Switch): text fixes, fighter names, choice
     # labels our ability rows use. Not keyassign (PC keys) or ng_word / lobby text (no Steam lobby here).
     for path in SHARED_TEXT:
-        write(path, (GAME / 'mods/shared/resources' / path).read_bytes())
+        write(path, (GAME / 'Modding Stuff/source/mods/shared/resources' / path).read_bytes())
     # fan fighters 47-57 + 61 (fighters.py): navigator list, CPU list rows + their decks and AI 0099, colours, lip sync, names
     master_rows = {struct.unpack_from('<I', r)[0]: r for r in tbb.Tbb(built[MASTER]).sections[0].rows}
     fan_tables, fan_report = fighters.tables(retail_bytes, master_rows)
@@ -378,7 +378,7 @@ def main():
     # pack logo (512x256) + list art (256x512): PC DDS -> XTX laid out like DZ-BT08's
     packs_art = 0
     for code, m in ([] if a.skip_art else SHOP_PACKS):
-        art = mod_assets(GAME / 'mods' / m)
+        art = mod_assets(GAME / 'Modding Stuff/output/test_mods' / m)
         for rel in PACK_ART:
             tpl = (sw / 'language/en' / rel.format('DZ-BT08')).read_bytes()
             for prefix in ('', 'language/en/'):
@@ -389,7 +389,7 @@ def main():
     deck_art = 0
     if not a.skip_art:   # trial deck boxes: in the owning vintage mod's assets
         all_assets = Assets()
-        for mod in GAME.glob('mods/vintage_*'):
+        for mod in GAME.glob('Modding Stuff/output/test_mods/vintage_*'):
             all_assets.update(mod_assets(mod))
         boxes = fighters.Templates(sw)
         for code in td_codes:

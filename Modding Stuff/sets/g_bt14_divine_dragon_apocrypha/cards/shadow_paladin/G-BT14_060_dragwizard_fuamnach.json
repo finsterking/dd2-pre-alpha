@@ -1,0 +1,70 @@
+{
+  "code": "G-BT14/060",
+  "id": 26460,
+  "base": "BT04/010",
+  "ability_table": "BT09",
+  "name": "Dragwizard, Fuamnach",
+  "name_jp": "竜刻魔道士 ファームナッハ",
+  "reading_jp": "竜刻魔道士 ファームナッハ",
+  "flavor": "",
+  "illustrator": "菊屋シロウ",
+  "art": "../../art/printed/G-BT14_060_en.png",
+  "art_jp": "../../art/printed/G-BT14_060_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17579#0",
+      "_note": "Super mod row G-BT14/060#0 (their card 17579), imported as is; remapped steps[0].costs[1].filter = 8, steps[0].costs[1].filter_value = 22",
+      "set": {
+        "circle": 6,
+        "steps[0].costs[1].filter": 8,
+        "steps[0].costs[1].filter_value": 22
+      },
+      "text": "{ACT}(Hand):[Discard this card & Choose one of your rear-guards with the ritual ability, and {REST} it] Draw a card.",
+      "text_jp": "{ACT}【手札】：[このカードを捨てる，あなたの儀式能力を持つリアガードを１枚選び、{REST}する]１枚引く。",
+      "_hand": true
+    },
+    {
+      "from": "super:17579#1",
+      "_note": "Super mod row G-BT14/060#1 (their card 17579), imported as is",
+      "text": "{CONT}{{RC}}{GB:2} Ritual 5 (Active if there are five or more grade 1 cards in your drop zone):If you have a grade 4 vanguard with \"Luard\" in its card name, this unit gets {POWER}7000, and \"{CONT}{{RC}}:Resist\".",
+      "text_jp": "{CONT}【{RC}】{GB:2}儀式５（あなたのドロップゾーンにグレード１が５枚以上で有効）：あなたの「ルアード」を含むグレード４のヴァンガードがいるなら、このユニットの{POWER}7000し、『{CONT}【{RC}】：抵抗』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:17579#2",
+      "_note": "Super mod hidden row G-BT14/060#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT14_060EN",
+    "base_score": 203
+  }
+}

@@ -28,10 +28,28 @@
   "abilities": [
     {
       "from": "super:15706#0",
-      "_note": "Super mod row G-BT10/044#0 (their card 15706), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002",
+      "_note": "Super mod row G-BT10/044#0 (their card 15706), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002; GB gate -> condition 1095 (the game's GB count, VC G unit included; card-fixer 2026-12-05); CC in the retail shape (select 0x70003 + action 6 on 0x1b, alone in its step)",
       "set": {
-        "steps[0].conditions[0].kind": 7,
-        "steps[0].conditions[0].zone": "0x470002"
+        "steps[0].conditions[0].kind": 1095,
+        "steps[0].conditions[0].zone": "0x470002",
+        "steps": 3,
+        "steps[0].effects_count": 1,
+        "steps[2].conditions_count": 0,
+        "steps[2].costs_count": 0,
+        "steps[2].selects_count": 1,
+        "steps[2].effects_count": 1,
+        "steps[2].selects[0].index": 0,
+        "steps[2].selects[0].zone": "0x70003",
+        "steps[2].selects[0].number": "0x10001",
+        "steps[2].effects[0].index": 0,
+        "steps[2].effects[0].action": 6,
+        "steps[2].effects[0].target": "0x1b0000",
+        "steps[2].effects[0].amount": 0,
+        "steps[0].effects[0].index": 0,
+        "steps[0].effects[0].action": 7,
+        "steps[0].effects[0].target": 1,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].duration": 0
       },
       "text": "{AUTO}{GB:1}:When this unit is placed on {RC} from hand, if the number of cards in your damage zone is three or less, {CC:1}/{SC:1}, choose one of your vanguards, and deal one damage. (Perform a damage check. Triggers will also activate)",
       "text_jp": "{AUTO}{GB:1}：このユニットが手札から{RC}に登場した時、あなたのダメージゾーンが３枚以下なら、{CC:1}/{SC:1}し、あなたのヴァンガードを１枚選び、１ダメージ。（ダメージチェックを行う。トリガーも発動する）",

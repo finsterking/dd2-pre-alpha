@@ -1,0 +1,77 @@
+{
+  "code": "G-CHB03/007",
+  "id": 24407,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Nightmare Doll of the Abyss, Eleanore",
+  "name_jp": "深淵のナイトメアドール えれあのーる",
+  "reading_jp": "深淵のナイトメアドール えれあのーる",
+  "flavor": "",
+  "illustrator": "すぐり",
+  "art": "../../art/printed/G-CHB03_007_en.png",
+  "art_jp": "../../art/printed/G-CHB03_007_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 64,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:15892#1",
+      "set": {
+        "steps[0].costs[0].filter_value": 64,
+        "steps[2].conditions_count": 0,
+        "steps[2].selects_count": 0,
+        "steps[2].effects_count": 1,
+        "steps[2].effects[0].target": "0x1b0000",
+        "steps[2].effects[0].action": 22,
+        "steps[2].effects[0].cond_kind": 0,
+        "steps[2].effects[0].target_filters": 0,
+        "steps[2].effects[0].target_filter": 0,
+        "steps[2].effects[0].target_filter_value": 0,
+        "steps[3].effects_count": 1
+      },
+      "clear": [
+        "steps[2].conditions[0]",
+        "steps[2].selects[0]",
+        "steps[2].effects[1]",
+        "steps[3].effects[1]"
+      ],
+      "_note": "Super row 15892#1: [a Workeroid G-zone card face up + a hand card into soul] look at ten, a grade 3 Workeroid revealed -> into your soul (action 22), shuffle",
+      "_close": "INEXACT: the 'put it on VC as a heart (the other hearts to the drop zone)' choice is left out (their 979)",
+      "text": "{ACT}{{VC}}{1/TURN}:[Choose a face down <<Workeroid>> from your G zone, turn it face up, choose a card from your hand, and put it into your soul] Look at ten cards from the top of your deck, search for up to one grade 3 <<Workeroid>> from among them, reveal it, put it on your {VC} as a heart or into your soul, and shuffle your deck. If you put it on your {VC} as a heart, put all of your other heart cards into the drop zone.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[あなたの、Ｇゾーンから裏の〈ワーカロイド〉を１枚選び、表にし、手札から１枚選び、ソウルに置く]あなたの山札の上から10枚見て、グレード３の〈ワーカロイド〉を１枚まで探し、公開し、{VC}にハーツ状態で置くかソウルに置き、山札をシャッフルする。ハーツ状態で{VC}に置いたら、そのカード以外のあなたのハーツカードすべてをドロップゾーンに置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Workeroid"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GCHB03_007EN",
+    "base_score": 209
+  }
+}

@@ -36,7 +36,7 @@
     {
       "from": "super:14508#1",
       "set": {
-        "triggers[0].event": 958,
+        "triggers[0].event": 222,
         "triggers[0].scope": 0,
         "triggers[0].grade": 0,
         "triggers[0].filters": 0,
@@ -58,7 +58,7 @@
         "keyword": 15
       },
       "_note": "Super row 14508#1: your card into your soul during your turn (958, cond 1011) +1000",
-      "_close": "exact (test engine events 958 / 959)",
+      "_close": "INEXACT: retail 222 = put into your soul by your card's ability or cost (a ride's old vanguard may not count)",
       "text": "{AUTO}{{VC}/{RC}}{GB:1}:When your card is put into your soul during your turn, this unit gets {POWER}1000 until end of turn. Then, if it was put into your soul due to the effect of your revelation ability, this unit gets {POWER}2000 until end of turn.",
       "text_jp": "{AUTO}【{VC}/{RC}】{GB:1}：あなたのターン中、あなたのカードがソウルに置かれた時、そのターン中、このユニットの{POWER}1000。さらに、それが天啓能力の効果で置かれたなら、そのターン中、このユニットの{POWER}2000。",
       "_hand": true
@@ -66,12 +66,12 @@
     {
       "from": "super:14508#1",
       "set": {
-        "triggers[0].event": 959,
+        "triggers[0].event": 222,
         "triggers[0].scope": 0,
         "triggers[0].grade": 0,
-        "triggers[0].filters": 0,
-        "triggers[0].filter": 0,
-        "triggers[0].filter_value": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 8,
+        "triggers[0].filter_value": 69,
         "steps": 1,
         "steps[0].conditions_count": 1,
         "steps[0].conditions[0].zone": 0,
@@ -88,7 +88,7 @@
         "keyword": 15
       },
       "_note": "Super row 14508#1 step 1: put into your soul by your revelation ability (959) +2000 more",
-      "_close": "exact (test engine events 958 / 959)",
+      "_close": "INEXACT: retail 222 = put into your soul by your card's ability or cost (a ride's old vanguard may not count); 'by your revelation ability' = by a card that has a revelation row",
       "text": "",
       "text_jp": "",
       "_hidden": true,

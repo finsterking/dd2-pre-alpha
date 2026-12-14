@@ -42,9 +42,11 @@ PAGE = {
     "PR/0001": "PR/0001",    # Blaster Blade, the no-ability promo (user 2026-11-24: "PR/0001EN and jap PR/0001")
     "PR/0159JP": "PR/0159",  # Dimensional Robo, Daimagnum, promo print of BT13/032 (coordinator 2026-11-24: printed PR/0159,
                              # "JP" only avoids FC02 Victoria's plain EN PR/0159; mirrors our "EN" suffix)
+    "MB/005": "MB/005",      # Dimensional Robo, Kaisergrader, the vintage promo (bug-desk 2026-11-26: the pack gave the
+                             # author's D-series D-PR/1347 = D-PR/945EN; appended last so no other id moves -> 27135)
 }
 CODES = list(PAGE)
 VANILLA_CODES = {"PR/0001": "PR/0001EN"}   # no abilities; {our code: its English printing (EN face)}
 IDS = {c: 27101 + i for i, c in enumerate(CODES)}
 # cards the game / our other mods already have: only listed in the pack (FC02's EN promos stay in FC02, not in this pack)
-KEPT = ["PR/0154", "PR/0155", "PR/0156", "PR/0157", "PR/0235", "D-PR/1347"]
+KEPT = ["PR/0154", "PR/0155", "PR/0156", "PR/0157", "PR/0235"]   # D-PR/1347 (his D-series Kaisergrader) -> our MB/005, 2026-11-26

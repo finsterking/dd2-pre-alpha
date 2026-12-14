@@ -313,12 +313,12 @@ hand: 165, TEXT ONLY: 35, approx: 1
 - [hand] #0 {AUTO}:When this unit is placed on {RC}, choose one of your other units in the same column as this unit, and it gets {POWER}2000 until end of turn. Then, if tha
 
 ## PR/0448 Thunder Elemental, Gororo (cray_elemental, G0)
-- [hand] #0 {CONT}{Hand}{GB:1}:While you are paying the cost for {i:30}, this card gets grade 2.  -- exact: grade 1 + 2 = the retail row's 'as a grade 3'
+- [hand] #0 {CONT}{Hand}{GB:1}:While you are paying the cost for {i:30}, this card gets grade 2.  -- exact (206 = 'counts as grade N' while paying the Stride cost; GB1 by header keyword)
 - [hand] #1 {CONT}{Hand}:If you have no guardians, you cannot call this card to {GC}.
 - [hand] #2 {CONT}:This card is from all clans and nations.
 
 ## PR/0477 Stripping Shadow (pale_moon, G2)
-- [hand] #0 {AUTO}{{RC}}:When your other unit is placed on {RC} from your soul, this unit gets {POWER}1000 until end of turn. Then, if that unit was placed by the effect of
+- [hand] #0 {AUTO}{{RC}}:When your other unit is placed on {RC} from your soul, this unit gets {POWER}1000 until end of turn. Then, if that unit was placed by the effect of  -- INEXACT: their 802 count 1 = 'placed by a magia ability'; 1074 'from RC' is false for a unit placed from soul, so the second +1000 never applies
 
 ## PR/0478 Taboo Evil-eye, Blanc (shadow_paladin, G2)
 - [hand] #0 {AUTO}{{RC}}{GB:1}:[{CB:1}] When this unit's attack hits a vanguard, you may pay the cost. If you do, draw a card.
@@ -415,7 +415,7 @@ hand: 165, TEXT ONLY: 35, approx: 1
 - [TEXT ONLY] #1 {CONT}{{RC}}:You may choose not to put this unit on the bottom of your deck with Time Leap.  -- INEXACT: text only (numbers our cards never use: action 1312)
 
 ## PR/0663 Flame Chef, Dee (granblue, G1)
-- [hand] #0 {AUTO}{GB:1}:[{CB:1} & Choose a card from your hand, and discard it] When this unit is retired from {RC} by the effect or cost of your card, you may pay the cos
+- [hand] #0 {AUTO}{GB:1}:[{CB:1} & Choose a card from your hand, and discard it] When this unit is retired from {RC} by the effect or cost of your card, you may pay the cos  -- INEXACT: their 802 count 9 = 'by the effect or cost of your card'; 1074 only tests 'from RC', so it also triggers when the opponent's card retires it
 
 ## PR/0668 Brisk Medical, Iruel (angel_feather, G2)
 - [hand] #0 {AUTO}{{RC}}{GB:1}:[{CB:1} & Choose a card from your hand, and put it into your damage zone face up] When this unit attacks, if this unit is boosted ({i:38}), y

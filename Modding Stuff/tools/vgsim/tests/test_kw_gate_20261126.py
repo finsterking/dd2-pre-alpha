@@ -115,5 +115,30 @@ class ModelledEngine(unittest.TestCase):
         self.assertFalse(self.gate(VGSIM_ENGINE_DLL=str(cdb.WORK / "no_such_engine.dll")))
 
 
+class AuthorFirstKeywords(unittest.TestCase):   # ids-sprites 2026-11-27: his [Fantome Skill] = 46, our Harmony mark moved to 146
+    """no card cache needed: a keyword above 34 is decided before anything else of the row is read"""
+    @staticmethod
+    def _gate(kw, feats):
+        from types import SimpleNamespace
+        g = eng.Game.__new__(eng.Game)
+        g.p = {0: None, 1: None}
+        real = eng._gf.has
+        with mock.patch.object(eng._gf, "has", lambda f: feats.get(f, False) if f in ("kw_gate_open", "kw46_fantome", "kw47_rebirth") else real(f)):
+            return g._gates_ok(SimpleNamespace(keyword=kw, active_kind=0, active_value=0), 0, None)
+
+    def test_harmony_146_opens_with_our_gate_47_never(self):
+        self.assertTrue(self._gate(146, {"kw_gate_open": True}), "Harmony (146) is active with our hunk")
+        self.assertFalse(self._gate(146, {}), "146 is closed without our hunk")
+        self.assertTrue(self._gate(147, {"kw_gate_open": True}), "147 (the 'in harmony' marker, was 47) is inside KW_OPEN")
+        for kw in (47, 48, 49, 100, 145):
+            self.assertFalse(self._gate(kw, {"kw_gate_open": True}), f"{kw} stays closed (KW_OPEN 50-99 / 146-255)")
+
+    def test_his_46_follows_his_engine_not_our_gate(self):
+        self.assertTrue(self._gate(46, {"kw46_fantome": True}), "his 10.6.213+ engine opens 46")
+        self.assertFalse(self._gate(46, {"kw_gate_open": True}), "our hunk no longer opens 46")
+        self.assertTrue(self._gate(47, {"kw47_rebirth": True}), "his 10.6.231+ engine opens 47 [Rebirth]")
+        self.assertFalse(self._gate(47, {"kw_gate_open": True}), "our hunk never opens 47")
+
+
 if __name__ == "__main__":
     unittest.main()

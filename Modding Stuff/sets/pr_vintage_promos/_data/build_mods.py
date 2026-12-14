@@ -26,6 +26,7 @@ sys.path.insert(0, str(HERE))
 from hand_encodings import EXTRA_PARTS, PART_JP  # noqa: E402
 
 CARDS = HERE.parent / "cards"
+AUTHOR_HAS = {"PR/0080EN"}
 GAME = HERE.parents[3]
 PIPE = HERE.parents[2] / "tools" / "mod_pipeline"
 MOD_ID = "vintage_pr"
@@ -36,7 +37,10 @@ def main():
     version = sys.argv[1]
     if "--to-mods" in sys.argv and b"vgdd2.exe" in subprocess.run(["tasklist"], capture_output=True).stdout.lower():   # only mods/ files are held open
         sys.exit("Close the game first.")
-    files = [str(p) for p in sorted(CARDS.glob("*/*.json"))]
+    # author-first: cards his package ships now stay out of this mod (spec kept, id reserved). PR/0080EN Pentagonal Magus =
+    # his since DZ-BT12.3.3 (same id 27025; make_tester_addon refuses a card his package already has), bug-desk 2026-11-26
+    files = [str(p) for p in sorted(CARDS.glob("*/*.json"))
+             if json.loads(p.read_text(encoding="utf-8"))["code"] not in AUTHOR_HAS]
     out = Path(tempfile.mkdtemp(prefix=MOD_ID + "_")) / MOD_ID
     subprocess.run([sys.executable, "-E", "-X", "utf8", str(PIPE / "make_mod.py"), "--id", MOD_ID,
                     "--name", "Vintage Promos (deck promos)", "--set", "PR",
@@ -69,7 +73,7 @@ def main():
                 if isinstance(val, int) and val >= 204:
                     used.add(val)
     known_parts = {}                       # parts other mods / test mods already declare: declared here too (2026-11-13)
-    for mj in [*(GAME / "mods").glob("*/mod.json"), *(GAME / "Modding Stuff" / "output" / "test_mods").glob("*/mod.json")]:
+    for mj in [*(GAME / "Modding Stuff" / "source" / "mods").glob("*/mod.json"), *(GAME / "Modding Stuff" / "output" / "test_mods").glob("*/mod.json")]:
         if mj.parent.name != MOD_ID:
             known_parts.update(json.loads(mj.read_text(encoding="utf-8-sig")).get("name_parts") or {})
     for pid in sorted(used):
@@ -81,9 +85,9 @@ def main():
     info["notes"] = [f"{version}: PR (ids 27000+N, specials 27040+nn), all rows regulation vintage; checklist in Modding Stuff/sets/pr_vintage_promos/_data/coverage.md. Built for vgsim only, not installed."]
     (out / "mod.json").write_bytes((json.dumps(info, indent=2, ensure_ascii=False) + "\n").replace("\n", "\r\n")
                                    .encode("utf-8"))
-    target = (GAME / "mods" / MOD_ID) if "--to-mods" in sys.argv else (GAME / "Modding Stuff" / "output" / "test_mods" / MOD_ID)
-    if target.parent.name == "test_mods" and (GAME / "mods" / MOD_ID).exists():
-        sys.exit(f"{GAME / 'mods' / MOD_ID} exists: a test build must not sit in mods/ (move it out, or build --to-mods)")
+    target = (GAME / "Modding Stuff" / "source" / "mods" / MOD_ID) if "--to-mods" in sys.argv else (GAME / "Modding Stuff" / "output" / "test_mods" / MOD_ID)
+    if target.parent.name == "test_mods" and (GAME / "Modding Stuff" / "source" / "mods" / MOD_ID).exists():
+        sys.exit(f"{GAME / 'Modding Stuff' / 'source' / 'mods' / MOD_ID} exists: a test build must not sit in mods/ (move it out, or build --to-mods)")
     target.parent.mkdir(parents=True, exist_ok=True)
     if target.exists():
         shutil.rmtree(target)

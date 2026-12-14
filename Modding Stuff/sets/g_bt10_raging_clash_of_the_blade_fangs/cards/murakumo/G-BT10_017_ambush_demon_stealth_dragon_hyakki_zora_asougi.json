@@ -35,10 +35,10 @@
     },
     {
       "from": "super:15587#1",
-      "_note": "Super mod row G-BT10/017#1 (their card 15587), imported as is; remapped steps[0].selects[0].filter_value = 459, steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002",
+      "_note": "Super mod row G-BT10/017#1 (their card 15587), imported as is; remapped steps[0].selects[0].filter_value = 459, steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002; GB gate -> condition 1095 (the game's GB count, VC G unit included; card-fixer 2026-12-05)",
       "set": {
         "steps[0].selects[0].filter_value": 459,
-        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].kind": 1095,
         "steps[0].conditions[0].zone": "0x470002"
       },
       "text": "{ACT}{{VC}}{1/TURN}{GB:2}:[{CB:1} & {SB:1} & Choose a card from your hand, and discard it] Search your deck for up to five cards with \"Hyakki\" in their card names, call them to separate {RC}, shuffle your deck, until end of turn, they get \"{CONT}{{RC}}{GB:3}:This unit can attack from the back row.\", and at the end of that turn, put those units on the bottom of your deck in any order.",
@@ -47,10 +47,12 @@
     },
     {
       "from": "super:15587#2",
-      "_note": "Super mod hidden row G-BT10/017#2 (granted)",
+      "_note": "Super mod hidden row G-BT10/017#2 (granted); card-fixer 2026-12-06 (alpha round 2): GB3 steps[0].conditions[0]: extra 'face-up G zone >= 3' gate -> no condition",
       "set": {
-        "steps[0].conditions[0].kind": 7,
-        "steps[0].conditions[0].zone": "0x470002"
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": "0x0"
       },
       "text": "",
       "text_jp": "",

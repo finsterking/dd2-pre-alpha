@@ -14,7 +14,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 GAME = HERE.parents[2]
-RUNTIME = GAME / "modloader" / "cache" / "runtime"
+RUNTIME = GAME / "Modding Stuff" / "source" / "loader_cache_frozen" / "runtime"
 UPSTREAM = HERE.parents[1] / "authors_repo" / "VGDD2-Fan-Mod"
 ROW = 7144
 sys.path = [str(UPSTREAM)] + [p for p in sys.path if Path(p or ".").resolve() != HERE]
@@ -116,4 +116,6 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    # retired 2026-12-02 with the ModLoader: the author's installer (fanmod_install.py, aicards.py) writes vgdd2_ai_cards.txt
+    # into the play install from its own archive, which already holds our add-on's cards
+    raise SystemExit("make_ai_cards.py is retired: the author's installer writes vgdd2_ai_cards.txt on the play install")

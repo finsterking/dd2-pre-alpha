@@ -1,0 +1,71 @@
+{
+  "code": "G-CB06/037",
+  "id": 24929,
+  "base": "BT09/073",
+  "ability_table": "BT09",
+  "name": "Star-vader, Elgibs",
+  "name_jp": "星輝兵 エルギブス",
+  "reading_jp": "星輝兵 エルギブス",
+  "flavor": "",
+  "illustrator": "コガラツ",
+  "art": "../../art/printed/G-CB06_037_en.png",
+  "art_jp": "../../art/printed/G-CB06_037_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 24,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17005#0",
+      "set": {
+        "steps[0].conditions[0].filter_value": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 217,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter2": 0,
+        "steps[0].conditions[0].filter2_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0,
+        "steps[1].conditions[0].kind": 0,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 0
+      },
+      "_note": "Super row 17005#0: boosts a Star-vader, the opponent has 2+ locked cards: may draw; then discard one, +2000 EOB",
+      "_close": "exact",
+      "text": "{AUTO}{{RC}}:When this unit boosts ({i:38}) a unit with \"Star-vader\" in its card name, if your opponent has two or more locked cards, you may draw a card. If you do, choose a card from your hand, discard it, and this unit gets {POWER}2000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットが「星輝兵」を含むユニットをブーストした時、相手の呪縛カードが２枚以上なら、あなたは１枚引いてよい。引いたら、あなたの手札から１枚選び、捨て、そのバトル中、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cyber Golem"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCB06_037EN",
+    "base_score": 139
+  }
+}

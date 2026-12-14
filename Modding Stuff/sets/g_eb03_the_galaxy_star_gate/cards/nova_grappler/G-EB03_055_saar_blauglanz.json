@@ -1,0 +1,88 @@
+{
+  "code": "G-EB03/055",
+  "id": 26255,
+  "base": "BT02/074",
+  "ability_table": "BT09",
+  "name": "Saar Blauglanz",
+  "name_jp": "ザール・ブラウグランツ",
+  "reading_jp": "ザール・ブラウグランツ",
+  "flavor": "",
+  "illustrator": "古澤あつし",
+  "art": "../../art/printed/G-EB03_055_en.png",
+  "art_jp": "../../art/printed/G-EB03_055_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 56,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 1
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17482#0",
+      "clear": [
+        "steps[0].conditions[0]",
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "keyword": 15,
+        "steps": 4,
+        "steps[1].selects_count": 1,
+        "steps[1].selects[0].zone": "0x30064",
+        "steps[1].selects[0].number": "0x20001",
+        "steps[1].selects[0].chooser": 256,
+        "steps[1].effects_count": 1,
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].action": 247,
+        "steps[2].conditions_count": 1,
+        "steps[2].conditions[0].kind": 1085,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].conditions[0].count_compare": 5,
+        "steps[2].selects_count": 1,
+        "steps[2].selects[0].zone": "0x70003",
+        "steps[2].selects[0].number": "0x20001",
+        "steps[2].selects[0].chooser": 256,
+        "steps[2].effects_count": 1,
+        "steps[2].effects[0].target": "0x1b0000",
+        "steps[2].effects[0].action": 6,
+        "steps[3].conditions_count": 1,
+        "steps[3].conditions[0].kind": 1085,
+        "steps[3].conditions[0].count": 1,
+        "steps[3].conditions[0].count_compare": 5,
+        "steps[3].selects_count": 1,
+        "steps[3].selects[0].zone": "0x70003",
+        "steps[3].selects[0].number": "0x10001",
+        "steps[3].selects[0].chooser": 256,
+        "steps[3].effects_count": 1,
+        "steps[3].effects[0].target": "0x1b0000",
+        "steps[3].effects[0].action": 6
+      },
+      "_note": "2026-12-07 F6 flow (by hand): RC ACT, GB1 = keyword 15, cost CB1 + this unit into soul. In G a face-down card on your circle is a locked card and a face-down damage card a counter-blasted one. Step 1: up to two of your locked rear-guards (0x30064, retail lock zone low; chooser 256) -> unlock (247, retail D-SS04/017); step 2: none unlocked (gc1.c condition 1085 = this ability's Unlock results, type 0x1E, == 0) -> up to two face-down damage cards turn face up (0x70003 + 6 = Counter Charge); step 3: one unlocked (1085 == 1) -> up to one more. So never more than two in total.",
+      "_close": "exact (the locked cards are offered before the damage cards; checked by the tools, not seen in game)",
+      "_hand": true,
+      "text": "{ACT}{{RC}}{GB:1}:[{CB:1} & Put this unit into your soul] Choose up to two cards in total from your circle and damage zone, and turn them face up.",
+      "text_jp": "{ACT}【{RC}】{GB:1}：[{CB:1}，このユニットをソウルに置く]あなたの、サークルとダメージゾーンのカードを合計２枚まで選び、表にする。"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Critical",
+    "rar": "C",
+    "img": "geb03_055",
+    "base_score": 243
+  }
+}

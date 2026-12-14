@@ -1,0 +1,66 @@
+{
+  "code": "G-EB02/047",
+  "id": 26047,
+  "base": "BT01/079",
+  "ability_table": "BT09",
+  "name": "Machining Leafy",
+  "name_jp": "マシニング・リーフィー",
+  "reading_jp": "マシニング・リーフィー",
+  "flavor": "",
+  "illustrator": "ひがし",
+  "art": "../../art/printed/G-EB02_047_en.png",
+  "art_jp": "../../art/printed/G-EB02_047_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 23,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 3,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17216#0",
+      "_note": "Super mod row G-EB02/047#0 (their card 17216), imported as is; remapped steps[0].effects[0].action = 206, steps[0].effects[0].amount = 3, steps[0].effects[0].amount2 = 0",
+      "set": {
+        "steps[0].effects[0].action": 206,
+        "steps[0].effects[0].amount": 3,
+        "steps[0].effects[0].amount2": 0
+      },
+      "text": "{CONT}(Hand):If you have a vanguard with \"Machining\" in its card name, this card may be discarded as a grade 3 while you are paying the cost for {i:30}.",
+      "text_jp": "{CONT}【手札】：あなたの「マシニング」を含むヴァンガードがいるなら、{i:30}のコストを払う際、このカードをグレード３として捨ててよい。",
+      "_hand": true
+    },
+    {
+      "from": "super:17216#1",
+      "_note": "Super mod row G-EB02/047#1 (their card 17216), imported as is; remapped steps[0].conditions[0].filter = 2, steps[0].conditions[0].filter_value = 116",
+      "set": {
+        "steps[0].conditions[0].filter": 2,
+        "steps[0].conditions[0].filter_value": 116
+      },
+      "text": "{AUTO}:[{SB:1}] When this card is discarded from hand for the cost of {i:30} of your G unit with \"Machining\" in its original card name, you may pay the cost. If you do, choose one of your opponent's rear-guards, and that unit cannot {STAND} during your opponent's next stand phase.",
+      "text_jp": "{AUTO}：[{SB:1}]「マシニング」を元々含むＧユニットの{i:30}のコストで、このカードを手札から捨てた時、コストを払ってよい。払ったら、相手のリアガードを１枚選び、そのユニットは次の相手のスタンドフェイズに{STAND}できない。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Insect"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "geb02_047",
+    "base_score": 203
+  }
+}

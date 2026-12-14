@@ -69,7 +69,7 @@ def main():
                 if isinstance(val, int) and val >= 204:
                     used.add(val)
     known_parts = {}                       # parts other mods / test mods already declare: declared here too (2026-11-13)
-    for mj in [*(GAME / "mods").glob("*/mod.json"), *(GAME / "Modding Stuff" / "output" / "test_mods").glob("*/mod.json")]:
+    for mj in [*(GAME / "Modding Stuff" / "source" / "mods").glob("*/mod.json"), *(GAME / "Modding Stuff" / "output" / "test_mods").glob("*/mod.json")]:
         if mj.parent.name != MOD_ID:
             known_parts.update(json.loads(mj.read_text(encoding="utf-8-sig")).get("name_parts") or {})
     for pid in sorted(used):
@@ -81,9 +81,9 @@ def main():
     info["notes"] = [f"{version}: VINTAGE-PR06 G-era promos (ids 27301-27599, ids.json), all rows regulation vintage; checklist in Modding Stuff/sets/pr06_vintage_promos/_data/coverage.md. Built for vgsim only, not installed."]
     (out / "mod.json").write_bytes((json.dumps(info, indent=2, ensure_ascii=False) + "\n").replace("\n", "\r\n")
                                    .encode("utf-8"))
-    target = (GAME / "mods" / MOD_ID) if "--to-mods" in sys.argv else (GAME / "Modding Stuff" / "output" / "test_mods" / MOD_ID)
-    if target.parent.name == "test_mods" and (GAME / "mods" / MOD_ID).exists():
-        sys.exit(f"{GAME / 'mods' / MOD_ID} exists: a test build must not sit in mods/ (move it out, or build --to-mods)")
+    target = (GAME / "Modding Stuff" / "source" / "mods" / MOD_ID) if "--to-mods" in sys.argv else (GAME / "Modding Stuff" / "output" / "test_mods" / MOD_ID)
+    if target.parent.name == "test_mods" and (GAME / "Modding Stuff" / "source" / "mods" / MOD_ID).exists():
+        sys.exit(f"{GAME / 'Modding Stuff' / 'source' / 'mods' / MOD_ID} exists: a test build must not sit in mods/ (move it out, or build --to-mods)")
     target.parent.mkdir(parents=True, exist_ok=True)
     if target.exists():
         shutil.rmtree(target)

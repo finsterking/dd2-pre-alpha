@@ -1,0 +1,91 @@
+{
+  "code": "G-CB07/020",
+  "id": 26720,
+  "base": "EB02/031",
+  "ability_table": "BT09",
+  "name": "Chouchou, Milena",
+  "name_jp": "Chouchou ミレーナ",
+  "reading_jp": "Chouchou ミレーナ",
+  "flavor": "",
+  "illustrator": "はねこと",
+  "art": "../../art/printed/G-CB07_020_en.png",
+  "art_jp": "../../art/printed/G-CB07_020_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 2,
+    "trigger": 4
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17057#0",
+      "set": {
+        "triggers[0].event": 1963,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter_value": 0,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[0].subject": 0,
+        "steps[0].conditions[0].subject_value": 0
+      },
+      "_note": "G-BT13/015's row (Super 17057#0) on event 1963 (discarded for a G guardian's call cost), no name filter",
+      "_close": "exact (event 1963, gc1.c G guardian package)",
+      "text": "{AUTO}:[Bind this card face up & Choose another card with \"{i:4}Heal\" from your drop zone, and bind it face up] When this card is discarded from hand for the cost of calling a [G Guardian], you may pay the cost. If you do, {CC:1} or {SC:1}.",
+      "text_jp": "{AUTO}：[このカードを表でバインドする，あなたのドロップゾーンから他の{i:4}を１枚選び、表でバインドする]【Ｇガーディアン】をコールするコストで、このカードを手札から捨てた時、コストを払ってよい。払ったら、{CC:1}か{SC:1}。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Heal",
+    "rar": "RR",
+    "img": "GCB07_020EN",
+    "base_score": 243
+  },
+  "choices": [
+    {
+      "ability": 0,
+      "step": 0,
+      "options": [
+        {
+          "en": "Counter Charge 1.",
+          "jp": "カウンターチャージ１"
+        },
+        {
+          "en": "Soul Charge 1.",
+          "jp": "ソウルチャージ１"
+        }
+      ]
+    }
+  ]
+}

@@ -200,5 +200,5 @@ hand: 101
 - [hand] #2 {CONT}:This card is from all clans and nations.
 
 ## G-FC01/050 Light Elemental, Peaker (cray_elemental, G1)
-- [hand] #0 {AUTO}{{RC}}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):When your opponent's unit attacks a vanguard,
+- [hand] #0 {AUTO}{{RC}}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):When your opponent's unit attacks a vanguard,  -- exact (power filter 27 <= 10000 on the chosen vanguard, +1000 until end of battle)
 - [hand] #1 {CONT}:This card is from all clans and nations.

@@ -158,7 +158,7 @@ def ace_table(mod="ex_fighters", fighters=None):
     import struct
     sys.path[:0] = [str(HERE.parent / "donor_modtool")]
     import tbb
-    path = HERE.parents[2] / "mods" / mod / "resources" / "table" / "fight" / "fight_cardlink" / "fight_cardlink.tbb"
+    path = HERE.parents[2] / "Modding Stuff" / "source" / "mods" / mod / "resources" / "table" / "fight" / "fight_cardlink" / "fight_cardlink.tbb"
     t = tbb.Tbb(path.read_bytes())
     rows = t.sections[2].rows
     added = 0
@@ -185,7 +185,7 @@ def friends_last():
     sys.path[:0] = [str(HERE.parent), str(HERE.parent / "donor_modtool")]
     import fanchars
     import tbb
-    mods = HERE.parents[2] / "mods"
+    mods = HERE.parents[2] / "Modding Stuff" / "source" / "mods"
     friends = {s["id"] for s in json.loads((mods / "dd2_rp_fighters" / "data" / "characters.json").read_text(encoding="utf-8-sig"))["specs"]}
     path = mods / "ex_fighters" / "resources" / fanchars.FIGHTERS_NOTE
     note = tbb.Tbb(path.read_bytes())

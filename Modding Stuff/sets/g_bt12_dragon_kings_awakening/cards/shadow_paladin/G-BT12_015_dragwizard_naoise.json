@@ -1,0 +1,66 @@
+{
+  "code": "G-BT12/015",
+  "id": 24765,
+  "base": "BT04/024",
+  "ability_table": "BT09",
+  "name": "Dragwizard, Naoise",
+  "name_jp": "竜刻魔道士 ノイッシュ",
+  "reading_jp": "竜刻魔道士 ノイッシュ",
+  "flavor": "",
+  "illustrator": "田島幸枝",
+  "art": "../../art/printed/G-BT12_015_en.png",
+  "art_jp": "../../art/printed/G-BT12_015_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16817#0",
+      "_note": "Super mod row G-BT12/015#0 (their card 16817), imported as is; remapped steps[2].conditions[0].filter = 131080, steps[2].conditions[0].filter_value = 22, steps[2].conditions[0].filter2 = 8, steps[2].conditions[0].filter2_value = 23, steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002; GB gate -> condition 1095 (the game's GB count, VC G unit included; card-fixer 2026-12-05)",
+      "set": {
+        "steps[2].conditions[0].filter": 131080,
+        "steps[2].conditions[0].filter_value": 22,
+        "steps[2].conditions[0].filter2": 8,
+        "steps[2].conditions[0].filter2_value": 23,
+        "steps[0].conditions[0].kind": 1095,
+        "steps[0].conditions[0].zone": "0x470002"
+      },
+      "text": "{AUTO}{GB:1} Ritual 3 (Active if there are three or more grade 1 cards in your drop zone):When this unit is placed on {RC}, look at five cards from the top of your deck, call up to one grade 1 or less card from among them to {RC}, shuffle your deck, and at the end of that turn, put that unit on the bottom of your deck. If you called a unit with the ritual ability, until end of turn, this unit gets {POWER}2000, then, if it is a grade 1, this unit gets {POWER}3000.",
+      "text_jp": "{AUTO}{GB:1}儀式３（あなたのドロップゾーンにグレード１が３枚以上で有効）：このユニットが{RC}に登場した時、あなたの山札の上から５枚見て、グレード１以下のカードを１枚まで{RC}にコールし、山札をシャッフルし、そのターンの終了時、そのユニットを山札の下に置く。儀式能力を持つユニットをコールしたら、そのターン中、このユニットの{POWER}2000し、さらに、それがグレード１なら、このユニットの{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "super:16817#1",
+      "_note": "Super mod hidden row G-BT12/015#1 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT12_015EN",
+    "base_score": 203
+  }
+}

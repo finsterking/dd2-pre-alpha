@@ -26,7 +26,7 @@ import modtool  # noqa: E402
 from build_mods import PART_JP  # noqa: E402
 from coverage import status  # noqa: E402
 
-VERSION = json.loads((GAME / "mods" / "vintage_bt11" / "mod.json").read_text(encoding="utf-8-sig"))["version"]
+VERSION = json.loads((GAME / "Modding Stuff" / "source" / "mods" / "vintage_bt11" / "mod.json").read_text(encoding="utf-8-sig"))["version"]
 NAME = f"VGDD2-Vintage-BT11-TD10-TD11-{VERSION}"
 OUT = WORK / "output" / "contrib" / NAME
 PARTS = json.loads((HERE / "new_name_parts.json").read_text(encoding="utf-8"))

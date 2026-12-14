@@ -1,0 +1,61 @@
+{
+  "code": "G-BT13/S10",
+  "id": 25930,
+  "base": "BT09/006",
+  "ability_table": "BT09",
+  "name": "Flash Fang Liberator, Garmore Excel",
+  "name_jp": "閃牙の解放者 ガルモール・エクセル",
+  "reading_jp": "閃牙の解放者 ガルモール・エクセル",
+  "flavor": "",
+  "illustrator": "DaisukeIzuka",
+  "art": "../../art/printed/G-BT13_S10_en.png",
+  "art_jp": "../../art/printed/G-BT13_S10_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17058#0",
+      "set": {
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 193,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "steps[1].selects[0].filter_value": 193
+      },
+      "_note": "Super row 17058#0: your G unit with Liberator in its name strides -> look at 3, call up to 2 Liberators",
+      "_close": "INEXACT: a G unit named Garmore but not Liberator does not trigger it (the exe ANDs a second trigger filter)",
+      "text": "{AUTO}{{VC}}:[{CB:1}] When your G unit with \"Liberator\" or \"Garmore\" in its original card name {i:30}, you may pay the cost. If you do, look at three cards from the top of your deck, call up to two cards with \"Liberator\" in their card names from among them to separate {RC}, and put the rest on the bottom of your deck in any order.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]あなたの、「解放者」か「ガルモール」を元々含むＧユニットが{i:30}した時、コストを払ってよい。払ったら、あなたの山札の上から３枚見て、「解放者」を含むカードを２枚まで別々の{RC}にコールし、残りのカードを山札の下に好きな順番で置く。",
+      "_hand": true
+    },
+    {
+      "from": "super:17058#1",
+      "_note": "Super mod row G-BT13/016#1 (their card 17058), imported as is; remapped steps[0].costs[0].filter_value = 193, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "steps[0].costs[0].filter_value": 193,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{{VC}}{GB:1}:[Choose two of your rear-guards with \"Liberator\" in their card names, and put them on the top or bottom of your deck in any order] At the end of your turn, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}【{VC}】{GB:1}：[あなたの「解放者」を含むリアガードを２枚選び、山札の下に好きな順番で置く]あなたのターンの終了時、コストを払ってよい。払ったら、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT13/016"
+}

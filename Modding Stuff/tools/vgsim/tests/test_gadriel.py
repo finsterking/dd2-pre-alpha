@@ -107,11 +107,11 @@ class HolderGap(unittest.TestCase):
         g, (u,) = board()
         g.delayed.append({"owner": 0, "cid": cid("BT09/070"), "index": 1, "holder": u, "held": [(u, "circle", "FL")],
                           "when": "turn", "turn": g.turn, "ctx": {"that": []}})
-        g.move(u, "soul")
-        before = len(g.standby)
+        g.move(u, "deck_bottom")                         # 2026-12-05: a later move to the soul keeps the row (111835 #78);
+        before = len(g.standby)                          # into the deck (not walked) it is lost and reported
         g._fire_delayed(g.delayed.pop())
         self.assertTrue(any(k[0].startswith("delayed row held by a card that moved since") for k in g.stats["unknown"]))
-        self.assertEqual(len(g.standby), before)           # 2026-11-15: not run, as the game (donor recheck of BT15/079)
+        self.assertEqual(len(g.standby), before)
 
     def test_a_holder_that_stayed_is_not_reported(self):
         g, (u,) = board()

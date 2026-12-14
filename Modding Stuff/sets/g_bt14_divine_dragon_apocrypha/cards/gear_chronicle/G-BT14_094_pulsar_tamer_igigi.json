@@ -1,0 +1,55 @@
+{
+  "code": "G-BT14/094",
+  "id": 26494,
+  "base": "BT07/014",
+  "ability_table": "BT09",
+  "name": "Pulsar Tamer, Igigi",
+  "name_jp": "刻獣使い イギギ",
+  "reading_jp": "刻獣使い イギギ",
+  "flavor": "",
+  "illustrator": "喜久屋めがね",
+  "art": "../../art/printed/G-BT14_094_en.png",
+  "art_jp": "../../art/printed/G-BT14_094_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 14,
+    "race2": 127,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17613#0",
+      "_note": "Super mod row G-BT14/094#0 (their card 17613), imported as is; remapped steps[0].conditions[0].kind = 7, steps[0].conditions[0].zone = 0x470002; GB gate -> condition 1095 (the game's GB count, VC G unit included; card-fixer 2026-12-05)",
+      "set": {
+        "steps[0].conditions[0].kind": 1095,
+        "steps[0].conditions[0].zone": "0x470002"
+      },
+      "text": "{AUTO}{{RC}}{1/TURN}{GB:1}:When your other <<Zodiac Time Beast>> is placed on {RC} other than from hand, this unit gets {POWER}10000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】{1/TURN}{GB:1}：あなたの他の〈十二支刻獣〉が手札以外から{RC}に登場した時、そのターン中、このユニットの{POWER}10000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Gearoid",
+      "Zodiac Time Beast"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT14_094EN",
+    "base_score": 137
+  }
+}

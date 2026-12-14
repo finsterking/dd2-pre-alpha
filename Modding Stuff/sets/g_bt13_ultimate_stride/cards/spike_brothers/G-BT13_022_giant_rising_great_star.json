@@ -1,0 +1,111 @@
+{
+  "code": "G-BT13/022",
+  "id": 25822,
+  "base": "BT01/020",
+  "ability_table": "BT09",
+  "name": "Giant, Rising Great Star",
+  "name_jp": "巨星 ライジング・グレイトスター",
+  "reading_jp": "巨星 ライジング・グレイトスター",
+  "flavor": "",
+  "illustrator": "touge369",
+  "art": "../../art/printed/G-BT13_022_en.png",
+  "art_jp": "../../art/printed/G-BT13_022_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 10,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17064#0",
+      "_note": "Super mod row G-BT13/022#0 (their card 17064), imported as is; remapped steps[0].effects[0].action = 88, steps[0].effects[0].amount = __STATE2__, steps[0].effects_count = 2, steps[0].effects[1].index = 1, steps[0].effects[1].action = 1949, steps[0].effects[1].amount = 2, steps[0].effects[1].target = 0x210000",
+      "set": {
+        "steps[0].effects[0].action": 88,
+        "steps[0].effects[0].amount": 3,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].action": 1949,
+        "steps[0].effects[1].amount": 2,
+        "steps[0].effects[1].target": "0x210000"
+      },
+      "text": "{AUTO}{{RC}}:Charge",
+      "text_jp": "{AUTO}【{RC}】：突撃",
+      "_hand": true
+    },
+    {
+      "from": "super:17064#1",
+      "_note": "Super mod row G-BT13/022#1 (their card 17064), imported as is; remapped steps[0].selects[0].filter2 = 8, steps[0].selects[0].filter2_value = 63, steps[1].conditions[0].kind = 7, steps[1].conditions[0].filters = 1, steps[1].conditions[0].filter = 8, steps[1].conditions[0].filter_value = 202, steps[1].conditions[0].subject_value = 0",
+      "set": {
+        "steps[0].selects[0].filter2": 8,
+        "steps[0].selects[0].filter2_value": 63,
+        "steps[1].conditions[0].kind": 7,
+        "steps[1].conditions[0].filters": 1,
+        "steps[1].conditions[0].filter": 8,
+        "steps[1].conditions[0].filter_value": 202,
+        "steps[1].conditions[0].subject_value": 0
+      },
+      "text": "{AUTO}:[{CB:1} & Choose a card from your hand, and put it into your soul] When this unit is placed on {VC} or {RC}, you may pay the cost. If you do, search your deck for up to one grade 2 or less card with the charge ability, call it to an open {RC}, shuffle your deck, and if this unit is charging, this unit gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}：[{CB:1}，あなたの手札から１枚選び、ソウルに置く]このユニットが{VC}か{RC}に登場した時、コストを払ってよい。払ったら、あなたの山札からグレード２以下の突撃能力を持つカードを１枚まで探し、ユニットのいない{RC}にコールし、山札をシャッフルし、このユニットが突撃状態なら、そのターン中、このユニットの{POWER}3000。",
+      "_hand": true
+    },
+    {
+      "from": "super:17064#2",
+      "_note": "Super mod row G-BT13/022#2 (their card 17064), imported as is; remapped keyword = 16, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[1].conditions[0].kind = 235, steps[1].conditions[0].zone = 0, steps[1].conditions[0].subject_value = 0",
+      "set": {
+        "keyword": 16,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[1].conditions[0].kind": 235,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].subject_value": 0
+      },
+      "text": "{AUTO}{{VC}}{GB:2}:At the end of each turn, if the number of your rear-guards is two or less, choose one of your rear-guards, and you may put it into your soul. If you do, draw a card.",
+      "text_jp": "{AUTO}【{VC}】{GB:2}：各ターンの終了時、あなたのリアガードが２枚以下なら、あなたのリアガードを１枚選び、ソウルに置いてよい。置いたら、１枚引く。",
+      "_hand": true
+    },
+    {
+      "from": "D-LBT03/001#1",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "keyword": 202,
+        "triggers[0].join": 3,
+        "triggers[0].event": 299,
+        "triggers[1].join": 2,
+        "triggers[1].event": 21,
+        "triggers[2].join": 2,
+        "triggers[2].event": 417
+      },
+      "_note": "charging (state 2) marker row: keyword 202, end of its battle -> deck bottom (D-LBT03/001#1)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Ogre"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT13_022EN",
+    "base_score": 203
+  }
+}

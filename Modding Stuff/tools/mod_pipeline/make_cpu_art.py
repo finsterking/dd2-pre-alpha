@@ -20,7 +20,7 @@ import fanchars  # noqa: E402
 import make_mod  # noqa: E402
 import modtool  # noqa: E402
 
-MOD = GAME / "mods" / "fighters"
+MOD = GAME / "Modding Stuff" / "source" / "mods" / "fighters"
 DD1_APP = r"E:\Program Files\Steam\steamapps\common\VGDD\app"
 CHARS = {50: 28}
 PATHS = ("ui/supply/chr_picture/chara/chr_picture_chr{:03d}.tpc", "ui/supply/chara_mini/chara/chara_mini_{:03d}.tpc",

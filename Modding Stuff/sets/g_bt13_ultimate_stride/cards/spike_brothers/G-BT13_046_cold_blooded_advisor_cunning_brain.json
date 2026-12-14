@@ -1,0 +1,111 @@
+{
+  "code": "G-BT13/046",
+  "id": 25846,
+  "base": "BT02/010",
+  "ability_table": "BT09",
+  "name": "Cold-blooded Advisor, Cunning Brain",
+  "name_jp": "冷血参謀 カニング・ブレイン",
+  "reading_jp": "冷血参謀 カニング・ブレイン",
+  "flavor": "",
+  "illustrator": "KAZTO FURUYA",
+  "art": "../../art/printed/G-BT13_046_en.png",
+  "art_jp": "../../art/printed/G-BT13_046_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 42,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17088#0",
+      "_note": "Super mod row G-BT13/046#0 (their card 17088), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:17088#1",
+      "_note": "Super mod row G-BT13/046#1 (their card 17088), imported as is; remapped steps[0].effects[0].action = 88, steps[0].effects[0].amount = __STATE2__, steps[0].effects_count = 2, steps[0].effects[1].index = 1, steps[0].effects[1].action = 1949, steps[0].effects[1].amount = 2, steps[0].effects[1].target = 0x210000",
+      "set": {
+        "steps[0].effects[0].action": 88,
+        "steps[0].effects[0].amount": 4,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].action": 1949,
+        "steps[0].effects[1].amount": 2,
+        "steps[0].effects[1].target": "0x210000"
+      },
+      "text": "{AUTO}{{RC}}:Charge",
+      "text_jp": "{AUTO}【{RC}】：突撃",
+      "_hand": true
+    },
+    {
+      "from": "super:17088#2",
+      "_note": "Super mod row G-BT13/046#2 (their card 17088), imported as is",
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose one of your units, and it cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}：[あなたの手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたのユニットを１枚選び、そのバトル中、ヒットされない。",
+      "_hand": true
+    },
+    {
+      "from": "super:17088#3",
+      "_note": "Super mod row G-BT13/046#3 (their card 17088), imported as is; remapped triggers[0].event = 445, triggers[0].scope = 0, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 907, triggers[0].filter_value = 0x100, steps[1].effects[0].cond_filter_value = 25846, steps[1].effects[0].action = 918, steps[1].effects[0].cond_kind = 0",
+      "set": {
+        "triggers[0].event": 445,
+        "triggers[0].scope": 0,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 907,
+        "triggers[0].filter_value": "0x100",
+        "steps[1].effects[0].cond_filter_value": 25846,
+        "steps[1].effects[0].action": 918,
+        "steps[1].effects[0].cond_kind": 0
+      },
+      "text": "{AUTO}:When this unit is put into your deck from {RC}, choose up to three cards from your drop zone, bind them face up, choose a unit, and it gets {POWER}10000 until end of turn for each face up \"Cold-blooded Advisor, Cunning Brain\" in your bind zone.",
+      "text_jp": "{AUTO}：このユニットが{RC}から山札に置かれた時、あなたのドロップゾーンから３枚まで選び、表でバインドし、ユニットを１枚選び、あなたのバインドゾーンの表の「冷血参謀 カニング・ブレイン」１枚につき、そのターン中、{POWER}10000。",
+      "_hand": true
+    },
+    {
+      "from": "D-LBT03/001#1",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "keyword": 202,
+        "triggers[0].join": 3,
+        "triggers[0].event": 299,
+        "triggers[1].join": 2,
+        "triggers[1].event": 21,
+        "triggers[2].join": 2,
+        "triggers[2].event": 417
+      },
+      "_note": "charging (state 2) marker row: keyword 202, end of its battle -> deck bottom (D-LBT03/001#1)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT13_046EN",
+    "base_score": 203
+  }
+}

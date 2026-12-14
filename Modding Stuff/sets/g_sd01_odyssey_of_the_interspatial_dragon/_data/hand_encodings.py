@@ -172,18 +172,18 @@ for src in (_super(), _auto_legion(), _g_units(), _with_remaps(OWN)):
     for code, encs in src.items():
         HAND.setdefault(code, {}).update(encs)
 
-# ---- 2026-11-21 gfix-sets-b: gfix-engine E3 (G test engine): event 955 = this card put into the G zone from VC (end-of-turn
-# return), action 957 = turn the targets face down; their EV499 sub 12 + 142 replaced
+# ---- 2026-11-21 gfix-sets-b: gfix-engine E3 (G test engine): event 1955 = this card put into the G zone from VC (end-of-turn
+# return), action 1957 = turn the targets face down; their EV499 sub 12 + 142 replaced
 HAND.setdefault("G-SD01/001", {})[3] = {"from": "super:15297#2",
     "set": {"circle_count": 1, "circle": 23,     # 23 = face up in the G zone (gc1.c); the Super's 22 = the first FACE-DOWN copy (gfix-checker-2)
-            "triggers[0].event": 955, "triggers[0].grade": 0, "triggers[0].filters": 0, "triggers[0].filter": 0,
+            "triggers[0].event": 1955, "triggers[0].grade": 0, "triggers[0].filters": 0, "triggers[0].filter": 0,
             "triggers[0].filter_value": 0, "steps[0].selects[0].zone": "0x470006", "steps[0].selects[0].filters": 0,
-            "steps[0].selects[0].filter": 0, "steps[0].selects[0].filter_value": 0, "steps[0].effects[0].action": 957},
-    "_note": "Super row 15297#2 (G zone, CB1 may): on event 955 choose up to one OTHER G zone card (0x470006: low 6 = other "
+            "steps[0].selects[0].filter": 0, "steps[0].selects[0].filter_value": 0, "steps[0].effects[0].action": 1957},
+    "_note": "Super row 15297#2 (G zone, CB1 may): on event 1955 choose up to one OTHER G zone card (0x470006: low 6 = other "
              "than this card, exe query flag 0x61d; the low qualifiers ignore the zone high), turn it face down (957). "
              "2026-11-25 c2-builder (g-engine data-only list): was 0x470002 (face up, could pick this card)",
     "_close": "exact in effect: other than this card (low 6); a face-down card is also offered and turning it face down "
-              "changes nothing (= choosing none). No 'face up AND other' low exists; event 955 / 957 G test engine"}
+              "changes nothing (= choosing none). No 'face up AND other' low exists; event 1955 / 957 G test engine"}
 
 # 2026-11-25 c2-builder: text rows that kept a stale "_todo" from apply_preview (rows unchanged)
 HAND["G-SD01/001"][2] = {"from": "D-BT05/039#1", "set": {"keyword": 0}, "_close": "exact: Stride reminder text row (no effect), as G-TD01/001"}

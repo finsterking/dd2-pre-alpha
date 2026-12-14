@@ -60,7 +60,7 @@ def check_selection_modes(fields, label):
 def main():
     bad = 0
     for mod in ("vintage_g_td08",):
-        d = GAME / "mods" / mod
+        d = GAME / "Modding Stuff" / "source" / "mods" / mod
         d = d if d.exists() else GAME / "Modding Stuff" / "output" / "test_mods" / mod   # vgsim-only builds
         data = (d / "compiled" / "ability_rows.bin").read_bytes()
         rows = defaultdict(dict)

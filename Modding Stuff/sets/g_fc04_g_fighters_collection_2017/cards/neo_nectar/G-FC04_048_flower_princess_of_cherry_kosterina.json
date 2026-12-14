@@ -1,0 +1,112 @@
+{
+  "code": "G-FC04/048",
+  "id": 25348,
+  "base": "BT05/009",
+  "ability_table": "BT09",
+  "name": "Flower Princess of Cherry, Kosterina",
+  "name_jp": "桜桃の花乙姫 コスチェリナ",
+  "reading_jp": "桜桃の花乙姫 コスチェリナ",
+  "flavor": "",
+  "illustrator": "海鵜げそ",
+  "art": "../../art/printed/G-FC04_048_en.png",
+  "art_jp": "../../art/printed/G-FC04_048_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16132#0",
+      "_note": "Super mod row G-FC04/048#0 (their card 16132), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "[G Guardian](Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "【Ｇガーディアン】（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンに表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[あなたの手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "kind": 2,
+        "circle_count": 0,
+        "circle": 0,
+        "triggers[0].join": 1,
+        "triggers[0].event": 6,
+        "keyword": 15,
+        "flags": 65536,
+        "steps": 1,
+        "steps[0].conditions_count": 0,
+        "steps[0].costs_count": 2,
+        "steps[0].costs[0].cost": 65537,
+        "steps[0].costs[1].zone": 4653059,
+        "steps[0].costs[1].filters": 1,
+        "steps[0].costs[1].filter": 919,
+        "steps[0].costs[1].filter_value": 0,
+        "steps[0].costs[1].cost": 65564,
+        "steps[0].selects_count": 1,
+        "steps[0].selects[0].zone": 262145,
+        "steps[0].selects[0].number": 65538,
+        "steps[0].selects[0].chooser": 256,
+        "steps[0].effects_count": 3,
+        "steps[0].effects[0].target": 2162688,
+        "steps[0].effects[0].action": 2,
+        "steps[0].effects[0].amount": 5000,
+        "steps[0].effects[0].duration": 2,
+        "steps[0].effects[1].target": 2162688,
+        "steps[0].effects[1].action": 2,
+        "steps[0].effects[1].amount": 10000,
+        "steps[0].effects[1].duration": 2,
+        "steps[0].effects[1].cond_zone": 65567,
+        "steps[0].effects[1].cond_kind": 65543,
+        "steps[0].effects[1].cond_count": 1,
+        "steps[0].effects[2].target": 1769472,
+        "steps[0].effects[2].action": 4
+      },
+      "_note": "G guardian AUTO GB1, placed on GC (6), may pay [CB1 + a face-down G guardian face up]: +5000 shield until end of that battle; choose up to one hand card and call it to RC (mode 2, action 4); 'two or more units with the called unit's name' is read just before the call as 'one or more of your units has the chosen card's name' (entry condition kind 7 >= 1 on 0x1001f): +10000 shield",
+      "_close": "near: the same-name count is taken before the call (the chosen card + one unit already there = two); a call that replaces the only same-name unit still counts",
+      "text": "{AUTO}{GB:1}:[{CB:1} & Choose a face down G guardian from your G zone, and turn it face up] When this unit is placed on {GC}, you may pay the cost. If you do, until end of that battle, this unit gets {SHIELD}5000, choose up to one card from your hand, call it to {RC}, and if you have two or more units with the same card name as the called unit, this unit gets {SHIELD}10000.",
+      "text_jp": "{AUTO}{GB:1}：[{CB:1}，あなたのＧゾーンから裏の【Ｇガーディアン】を１枚選び、表にする]このユニットが{GC}に登場した時、コストを払ってよい。払ったら、そのバトル中、このユニットの{SHIELD}5000し、あなたの手札から１枚まで選び、{RC}にコールし、コールされたユニットと同名のあなたのユニットが２枚以上なら、このユニットの{SHIELD}10000。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "RRR",
+    "img": "gfc04_048",
+    "base_score": 183
+  }
+}

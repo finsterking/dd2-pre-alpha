@@ -1,4 +1,4 @@
-"""G-BT08/036 Barking Dragon Tamer (2026-11-20, G test engine gc1.c): action 950 = [Power] + amount x every card this resolution
+"""G-BT08/036 Barking Dragon Tamer (2026-11-20, G test engine gc1.c): action 1950 = [Power] + amount x every card this resolution
 retired (yours and the opponent's: RES_RETIRE results, as condition 1082); number 952 = the opponent's "same number".
 
     cd "Modding Stuff/tools" && python -E -X utf8 -m unittest vgsim.tests.test_bt08_036_retire_power_20261120
@@ -19,7 +19,7 @@ def setUpModule():
 
 
 class PowerPerRetire(unittest.TestCase):
-    @ti.covers(("action", 950))
+    @ti.covers(("action", 1950))
     def test_950(self):
         g = ti.game((cdb.VINTAGE, 225, 225))
         ti.main_of(g, 0)
@@ -29,7 +29,7 @@ class PowerPerRetire(unittest.TestCase):
         before = g.power(vg)
         with mock.patch.object(ip, "g_test", return_value=True), \
                 mock.patch.object(ip, "targets", return_value=[vg]):
-            ip.effect(g, f, {"action": 950, "amount": 1000, "target": 0x210000, "duration": 1})
+            ip.effect(g, f, {"action": 1950, "amount": 1000, "target": 0x210000, "duration": 1})
         self.assertEqual(g.power(vg) - before, 3000)
 
 

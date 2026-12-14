@@ -1,0 +1,74 @@
+{
+  "code": "G-BT12/081",
+  "id": 24831,
+  "base": "BT06/041",
+  "ability_table": "BT09",
+  "name": "Whistling Arrow Eradicator, Kosanjou",
+  "name_jp": "嚆矢の抹消者 コサンジョウ",
+  "reading_jp": "嚆矢の抹消者 コサンジョウ",
+  "flavor": "",
+  "illustrator": "COGA",
+  "art": "../../art/printed/G-BT12_081_en.png",
+  "art_jp": "../../art/printed/G-BT12_081_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 12,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16882#0",
+      "_note": "Super mod row G-BT12/081#0 (their card 16882), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:16882#1",
+      "_note": "Super mod row G-BT12/081#1 (their card 16882), imported as is; remapped steps[0].conditions[0].filter_value = 194, steps[1].conditions[0].filter_value = 194; card-fixer 2026-12-06: boosted-unit filter moved from step-0 condition 0 (0x2B, never filtered by the exe) to triggers[0]",
+      "set": {
+        "steps[0].conditions[0].filter_value": 0,
+        "steps[1].conditions[0].filter_value": 194,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 194,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].filters": 0,
+        "steps[0].conditions[0].filter": 0,
+        "steps[0].conditions[0].filter2": 0,
+        "steps[0].conditions[0].filter2_value": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[0].grade": 0,
+        "steps[0].conditions[0].grade_compare": 0
+      },
+      "text": "{AUTO}{{RC}}:[Retire this unit] When the attack of your unit with \"Eradicator\" in its card name hits a vanguard during the battle that this unit boosted ({i:38}), you may pay the cost. If you do, reveal three cards from the top of your deck, if all of those cards have \"Eradicator\" in their card names, put one card from among them into your hand, and shuffle your deck. If you put a grade 3 card into your hand, {SC:1}.",
+      "text_jp": "{AUTO}【{RC}】：[このユニットを退却させる]このユニットがブーストしたバトル中、あなたの「抹消者」を含むユニットのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、あなたの山札の上から３枚公開し、それらがすべて「抹消者」を含むカードなら、１枚を手札に加え、山札をシャッフルする。グレード３を手札に加えたら、{SC:1}。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT12_081EN",
+    "base_score": 203
+  }
+}

@@ -313,7 +313,7 @@ def main():
                         if n not in GB_KEYWORD:
                             sets["active_value"] = n
                     else:
-                        sets.update({key: 7, base + ".zone": "0x470002"})
+                        sets.update({key: 1095})   # card-fixer 2026-12-05: our GB count condition (kind 7 on 0x470002 missed the VC G unit)
                 else:
                     sets[key] = 1006 if f.get("circle") == 1 else 1093
         # G_GUARD (G-BT07 on, 2026-11-17): their call row (circle 22, event 446, cond 732 = both vanguards grade 3+ and 3 or less
@@ -508,7 +508,7 @@ def main():
                             if row_no in moved:
                                 enc.setdefault("set", {})[amt] = moved[row_no]
                                 enc["_note"] += f"; granted row {row_no} -> ours {moved[row_no]}"
-    (HERE / "super_rows.json").write_text(json.dumps(rows) + "\n", encoding="utf-8")
+    (HERE / "super_rows.json").write_text(json.dumps(__import__("author_kw").fix_rows(rows)) + "\n", encoding="utf-8")
     (HERE / "super_import_report.md").write_text(
         "# G-TD08 from the Super mod's rows\n\n" + ", ".join(f"{k}: {v}" for k, v in why.most_common()) + "\n\n"
         + "\n".join(f"- {r}" for r in report) + "\n", encoding="utf-8")
@@ -527,7 +527,7 @@ def main():
     for code in hand.pop("_g_guard", []):       # G guardians: back to the G zone face up after the battle (gguard_test shape)
         hand.setdefault("_hidden", {}).setdefault(code, []).append(G_GUARD_RETURN)
     # written after the STATES / G guardian passes (2026-11-17: written before them, their changes were lost)
-    (HERE / "super_hand.json").write_text(json.dumps(hand, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (HERE / "super_hand.json").write_text(json.dumps(__import__("author_kw").fix_hand(hand), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(", ".join(f"{k}: {v}" for k, v in why.most_common()), f"| {len(hand) - ('_hidden' in hand)} cards with drafts")
 
 

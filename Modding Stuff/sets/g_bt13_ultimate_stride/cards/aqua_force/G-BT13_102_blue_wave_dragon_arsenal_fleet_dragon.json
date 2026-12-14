@@ -1,0 +1,79 @@
+{
+  "code": "G-BT13/102",
+  "id": 25902,
+  "base": "BT09/002",
+  "ability_table": "BT09",
+  "name": "Blue Wave Dragon, Arsenal Fleet Dragon",
+  "name_jp": "蒼波竜 アーセナルフリート・ドラゴン",
+  "reading_jp": "蒼波竜 アーセナルフリート・ドラゴン",
+  "flavor": "",
+  "illustrator": "yuukoo009",
+  "art": "../../art/printed/G-BT13_102_en.png",
+  "art_jp": "../../art/printed/G-BT13_102_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 40,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17144#0",
+      "_note": "Super mod row G-BT13/102#0 (their card 17144), imported as is; remapped steps[0].costs[0].filter_value = 450, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "steps[0].costs[0].filter_value": 450,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{{RC}}{1/TURN}{GB:1}:{CB:1}‐card with \"Blue Wave\" in its card name] When this unit attacks, you may pay the cost. If you do, until end of turn, this unit gets {POWER}4000, and if it is the second battle of this turn, {STAND} this unit.",
+      "text_jp": "{AUTO}【{RC}】{1/TURN}{GB:1}：[{CB:1}-「蒼波」を含むカード]このユニットがアタックした時、コストを払ってよい。払ったら、そのターン中、このユニットの{POWER}4000し、このターン２回目のバトルなら、このユニットを{STAND}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:17144#1",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].filter_value": 450,
+        "triggers[0].filter2": 907,
+        "triggers[0].filter2_value": 2,
+        "triggers[0].join": 1,
+        "triggers[0].event": 33,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 2,
+        "triggers[0].filter": 2,
+        "steps[0].conditions_count": 0
+      },
+      "_note": "Super row 17144#1 by hand. AUTO in the drop zone (circle 9) [SB1], you may: the game's event 33 (your other unit {STAND}s by an ability; the trigger filters test the standing unit): name part Blue Wave (450) AND on VC (our filter 907 mask 2; their 0x2000002). Return this card (0x23) to your hand (28). 'Due to the effect of your card' (their 802 cause 6) is not tested",
+      "_close": "near: an opponent's effect that {STAND}s your Blue Wave vanguard would trigger it too (no such card in the pool)",
+      "text": "{AUTO}(Drop zone):[{SB:1}] When your vanguard with \"Blue Wave\" in its card name {STAND} due to the effect of your card, you may pay the cost. If you do, return this card to your hand.",
+      "text_jp": "{AUTO}【ドロップゾーン】：[{SB:1}]あなたのカードの効果で、あなたの「蒼波」を含むヴァンガードが{STAND}した時、コストを払ってよい。払ったら、このカードを手札に戻す。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Tear Dragon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT13_102EN",
+    "base_score": 209
+  }
+}

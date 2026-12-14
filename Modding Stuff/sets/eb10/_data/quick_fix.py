@@ -17,7 +17,7 @@ GAME = HERE.parents[3]
 PIPE = HERE.parents[2] / "tools" / "mod_pipeline"
 PY = [sys.executable, "-E", "-X", "utf8"]
 MOD_ID = "vintage_eb10"
-MOD = GAME / "mods" / MOD_ID / "mod.json"
+MOD = GAME / "Modding Stuff" / "source" / "mods" / MOD_ID / "mod.json"
 PACK = {"sort": "1109", "featured": ["EB10/001B", "EB10/002B", "EB10/003B"],
         "name_en": "[EB10] Divas Duet", "name_jp": "【EB10】\\n歌姫の二重奏",
         "desc_en": "Extra booster with Bermuda Triangle. (fan-made)",
@@ -44,7 +44,7 @@ def main():
     run("build_mods.py", version)
     run("check_refs.py")              # a missing scheduled / granted row crashes the game
     pack = HERE.parent / "pack"
-    cards = GAME / "mods" / MOD_ID / "data" / "cards.json"
+    cards = GAME / "Modding Stuff" / "source" / "mods" / MOD_ID / "data" / "cards.json"
     with tempfile.TemporaryDirectory(prefix="eb10_pack_") as assets:
         only = Path(assets) / "cards_of_pack.json"
         only.write_text(json.dumps([c for c in json.loads(cards.read_text(encoding="utf-8-sig"))

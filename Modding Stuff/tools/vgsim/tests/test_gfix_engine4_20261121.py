@@ -183,7 +183,7 @@ class HeartPlace963(unittest.TestCase):
     """gunits.c 963 / 964 (gfix-engine-5, G-BT09/020 Artiom #2): a deck card goes under the G unit (attach, no version bump);
     964 makes it THE heart and puts the other hearts into the drop; at end of turn it is the vanguard."""
 
-    @ti.covers(("action", 963), ("action", 964))
+    @ti.covers(("action", 1963), ("action", 1964))
     def test_place_and_drop(self):
         g = _game()
         g_unit = next(c.id for c in ti.DB["cards"].values() if c.type == cdb.T_G)
@@ -197,9 +197,9 @@ class HeartPlace963(unittest.TestCase):
         ver = g.inst[new].version
         f = ip.Frame(None, 0, gu, g_unit, 1)
         with mock.patch.object(ip, "g_test", return_value=True), mock.patch.object(ip, "targets", return_value=[new]):
-            ip.effect(g, f, {"action": 963, "target": 0x1b0000})
+            ip.effect(g, f, {"action": 1963, "target": 0x1b0000})
             self.assertEqual((g.inst[new].zone, g.inst[new].pos, g.inst[new].version), ("heart", gu, ver))
-            ip.effect(g, f, {"action": 964, "target": 0})
+            ip.effect(g, f, {"action": 1964, "target": 0})
         self.assertEqual(g.heart_of(gu), new)
         self.assertEqual(g.zone_of(old_vg), "drop")
         g._stride_end(0)
@@ -209,8 +209,8 @@ class HeartPlace963(unittest.TestCase):
         g = _game()
         f = ip.Frame(None, 0, g.vg(0), g.inst[g.vg(0)].cid, 1)
         with mock.patch.object(ip, "g_test", return_value=True), mock.patch.object(ip, "targets", return_value=[]):
-            ip.effect(g, f, {"action": 963, "target": 0x1b0000})
-            ip.effect(g, f, {"action": 964, "target": 0})
+            ip.effect(g, f, {"action": 1963, "target": 0x1b0000})
+            ip.effect(g, f, {"action": 1964, "target": 0})
         self.assertEqual(g.zone_of(g.vg(0)), "circle")
 
 

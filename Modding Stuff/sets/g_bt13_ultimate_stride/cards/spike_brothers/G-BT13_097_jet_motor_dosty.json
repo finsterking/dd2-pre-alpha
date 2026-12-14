@@ -1,0 +1,117 @@
+{
+  "code": "G-BT13/097",
+  "id": 25897,
+  "base": "BT02/043",
+  "ability_table": "BT09",
+  "name": "Jet Motor Dosty",
+  "name_jp": "ジェットモーター・ドスティ",
+  "reading_jp": "ジェットモーター・ドスティ",
+  "flavor": "",
+  "illustrator": "沖路",
+  "art": "../../art/printed/G-BT13_097_en.png",
+  "art_jp": "../../art/printed/G-BT13_097_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 16,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17139#0",
+      "_note": "Super mod row G-BT13/097#0 (their card 17139), imported as is; remapped steps[0].effects[0].action = 88, steps[0].effects[0].amount = __STATE2__, steps[0].effects_count = 2, steps[0].effects[1].index = 1, steps[0].effects[1].action = 1949, steps[0].effects[1].amount = 2, steps[0].effects[1].target = 0x210000",
+      "set": {
+        "steps[0].effects[0].action": 88,
+        "steps[0].effects[0].amount": 2,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].action": 1949,
+        "steps[0].effects[1].amount": 2,
+        "steps[0].effects[1].target": "0x210000"
+      },
+      "text": "{AUTO}{{RC}}:Charge (During the turn this unit is placed on {RC} due to an effect, you may have it become charging. If you do, put it on the bottom of your deck at the end of its battle)",
+      "text_jp": "{AUTO}【{RC}】：突撃（効果で{RC}に登場したターン中、突撃状態にしてよい。そうしたら、参加したバトル終了時に山札の下に置く）",
+      "_hand": true
+    },
+    {
+      "from": "super:17139#1",
+      "_note": "Super mod row G-BT13/097#1 (their card 17139), imported as is; remapped steps[0].conditions[1].filter = 8, steps[0].conditions[1].filter_value = 63, steps[0].conditions[1].filter2 = 907, steps[0].conditions[1].filter2_value = 124, steps[1].conditions[0].filter_value = 25895, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[1].effects[0].action = 88, steps[1].effects[0].amount = __STATE2__, steps[1].effects_count = 2, steps[1].effects[1].index = 1, steps[1].effects[1].action = 1949, steps[1].effects[1].amount = 2, steps[1].effects[1].target = 0x2b0000; card-fixer 2026-12-06: boosted-unit filter moved from step-0 condition 1 (0x2B, never filtered by the exe) to triggers[0]; steps[1].conditions[0] boosted-unit check 0x2B -> 0x1000B (other unit in this column)",
+      "set": {
+        "steps[0].conditions[1].filter": 0,
+        "steps[0].conditions[1].filter_value": 0,
+        "steps[0].conditions[1].filter2": 0,
+        "steps[0].conditions[1].filter2_value": 0,
+        "steps[1].conditions[0].filter_value": 25895,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[1].effects[0].action": 88,
+        "steps[1].effects[0].amount": 2,
+        "steps[1].effects_count": 2,
+        "steps[1].effects[1].index": 1,
+        "steps[1].effects[1].action": 1949,
+        "steps[1].effects[1].amount": 2,
+        "steps[1].effects[1].target": "0x2b0000",
+        "triggers[0].filters": 2,
+        "triggers[0].filter": 8,
+        "triggers[0].filter_value": 63,
+        "triggers[0].filter2": 907,
+        "triggers[0].filter2_value": 124,
+        "steps[0].conditions[1].kind": 0,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].filters": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[0].conditions[1].grade": 0,
+        "steps[0].conditions[1].grade_compare": 0,
+        "steps[1].conditions[0].zone": "0x1000B"
+      },
+      "text": "{AUTO}{{RC}}{GB:1}:When this unit boosts ({i:38}) a rear-guard with the charge ability, this unit gets {POWER}3000 until end of that battle, and if the boosted ({i:38}) unit is \"Jet Power Dusty\", you may have that unit become charging.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：このユニットが突撃能力を持つリアガードをブーストした時、そのバトル中、このユニットの{POWER}3000し、ブーストされたユニットが「ジェットパワー・ダスティ」なら、そのユニットを突撃状態にしてよい。",
+      "_hand": true
+    },
+    {
+      "from": "D-LBT03/001#1",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "keyword": 202,
+        "triggers[0].join": 3,
+        "triggers[0].event": 299,
+        "triggers[1].join": 2,
+        "triggers[1].event": 21,
+        "triggers[2].join": 2,
+        "triggers[2].event": 417
+      },
+      "_note": "charging (state 2) marker row: keyword 202, end of its battle -> deck bottom (D-LBT03/001#1)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT13_097EN",
+    "base_score": 203
+  }
+}

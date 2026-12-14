@@ -1,4 +1,4 @@
-"""G test engine cost pieces (2026-11-20, gc1.c; the user approved): action 951 = Chronofang G-BT07/010 CONT status 591 (Stride-cost
+"""G test engine cost pieces (2026-11-20, gc1.c; the user approved): action 1951 = Chronofang G-BT07/010 CONT status 591 (Stride-cost
 discards count grade +3 and are bound face up), 952 = Pichan G-BT08/104 (this unit's column loses Resist this turn), 953 = Hyakko
 G-BT07/104 (your vanguard's next CB4+ / SB6+ ability costs [0] this turn).
 
@@ -26,11 +26,11 @@ class CostPieces(unittest.TestCase):
         ti.main_of(g, 0)
         return g
 
-    @ti.covers(("action", 951))
+    @ti.covers(("action", 1951))
     def test_951_chronofang(self):
         g = self._game()
         vg = g.vg(0)
-        ab = SimpleNamespace(st=[{"conditions": [], "effects": [{"action": 951, "target": 0x260001, "duration": 0}]}], index=0)
+        ab = SimpleNamespace(st=[{"conditions": [], "effects": [{"action": 1951, "target": 0x260001, "duration": 0}]}], index=0)
         pflags = {0: {}, 1: {}}
         with mock.patch.object(ip, "g_test", return_value=True):
             g._apply_cont_body(ip.Frame(ab, 0, vg, g.inst[vg].cid, "cont"), ab, vg, 0, vg, {}, {}, pflags, None)
@@ -47,7 +47,7 @@ class CostPieces(unittest.TestCase):
         with mock.patch.object(ip, "g_test", return_value=True), mock.patch.object(g, "cont_player", return_value={}):
             self.assertEqual(ip.stride_grade(g, u2, f), g.grade(u2))
 
-    @ti.covers(("action", 952))
+    @ti.covers(("action", 1952))
     def test_952_pichan(self):
         g = self._game()
         me = g.p[0].hand[0]
@@ -58,7 +58,7 @@ class CostPieces(unittest.TestCase):
         f = ip.Frame(None, 0, me, g.inst[me].cid, "act")
         with mock.patch.object(ip, "g_test", return_value=True):
             self.assertFalse(ip.resist_lost(g, opp_r))
-            ip.effect(g, f, {"action": 952})
+            ip.effect(g, f, {"action": 1952})
             self.assertTrue(ip.resist_lost(g, opp_r))
             self.assertFalse(ip.resist_lost(g, opp_l))
             with mock.patch.object(g, "cont_flags", return_value={"unchoosable"}),                     mock.patch.object(ip, "zone_cards", return_value=[opp_r, opp_l]):
@@ -71,7 +71,7 @@ class CostPieces(unittest.TestCase):
             g.turn -= 1
             self.assertFalse(ip.resist_lost(g, opp_r))
 
-    @ti.covers(("action", 953))
+    @ti.covers(("action", 1953))
     def test_953_hyakko(self):
         g = self._game()
         vg = g.vg(0)
@@ -84,7 +84,7 @@ class CostPieces(unittest.TestCase):
         g.move(rg, "circle", "FL")
         with mock.patch.object(ip, "g_test", return_value=True):
             self.assertFalse(ip.hyakko_free(g, f))
-            ip.effect(g, ip.Frame(None, 0, rg, g.inst[rg].cid, "act"), {"action": 953})
+            ip.effect(g, ip.Frame(None, 0, rg, g.inst[rg].cid, "act"), {"action": 1953})
             self.assertTrue(ip.hyakko_free(g, f))
             self.assertTrue(g._playable(big, 0, vg))                     # payable with an empty damage zone
             self.assertFalse(ip.hyakko_free(g, ip.Frame(small, 0, vg, g.inst[vg].cid, "act")))

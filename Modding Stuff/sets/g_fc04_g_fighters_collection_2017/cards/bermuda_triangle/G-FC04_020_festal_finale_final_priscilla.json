@@ -1,0 +1,64 @@
+{
+  "code": "G-FC04/020",
+  "id": 25320,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Festal Finale, Final Priscilla",
+  "name_jp": "必見の大団円 ファイナル・プリシラ",
+  "reading_jp": "必見の大団円 ファイナル・プリシラ",
+  "flavor": "",
+  "illustrator": "まさる.jp",
+  "art": "../../art/printed/G-FC04_020_en.png",
+  "art_jp": "../../art/printed/G-FC04_020_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:15990#1",
+      "_note": "Super mod row G-FC04/020#1 (their card 15990), imported as is; remapped keyword = 29, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, active_value = 8",
+      "set": {
+        "keyword": 29,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "active_value": 8
+      },
+      "text": "{AUTO}{{VC}}{GB:8}:[Choose a card from your hand, and discard it] At the end of the battle that this unit attacked a vanguard, you may pay the cost. If you do, return all of your rear-guards to your hand, choose up to five cards from your hand, call them to separate {RC}, and they get {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}【{VC}】{GB:8}：[あなたの手札から１枚選び、捨てる]このユニットがヴァンガードにアタックしたバトルの終了時、コストを払ってよい。払ったら、あなたのリアガードすべてを手札に戻し、手札から５枚まで選び、別々の{RC}にコールし、そのターン中、{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "gfc04_020",
+    "base_score": 183
+  }
+}

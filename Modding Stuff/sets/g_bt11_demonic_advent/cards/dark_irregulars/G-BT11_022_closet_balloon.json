@@ -1,0 +1,88 @@
+{
+  "code": "G-BT11/022",
+  "id": 25522,
+  "base": "BT03/011",
+  "ability_table": "BT09",
+  "name": "Closet Balloon",
+  "name_jp": "クローゼット・バルーン",
+  "reading_jp": "クローゼット・バルーン",
+  "flavor": "",
+  "illustrator": "田島 幸枝",
+  "art": "../../art/printed/G-BT11_022_en.png",
+  "art_jp": "../../art/printed/G-BT11_022_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16183#0",
+      "_note": "Super mod row G-BT11/022#0 (their card 16183), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:16183#1",
+      "_note": "Super mod row G-BT11/022#1 (their card 16183), imported as is; remapped steps[1].conditions[0].filter_value = 25522",
+      "set": {
+        "steps[1].conditions[0].filter_value": 25522
+      },
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose one of your units that is being attacked, and it cannot be hit until end of that battle. If you have a \"Closet Balloon\" in your soul, and the number of cards in your soul is ten or more, you may draw a card.",
+      "text_jp": "{AUTO}：[あなたの手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたのアタックされているユニットを１枚選び、そのバトル中、ヒットされない。あなたの、ソウルに「クローゼット・バルーン」があり、ソウルが10枚以上なら、１枚引いてよい。",
+      "_hand": true
+    },
+    {
+      "from": "super:16183#2",
+      "_note": "Super mod row G-BT11/022#2 (their card 16183), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[1].kind = 1000, steps[0].conditions[1].zone = 0, steps[0].conditions[1].subject = 70",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 1000,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].subject": 70
+      },
+      "text": "{CONT}{{RC}}{GB:1} Darkness (Active if cards have been put into your soul during this turn):If the number of cards in your soul is six or more, this unit gets {POWER}2000.",
+      "text_jp": "{CONT}【{RC}】{GB:1}深闇（このターン中、あなたのソウルにカードが置かれているなら有効）：あなたのソウルが６枚以上なら、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 55
+      },
+      "_close": "exact",
+      "_note": "Darkness marker row: keyword 55 (filter 8 = 55 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT11_022EN",
+    "base_score": 203
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "code": "G-BT14/065",
+  "id": 26465,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Goddess of the Abyss, Ereshkigal",
+  "name_jp": "深潭の女神 エレシュキガル",
+  "reading_jp": "深潭の女神 エレシュキガル",
+  "flavor": "",
+  "illustrator": "yuukoo009",
+  "art": "../../art/printed/G-BT14_065_en.png",
+  "art_jp": "../../art/printed/G-BT14_065_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 52,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17584#0",
+      "_note": "Super mod row G-BT14/065#0 (their card 17584), imported as is",
+      "text": "{AUTO}:Revelation-{VC}/{RC}(When this unit is placed on the specified circle, look at the top card of your deck, and you may put that card into your soul. If you do, {REST} one of your {STAND} rear-guards)",
+      "text_jp": "{AUTO}：天啓-{VC}/{RC}（指定サークルに登場時、山札の上を見て、そのカードをソウルに置いてよい。置いたら、あなたの{STAND}のリアガードを１枚{REST}する）",
+      "_hand": true
+    },
+    {
+      "from": "super:17584#1",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "keyword": 15,
+        "steps": 3,
+        "steps[0].selects[0].zone": "0x10004",
+        "steps[0].effects[0].action": 17,
+        "steps[1].conditions_count": 2,
+        "steps[1].conditions[0].kind": 7,
+        "steps[1].conditions[0].zone": "0x570000",
+        "steps[1].conditions[0].count": 2,
+        "steps[1].conditions[0].count_compare": "0x10005",
+        "steps[1].conditions[1].kind": 7,
+        "steps[1].conditions[1].zone": "0x570006",
+        "steps[1].conditions[1].count": 1,
+        "steps[1].conditions[1].count_compare": 5,
+        "steps[1].effects_count": 1,
+        "steps[1].effects[0].target": "0x1",
+        "steps[1].effects[0].action": 5,
+        "steps[1].effects[0].amount": 1,
+        "steps[2].conditions_count": 2,
+        "steps[2].conditions[0].kind": 7,
+        "steps[2].conditions[0].zone": "0x570000",
+        "steps[2].conditions[0].count": 1,
+        "steps[2].conditions[0].count_compare": "0x10005",
+        "steps[2].conditions[1].kind": 7,
+        "steps[2].conditions[1].zone": "0x570006",
+        "steps[2].conditions[1].count": 0,
+        "steps[2].conditions[1].count_compare": 5,
+        "steps[2].effects_count": 1,
+        "steps[2].effects[0].target": "0x1",
+        "steps[2].effects[0].action": 5,
+        "steps[2].effects[0].amount": 1
+      },
+      "_note": "2026-12-07 F6 flow (by hand; Super 17584#1's frame): RC ACT 1/turn, GB1 = header keyword 15, cost SB3. Step 0: up to two of your {REST} units (0x10004 = units + zone low 4 {REST}; a standing unit cannot be 'stood') -> {STAND} (17). 'If you stood this unit' = this ability's Stand results (zone high 0x57 = result type 0x13, written by the stand act per stood card) minus the ones other than this card (zone low 6): step 1 = 2 stood and 1 other, step 2 = 1 stood and 0 others (kind 7, compare 5 equal, AND-joined) -> one card to hand.",
+      "_close": "INEXACT (shortcut): draws the TOP card (5) instead of putting the BOTTOM card into the hand: no retail target reaches the deck's bottom card and the deck list's top end is not verified in the exe (a one-action piece once it is). Checked by the tools, not seen in game",
+      "_hand": true,
+      "text": "{ACT}{{RC}}{1/TURN}{GB:1}:{SB:3} Choose up to two of your units, and {STAND} them. If you {STAND} this unit, put one card from the bottom of your deck into your hand.",
+      "text_jp": "{ACT}【{RC}】{1/TURN}{GB:1}：[{SB:3}]あなたのユニットを２枚まで選び、{STAND}する。このユニットを{STAND}したら、あなたの山札の下から１枚を手札に加える。"
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT14_065EN",
+    "base_score": 139
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "code": "G-TD14/007",
+  "id": 24707,
+  "base": "EB02/005",
+  "ability_table": "BT09",
+  "name": "Chouchou, Ayana",
+  "name_jp": "Chouchou アヤナ",
+  "reading_jp": "Chouchou アヤナ",
+  "flavor": "",
+  "illustrator": "ゆきさめ",
+  "art": "../../art/printed/G-TD14_007_en.png",
+  "art_jp": "../../art/printed/G-TD14_007_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 61,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16787#0",
+      "set": {
+        "triggers[0].event": "0x1030391",
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 506,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "steps[1].selects[0].filter_value": 506
+      },
+      "_note": "Super row 16787#0: your other Chouchou rear-guard put into your deck (event 913 + 0x103 'other', part 506)",
+      "_close": "exact (gbt01.c event 913 + 0x103)",
+      "text": "{AUTO}{{RC}}{GB:1}(Active if you have one or more face up G units in total on your {VC} or G zone):[{CB:1} & Put this unit on the bottom of your deck] When your other rear-guard with \"Chouchou\" in its card name is put into your deck, you may pay the cost. If you do, draw a card, choose up to one card with \"Chouchou\" in its card name from your hand, call it to {RC}, and it gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットがあるなら有効）：[{CB:1}，このユニットを山札の下に置く]あなたの他の「Chouchou」を含むリアガードが山札に置かれた時、コストを払ってよい。払ったら、１枚引き、あなたの手札から「Chouchou」を含むカードを１枚まで選び、{RC}にコールし、そのターン中、{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD14_007EN",
+    "base_score": 203
+  }
+}

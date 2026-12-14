@@ -1,0 +1,66 @@
+{
+  "code": "G-THD02/005",
+  "id": 26885,
+  "base": "BT09/002",
+  "ability_table": "BT09",
+  "name": "Ichigo Hitofuri -Hanamaru-",
+  "name_jp": "一期一振 -花丸-",
+  "reading_jp": "一期一振 -花丸-",
+  "flavor": "",
+  "illustrator": "©2016 アニメ「刀剣乱舞-花丸-」製作委員会",
+  "art": "../../art/printed/G-THD02_005_en.png",
+  "art_jp": "../../art/printed/G-THD02_005_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 16,
+    "clan": 27,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 45,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16947#0",
+      "set": {
+        "steps[1].selects[0].filter_value": 523,
+        "steps[1].selects[0].filter2_value": 532,
+        "steps[1].selects[0].filter3_value": 533,
+        "steps[2].selects[0].filter_value": 531,
+        "keyword": 148,
+        "steps[2].conditions[0].kind": 7,
+        "steps[2].conditions[0].zone": "0x1f0000",
+        "steps[2].conditions[0].count": 3,
+        "steps[2].conditions[0].count_compare": 1,
+        "steps[2].conditions[0].subject_value": 0,
+        "steps[2].conditions[0].filters": 0,
+        "steps[2].conditions[0].filter": 0,
+        "steps[2].conditions[0].filter_value": 0
+      },
+      "_note": "Super row 16947#0: Shinken Hissatsu ACT, CB2 + discard: look at 7, call up to 5 Toushirou / Gokotai / Nakigitsune to separate RCs; 3+ called (kind 7 on 0x1f0000) -> up to 5 Hanamaru units +3000 EOT",
+      "_close": "exact",
+      "text": "{ACT}{{VC}}Shinken Hissatsu (This ability is active if you have three or more damage):[{CB:2} & Choose a card from your hand, and discard it] Look at seven cards from the top of your deck, call up to five cards with \"Toushirou\", \"Gokotai\" or \"Nakigitsune\" in their card names from among them to {RC}, and shuffle your deck. If you called three or more cards, choose up to five units with \"Hanamaru\" in their card names, and they get {POWER}3000 until end of turn.",
+      "text_jp": "{ACT}【{VC}】真剣必殺（あなたのダメージが３枚以上で有効）：[{CB:2}，あなたの手札から１枚選び、捨てる]あなたの山札の上から７枚見て、「藤四郎」か「五虎退」か「鳴狐」を含むカードを５枚まで選び、別々の{RC}にコールし、山札をシャッフルする。３枚以上コールしたら、あなたの「花丸」を含むユニットを５枚まで選び、そのターン中、{POWER}3000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Touken Danshi - Tachi"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "",
+    "base_score": 109
+  }
+}

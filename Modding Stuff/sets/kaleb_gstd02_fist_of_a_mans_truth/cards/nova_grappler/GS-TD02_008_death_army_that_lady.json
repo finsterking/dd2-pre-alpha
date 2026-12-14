@@ -1,0 +1,74 @@
+{
+  "code": "GS-TD02/008",
+  "id": 27928,
+  "base": "BT09/033",
+  "ability_table": "BT09",
+  "name": "Death Army That Lady",
+  "name_jp": "Death Army That Lady",
+  "reading_jp": "Death Army That Lady",
+  "flavor": "",
+  "illustrator": "コガラツ",
+  "art": "../../art/printed/GS-TD02_008_en.png",
+  "art_jp": "../../art/printed/GS-TD02_008_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 56,
+    "race2": 58,
+    "rarity": 7,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "D-LBT01/086#0",
+      "entries": {
+        "steps[0].costs[0]": "BT02/057#0:steps[0].costs[0]",
+        "steps[0].effects[1]": "D-LBT01/086#0:steps[0].effects[0]"
+      },
+      "set": {
+        "flags": 1,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 535,
+        "steps[0].costs_count": 1,
+        "steps[0].costs[0].cost": "0x10001",
+        "steps[0].effects_count": 2,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[0].action": 17,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].amount2": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].action": 1,
+        "steps[0].effects[1].amount": 2795,
+        "steps[0].effects[1].duration": 1
+      },
+      "_note": "D-LBT01/086#0 (RC, your other rear-guard placed in this unit's column: event 114) 1/Turn, trigger filter \"Death Army\" (part 535), [CB1]: STAND this unit, + number 2795 (1000 per Point Counter) until end of turn",
+      "_close": "APPROX: the CB1 is always paid (the text waives it when that rear-guard was placed in your main phase)",
+      "text": "{AUTO}{{RC}}{1/TURN}:When your other rear-guard with \"Death Army\" in its card name is placed in the same column as this unit, {COST}[{CB:1}], {STAND} this unit, and it gets {POWER}1000 for each of your Point Counters until end of turn. If that rear-guard is placed during your main phase, you do not pay the cost for this ability.",
+      "text_jp": "{AUTO}{{RC}}{1/TURN}:When your other rear-guard with \"Death Army\" in its card name is placed in the same column as this unit, {COST}[{CB:1}], {STAND} this unit, and it gets {POWER}1000 for each of your Point Counters until end of turn. If that rear-guard is placed during your main phase, you do not pay the cost for this ability.",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid",
+      "Hero"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "",
+    "base_score": 209
+  }
+}

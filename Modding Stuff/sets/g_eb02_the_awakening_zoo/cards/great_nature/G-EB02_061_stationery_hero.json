@@ -1,0 +1,92 @@
+{
+  "code": "G-EB02/061",
+  "id": 26061,
+  "base": "BT09/091",
+  "ability_table": "BT09",
+  "name": "Stationery Hero",
+  "name_jp": "ステーショナリー・ヒーロー",
+  "reading_jp": "ステーショナリー・ヒーロー",
+  "flavor": "",
+  "illustrator": "KIYA",
+  "art": "../../art/printed/G-EB02_061_en.png",
+  "art_jp": "../../art/printed/G-EB02_061_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 0,
+    "power": 5000,
+    "shield": 10000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17230#0",
+      "_note": "Super mod row G-EB02/061#0 (their card 17230), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:17230#1",
+      "set": {
+        "steps[0].selects[0].filter": 8,
+        "steps[0].selects[0].filter_value": 66,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].action": 65,
+        "steps[0].effects[1].amount": 3
+      },
+      "_note": "[ACT](RC) [CB1 & {REST} this unit] choose one of your rear-guards with the success ability (8 = 66), +4000 until end of turn; 'at the end of that turn, retire that unit' = 65 on this unit, hidden row 3",
+      "_close": "exact",
+      "text": "{ACT}{{RC}}:[{CB:1} & Rest] this unit] Choose one of your rear-guards with the success ability, it gets {POWER}4000 until end of turn, and at the end of that turn, retire that unit.",
+      "text_jp": "{ACT}【{RC}】：[{CB:1}，このユニットを{REST}する]あなたの達成能力を持つリアガードを１枚選び、そのターン中、{POWER}4000し、そのターンの終了時、そのユニットを退却させる。",
+      "_hand": true
+    },
+    {
+      "from": "super:17230#2",
+      "_note": "Super mod row G-EB02/061#2 (their card 17230), imported as is; remapped steps[1].conditions[0].filter = 8, steps[1].conditions[0].filter_value = 203, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "steps[1].conditions[0].filter": 8,
+        "steps[1].conditions[0].filter_value": 203,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{ACT}{{RC}}{GB:1}:[Put this unit into your soul] If you have a successful unit, draw a card.",
+      "text_jp": "{ACT}【{RC}】{GB:1}：[このユニットをソウルに置く]あなたの達成状態のユニットがいるなら、１枚引く。",
+      "_hand": true
+    },
+    {
+      "from": "super:17230#3",
+      "set": {
+        "steps[0].effects[0].target": "0x860000",
+        "steps[0].effects[0].action": 15
+      },
+      "_note": "hidden, scheduled by #1: at the end of the turn (35) retire that unit (0x86 = the unit #1 chose)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "geb02_061",
+    "base_score": 209
+  }
+}

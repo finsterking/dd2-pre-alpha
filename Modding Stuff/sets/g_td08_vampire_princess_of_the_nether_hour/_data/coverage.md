@@ -45,7 +45,7 @@ hand: 23, exact: 1
 ## G-TD08/014 Undying Departed, Grenache (granblue, G0)
 - [hand] #0 {AUTO}:Forerunner (When a unit of the same clan rides this unit, you may call this unit to {RC})
 - [hand] #1 {AUTO}:Hollow (When this unit is placed on {RC}, you may have it become hollowed. If you do, retire it at the end of turn)
-- [hand] #2 {AUTO}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):When this unit is put into the drop zone from {RC} 
+- [hand] #2 {AUTO}{GB:1}(This ability is active if you have one or more face up G units in total on your {VC} or G zone):When this unit is put into the drop zone from {RC}   -- INEXACT (shortcut): a hollowed unit retired by any other effect counts too (as G-BT06/019 #3)
 
 ## G-TD08/017 Good Luck Charm Banshee (granblue, G0)
 - [exact] #0 (You may only have up to four cards with "{i:4}HEAL" in a deck.)

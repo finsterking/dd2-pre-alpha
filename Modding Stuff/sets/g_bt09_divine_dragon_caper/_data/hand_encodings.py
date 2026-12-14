@@ -204,6 +204,15 @@ def _with_remaps(own):
     return out
 
 
+# g-gaps 2026-11-30 (helper h-rough-b, lead g-gaps-4): ROUGH rows made exact / closer, proven by forced tests (vgsim
+# tests/test_g_gaps_rough_bt09_20261129.py; report bench_ggaps/rows/g_bt09_divine_dragon_caper_rough_report.md). They replace the built rows.
+import g_gaps_rough_rows as _GR   # noqa: E402
+for _c, _e in _GR.ROWS.items():
+    OWN.setdefault(_c, {}).update(_e)
+for _t, _b in getattr(_GR, "TWINS", {}).items():
+    if _b in _GR.ROWS:
+        OWN.setdefault(_t, {}).update(_GR.ROWS[_b])
+
 HAND = {}
 for src in (_super(), _auto_legion(), _g_units(), _with_remaps(OWN)):
     for code, encs in src.items():
@@ -262,7 +271,7 @@ HAND["G-BT09/005"].update(_with_remaps({"G-BT09/005": {1: {"from": "super:14744#
 # keyword 202) EOT; "if four or more of your rear-guards are charging" = kind 7 on your RGs with filter 8 = 202 >= 4
 HAND["G-BT09/008"].update(_with_remaps({"G-BT09/008": {1: {"from": "super:14747#1",
     "set": {"steps[0].effects_count": 0, "steps[1].selects[0].number": (951 << 16) | 1, "steps[1].effects[0].amount": 2,
-            "steps[1].effects_count": 2, "steps[1].effects[1].index": 1, "steps[1].effects[1].action": 949,
+            "steps[1].effects_count": 2, "steps[1].effects[1].index": 1, "steps[1].effects[1].action": 1949,
             "steps[1].effects[1].amount": 2, "steps[1].effects[1].target": "0x1b0000",
             "steps[2].conditions[0].filter": 8, "steps[2].conditions[0].filter_value": 202},
     "_note": "Super row 14747#1 (attacks a vanguard, may turn a G card face up: up to 951 of your RGs become charging (row 2); "
@@ -400,29 +409,30 @@ HIDDEN["G-BT09/028"] = [{"from": "super:14767#1",
              "reveal, to hand, shuffle", "_close": "exact"}]
 
 # 034 Ascetic Dracokid #2 (GB1, [retire this unit]): their sub-event 7 "any player's rear-guard other than this unit is retired
-# from RC by card effects" -> 396 + 0x103 (your OTHER rear-guard retired by an effect) OR test event 953 (your opponent's
+# from RC by card effects" -> 396 + 0x103 (your OTHER rear-guard retired by an effect) OR test event 1953 (your opponent's
 # rear-guard put into the drop by a card's effect); "during your turn" = condition 1011
 HAND["G-BT09/034"][2] = {"from": "super:14773#2",
     "set": {"triggers[0].join": 2, "triggers[0].event": "0x103018c", "triggers[0].scope": 0, "triggers[0].grade": 0,
             "triggers[0].filters": 0, "triggers[0].filter": 0, "triggers[0].filter_value": 0,
-            "triggers[1].join": 2, "triggers[1].scope": 0, "triggers[1].event": 953,
+            "triggers[1].join": 2, "triggers[1].scope": 0, "triggers[1].event": 1953,
             "steps[0].conditions_count": 1, **_cond(0, 0, kind=1011)},
     "_note": "Super row 14773#2 on events 396 + 0x103 / 953, condition 1011 (your turn): the opponent retires one of their "
              "rear-guards, bind it face up",
-    "_close": "exact (test engine event 953; shortcut: an opponent's rear-guard put into the drop by a non-retire effect counts)"}
+    "_close": "exact (test engine event 1953; shortcut: an opponent's rear-guard put into the drop by a non-retire effect counts)"}
 
 # 080 Airforce Eliza #1 (GB1, CB1; end of the battle this unit boosted a rear-guard, event 160): "charging" = the STATES marker
 # (filter 8 = 202, kind 7) on the boosted unit (0x2b0000, step 0) and on this unit (step 2) for their cond 806 / filter 9
 HAND["G-BT09/080"][1] = _with_remaps({"G-BT09/080": {1: {"from": "super:14817#1",
-    "set": {**_cond(0, 0, kind=7, zone="0x2b0000", filters=1, filter=8, filter_value=202, count=1, count_compare=1),
+    "set": {**_cond(0, 0, kind=0),   # card-fixer 2026-12-06 (alpha B1/B4): boosted-unit filter on triggers[0] (the exe never filters the 0x2B list); cond -> true
+            "triggers[0].filters": 1, "triggers[0].filter": 8, "triggers[0].filter_value": 202,
             **_cond(2, 0, kind=7, zone="0x210000", filters=1, filter=8, filter_value=202, count=1, count_compare=1),
             "steps[2].conditions[0].subject_value": 0},
     "_note": "Super row 14817#1: end of the battle this unit boosted a charging unit (marker 202): bind it, call it to an open RC, "
              "+2000 if this unit is charging, this unit to the deck bottom",
     "_close": "exact (charging = importer STATES marker)"}}})["G-BT09/080"][1]
 
-# ---- 2026-11-21 gfix-sets-a, gfix-engine pieces (G test engine + vgsim): event 954 (this card into the damage zone), action 955
-# (VC CONT: Stride-cost discards count grade +2), action 957 (turn face down), event 960 (opponent puts a card on GC during the
+# ---- 2026-11-21 gfix-sets-a, gfix-engine pieces (G test engine + vgsim): event 1954 (this card into the damage zone), action 1955
+# (VC CONT: Stride-cost discards count grade +2), action 1957 (turn face down), event 1960 (opponent puts a card on GC during the
 # battle this unit attacked), trigger/target filter 917 (same column as the event card)
 _TRIG0 = {"triggers[0].scope": 0, "triggers[0].grade": 0, "triggers[0].filters": 0, "triggers[0].filter": 0,
           "triggers[0].filter_value": 0, "triggers[0].filter2": 0, "triggers[0].filter2_value": 0}
@@ -430,32 +440,32 @@ _TRIG0 = {"triggers[0].scope": 0, "triggers[0].grade": 0, "triggers[0].filters":
 # of 0x230002, action 20); "if you do" = kind 7 on 0x1b0000 (their 808); reveal 4, one other than Machariel (filter 3 = 22866)
 # into the damage zone face up (137), rest to the bottom
 HAND["G-BT09/046"][0] = _with_remaps({"G-BT09/046": {0: {"from": "super:14785#0",
-    "set": {"circle_count": 1, "circle": 19, "triggers[0].event": 954, **_TRIG0,
+    "set": {"circle_count": 1, "circle": 19, "triggers[0].event": 1954, **_TRIG0,
             **_cond(1, 0, kind=7, zone="0x1b0000", count=1, count_compare=1),
             "steps[2].selects[0].filter_value": 22866},
-    "_note": "Super row 14785#0 on test event 954 (this card into the damage zone), damage zone circle 19",
-    "_close": "exact (test engine event 954)"}}})["G-BT09/046"][0]
-# 024 Bahariya: granted row 1 = VC CONT action 955 on your player card (0x260001) instead of giving the 206 hand row (row 2 gone)
-_e024 = dict(HAND["G-BT09/024"][0]); _e024["_close"] = "exact (test engine action 955)"
+    "_note": "Super row 14785#0 on test event 1954 (this card into the damage zone), damage zone circle 19",
+    "_close": "exact (test engine event 1954)"}}})["G-BT09/046"][0]
+# 024 Bahariya: granted row 1 = VC CONT action 1955 on your player card (0x260001) instead of giving the 206 hand row (row 2 gone)
+_e024 = dict(HAND["G-BT09/024"][0]); _e024["_close"] = "exact (test engine action 1955)"
 HAND["G-BT09/024"][0] = _e024
 HIDDEN["G-BT09/024"] = [{"from": "super:14763#1",
-    "set": {"steps[0].effects[0].target": "0x260001", "steps[0].effects[0].action": 955, "steps[0].effects[0].amount": 0},
-    "_note": "granted row 1 (VC CONT): Stride-cost discards count grade +2 (test engine action 955 -> status 592, not bound)",
-    "_close": "exact (test engine action 955)"}]
+    "set": {"steps[0].effects[0].target": "0x260001", "steps[0].effects[0].action": 1955, "steps[0].effects[0].amount": 0},
+    "_note": "granted row 1 (VC CONT): Stride-cost discards count grade +2 (test engine action 1955 -> status 592, not bound)",
+    "_close": "exact (test engine action 1955)"}]
 # 104 Honoly #1 (old text): placed on RC (event 2): choose a face-up damage card (0x70002), turn it face down (957)
 HAND["G-BT09/104"][1] = {"from": "DZ-BT01/013#1",
     "set": {"kind": 2, "circle_count": 1, "circle": 2, "triggers[0].event": 2, "steps": 1, "steps[0].conditions_count": 0,
             "steps[0].selects_count": 1, "steps[0].selects[0].zone": "0x70002", "steps[0].selects[0].number": "0x10001",
             "steps[0].selects[0].chooser": 0, "steps[0].effects_count": 1, "steps[0].effects[0].target": "0x1b0000",
-            "steps[0].effects[0].action": 957, "steps[0].effects[0].amount": 0},
-    "_note": "placed on RC: choose a face-up card in your damage zone, turn it face down (test engine action 957)",
-    "_close": "exact (test engine action 957)"}
-# 079 Mayhem Tiger #1 (GB1, SB1): event 960; "if this unit is charging" = kind 7 + filter 8 = 202 (their 806)
+            "steps[0].effects[0].action": 1957, "steps[0].effects[0].amount": 0},
+    "_note": "placed on RC: choose a face-up card in your damage zone, turn it face down (test engine action 1957)",
+    "_close": "exact (test engine action 1957)"}
+# 079 Mayhem Tiger #1 (GB1, SB1): event 1960; "if this unit is charging" = kind 7 + filter 8 = 202 (their 806)
 HAND["G-BT09/079"][1] = {"from": "super:14816#1",
-    "set": {"triggers[0].event": 960, **_TRIG0,
+    "set": {"triggers[0].event": 1960, **_TRIG0,
             **_cond(0, 0, kind=7, zone="0x210000", filters=1, filter=8, filter_value=202, count=1, count_compare=1)},
-    "_note": "Super row 14816#1 on test event 960 (opponent puts a card on GC during this unit's battle), charging marker 202: "
-             "retire one of the opponent's grade 2 or less guardians", "_close": "exact (test engine event 960)"}
+    "_note": "Super row 14816#1 on test event 1960 (opponent puts a card on GC during this unit's battle), charging marker 202: "
+             "retire one of the opponent's grade 2 or less guardians", "_close": "exact (test engine event 1960)"}
 # 083 Mecha Coach #1 ([this unit into soul]): end of the battle your OTHER rear-guard attacked (318 + 0x103) with the attacker
 # charging (trigger filter 8 = 202); bind your rear-guards in the attacker's column (filter 917), call them as REST
 HAND["G-BT09/083"][1] = {"from": "super:14820#1",
@@ -593,12 +603,12 @@ HAND["G-BT09/002"][1]["set"].update({"steps[1].conditions_count": 1, **_cond(1, 
 # 963 (place select 0's card on your VC as a heart) + shuffle; step 2 = 964 (if one was placed, your other hearts to the drop)
 HAND["G-BT09/020"][2] = _with_remaps({"G-BT09/020": {2: {"from": "super:14759#2",
     "set": {"steps": 3, "steps[1].effects_count": 2,
-            "steps[1].effects[0].target": "0x1b0000", "steps[1].effects[0].action": 963, "steps[1].effects[0].amount": 0,
+            "steps[1].effects[0].target": "0x1b0000", "steps[1].effects[0].action": 1963, "steps[1].effects[0].amount": 0,
             "steps[1].effects[0].amount2": 0,
             "steps[1].effects[1].target": 1, "steps[1].effects[1].action": 12, "steps[1].effects[1].amount": 0,
             "steps[1].effects[1].amount2": 0,
             "steps[2].conditions_count": 0, "steps[2].costs_count": 0, "steps[2].selects_count": 0, "steps[2].effects_count": 1,
-            "steps[2].effects[0].target": 0, "steps[2].effects[0].action": 964, "steps[2].effects[0].amount": 0,
+            "steps[2].effects[0].target": 0, "steps[2].effects[0].action": 1964, "steps[2].effects[0].amount": 0,
             "steps[2].effects[0].amount2": 0},
     "_note": "Super row 14759#2: look 7, up to one grade 3 Blue Wave placed on your VC as a heart (963), shuffle, then the other "
              "hearts to the drop if one was placed (964)",
@@ -635,3 +645,38 @@ _r004.update({"steps[0].conditions_count": 3,
               **_cond(0, 2, kind=7, zone="0x470003", filters=1, filter=1, filter_value=22824, count=1, count_compare=1)})
 HAND["G-BT09/004"][1]["_close"] = ("INEXACT: the same G unit stays on VC (no new Stride: its this-turn gains / once-per-turn uses "
                                    "carry over); the 4-part cost is exact (step-1 costs checked by step-0 conditions, g-engine P2)")
+
+# ---- 2026-11-26 g-engine (802 re-audit, c3-builder-a's bug): their cond 802 sub 9 = "for the effect or cost of your card"; the
+# importer made it 1074 (from RC) only, so event 144 (retired from RC) fired for an opponent's card or a battle too. The exe ORs a
+# row's trigger entries (join 2): event 199 (this unit retired by your card's effect) + 34 (for the cost of your card's ability);
+# 1074 keeps "from RC".
+# card-fixer 2026-12-04 (vgsim lead 2, RP watch pass: Vicreau paid twice): exe retreat_events 0x1403389e0 fires 199 for ANY retire
+# by your card's ability, cost retires too (0x140338d7e), and ALSO 34 for a cost (0x140338ee0): 199 + 34 triggered twice from one
+# cost retire. 199 alone = "for the effect or cost of your card"; the second trigger record is emptied.
+_SUB9 = {"triggers[0].event": 199, "triggers[0].join": 1, "triggers[1].event": 0, "triggers[1].join": 0, "triggers[1].index": 0,
+         "triggers[1].scope": 0, "triggers[1].filters": 0, "triggers[1].filter": 0, "triggers[1].filter_value": 0}
+for _c, _i in (("G-BT09/029", 1), ("G-BT09/S14", 1), ("G-BT09/060", 0)):
+    HAND[_c][_i].setdefault("set", {}).update(_SUB9)
+    HAND[_c][_i]["_note"] = HAND[_c][_i].get("_note", "") + "; event 199 for 'by the effect or cost of your card' (exe: costs too)"
+    HAND[_c][_i]["_close"] = "exact: event 199 (any retire by your card's ability, cost included) + condition 1074 (from RC)"
+# 064's GRANTED row (given on RC until end of turn) keeps event 144 + 1074: 199 / 34 fire after the unit left RC, when the granted
+# row is gone (only 144 / 412 fire before the move; BT09 0.1.15 fights: 10 completions -> 0)
+_h064 = next(h for h in HIDDEN["G-BT09/064"] if h.get("from") == "super:14801#1")
+_h064["_close"] = ("INEXACT: a retire by your opponent's card or in a battle counts too (the 'by your card' events 199 / 34 come "
+                   "after the unit left RC, when this granted row is gone)")
+
+# 2026-12-01 card-fixer, user bug 6 (SPARKING "if the G unit has the thunderstrike ability" never true): filter 8 value 64 needs a
+# row of the unit with header keyword 64, but this G unit's Thunderstrike row carried keyword 31 (GB3) only (the shared GB rule
+# moved its GB into the header). A hidden kind-0 marker would not count (filter 8 reads printed + granted rows only). So the
+# Thunderstrike row itself gets keyword 64 (no gate: 64 is opened as keyword 0) and its GB3 becomes the step condition again:
+# face-up G zone cards (0x470002) >= 2, the G unit on VC being the third (this row only works from VC).
+for _c, _i in (('G-BT09/001', 1),):
+    _e = HAND[_c][_i]
+    HAND[_c][_i] = {**_e, "set": {**_e.get("set", {}), "keyword": 64, "steps[0].conditions[0].zone": "0x470002",
+                                   "steps[0].conditions[0].kind": 7, "steps[0].conditions[0].count": 2,
+                                   "steps[0].conditions[0].count_compare": 1},
+                   "_note": _e.get("_note", "") + "; Thunderstrike row: header keyword 64, GB3 as face-up G zone >= 2 (user bug 6)",
+                   "_close": "exact (GB3 = the G unit on VC + 2 face-up G zone cards)"}
+# card-fixer 2026-12-03 (vgsim lead 2 filter-pair guard): 003 #2 heal target pair 1 (filter 1 = its own id, Super leftover) past
+# target_filters = 0; the game ignores it -> cleared (no change in game)
+HAND["G-BT09/003"][2]["set"].update({"steps[0].effects[0].target_filter": 0, "steps[0].effects[0].target_filter_value": 0})

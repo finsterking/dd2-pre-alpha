@@ -37,7 +37,7 @@ sys.path.insert(0, str(TOOLS))
 def newest_engine():
     """N of the newest engine source (10.6.N), the one vgsim should play (built engines can be ahead of the installed DLL)."""
     try:
-        src = (GAME / "mods" / "shared" / "native" / "donor_bt10_111" / "vgdd2_engine.c").read_text(encoding="utf-8", errors="replace")
+        src = (GAME / "Modding Stuff" / "engine" / "src" / "vgdd2_engine.c").read_text(encoding="utf-8", errors="replace")
         return re.search(r'#define ENGINE_VERSION "10\.6\.(\d+)"', src).group(1)
     except (OSError, AttributeError):
         return ""
@@ -55,7 +55,7 @@ def g_overlay_mods():
     built = {p.name for p in (WORK / "output" / "test_mods").glob("vintage_*") if (p / "compiled" / "ability_rows.bin").exists()}
     if not built:
         return []
-    order = [m for m in ("vintage_g_" + s for s in G_RELEASE_ORDER) if m in built or (GAME / "mods" / m).exists()]
+    order = [m for m in ("vintage_g_" + s for s in G_RELEASE_ORDER) if m in built or (GAME / "Modding Stuff" / "source" / "mods" / m).exists()]
     return order + sorted(built - set(order))
 
 
@@ -566,7 +566,7 @@ def test_mods_list():
 
 def mods_list():
     out = []
-    for mj in sorted((GAME / "mods").glob("*/mod.json")):
+    for mj in sorted((GAME / "Modding Stuff" / "source" / "mods").glob("*/mod.json")):
         try:
             m = json.loads(mj.read_text(encoding="utf-8"))
         except (OSError, ValueError):

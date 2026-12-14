@@ -1,0 +1,72 @@
+{
+  "code": "G-BT12/095",
+  "id": 24845,
+  "base": "BT08/011",
+  "ability_table": "BT09",
+  "name": "Knight of Deliberation, Memoreem",
+  "name_jp": "熟慮の騎士 メモリーム",
+  "reading_jp": "熟慮の騎士 メモリーム",
+  "flavor": "",
+  "illustrator": "士基軽太",
+  "art": "../../art/printed/G-BT12_095_en.png",
+  "art_jp": "../../art/printed/G-BT12_095_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16896#0",
+      "_note": "Super mod row G-BT12/095#0 (their card 16896), imported as is",
+      "text": "{AUTO}:When this unit is retired from {GC}, you may put this card on the bottom of your deck.",
+      "text_jp": "{AUTO}：このユニットが{GC}から退却した時、このカードを山札の下に置いてよい。",
+      "_hand": true
+    },
+    {
+      "from": "super:16896#1",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "triggers[0].event": 64,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter_value": 24845,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].subject": 0,
+        "steps[0].conditions[0].subject_value": 0
+      },
+      "_note": "Super row 16896#1: Bloom GB1, your other unit with this card's name placed on RC (event 64 + filter 1 own id)",
+      "_close": "INEXACT: a same-name unit placed on GC does not trigger it (event 64 = RC)",
+      "text": "Bloom-{AUTO}{{RC}}/{GC}{GB:1}:When your other unit with the same card name as this unit is placed on {RC} or {GC}, this unit gets {POWER}2000/{SHIELD}5000 until end of turn.",
+      "text_jp": "開花-{AUTO}【{RC}/{GC}】{GB:1}：このユニットと同名のあなたの他のユニットが、{RC}か{GC}に登場した時、そのターン中、このユニットの{POWER}2000/{SHIELD}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT12_095EN",
+    "base_score": 208
+  }
+}

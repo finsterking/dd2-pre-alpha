@@ -1,0 +1,59 @@
+{
+  "code": "G-BT11/062",
+  "id": 25562,
+  "base": "BT09/096",
+  "ability_table": "BT09",
+  "name": "Drip Witch, Rosemary",
+  "name_jp": "雫の魔女 ローズマリー",
+  "reading_jp": "雫の魔女 ローズマリー",
+  "flavor": "",
+  "illustrator": "丞悪朗",
+  "art": "../../art/printed/G-BT11_062_en.png",
+  "art_jp": "../../art/printed/G-BT11_062_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16337#0",
+      "set": {
+        "steps[0].conditions[1].filter_value": 410,
+        "steps[1].selects[0].filter_value": 410,
+        "steps[0].conditions[0].kind": 1011,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "_note": "Super row 16337#0: from your soul into the drop (192) during your turn, Witch vanguard: SC1, a Witch unit +2000",
+      "_close": "exact",
+      "text": "{AUTO}:When this card is put from your soul into your drop zone during your turn, if you have a vanguard with \"Witch\" in its card name, {SC:1}, choose one of your units with \"Witch\" in its card name, and it gets {POWER}2000 until end of turn.",
+      "text_jp": "{AUTO}：あなたのターン中、このカードがソウルからドロップゾーンに置かれた時、あなたの「魔女」を含むヴァンガードがいるなら、{SC:1}し、あなたの「魔女」を含むユニットを１枚選び、そのターン中、{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "GBT11_062EN",
+    "base_score": 179
+  }
+}

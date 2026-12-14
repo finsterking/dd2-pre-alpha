@@ -37,14 +37,14 @@ def tokens(text: str) -> list[str]:
 
 def name_parts() -> dict[str, int]:
     out = {}
-    h = (GAME / "mods/shared/native/donor_bt10_111/name_part_english.h").read_text(encoding="utf-8")
+    h = (GAME / "Modding Stuff/engine/src/name_part_english.h").read_text(encoding="utf-8")
     for k, v in re.findall(r'\{(\d+), L"([^"]+)"\}', h):
         out.setdefault(v, int(k))
-    cpp = (GAME / "modloader/native/dd2_modloader.cpp").read_text(encoding="utf-8", errors="replace")
+    cpp = (GAME / "Modding Stuff/engine/loader_ref/dd2_modloader.cpp").read_text(encoding="utf-8", errors="replace")
     block = cpp[cpp.find("kDonorNameFragments[]"):cpp.find("kDonorFirstFragmentKey")]
     for k, v in re.findall(r'\{(\d+), u"([^"]+)"\}', block):
         out.setdefault(v, int(k))
-    for mj in GAME.glob("mods/*/mod.json"):
+    for mj in GAME.glob("Modding Stuff/source/mods/*/mod.json"):
         for k, v in (json.loads(mj.read_text(encoding="utf-8-sig")).get("name_parts") or {}).items():
             out.setdefault(v["en"], int(k))
     g_era = HERE.parents[1] / "g_era_parts.json"            # G test sets' parts (416+, 2026-11-14)

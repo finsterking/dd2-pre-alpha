@@ -19,6 +19,7 @@ are native in interp.py / engine.py since 2026-11-07 (ai-training session) and w
 from __future__ import annotations
 
 from . import engine as eng
+from . import game_features as gf
 from . import interp as ip
 
 EV_VG_LEGION, EV_OPP_DELETED = 908, 909
@@ -64,6 +65,10 @@ def install():
                 if is_deleted(g, u):                        # Q857 / Q880: deleting a deleted unit does nothing (no event 909)
                     continue
                 o = g.inst[u].owner
+                ins = g.inst[u]                            # the delete's own statuses (this step's 203 / 197 / 300, applied
+                marks = g.__dict__.setdefault("delete_marks", {})   # just before 905): dropped again if it becomes a heart
+                marks[u] = ([m for m in ins.mods if m[0] == "base_power"],
+                            [s for s in ins.status if s[0] in ("lost_auto", "lost_cont")])
                 g.deleted = [d for d in g.deleted if d[0] != u] + [(u, o, g.turn + (1 if o != f.owner else 0))]
                 g.log(f"    {g.card_name(f)}: deletes {g.name(u)} (until the end of turn {g.deleted[-1][2]})", frame=f)
                 g.fire(EV_OPP_DELETED, u, player=f.owner)
@@ -78,6 +83,22 @@ def install():
         return not is_deleted(self, u) and playable0(self, ab, i, u)
 
     eng.Game._playable = playable
+
+    stride0 = eng.Game.stride
+
+    def stride(self, i, gu):                               # delete.c delete_heart_made (2026-12-05, Super fix list): a heart
+        v = self.vg(i)                                     # is no unit (CR 6.5.2.2.2), so a deleted vanguard strided over
+        if v is not None and is_deleted(self, v) and gf.engine_piece(gf.DELETE_HEART_MARK):   # loses the delete's statuses (exe: 0x140112d30 on the heart's list
+            mods, stats = getattr(self, "delete_marks", {}).pop(v, ([], []))   # with the 0x67 entry's source ability) and
+            ins = self.inst[v]                             # the note: the G unit gets 15000 + the printed power
+            ins.mods = [m for m in ins.mods if not any(m is x for x in mods)]
+            ins.status = [s for s in ins.status if not any(s is x for x in stats)]
+            self.deleted = [d for d in self.deleted if d[0] != v]
+            self._cc = None
+            self.log(f"  {self.name(v)} is no longer deleted (it became a heart)")
+        stride0(self, i, gu)
+
+    eng.Game.stride = stride
 
     legion0 = eng.Game.legion
 

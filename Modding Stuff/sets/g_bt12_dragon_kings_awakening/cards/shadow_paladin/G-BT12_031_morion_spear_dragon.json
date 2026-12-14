@@ -1,0 +1,60 @@
+{
+  "code": "G-BT12/031",
+  "id": 24781,
+  "base": "BT04/024",
+  "ability_table": "BT09",
+  "name": "Morion Spear Dragon",
+  "name_jp": "モリオンスピア・ドラゴン",
+  "reading_jp": "モリオンスピア・ドラゴン",
+  "flavor": "",
+  "illustrator": "TODEE",
+  "art": "../../art/printed/G-BT12_031_en.png",
+  "art_jp": "../../art/printed/G-BT12_031_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 5,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 2,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16833#0",
+      "_note": "Super mod row G-BT12/031#0 (their card 16833), imported as is; remapped steps[0].conditions[0].filter_value = 440",
+      "set": {
+        "steps[0].conditions[0].filter_value": 440
+      },
+      "text": "{CONT}(Deck){GB:1}:If you have a grade 3 or greater vanguard with \"Claret Sword Dragon\" in its card name, this card gets grade -1.",
+      "text_jp": "{CONT}【山札】{GB:1}：あなたの「クラレットソード・ドラゴン」を含むグレード３以上のヴァンガードがいるなら、このカードのグレード－１。",
+      "_hand": true
+    },
+    {
+      "from": "super:16833#1",
+      "_note": "Super mod row G-BT12/031#1 (their card 16833), imported as is",
+      "text": "{AUTO}{{RC}}{GB:1}:When this unit attacks a vanguard and is boosted ({i:38}) by a grade 1, this unit gets {POWER}5000 until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：このユニットがグレード１のユニットにブーストされてヴァンガードにアタックした時、そのバトル中、このユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT12_031EN",
+    "base_score": 203
+  }
+}

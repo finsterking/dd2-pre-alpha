@@ -1,0 +1,78 @@
+{
+  "code": "G-TB02/009",
+  "id": 27709,
+  "base": "BT09/002",
+  "ability_table": "BT09",
+  "name": "Kousetsu Samonji Toku",
+  "name_jp": "江雪左文字 特",
+  "reading_jp": "江雪左文字 特",
+  "flavor": "",
+  "illustrator": "(C)2015-2016 DMM GAMES/Nitroplus",
+  "art": "../../art/printed/G-TB02_009_en.png",
+  "art_jp": "../../art/printed/G-TB02_009_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 16,
+    "clan": 27,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 45,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:14680#0",
+      "_note": "Super mod row G-TB02/009#0 (their card 14680), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "[G Guardian](Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "【Ｇガーディアン】（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンの表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:14680#1",
+      "_note": "Super mod row G-TB02/009#1 (their card 14680), imported as is; remapped keyword = 148",
+      "set": {
+        "keyword": 148
+      },
+      "text": "{AUTO}Shinken Hissatsu (Active if you have three or more damage):[{SB:1}] When this unit is placed on {GC}, you may pay the cost. If you do, this unit gets {SHIELD}10000 until end of that battle.",
+      "text_jp": "{AUTO}真剣必殺（あなたのダメージが３枚以上で有効）：[{SB:1}]このユニットが{GC}に登場した時、コストを払ってよい。払ったら、そのバトル中、このユニットの{SHIELD}10000。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Touken Danshi - Tachi"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "RR",
+    "img": "GTB02_009EN",
+    "base_score": 89
+  }
+}

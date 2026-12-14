@@ -1,0 +1,120 @@
+{
+  "code": "G-BT14/005",
+  "id": 26405,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Chronovisor Heritage",
+  "name_jp": "クロノバイザー・ヘリテージ",
+  "reading_jp": "クロノバイザー・ヘリテージ",
+  "flavor": "",
+  "illustrator": "DESIGN: 伊藤彰 ILLUST: たにめそ",
+  "art": "../../art/printed/G-BT14_005_en.png",
+  "art_jp": "../../art/printed/G-BT14_005_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 19,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 132,
+    "race2": 127,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 23,
+        "triggers[0].event": 1955,
+        "steps": 3,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002",
+        "steps[0].conditions[0].filters": 2,
+        "steps[0].conditions[0].filter": 7,
+        "steps[0].conditions[0].filter_value": 127,
+        "steps[0].conditions[0].filter2": 3,
+        "steps[0].conditions[0].filter2_value": 26405,
+        "steps[0].conditions[0].count": 4,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps[0].selects_count": 1,
+        "steps[0].selects[0].number": "0x10020",
+        "steps[0].effects_count": 0,
+        "steps[1].conditions_count": 1,
+        "steps[1].conditions[0].kind": 18,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].selects_count": 1,
+        "steps[1].selects[0].zone": "0x470002",
+        "steps[1].selects[0].filters": 2,
+        "steps[1].selects[0].filter": 7,
+        "steps[1].selects[0].filter_value": 127,
+        "steps[1].selects[0].filter2": 3,
+        "steps[1].selects[0].filter2_value": 26405,
+        "steps[1].selects[0].number": "0x40001",
+        "steps[1].effects_count": 1,
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].action": 1957,
+        "steps[2].conditions_count": 2,
+        "steps[2].conditions[0].kind": 18,
+        "steps[2].conditions[0].count": 0,
+        "steps[2].conditions[1].kind": 7,
+        "steps[2].conditions[1].zone": "0x1b0000",
+        "steps[2].conditions[1].count": 4,
+        "steps[2].conditions[1].count_compare": 1,
+        "steps[2].effects_count": 1,
+        "steps[2].effects[0].target": "0x230000",
+        "steps[2].effects[0].action": 1977
+      },
+      "_note": "2026-12-07 (user: 'Yes, build Heritage'; the Super's 1052 + cost 1033): G zone AUTO (circle 23) on event 1955 (this card into the G zone from VC). Step 0: four other face-up Zodiac Time Beasts (race 127, filter 3 = not named Chronovisor Heritage) or the ability ends; 'you may' (select 0x10020, retail DZ-SS03/002 #0 shape). Steps 1 / 2 need option 0 (yes, condition 18). Step 1: choose four, 1957 turns them face down. Step 2: four were chosen -> gc1.c 1977 = additional turn (910's push) with its ride phase skipped (the queued turn's +0x33F1) + this card noted for hidden row #2",
+      "_close": "INEXACT (shortcut): the cost is paid as an effect ('you may' + choose + turn face down); other face-up copies of Chronovisor Heritage cannot be chosen for it (filter 3 = by name). Checked by the tools, not seen in game",
+      "_hand": true,
+      "text": "{AUTO}:[Choose four other face up <<Zodiac Time Beast>> from your G zone, and turn them face down] When this unit is put into your G zone from {VC}, you may pay the cost. If you do, you get an additional turn. Skip the ride phase of that additional turn, and at the beginning of the main phase, {i:30} this card on your {VC}.",
+      "text_jp": "{AUTO}：[あなたのＧゾーンから他の表の〈十二支刻獣〉を４枚選び、裏にする]このユニットが{VC}からＧゾーンに置かれた時、コストを払ってよい。払ったら、あなたは追加１ターンを得る。その追加ターンのライドフェイズを飛ばし、メインフェイズ開始時にこのカードを{VC}に{i:30}する。"
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 23,
+        "triggers[0].event": 58,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].kind": 1097,
+        "steps[0].effects[0].target": "0x230000",
+        "steps[0].effects[0].action": 1968
+      },
+      "_note": "Heritage #1's delayed part: at the beginning of your main phase (58; event_core_walk walks the G zone) of the additional turn 1977 queued for THIS card (condition 1097), gunits.c 1968 Strides this card on your VC (FightActStride, no cost)",
+      "_close": "exact (checked by the tools, not seen in game)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Chrono Dragon",
+      "Zodiac Time Beast"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "GBT14_005EN",
+    "base_score": 139
+  }
+}

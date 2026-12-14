@@ -1,0 +1,72 @@
+{
+  "code": "G-CB07/035",
+  "id": 26735,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Chouchou, Verne",
+  "name_jp": "Chouchou ヴェルヌ",
+  "reading_jp": "Chouchou ヴェルヌ",
+  "flavor": "",
+  "illustrator": "みわべさくら",
+  "art": "../../art/printed/G-CB07_035_en.png",
+  "art_jp": "../../art/printed/G-CB07_035_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17701#0",
+      "_note": "Super mod row G-CB07/035#0 (their card 17701), imported as is; remapped steps[1].selects[0].filter_value = 506",
+      "set": {
+        "steps[1].selects[0].filter_value": 506,
+        "steps[1].selects[0].number": 131074
+      },
+      "text": "{AUTO}{{VC}}:[{CB:1} & Choose a card from your hand or a rear-guard, and put it on the bottom of your deck] When your G unit {i:30}, you may pay the cost. If you do, look at two cards from the top of your deck, call up to two cards with \"Chouchou\" in their card names from among them to separate {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}，あなたの、手札かリアガードを１枚選び、山札の下に置く]あなたのＧユニットが{i:30}した時、コストを払ってよい。払ったら、あなたの山札の上から２枚見て、「Chouchou」を含むカードを２枚まで別々の{RC}にコールし、山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "super:17701#1",
+      "_note": "Super mod row G-CB07/035#1 (their card 17701), imported as is; remapped triggers[0].event = 445, triggers[0].scope = 0, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 907, triggers[0].filter_value = 0x100, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "triggers[0].event": 445,
+        "triggers[0].scope": 0,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 907,
+        "triggers[0].filter_value": "0x100",
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{GB:2}:When this unit is put from {RC} into your deck, choose one of your units, and it gets {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}{GB:2}：このユニットが{RC}から山札に置かれた時、あなたのユニットを１枚選び、そのターン中、{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GCB07_035EN",
+    "base_score": 183
+  }
+}

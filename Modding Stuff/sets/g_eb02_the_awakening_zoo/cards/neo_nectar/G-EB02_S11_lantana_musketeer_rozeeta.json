@@ -1,0 +1,87 @@
+{
+  "code": "G-EB02/S11",
+  "id": 26111,
+  "base": "BT05/009",
+  "ability_table": "BT09",
+  "name": "Lantana Musketeer, Rozeeta",
+  "name_jp": "ランタナの銃士 ロジータ",
+  "reading_jp": "ランタナの銃士 ロジータ",
+  "flavor": "",
+  "illustrator": "あんべよしろう",
+  "art": "../../art/printed/G-EB02_S11_en.png",
+  "art_jp": "../../art/printed/G-EB02_S11_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 54,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17189#0",
+      "_note": "Super mod row G-EB02/020#0 (their card 17189), imported as is; remapped triggers[0].filter = 2, triggers[0].filter_value = 167",
+      "set": {
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 167
+      },
+      "text": "{AUTO}{{VC}}:When your G unit with \"Musketeer\" in its original card name {i:30}, look at four cards from the top of your deck, call up to one card with \"Musketeer\" in its card name from among them to {RC}, and shuffle your deck.",
+      "text_jp": "{AUTO}【{VC}】：あなたの「銃士」を元々含むＧユニットが{i:30}した時、山札の上から４枚見て、「銃士」を含むカードを１枚まで{RC}にコールし、山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "super:17189#1",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].action": 1972,
+        "steps[0].effects[0].amount": 2,
+        "steps[0].effects[0].amount2": 0,
+        "steps[0].effects[0].replace": 2,
+        "steps[0].effects[0].replace_value": 167
+      },
+      "_note": "Super row 17189#1: GB1 -> keyword 15; their 936 -> gc1.c P2 1972: hidden row #2 (CB1 & two Musketeer normal units from the drop to the deck bottom) offered for the Stride of a G unit with Musketeer (part 167)",
+      "_close": "exact (gc1.c P2 1972 / 623; checked by the tools, not seen in game); 'original card name' read as card name",
+      "text": "{CONT}{{VC}}{GB:1}:You may pay \"[Counter-Blast 1 & Choose two normal units with \"Musketeer\" in their card names from your drop zone, and put them on the bottom of your deck in any order\" as the cost for {i:30} of your G unit with \"Musketeer\" in its card name.",
+      "text_jp": "{CONT}【{VC}】{GB:1}：あなたは「銃士」を含むＧユニットの{i:30}のコストを『{CB:1}，あなたのドロップゾーンから「銃士」を含むノーマルユニットを２枚選び、山札の下に好きな順番で置く』でも払える。",
+      "_hand": true
+    },
+    {
+      "from": "super:17189#2",
+      "_note": "Super mod hidden row G-EB02/020#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "choices": [
+    {
+      "ability": 2,
+      "step": 0,
+      "options": [
+        {
+          "en": "Discard cards from hand with a total\ngrade of 3 or greater.",
+          "jp": "手札からグレードの合計が3以上に\nなるようにカードを捨てる"
+        },
+        {
+          "en": "Counter Blast 1 & two \"Musketeer\"\nnormal units from drop to deck bottom.",
+          "jp": "{CB:1}，ドロップゾーンの「銃士」を含む\nノーマルユニット２枚を山札の下に置く"
+        }
+      ]
+    }
+  ],
+  "_printing_of": "G-EB02/020"
+}

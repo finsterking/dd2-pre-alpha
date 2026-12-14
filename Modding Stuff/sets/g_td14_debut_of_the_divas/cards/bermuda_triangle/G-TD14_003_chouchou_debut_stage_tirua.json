@@ -1,0 +1,75 @@
+{
+  "code": "G-TD14/003",
+  "id": 24703,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Chouchou Debut Stage, Tirua",
+  "name_jp": "Chouchou 初舞台 ティルア",
+  "reading_jp": "Chouchou 初舞台 ティルア",
+  "flavor": "",
+  "illustrator": "かわすみ",
+  "art": "../../art/printed/G-TD14_003_en.png",
+  "art_jp": "../../art/printed/G-TD14_003_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16783#0",
+      "set": {
+        "steps[3].conditions[0].kind": 28,
+        "steps[3].conditions[0].zone": 0,
+        "steps[3].conditions[0].subject_value": 0,
+        "steps[3].conditions[0].count": 0,
+        "steps[3].conditions[0].count_compare": 0,
+        "steps[2].conditions[0].filter_value": 506
+      },
+      "_close": "exact",
+      "_note": "Super row 16783#0 with their name part 774 -> ours 506 (Chouchou)",
+      "text": "{AUTO}{{VC}}:[{CB:1}] When your G unit {i:30}, you may pay the cost. If you do, reveal the top card of your deck, put it into your hand, and if that card is a card with \"Chouchou\" in its card name, choose up to one of your rear-guards, and put it on the bottom of your deck. If you put a card on the bottom of your deck, draw a card.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]あなたのＧユニットが{i:30}した時、コストを払ってよい。払ったら、あなたの山札の上から１枚公開し、手札に加え、そのカードが「Chouchou」を含むカードなら、あなたのリアガードを１枚まで選び、山札の下に置く。１枚置いたら、１枚引く。",
+      "_hand": true
+    },
+    {
+      "from": "super:16783#1",
+      "set": {
+        "steps[0].conditions[0].kind": 1002,
+        "steps[0].conditions[0].zone": 0,
+        "steps[0].conditions[0].subject": 3,
+        "steps[0].conditions[0].subject_value": 1,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "_note": "Super row 16783#1: CONT VC GB1, your ride phase (1002 subject 3 / 1), 1 or fewer rear-guards: Stride without the cost (action 312)",
+      "_close": "exact",
+      "text": "{CONT}{{VC}}{GB:1}(Active if you have one or more face up G units in total on your {VC} or G zone):During your ride phase, if the number of your rear-guards is one or less, you may {i:30} without paying the {i:30} cost.",
+      "text_jp": "{CONT}【{VC}】{GB:1}（あなたの{VC}かＧゾーンに表のＧユニットがあるなら有効）：あなたのライドフェイズ中、あなたのリアガードが１枚以下なら、あなたは{i:30}のコストを払わずに{i:30}できる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "GTD14_003EN",
+    "base_score": 183
+  }
+}

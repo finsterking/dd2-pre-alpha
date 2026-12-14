@@ -27,13 +27,47 @@
   "copies": 4,
   "abilities": [
     {
-      "from": "D-BT05/039#1",
-      "set": {
-        "keyword": 0
+      "from": "super:15700#0",
+      "entries": {
+        "steps[0].conditions[0]": "BT05/014#0:steps[0].conditions[0]"
       },
-      "_fallback": true,
-      "_note": "text only: Super row 15700#0 flagged",
-      "_close": "INEXACT: text only (filter 9 value 0x780002fc is not a card id (a Super-only meaning: G sentinels' 0x2000002))",
+      "set": {
+        "triggers[0].filter_value": 0,
+        "triggers[0].join": 2,
+        "triggers[0].scope": 1,
+        "triggers[0].event": 327825,
+        "triggers[0].grade": 3,
+        "triggers[0].filters": 0,
+        "triggers[0].filter": 0,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[1].join": 2,
+        "triggers[1].scope": 1,
+        "triggers[1].event": 186,
+        "triggers[1].grade": 0,
+        "triggers[1].filters": 0,
+        "triggers[1].filter": 0,
+        "triggers[1].filter_value": 0,
+        "triggers[1].filter2": 0,
+        "triggers[1].filter2_value": 0,
+        "steps[0].conditions_count": 2,
+        "steps[0].conditions[0].filter_value": 260,
+        "steps[0].conditions[0].count_compare": 131072,
+        "steps[0].conditions[1].index": 1,
+        "steps[0].conditions[1].kind": 5,
+        "steps[0].conditions[1].zone": "0x360006",
+        "steps[0].conditions[1].filters": 1,
+        "steps[0].conditions[1].filter": 2,
+        "steps[0].conditions[1].filter_value": 260,
+        "steps[0].conditions[1].filter2": 0,
+        "steps[0].conditions[1].filter2_value": 0,
+        "steps[0].conditions[1].subject": 0,
+        "steps[0].conditions[1].subject_value": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0
+      },
+      "_note": "Super row 15700#0 (RC): their 499 sub 19 = two retail triggers: 145 (your vanguard is placed by riding; the event card is the OLD vanguard, trigger grade == 3 = 'from a grade 3 unit') and 186 (your G unit strides: a Stride is only possible on a grade 3 or greater vanguard); 'your unit with Blau' = condition 5: you have a vanguard with name part 260 (after a ride) OR (count_compare 0x20000 = the OR join) condition 5 on 0x360006: your heart has name part 260 (after a Stride the G unit has its heart's name). Effects as theirs: +5000 until end of turn (1), the AUTO of hidden row 1 (88 amount 1 = the card's existing hidden row)",
+      "_close": "near: a Stride over a grade 4 heart (does not exist in this pool) would also count",
       "text": "{AUTO}{{RC}}:When your unit with \"Blau\" in its card name is placed on {VC} by riding or {i:30} from a grade 3 unit, until end of turn, this unit gets {POWER}5000, and \"{AUTO}{{RC}}{1/TURN}:[{CB:1}] When your vanguard's attack hits a vanguard, you may pay the cost. If you do, {STAND} this unit.\".",
       "text_jp": "{AUTO}【{RC}】：あなたの「ブラウ」を含むユニットがグレード３のユニットから、ライドか{i:30}して{VC}に登場した時、そのターン中、このユニットの{POWER}5000し、『{AUTO}【{RC}】{1/TURN}：[{CB:1}]あなたのヴァンガードのアタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、このユニットを{STAND}する。』を得る。",
       "_hand": true

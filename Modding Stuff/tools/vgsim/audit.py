@@ -21,7 +21,7 @@ from pathlib import Path
 from . import carddb as cdb
 from . import interp as ip
 
-HOOKS = cdb.GAME / "mods" / "shared" / "native" / "donor_bt10_111"
+HOOKS = cdb.ENGINE_SRC
 
 # exe-derived meanings: (dimension, code) -> source. From the RE notes (memory vgdd2-engine-selectors /
 # -conditions / -triggers, 2026-10-23 static analysis) and later exe checks (2026-11-06).
@@ -161,7 +161,7 @@ def hook_codes():
     for name, num in (("legion.c", (441, 442)), ("eb09.c", (226,)), ("declare.c", (520,))):
         for n in num:
             out.setdefault(("action", n), name)
-    for k, src in ((1006, "legion.c"), (1007, "legion.c"), (1093, "legion.c"), (1013, "legion.c"), (1050, "declare.c"), (1051, "declare.c"),
+    for k, src in ((1006, "legion.c"), (1007, "legion.c"), (1093, "legion.c"), (1013, "markers.c (the author's Bomb GC, v10.6.185; our Legion until 2026-11-23)"), (1050, "declare.c"), (1051, "declare.c"),
                    (1052, "declare.c"), (1053, "declare.c"), (1060, "eb09.c"), (1061, "eb09.c"), (1062, "unlocktarget.c")):
         out.setdefault(("condition", k), src)
     out.setdefault(("event", 483), "legion.c")

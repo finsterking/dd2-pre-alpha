@@ -35,13 +35,15 @@
     },
     {
       "from": "super:14738#1",
-      "_note": "Super mod row G-BT09/001#1 (their card 14738), imported as is; remapped keyword = 31, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "_note": "Super mod row G-BT09/001#1 (their card 14738), imported as is; remapped keyword = 31, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0; Thunderstrike row: header keyword 64, GB3 as face-up G zone >= 2 (user bug 6)",
       "set": {
-        "keyword": 31,
-        "steps[0].conditions[0].kind": 0,
-        "steps[0].conditions[0].count": 0,
-        "steps[0].conditions[0].count_compare": 0
+        "keyword": 64,
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].count": 2,
+        "steps[0].conditions[0].count_compare": 1,
+        "steps[0].conditions[0].zone": "0x470002"
       },
+      "_close": "exact (GB3 = the G unit on VC + 2 face-up G zone cards)",
       "text": "{AUTO}{{VC}}{GB:3} Thunderstrike 5:{CB:2} At the end of the battle that this unit attacked a vanguard, if your opponent has no rear-guards, you may pay the cost. If you do, choose one of your opponent's vanguards, and deal one damage.",
       "text_jp": "{AUTO}【{VC}】{GB:3}雷激５：[{CB:2}]このユニットがヴァンガードにアタックしたバトルの終了時、相手のリアガードがいないなら、コストを払ってよい。払ったら、相手のヴァンガードを１枚選び、１ダメージ。",
       "_hand": true

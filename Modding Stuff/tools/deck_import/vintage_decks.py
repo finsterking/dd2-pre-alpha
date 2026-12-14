@@ -187,7 +187,7 @@ def cmd_fix_first(args):
 
     if not args.dry_run and dl.game_running():
         raise SystemExit("Close Vanguard Dear Days 2 first: the game rewrites the save and the deck library while it runs.")
-    paths = savedata.save_paths(0)
+    paths = savedata.save_paths(dl.SLOT)
     save = savedata.SaveFile(paths[0])
     L = decklib.read_library(str(dl.LIBRARY))
     ents = dict(L["ents"]) if L else {}

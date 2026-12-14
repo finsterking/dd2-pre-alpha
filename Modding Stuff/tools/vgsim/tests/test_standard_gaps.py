@@ -231,6 +231,20 @@ class More(unittest.TestCase):
         self.assertTrue(cond(g, v, 286))
         g.inst[v].face_down = False
 
+    @covers(("condition", 1013))
+    def test_bomb_gc_1013_is_not_legion(self):
+        """2026-12-07: the author's markers.c took 1013 (v10.6.185); vgsim read it as our old Legion number, so 7 G rows that
+        still use 1013 for "if your vanguard is Legion" looked right in every fight. In game {kind 1013} = Bombs on the
+        opponent's GC >= 0: always true, Legion or not."""
+        g = board()
+        v = g.vg(0)
+        self.assertIsNone(g.legion_of(0))
+        self.assertTrue(cond(g, v, 1013))                          # count 0, cmp 0 (>=): true without any Legion
+        self.assertFalse(cond(g, v, 1013, count=1))                # no Bomb on the opponent's GC
+        g.p[1].markers["GC"] = [ip.BOMB_ID]
+        self.assertTrue(cond(g, v, 1013, count=1, count_compare=5))
+        self.assertFalse(cond(g, v, 1093))                         # Legion is 1093
+
     @covers(("condition", 1008))
     def test_bomb_markers(self):
         g = board()
@@ -1027,7 +1041,8 @@ class Events27(unittest.TestCase):
         g.move(u2, "hand")
         self.assertIn(430, evs(log))
         self.assertIn("fire(388,", inspect.getsource(type(g)._attack_events))
-        self.assertIn("fire(387,", inspect.getsource(type(g)._place_vg))
+        self.assertIn("fire(387,", inspect.getsource(type(g)._vc_placed_events))   # vanguard_placed_events 0x140315c75
+        #   (2026-12-02: the ride's events follow the exe's order, the placed-on-VC list holds 387)
 
 
 class ZoneLows(unittest.TestCase):

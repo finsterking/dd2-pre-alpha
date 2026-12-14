@@ -1,0 +1,50 @@
+{
+  "code": "G-BT11/S17",
+  "id": 25637,
+  "base": "BT03/018",
+  "ability_table": "BT09",
+  "name": "Blaster Blade Exceed",
+  "name_jp": "ブラスター・ブレード・エクシード",
+  "reading_jp": "ブラスター・ブレード・エクシード",
+  "flavor": "",
+  "illustrator": "伊藤彰",
+  "art": "../../art/printed/G-BT11_S17_en.png",
+  "art_jp": "../../art/printed/G-BT11_S17_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15958#0",
+      "_note": "Super mod row G-LD03/004#0 (their card 15958), imported as is; remapped triggers[0].filter_value = 505, steps[0].selects[0].filter_value = 288",
+      "set": {
+        "triggers[0].filter_value": 505,
+        "steps[0].selects[0].filter_value": 288
+      },
+      "text": "{AUTO}{{VC}}:[{CB:1}] When your G unit with \"Saver\" in its card name {i:30} during your turn, you may pay the cost. If you do, search your deck for up to one card with \"Blaster Blade\" in its card name, reveal it, put it into your hand, and shuffle your deck.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]あなたのターン中、あなたの「セイバー」を含むＧユニットが{i:30}した時、コストを払ってよい。払ったら、あなたの山札から「ブラスター・ブレード」を含むカードを１枚まで探し、公開し、手札に加え、山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "super:15958#1",
+      "_note": "Super mod row G-LD03/004#1 (their card 15958), imported as is",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {VC} or {RC}, you may pay the cost. If you do, choose one of your opponent's grade 1 or greater rear-guards, and retire it.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{VC}か{RC}に登場した時、コストを払ってよい。払ったら、相手のグレード１以上のリアガードを１枚選び、退却させる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-LD03/004"
+}

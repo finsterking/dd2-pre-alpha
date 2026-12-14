@@ -1,5 +1,5 @@
 {
-  "_comment": "Custom Tristen fighter art from user design reference. Voices: Vanguard ZERO Taiyou Asukawa (507), skin 003 (user request 2026-11-23; was EX Leon Soryu).",
+  "_comment": "Tristen: art, faces and voices from Vanguard ZERO (user 2026-12-01: RP fighters become ZERO characters, names kept). head_art cut 440: Shouma's hand at his glasses showed under the chin (re-add after zero_skin_set). 2026-12-02: source_eyes measured by hand on zero_full_body.png (auto eyes missed: glasses / open mouth drew the figure at x0.5955).",
   "name": {
     "en": "Tristen",
     "jp": "トリステン"
@@ -8,15 +8,6 @@
     "en": "Vanguard ZERO voice",
     "jp": "Vanguard ZERO voice"
   },
-  "color": [
-    "30251e",
-    "1c1918",
-    "a97550",
-    "e9362c",
-    "97251e",
-    "f7ddad",
-    "272625"
-  ],
   "layout_from": 1,
   "story_scale": 0.92,
   "navigator": true,
@@ -26,86 +17,136 @@
   },
   "recipes": [],
   "eyes": [
-    970,
-    315
+    1010,
+    285
   ],
   "eye_centers": [
     [
-      932,
-      322
+      973,
+      275
     ],
     [
-      1008,
-      307
+      1047,
+      295
     ]
   ],
   "mouth_center": [
-    980,
-    380
+    1022,
+    350
   ],
   "head_box": [
-    850,
-    130,
-    1150,
-    510
+    790,
+    11,
+    1276,
+    559
   ],
   "face_box": [
-    900,
-    255,
-    1100,
-    435
+    934,
+    239,
+    1101,
+    384
   ],
   "art": {
     "story_eyes": [
-      970,
-      315
+      1010,
+      285
     ],
     "status_eyes": [
-      970,
-      315
+      1010,
+      285
     ],
     "cface_eyes": [
-      970,
-      315
+      1010,
+      285
     ],
     "cutin_eyes": [
-      1024,
-      400
+      1010,
+      285
     ],
-    "cutin_scale": 0.92,
+    "cutin_scale": 0.79,
     "eye_mask": [
-      908,
-      248,
-      1032,
-      347
+      923,
+      239,
+      1097,
+      319
     ],
     "mouth_mask": [
-      944,
-      352,
-      1015,
-      420
+      976,
+      319,
+      1067,
+      380
     ]
   },
   "number": 59,
   "mod": "dd2_rp_fighters",
   "vs_shift_y": 100,
   "plate_crop": [
-    591,
-    306,
-    1391,
-    592
+    777,
+    310,
+    1242,
+    476
   ],
   "voice_dir": "voices/DD2",
   "voice_source": "Vanguard ZERO",
+  "zero_skin": "B:\\Cardfight Vanguard\\Cardfight Vanguard Zero\\Vanguard ZERO\\Characters\\509 Shouma Shinonome\\Skins\\Skin 001",
+  "head_art": {
+    "eyes": [
+      1010,
+      285
+    ],
+    "pages": [],
+    "eye_mask": [
+      919,
+      224,
+      1101,
+      317
+    ],
+    "mouth_mask": [
+      957,
+      317,
+      1063,
+      380
+    ],
+    "cut": 440,
+    "pages_before_20261202": [
+      "status_face_CHR57_8888",
+      "CHR57_8888"
+    ],
+    "_note": "2026-12-02: at the corrected figure scale the front-on ZERO head over the tilted figure left a seam / ghost at the cut line (fight face + cut-in face), so these pages come from main.png alone, as the author did for Takuto 153 (cfacefix / widestatus). Put pages_before_20261202 back to use the head art again."
+  },
+  "source": {
+    "game": "Vanguard ZERO (HD picture)",
+    "from": "I:\\Dear Days 2 Modded\\Modding Stuff\\sets\\fighters\\tristen\\zero_full_body.png",
+    "faces": {
+      "closed": null,
+      "blink": null,
+      "angry": null,
+      "laugh": null,
+      "sad": null,
+      "shout": null,
+      "smile": null,
+      "surprised": null
+    },
+    "scale": 0.9989
+  },
+  "color": [
+    "dfe4e5",
+    "b1b0ae",
+    "8085a4",
+    "53536a",
+    "465b83",
+    "e8eaf2",
+    "252b39"
+  ],
   "faceplate": {
     "file": "faceplate.png",
-    "source": "art_src/main.png",
-    "source_sha256": "993aef935b8d338fa0edc5a472e0ae6805472514029ab3ebabbf41a609b42505",
+    "source": "zero_full_body.png",
+    "source_sha256": "1527c7bfc38e5820c326afe1e4a71d524af7a590923f7897ee1af5cdbdce0093",
     "eyes": [
-      970,
-      315
+      530,
+      313
     ],
-    "scale": 0.65,
+    "scale": 0.7,
     "target": [
       190,
       60
@@ -118,41 +159,38 @@
     "style": "DD2 CPU-list portrait",
     "generator": "make_fighter_faceplates.mjs"
   },
-  "fight_lines": 152,
-  "ace_lines": [
+  "source_eyes": [
     [
-      13,
-      [
-        31536,
-        31654,
-        22508,
-        23214
-      ],
-      [
-        148
-      ]
+      492.4,
+      301.2
     ],
     [
-      49,
-      [
-        31473,
-        31499,
-        31535,
-        31556,
-        31653,
-        22507,
-        22552,
-        22570,
-        23001,
-        23014,
-        23213
-      ],
-      [
-        149,
-        150,
-        151,
-        152
-      ]
+      565.7,
+      321.6
     ]
-  ]
+  ],
+  "cutin_fit": {
+    "scale": 1.5,
+    "eyes_at": [
+      1330,
+      440
+    ]
+  },
+  "vs_fit": {
+    "base": 45,
+    "eyes": [
+      1010,
+      285
+    ],
+    "chin": [
+      980,
+      390
+    ],
+    "_note": "2026-12-02 zero_vs_fit.py: points on main.png; base 45 = retail VS Suzune (author vsfit rule)"
+  },
+  "story_fit": {
+    "k": 1.3711,
+    "dy": 0
+  },
+  "status_wide": true
 }

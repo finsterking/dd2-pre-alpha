@@ -49,7 +49,7 @@ def main():
     # honest count (2026-11-24): a [hand] row may still carry only text by design; listed here, not hidden in the totals
     head += ("\n\nHonest TEXT ONLY count: 1 (PR/0250 #1, Harmonics Messiah's Stride reminder line: rule text, the Stride row is on #0 "
              "as on every G unit of ours). Approx: 1 (MBD3/001 #1, column choice as BT17/002). Every other printed paragraph has a "
-             "real row. Not printed: Grossvile's Legion heart row (g_grants, action 948), Messiah's all_clans part 2, Hesperis' and "
+             "real row. Not printed: Grossvile's Legion heart row (g_grants, action 1948), Messiah's all_clans part 2, Hesperis' and "
              "Wild Hitter's granted rows.")
     (HERE / "coverage.md").write_text(head + "\n" + "\n".join(lines) + "\n", encoding="utf-8")
     print(head.splitlines()[-1])

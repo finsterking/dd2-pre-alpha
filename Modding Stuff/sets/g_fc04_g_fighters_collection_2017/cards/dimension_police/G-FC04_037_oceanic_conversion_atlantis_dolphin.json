@@ -1,0 +1,121 @@
+{
+  "code": "G-FC04/037",
+  "id": 25337,
+  "base": "BT08/001",
+  "ability_table": "BT09",
+  "name": "Oceanic Conversion, Atlantis Dolphin",
+  "name_jp": "大洋変形 アトランティス・ドルフィン",
+  "reading_jp": "大洋変形 アトランティス・ドルフィン",
+  "flavor": "",
+  "illustrator": "田所哲平",
+  "art": "../../art/printed/G-FC04_037_en.png",
+  "art_jp": "../../art/printed/G-FC04_037_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 64,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16121#0",
+      "_note": "Super mod row G-FC04/037#0 (their card 16121), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "[G Guardian](Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "【Ｇガーディアン】（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンに表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[あなたの手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "kind": 2,
+        "circle_count": 0,
+        "circle": 0,
+        "triggers[0].join": 1,
+        "triggers[0].event": 6,
+        "keyword": 15,
+        "flags": 65536,
+        "steps": 2,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": 2097166,
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 907,
+        "steps[0].conditions[0].filter_value": 2,
+        "steps[0].costs_count": 1,
+        "steps[0].costs[0].zone": 4653059,
+        "steps[0].costs[0].filters": 1,
+        "steps[0].costs[0].filter": 919,
+        "steps[0].costs[0].filter_value": 0,
+        "steps[0].costs[0].cost": 65564,
+        "steps[0].selects_count": 0,
+        "steps[0].effects_count": 1,
+        "steps[0].effects[0].target": 2162688,
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].amount": 2,
+        "steps[0].effects[0].amount2": 5000,
+        "steps[0].effects[0].duration": 2,
+        "steps[0].effects[0].cond_zone": 196609,
+        "steps[1].conditions_count": 1,
+        "steps[1].conditions[0].kind": 7,
+        "steps[1].conditions[0].zone": 196609,
+        "steps[1].conditions[0].count": 3,
+        "steps[1].conditions[0].count_compare": 1,
+        "steps[1].costs_count": 0,
+        "steps[1].selects_count": 1,
+        "steps[1].selects[0].zone": 458755,
+        "steps[1].selects[0].number": 65537,
+        "steps[1].effects_count": 2,
+        "steps[1].effects[0].target": 1769472,
+        "steps[1].effects[0].action": 6,
+        "steps[1].effects[1].target": 1,
+        "steps[1].effects[1].action": 7,
+        "steps[1].effects[1].amount": 1
+      },
+      "_note": "G guardian AUTO GB1, placed on GC (6) while the attacker is a vanguard (kind 5 on 0x20000e + filter 907 = VC), may pay [a face-down G guardian face up]: +5000 shield until end of that battle per rear-guard (918 shield counting 0x30001). Step 1: 'if this unit's shield is 30000 or greater' = three or more rear-guards (15000 + 3 x 5000): CC1 (6) / SC1 (7)",
+      "_close": "near: the 30000 test counts rear-guards (3+), so another effect that changed this guardian's shield is not seen (exact needs a shield compare: no condition reads a unit's shield)",
+      "text": "{AUTO}{GB:1}:[Choose a face down G guardian from your G zone, and turn it face up] When this unit is placed on {GC} during the battle that your opponent's vanguard attacked, you may pay the cost. If you do, this unit gets {SHIELD}5000 until end of that battle for each of your rear-guards. If this unit's {i:19} is 30000 or greater, {CC:1}/{SC:1}.",
+      "text_jp": "{AUTO}{GB:1}：[あなたのＧゾーンから裏の【Ｇガーディアン】を１枚選び、表にする]相手のヴァンガードがアタックしたバトル中、このユニットが{GC}に登場した時、コストを払ってよい。払ったら、あなたのリアガード１枚につき、そのバトル中、このユニットの{SHIELD}5000。このユニットのシールドが30000以上なら、{CC:1}/{SC:1}。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Workeroid"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "RRR",
+    "img": "gfc04_037",
+    "base_score": 188
+  }
+}

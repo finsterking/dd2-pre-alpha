@@ -11,7 +11,7 @@ from vgsim import legion_log as ll
 
 GOOD = """\
 Stride onto Legion: leader 100 (power 11000) and mate 200 (power 9000) are hearts, 100 gives the G unit 300 its name and power (rule: higher original power, tie = leader)
-Stride onto Legion: player 0 picked heart 200 for the G unit 300 (action 948)
+Stride onto Legion: player 0 picked heart 200 for the G unit 300 (action 1948)
 Stride onto Legion return: G unit 300 back; leader 100 zone 1 flags 00000000; mate 200 zone 1 attached 1 heart 0 still the leader's mate 1
 D-Legion mate 200 leaves with its leader: to soul
 """.splitlines()                                         # (the last line: a later ride over the leader, legal)
@@ -62,7 +62,7 @@ class VgsimSide(unittest.TestCase):
             g.stride(0, gunit)
             hearts = [h for h in pl.heart if g.inst[h].pos == gunit]
             self.assertEqual(sorted(hearts), sorted([leader, mate]))              # both are hearts
-            self.assertEqual(len(hearts), 2)                                       # the 948 pick has two options
+            self.assertEqual(len(hearts), 2)                                       # the 1948 pick has two options
             self.assertNotIn(mate, pl.soul)                                        # the mate never went to soul
             g._stride_end(0)
             self.assertEqual(pl.circles["VC"], leader)                             # leader is the vanguard again

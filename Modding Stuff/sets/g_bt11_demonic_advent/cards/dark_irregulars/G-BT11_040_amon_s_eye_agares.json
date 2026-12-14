@@ -1,0 +1,86 @@
+{
+  "code": "G-BT11/040",
+  "id": 25540,
+  "base": "BT07/005",
+  "ability_table": "BT09",
+  "name": "Amon's Eye, Agares",
+  "name_jp": "アモンの瞳 アガレス",
+  "reading_jp": "アモンの瞳 アガレス",
+  "flavor": "",
+  "illustrator": "ショースケ",
+  "art": "../../art/printed/G-BT11_040_en.png",
+  "art_jp": "../../art/printed/G-BT11_040_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 42,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16315#0",
+      "_note": "Super mod row G-BT11/040#0 (their card 16315), imported as is; remapped steps[0].selects[0].filter_value = 250, steps[0].effects[0].action = 918, steps[0].effects[0].cond_kind = 0",
+      "set": {
+        "steps[0].selects[0].filter_value": 250,
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "{AUTO}{{VC}}:When this unit is placed on {VC}, or at the beginning of your ride phase, choose up to two of your units with \"Amon\" in their card names, and they get {POWER}1000 until end of turn for each card in your soul.",
+      "text_jp": "{AUTO}【{VC}】：このユニットが{VC}に登場した時か、あなたのライドフェイズ開始時、あなたの「アモン」を含むユニットを２枚まで選び、あなたのソウル１枚につき、そのターン中、{POWER}1000。",
+      "_hand": true
+    },
+    {
+      "from": "super:16315#1",
+      "clear": [
+        "steps[1]"
+      ],
+      "set": {
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 250,
+        "steps": 1,
+        "steps[0].effects[0].index": 0,
+        "steps[0].effects[0].cond_zone": "0x80001",
+        "steps[0].effects[0].cond_filters": 0,
+        "steps[0].effects[0].cond_filter": 0,
+        "steps[0].effects[0].cond_filter_value": 0,
+        "steps[0].effects[0].cond_kind": 0,
+        "steps[0].effects[0].cond_count": 0,
+        "steps[0].effects[0].target": 1,
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].amount": 7,
+        "steps[0].effects[0].amount2": 1,
+        "steps[0].effects[0].replace": 0,
+        "steps[0].effects[0].replace_value": 0,
+        "steps[0].effects[0].duration": 0,
+        "steps[0].effects[0].while_value": 0
+      },
+      "_note": "Super row 16315#1: AUTO VC, your G unit Strides (186) and it has Amon in its name (trigger filter 2 = 250 on the event card = the G unit; their 0x20000221 = ORIGINAL-name part 545), may pay CB1: Soul Charge once for each card in your soul (918 stat 7, amount2 1, counting the cond zone 0x80001 = your soul once, at resolution; their 938 + step 1 merged)",
+      "_close": "near: reads the G unit's current name, not its original name (differs only if a card gives the G unit another name; none in the pool)",
+      "text": "{AUTO}{{VC}}:[{CB:1}] When your G unit with \"Amon\" in its original card name {i:30}, you may pay the cost. If you do, [Soul-Charge] the same number of times as the number of cards in your soul.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]あなたの「アモン」を元々含むＧユニットが{i:30}した時、コストを払ってよい。払ったら、あなたのソウルと同じ枚数、【ソウルチャージ】する。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Demon"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT11_040EN",
+    "base_score": 207
+  }
+}

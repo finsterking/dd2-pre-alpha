@@ -27,9 +27,16 @@
   "copies": 4,
   "abilities": [
     {
-      "from": "DZ-SS02/009#0",
-      "_note": "retail Masquerade Bunny's CONT hand row (action 206 amount 3): grade +2 while paying for Stride (their action 833)",
-      "_close": "exact: grade 1 + 2 = the retail row's 'as a grade 3'",
+      "from": "super:14916#0",
+      "entries": {
+        "steps[0].effects[0]": "DZ-SS02/009#0:steps[0].effects[0]"
+      },
+      "set": {
+        "steps[0].conditions[0].filter_value": 143,
+        "steps[0].effects[0].amount": 2
+      },
+      "_note": "Super row 14916#0: CONT hand, Alfred VG (143): counts as grade 2 while paying for Stride (retail 206 amount 2)",
+      "_close": "exact (map_833: absolute grade 1 + 1)",
       "text": "{CONT}(Hand):While you are paying the cost for {i:30}, if you have a vanguard with \"Alfred\" in its card name, this card gets grade +1.",
       "text_jp": "{CONT}【手札】：あなたが{i:30}のコストを払う際、あなたの「アルフレッド」を含むヴァンガードがいるなら、このカードのグレード＋１。",
       "_hand": true

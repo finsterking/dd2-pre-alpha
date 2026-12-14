@@ -1,0 +1,81 @@
+{
+  "code": "G-BT12/051",
+  "id": 24801,
+  "base": "BT09/029",
+  "ability_table": "BT09",
+  "name": "Miko of the Daybreak Moon, Akizuki",
+  "name_jp": "暁月の斎女 アキヅキ",
+  "reading_jp": "暁月の斎女 アキヅキ",
+  "flavor": "",
+  "illustrator": "出利",
+  "art": "../../art/printed/G-BT12_051_en.png",
+  "art_jp": "../../art/printed/G-BT12_051_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16853#0",
+      "_note": "Super mod row G-BT12/051#0 (their card 16853), imported as is; remapped steps[1].conditions[0].filter_value = 427, steps[2].conditions[0].filter_value = 427",
+      "set": {
+        "steps[1].conditions[0].filter_value": 427,
+        "steps[2].conditions[0].filter_value": 427
+      },
+      "text": "{ACT}{{RC}}{1/TURN}:[{SB:1}] If you have a grade 3 or greater vanguard with \"Tsukuyomi\" in its card name, look at the top card of your deck, put it on the top or bottom of your deck, and this unit gets {POWER}2000 until end of turn.",
+      "text_jp": "{ACT}【{RC}】{1/TURN}：[{SB:1}]あなたの「ツクヨミ」を含むグレード３以上のヴァンガードがいるなら、山札の上から１枚見て、山札の上か下に置き、そのターン中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:16853#1",
+      "set": {
+        "steps[0].effects[0].action": 132
+      },
+      "_note": "Super row 16853#1: ACT hand [discard this] Ichibyoshi (BT03/038) VG: up to one Tsukuyomi (BT03/071) from the deck, ride it as STAND (132), shuffle",
+      "_close": "exact",
+      "text": "{ACT}(Hand):[Discard this card] If you have a \"Godhawk, Ichibyoshi\" on your {VC}, search your deck for up to one \"Goddess of the Crescent Moon, Tsukuyomi\", ride it as {STAND}, and shuffle your deck.",
+      "text_jp": "{ACT}【手札】：[このカードを捨てる]あなたの{VC}に「神鷹 一拍子」がいるなら、山札から「三日月の女神 ツクヨミ」を１枚まで探し、{STAND}でライドし、山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT12_051EN",
+    "base_score": 209
+  },
+  "choices": [
+    {
+      "ability": 0,
+      "step": 2,
+      "options": [
+        {
+          "en": "Put it on the top of the deck.",
+          "jp": "山札の上に置く"
+        },
+        {
+          "en": "Put it on the bottom of the deck.",
+          "jp": "山札の下に置く"
+        }
+      ]
+    }
+  ]
+}

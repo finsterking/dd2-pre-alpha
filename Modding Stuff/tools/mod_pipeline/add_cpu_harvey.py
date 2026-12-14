@@ -19,8 +19,8 @@ import make_ai_table as ai  # noqa: E402
 import modtool  # noqa: E402
 import tbb  # noqa: E402
 
-TABLES = GAME / "mods" / "shared" / "resources" / "table" / "common" / "deck_recipe"
-ACHIEVEMENT = GAME / "mods" / "dd2_rp_fighters" / "resources" / "table" / "achievement" / "achievement.tbb"
+TABLES = GAME / "Modding Stuff" / "source" / "mods" / "shared" / "resources" / "table" / "common" / "deck_recipe"
+ACHIEVEMENT = GAME / "Modding Stuff" / "source" / "mods" / "dd2_rp_fighters" / "resources" / "table" / "achievement" / "achievement.tbb"
 CHARACTER, AI, COLUMN = 62, 99, 9
 STD = dict(recipe=249, deck="harvey_alestiel", nation=6, sleeve=1, key="D-SS05/FFR07",
            ride=("D-LBT01/SP42", "D-LBT01/082", "D-LBT01/SP40", "D-SS05/FFR07"))     # G0 first vanguard .. G3: the user's own deck (2026-11-05)

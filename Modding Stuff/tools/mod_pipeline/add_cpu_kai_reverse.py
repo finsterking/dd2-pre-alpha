@@ -19,8 +19,8 @@ import make_ai_table as ai  # noqa: E402
 import modtool  # noqa: E402
 import tbb  # noqa: E402
 
-VINTAGE = GAME / "mods" / "shared" / "resources" / "table" / "common" / "deck_recipe" / "deck_recipe_vintage.tbb"
-ACHIEVEMENT = GAME / "mods" / "fighters" / "resources" / "table" / "achievement" / "achievement.tbb"
+VINTAGE = GAME / "Modding Stuff" / "source" / "mods" / "shared" / "resources" / "table" / "common" / "deck_recipe" / "deck_recipe_vintage.tbb"
+ACHIEVEMENT = GAME / "Modding Stuff" / "source" / "mods" / "fighters" / "resources" / "table" / "achievement" / "achievement.tbb"
 CHARACTER, SLEEVE, AI = 61, 11, 99
 # (recipe, deck file key, clan, key card, first vanguard, achievement column)
 DECKS = [(290, "kai_reverse_chaos", 15, "BT13/007", "BT12/071", 9),         # Link Joker, normal

@@ -80,30 +80,32 @@ class HeartRows(unittest.TestCase):
         self.assertIn((CHRONOJET, 1), [(x["cid"], x["ab"].index) for x in g.standby])
 
     def test_legion_heart_row_948_off(self):
-        """the hidden Legion heart row (g_grants.legion_heart_row: event 186 -> action 948) does NOT trigger on the heart leader
-        since gunits.c gu_heart_row_off (2026-11-22 stopgap: the game's select could not pick a heart); with the stopgap off it does"""
+        """the hidden Legion heart row (g_grants.legion_heart_row: event 186 -> action 1948) does NOT trigger on the heart leader
+        since gunits.c gu_heart_row_off (2026-11-22 stopgap: the game's select could not pick a heart); with the stopgap off it does.
+        Modelled engine = 1.8.43 (no card-list hook); with the hook a human's 1948 row works: test_heart_pick_list_20261204."""
         import copy
         from vgsim.tests.test_stride_legion_20261119 import StrideOntoLegion
-        has948 = lambda ab: any(e.get("action") == 948 for st in ab.st for e in st["effects"])
+        has948 = lambda ab: any(e.get("action") == 1948 for st in ab.st for e in st["effects"])
         g, leader, mate, gunit = StrideOntoLegion._board(None)
         card = g.card(leader)
         row = copy.deepcopy(ti.DB["cards"][CHRONOJET].abilities[1])   # the row's base: Chronojet's "when your G unit strides"
-        row.st[0]["effects"][0]["action"] = 948                       # (g_grants.LEGION_HEART_ROW from DZ-BT06/FFR17#1)
+        row.st[0]["effects"][0]["action"] = 1948                       # (g_grants.LEGION_HEART_ROW from DZ-BT06/FFR17#1)
         row.index = len(card.abilities)
         from vgsim import engine as eng
-        with mock.patch.object(card, "abilities", card.abilities + [row]), mock.patch.dict(eng._EVMAP):
+        with mock.patch.object(card, "abilities", card.abilities + [row]), mock.patch.dict(eng._EVMAP), \
+                mock.patch.object(eng.Game, "heart_pick_by_player", return_value=False):   # the 1.8.43 engine
             eng._EVMAP.pop(g.inst[leader].cid, None)                   # the event map is cached per card id
             g.standby.clear()
             g.stride(0, gunit)
             self.assertEqual(g.zone_of(leader), "heart")
             self.assertFalse(any(x["cid"] == g.inst[leader].cid and has948(x["ab"]) for x in g.standby),
-                             "the hidden 948 heart row triggered despite gu_heart_row_off")
+                             "the hidden 1948 heart row triggered despite gu_heart_row_off")
             g2, leader2, mate2, gunit2 = StrideOntoLegion._board(None)
             with mock.patch.object(eng, "LEGION_HEART_AUTO_OFF", False):
                 g2.standby.clear()
                 g2.stride(0, gunit2)
             self.assertTrue(any(x["cid"] == g2.inst[leader2].cid and has948(x["ab"]) for x in g2.standby),
-                            "without the stopgap the 948 heart row triggers on the heart")
+                            "without the stopgap the 1948 heart row triggers on the heart")
 
 
 class CrayElementalOneClan(unittest.TestCase):

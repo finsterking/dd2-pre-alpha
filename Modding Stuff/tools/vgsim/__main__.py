@@ -17,13 +17,19 @@ import argparse
 import sys
 import time
 
-from . import carddb as cdb
-
-
 def main(argv=None):
+    if argv is None:
+        argv = sys.argv[1:]
+    if argv and argv[0] == "g-scan":
+        from . import g_set_audit
+        return g_set_audit.main(argv[1:])
+    from . import carddb as cdb
     ap = argparse.ArgumentParser(prog="vgsim")
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("build-db")
+    gs = sub.add_parser("g-scan", help="scan every built G set for inert abilities and engine gaps")
+    gs.add_argument("--out")
+    gs.add_argument("--gate", action="store_true")
     d = sub.add_parser("decks")
     d.add_argument("reg", choices=["standard", "vintage"])
     f = sub.add_parser("fight")

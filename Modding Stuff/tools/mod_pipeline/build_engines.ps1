@@ -2,7 +2,7 @@
 # core = with DD2_DISABLE_FIGHTERS. Prints each sha256 (reproducible: same source, same hash).
 param([Parameter(Mandatory = $true)][string]$OutputDirectory)
 $ErrorActionPreference = 'Stop'
-$src = 'I:\Dear Days 2 Modded\mods\shared\native\donor_bt10_111'
+$src = 'I:\Dear Days 2 Modded\Modding Stuff\engine\src'
 $vswhere = Join-Path ${env:ProgramFiles(x86)} 'Microsoft Visual Studio\Installer\vswhere.exe'
 $vs = & $vswhere -latest -products * -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath
 $vcvars = Join-Path $vs 'VC\Auxiliary\Build\vcvars64.bat'

@@ -23,7 +23,7 @@ from . import carddb as cdb
 SAVED = Path.home() / "Saved Games" / "VGDD2"
 LIBRARY = SAVED / "DeckLibrary" / "library.bin"
 FILE = cdb.GAME / "vgdd2_autoplay.txt"
-LOG = cdb.GAME / "mods" / "fighters" / "native" / "vgdd2_engine.log"
+LOG = cdb.AUTHOR_GAME / "vgdd2_engine.log"   # 2026-12-02: the play install (was the ModLoader game's)
 
 
 def library_names():

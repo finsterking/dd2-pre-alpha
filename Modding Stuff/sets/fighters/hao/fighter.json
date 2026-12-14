@@ -1,22 +1,13 @@
 {
-  "_comment": "Custom Hao fighter art from user design reference. Art sources only; no voice assignment. Voices: Tatsuki Bunkyo (user request 2026-11-03).",
+  "_comment": "Hao: art, faces and voices from Vanguard ZERO (user 2026-12-01: RP fighters become ZERO characters, names kept).",
   "name": {
     "en": "Hao",
     "jp": "ハオ"
   },
   "cv": {
-    "en": "",
-    "jp": ""
+    "en": "Vanguard ZERO voice",
+    "jp": "Vanguard ZERO voice"
   },
-  "color": [
-    "65452c",
-    "272726",
-    "ba8951",
-    "707e32",
-    "454922",
-    "f4d2a5",
-    "343332"
-  ],
   "layout_from": 1,
   "story_scale": 0.92,
   "navigator": true,
@@ -26,86 +17,148 @@
   },
   "recipes": [],
   "eyes": [
-    952,
-    301
+    1010,
+    285
   ],
   "eye_centers": [
     [
-      913,
-      311
+      972,
+      285
     ],
     [
-      991,
-      291
+      1048,
+      285
     ]
   ],
   "mouth_center": [
-    960,
-    357
+    1022,
+    350
   ],
   "head_box": [
-    810,
-    130,
-    1220,
-    500
+    790,
+    11,
+    1276,
+    559
   ],
   "face_box": [
-    885,
-    245,
-    1085,
-    435
+    934,
+    239,
+    1101,
+    384
   ],
   "art": {
     "story_eyes": [
-      952,
-      301
+      1010,
+      285
     ],
     "status_eyes": [
-      952,
-      301
+      1010,
+      285
     ],
     "cface_eyes": [
-      952,
-      301
+      1010,
+      285
     ],
     "cutin_eyes": [
-      1024,
-      400
+      1010,
+      285
     ],
-    "cutin_scale": 0.92,
+    "cutin_scale": 0.79,
     "eye_mask": [
-      889,
-      244,
-      1019,
-      329
+      923,
+      239,
+      1097,
+      319
     ],
     "mouth_mask": [
-      923,
-      330,
-      1003,
-      394
+      976,
+      319,
+      1067,
+      380
     ]
   },
   "number": 60,
   "mod": "dd2_rp_fighters",
   "vs_shift_y": 100,
   "plate_crop": [
-    573,
-    292,
-    1373,
-    578
+    777,
+    310,
+    1242,
+    476
   ],
   "voice_dir": "voices/DD2",
-  "voice_source": "Dear Days 2 character 5, Tatsuki Bunkyo (copied 1:1 from sound/vo/vo_005_fight + common)",
+  "voice_source": "Vanguard ZERO",
+  "zero_skin": "B:\\Cardfight Vanguard\\Cardfight Vanguard Zero\\Vanguard ZERO\\Characters\\531 Kazuma Toukairin\\Skins\\Skin 001",
+  "head_art": {
+    "eyes": [
+      1010,
+      285
+    ],
+    "pages": [
+      "status_face_CHR57_8888",
+      "CHR57_8888"
+    ],
+    "eye_mask": [
+      919,
+      224,
+      1101,
+      317
+    ],
+    "mouth_mask": [
+      957,
+      317,
+      1063,
+      380
+    ]
+  },
+  "source": {
+    "game": "Vanguard ZERO (HD picture)",
+    "from": "I:\\Dear Days 2 Modded\\Modding Stuff\\sets\\fighters\\hao\\zero_full_body.png",
+    "faces": {
+      "closed": null,
+      "blink": null,
+      "angry": null,
+      "laugh": null,
+      "sad": null,
+      "shout": null,
+      "smile": null,
+      "surprised": null
+    },
+    "scale": 0.9782
+  },
+  "color": [
+    "28394e",
+    "646d8c",
+    "e8e2dc",
+    "a9a19f",
+    "465b83",
+    "e8eaf2",
+    "252b39"
+  ],
+  "fight_lines": 148,
+  "ace_lines": [
+    [
+      13,
+      [
+        480,
+        493,
+        22941,
+        22963
+      ],
+      [
+        148
+      ]
+    ]
+  ],
   "faceplate": {
     "file": "faceplate.png",
-    "source": "art_src/main.png",
-    "source_sha256": "03c84ba51c6e4c362af54dfca723ea4df410eee74fc51243549df53f1f74dacb",
+    "source": "zero_full_body.png",
+    "source_sha256": "399ebc0a6e9340034c6438faeec66c4f11ad2fdab414df1ec649e25546c8b994",
     "eyes": [
-      952,
-      301
+      508,
+      315
     ],
-    "scale": 0.565,
+    "scale": 0.7,
     "target": [
       190,
       60
@@ -117,5 +170,29 @@
     "outline": 3,
     "style": "DD2 CPU-list portrait",
     "generator": "make_fighter_faceplates.mjs"
-  }
+  },
+  "cutin_fit": {
+    "scale": 1.5,
+    "eyes_at": [
+      1330,
+      440
+    ]
+  },
+  "vs_fit": {
+    "base": 45,
+    "eyes": [
+      1010,
+      285
+    ],
+    "chin": [
+      1002,
+      375
+    ],
+    "_note": "2026-12-02 zero_vs_fit.py: points on main.png; base 45 = retail VS Suzune (author vsfit rule)"
+  },
+  "story_fit": {
+    "k": 1.4202,
+    "dy": 0
+  },
+  "status_wide": true
 }

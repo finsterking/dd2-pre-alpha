@@ -1,0 +1,70 @@
+{
+  "code": "G-FC04/012",
+  "id": 25312,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Fang Dragon King Fist, Driger",
+  "name_jp": "牙龍王拳 ドライガー",
+  "reading_jp": "牙龍王拳 ドライガー",
+  "flavor": "",
+  "illustrator": "ショースケ",
+  "art": "../../art/printed/G-FC04_012_en.png",
+  "art_jp": "../../art/printed/G-FC04_012_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 13,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:15982#1",
+      "_note": "Super mod row G-FC04/012#1 (their card 15982), imported as is; remapped keyword = 29, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, active_value = 8, steps[0].effects[2].action = 918, steps[0].effects[2].cond_kind = 0",
+      "set": {
+        "keyword": 29,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "active_value": 8,
+        "steps[0].effects[2].action": 918,
+        "steps[0].effects[2].cond_kind": 0
+      },
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "_close": "INEXACT: the granted / scheduled row is left out (its Super row was flagged)",
+      "text": "{AUTO}{{VC}}{GB:8}:{CB:1} When this unit attacks a vanguard, you may pay the cost. If you do, {STAND} all of your rear-guards, until end of turn, they get \"{AUTO}{{RC}}{1/TURN}:When this unit {REST}, {STAND} this unit.\", and this unit gets {POWER}5000 until end of that battle for each of your rear-guards.",
+      "text_jp": "{AUTO}【{VC}】{GB:8}：[{CB:1}]このユニットがヴァンガードにアタックした時、コストを払ってよい。払ったら、あなたのリアガードすべてを{STAND}し、そのターン中、『{AUTO}【{RC}】{1/TURN}：このユニットが{REST}した時、このユニットを{STAND}する。』を与え、あなたのリアガード１枚につき、そのバトル中、このユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "gfc04_012",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "code": "G-BT14/068",
+  "id": 26468,
+  "base": "BT09/030",
+  "ability_table": "BT09",
+  "name": "Deemed Angel",
+  "name_jp": "ディームド・エンジェル",
+  "reading_jp": "ディームド・エンジェル",
+  "flavor": "",
+  "illustrator": "ぴよ",
+  "art": "../../art/printed/G-BT14_068_en.png",
+  "art_jp": "../../art/printed/G-BT14_068_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 7,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 9,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17587#0",
+      "_note": "Super mod row G-BT14/068#0 (their card 17587), imported as is",
+      "text": "{AUTO}:Revelation-{RC}(When this unit is placed on the specified circle, look at the top card of your deck, and you may put that card into your soul. If you do, {REST} one of your {STAND} rear-guards)",
+      "text_jp": "{AUTO}：天啓-{RC}（指定サークルに登場時、山札の上を見て、そのカードをソウルに置いてよい。置いたら、あなたの{STAND}のリアガードを１枚{REST}する）",
+      "_hand": true
+    },
+    {
+      "from": "super:17587#1",
+      "set": {
+        "triggers[0].grade": 0,
+        "triggers[0].event": 1961,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 918,
+        "triggers[0].filter_value": 69,
+        "steps[0].conditions[1].filter": 8,
+        "steps[0].conditions[1].filter_value": 69,
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 8,
+        "steps[0].conditions[0].filter_value": 69,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions_count": 1
+      },
+      "clear": [
+        "steps[0].conditions[1]"
+      ],
+      "_note": "'When this unit {REST}s due to the effect of the revelation ability' = our event 1961 (this unit rests while an ability of its owner resolves) + trigger filter 918 = 69 (the resolving ability is your row with header keyword 69); 'if you have a vanguard with the revelation ability' = kind 5 on 0x20001 + filter 8 = 69; [CB1] you may pay: draw (5)",
+      "_close": "near: 'of your OTHER unit' is not tested (this unit's own revelation resting it triggers too)",
+      "text": "{AUTO}{{RC}}:[{CB:1}] When this unit {REST} due to the effect of the revelation ability of your other unit, if you have a vanguard with the revelation ability, you may pay the cost. If you do, draw a card.",
+      "text_jp": "{AUTO}【{RC}】：[{CB:1}]あなたの他のユニットの天啓能力の効果で、このユニットを{REST}した時、あなたの天啓能力を持つヴァンガードがいるなら、コストを払ってよい。払ったら、１枚引く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT14_068EN",
+    "base_score": 139
+  }
+}

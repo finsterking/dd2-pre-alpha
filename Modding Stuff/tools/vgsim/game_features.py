@@ -1,7 +1,7 @@
 """Which vgsim rules the INSTALLED game has (2026-11-14, user: test everything without ever booting the game, so vgsim
 must play what the game plays).
 
-vgsim has private rules the engine DLL may not have yet (the Buddyfight model: Gauge Zone crest, Call Cost, Buddy Soul ...).
+vgsim has private rules the engine DLL may not have yet.
 By default ("installed game" mode) such a rule runs only when the installed engine has it: FEATURES gives the engine
 version that brought it (None = no engine has it yet). VGSIM_PRIVATE=1 turns every private rule on (design work: what the
 set will do once the engine has them). gaps() lists the rules that are off, so a report can say "vgsim only".
@@ -15,56 +15,26 @@ from functools import lru_cache
 from pathlib import Path
 
 GAME = Path(__file__).resolve().parents[3]
-DLLS = (GAME / "mods" / "fighters" / "native" / "dinput8_test.dll", GAME / "mods" / "shared" / "native" / "dinput8_test.dll")
+# 2026-12-02 cut-over: no ModLoader game any more: the engine is the play install's (I:\Dear Days 2 Author\dinput8.dll)
+DLLS = (Path(os.environ.get("VGSIM_AUTHOR_GAME", r"I:\Dear Days 2 Author")) / "dinput8.dll",)
 
 # feature -> (engine version that has it or None, what it is)
 FEATURES = {
-    "p4_front_orig": (None, "action 966 (pr04.c, ours 2026-11-24): the targets get the sum of the ORIGINAL power of your front-row "
+    "p4_front_orig": (None, "action 1966 (pr04.c, ours 2026-11-24): the targets get the sum of the ORIGINAL power of your front-row "
                             "units of clan replace_value (VZ/001 Blaster Blade Burst)"),
     "p4_shuffle_hist": (None, "history 370 (pr04.c, ours 2026-11-24): your deck was shuffled by your card's effect this turn "
                               "(condition 1000 subject 370; PR/0236 Mirkka)"),
-    "bf_gauge_zone": (None, "Buddyfight Gauge Zone crest (ride-deck crest, gauge fill, hand -> gauge each turn)"),
-    "bf_no_energy_generator": ("10.6.169", "no Energy Generator for a deck whose nation token row has a ride-deck crest "
-                                           "(row 19: Gauge Zone; buddyfight.c)"),
-    "bf_gauge_keep": ("10.6.169", "Buddyfight gauge keep: a Gauge Zone player's ownerless kind 2 gauges survive the exe's check-timing "
-                            "rule (sub_1400d5df0 drops them)"),
-    "bf_gauge_keep_all": ("10.6.178", "every kind 2 gauge of a Buddyfighter (Gauge Zone in the crest zone) stays at the check-timing "
-                                      "rule's drop decision 0x1400d5f3a (gauges of orders / discarded / soul cards were dropped)"),
-    "bf_id_sets": ("10.6.178", "filter 921: the card is (not) in an id set made by import_super (Super extended filters: <Dragon> race, "
-                                "Thunder Mine, Call Cost, <Buddyfighter>, Worlds)"),
-    "bf_ride_deck_five": ("10.6.186", "deck rules: a ride deck of exactly five cards with a <Flag> (id set 37) is legal (Flag, G1-G3, Buddy Monster)"),
-    "bf_flag_gauge_badge": ("10.6.185", "display only: a Buddyfighter's <Flag> (id set 37) badge counts its Gauge Zone crest's gauges (no 10 cap)"),
-    "bf_crest_gauge_view": ("10.6.184", "display only: a Buddyfighter's Gauge Zone crest shows its kind-2 gauge count in the energy circles (no rule change)"),
-    "bf_gauge_crest": ("10.6.181", "action 943: like the game's 314 (kind-2 gauge) but linked to your Gauge Zone crest, else this card"),
-    "bf_same_grade": ("10.6.181", "actions 941 (note the target's grade) / 942 (retire the targets of that grade) (DZ-TB01/040)"),
-    "bf_bsoul_zero": ("10.6.181", "event 940: a set-36 order-zone card whose Buddy Soul went from some to zero (scanned after each event; DZ-TB03/108)"),
-    "bf_name_power": ("10.6.181", "action 939: the target gets amount x the different cards of id set replace_value on your RCs and in your drop (DZ-TB03/077)"),
-    "bf_dmg_cut": ("10.6.181", "action 938: until the end of your opponent's next turn, ability damage (action 26) to your vanguard is one less (DZ-TB03/100)"),
-    "bf_bsoul3_stay": ("10.6.181", "id set 34: on the back center RC with 3+ Buddy Soul cards the unit stays, three of them are unlinked (DZ-TB03/010 #4)"),
-    "bf_drop_bind": ("10.6.181", "id sets 32 / 33: a set-33 unit that would leave an RC stays while a set-32 card is in its owner's drop; event 936 binds that card (DZ-TB03/043)"),
-    "bf_bsoul_drop": ("10.6.181", "action 935: N (0 = all) of the target card's Buddy Soul into the drop (the Super's 671; DZ-TB03/057, 042)"),
-    "bf_discard_stay": ("10.6.180", "id set 31: in the opponent's turn a unit that would leave an RC stays, event 934 makes its owner discard a card (013 / 030)"),
-    "bf_order_cut": ("10.6.180", "action 933: the next order you play this turn costs N gauge(s) less (DZ-TB01/099, the Super's 481)"),
-    "bf_bsoul_other": ("10.6.178", "actions 924 / 925: cards into ANOTHER card's Buddy Soul (the Super's 474 / 473)"),
-    "bf_tm_events": ("10.6.178", "events 929 opponent's VG attacks / 931 Thunder Mine reduced (action 928) / 932 opponent's normal "
-                                  "order, filter 924 Link Attack state; collab_qq.c 667 (attack did not hit) mirrored"),
-    "bf_call_cost": (None, "Buddyfight Call Cost paid on a normal call"),
-    "bf_buddy_soul": (None, "Buddy Soul under a unit + [Soulguard]"),
-    "bf_buddyfighter": ("10.6.171", "Buddy Monster filter 920 (rows: Gauge Zone step 2 puts it into the order "
-                                    "zone, its hidden ACT there = Buddy Call)"),
-    "bf_soulguard": ("10.6.172", "[Soulguard]: a retire (not for a cost) is refused, one Buddy Soul (kind-6 gauge) card goes"),
+    "qq_nohit_667": ("10.6.178", "collab_qq.c event 667: the attack of your unit did not hit"),
     "ability_pool_skip_empty": ("10.6.177", "a mod card's empty placeholder row makes no ability (512-slot fight pool, abilitypool.c)"),
-    "bf_soulguard_leave": ("10.6.174", "[Soulguard] against the opponent's bind / deck / hand / drop / damage moves"),
-    "bf_buddy_call": (None, "Buddy Call (1/Fight) from the order zone, buddies in the ride deck"),
-    "bf_items": ("10.6.0", "one Item at a time: exe fact (every Buddyfight Item's Arms row has keyword 4, equipment_deity_arms_rule drops the earlier)"),
-    "bf_arms_events": ("10.6.170", "events 'the unit armed with this card attacks' / 'end of that battle'"),
-    "bf_link_attack": ("10.6.170", "Link Attack (action 922 = power + the cards paid for this cost, event 923)"),
     "kw45_strike_shot": ("10.6.198", "header keyword 45 [Strike Shot] active (his monstrike_e3.c ms3_kw_active; the exe's gate "
                                       "0x140319200 answers 'never' above 34)"),
-    "kw_gate_open": (None, "header keywords 46-99 / 200-255 (the Super keyword marks: Rescue, Blaze, Unite, Wave ...) tested as "
+    "kw47_rebirth": ("10.6.231", "header keyword 47 [Rebirth] active (his vgr_flip.c, fan set VGR-BT01 / D-VGR01; author first: our "
+                                  "Harmony marker moved 47 -> 147, 2026-11-27)"),
+    "kw46_fantome": ("10.6.213", "header keyword 46 [Fantome Skill] active as keyword 0 (his dzbt13_e1.c kw_as0, DZ-BT13; "
+                                  "author first: our Super Harmony mark moved 46 -> 146, 2026-11-27)"),
+    "kw_gate_open": (None, "header keywords 50-99 / 146-255 (the Super keyword marks: Rescue, Blaze, Unite, Wave ...) tested as "
                            "keyword 0 by our hunk in ms3_kw_active (bug-desk 2026-11-26); without it those rows are never active. "
                            "Follows the MODELLED engine (kw_gate_open()), not a version"),
-    "bf_gc_orders": (None, "orders called to GC as guardians by the PRIVATE text rule (mod 1.0.2+ does it with rows: Game.gc_order)"),
 }
 
 
@@ -82,7 +52,9 @@ def installed_engine() -> str | None:
     engine before it is installed (what the game will do after the install)"""
     if os.environ.get("VGSIM_ENGINE"):                   # the same switch as interp.engine_at_least: 10.6.N, N given
         return f"10.6.{int(os.environ['VGSIM_ENGINE'])}"
-    for dll in DLLS:
+    for dll in [d for d in (modelled_dll(),) if d] + list(DLLS):   # 2026-12-01: the author install's DLL in author mode
+        if not dll.is_file():
+            continue
         if dll.exists():
             m = re.search(rb"VGDD2 engine v(\d+\.\d+\.\d+)", dll.read_bytes())
             if m:
@@ -91,6 +63,99 @@ def installed_engine() -> str | None:
 
 
 KW_GATE_MARK = b": keyword 56 (Rescue) is tested as keyword 0"   # make_addon_engine.kw_gate's self-test line, in the DLL
+# engine pieces known by a self-test line the DLL carries (2026-12-01 reset: model what the installed DLL HAS, not a version)
+P2_OWNER_KEY_MARK = b"P2: option 1's owner key"                  # gc1.c g-gaps-9 Chronojet fix (not in vt99 / 1.8.38-T)
+NUM971_MARK = b"number 971 (opponent's rear-guards)"           # gc1.c card-fixer 2026-12-01 (bug 10): number 971
+# gc1.c card-fixer 2026-12-05: action 918 took the player from the executor (+4 = a pointer's high half, I: log "player 32758")
+# -> every AUTO / ACT 918 did nothing in game up to vt107 (Great Flash Iseult, Abd Salam); the fixed DLL holds this line
+AZ918_CTX_MARK = b"918: player from a, context = c"
+# gc1.c card-fixer 2026-12-05: the P2 offer skipped every Heartblaze-layout Stride row (all G units on I:) up to vt107
+P2_HB_MARK = b"P2: a plain Heartblaze row + a live 623"
+# gunits.c 2026-12-04 (bench_heart, 1.8.44-T): the player picks the Legion heart from the game's card list (not in 1.8.43 / vt107)
+HEART_PICK_MARK = b"heart pick: the human player's hidden heart-pick row (1948)"
+SUCCESS_TRIGGER_MARK = b"no raise seen (power %d -> %d, act raise %d)"   # vt109 Success hook: trigger power counts
+# card-fixer's fixed hook (vt111+, 1.8.45-T): its self-test text; with it the hook reads before / after correctly again
+SUCCESS_FIXED_MARK = b"946: 20000 read with a +5000 act = 15000 -> 20000, not 20000 -> 25000"
+GC1_GGUARD_MARK = b"G guardian package: event 1963 / filter 919"   # gc1.c self test (installed by 1.8.43-T, 085416 #144)
+# delete.c card-fixer 2026-12-05 (Super fix list): Stride over a deleted vanguard -> the heart loses the delete (not in vt109)
+DELETE_HEART_MARK = b"delete: a deleted vanguard that becomes a heart loses the delete"
+# gc1.c g-text-only 2026-12-07 (not in vt123 / 1.8.49-T): their self-test lines
+NO_MOVE_MARK = b"1974: the kind-5 card is cut out of a put-into-soul act"      # 1974 / status 625 cannot be locked / put into soul
+RITUAL_X_MARK = b"972: CB 4 - 1 grade 1 card in the drop = 3"                  # number 972 (Luard Ritual X)
+TRIG_ALL_MARK = b"1975: a status that is not a trigger's (cause 1) is not copied"   # 1975 trigger power / critical to all units
+P2_TABLE_MARK = b"P2 table row: card 26414 row #2 found by id + index"   # gc1.c 2026-12-07: P2 offer from the ability table
+#   (user game 1.8.50-T / vt125: Chronojet Dragon Z's 623 was seen but no Stride asked for the cost; engines without this line)
+GYZE_MARK = b"Gyze: ready -> Ultimate Stride offered"                          # gunits.c Gyze gate 1096 + Neon Gyze Strides
+KALEB_CLAN_MARK = b"kaleb: a TD01 card is also Tetsugai (28)"   # kaleb_clan.c (Kaleb's Customs DLC 2026-12-10): card_clan_list hook
+KALEB_931_MARK = b"kaleb: filter 931 NOT printed clan V"   # kaleb_clan.c filter 931 (Kaleb's "different clan than this unit")
+KALEB_FORERUNNER_MARK = b"kaleb: Forerunner - a Tetsugai rides a Tetsugai of another printed clan: event 330"   # kaleb_clan.c 0x14033B0C0 (2026-12-10 user bug)
+KALEB_SOUL_MARK = b"kaleb: action 2793 clears the soul log"   # kaleb_clan.c number 2794 + soul log (condition / action 2793) 2026-12-10
+KALEB_LOWEST_MARK = b"kaleb: filter 932 - the lowest power among its owner's rear-guards (ties pass)"   # kaleb_clan.c 2026-12-10
+KALEB_POINTS_MARK = b"kaleb: point counters (hit +1, max 5, cleared at the end of your turn)"   # kaleb_points.c
+# 2026-12-12 Kaleb report: the exe fires event 24 (attack hits) through fire_event_list; engines before this mark counted it in
+# fire_hook only, so a hit never added a Point Counter in the game
+KALEB_HIT_MARK = b"kaleb: event 24 (attack hits) counted from fire_list_hook (the live attacker's owner)"
+KALEB_KEEPERS_MARK = b"kaleb: two point keepers hold up to 10 Point Counters"   # 2026-12-12: cap = 5 x keepers in the order zone
+KALEB_XACCESS_MARK = b"kaleb: X-Access skips the Stride act (event 2798 to the card)"   # kaleb_xaccess.c
+KALEB_XACCESS_GB_MARK = b"kaleb: X-Access units on RC count for Generation Break"   # kaleb_xaccess.c via gc1_gb_hook
+KALEB_CLANS_MARK = b"kaleb: condition 2794 - units with different clans (a retail Gold Paladin differs from a Tetsugai one)"   # kaleb_clan.c 2026-12-11 (TD01/020)
+KALEB_GORDER_MARK = b"kaleb: action 2795 - one G Order a turn"   # kaleb_clan.c G Orders: condition / action 2795 (2026-12-11)
+KALEB_GORDER_DROP_MARK = b"kaleb: action 2796 unhomes only the face-up G Order (then the game's action 20 keeps it in the drop)"   # 2026-12-12
+KALEB_GORDER_GB_MARK =b"kaleb: a face-up G Order does not count for Generation Break (gc1_gb_hook extra -= 1)"   # kaleb_clan.c via gc1_gb_hook
+T1B_MARK = b"1976: Neon Gyze in the G zone -> the trigger [Power] is replaced"  # gc1.c Neon Gyze trigger replacement + Gyze stays
+# gc1.c 2026-12-07 (user game vt125: Neon Gyze dropped the trigger [Power] but bound nothing): 1976 keyed on the trigger zone card
+T1B_KEY_MARK = b"1976: a trigger status without a granting card is keyed on the trigger zone card"
+# gc1.c 2026-12-07 (user: G-BT13/003 The Purge had drive 0 at GB3, vt125): action 918 in a CONT also for stat 23 (drive)
+PZ_DRIVE_MARK = b"918 CONT: drive (stat 23) = 3 cards x 1, G-BT13/003 The Purge"
+# gc1.c 2026-12-07 G-BT14/005 Chronovisor Heritage: action 1977 (additional turn, ride phase skipped) + condition 1097
+HERITAGE_MARK = b"1977: the queued turn skips its ride phase (+0x29 = 1), condition 1097 on that turn only"
+# gc1.c 2026-12-07 (High Flame follow-up): status 168 asked with the striding G unit at the exe's four Stride sites, so a filtered
+# free Stride (312 + replace pair) matches the named G unit (engines without it: a filtered 168 never matches)
+FS_CARD_MARK = b"168: a filtered free Stride is asked with the striding G unit (G-BT13/073 High Flame, Overlord)"
+# vgdd2_engine.c circle_hook 2026-12-07: header circle 24 = face down in the G zone (G-EB03/019 Gaoield's CONT; was circle 6 = hand)
+GZ_DOWN_MARK = b"circle 24: a face-down G zone card's CONT works (G-EB03/019 Gaoield)"
+# bt17.c 2026-12-07 (parked rows round): G-CB05/S52B / S52W Loretta in the LB4-with-3-or-less list (checked in gc1.c's self test)
+LORETTA_S52_MARK = b"LB4 enabler: G-CB05/S52B / S52W Loretta (bt17.c, = G-CB01/031B)"
+# gc1.c 2026-12-07 (Zeroth Dragons' "remove your G zone"): FightActRemoval puts G units out of the game (card_valid_in_zone
+# detour); engines without it put a removed G unit back into the G zone face up (its home, AppendCard 0x14032c120)
+ZEROTH_OUT_MARK = b"164: a G unit removed from the game goes out (ePosition 15), not back to the G zone face up"
+GYZE_LIST_MARK = b"Gyze: Neon Gyze is added to the Stride select list once (the game's can-activate still checks it)"   # gunits.c 2026-12-08
+GYZE_COND_MARK = b"1096: the Gyze gate answers the Stride row's condition (the Stride list's can-activate asks it)"   # gc1.c 2026-12-08
+RACE_NOT_MARK = b"930: NOT race V - a Zeroth Dragon fails, any other card passes (701 call ban refuses it)"   # gc1.c 2026-12-08 (Gyze call ban)
+GZONE_BIND_MARK = b"49: a G unit bound goes to the bind zone (ePosition 14), not back to the G zone face up"   # gc1.c 2026-12-08 (Neon Gyze #4)
+VALEOS_LOCK_MARK = b"1992 Valeos: a live 636 -> power / boost / attach sums 0, guard kept (G-BT13/013)"
+
+
+def engine_piece(mark: bytes) -> bool:
+    """a G engine piece with self-test line `mark`: in a modelled DLL (author install / VGSIM_ENGINE_DLL) only when the DLL holds
+    the line; without one, the G test engine source (VGSIM_G_TEST=1) has every piece"""
+    if os.environ.get("VGSIM_ENGINE_DLL") or os.environ.get("VGSIM_POOL", "").strip().lower() == "author":
+        return _dll_has(str(modelled_dll()), mark)
+    from . import interp                                 # (tests patch interp.g_test)
+    return interp.g_test()
+
+
+@lru_cache(maxsize=None)
+def dll_version(path: str) -> int:
+    """the highest "10.6.N" in a DLL (N), per path: unlike interp.engine_at_least it follows VGSIM_ENGINE_DLL switches
+    within one process (the oracle replays each recording on the engine of its day)"""
+    import re
+    p = Path(path)
+    try:
+        return max(int(x) for x in re.findall(rb"10\.6\.(\d+)", p.read_bytes())) if p.is_file() else 0
+    except ValueError:
+        return 0
+
+
+def modelled_version() -> int:
+    d = modelled_dll()
+    return dll_version(str(d)) if d else 0
+
+
+@lru_cache(maxsize=None)
+def _dll_has(path: str, mark: bytes) -> bool:
+    p = Path(path)
+    return p.is_file() and mark in p.read_bytes()
 
 
 def modelled_dll() -> Path | None:
@@ -105,7 +170,7 @@ def modelled_dll() -> Path | None:
 
 @lru_cache(maxsize=1)
 def kw_gate_open() -> bool:
-    """keywords 46-99 / 200-255 active (bug-desk 2026-11-26): the G test engine (VGSIM_G_TEST=1: g-engine's gc1_kw_active)
+    """keywords 50-99 / 146-255 active (bug-desk 2026-11-26): the G test engine (VGSIM_G_TEST=1: g-engine's gc1_kw_active)
     or a modelled DLL built with make_addon_engine.kw_gate; closed otherwise, as the game (0x140319200: > 34 never active)"""
     if os.environ.get("VGSIM_G_TEST", "") not in ("", "0"):
         on, why = True, "G test engine (gc1_kw_active)"
@@ -114,7 +179,7 @@ def kw_gate_open() -> bool:
         on = bool(dll and dll.is_file() and KW_GATE_MARK in dll.read_bytes())
         why = f"{dll}" if dll else "no engine DLL"
     import sys
-    print(f"vgsim keyword gate: {'OPEN' if on else 'CLOSED'} for keywords 46-99 / 200-255 ({why})", file=sys.stderr)
+    print(f"vgsim keyword gate: {'OPEN' if on else 'CLOSED'} for keywords 50-99 / 146-255 ({why})", file=sys.stderr)
     return on
 
 

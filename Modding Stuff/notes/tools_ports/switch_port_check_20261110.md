@@ -862,3 +862,135 @@ Backup: switch_codemod/subsdk9_before_port2_1112.bak. Checker (stock_check.py) a
 - Eden's save was NOT renumbered (renumber_fc02_dzbt12.py migrated only the PC save): Eden decks saved before 2026-11-13 with FC02 /
   DZ-BT12 cards (old ids 18001-18610) now point at collab cards. Not touched.
 - Not ported: the PC's fight-start reset of collab notes (turn-keyed, only matters if a fight ends on the turn number a note was made).
+
+## 2026-12-05 restart: bake from the I: install (user: "use I:// version as it has the most content")
+- Source changes from our old mods/ test_mods to I:\Dear Days 2 Author (DZ-BT13.3.2 + add-on 1.8.44): the package writes every
+  file into the archive (one appended pack 53; 57,387 new + 4,391 changed entries, 46 GB, mostly art). fanmod/backup/data.lpkg.orig
+  = the retail index (packs 0-52 untouched), so diff current vs orig by KNOWN paths (card tables, 84 ability tables, card_text);
+  no need to recover the 61k path hashes.
+- New dry run tools/switch_port/install_check.py -> output/switch/install_check.json: 8,705 new cards + 859 changed retail cards;
+  7,791 pass the Switch gate, 1,773 blocked. Name parts taken from the install's card_text column 12 (stock_check.PARTS was our
+  old list: 540 false blocks). ids_in_code reads the package source/engine + Modding Stuff/engine/src.
+- Biggest blockers (cards unlocked by one code): G engine (gunits.c action 1948 + circle 22 = G zone / Stride: 113+113; gc1.c 918 111,
+  1077 39, 1074 21, 911/913/914/915/919), 'handled in code' 120, Legion 1093 (73, fixed below), 1963 (44), author 1350 lookback.c (21),
+  author event 750 (18).
+- Code mod renumbers: Legion "your vanguard is in Legion" 1013 -> 1093 (legion.cpp/.hpp; 1013 = author's Bomb GC, NOT on Switch);
+  names.cpp number 141 Mujinlord id 30101 -> 18201. stock_check _COND 1013 -> 1093. Number-block sweep (author "Numbers of" headers
+  vs CODE_MOD): every other code still belongs to the same file the port came from. Scratch backups of the two .cpp in that session.
+- NOT done yet: bake.py card source switch (rows/text/art from I: instead of test_mods), new code mod not installed in Eden,
+  Eden decks hold pre-renumber ids, switch_codemod/ is untracked in git.
+
+## 2026-12-05 later: bake_install.py + keyword gate
+- tools/switch_port/bake_install.py = bake from I: (install_check.check() pass list; retail base = I:'s retail index; changed
+  retail cards that pass get I: master row + rows + text, blocked ones stay retail; text columns 0-11 per card + column 12
+  whole; races = common.mbb section 9 from I:; DLC grants = I: grant, else 4 if in an I: pack / deck recipe or a playable
+  type (not 23 crest / 28 Imaginary Gift); 21 shop packs by code from I: tables; trial decks + fighters as before).
+  Output output/switch/DD2 Mod Cards I (old "DD2 Mod Cards" kept as rollback). verify.py: no problems (tables).
+- install_check gate added: master fields vs retail (race = data when I: names it), non-retail text badges (TEXT_ICONS ->
+  words), rows naming cards not on Switch (fixpoint), vintage G units (no gunits.c), Legion heart-pick rows (action 1948 at
+  row +0x50C) DROPPED (Stride-only).
+- NEW keywords.cpp (group "keywords"): thunk 0x34e4a0 (PC 0x1403191f0, only caller 0x86048 b) Jump4 -> KwActive: keywords
+  45-47 / 50-99 / 146-255 asked as 0 (PC ms3_kw_active + kw_gate). The keyword test fn = 0x34e4b0 (PC 0x140319200, frame
+  0x660, `cmp w8,#0x22; b.hi` = not active). Gate: header keywords no longer block (they act as on PC). Built subsdk9 154,076 B.
+- Pass count 6,940 of 9,564 (new + changed). Next engine work by yield: G units in vintage 348 (gunits.c: deck builder
+  0x140366870, is_g 0x140277770, recipe 0x1402879a0, stride 0x1401332f0, editor 0x140360c50 / tab cycle 0x140368170 - none
+  mapped yet; Switch fn 0x3b0650 uses table 0x8a sections 0xf + 0xe, DeckCustom offsets differ from PC), nations 7/8 401
+  (collabnat.c page; retail flag table has 16 entries so 7-10 draw nothing, no crash), handled-in-code 112, gc1.c 918 (72) /
+  1077 / 1074 / 911-919.
+- Art: full run is CPU-bound (~3.6k files / 45 min with other jobs running); cache = "DD2 Mod Cards I.art_cache.json".
+
+## 2026-12-05 evening: synced to Eden + nation 7/8 page map (in progress)
+
+- Art bake done (30,659 card art files); re-bake with the current gate: **6,940 cards** (6,139 new, 801 changed retail),
+  verify.py "problems: none" (pass the folder: `verify.py "output/switch/DD2 Mod Cards I"`, no argument = the OLD folder).
+  801 "without art" = exactly the changed retail cards (keep Switch art); 350 without a grant = 345 retail + 5 tokens.
+- Eden backed up to `H:\dd2_eden_backup_20261205\` (DD2 Mod Cards 16,158 files + DD2 Code Mod), then /MIR synced
+  `DD2 Mod Cards I` -> Eden `DD2 Mod Cards` and the keyword-gate subsdk9 (154,076 B) + main.npdm -> DD2 Code Mod/exefs.
+  The /MIR removed old-build files of cards the stricter gate now blocks (e.g. DZ-BT09/SEC02 illust).
+- Nations 7/8 (401 cards blocked only by nation; 16 Touken has no showcase on PC either, stays blocked). Switch map:
+  - flag_draw 0x2a1ef0 (table 0xdf8a8c [16], no bounds check), flag_size 0x2a1fa0 (skips 7-10), second flag-like
+    table 0xdf8acc used by 0x2a2010; emblem_draw 0x2a3010 / emblem_size 0x2a3130 (table 0xdf8c0c, -1 = skip).
+  - sprite draw tail 0x72a4 -> 0x41dd20 returns at once for sprite -1: nations 7/8 = blank flags, harmless; a sprite
+    past the sheet is NOT checked (only add flag sprites with the icon sheet).
+  - page draw 0x3c39e0 (via 0x3c30f0, vtable slot 0x11f23b0) -> portrait piece 0x3c3c20, detail 0x3c40c0, list 0x3c4f20.
+  - per-item nation int[6] {1..6} at 0x197c210, only load: GOT 0x1259f78 at 0x3c55f0 (item draw);
+    portrait base int[6] {0,2,4,6,8,10} at 0x197c228, only load: GOT 0x1259f70 at 0x3c3f04. Redirect both GOT slots
+    to int[8] arrays (portrait -1 for 7/8).
+  - PC cursor sites are all item+1, so items 6/7 = nations 7/8 with no hook (check the Switch copies still).
+  - reserve(page+0x45d0, 6) at 0x3c2958 (`mov w1,#6`, in 0x3c28c0); the ScrollList count store (PC [rbp-0x49]=6 at
+    0x14037777f) NOT found yet on Switch: next step.
+  - data: nationselect_cardlist.tbb (Switch = I: = 6 sections of 4 u32) -> bake appends sections 6/7 with the author's
+    showcase ids 7 {19501, 19511, 19601, 19715}, 8 {20401, 20451, 20202, 20501} (assert they pass); common.mbb
+    sections 4/5 rows 7/8 from I: (bake overlays only section 9 today); deck_menu.tbb tbb section 2 rows 7/8 exist.
+  - win stats (PC 0x140041300) not mapped on Switch yet.
+  - more (same evening): the item draw 0x3c4f20 gets the PAGE and loops x27 < [page+0x138] (count). Page ctor
+    0x3c5db4 zeroes +0x128/+0x130/+0x138. Init 0x3c28c0: reserve(page+0x45d0, 6) then creates `capacity` entries
+    (stride 0x28 at [page+0x45e8], size/capacity at page+0x45dc/+0x45e0), reserve(page+0x4600, 3) next. At
+    0x3c2bb0 `bl 0x440d0(page+0x2c0, page+0x130, 0, 0, 0xc)` then per-cell positions 0x44434(page+0x2c0, i, 0, pos)
+    UNROLLED for i = 0..5 (0x3c2c34 .. 0x3c2e58, sprites 0xb3 / 0xbb): cells 6/7 get no position unless added. The
+    writer of the count at page+0x138 is still unknown (0x440d0 / the 0x2f45f0 list helpers are the suspects).
+    Switch's page is not a 1:1 copy of PC's (no `[rbp-0x49]=6` struct), so this needs a Ghidra pass, not byte hunting.
+  - Upgraded retail faces on I: (415 files, 222 cards) are LTXF (PC retail texture format), not 2NBF/DDS: not baked, Switch shows its retail face. Needs an LTXF decoder in xtx.py to bake them.
+
+## 2026-12-05 night: G units in vintage (gunits.cpp)
+
+- Switch sites (all checked against PC gunits.c's):
+  - ride deck check 0x3b2160 (menu, card) = PC 0x140366870 (combination count menu+0xd6b4 = PC +0xd2bc, table 0x8a/0xf,
+    list menu+0xc09c stride 0xc). Called from the editor add 0x3af3a0 (section 2 path: 0x3b1870 / 0x3b1f80 / 0x3b2070 refuse
+    checks, then 0x3b2160 must say yes, add 0x3a3ef0).
+  - DeckCustom G fields = PC + 0x3F8: section +0xd698, G flag +0xd69c, format +0xd6a0 (2 = vintage); cursor +0xd4e0
+    (PC +0xd0e8); G entry count +0xc144 (PC +0xc14c). Tab enable 0x45f50 = PC 0x140073d60 (cursor, enable, tab), tab count
+    0x461f0 = PC 0x140073490. Standard unlock site 0x3b1e14 (strb flag, enable tab 2). Tab cycle 0x3ac210 = PC 0x140368170
+    (only caller 0x3ad02c after button 0x40000 on 0x2b1610).
+  - Stride check 0x128f90 = PC 0x1401332f0 (status list fighter+0x9a10, G list +0x744 / +0x750, face up 0x1011f8);
+    vintage = game (0x1996b10) +0x6A4 == 2 (as PC, seen at 0x10fe74).
+  - card data 0x1989158, has_id 0xca68, info 0xca0c (+0x10 = master row) - from 0x29c55c / 0x29c38c (is G = type 0x16).
+- gunits.cpp: AllowedHook (trampoline, vintage G unit -> yes), tab cycle + Stride check replaced whole (Jump4). Installed
+  from exl_main (the editor runs before any fight), logged on the first condition call ("G units in vintage: ..."); no
+  off_gunits kill switch (sd not mounted at boot). Stride onto a Legion vanguard refused in vintage (shortcut, PC needs the
+  hearts + rule-check skip). G guard / Stride list hide / vintage recipe G decks / 5th-copy popup not ported.
+- Gate: a vintage G unit passes when it has a kind 8 (Stride) row; 159 without one (G guardians) stay blocked.
+  7,332 pass (was 6,940). subsdk9 156,086 B (backup deploy/subsdk9_before_gunits_1205.bak).
+
+## 2026-12-05 late: "port everything to get G fully working" - rounds A-C
+
+- Gate fixes first: install_check PACKAGE_ENGINE = newest `Install - *` folder (1.8.44-T -> 1.8.45-T rename had emptied the
+  code scan: 42 cards passed wrongly) + assert > 50 sources; G engine tree output/engines/engine_g_test added to the scan
+  (false hits 1917/1935/1937/1946/9012 -> NOT_IN_CODE); INSTALL_ICONS from the package's data/icons/icons.json + ours at
+  his last +1..+4 (67 G Guardian, 68 Ultimate Stride, 69 GB4, 70 GB8 on 13.3.2): the old TEXT_ICONS turned the author's
+  60-62 Imaginary Gift badges into "[G GUARDIAN]". bake_install uses INSTALL_ICONS.
+- Round A (gc1.cpp, group "gc1"): filters 906 / 907 / 908 / 911 / 912 through filters.cpp's three hooks, conditions 1074 /
+  1077 (battle +0xbc8 attacked list, +0xbfc / +0xc08 hit flags = PC; Switch 0x14899c / 0x1489c4).
+- Round B: action 918 with a selector (query 0x8bc90 + collector, copy re-dispatched through legion.cpp EffHook's Orig via a
+  lambda); rows with no selector / other stats stay blocked ("action 918 without a selector", 21 cards).
+- Round C (gunits.cpp): native G guard = circle 22 in filters.cpp CircleHook (G zone 0x12, face down, first copy, owner not
+  turn player game+0x33D8, gguard_available: vanguards record+0x2C >= 3, face-down non-Stride card, <= 3 face up), circle 23
+  face up in G zone, Stride list hide on FightStrideStep update 0xbcb24 (vtable 0x11d4eb8 slot 39; player step+0x194),
+  find ability 0x106610 (card, kind, index) = PC 0x140115710. Gate: circles 22 / 23 handled, no-Stride-row rule removed.
+- Passing: 7,297 (fixed gate) -> 7,450 (A) -> 7,556 (B) -> 7,671 (C). subsdk9 160,885 B. Eden: 7,556 + round A/B synced,
+  round C syncing. All untested in game.
+- Bake helper: output/switch/bake_and_sync.ps1 (bake -> verify -> sync cards + code mod, stops when verify reports problems).
+- Round D (same night): event 1963 (G guardian cost discard: events.cpp DiscardActHook, act flags 0x100, resolving row circle 22,
+  source without a Stride row; dispatcher default matches), filter 919 (no Stride row), zone lows 0xE4 / 0x1A4 (filters.cpp
+  ZoneHook: the game's 0x12 then q+0x5FE / q+0x633, both offsets read in the Switch zone-low cases 5 / 0x65), Time Leap
+  (gc1.cpp: action 914 via legion.cpp EffHook, filters 905 / 915; reset when the turn number goes back). 7,777 pass.
+  subsdk9 164,242 B.
+- Kept blocked on purpose: master clan 1 (Cray Elementals, 22 G cards): no retail card has clan 1, the value indexes the clan
+  logo sheet with no bound on Switch (PC needed cardfilter.c's sprite guard after the Touken crash). Touken (nation 16 /
+  clan 27, 147): nation page work, PC lists it nowhere either.
+- G still blocked (822 at the start of round D): handled in code (per-card gc1.c lists, ~30), events 1955 / 911 / 914 / 954 /
+  958-959, actions 919 (Engorge) / 915 / 1949 / 1972 / 1944 / 1968, numbers 951 / 954 / 959 / 963, active values 8 / 20000,
+  action 918 without a selector (21), cond 1094 / 1080 / 1013, Stride onto Legion hearts, vintage recipe G decks.
+
+## G round E (2026-12-06)
+I: is now 1.8.46-T (condition 1095 = GB count). The gate went from 7,679 (new I: rows) to 8,111 passing.
+- cond 1095: the game's GB count, Switch 0x169c30(fighter, card, n) = PC 0x140169670 (check word 0x52801761 at +0x20). Shortcut: PC's 946 "regarded as G units" not added.
+- cond 1094: this ability's store results, store query Switch 0x1472b0 = PC 0x14014c770 (words 0xd101c3ff, +0x20 0xb9800c68).
+- cond 1078 + action 919 Engorge + event 915 (marker 0x103 = your other unit).
+- events 1955 / 1967: Unstride step Switch 0xd93dc = PC 0x1400f5e10 (words 0x39447008, 0x340002c8, +0xa8 0xb944c408), events.cpp UnstrideHook.
+- events 911 / 913 / 914: from history.cpp g_hist_events (turn-list type 18; store kinds 0 / 0x11 bind -> hand).
+- numbers 951 / 954 / 958-962 / 963 / 964 (gc1.cpp Gc1Number, from cost.cpp NumberHook): synthetic selector 0x470002 face-up G zone.
+- filter 913 (not / is chosen in select N), action 915 (= action 236 with the first chosen card's id).
+- bt17.cpp LB_IDS + the 16 G LB4 enablers.
+- Gate audit: 68 false "handled in code" ids -> NOT_IN_CODE (17600 Glendios = colour only, unlocked 29 cards); the G units only named in gc1.c Stride-cost lists -> NOT_IN_CODE. Fenrir 22671 stays blocked (needs the revelation veto).
+- Still blocked (biggest): nation 7/8 page (401), handled in code 30, clan 1 (26), cond 1350 lookback (21, author's), rarity 16 (20), active_value 8 (16), action 1949 Success (14, needs a power read on the status-append path), 918 without selector (11), 1972, 1968, 1944, filter 903.

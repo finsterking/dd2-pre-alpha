@@ -1,0 +1,89 @@
+{
+  "code": "G-EB02/034",
+  "id": 26034,
+  "base": "BT09/088",
+  "ability_table": "BT09",
+  "name": "Body Faction, Maox",
+  "name_jp": "肉体派 マオッシュ",
+  "reading_jp": "肉体派 マオッシュ",
+  "flavor": "",
+  "illustrator": "麻谷知世",
+  "art": "../../art/printed/G-EB02_034_en.png",
+  "art_jp": "../../art/printed/G-EB02_034_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17203#0",
+      "_note": "Super mod row G-EB02/034#0 (their card 17203), imported as is; remapped triggers[0].event = 946, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 26, triggers[0].filter_value = 20000, steps[0].effects[0].action = 88, steps[0].effects[0].amount = __STATE3__, steps[0].effects[0].duration = 1, steps[0].effects[0].target = 0x210000, steps[0].effects_count = 2, steps[0].effects[1].index = 1, steps[0].effects[1].action = 1949, steps[0].effects[1].target = 0x210000, steps[0].effects[1].amount = 0",
+      "set": {
+        "triggers[0].event": 946,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 26,
+        "triggers[0].filter_value": 20000,
+        "steps[0].effects[0].action": 88,
+        "steps[0].effects[0].amount": 2,
+        "steps[0].effects[0].duration": 1,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects_count": 2,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].action": 1949,
+        "steps[0].effects[1].target": "0x210000",
+        "steps[0].effects[1].amount": 0
+      },
+      "text": "{AUTO}{{RC}}:Success 20000(When your rear-guard's {i:11} becomes 20000 or greater, this unit becomes successful until end of turn)",
+      "text_jp": "{AUTO}【{RC}】：達成20000（あなたのリアガードがパワー20000以上になった時、そのあなたのターン中、このユニットを達成状態にする）",
+      "_hand": true
+    },
+    {
+      "from": "super:17203#1",
+      "_note": "Super mod row G-EB02/034#1 (their card 17203), imported as is",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "_close": "INEXACT: the granted / scheduled row is left out (its Super row was flagged)",
+      "text": "{AUTO}{{RC}}{1/TURN}:When this unit boosts ({i:38}), until end of turn, this unit gets \"{AUTO}:When this unit is retired from {RC} during your end phase, draw a card. Then, if it is retired while successful, you may put this card on the bottom of your deck.\".",
+      "text_jp": "{AUTO}【{RC}】{1/TURN}：このユニットがブーストした時、そのターン中、このユニットは『{AUTO}：エンドフェイズにこのユニットが{RC}から退却した時、１枚引く。さらに、達成状態で退却したら、このカードを山札の下に置いてよい。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 203,
+        "kind": 0
+      },
+      "_note": "successful (Success, G-TCB02) marker row: keyword 203",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "geb02_034",
+    "base_score": 209
+  }
+}

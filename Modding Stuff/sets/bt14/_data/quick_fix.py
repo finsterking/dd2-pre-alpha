@@ -17,7 +17,7 @@ GAME = HERE.parents[3]
 PIPE = HERE.parents[2] / "tools" / "mod_pipeline"
 PY = [sys.executable, "-E", "-X", "utf8"]
 MOD_ID = "vintage_bt14"
-MOD = GAME / "mods" / MOD_ID / "mod.json"
+MOD = GAME / "Modding Stuff" / "source" / "mods" / MOD_ID / "mod.json"
 
 
 def run(*cmd, cwd=HERE):
@@ -41,7 +41,7 @@ def main():
     run("coverage.py")
     run("build_mods.py", version)
     run("check_refs.py")              # a missing scheduled / granted row crashes the game
-    cards = GAME / "mods" / MOD_ID / "data" / "cards.json"
+    cards = GAME / "Modding Stuff" / "source" / "mods" / MOD_ID / "data" / "cards.json"
     pack = HERE.parent / "pack"
     with tempfile.TemporaryDirectory(prefix="bt14_pack_") as assets:
         only = Path(assets) / "cards_of_pack.json"
@@ -58,6 +58,9 @@ def main():
             "--assets-out", assets, cwd=PIPE)
     run(str(PIPE / "replace_pack_art.py"), "--mod", MOD_ID, "--code", "BT14", "--logo", str(pack / "bt14_logo.png"),
         "--art", str(pack / "bt14_pack.png"), "--rates-from", "BT09", cwd=PIPE)
+    if os.environ.get("QUICK_FIX_NO_INSTALL"):      # build only (as bt11 / fc02): shared + install left to the caller
+        print("bt14 built with its pack; make_shared_assets + quick_install left to the caller")
+        return
     run(str(PIPE / "make_shared_assets.py"), cwd=PIPE)
     run(str(PIPE / "quick_install.py"), "--changed", MOD_ID, "shared", cwd=PIPE)
     print(f"\nBT14 {version} is in the game ({time.time() - t0:.0f} s). Checklist: {HERE / 'coverage.md'}")

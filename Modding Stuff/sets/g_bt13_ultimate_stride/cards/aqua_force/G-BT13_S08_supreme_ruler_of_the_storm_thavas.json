@@ -1,0 +1,72 @@
+{
+  "code": "G-BT13/S08",
+  "id": 25928,
+  "base": "BT09/002",
+  "ability_table": "BT09",
+  "name": "Supreme Ruler of the Storm, Thavas",
+  "name_jp": "嵐の覇者 サヴァス",
+  "reading_jp": "嵐の覇者 サヴァス",
+  "flavor": "",
+  "illustrator": "伊藤未生",
+  "art": "../../art/printed/G-BT13_S08_en.png",
+  "art_jp": "../../art/printed/G-BT13_S08_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 1,
+    "race2": 0,
+    "rarity": 9,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17054#0",
+      "_note": "Super mod row G-BT13/012#0 (their card 17054), imported as is; remapped steps[1].effects[1].cond_filter = 8, steps[1].effects[1].cond_filter_value = 50",
+      "set": {
+        "steps[1].effects[1].cond_filter": 8,
+        "steps[1].effects[1].cond_filter_value": 50
+      },
+      "text": "{AUTO}{{VC}}:When your G unit {i:30}, choose up to one card from your hand, call it to {RC}, choose one of your rear-guards, until end of turn, it gets \"{CONT}{{RC}}:Resist\", and if that rear-guard has the wave ability, it gets \"{CONT}{{RC}}:This unit can attack from the back row.\".",
+      "text_jp": "{AUTO}【{VC}】：あなたのＧユニットが{i:30}した時、手札から１枚まで選び、{RC}にコールし、あなたのリアガードを１枚選び、そのターン中、『{CONT}【{RC}】：抵抗』を与え、さらに、そのリアガードが連波能力を持つなら、『{CONT}【{RC}】：このユニットは後列からアタックできる。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:17054#1",
+      "_note": "Super mod row G-BT13/012#1 (their card 17054), imported as is; remapped keyword = 16, steps[0].conditions[2].kind = 0, steps[0].conditions[2].count = 0, steps[0].conditions[2].count_compare = 0",
+      "set": {
+        "keyword": 16,
+        "steps[0].conditions[2].kind": 0,
+        "steps[0].conditions[2].count": 0,
+        "steps[0].conditions[2].count_compare": 0
+      },
+      "text": "{AUTO}{{RC}}{1/TURN}{GB:2} Wave-1st or 4th time (Active during the specified battles of each turn):[{CB:1}] At the end of the battle that this unit attacked, you may pay the cost. If you do, {STAND} this unit.",
+      "text_jp": "{AUTO}【{RC}】{1/TURN}{GB:2}連波-１回目か４回目（各ターンの指定されたバトルで有効）：[{CB:1}]このユニットがアタックしたバトルの終了時、コストを払ってよい。払ったら、このユニットを{STAND}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:17054#2",
+      "_note": "Super mod hidden row G-BT13/012#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:17054#3",
+      "_note": "Super mod hidden row G-BT13/012#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_printing_of": "G-BT13/012"
+}

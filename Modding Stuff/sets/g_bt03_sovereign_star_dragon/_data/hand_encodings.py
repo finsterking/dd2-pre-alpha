@@ -220,4 +220,38 @@ HAND['G-BT03/030'][0] = {**HAND['G-BT03/030'][0], "_close": 'WAITING on E6 (begi
 HAND['G-BT03/031'][0] = {**HAND['G-BT03/031'][0], "_close": 'WAITING on E6 (beginning-of-damage-step event; gfix-engine PARKED it 2026-11-21); the +2000 part works'}
 
 # 2026-11-21 gfix-sets-a ROUND 2: 018 Keios #1 is the deleted / locked reminder text (engine groups B0), not an ability
-HAND['G-BT03/018'][1] = {**HAND['G-BT03/018'][1], "_close": "reminder (deleted / locked rules text): not an ability, no row needed"}
+# g-gaps-7 2026-11-30: NOT reminder text - the printed 2nd ability "[AUTO](VC) attacks a vanguard: +2000 until end of that battle"
+# (DingDongDB line 3; the reminder joins #0 in fix_texts.py). Row: helper h-bt1x, forced test test_g_gaps_bt03_20261129.
+import g_gaps_rows as _GB03   # noqa: E402
+HAND['G-BT03/018'][1] = {k: v for k, v in _GB03.ROWS["G-BT03/018"][1].items() if k != "text"} | {"_close": "exact (retail event 12 + action 1 duration 2)"}
+
+# 2026-11-26 c3-builder-b (commander's chooser round): "choose any number of locked cards, unlock them" - the Super row's
+# "any number" select (number -65535) had no chooser 256, so EVERY locked card was unlocked without a choice (the G-BT10
+# Engorge finding). chooser 256 = the player chooses (SP S-copies follow via make_sp)
+HAND['G-BT03/002'][1] = {**HAND['G-BT03/002'][1],
+                         "set": {**HAND['G-BT03/002'][1].get("set", {}), "steps[0].selects[0].chooser": 256},
+                         "_close": "exact (chooser 256 on the 'any number' unlock select, c3-builder-b 2026-11-26)"}
+
+# ---- 2026-12-11 spec-move: rows that 2026-12-07/08 sessions (the Legion condition 1013 -> 1093 renumber, the gc-grant review stage_gc_grant.py) wrote into the SPECS only, so a FULL run_set
+# (apply_preview / apply_same_shape / apply_hand) undid them (G-BT06, G-CHB01, G-EB02 on 2026-12-11). Copied as they are from
+# the specs that 1.8.54-T shipped (fix_card.py --parity: same), so a full rebuild gives the same rows. Fix these rows HERE.
+HAND.setdefault("G-BT03/053", {})[0] = {'from': 'super:5489#0',
+ '_note': 'Super mod row G-BT03/053#0 (their card 5489), imported as is; remapped steps[0].conditions[0].filter_value = 410, '
+          "steps[0].conditions[1].kind = 1013 2026-12-07: Legion condition 1013 -> 1093 (1013 = the author's Bomb-GC count "
+          'since his 10.6.185; renumber_cond_1013 missed this flat spec value)',
+ 'set': {'steps[0].conditions[0].filter_value': 410, 'steps[0].conditions[1].kind': 1093}}
+HAND.setdefault("G-BT03/077", {})[0] = {'from': 'super:5677#0',
+ '_note': 'Super mod row G-BT03/077#0 (their card 5677), imported as is; remapped steps[0].selects[0].filter_value = 31607 | '
+          "2026-12-07 night gc-grant review: steps[0].effects[1] (88 = the called Crows' 'retired from GC -> deck bottom') "
+          "emptied (action 0): a G guardian's / guardian's action-88 grant to another unit dies once the guardian leaves the "
+          'GC (replay 165938 Kundalini G-FC03/047; vgsim Engine.grant_alive) and guardians leave at the retire stage; retail '
+          'never grants from the GC to another unit (all GC grants target the guardian itself, DZ-BT06/048)',
+ 'set': {'steps[0].selects[0].filter_value': 31607,
+         'steps[0].effects[1].action': 0,
+         'steps[0].effects[1].target': 0,
+         'steps[0].effects[1].amount': 0,
+         'steps[0].effects[1].duration': 0,
+         'steps[0].effects[1].cond_kind': 0,
+         'steps[0].effects[1].cond_count': 0},
+ '_close': "INEXACT: the called Crows' 'retired from GC -> deck bottom' is not built (a GC -> other unit grant cannot fire in "
+           'game; parked); the rest exact'}

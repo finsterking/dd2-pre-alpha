@@ -27,13 +27,21 @@
   "copies": 4,
   "abilities": [
     {
-      "from": "D-BT05/039#1",
+      "from": "super:15711#0",
+      "clear": [
+        "steps[0].effects[1]"
+      ],
       "set": {
-        "keyword": 0
+        "steps[1].conditions_count": 1,
+        "steps[1].conditions[0].kind": 7,
+        "steps[1].conditions[0].zone": 1966080,
+        "steps[1].conditions[0].filters": 0,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 1,
+        "steps[1].selects[0].number": "0x10001"
       },
-      "_fallback": true,
-      "_note": "text only: Super row 15711#0 flagged",
-      "_close": "INEXACT: text only (action 905 amount 1 / -9: no mapping)",
+      "_note": "Super row 15711#0 (placed on RC, discard a grade 1 or less: reveal 3, one to hand, the rest to the drop)",
+      "_close": "INEXACT: 'one of the cards with the LOWEST grade' is not checked (any revealed card; their 905 amount2 -9 = lowest grade, no piece; the template's 959 took every revealed card)",
       "text": "{AUTO}:[Choose a grade 1 or less card from your hand, and discard it] When this unit is placed on {RC}, you may pay the cost. If you do, reveal three cards from the top of your deck, choose one of the cards with the lowest grade from among them, put it into your hand, and put the rest into your drop zone.",
       "text_jp": "{AUTO}：[あなたの手札からグレード１以下のカードを１枚選び、捨てる]このユニットが{RC}に登場した時、コストを払ってよい。払ったら、あなたの山札の上から３枚公開し、その中のグレードが最も低いカードから１枚選び、手札に加え、残りのカードをドロップゾーンに置く。",
       "_hand": true

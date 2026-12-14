@@ -1,0 +1,114 @@
+{
+  "code": "G-CHB03/013",
+  "id": 24413,
+  "base": "BT02/003",
+  "ability_table": "BT09",
+  "name": "Maltreat Shade",
+  "name_jp": "マルトリート・シェイド",
+  "reading_jp": "マルトリート・シェイド",
+  "flavor": "",
+  "illustrator": "KAZTO FURUYA",
+  "art": "../../art/printed/G-CHB03_013_en.png",
+  "art_jp": "../../art/printed/G-CHB03_013_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 20,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 20,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15898#0",
+      "_note": "Super mod row G-CHB03/013#0 (their card 15898), imported as is",
+      "text": "{AUTO}:Hollow (When this unit is placed on {RC}, you may have it become hollowed. If you do, retire it at the end of turn)",
+      "text_jp": "{AUTO}：亡霊（{RC}に登場時、亡霊状態にしてよい。そうしたら、ターン終了時に退却）",
+      "_hand": true
+    },
+    {
+      "from": "super:15898#1",
+      "set": {
+        "steps[0].conditions[1].kind": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 0,
+        "steps[1].conditions[0].kind": 28,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].subject_value": 0,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 0,
+        "triggers[0].event": 412,
+        "steps[0].conditions[1].zone": 0,
+        "steps[1].selects_count": 1,
+        "steps[1].selects[0].zone": "0x70003",
+        "steps[1].selects[0].number": "0x10001",
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].amount": 0
+      },
+      "_note": "Super row 15898#1 on event 412: GB1 Nightrose VG, this card to the deck bottom -> CC1; CC1 in the retail shape (select 0x70003 + action 6 on 0x1b, step 1)",
+      "_close": "INEXACT (shortcut, as G-BT06/019): a hollowed unit retired by any other effect counts too",
+      "text": "{AUTO}{GB:1}:When this unit is retired from {RC} due to the effect of the hollow ability, if you have a vanguard with \"Nightrose\" in its card name, you may put this card on the bottom of your deck. If you do, {CC:1}.",
+      "text_jp": "{AUTO}{GB:1}：亡霊能力の効果で、このユニットが{RC}から退却した時、あなたの「ナイトローゼ」を含むヴァンガードがいるなら、このカードを山札の下に置いてよい。そうしたら、{CC:1}。",
+      "_hand": true
+    },
+    {
+      "from": "super:15898#2",
+      "set": {
+        "steps[0].effects[0].action": 1,
+        "steps[0].effects[0].cond_kind": 321,
+        "steps[0].effects[0].amount": 2000,
+        "steps[0].effects[0].amount2": 0,
+        "steps[0].effects[0].cond_zone": "0x30001",
+        "steps[0].effects[0].cond_filters": 0,
+        "steps[0].effects[0].cond_filter": 0,
+        "steps[0].effects[0].cond_filter_value": 0,
+        "steps[0].effects[0].duration": 2
+      },
+      "_note": "Super row 15898#2: attacks, Nightrose VG: +2000 EOB if a rear-guard of yours is hollowed (entry condition 321)",
+      "_close": "INEXACT: +2000 once, not +2000 for each hollowed unit",
+      "text": "{AUTO}{{RC}}:When this unit attacks, if you have a vanguard with \"Nightrose\" in its card name, this unit gets {POWER}2000 for each of your hollowed units until end of that battle.",
+      "text_jp": "{AUTO}【{RC}】：このユニットがアタックした時、あなたの「ナイトローゼ」を含むヴァンガードがいるなら、あなたの亡霊状態のユニット１枚につき、そのバトル中、このユニットの{POWER}2000。",
+      "_hand": true
+    },
+    {
+      "from": "super:15898#3",
+      "_note": "Super mod hidden row G-CHB03/013#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 30
+      },
+      "_close": "exact",
+      "_note": "Hollow marker row: keyword 30 (filter 8 = 30 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Ghost"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GCHB03_013EN",
+    "base_score": 203
+  }
+}

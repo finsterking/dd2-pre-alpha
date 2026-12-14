@@ -1,0 +1,72 @@
+{
+  "code": "G-FC04/002",
+  "id": 25302,
+  "base": "BT09/003",
+  "ability_table": "BT09",
+  "name": "Chief Deity of the Heavens, Amaterasu",
+  "name_jp": "天上の主神 アマテラス",
+  "reading_jp": "天上の主神 アマテラス",
+  "flavor": "",
+  "illustrator": "ひと和",
+  "art": "../../art/printed/G-FC04_002_en.png",
+  "art_jp": "../../art/printed/G-FC04_002_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 3,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 52,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:15972#1",
+      "_note": "Super mod row G-FC04/002#1 (their card 15972), imported as is; remapped keyword = 29, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, active_value = 8",
+      "set": {
+        "keyword": 29,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "active_value": 8
+      },
+      "text": "{ACT}{{VC}}{1/TURN}{GB:8}:{CB:1} Look at five cards from the top of your deck, put up to three cards from among them into your hand, and put each of the rest on the top or bottom of your deck in any order. Until end of turn, this unit gets \"{AUTO}{{VC}}Oracle:When your drive check reveals a trigger unit, all of the units in your front row get {POWER}5000 until end of turn.\".",
+      "text_jp": "{ACT}【{VC}】{1/TURN}{GB:8}：[{CB:1}]あなたの山札の上から５枚見て、３枚まで手札に加え、残りのカードをそれぞれ山札の上か下に好きな順番で置く。そのターン中、このユニットは『{AUTO}【{VC}】神託：あなたのドライブチェックでトリガーユニットがでた時、そのターン中、あなたの前列のユニットすべての{POWER}5000。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:15972#2",
+      "_note": "Super mod hidden row G-FC04/002#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Noble"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "gfc04_002",
+    "base_score": 209
+  }
+}

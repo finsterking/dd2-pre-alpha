@@ -30,9 +30,10 @@ def largest(mask):
     return np.where(labels == 1 + int(np.argmax(stats[1:, cv2.CC_STAT_AREA])), mask, 0).astype(np.uint8)
 
 
-def head_art(src, out):
+def head_art(src, out, eyes_hint=None):
     """ZERO's head with each face -> out/head_main.png, head_face_<name>.png on source_art's canvas (eyes at EYE_AT, EYE_GAP apart);
-    returns fighter.json "head_art", or None when the skin has no faces."""
+    returns fighter.json "head_art", or None when the skin has no faces. eyes_hint = fighter.json "head_eyes" [[x, y], [x, y]] in the
+    face picture (_01), set by hand where the 01 / 12 difference misses (2026-12-01 Matt = 510 Yuichirou: the guess drew him small)."""
     icons = src / "Icons and faces"
     one = lambda suffix: next(iter(sorted(p for p in icons.glob(f"*_{suffix}.png") if "#" not in p.name)), None)
     if not all(one(n) for n in ("00", "01", "90", "91")):
@@ -67,7 +68,9 @@ def head_art(src, out):
     count, labels, stats, cent = cv2.connectedComponentsWithStats(cv2.dilate(diff.astype(np.uint8), np.ones((5, 5), np.uint8)))
     blobs = sorted(range(1, count), key=lambda k: -stats[k, cv2.CC_STAT_AREA])[:2]
     eyes = sorted(tuple(cent[k]) for k in blobs)
-    if len(eyes) < 2 or not 0.25 * fw < eyes[1][0] - eyes[0][0] < 0.7 * fw:
+    if eyes_hint:
+        eyes = sorted(tuple(map(float, p)) for p in eyes_hint)
+    elif len(eyes) < 2 or not 0.25 * fw < eyes[1][0] - eyes[0][0] < 0.7 * fw:
         eyes = [(fw * 0.30, fh * 0.52), (fw * 0.71, fh * 0.52)]          # where ZERO's icon faces have them (Kamui 006)
         print("head: eyes not found from faces 01 / 12, the usual place is used")
     gap = float(np.hypot(eyes[1][0] - eyes[0][0], eyes[1][1] - eyes[0][1]))
@@ -99,7 +102,7 @@ def main():
     spec = json.loads(spec_path.read_text(encoding="utf-8")) if spec_path.exists() else {}
     spec.setdefault("name", {"en": name, "jp": name})
     spec["zero_skin"] = str(src)
-    head = head_art(src, folder / "art_src")
+    head = head_art(src, folder / "art_src", spec.get("head_eyes"))
     if head:
         spec["head_art"] = head
     else:

@@ -27,13 +27,17 @@
   "copies": 4,
   "abilities": [
     {
-      "from": "D-BT05/039#1",
+      "from": "super:15718#0",
       "set": {
-        "keyword": 0
+        "steps[0].conditions[0].kind": 7,
+        "steps[0].conditions[0].zone": "0x470002",
+        "steps[0].conditions[1].kind": 1088,
+        "steps[0].conditions[1].zone": 0,
+        "steps[0].conditions[1].count": 0,
+        "steps[0].conditions[1].count_compare": 5
       },
-      "_fallback": true,
-      "_note": "text only: Super row 15718#0 flagged",
-      "_close": "INEXACT: text only (numbers our cards never use: cond 370)",
+      "_note": "Super row 15718#0 (GB1, put into the drop from GC (47), no card into your damage zone this turn (1088 == 0), may SB1: draw)",
+      "_close": "exact (test engine condition 1088)",
       "text": "{AUTO}{GB:1}:{SB:1} When this unit is retired from {GC}, if cards were not put into your damage zone this turn, you may pay the cost. If you do, draw a card.",
       "text_jp": "{AUTO}{GB:1}：[{SB:1}]このユニットが{GC}から退却した時、このターンにあなたのダメージゾーンにカードが置かれていないなら、コストを払ってよい。払ったら、１枚引く。",
       "_hand": true

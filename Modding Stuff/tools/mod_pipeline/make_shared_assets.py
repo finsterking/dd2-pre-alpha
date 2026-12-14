@@ -19,7 +19,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import make_mod  # noqa: E402
 
-SHARED = HERE.parents[2] / "mods" / "shared"
+SHARED = HERE.parents[2] / "Modding Stuff" / "source" / "mods" / "shared"
 ENGINE = SHARED / "native" / "donor_bt10_111" / "vgdd2_engine.c"
 SHOP_ROW = re.compile(r'^\s*\{\d+, "([^"]+)", \d+, \d+\},', re.M)
 

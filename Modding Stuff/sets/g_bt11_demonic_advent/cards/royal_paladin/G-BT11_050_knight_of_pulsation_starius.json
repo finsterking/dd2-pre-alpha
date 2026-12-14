@@ -1,0 +1,86 @@
+{
+  "code": "G-BT11/050",
+  "id": 25550,
+  "base": "BT01/043",
+  "ability_table": "BT09",
+  "name": "Knight of Pulsation, Starius",
+  "name_jp": "躍動の騎士 スタリウス",
+  "reading_jp": "躍動の騎士 スタリウス",
+  "flavor": "",
+  "illustrator": "kaworu",
+  "art": "../../art/printed/G-BT11_050_en.png",
+  "art_jp": "../../art/printed/G-BT11_050_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16325#0",
+      "_note": "Super mod row G-BT11/050#0 (their card 16325), imported as is; remapped steps[0].conditions[0].filter_value = 416",
+      "set": {
+        "steps[0].conditions[0].filter_value": 416
+      },
+      "text": "{CONT}(Deck):If you have a vanguard with \"Altmile\" in its card name, this card gets grade+1.",
+      "text_jp": "{CONT}【山札】：あなたの「アルトマイル」を含むヴァンガードがいるなら、このカードのグレード＋１。",
+      "_hand": true
+    },
+    {
+      "from": "super:16325#1",
+      "_note": "Super mod row G-BT11/050#1 (their card 16325), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{CONT}{{RC}}{GB:1} Brave (Active when you have three or less cards in your hand):This unit gets {POWER}2000, and \"{CONT}{{RC}}:Resist\".",
+      "text_jp": "{CONT}【{RC}】{GB:1}勇敢（あなたの手札が３枚以下で有効）：このユニットの{POWER}2000し、『{CONT}【{RC}】：抵抗』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:16325#2",
+      "_note": "Super mod hidden row G-BT11/050#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 57
+      },
+      "_close": "exact",
+      "_note": "Brave marker row: keyword 57 (filter 8 = 57 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT11_050EN",
+    "base_score": 203
+  }
+}

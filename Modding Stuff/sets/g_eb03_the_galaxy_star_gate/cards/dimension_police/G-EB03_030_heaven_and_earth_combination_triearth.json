@@ -1,0 +1,61 @@
+{
+  "code": "G-EB03/030",
+  "id": 26230,
+  "base": "BT08/001",
+  "ability_table": "BT09",
+  "name": "Heaven and Earth Combination, Triearth",
+  "name_jp": "天地合体 トライアース",
+  "reading_jp": "天地合体 トライアース",
+  "flavor": "",
+  "illustrator": "song qijin",
+  "art": "../../art/printed/G-EB03_030_en.png",
+  "art_jp": "../../art/printed/G-EB03_030_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 14,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 56,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:17457#1",
+      "_note": "Super mod row G-EB03/030#1 (their card 17457), imported as is",
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "_close": "INEXACT: the granted / scheduled row is left out (its Super row was flagged)",
+      "text": "{ACT}{{VC}}{1/TURN}:[Choose a face down card from your G zone, and turn it face up] Until end of turn, this unit gets {POWER}10000, and \"{AUTO}{{VC}}:When this unit's attack hits a vanguard, choose and retire one of your opponent's rear-guards for every {POWER}20000 of this unit.\".",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[あなたのＧゾーンから裏のカードを１枚選び、表にする]そのターン中、このユニットの{POWER}10000し、『{AUTO}【{VC}】：このユニットのアタックがヴァンガードにヒットした時、このユニットのパワー20000につき、相手のリアガードを１枚選び、退却させる。』を得る。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Battleroid"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "geb03_030",
+    "base_score": 208
+  }
+}

@@ -444,25 +444,39 @@ def opp_g0(n):
     return cond(7, count=n, count_compare=1, **G0_OPP)
 
 
-def opp_top_calls(rcs, look, cost, conds=(), frame=None):
-    """ACT VC [cost]: choose up to `rcs` of your opponent's rear-guards (retired = the RC freed), your opponent looks at the
-    top `look` of their deck (action 9 on 0x19000e, opplook.c), chooses grade 0 cards (chooser 257), calls them, shuffles
-    (FC02/010's D-BT02/045#0 steps)."""
-    enc = {"from": frame or ACT_POWER, "steps": {"1": "D-BT02/045#0:1", "2": "D-BT02/045#0:2"},
-           "entries": {"steps[0].selects[0]": OPP_RG, "steps[0].effects[0]": RETIRE,
-                       "steps[3].effects[0]": "D-BT02/045#0:steps[2].effects[1]"},
-           "clear": ["steps[1].costs[0]", "steps[1].costs[1]", "steps[2].conditions[0]", "steps[2].effects[1]"],
-           "set": {"steps": 4, "circle_count": 1, "circle": 1,
-                   **at("steps[0].selects[0]", number=f"0x{rcs}0001", chooser=256),
-                   **at("steps[1].effects[0]", target="0x19000e", target_number=look),
-                   **at("steps[2].selects[0]", grade=0, grade_compare=2, number=f"0x{rcs}0002", chooser=257),   # mode 2 = call (asks the circle)
-                   "steps[3].effects[0].target": 14},
-           "_note": f"BT02/057#0's ACT VC frame: up to {rcs} of your opponent's rear-guards chosen and retired (the RC they "
-                    f"held is where the call lands), then D-BT02/045#0's steps as FC02/010: your opponent looks at the top "
-                    f"{look} (action 9 on 0x19000e), chooses up to {rcs} grade 0 cards (chooser 257), calls them, their deck "
-                    f"is shuffled (action 12, target 14)",
-           "_close": "APPROX: the chosen rear-guard is retired first and the opponent picks the RC for the grade 0 (the text "
-                     "calls over that RC: the same board unless the opponent picks another circle)"}
+def opp_reveal_overcall(rcs, reveal, cost, conds=(), frame=None):
+    """ACT VC [cost]: choose up to `rcs` of your opponent's RCs with a rear-guard, your opponent reveals the top `reveal`,
+    MUST choose grade 0 cards up to that number and calls them OVER those RCs (the call retires the old rear-guard), shuffle.
+    card-fixer 2026-12-06 (user bug, was: retire first, look, 'may' call to any RC): the author's G-FC02/028 / PR/0209 shape
+    (action 8 reveal, action 174 stores the chosen in slot `amount` (exe case 174 0x1402f59f3 clears that slot first), select
+    place 20 + N = 'the RC of the unit in slot N' (his place_hook), chooser 1 = the opponent, mandatory); the 2nd circle: a
+    2nd 174 (slot 1) on zone 0x3F = slot 0 minus the moved card (store_card_mode_check mode 2), then place 21. Each call step
+    needs a stored unit still there (kind 7 on 0x3F >= 1), so no call lands on an open RC."""
+    store, chosen, call = "D-BT08/023#1:steps[0].effects[0]", "D-BT08/023#1:steps[1].conditions[0]", "D-BT02/045#0:2"
+    calls = [1] if rcs == 1 else [1, 3]
+    entries = {"steps[0].selects[0]": OPP_RG, "steps[0].effects[0]": store, "steps[0].effects[1]": "D-BT02/045#0:steps[1].effects[0]"}
+    # "choose one" is not optional (chooser 0, as G-FC02/028); "up to two" is (0x100)
+    s = {"circle_count": 1, "circle": 1, **at("steps[0].selects[0]", number=f"0x{rcs}0001", chooser=256 if rcs > 1 else 0),
+         **at("steps[0].effects[0]", target="0x1b0000", amount=0),
+         **at("steps[0].effects[1]", action=8, target="0x19000e", target_number=reveal)}
+    clear = []
+    for n, k in enumerate(calls):
+        entries[f"steps[{k}].conditions[0]"] = chosen
+        s.update(at(f"steps[{k}].conditions[0]", count=1))
+        s.update(at(f"steps[{k}].selects[0]", zone="0x1e0000", filters=1, filter=22, filter_value=0, grade=0, grade_compare=0,
+                    place=20 + n, number="0x10002", chooser=1))
+        clear.append(f"steps[{k}].effects[1]")          # D-BT02/045's shuffle: once, in the last step
+    if rcs > 1:
+        entries.update({"steps[2].conditions[0]": chosen, "steps[2].effects[0]": store})
+        s.update({**at("steps[2].conditions[0]", count=1), **at("steps[2].effects[0]", target="0x3f0000", amount=1)})
+    last = calls[-1] + 1
+    entries[f"steps[{last}].effects[0]"] = "D-BT02/045#0:steps[2].effects[1]"
+    s.update({"steps": last + 1, f"steps[{last}].effects[0].target": 14})
+    enc = {"from": frame or ACT_POWER, "steps": {str(k): call for k in calls}, "entries": entries, "clear": clear, "set": s,
+           "_note": f"BT02/057#0's ACT VC frame: choose up to {rcs} of your opponent's rear-guards (action 174 slot 0), your "
+                    f"opponent reveals the top {reveal} (action 8), must choose a grade 0 (chooser 1) and calls it over the "
+                    f"chosen RC (place 20" + (", then 174 slot 1 on 0x3F + place 21" if rcs > 1 else "") + "), shuffle",
+           "_close": "exact (the author's G-FC02/028 shape)"}
     return with_header(enc, cost=cost, conds=conds)
 
 
@@ -470,16 +484,23 @@ def opp_drop_calls(cost, conds):
     """Placed on RC [cost] (conditions), may pay: choose one of your opponent's rear-guards (retired), your opponent chooses a
     grade 0 card from their drop zone (chooser 1 on 0x6000e) and calls it (D-SS09/001#0's step 1: 'your opponent calls')."""
     enc = {"from": PLACED_OTHER, "steps": {"1": "D-SS09/001#0:1"},
-           "entries": {"steps[0].selects[0]": OPP_RG, "steps[0].effects[0]": RETIRE},
+           # card-fixer 2026-12-06 (text check test_text_call_shape): "calls it to that RC" = over the chosen rear-guard: action
+           # 174 stores it (slot 0), the call lands on place 20 (his place_hook: that unit's RC) while it is still there
+           "entries": {"steps[0].selects[0]": OPP_RG, "steps[0].effects[0]": "D-BT08/023#1:steps[0].effects[0]",
+                       "steps[1].conditions[0]": "D-BT08/023#1:steps[1].conditions[0]"},
            "clear": ["steps[1].effects[1]"],
-           "set": {"steps": 2, **MAY, **at("steps[0].selects[0]", number="0x10001", chooser=256),
+           "set": {"steps": 2, **MAY, **at("steps[0].selects[0]", number="0x10001", chooser=0),   # "choose one": not optional
+                   **at("steps[0].effects[0]", target="0x1b0000", amount=0), "steps[1].conditions[0].count": 1,
+                   "steps[1].selects[0].place": 20,
                    **at("steps[1].selects[0]", zone="0x60009", grade=0, grade_compare=2,   # chooser 1 flips the query to the chooser: low 9 (grade compare) = THEIR own drop zone, as retail D-BT08/034 (0x60001 chooser 1); 0x11 was MY drop zone
                         number="0x10002", chooser=1,   # mode 2 = call
                         filters=0, filter=0, filter_value=0)},
-           "_note": "BT04/013#0 frame (placed on RC) [cost] (may pay): one of your opponent's rear-guards retired; step 1 = "
-                    "D-SS09/001#0's 'your opponent calls that card' step on your opponent's drop zone (0x6000e), grade 0, "
-                    "chooser 1 (the opponent chooses the card and where it goes)",
-           "_close": "exe-checked 2026-11-09 (notes/vgsim/guess_audit_20261109.md): a chooser-1 select reads its zone from the chooser's side (retail D-BT08/034 'your opponent chooses three cards from their drop' = 0x60001 chooser 1; D-BT06/045 0x11000e = your Prison), so their grade 0 cards are zone 0x60009; the call by the chooser is D-SS09/001#0's step. APPROX: the rear-guard is retired first (the text calls over it)"}
+           "_note": "BT04/013#0 frame (placed on RC) [cost] (may pay): one of your opponent's rear-guards chosen (action 174); step 1 = "
+                    "D-SS09/001#0's 'your opponent calls that card' step on your opponent's drop zone, grade 0, chooser 1 "
+                    "(the opponent chooses the card; it is called over the chosen rear-guard, place 20). Zone 0x60009: a "
+                    "chooser-1 select reads its zone from the chooser's side (retail D-BT08/034 0x60001 chooser 1), so low 9 "
+                    "(grade compare) is the opponent's own drop zone",
+           "_close": "exe-checked 2026-11-09 (notes/vgsim/guess_audit_20261109.md): a chooser-1 select reads its zone from the chooser's side (retail D-BT08/034 'your opponent chooses three cards from their drop' = 0x60001 chooser 1; D-BT06/045 0x11000e = your Prison), so their grade 0 cards are zone 0x60009; the call by the chooser is D-SS09/001#0's step; over the chosen rear-guard (174 + place 20, the shape of G-FC02/028)"}
     return with_header(enc, cost=cost, conds=conds)
 
 
@@ -513,7 +534,7 @@ HAND = {
     # ---- Shadow Paladin: Witches (the opponent's grade 0 rear-guards) and Revengers ----
     "EB11/001": {
         0: legion_act([cid(11)], ["Witch of Reality, Femme"]),
-        1: opp_top_calls(2, 10, [CB(2)], conds=[(C_THIS_LEGION, {})]),
+        1: opp_reveal_overcall(2, 10, [CB(2)], conds=[(C_THIS_LEGION, {})]),
         2: {"from": ACT_POWER, "entries": {"steps[0].costs[0]": RETIRE_OWN_COST, "steps[0].conditions[0]": COUNT,
                                            "steps[0].effects[0]": DRAW},
             "set": {**ONCE, "circle_count": 1, "circle": 1,
@@ -549,7 +570,7 @@ HAND = {
                      "so -5000 per grade 0 rear-guard (at most five)",
             "_close": "APPROX: every opponent's vanguard (the Legion mate too) instead of one chosen; the game's per-count action 380 "
                       "(BT08/002#0) counts your own rear-guards, so steps are used"},
-        2: opp_top_calls(1, 5, [CB(2)])},
+        2: opp_reveal_overcall(1, 5, [CB(2)])},
     "EB11/005": {
         0: legion_act([cid(7)], ["Fighting Spirit Revenger, Macart"]),
         1: {"from": "PR/0043#0", "entries": {"steps[0].conditions[0]": COUNT, "steps[0].effects[0]": CRIT_EOB},
@@ -633,3 +654,12 @@ HIDDEN = {
 
 
 STATS = {}      # per-card stat overrides (none)
+
+# card-fixer 2026-12-03 (vgsim lead 2 grade-low guard): the exe reads a selector's grade / grade_compare only through some
+# zone lows (zone_low_qualifiers 0x1400b5f50: 9, 0x11, 0x1B ...); with low 0 / 1 / 6 / 0xE the grade test is dropped.
+# "grade 0 rear-guards your opponent has" counted every rear-guard: low 0x11 = opponent's + grade (retail BT02/064#0: 0x30011, grade 0, compare 5)
+for _c, _i, _conds in (("EB11/001", 2, ["steps[0].conditions[0]"]), ("EB11/004", 1, [f"steps[{_s}].conditions[0]" for _s in range(5)]),
+                       ("EB11/015", 0, ["steps[0].conditions[0]"]), ("EB11/020", 0, ["steps[0].conditions[0]"]),
+                       ("EB11/026", 0, ["steps[0].conditions[2]"]), ("EB11/035", 0, ["steps[0].conditions[1]"])):
+    _e = HAND[_c][_i]
+    HAND[_c][_i] = {**_e, "set": {**_e.get("set", {}), **{_p + _k: _v for _p in _conds for _k, _v in ((".zone", "0x30011"), (".grade", 0), (".grade_compare", 5))}}}

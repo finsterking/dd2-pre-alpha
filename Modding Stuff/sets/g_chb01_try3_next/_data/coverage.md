@@ -4,7 +4,7 @@ hand: 108, exact: 3
 
 ## G-CHB01/001 Holy Dragon, Brave Lancer Dragon (royal_paladin, G4)
 - [hand] #0 {i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} fro
-- [hand] #1 {AUTO}{{VC}}{GB:3}:{CB:1} When this unit attacks a vanguard, you may pay the cost. If you do, search your deck for up to three cards with the brave ability, cal  -- INEXACT: discards one card when one or more were called, not one per called unit (needs a 'cards this ability called' count, like gc1.c 956 for drops)
+- [hand] #1 {AUTO}{{VC}}{GB:3}:{CB:1} When this unit attacks a vanguard, you may pay the cost. If you do, search your deck for up to three cards with the brave ability, cal
 - [hand] #2 {AUTO}{{VC}}Brave (Active when you have three or less cards in your hand):When your unit attacks, that unit gets {POWER}3000 until end of that battle.
 
 ## G-CHB01/002 Interdimensional Dragon, Crossover Dragon (gear_chronicle, G4)
@@ -13,7 +13,7 @@ hand: 108, exact: 3
 
 ## G-CHB01/003 Flower Princess of Beautiful Winter, Inverno (neo_nectar, G4)
 - [hand] #0 {i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} fro
-- [hand] #1 {ACT}{{VC}}{1/TURN}:[{SB:1}] Choose up to five normal units in total from your {RC} and drop zone, return them to your deck, and shuffle your deck. If you retur  -- INEXACT: only the drop zone is offered; the text's rear-guards cannot be chosen (no select over RC + drop zone)
+- [hand] #1 {ACT}{{VC}}{1/TURN}:[{SB:1}] Choose up to five normal units in total from your {RC} and drop zone, return them to your deck, and shuffle your deck. If you retur
 - [hand] #2 {AUTO}{{VC}}{GB:2}:[{CB:1} & Choose a card from your hand, and discard it] When your unit is placed on {RC}, you may pay the cost. If you do, choose one of your
 
 ## G-CHB01/004 Luminous Light King of Knights, Alfred Oath (royal_paladin, G3)
@@ -52,7 +52,7 @@ hand: 108, exact: 3
 
 ## G-CHB01/012 Knight of Ambuscade, Redon (royal_paladin, G2)
 - [hand] #0 {CONT}{{RC}}{GB:2} Brave (Active when you have three or less cards in your hand):During your turn, all of the other units in your front row get {POWER}3000.
-- [hand] #1 {AUTO}:When this unit is placed on {RC} due to the effect of your card, if you have a vanguard with "Altmile" in its card name, this unit gets {POWER}3000 until
+- [hand] #1 {AUTO}:When this unit is placed on {RC} due to the effect of your card, if you have a vanguard with "Altmile" in its card name, this unit gets {POWER}3000 until  -- exact (retail event 223)
 
 ## G-CHB01/013 Security Knight, Regius (royal_paladin, G1)
 - [hand] #0 {CONT}:Sentinel
@@ -65,11 +65,11 @@ hand: 108, exact: 3
 
 ## G-CHB01/015 Throttle Caliber Dragon (gear_chronicle, G3)
 - [hand] #0 {AUTO}{{VC}}:When this unit's attack hits a vanguard, search your deck for up to one card with "Chronojet" in its card name, ride it as {REST}, and shuffle your
-- [hand] #1 {AUTO}{{RC}}:When this unit's attack hits a vanguard, if you have a "Grey Exhaust Dragon" on your {VC} or in your soul, you may return this unit to your hand.
+- [hand] #1 {AUTO}{{RC}}:When this unit's attack hits a vanguard, if you have a "Grey Exhaust Dragon" on your {VC} or in your soul, you may return this unit to your hand.  -- exact
 
 ## G-CHB01/016 Linear Feed Dragon (gear_chronicle, G2)
-- [hand] #0 {AUTO}{{RC}}:When this unit attacks a vanguard, if you have a "Grey Exhaust Dragon" on your {VC} or in your soul, this unit gets {POWER}2000 until end of that b
-- [hand] #1 {ACT}{{RC}}{1/TURN}:[Choose two cards with "Chronojet" in their card names from your hand, reveal them, and return them to your deck] Shuffle your deck, and dra  -- INEXACT: the two Chronojet cards go back as an effect after a 'two in hand' check, not as a cost, and are not revealed
+- [hand] #0 {AUTO}{{RC}}:When this unit attacks a vanguard, if you have a "Grey Exhaust Dragon" on your {VC} or in your soul, this unit gets {POWER}2000 until end of that b  -- exact
+- [hand] #1 {ACT}{{RC}}{1/TURN}:[Choose two cards with "Chronojet" in their card names from your hand, reveal them, and return them to your deck] Shuffle your deck, and dra  -- near: the two cards are not revealed (the cost's name filter already proves they are Chronojet; only the opponent's sight of them is missing)
 
 ## G-CHB01/017 Steam Tamer, Arka (gear_chronicle, G1)
 - [hand] #0 {CONT}:Sentinel
@@ -96,7 +96,7 @@ hand: 108, exact: 3
 - [hand] #0 {ACT}{{RC}}{1/TURN}:[{SB:1}] If a unit was called this turn due to an effect of your vanguard with "Alfred" in its card name, search your deck for up to one gra  -- INEXACT: the calling card only needs Alfred in its name (the text: your vanguard with Alfred)
 
 ## G-CHB01/023 Swordsman of Light, Picos (royal_paladin, G3)
-- [hand] #0 {AUTO}{{RC}}{GB:1}:When your other unit is placed on {RC} due to the effect of your card, if you have a vanguard with "Alfred" in its card name, this unit gets 
+- [hand] #0 {AUTO}{{RC}}{GB:1}:When your other unit is placed on {RC} due to the effect of your card, if you have a vanguard with "Alfred" in its card name, this unit gets   -- exact (retail event 220: 'a card's ability' = any card; an opponent's card placing your unit counts too, rare)
 - [hand] #1 {CONT}(Deck):If you have a vanguard with "Alfred" in its card name, this card gets grade -1.
 
 ## G-CHB01/024 Mace of Pledge, Iasius (royal_paladin, G3)
@@ -111,11 +111,11 @@ hand: 108, exact: 3
 - [hand] #0 {AUTO}:[{CB:1} & {SB:1}] When this unit is placed on {VC} or {RC}, you may pay the cost. If you do, search your deck for up to one grade 2 card not named "Starl
 
 ## G-CHB01/027 Acute Knight, Paris (royal_paladin, G1)
-- [hand] #0 {CONT}(Hand):While you are paying the cost for {i:30}, if you have a vanguard with "Alfred" in its card name, this card gets grade +1.  -- exact: grade 1 + 2 = the retail row's 'as a grade 3'
+- [hand] #0 {CONT}(Hand):While you are paying the cost for {i:30}, if you have a vanguard with "Alfred" in its card name, this card gets grade +1.  -- exact (map_833: absolute grade 1 + 1)
 - [hand] #1 {AUTO}:When this card is discarded from hand for the cost of {i:30}, if you have an "Energetic Knight, Romus" on your {RC}, call this card to {RC}, draw a card,  -- exact
 
 ## G-CHB01/028 Knight of Battle Preparation, Porrex (royal_paladin, G1)
-- [hand] #0 {AUTO}Brave (Active when you have three or less cards in your hand):When this unit is placed on {RC} due to the effect of your card, if you have a vanguard with
+- [hand] #0 {AUTO}Brave (Active when you have three or less cards in your hand):When this unit is placed on {RC} due to the effect of your card, if you have a vanguard with  -- exact (retail event 223)
 
 ## G-CHB01/029 Interdimensional Beast, Upheaval Pegasus (gear_chronicle, G4)
 - [hand] #0 {i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} fro
@@ -138,7 +138,7 @@ hand: 108, exact: 3
 - [hand] #0 Time Leap-{AUTO}{GB:1}:When this unit is placed on {RC} from hand, choose up to one of your other rear-guards, and you may time leap it. (Bind it, call a grade 
 
 ## G-CHB01/035 Maiden of Flower Pistol (neo_nectar, G3)
-- [hand] #0 {AUTO}{{VC}/{RC}}{GB:1}:When your other unit is placed on {RC}, this unit is also regarded as a unit with the same card name as that unit until end of turn.  -- ok (inferred: a select on query 0x2E takes the event card, as vgsim's zone_cards)
+- [hand] #0 {AUTO}{{VC}/{RC}}{GB:1}:When your other unit is placed on {RC}, this unit is also regarded as a unit with the same card name as that unit until end of turn.  -- INEXACT: text only (action 915 crashed the game; needs an engine piece)
 
 ## G-CHB01/036 Lisianthus Musketeer, Loraine (neo_nectar, G3)
 - [hand] #0 {ACT}{{VC}}{GB:1}:{CB:1} Choose one of your units with "Musketeer" in its card name, look at seven cards from the top of your deck, search for up to one card wi
@@ -154,7 +154,7 @@ hand: 108, exact: 3
 - [hand] #0 {AUTO}:When this unit is placed on {VC} or {RC}, reveal the top card of your deck. If that card is a <<;Neo Nectar>>; with "Musketeer" in its card name, call it
 
 ## G-CHB01/040 Amaryllis Musketeer, Tatiana (neo_nectar, G1)
-- [hand] #0 {AUTO}{{RC}}{GB:1}:[Retire this unit] At the beginning of your ride phase, if you have a vanguard with "Musketeer" in its card name, you may pay the cost. If yo
+- [hand] #0 {AUTO}{{RC}}{GB:1}:[Retire this unit] At the beginning of your ride phase, if you have a vanguard with "Musketeer" in its card name, you may pay the cost. If yo  -- exact with the engine's free-Stride piece (only a 'Musketeer' G unit's next Stride is free); checked by the tools, not seen in game
 
 ## G-CHB01/041 Faith Maiden, Odette (neo_nectar, G1)
 - [hand] #0 Bloom-{AUTO}{{RC}}:When your other unit with the same card name as this unit is placed on {RC}, if you have a grade 3 or greater vanguard, choose up to two of y
@@ -199,7 +199,7 @@ hand: 108, exact: 3
 - [hand] #0 {AUTO}{GB:1}:When this unit is placed on {RC} due to the effect of your card, you may have this unit get {i:11}2000 until end of turn. If you do, this unit get
 
 ## G-CHB01/055 Steam Fighter, Nagish (gear_chronicle, G2)
-- [hand] #0 {AUTO}{{VC}/{RC}}:When this unit attacks a vanguard, for each rear-guard you have more than your opponent, this unit gets {POWER}2000 until end of that battle.  -- INEXACT: +2000 once when you have more rear-guards, not +2000 for each one more (needs a 'difference' count)
+- [hand] #0 {AUTO}{{VC}/{RC}}:When this unit attacks a vanguard, for each rear-guard you have more than your opponent, this unit gets {POWER}2000 until end of that battle.  -- exact (g-engine recipe: five kind-43 steps)
 
 ## G-CHB01/056 Rough Play Outrageous Gear Bear (gear_chronicle, G2)
 - [hand] #0 {AUTO}{GB:1}:When this unit is placed on {RC}, until end of turn, this unit gets "{AUTO}{{RC}}:[Put this unit on the bottom of your deck] At the end of each tur
@@ -237,11 +237,11 @@ hand: 108, exact: 3
 - [hand] #0 {AUTO}{{RC}}:When this unit boosts ({i:38}) an "Avoca Doze", the boosted ({i:38}) unit gets {POWER}5000 until end of that battle.
 
 ## G-CHB01/069 Maiden Dancing in the Wind, Francoise (neo_nectar, G1)
-- [hand] #0 {ACT}{{RC}}{1/TURN}:[{SB:1}] Choose one of your units, and this unit is also regarded as a unit with the same card name as that unit until end of turn.  -- exact (test engine action 915, as G-BT04/042)
+- [hand] #0 {ACT}{{RC}}{1/TURN}:[{SB:1}] Choose one of your units, and this unit is also regarded as a unit with the same card name as that unit until end of turn.  -- INEXACT: text only (action 915 crashed the game; needs an engine piece)
 
 ## G-CHB01/070 Maiden of Delphinium (neo_nectar, G0)
 - [hand] #0 {AUTO}:Forerunner
-- [hand] #1 {AUTO}{{RC}}{GB:1}:At the beginning of your main phase, choose one of your other units, and this unit is also regarded as a unit with the same card name as that  -- exact (test engine action 915, as G-BT04/042)
+- [hand] #1 {AUTO}{{RC}}{GB:1}:At the beginning of your main phase, choose one of your other units, and this unit is also regarded as a unit with the same card name as that  -- INEXACT: text only (action 915 crashed the game; needs an engine piece)
 
 ## G-CHB01/071 Baby-blue-eyes Musketeer, May Len (neo_nectar, G0)
 - [hand] #0 {AUTO}:Forerunner

@@ -59,8 +59,8 @@ def check_selection_modes(fields, label):
 
 def main():
     bad = 0
-    for mod in ("vintage_g_td01_td03",):
-        data = (GAME / "mods" / mod / "compiled" / "ability_rows.bin").read_bytes()
+    for mod in ("vintage_g_td01_td02", "vintage_g_td03"):
+        data = (GAME / "Modding Stuff" / "source" / "mods" / mod / "compiled" / "ability_rows.bin").read_bytes()
         rows = defaultdict(dict)
         for k in range(0, len(data), ROW):
             f = abilities.decode(data[k:k + ROW])

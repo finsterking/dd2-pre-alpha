@@ -17,8 +17,8 @@ import make_ai_table as ai  # noqa: E402
 import modtool  # noqa: E402
 import tbb  # noqa: E402
 
-STANDARD = GAME / "mods" / "shared" / "resources" / "table" / "common" / "deck_recipe" / "deck_recipe_standard.tbb"
-ACHIEVEMENT = GAME / "mods" / "dd2_rp_fighters" / "resources" / "table" / "achievement" / "achievement.tbb"
+STANDARD = GAME / "Modding Stuff" / "source" / "mods" / "shared" / "resources" / "table" / "common" / "deck_recipe" / "deck_recipe_standard.tbb"
+ACHIEVEMENT = GAME / "Modding Stuff" / "source" / "mods" / "dd2_rp_fighters" / "resources" / "table" / "achievement" / "achievement.tbb"
 CHARACTER, RECIPE, NATION, SLEEVE, AI = 58, 248, 2, 1, 99
 KEY_CARD = "D-BT11/004"
 RIDE = ("D-BT03/080", "D-BT03/078", "D-BT03/034", "D-BT03/003")      # G0 first vanguard .. G3

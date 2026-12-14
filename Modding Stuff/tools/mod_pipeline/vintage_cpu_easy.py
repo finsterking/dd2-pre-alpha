@@ -17,7 +17,7 @@ GAME = HERE.parents[2]
 sys.path[:0] = [str(HERE.parent / "donor_modtool")]
 import tbb  # noqa: E402
 
-TABLE = GAME / "mods" / "fighters" / "resources" / "table" / "achievement" / "achievement.tbb"
+TABLE = GAME / "Modding Stuff" / "source" / "mods" / "fighters" / "resources" / "table" / "achievement" / "achievement.tbb"
 BACKUP = HERE.parents[1] / "output" / "backups" / "before_vintage_cpu_easy_20261101"
 FIRST_OURS = 47
 

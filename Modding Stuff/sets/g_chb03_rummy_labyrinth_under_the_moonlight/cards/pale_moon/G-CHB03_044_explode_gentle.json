@@ -1,0 +1,98 @@
+{
+  "code": "G-CHB03/044",
+  "id": 24444,
+  "base": "BT05/080",
+  "ability_table": "BT09",
+  "name": "Explode Gentle",
+  "name_jp": "エクスプロード・ジェントル",
+  "reading_jp": "エクスプロード・ジェントル",
+  "flavor": "",
+  "illustrator": "六",
+  "art": "../../art/printed/G-CHB03_044_en.png",
+  "art_jp": "../../art/printed/G-CHB03_044_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 2,
+    "trigger": 6
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15929#0",
+      "set": {
+        "steps[0].effects[1].target": "0x1f0000",
+        "steps[0].effects[1].action": 1,
+        "steps[0].effects[1].amount": 4000,
+        "steps[0].effects[1].duration": 1,
+        "steps[0].effects[2].target": "0x1f0000",
+        "steps[0].effects[2].action": 88,
+        "steps[0].effects[2].amount": 2,
+        "steps[0].effects[2].duration": 1
+      },
+      "_note": "Super row 15929#0: Magia ACT RC GB1 [REST this]: a grade 1+ soul card to this unit's RC (place 8), +4000 EOT, row #2 (end of turn: into the soul) given to it",
+      "_close": "exact",
+      "text": "Magia-{ACT}{{RC}}{GB:1}:[{REST} this unit] Choose a grade 1 or greater card from your soul, call it to the {RC} this unit is on, it gets {POWER}4000 until end of turn, and at the end of that turn, put that unit into your soul.",
+      "text_jp": "奇術-{ACT}【{RC}】{GB:1}：[このユニットを{REST}する]あなたのソウルからグレード１以上のカードを１枚選び、このユニットのいる{RC}にコールし、そのターン中、{POWER}4000し、そのターンの終了時、そのユニットをソウルに置く。",
+      "_hand": true
+    },
+    {
+      "from": "super:15929#1",
+      "_note": "Super mod hidden row G-CHB03/044#1 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:15929#1",
+      "set": {
+        "kind": 0,
+        "triggers[0].event": 70,
+        "triggers[0].scope": 2,
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].target": "0x210000"
+      },
+      "_note": "row 2 (given to the called unit): at the end of the turn, put this unit into your soul",
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 28
+      },
+      "_close": "exact",
+      "_note": "Magia marker row: keyword 28 (filter 8 = 28 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Stand",
+    "rar": "C",
+    "img": "GCHB03_044EN",
+    "base_score": 243
+  }
+}

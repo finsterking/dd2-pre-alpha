@@ -1,0 +1,75 @@
+{
+  "code": "G-BT11/025",
+  "id": 25525,
+  "base": "BT03/018",
+  "ability_table": "BT09",
+  "name": "Little Great Sage, Marron",
+  "name_jp": "小さな大賢者 マロン",
+  "reading_jp": "小さな大賢者 マロン",
+  "flavor": "",
+  "illustrator": "山﨑奈苗",
+  "art": "../../art/printed/G-BT11_025_en.png",
+  "art_jp": "../../art/printed/G-BT11_025_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 2,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 32,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16186#0",
+      "_note": "Super mod row G-BT11/025#0 (their card 16186), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "[G Guardian](Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "【Ｇガーディアン】（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンに表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[あなたの手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:16186#1",
+      "_note": "Super mod row G-BT11/025#1 (their card 16186), imported as is",
+      "text": "{AUTO}:[{SB:1}] When this unit is placed on {GC}, if you have a vanguard with \"Alfred\" or \"Blaster\" in its card name, you may pay the cost. If you do, search your deck for up to one grade 1 or greater card, call it to {GC}, and it gets {SHIELD}5000 until end of that battle. Shuffle your deck.",
+      "text_jp": "{AUTO}：[{SB:1}]このユニットが{GC}に登場した時、あなたの、「アルフレッド」か「ブラスター」を含むヴァンガードがいるなら、コストを払ってよい。払ったら、あなたの山札からグレード１以上のカードを１枚まで探し、{GC}にコールし、そのバトル中、{SHIELD}5000。山札をシャッフルする。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Giant"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "R",
+    "img": "GBT11_025EN",
+    "base_score": 183
+  }
+}

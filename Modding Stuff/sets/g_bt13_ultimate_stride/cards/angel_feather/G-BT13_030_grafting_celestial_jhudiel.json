@@ -1,0 +1,64 @@
+{
+  "code": "G-BT13/030",
+  "id": 25830,
+  "base": "BT09/005",
+  "ability_table": "BT09",
+  "name": "Grafting Celestial, Jhudiel",
+  "name_jp": "移植の守護天使 イフディエル",
+  "reading_jp": "移植の守護天使 イフディエル",
+  "flavor": "",
+  "illustrator": "椿春雨",
+  "art": "../../art/printed/G-BT13_030_en.png",
+  "art_jp": "../../art/printed/G-BT13_030_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 4,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 9,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17072#0",
+      "_note": "Super mod row G-BT13/030#0 (their card 17072), imported as is; remapped steps[0].costs[0].filter_value = 214",
+      "set": {
+        "steps[0].costs[0].filter_value": 214
+      },
+      "text": "{AUTO}{{VC}}:[{CB:1}]‐card with the same card name as any of your units and \"Celestial\" in its card name] At the beginning of your ride phase, you may pay the cost. If you do, choose a card from your damage zone, call it to {RC}, it gets {POWER}3000 until end of turn, and put the top card of your deck into your damage zone face up.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}-あなたのユニットいずれかと同名の「守護天使」を含むカード]あなたのライドフェイズ開始時、コストを払ってよい。払ったら、あなたのダメージゾーンから１枚選び、{RC}にコールし、そのターン中、{POWER}3000し、山札の上から１枚をダメージゾーンに表で置く。",
+      "_hand": true
+    },
+    {
+      "from": "super:17072#1",
+      "_note": "Super mod row G-BT13/030#1 (their card 17072), imported as is; remapped triggers[0].filter = 2, triggers[0].filter_value = 214",
+      "set": {
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 214
+      },
+      "text": "{AUTO}{{VC}}:[{SB:1}] When your G unit with \"Celestial\" in its original card name {i:30}, you may pay the cost. If you do, search for one card from your deck, put it into your damage zone face up, choose a face up card from your damage zone, and heal it. Shuffle your deck.",
+      "text_jp": "{AUTO}【{VC}】：[{SB:1}]あなたの「守護天使」を元々含むＧユニットが{i:30}した時、コストを払ってよい。払ったら、あなたの山札から１枚探し、ダメージゾーンに表で置き、ダメージゾーンから表のカードを１枚選び、回復する。山札をシャッフルする。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT13_030EN",
+    "base_score": 189
+  }
+}

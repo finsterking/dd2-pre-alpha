@@ -1,0 +1,61 @@
+{
+  "code": "G-THD02/010",
+  "id": 26890,
+  "base": "BT09/027",
+  "ability_table": "BT09",
+  "name": "Aizen Kunitoshi -Hanamaru-",
+  "name_jp": "愛染国俊 -花丸-",
+  "reading_jp": "愛染国俊 -花丸-",
+  "flavor": "",
+  "illustrator": "©2016 アニメ「刀剣乱舞-花丸-」製作委員会",
+  "art": "../../art/printed/G-THD02_010_en.png",
+  "art_jp": "../../art/printed/G-THD02_010_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 16,
+    "clan": 27,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 46,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16952#0",
+      "set": {
+        "triggers[0].filter_value": 531,
+        "keyword": 148,
+        "triggers[0].event": 25,
+        "triggers[0].grade": 0,
+        "triggers[0].scope": 1,
+        "triggers[0].filters": 2,
+        "triggers[0].filter2": 18,
+        "triggers[0].filter2_value": 4
+      },
+      "_note": "Super row 16952#0 on event 25 (your vanguard attacks) + trigger filters Hanamaru and grade >= 4: Shinken Hissatsu, CB1: stand this unit, +4000 EOT",
+      "_close": "exact",
+      "text": "{AUTO}{{RC}}Shinken Hissatsu (This ability is active if you have three or more damage):[{CB:1}] When your grade 4 vanguard with \"Hanamaru\" in its card name attacks, you may pay the cost. If you do, {STAND} this unit, and it gets {POWER}4000 until end of turn.",
+      "text_jp": "{AUTO}【{RC}】真剣必殺（あなたのダメージが３枚以上で有効）：[{CB:1}]あなたの「花丸」を含むグレード４のヴァンガードがアタックした時、コストを払ってよい。払ったら、このユニットを{STAND}し、そのターン中、{POWER}4000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Touken Danshi - Tantou"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "",
+    "base_score": 109
+  }
+}

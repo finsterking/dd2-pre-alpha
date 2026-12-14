@@ -59,7 +59,7 @@ def check_selection_modes(fields, label):
 def main():
     bad = 0
     for mod in ("vintage_fc02",):
-        base = (GAME / "Modding Stuff" / "output" / "test_mods") if "--test-mods" in sys.argv else (GAME / "mods")   # gfix 2026-11-22
+        base = (GAME / "Modding Stuff" / "output" / "test_mods") if "--test-mods" in sys.argv else (GAME / "Modding Stuff" / "source" / "mods")   # gfix 2026-11-22
         data = (base / mod / "compiled" / "ability_rows.bin").read_bytes()
         rows = defaultdict(dict)
         for k in range(0, len(data), ROW):

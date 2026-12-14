@@ -56,10 +56,17 @@ class ResultCounts(unittest.TestCase):
     def test_unlock_writes_1e(self):
         g = _game()
         u = _unit(g, 0, 1, "hand")
-        with open(ip.__file__, encoding="utf-8") as fh:
-            self.assertIn("0x1E, u", fh.read())   # action 247 appends (0x1E, u)
+        g.move(u, "circle", "FL")
+        g.lock(u, by=1)
         f = ip.Frame(None, 0, None, g.inst[u].cid, 2)
-        f.results.append((0x1E, u))
+        f.sel = [[u]]
+        g._res_frame = f
+        ip.effect(g, f, {"action": 247, "target": 0x1B0000})   # action 247 unlocks the chosen card
+        g._res_frame = None
+        self.assertFalse(g.inst[u].locked)
+        # behaviour, not source text (c3-builder-b 2026-11-26): ONE unlock stores 0x1E ONCE (g.unlock writes it; interp's
+        # second append counted every unlock twice: per_x 249 / 1085)
+        self.assertEqual(sum(1 for t_, x in f.results if t_ == 0x1E and x == u), 1)
         with mock.patch.object(ip, "g_test", return_value=True):
             self.assertTrue(ip.condition(g, f, {"kind": 1085, "count": 1, "count_compare": 1}, 0))
 
@@ -147,15 +154,15 @@ class CallsAndColumns(unittest.TestCase):
 
 
 class ChosenByOpponent962(unittest.TestCase):
-    """Event 962 (Marjukka): your card chosen by your opponent's card effect = the game's 359 for every chosen card,
+    """Event 1962 (Marjukka): your card chosen by your opponent's card effect = the game's 359 for every chosen card,
     re-fired when the source is the other player's card."""
 
-    @ti.covers(("event", 962))
+    @ti.covers(("event", 1962))
     def test_962_fire_site(self):
-        self.assertIn(962, ip.EVENTS)
+        self.assertIn(1962, ip.EVENTS)
         with open(ip.__file__, encoding="utf-8") as fh:
             src = fh.read()
-        i = src.index("g.fire(962, u, player=g.inst[u].owner)")
+        i = src.index("g.fire(1962, u, player=g.inst[u].owner)")
         block = src[i - 300:i]
         self.assertIn("g.inst[u].owner != f.owner", block)        # only the OTHER player's ability
         self.assertIn("g_test()", block)

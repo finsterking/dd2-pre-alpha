@@ -1,0 +1,83 @@
+{
+  "code": "G-CB06/020",
+  "id": 24912,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Confront Deletor, Jagwokk",
+  "name_jp": "対峙する根絶者 ジャグヲック",
+  "reading_jp": "対峙する根絶者 ジャグヲック",
+  "flavor": "",
+  "illustrator": "じんてつ",
+  "art": "../../art/printed/G-CB06_020_en.png",
+  "art_jp": "../../art/printed/G-CB06_020_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 6,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16988#0",
+      "steps": {
+        "4": "super:16988#0:1"
+      },
+      "clear": [
+        "steps[1]"
+      ],
+      "set": {
+        "steps": 5,
+        "steps[0].conditions[0].kind": 1065,
+        "steps[0].effects[0].action": 9,
+        "steps[0].effects[0].target": "0x190001",
+        "steps[0].effects[0].target_number": 1,
+        "steps[1].selects_count": 1,
+        "steps[1].selects[0].zone": "0x1a0000",
+        "steps[1].selects[0].number": "0x10002",
+        "steps[1].effects_count": 1,
+        "steps[1].effects[0].target": "0x1b0000",
+        "steps[1].effects[0].action": 4,
+        "steps[2].effects_count": 1,
+        "steps[2].effects[0].action": 9,
+        "steps[2].effects[0].target": "0x19000e",
+        "steps[2].effects[0].target_number": 1,
+        "steps[3].selects_count": 1,
+        "steps[3].selects[0].zone": "0x1a0000",
+        "steps[3].selects[0].number": "0x10002",
+        "steps[3].effects_count": 1,
+        "steps[3].effects[0].target": "0x1b0000",
+        "steps[3].effects[0].action": 4,
+        "steps[3].selects[0].chooser": 1,
+        "steps[4].conditions[0].kind": 98,
+        "steps[4].conditions[0].zone": "0x1f0000"
+      },
+      "_close": "exact (vgsim probe); see G sheet T6",
+      "_note": "g-engine-3 Delete row (G-CB06/020#0), Super row 16988#0",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {RC}, if your opponent's vanguard is deleted, you may pay the cost. If you do, all fighters look at the top card of their decks, and calls it to {RC}. If the sum of the grades of the units called is 3 or greater, this unit gets {POWER}5000 until end of turn.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{RC}に登場した時、相手のヴァンガードがデリートされているなら、コストを払ってよい。払ったら、すべてのファイターは自分の山札の上から１枚見て、{RC}にコールする。コールされたユニットのグレードの合計が３以上なら、そのターン中、このユニットの{POWER}5000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Alien"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCB06_020EN",
+    "base_score": 139
+  }
+}

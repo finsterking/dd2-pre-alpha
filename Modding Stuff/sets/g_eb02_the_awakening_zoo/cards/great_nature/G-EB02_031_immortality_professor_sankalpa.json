@@ -1,0 +1,96 @@
+{
+  "code": "G-EB02/031",
+  "id": 26031,
+  "base": "BT09/013",
+  "ability_table": "BT09",
+  "name": "Immortality Professor, Sankalpa",
+  "name_jp": "永世教授 サンカルパ",
+  "reading_jp": "永世教授 サンカルパ",
+  "flavor": "",
+  "illustrator": "獣道",
+  "art": "../../art/printed/G-EB02_031_en.png",
+  "art_jp": "../../art/printed/G-EB02_031_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 24,
+    "grade": 4,
+    "power": 0,
+    "shield": 15000,
+    "race": 55,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 0,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17200#0",
+      "_note": "Super mod row G-EB02/031#0 (their card 17200), imported as is; remapped triggers[0].event = 311, steps[0].effects[0].action = 299",
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "set": {
+        "triggers[0].event": 311,
+        "steps[0].effects[0].action": 299
+      },
+      "text": "[G Guardian](Usable when both fighters' vanguards are grade 3 or greater, and the number of face up G guardians in your G zone is three or less)-Opponent Turn's Guard Step-[Choose a card with \"{i:4}Heal\" from your hand, and discard it] Call this card to your {GC} from face down.",
+      "text_jp": "【Ｇガーディアン】（お互いのヴァンガードがグレード３以上で、あなたのＧゾーンに表のＧガーディアンが３枚以下なら使える）-相手ターンのガードステップ-[あなたの手札から{i:4}を１枚選び、捨てる]裏のこのカードを{GC}にコールする。",
+      "_hand": true
+    },
+    {
+      "from": "super:17200#1",
+      "set": {
+        "steps[1].conditions[0].filter": 913,
+        "steps[1].conditions[0].filter_value": 256,
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].amount2": 4000,
+        "steps[0].effects[0].duration": 2,
+        "steps[0].effects[0].cond_zone": 0,
+        "steps[0].effects[0].cond_kind": 0,
+        "steps[0].effects[0].cond_count": 965,
+        "steps[0].effects[1].target": "0x20001",
+        "steps[0].effects[1].action": 918,
+        "steps[0].effects[1].amount": 1,
+        "steps[0].effects[1].amount2": 4000,
+        "steps[0].effects[1].duration": 2,
+        "steps[0].effects[1].cond_zone": 0,
+        "steps[0].effects[1].cond_kind": 0,
+        "steps[0].effects[1].cond_count": 965
+      },
+      "_note": "[AUTO] [CB1] when this unit is placed on GC (6), you may pay: choose one of your rear-guards (select 0); it and your vanguard (0x20001) get +4000 until end of that battle for each of your open circles = our 918 (stat 1, amount2 4000) with cond_count 965 = your open RCs (gc1.c P6; their 912 0x2001). Step 1 'if the chosen rear-guard's power is 20000 or greater' (kind 5 on 0x30001, filter 913 0x100 = IS select 0's card AND filter 26 >= 20000): draw",
+      "_close": "exact (the vanguard circle is never open, so 'your open circles' = your open RCs)",
+      "text": "{AUTO}:[{CB:1}] When this unit is placed on {GC}, you may pay the cost. If you do, choose one of your rear-guards, and that unit and your vanguard gets {POWER}4000 until end of that battle for each of your open circles. Then, if the chosen rear-guard's {i:11} is 20000 or greater, draw a card.",
+      "text_jp": "{AUTO}：[{CB:1}]このユニットが{GC}に登場した時、コストを払ってよい。払ったら、あなたのリアガードを１枚選び、あなたの、ユニットのいないサークル１つにつき、そのバトル中、そのユニットとあなたのヴァンガードの{POWER}4000。その後、選ばれたリアガードのパワーが20000以上なら、１枚引く。",
+      "_hand": true
+    },
+    {
+      "from": "BT01/073#0",
+      "set": {
+        "circle_count": 1,
+        "circle": 9,
+        "steps[0].effects[0].action": 207
+      },
+      "_note": "G guardian return (BT01/073#0 on circle 9, action 207 = to the G zone face up; vgsim gguard_test)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "High Beast"
+    ],
+    "skills": null,
+    "trig": null,
+    "rar": "R",
+    "img": "geb02_031",
+    "base_score": 169
+  }
+}

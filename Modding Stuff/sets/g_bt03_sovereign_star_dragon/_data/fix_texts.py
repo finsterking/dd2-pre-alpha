@@ -73,6 +73,10 @@ def main():
         if printed and jp and len(jp) != len(printed):
             bad.append(f"{spec['code']}: {len(printed)} English, {len(jp)} Japanese")
         before = json.dumps(printed, ensure_ascii=False)
+        if spec["code"] == "G-BT03/018" and len(printed) == 2 and printed[1]["text"].startswith("(The deleted"):
+            # the reminder line is #0's; DingDongDB's 3rd line (the printed 2nd ability) was dropped (g-gaps-7 2026-11-30)
+            printed[0]["text"] += " " + printed[1]["text"]
+            printed[1]["text"] = "{AUTO}{{VC}}:When this unit attacks a vanguard, this unit gets {POWER}2000 until end of that battle."
         for k, a in enumerate(printed):
             for wrong, right in EN_FIXES:
                 a["text"] = a["text"].replace(wrong, right)

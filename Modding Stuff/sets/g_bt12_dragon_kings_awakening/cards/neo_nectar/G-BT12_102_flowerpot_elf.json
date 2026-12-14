@@ -1,0 +1,73 @@
+{
+  "code": "G-BT12/102",
+  "id": 24852,
+  "base": "BT08/029",
+  "ability_table": "BT09",
+  "name": "Flowerpot Elf",
+  "name_jp": "フラワーポット・エルフ",
+  "reading_jp": "フラワーポット・エルフ",
+  "flavor": "",
+  "illustrator": "樹人",
+  "art": "../../art/printed/G-BT12_102_en.png",
+  "art_jp": "../../art/printed/G-BT12_102_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 7,
+    "race2": 0,
+    "rarity": 1,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16903#0",
+      "_note": "Super mod row G-BT12/102#0 (their card 16903), imported as is",
+      "text": "{AUTO}:Forerunner",
+      "text_jp": "{AUTO}：先駆",
+      "_hand": true
+    },
+    {
+      "from": "super:16903#1",
+      "_note": "Super mod row G-BT12/102#1 (their card 16903), imported as is",
+      "text": "{ACT}{{RC}}:[Put this unit into your soul] Choose one of your units, and until end of turn, it gets \"{CONT}{{VC}/{RC}}:This unit gets {POWER}1000 for each of your units with the bloom ability.\".",
+      "text_jp": "{ACT}【{RC}】：[このユニットをソウルに置く]あなたのユニットを１枚選び、そのターン中、『{CONT}【{VC}/{RC}】：あなたの開花能力を持つユニット１枚につき、このユニットの{POWER}1000。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:16903#2",
+      "_note": "Super mod hidden row G-BT12/102#2 (granted)",
+      "set": {
+        "steps[0].effects[0].cond_filter": 8,
+        "steps[0].effects[0].cond_filter_value": 52,
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].while_value": 0,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Elf"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "C",
+    "img": "GBT12_102EN",
+    "base_score": 208
+  }
+}

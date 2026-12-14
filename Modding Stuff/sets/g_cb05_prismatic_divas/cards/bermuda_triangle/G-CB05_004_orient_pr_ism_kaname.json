@@ -1,0 +1,66 @@
+{
+  "code": "G-CB05/004",
+  "id": 24554,
+  "base": "BT02/020",
+  "ability_table": "BT09",
+  "name": "Orient-PR♥ISM, Kaname",
+  "name_jp": "OR-PR♥ISM カナメ",
+  "reading_jp": "OR-PR♥ISM カナメ",
+  "flavor": "",
+  "illustrator": "まさる.jp",
+  "art": "../../art/printed/G-CB05_004_en.png",
+  "art_jp": "../../art/printed/G-CB05_004_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 21,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 61,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:16550#1",
+      "_note": "Super mod row G-CB05/004#1 (their card 16550), imported as is; remapped steps[0].costs[1].filter_value = 24554, steps[0].conditions[0].kind = 5, steps[0].conditions[0].zone = 0x360006, steps[1].selects[0].number = 63111170",
+      "clear": [
+        "steps[0].effects[0]"
+      ],
+      "set": {
+        "steps[0].costs[1].filter_value": 24554,
+        "steps[0].conditions[0].kind": 5,
+        "steps[0].conditions[0].zone": "0x360006",
+        "steps[1].selects[0].number": 63111170
+      },
+      "text": "{AUTO}{{VC}}:[{CB:1} & Choose a face down card with the same card name as this unit from your G zone, turn it face up, choose two of your rear-guards, and return them to your hand] When this unit attacks, if you have a heart card with \"PR♥ISM\" in its card name, you may pay the cost. If you do, choose up to two cards with \"PR♥ISM\" in their card names from your hand for each face up card in your G zone, and call them to separate {RC}. If you called three or more units, this unit gets {CRIT}1 until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}，あなたの、Ｇゾーンからこのユニットと同名の裏のカードを１枚選び、表にし、リアガードを２枚選び、手札に戻す]このユニットがアタックした時、あなたの「PR♥ISM」を含むハーツカードがあるなら、コストを払ってよい。払ったら、あなたのＧゾーンの表のカード１枚につき、手札から「PR♥ISM」を含むカードを２枚まで選び、別々の{RC}にコールする。３枚以上コールしたら、そのバトル中、このユニットの{CRIT}１。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Mermaid"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GCB05_004EN",
+    "base_score": 183
+  }
+}

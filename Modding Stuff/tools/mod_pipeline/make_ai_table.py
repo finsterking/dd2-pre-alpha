@@ -24,8 +24,8 @@ import modtool  # noqa: E402
 import tbb  # noqa: E402
 
 LOGICAL = "lua/fight_ai/fight_ai_var_0099.bla"
-OUT = GAME / "mods" / "shared" / "resources" / LOGICAL
-MODS = ("customs", "dzbt09", "dzbt10", "dzbt11", "dzbt12", "collabs", "dzlbt02", "pr", "vintage_bt10", "vintage_td10_td11", "vintage_bt11", "vintage_bt12", "vintage_eb07_eb08_td12", "vintage_bt13", "vintage_bt14", "vintage_eb06_eb09", "vintage_bt15", "vintage_fc02", "vintage_bt16", "vintage_eb10", "vintage_eb11", "vintage_eb12", "vintage_bt17", "vintage_g_td01_td03", "vintage_g_bt01", "vintage_g_td04", "vintage_g_td05", "vintage_g_eb01", "vintage_g_bt02", "vintage_mt01")
+OUT = GAME / "Modding Stuff" / "source" / "mods" / "shared" / "resources" / LOGICAL
+MODS = ("customs", "dzbt09", "dzbt10", "dzbt11", "dzbt12", "collabs", "dzlbt02", "pr", "vintage_bt10", "vintage_td10_td11", "vintage_bt11", "vintage_bt12", "vintage_eb07_eb08_td12", "vintage_bt13", "vintage_bt14", "vintage_eb06_eb09", "vintage_bt15", "vintage_fc02", "vintage_bt16", "vintage_eb10", "vintage_eb11", "vintage_eb12", "vintage_bt17", "vintage_g_td01_td02", "vintage_g_bt01", "vintage_g_td03", "vintage_g_td04", "vintage_g_td05", "vintage_g_eb01", "vintage_g_bt02", "vintage_mt01")
 KEYS = ("id", "no", "grade", "prio", "guardPrio", "Skl0_prio", "Skl1_prio", "Skl2_prio", "Commonflag", "name")
 OP_LOADK, OP_SETTABLE, OP_NEWTABLE, OP_SETLIST = 1, 10, 11, 43
 
@@ -46,7 +46,7 @@ def fb(n):
 def cards_of(decks):
     known = {}
     for mod in MODS:
-        for card in json.loads((GAME / "mods" / mod / "data" / "cards.json").read_text(encoding="utf-8-sig")):
+        for card in json.loads((GAME / "Modding Stuff" / "source" / "mods" / mod / "data" / "cards.json").read_text(encoding="utf-8-sig")):
             known[card["card_number"]] = card
     rows, seen = [], set()
     for deck in decks:
@@ -94,7 +94,7 @@ def deck_card_ids():
     for r in tbb.Tbb(arc.read(arc.by_path(modtool.MASTER_PATH))).sections[0].rows:
         ids.setdefault(r[4:24].split(b"\0")[0].decode(), struct.unpack_from("<I", r, 0)[0])
     for mod in MODS:
-        for card in json.loads((GAME / "mods" / mod / "data" / "cards.json").read_text(encoding="utf-8-sig")):
+        for card in json.loads((GAME / "Modding Stuff" / "source" / "mods" / mod / "data" / "cards.json").read_text(encoding="utf-8-sig")):
             ids[card["card_number"]] = card["card_id"]
     return ids
 

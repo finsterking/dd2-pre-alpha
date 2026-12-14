@@ -1,0 +1,83 @@
+{
+  "code": "G-EB02/010",
+  "id": 26010,
+  "base": "BT08/011",
+  "ability_table": "BT09",
+  "name": "Collective Blooming Maiden, Kera",
+  "name_jp": "共に咲く乙女 ケラ",
+  "reading_jp": "共に咲く乙女 ケラ",
+  "flavor": "",
+  "illustrator": "ひと和",
+  "art": "../../art/printed/G-EB02_010_en.png",
+  "art_jp": "../../art/printed/G-EB02_010_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 15,
+    "clan": 25,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 54,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17179#0",
+      "_note": "Super mod row G-EB02/010#0 (their card 17179), imported as is; remapped steps[0].conditions[0].filter_value = 426, steps[0].conditions[0].filter2 = 8, steps[0].conditions[0].filter2_value = 52",
+      "set": {
+        "steps[0].conditions[0].filter_value": 426,
+        "steps[0].conditions[0].filter2": 8,
+        "steps[0].conditions[0].filter2_value": 52
+      },
+      "text": "{CONT}{{RC}}:If you have a vanguard with \"Ranunculus\" in its card name or the bloom ability, this unit gets {POWER}1000, and \"{CONT}{{RC}}:Resist\".",
+      "text_jp": "{CONT}【{RC}】：あなたの、「ラナンキュラス」を含むか、開花能力を持つヴァンガードがいるなら、このユニットの{POWER}1000し、『{CONT}【{RC}】：抵抗』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:17179#1",
+      "_note": "Super mod row G-EB02/010#1 (their card 17179), imported as is; remapped triggers[0].event = 64, triggers[0].grade = 0, triggers[0].filters = 1, triggers[0].filter = 1, triggers[0].filter2 = 0, triggers[0].filter2_value = 0, triggers[0].filter_value = 26010, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "triggers[0].event": 64,
+        "triggers[0].grade": 0,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter2": 0,
+        "triggers[0].filter2_value": 0,
+        "triggers[0].filter_value": 26010,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "Bloom-{AUTO}{{RC}}{1/TURN}{GB:1}:When your other unit with the same card name as this unit is placed on {RC}, until end of turn, this unit gets {POWER}10000, and \"Boost ({i:38})\".",
+      "text_jp": "開花-{AUTO}【{RC}】{1/TURN}{GB:1}：このユニットと同名のあなたの他のユニットが{RC}に登場した時、そのターン中、このユニットの{POWER}10000し、『ブースト』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:17179#2",
+      "_note": "Super mod hidden row G-EB02/010#2 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Bioroid"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "geb02_010",
+    "base_score": 208
+  }
+}

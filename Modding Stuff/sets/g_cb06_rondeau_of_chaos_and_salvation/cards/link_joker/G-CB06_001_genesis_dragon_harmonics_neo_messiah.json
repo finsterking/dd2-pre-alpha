@@ -1,0 +1,67 @@
+{
+  "code": "G-CB06/001",
+  "id": 24893,
+  "base": "BT09/004",
+  "ability_table": "BT09",
+  "name": "Genesis Dragon, Harmonics Neo Messiah",
+  "name_jp": "創世竜 ハーモニクス・ネオ・メサイア",
+  "reading_jp": "創世竜 ハーモニクス・ネオ・メサイア",
+  "flavor": "",
+  "illustrator": "百瀬寿",
+  "art": "../../art/printed/G-CB06_001_en.png",
+  "art_jp": "../../art/printed/G-CB06_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 12,
+    "clan": 15,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 62,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:16967#1",
+      "_note": "Super mod row G-CB06/001#1 (their card 16967), imported as is; remapped keyword = 31, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[1].kind = 5, steps[0].conditions[1].zone = 0x360006, steps[2].effects[0].action = 918, steps[2].effects[0].cond_kind = 0",
+      "set": {
+        "keyword": 31,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[1].kind": 5,
+        "steps[0].conditions[1].zone": "0x360006",
+        "steps[2].effects[0].action": 918,
+        "steps[2].effects[0].cond_kind": 0
+      },
+      "text": "{AUTO}{{VC}}{GB:3}:[Choose a face down card from your G zone, and turn it face up] When this unit attacks, if your heart card is a <<Messiah>>, you may pay the cost. If you do, unlock all locked cards, choose all of your unlocked units, they get {POWER}5000 until end of turn, and this unit gets {POWER}5000 for each unit unlocked. If the number of cards unlocked is five or more, your opponent cannot call grade 1 or greater cards from hand to {GC} until end of that battle.",
+      "text_jp": "{AUTO}【{VC}】{GB:3}：[あなたのＧゾーンから裏のカードを１枚選び、表にする]このユニットがアタックした時、あなたのハーツカードが〈メサイア〉なら、コストを払ってよい。払ったら、呪縛カードすべてを解呪し、解呪されたあなたのユニットをすべて選び、そのターン中、{POWER}5000し、解呪されたカード１枚につき、このユニットの{POWER}5000。５枚以上解呪したら、そのバトル中、相手は自分の手札からグレード１以上のカードを{GC}にコールできない。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Messiah"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "GCB06_001EN",
+    "base_score": 139
+  }
+}

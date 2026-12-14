@@ -1,0 +1,66 @@
+{
+  "code": "G-BT11/038",
+  "id": 25538,
+  "base": "BT07/005",
+  "ability_table": "BT09",
+  "name": "Sorrowful Slice, Lujairus",
+  "name_jp": "悲哀の斬撃 ルジェイラス",
+  "reading_jp": "悲哀の斬撃 ルジェイラス",
+  "flavor": "",
+  "illustrator": "あんべよしろう",
+  "art": "../../art/printed/G-BT11_038_en.png",
+  "art_jp": "../../art/printed/G-BT11_038_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:16199#1",
+      "set": {
+        "steps[2].conditions[0].filter": 8,
+        "steps[2].conditions[0].filter_value": 55,
+        "steps[0].effects_count": 1
+      },
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "_note": "Super row 16199#1: ACT VC 1/turn [CB1 + flip a G card]: SC3, a rear-guard +5000 EOT, a darkness card soul-charged (0x35 + filter 8 = 55): up to one grade 3 from the soul to hand",
+      "_close": "INEXACT: one rear-guard +5000, not one per different grade among the soul-charged cards (their 905 count)",
+      "text": "{ACT}{{VC}}{1/TURN}:[{CB:1} & Choose a face down card from your G zone, and turn it face up] {SC:3}. For each different grade among the cards [Soul-Charge], choose one of your rear-guards, and it gets {POWER}5000 until end of turn. If a card with the darkness ability was [Soul-Charge] by this effect, choose up to one grade 3 card from your soul, and put it into your hand.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{CB:1}，あなたのＧゾーンから裏のカードを１枚選び、表にする]{SC:3}。【ソウルチャージ】されたカードのグレード１種類につき、あなたのリアガードを１枚選び、そのターン中、{POWER}5000。この効果で深闇能力を持つカードが【ソウルチャージ】されていたら、あなたのソウルからグレード３のカードを１枚まで選び、手札に加える。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT11_038EN",
+    "base_score": 207
+  }
+}

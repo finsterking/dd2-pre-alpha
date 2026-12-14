@@ -1,0 +1,68 @@
+{
+  "code": "G-FC04/065",
+  "id": 25365,
+  "base": "BT07/078",
+  "ability_table": "BT09",
+  "name": "Psycho Magician, Coulthard",
+  "name_jp": "念気の奇術師 クルサード",
+  "reading_jp": "念気の奇術師 クルサード",
+  "flavor": "",
+  "illustrator": "篠丸峰山",
+  "art": "../../art/printed/G-FC04_065_en.png",
+  "art_jp": "../../art/printed/G-FC04_065_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 0,
+    "power": 4000,
+    "shield": 10000,
+    "race": 57,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 2,
+    "trigger": 4
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "BT06/060#0",
+      "text": "(You may only have up to four cards with \"{i:4}HEAL\" in a deck.)",
+      "text_jp": "({i:4}はデッキに４枚までしか入れることができない)",
+      "_todo": true,
+      "_preview": "same text as BT06/060#0"
+    },
+    {
+      "from": "super:16149#1",
+      "_note": "Super mod row G-FC04/065#1 (their card 16149), imported as is; remapped triggers[0].event = 1963, triggers[0].filters = 1, triggers[0].filter = 1, triggers[0].filter_value = 25341, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[0].conditions[0].subject = 0, steps[0].conditions[0].subject_value = 0",
+      "set": {
+        "triggers[0].event": 1963,
+        "triggers[0].filters": 1,
+        "triggers[0].filter": 1,
+        "triggers[0].filter_value": 25341,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions[0].subject": 0,
+        "steps[0].conditions[0].subject_value": 0
+      },
+      "text": "{AUTO}: When this card is discarded from hand for the cost of calling \"Kinesis Megatrick, Coulthard\" from the G zone, you may put this card into your soul.",
+      "text_jp": "{AUTO}：Ｇゾーンから「念動の大奇術 クルサード」をコールするコストで、このカードを手札から捨てた時、このカードをソウルに置いてよい。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": "Heal",
+    "rar": "RR",
+    "img": "gfc04_065",
+    "base_score": 227
+  }
+}

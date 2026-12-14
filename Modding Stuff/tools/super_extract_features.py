@@ -225,7 +225,9 @@ def group_of(tag):
 
 
 def main():
-    dll = (SUPER / "dinput8.dll").read_bytes()
+    # 2026-12-03: newest DLL = the FIX54 patch's (saved in changelog/; the installed one was still P22DB's)
+    fix = sorted((OUT / "changelog").glob("FIX*_patch_*/dinput8_FIX*.dll"))
+    dll = (fix[-1] if fix else SUPER / "dinput8.dll").read_bytes()
     runs = [(m.start(), m.group().decode("latin1")) for m in re.finditer(rb"[\x20-\x7e\t\r\n]{6,}", dll)]
     big, end = [], -1                         # Lua blocks run to their NUL; UTF-8 inside them splits the ASCII runs
     for o, s in runs:
@@ -247,13 +249,13 @@ def main():
         (ai / (f"dll_{o:08x}" + (".lua" if re.match(r"\s*(do\b|local\b|--)", s) else "_aob_pattern.txt"))).write_text(s, encoding="utf-8")
     (ai / "README.md").write_text(
         "# Their CPU AI (Lua inside dinput8.dll)\n\n"
-        "Text blocks cut from dinput8.dll at the file offsets in the names. 0x31df80 = main AI (aigood*.lua rules + PM.* "
-        "Premium wrappers), 0x38fbc0 = accel-circle helper / AF_DeckFix. It wraps the game's fight_ai functions and replaces "
+        "Text blocks cut from dinput8.dll at the file offsets in the names (offsets move with every DLL build): the biggest "
+        ".lua = main AI (aigood*.lua rules + PM.* Premium wrappers), the small one = accel-circle helper / AF_DeckFix. It wraps the game's fight_ai functions and replaces "
         "chosen decisions (ride, call position, order, attack, guard, cost, target, lock, Music, gifts, G assist, mulligan).\n\n"
         "Missing piece: the per-deck prelude (`local A = {...}` card tags, AG_Sw switches) is written by a C analyser at run "
         "time and is NOT in these files; without it the AI cannot be run faithfully "
         "(notes/tools_ports/super_mod_comparison_20261113.md, 'Measuring their AI'). Switches: the AiGood* / AiPm* keys "
-        "named in ../_dll/strings.txt. dll_00318068_aob_pattern.txt = a byte-search pattern (exe signature), not Lua.\n\nOurs: per-card Lua tables + trained patches (vgsim learn).\n", encoding="utf-8")
+        "named in ../_dll/strings.txt. dll_*_aob_pattern.txt = a byte-search pattern (exe signature), not Lua.\n\nOurs: per-card Lua tables + trained patches (vgsim learn).\n", encoding="utf-8")
 
     # tags -> group folders
     by_tag = defaultdict(list)

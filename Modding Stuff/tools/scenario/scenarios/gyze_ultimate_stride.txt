@@ -1,0 +1,27 @@
+# PICK YOUR OWN GYZE DECK (the five Zeroth Dragons in its G deck): a G unit the scenario has to ADD goes into the
+# main deck, its home is not the G zone, and the game sends it home from the bind zone.
+# 2026-12-08 user: test G-BT14/001 Neon Gyze's Ultimate Stride without playing a whole fight.
+# Ride step: pass (or ride). Stride step: Neon Gyze should be offered (grade 3 vanguard + five different Zeroth Dragons in bind).
+# Pay: discard the second Love Sniper, Nociel (G-FC02/027). Then: rear-guard, soul and the rest of your G zone removed, Neon Gyze flips to
+# Dragon Deity of Destruction, Gyze, and you choose the five Zeroth Dragons to call to separate RC.
+# While Gyze is on VC: only Zeroth Dragons can be called (try calling the hand unit: refused), no ride.
+# The CPU's turn, then the start of your next turn: 5 damage (one per Zeroth Dragon on RC) -> the CPU has 3, so you win.
+name = Gyze Ultimate Stride test
+turn = me
+
+[me]
+vc = G-FC02/027                          # Love Sniper, Nociel (grade 3)
+front_left = BT06/002                    # Battle Cupid, Nociel (a rear-guard to be removed)
+soul = +2
+hand = G-FC02/027, +3                    # the second Love Sniper, Nociel pays the Stride (same name as the vanguard)
+damage = +2
+bind = G-BT13/001, G-BT13/002, G-BT14/002, G-BT14/003, G-EB03/001   # Drachma, Megiddo, Ultima, Dust, Stark
+gzone = G-BT14/001                          # Neon Gyze (face down); your own G deck stays in the G zone (removed by the Ultimate Stride)
+
+[cpu]
+# NO named CPU cards (2026-12-08 crash): a named card the CPU deck lacks replaces one of its main-deck cards from the end,
+# and a CPU recipe has no first-vanguard slot to protect -> its grade 0 starter (Dragon Egg) was swapped out, no first
+# vanguard, the game crashed at stand up. Random cards only take cards already in its deck. Your Stride still works: your
+# vanguard is grade 3 at the start of your turn.
+hand = +5
+damage = +3

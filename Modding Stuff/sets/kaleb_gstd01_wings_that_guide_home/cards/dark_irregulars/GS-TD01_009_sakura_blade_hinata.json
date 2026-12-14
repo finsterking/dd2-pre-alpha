@@ -1,0 +1,57 @@
+{
+  "code": "GS-TD01/009",
+  "id": 27909,
+  "base": "BT07/018",
+  "ability_table": "BT09",
+  "name": "Sakura Blade, Hinata",
+  "name_jp": "Sakura Blade, Hinata",
+  "reading_jp": "Sakura Blade, Hinata",
+  "flavor": "",
+  "illustrator": "Mooshra",
+  "art": "../../art/printed/GS-TD01_009_en.png",
+  "art_jp": "../../art/printed/GS-TD01_009_en.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 17,
+    "grade": 2,
+    "power": 9000,
+    "shield": 5000,
+    "race": 9,
+    "race2": 0,
+    "rarity": 7,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT08/079#0",
+      "set": {
+        "flags": "0x10000",
+        "steps[0].selects[0].zone": "0x10001",
+        "steps[0].effects[0].amount": 3000,
+        "keyword": 15
+      },
+      "_note": "DZ-BT08/079#0 (RC, end of the battle this unit attacked, [put this unit into your soul], one of your units +N EOT) with one of your units (0x10001) and +3000; Generation Break 1 = keyword 15",
+      "_close": "exact",
+      "text": "{AUTO}{{RC}}{GB:1}:At the end of the battle this unit attacked, {COST}[Put this unit into your soul], choose one of your units, and it gets {POWER}3000 until end of turn.",
+      "text_jp": "{AUTO}{{RC}}{GB:1}:At the end of the battle this unit attacked, {COST}[Put this unit into your soul], choose one of your units, and it gets {POWER}3000 until end of turn.",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Angel"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "TD",
+    "img": "",
+    "base_score": 207
+  }
+}

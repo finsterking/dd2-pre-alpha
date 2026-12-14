@@ -28,13 +28,13 @@
   "abilities": [
     {
       "from": "super:31216#0",
-      "_note": "Super mod row G-BT07/073#0 (their card 31216), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[1].conditions[0].kind = 7, steps[1].conditions[0].zone = 0x470002",
+      "_note": "Super mod row G-BT07/073#0 (their card 31216), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0, steps[1].conditions[0].kind = 7, steps[1].conditions[0].zone = 0x470002; GB gate -> condition 1095 (the game's GB count, VC G unit included; card-fixer 2026-12-05)",
       "set": {
         "keyword": 15,
         "steps[0].conditions[0].kind": 0,
         "steps[0].conditions[0].count": 0,
         "steps[0].conditions[0].count_compare": 0,
-        "steps[1].conditions[0].kind": 7,
+        "steps[1].conditions[0].kind": 1095,
         "steps[1].conditions[0].zone": "0x470002"
       },
       "text": "Burst-{CONT}{{VC}}{GB:1}:If this unit's {i:11} is 20000 or greater, this unit gets \"{AUTO}{{VC}}:When your drive check reveals a grade 3 card, {CC:1}/{SC:1}.\". If this unit's {i:11} is 30000 or greater, all of the rear-guards in your front row get {POWER}4000.",

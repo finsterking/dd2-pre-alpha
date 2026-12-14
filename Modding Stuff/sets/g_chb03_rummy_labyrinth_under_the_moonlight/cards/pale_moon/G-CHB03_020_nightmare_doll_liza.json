@@ -1,0 +1,75 @@
+{
+  "code": "G-CHB03/020",
+  "id": 24420,
+  "base": "BT09/101",
+  "ability_table": "BT09",
+  "name": "Nightmare Doll, Liza",
+  "name_jp": "ナイトメアドール りーざ",
+  "reading_jp": "ナイトメアドール りーざ",
+  "flavor": "",
+  "illustrator": "ゆきさめ",
+  "art": "../../art/printed/G-CHB03_020_en.png",
+  "art_jp": "../../art/printed/G-CHB03_020_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 1,
+    "power": 6000,
+    "shield": 5000,
+    "race": 64,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:15905#0",
+      "set": {
+        "steps[0].conditions[0].kind": 1074,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].conditions_count": 0
+      },
+      "clear": [
+        "steps[0].conditions[0]"
+      ],
+      "_note": "Super row 15905#0: GB1, placed on RC from your soul (event 140): +3000 and the end-of-turn CC1 row EOT",
+      "_close": "INEXACT: any placement from the soul counts, not only one by your Workeroid's effect",
+      "text": "{AUTO}{GB:1}:When this unit is placed on {RC} from your soul due to the effect of your <<Workeroid>>, until end of turn, this unit gets {POWER}3000, and \"{AUTO}{{RC}}:At the end of your turn, {CC:1}.\".",
+      "text_jp": "{AUTO}{GB:1}：あなたの〈ワーカロイド〉の効果で、このユニットがソウルから{RC}に登場した時、そのターン中、このユニットの{POWER}3000し、『{AUTO}【{RC}】：あなたのターンの終了時、{CC:1}。』を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:15905#1",
+      "_note": "Super mod hidden row G-CHB03/020#1 (granted); CC1 in the retail shape (select 0x70003 + action 6 on 0x1b, step 0)",
+      "set": {
+        "steps[0].selects_count": 1,
+        "steps[0].selects[0].zone": "0x70003",
+        "steps[0].selects[0].number": "0x10001",
+        "steps[0].effects[0].target": "0x1b0000",
+        "steps[0].effects[0].amount": 0
+      },
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Workeroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GCHB03_020EN",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "code": "G-BT13/026",
+  "id": 25826,
+  "base": "BT08/019",
+  "ability_table": "BT09",
+  "name": "Blue Wave Shield General, Yorgos",
+  "name_jp": "蒼波盾将 ヨルゴス",
+  "reading_jp": "蒼波盾将 ヨルゴス",
+  "flavor": "",
+  "illustrator": "田島幸枝",
+  "art": "../../art/printed/G-BT13_026_en.png",
+  "art_jp": "../../art/printed/G-BT13_026_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 1,
+    "power": 6000,
+    "shield": 0,
+    "race": 1,
+    "race2": 0,
+    "rarity": 4,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17068#0",
+      "_note": "Super mod row G-BT13/026#0 (their card 17068), imported as is",
+      "text": "{CONT}:Sentinel",
+      "text_jp": "{CONT}：守護者",
+      "_hand": true
+    },
+    {
+      "from": "super:17068#1",
+      "_note": "Super mod row G-BT13/026#1 (their card 17068), imported as is; remapped steps[0].selects[0].filter_value = 450",
+      "set": {
+        "steps[0].selects[0].filter_value": 450
+      },
+      "text": "{AUTO}:[Choose a card from your hand, and discard it] When this unit is placed on {GC} from hand, you may pay the cost. If you do, choose one of your units with \"Blue Wave\" in its card name, and it cannot be hit until end of that battle.",
+      "text_jp": "{AUTO}：[あなたの手札から１枚選び、捨てる]このユニットが手札から{GC}に登場した時、コストを払ってよい。払ったら、あなたの「蒼波」を含むユニットを１枚選び、そのバトル中、ヒットされない。",
+      "_hand": true
+    },
+    {
+      "from": "super:17068#2",
+      "_note": "Super mod row G-BT13/026#2 (their card 17068), imported as is; remapped steps[0].selects[0].filter_value = 450, keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "steps[0].selects[0].filter_value": 450,
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{ACT}(Drop zone){GB:1}:[Bind this card face up] Choose one of your rear-guards with \"Blue Wave\" in its card name, and until end of turn, it gets \"{CONT}{{RC}}:This unit can attack from the back row.\".",
+      "text_jp": "{ACT}【ドロップゾーン】{GB:1}：[このカードを表でバインドする]あなたの「蒼波」を含むリアガードを１枚選び、そのターン中、『{CONT}【{RC}】：このユニットは後列からアタックできる。』を与える。",
+      "_hand": true
+    },
+    {
+      "from": "super:17068#3",
+      "_note": "Super mod hidden row G-BT13/026#3 (granted)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Aquaroid"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "RR",
+    "img": "GBT13_026EN",
+    "base_score": 208
+  }
+}

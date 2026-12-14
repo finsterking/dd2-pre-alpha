@@ -1,0 +1,75 @@
+{
+  "code": "G-BT11/037",
+  "id": 25537,
+  "base": "BT01/069",
+  "ability_table": "BT09",
+  "name": "Stealth Dragon, Tenrei",
+  "name_jp": "忍竜 テンレイ",
+  "reading_jp": "忍竜 テンレイ",
+  "flavor": "",
+  "illustrator": "安達洋介",
+  "art": "../../art/printed/G-BT11_037_en.png",
+  "art_jp": "../../art/printed/G-BT11_037_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 9,
+    "grade": 1,
+    "power": 7000,
+    "shield": 5000,
+    "race": 2,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 1,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:16198#0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].kind": 1011,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects[0].target_filter_value": 470,
+        "steps[0].effects[0].action": 1989,
+        "steps[0].effects[0].amount": 0,
+        "steps[0].effects[0].amount2": 0
+      },
+      "_note": "Super row 16198#0 (their 985): CONT RC GB1 (keyword 15), condition 1011 (your turn), target your vanguard (0x20001) with 'Shiranui' (filter 2 = 470): gx_cardmods.c 1989 = status 634; the query criteria hook makes a card with 634 also pass a name (criteria 1 / 2), nation (5), clan (6) or race (7) criterion that one of its opponent's vanguards (VC unit) passes (the game's own criteria function on that card)",
+      "_close": "INEXACT (shortcut): through card queries only (selects, costs, conditions, counts); name tests outside a query (zone lows 'same name as your vanguard', history / trigger record filters) do not see the copied identity. Checked by the tools, not seen in game",
+      "text": "{CONT}{{RC}}{GB:1}:During your turn, your vanguard with \"Shiranui\" in its card name gets all of your opponent's vanguards' card names, clans, races, and nations.",
+      "text_jp": "{CONT}【{RC}】{GB:1}：あなたのターン中、あなたの「シラヌイ」を含むヴァンガードすべては相手のヴァンガードすべての、カード名とクランと種族と国家を得る。",
+      "_hand": true
+    },
+    {
+      "from": "super:16198#1",
+      "_note": "Super mod row G-BT11/037#1 (their card 16198), imported as is; remapped keyword = 15, steps[0].conditions[0].kind = 0, steps[0].conditions[0].count = 0, steps[0].conditions[0].count_compare = 0",
+      "set": {
+        "keyword": 15,
+        "steps[0].conditions[0].kind": 0,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{{RC}}{GB:1}:[Put this unit into your soul] When an attack hits a vanguard during the battle that this unit attacked or boosted ({i:38}), you may pay the cost. If you do, your opponent chooses a card from his or her hand, and discards it.",
+      "text_jp": "{AUTO}【{RC}】{GB:1}：[このユニットをソウルに置く]このユニットが、アタックかブーストしたバトル中、アタックがヴァンガードにヒットした時、コストを払ってよい。払ったら、相手は自分の手札から１枚選び、捨てる。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Abyss Dragon"
+    ],
+    "skills": [
+      "Boost"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT11_037EN",
+    "base_score": 203
+  }
+}

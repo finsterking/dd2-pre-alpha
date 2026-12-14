@@ -1,0 +1,65 @@
+{
+  "code": "G-BT13/037",
+  "id": 25837,
+  "base": "BT01/022",
+  "ability_table": "BT09",
+  "name": "Glow Heater Dragon",
+  "name_jp": "グロウヒーター・ドラゴン",
+  "reading_jp": "グロウヒーター・ドラゴン",
+  "flavor": "",
+  "illustrator": "石田バル",
+  "art": "../../art/printed/G-BT13_037_en.png",
+  "art_jp": "../../art/printed/G-BT13_037_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 1,
+    "clan": 8,
+    "grade": 2,
+    "power": 10000,
+    "shield": 5000,
+    "race": 60,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 2,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17079#0",
+      "_note": "Super mod row G-BT13/037#0 (their card 17079), imported as is",
+      "text": "{AUTO}:When this unit is placed on {VC} or {RC}, choose up to one card from your hand, reveal it, and if neither that card nor your vanguard is a card with \"Overlord\" in its card name, this unit gets {i:11}5000 until end of turn.",
+      "text_jp": "{AUTO}：このユニットが{VC}か{RC}に登場した時、あなたの手札から１枚まで選び、公開し、そのカードか、あなたのヴァンガードが「オーバーロード」を含むカードでないなら、そのターン中、このユニットの{i:11}5000。",
+      "_hand": true
+    },
+    {
+      "from": "super:17079#1",
+      "_note": "Super mod row G-BT13/037#1 (their card 17079), imported as is; remapped steps[0].conditions[0].filter = 2, steps[0].conditions[0].filter_value = 2, steps[0].effects[0].action = 918, steps[0].effects[0].amount = 1, steps[0].effects[0].while_value = 0, steps[0].effects[0].cond_kind = 0",
+      "set": {
+        "steps[0].conditions[0].filter": 2,
+        "steps[0].conditions[0].filter_value": 2,
+        "steps[0].effects[0].action": 918,
+        "steps[0].effects[0].amount": 1,
+        "steps[0].effects[0].while_value": 0,
+        "steps[0].effects[0].cond_kind": 0
+      },
+      "text": "{CONT}{{RC}}:If you have a grade 4 vanguard with \"Overlord\" in its original card name, this unit gets {POWER}2000 for each card in your opponent's damage zone.",
+      "text_jp": "{CONT}【{RC}】：あなたの「オーバーロード」を元々含むグレード４のヴァンガードがいるなら、相手のダメージゾーン１枚につき、このユニットの{POWER}2000。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Flame Dragon"
+    ],
+    "skills": [
+      "Intercept"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT13_037EN",
+    "base_score": 203
+  }
+}

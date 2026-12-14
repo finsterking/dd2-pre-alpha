@@ -1,0 +1,128 @@
+{
+  "code": "G-TB02/005",
+  "id": 27705,
+  "base": "BT09/002",
+  "ability_table": "BT09",
+  "name": "Tsurumaru Kuninaga Toku",
+  "name_jp": "鶴丸国永 特",
+  "reading_jp": "鶴丸国永 特",
+  "flavor": "",
+  "illustrator": "(C)2015-2016 DMM GAMES/Nitroplus",
+  "art": "../../art/printed/G-TB02_005_en.png",
+  "art_jp": "../../art/printed/G-TB02_005_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 16,
+    "clan": 27,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 45,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}(Released when both players' vanguards are grade 3 or greater!)-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}（お互いのヴァンガードがグレード３以上で解放！）-ストライドステップ-[手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:14676#1",
+      "set": {
+        "steps[0].costs[2].filter_value": 27705,
+        "steps": 2,
+        "steps[0].effects_count": 1,
+        "steps[1].conditions_count": 1,
+        "steps[1].conditions[0].kind": 7,
+        "steps[1].conditions[0].zone": "0x470002",
+        "steps[1].conditions[0].count": 2,
+        "steps[1].conditions[0].count_compare": 1,
+        "steps[1].conditions[0].filters": 0,
+        "steps[1].conditions[0].filter": 0,
+        "steps[1].conditions[0].filter_value": 0,
+        "steps[1].selects_count": 0,
+        "steps[1].effects_count": 1,
+        "steps[1].effects[0].target": "0x1f0000",
+        "steps[1].effects[0].action": 88,
+        "steps[1].effects[0].amount": 2,
+        "steps[1].effects[0].duration": 1
+      },
+      "clear": [
+        "steps[0].effects[1]",
+        "steps[1].selects[0]"
+      ],
+      "_note": "Super row 14676#1 (1/turn, CB1 + SB1 + turn a face-down Tsurumaru Kuninaga Toku face up: call a grade 3 and a grade 2 from the drop zone); with 2+ face-up G cards both called units get row 2 until end of turn (their action 65 on this G unit would be lost)",
+      "_close": "exact (g_grants shape + the 'only one' marker row 3, keyword 205)",
+      "text": "{ACT}{{VC}}{1/TURN}:[{CB:1} & {SB:1} & Choose a face down \"Tsurumaru Kuninaga Toku\" from your G zone, and turn it face up] Choose a grade 3 and grade 2 card from your drop zone, and call them to separate {RC}. If the number of face up cards in your G zone is two or more, at the end of that turn, choose one unit called with this effect, and you may return it to your hand.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{CB:1}，{SB:1}，Ｇゾーンから裏の「鶴丸国永 特」を１枚選び、表にする]ドロップゾーンから、グレード３と２のカードを１枚ずつ選び、別々の{RC}にコールする。あなたのＧゾーンの表のカードが２枚以上なら、そのターンの終了時、この効果でコールされたユニットを１枚選び、手札に戻してよい。",
+      "_hand": true
+    },
+    {
+      "from": "super:14676#2",
+      "set": {
+        "kind": 0,
+        "triggers[0].event": 70,
+        "triggers[0].scope": 2,
+        "circle_count": 1,
+        "circle": 2,
+        "flags": "0x10000",
+        "steps[0].selects_count": 0,
+        "steps[0].conditions_count": 1,
+        "steps[0].conditions[0].kind": 6,
+        "steps[0].conditions[0].zone": "0x20001",
+        "steps[0].conditions[0].filters": 1,
+        "steps[0].conditions[0].filter": 8,
+        "steps[0].conditions[0].filter_value": 205,
+        "steps[0].conditions[0].count": 0,
+        "steps[0].conditions[0].count_compare": 0,
+        "steps[0].effects_count": 2,
+        "steps[0].effects[0].target": "0x210000",
+        "steps[0].effects[1].target": "0x20001",
+        "steps[0].effects[1].action": 88,
+        "steps[0].effects[1].amount": 3,
+        "steps[0].effects[1].duration": 1
+      },
+      "clear": [
+        "steps[0].selects[0]"
+      ],
+      "_note": "row 2, given to each called unit until end of turn: at the beginning of your end phase, if no vanguard of yours has the marker row 3, you may return this unit to your hand (action 28), then your vanguard gets row 3 until end of turn",
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 205,
+        "kind": 0
+      },
+      "_note": "row 3: 'a unit called by Tsurumaru Kuninaga Toku was returned this turn' marker (keyword 205)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Touken Danshi - Tachi"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GTB02_005EN",
+    "base_score": 109
+  }
+}

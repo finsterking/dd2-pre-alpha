@@ -1,0 +1,112 @@
+{
+  "code": "G-CHB03/001",
+  "id": 24401,
+  "base": "BT09/017",
+  "ability_table": "BT09",
+  "name": "Parallel Megatrick, Fairfield",
+  "name_jp": "異界の大奇術 フェアフィールド",
+  "reading_jp": "異界の大奇術 フェアフィールド",
+  "flavor": "",
+  "illustrator": "田島 幸枝",
+  "art": "../../art/printed/G-CHB03_001_en.png",
+  "art_jp": "../../art/printed/G-CHB03_001_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 13,
+    "clan": 18,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 57,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:15790#1",
+      "set": {
+        "steps[1].effects[0].target": "0x6b0000",
+        "steps[1].effects[0].action": 363,
+        "steps[1].effects[0].amount": 2,
+        "steps[1].effects[0].duration": 1,
+        "steps[1].effects[2].target": "0x6b0000",
+        "steps[1].effects[2].action": 88,
+        "steps[1].effects[2].amount": 3,
+        "steps[1].effects[2].duration": 1
+      },
+      "_note": "Super row 15790#1: Magia ACT GB3 1/turn [CB2 + a drop and a soul card to the deck]: a soul card to RC, +10000 / +1 critical, rows #2 (ACT, 363) and #3 (end of turn: into the soul, 88) given to it, shuffle",
+      "_close": "exact (the end-of-turn row is the called unit's own: a row held by the G unit would be lost when it returns)",
+      "text": "Magia-{ACT}{{VC}}{1/TURN}{GB:3}:[{CB:2} & Choose a card from your drop zone and soul, and return them to your deck] Choose a card from your soul, call it to {RC}, and until end of turn, it gets {POWER}10000/{CRIT}1, \"{ACT}{{RC}}:[{SB:2}] Until end of turn, this unit gets {POWER}5000, and cannot be chosen by card effects.\", and shuffle your deck. At the end of that turn, put that unit into your soul.",
+      "text_jp": "奇術-{ACT}【{VC}】{1/TURN}{GB:3}：[{CB:2}，あなたの、ドロップゾーンとソウルから１枚ずつ選び、山札に戻す]あなたのソウルから１枚選び、{RC}にコールし、そのターン中、{POWER}10000/{CRIT}１し、『{ACT}【{RC}】：[{SB:2}]そのターン中、このユニットの{POWER}5000し、カードの効果で、このユニットは選ばれない。』を与え、山札をシャッフルする。そのターンの終了時、そのユニットをソウルに置く。",
+      "_hand": true
+    },
+    {
+      "from": "super:15790#2",
+      "set": {
+        "steps[0].effects_count": 1
+      },
+      "clear": [
+        "steps[0].effects[1]"
+      ],
+      "_note": "row 2: ACT RC [SB2] +5000 EOT",
+      "_close": "INEXACT: 'cannot be chosen by card effects' is left out (their 934)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "super:15790#3",
+      "set": {
+        "kind": 0,
+        "triggers[0].event": 70,
+        "triggers[0].scope": 2,
+        "circle_count": 1,
+        "circle": 2,
+        "steps[0].effects[0].target": "0x210000"
+      },
+      "_note": "row 3 (given to the called unit): at the end of the turn, put this unit into your soul (action 22)",
+      "_close": "exact",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    },
+    {
+      "from": "D-BT05/039#1",
+      "set": {
+        "keyword": 28
+      },
+      "_close": "exact",
+      "_note": "Magia marker row: keyword 28 (filter 8 = 28 reads it)",
+      "text": "",
+      "text_jp": "",
+      "_hidden": true,
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Human"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "GR",
+    "img": "GCHB03_001EN",
+    "base_score": 209
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "code": "G-BT13/033",
+  "id": 25833,
+  "base": "BT09/006",
+  "ability_table": "BT09",
+  "name": "Shining True Liberator, Solemn Glitter",
+  "name_jp": "輝ける真・解放者 サーラムグリッター",
+  "reading_jp": "輝ける真・解放者 サーラムグリッター",
+  "flavor": "",
+  "illustrator": "瞑丸イヌチヨ",
+  "art": "../../art/printed/G-BT13_033_en.png",
+  "art_jp": "../../art/printed/G-BT13_033_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 11,
+    "clan": 6,
+    "grade": 4,
+    "power": 4294952295,
+    "shield": 0,
+    "race": 22,
+    "race2": 0,
+    "rarity": 2,
+    "skill": 4,
+    "type": 22,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "DZ-BT06/005#0",
+      "_note": "Stride (kind 8, cost 0x3001b), on paragraph #0",
+      "text": "{i:30}-Stride Step-[Choose one or more cards with the sum of their grades being 3 or greater from your hand, and discard them] {i:30} this card on your {VC} from face down.",
+      "text_jp": "{i:30}-ストライドステップ-[あなたの手札からグレードの合計が３以上になるように１枚以上選び、捨てる]裏のこのカードを{VC}に{i:30}する。",
+      "_hand": true
+    },
+    {
+      "from": "super:17075#1",
+      "_note": "Super mod row G-BT13/033#1 (their card 17075), imported as is; remapped steps[1].conditions[0].filter_value = 193, steps[2].conditions[0].filter_value = 193, steps[2].selects[0].filter_value = 193, steps[3].conditions[0].filter_value = 193, steps[1].conditions[0].kind = 5, steps[1].conditions[0].zone = 0x360006, steps[2].conditions[0].kind = 5, steps[2].conditions[0].zone = 0x360006, steps[3].conditions[0].kind = 5, steps[3].conditions[0].zone = 0x360006",
+      "set": {
+        "steps[1].conditions[0].filter_value": 193,
+        "steps[2].conditions[0].filter_value": 193,
+        "steps[2].selects[0].filter_value": 193,
+        "steps[3].conditions[0].filter_value": 193,
+        "steps[1].conditions[0].kind": 5,
+        "steps[1].conditions[0].zone": "0x360006",
+        "steps[2].conditions[0].kind": 5,
+        "steps[2].conditions[0].zone": "0x360006",
+        "steps[3].conditions[0].kind": 5,
+        "steps[3].conditions[0].zone": "0x360006"
+      },
+      "text": "{ACT}{{VC}}{1/TURN}:[{CB:1}] If you have a heart card with \"Liberator\" in its card name, look at three cards from the top of your deck, call up to two cards with \"Liberator\" in their card names from among them to separate {RC}, and put the rest on the bottom of your deck in any order.",
+      "text_jp": "{ACT}【{VC}】{1/TURN}：[{CB:1}]あなたの「解放者」を含むハーツカードがあるなら、山札の上から３枚見て、「解放者」を含むカードを２枚まで別々の{RC}にコールし、残りのカードを山札の下に好きな順番で置く。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Cosmo Dragon"
+    ],
+    "skills": [
+      "Triple Drive!!!"
+    ],
+    "trig": null,
+    "rar": "R",
+    "img": "GBT13_033EN",
+    "base_score": 209
+  }
+}

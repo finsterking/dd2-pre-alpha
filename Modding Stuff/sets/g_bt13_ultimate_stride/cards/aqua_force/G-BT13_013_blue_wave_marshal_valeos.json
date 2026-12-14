@@ -1,0 +1,81 @@
+{
+  "code": "G-BT13/013",
+  "id": 25813,
+  "base": "BT09/002",
+  "ability_table": "BT09",
+  "name": "Blue Wave Marshal, Valeos",
+  "name_jp": "蒼波元帥 ヴァレオス",
+  "reading_jp": "蒼波元帥 ヴァレオス",
+  "flavor": "",
+  "illustrator": "伊藤未生",
+  "art": "../../art/printed/G-BT13_013_en.png",
+  "art_jp": "../../art/printed/G-BT13_013_jp.png",
+  "illust_crop": "55,8,295,270",
+  "stats": {
+    "nation": 14,
+    "clan": 22,
+    "grade": 3,
+    "power": 11000,
+    "shield": 0,
+    "race": 1,
+    "race2": 0,
+    "rarity": 5,
+    "skill": 3,
+    "type": 1,
+    "trigger": 0
+  },
+  "copies": 4,
+  "abilities": [
+    {
+      "from": "super:17055#0",
+      "_note": "Super mod row G-BT13/013#0 (their card 17055), imported as is; remapped steps[0].selects[0].filter_value = 450, steps[1].conditions[0].kind = 45, steps[1].conditions[0].zone = 0, steps[1].conditions[0].subject_value = 0, steps[1].conditions[0].count = 0, steps[1].conditions[0].count_compare = 0",
+      "set": {
+        "steps[0].selects[0].filter_value": 450,
+        "steps[1].conditions[0].kind": 45,
+        "steps[1].conditions[0].zone": 0,
+        "steps[1].conditions[0].subject_value": 0,
+        "steps[1].conditions[0].count": 0,
+        "steps[1].conditions[0].count_compare": 0
+      },
+      "text": "{AUTO}{{VC}}:[{CB:1}] At the beginning of your ride phase, you may pay the cost. If you do, choose up to one card with \"Blue Wave\" in its card name from your hand, call it to {RC}, and it gets {POWER}2000 until end of turn. If you called a card, draw a card.",
+      "text_jp": "{AUTO}【{VC}】：[{CB:1}]あなたのライドフェイズ開始時、コストを払ってよい。払ったら、あなたの手札から「蒼波」を含むカードを１枚まで選び、{RC}にコールし、そのターン中、{POWER}2000。１枚コールしたら、１枚引く。",
+      "_hand": true
+    },
+    {
+      "from": "super:17055#1",
+      "set": {
+        "triggers[0].filter": 2,
+        "triggers[0].filter_value": 450,
+        "steps[0].costs[0].zone": 1,
+        "steps[0].costs[0].filter_value": 450,
+        "steps[0].selects[0].zone": "0x2000e",
+        "steps[0].effects_count": 2,
+        "steps[0].effects[0].action": 203,
+        "steps[0].effects[0].amount": 11000,
+        "steps[0].effects[0].duration": 1,
+        "steps[0].effects[1].index": 1,
+        "steps[0].effects[1].target": "0x1b0000",
+        "steps[0].effects[1].action": 1992,
+        "steps[0].effects[1].duration": 1
+      },
+      "_note": "Super row 17055#1 (their 1336): AUTO VC, optional cost SB1 of a 'Blue Wave' card (zone 1 + filter 2 = 450, as G-BT01/074), your G unit with 'Blue Wave' strides (186 + trigger filter 2, the G-BT06/005 / G-BT08/014 shape). Choose an opponent's vanguard (0x2000e): retail 203 = status 103 ChangeBasePower 11000 (base power 0x1401163a0 reads it with no card filter at 0x14011640c) + gx_cardmods.c 1992 = status 636 until end of turn: the status sum hook (0x1401128a0, dzbt10_e4.c) returns 0 for kinds 1 (power), 3 (boost) and 0x8d (attach) on its status list; kind 4 (Guard: the guardians' shield in its power, 0x1401173e0) still adds",
+      "_close": "INEXACT (shortcut): 'original card name' = name part filter 2 (as every G row with event 186); a Legion vanguard keeps its mate's base power (0x1401163a0 adds it); a later base-power change by another effect wins. Checked by the tools, not seen in game",
+      "text": "{AUTO}{{VC}}:[{SB:1}]‐card with \"Blue Wave\" in its card name] When your G unit with \"Blue Wave\" in its original card name {i:30}, you may pay the cost. If you do, choose one of your opponent's vanguards, until end of turn, increase or decrease its {i:11} to 11000, and its {i:11} cannot increase or decrease other than for this effect and a guardian's [Shield] .",
+      "text_jp": "{AUTO}【{VC}】：[{SB:1}-「蒼波」を含むカード]あなたの「蒼波」を元々含むＧユニットが{i:30}した時、コストを払ってよい。払ったら、相手のヴァンガードを１枚選び、そのターン中、パワーを11000になるまで増減させ、この効果とガーディアンのシールド以外でパワーが増減しない。",
+      "_hand": true
+    }
+  ],
+  "_status": "preview",
+  "_ddb": {
+    "race": [
+      "Aquaroid"
+    ],
+    "skills": [
+      "Twin Drive"
+    ],
+    "trig": null,
+    "rar": "RRR",
+    "img": "GBT13_013EN",
+    "base_score": 209
+  }
+}

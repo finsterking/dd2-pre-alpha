@@ -387,7 +387,7 @@ def meet(g, db, card, ab, h, notes):
                     if g.vg(0) is not None:
                         g.inst[g.vg(0)].rested = True
                     continue
-                if kind in (1006, 1093, 1013):                    # (this) vanguard in Legion: Legion with a deck card
+                if kind in (1006, 1093):                          # (this) vanguard in Legion: Legion with a deck card (1013 = Bomb GC)
                     if g.legion_of(0) is None and g.vg(0) is not None:
                         mate = next((u for u in g.p[0].deck if g.card(u).grade == 3 and g.card(u).is_unit), None)
                         if mate is not None:
@@ -1168,6 +1168,9 @@ LATER = re.compile(r"(?:,|\.)\s*(?:and )?(?:if you do, )?at the (?:end|beginning
                    re.I)   # 2026-11-18 G-BT02/033: "If you do, at the end of turn," (no article) was never played to the end
 
 
+G_HOME = re.compile(r"put all G units on \{RC\} into your G zone", re.I)   # the G-unit-on-RC reminder (_with_later)
+
+
 def later_part(text):
     """The "..., and at the end of that turn, X" part of a printed ability (X), or "". Not inside a quoted ability it gives
     (BT13/020 Chatnoir): run_given checks those."""
@@ -1192,7 +1195,11 @@ def _with_later(r, g, card, text, agents, probe):
     hidden rows) with that part; the holder check in Game._fire_delayed adds its gap here too."""
     later = later_part(text)
     exp = later_expected(later) if later else {}
-    if not exp or g is None or g.over:
+    # 2026-12-11 Yasuie Gouma G-BT10/008: the reminder "(At the end of the turn, put all G units on {RC} into your G zone face
+    # up ...)" never matched LATER (it follows ". (") and the called G units stayed on RC in game. A board check: after the end
+    # of the turn no G unit may be on an RC (the return rows sit on the called G units, not on this card)
+    g_home = bool(G_HOME.search(text or ""))
+    if not (exp or g_home) or g is None or g.over:
         return r
     started = lambda: sum(c.get("started", 0) for (cid, _i), c in probe.c.items() if cid == card.id)   # noqa: E731
     before, moves, o_move = started(), [], g.move
@@ -1242,6 +1249,13 @@ def _with_later(r, g, card, text, agents, probe):
         return {**r, "missing": list(r.get("missing") or []) + [f"at the end of the turn: error {ex}"]}
     finally:
         g.move, g.soul_charge, g.draw, probe.started, probe.finished = o_move, o_sc, o_draw, o_start, o_fin
+    if g_home:
+        left = [g.name(u) for pl in g.p for rc, u in pl.circles.items()
+                if rc != "VC" and u is not None and g.card(u).type == cdb.T_G]
+        r = {**r, "missing": list(r.get("missing") or []) + ([f"at the end of the turn: G units still on RC: {', '.join(left)}"]
+                                                                 if left else [])}
+        if not exp:
+            return r
     if started() == before:                               # nothing of this card ran at the end (BT14/003: its step 1 needs five
         # 2026-11-18 user: G-BT02/033 lost its end-of-turn retire in game and this was only a note, so the card passed: a
         # printed end-of-turn part that never ran is a failure to review (a board that misses its condition included)
@@ -1766,6 +1780,35 @@ def negatives(db, deck, card, ab, seed=1):
             bad = r["result"] == "resolved" and bool(_effects_seen(r))
             out.append({"check": f"Limit Break {n} with {n - 1} damage", "ok": not bad,
                         "detail": f"{r['result']}" + (f": {', '.join(_effects_seen(r))}" if bad else "")})
+        gb_n = {15: 1, 16: 2, 31: 3}.get(ab.keyword, ab.active_value if ab.keyword in (29, 23) else 0)
+        if gb_n:                                            # 1b. Generation Break: one face-up G unit short
+            def gb_short(g, h, gb_n=gb_n):
+                if h in g.inst and g.inst[h].status:
+                    g.inst[h].status = [s for s in g.inst[h].status if s[0] != "gbreak_on"]
+                while g.generation_break(0) >= gb_n:
+                    up = [u for u in g.p[0].gzone if not g.inst[u].face_down
+                          and (g.card(u).type == cdb.T_G or u in g.gz_gunits)]
+                    if up:
+                        g.inst[up[-1]].face_down = True
+                        g.gz_gunits.discard(up[-1])
+                        continue
+                    v = g.vg(0)
+                    if v is not None and g.card(v).type == cdb.T_G and v != h:
+                        g3 = next((u for u in g.p[0].deck if g.card(u).is_unit and g.card(u).type != cdb.T_G
+                                   and g.card(u).grade == 3), None)
+                        if g3 is None:
+                            return False
+                        g.move(v, "gzone")
+                        g.inst[v].face_down = True
+                        _add(g, 0, g.inst[g3].cid, "vg")
+                        g.keep_vg = True
+                    else:
+                        return False
+            r, _g = run_one(db, deck, card, ab, seed=seed, breaker=gb_short)
+            if r["result"] != "skipped":
+                bad = r["result"] == "resolved" and bool(_effects_seen(r))
+                out.append({"check": f"Generation Break {gb_n} with {gb_n - 1} face-up G card(s)", "ok": not bad,
+                            "detail": f"{r['result']}" + (f": {', '.join(_effects_seen(r))}" if bad else "")})
         conds = ab.st[0].get("conditions", []) if ab.st else []
         vgc = next((c for c in conds if c.get("kind") == 5 and c.get("zone") == 0x20001
                     and any(ft & 0xFFFF == 16 for ft, _v in ip._pairs(c))), None)
