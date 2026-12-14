@@ -5,7 +5,7 @@
 
 Own git dir (GIT_DIR below) on the same work tree: the main repo's .git, index and branches are never touched.
 Allowlist only: chosen folders, text/source file types, <= MAX_BYTES each. Never: the author's files (DZ standard
-sets, mods/shared, donor / author folders, the engine tree built on his code), game data, builds, images, caches.
+sets, mods/shared, donor / author folders), game data, builds, images, caches. Engine source IS in (user 2026-12-14).
 Any file with a token / key pattern or the owner's e-mail is held back and listed.
 """
 import os, re, subprocess, sys
@@ -16,16 +16,19 @@ REMOTE = "https://github.com/finsterking/dd2-pre-alpha.git"
 MAX_BYTES = 2_000_000
 
 INCLUDE_DIRS = ("Modding Stuff/tools/", "Modding Stuff/notes/", "Modding Stuff/sets/", "Modding Stuff/decks/",
-                "Modding Stuff/source/", "modloader/", "mods/")   # source/ = our mods/ copy since the 2026-12-02 cut-over
+                "Modding Stuff/source/", "modloader/", "mods/",   # source/ = our mods/ copy since the 2026-12-02 cut-over
+                # user 2026-12-14 "just want the project backed up": engine source too (private repo)
+                "Modding Stuff/engine/", "Modding Stuff/switch_codemod/", "Modding Stuff/packs/",
+                "Modding Stuff/agent_mail/", "Modding Stuff/vgsim_reports/")
 INCLUDE_FILES = {".gitignore", ".gitattributes", "Start-Set-Mods.cmd", ".claude/launch.json"}
 EXTS = {".py", ".pyw", ".ps1", ".psm1", ".cmd", ".bat", ".sh", ".c", ".h", ".def", ".lua", ".md", ".txt", ".json",
-        ".toml", ".yml", ".yaml", ".tsv", ".csv", ".patch", ".ini"}
+        ".toml", ".yml", ".yaml", ".tsv", ".csv", ".patch", ".ini", ".cpp", ".hpp", ".mk", ".ld", ".asm", ".html"}
 # author's work + bulky / private stuff, matched per path segment
 EXCLUDE_PREFIXES = ("mods/dz", "mods/shared/", "mods/skins/", "Modding Stuff/sets/dz", "Modding Stuff/sets/author",
                     "modloader/presets/", "modloader/backups/", "modloader/cache/", "Modding Stuff/tools/runs",
-                    # the same rules for the cut-over copy (engine/ stays out: his code)
+                    # the same rules for the cut-over copy
                     "Modding Stuff/source/mods/dz", "Modding Stuff/source/mods/shared/", "Modding Stuff/source/mods/skins/",
-                    "Modding Stuff/source/loader_cache_frozen/")
+                    "Modding Stuff/source/loader_cache_frozen/", "Modding Stuff/switch_codemod/exlaunch/")
 EXCLUDE_SEGMENTS = re.compile(r"^(author.*|donor(?!_modtool$).*|__pycache__|graphify-out|bench_.*|_old|native)$", re.I)
 SECRET = re.compile(rb"gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|sk-[A-Za-z0-9_-]{20,}|AKIA[0-9A-Z]{16}"
                     rb"|-----BEGIN [A-Z ]*PRIVATE KEY|finsterking[@](?!users[.]noreply)", re.I)  # [@] / [.]: so this file doesn't match itself
@@ -41,7 +44,7 @@ def pick():
                          capture_output=True, check=True).stdout.decode("utf-8", "replace")
     keep, held = [], []
     for f in filter(None, out.split("\0")):
-        if not (f in INCLUDE_FILES or f.startswith(INCLUDE_DIRS)):
+        if not (f in INCLUDE_FILES or f.startswith(INCLUDE_DIRS) or (f.startswith("Modding Stuff/") and f.count("/") == 1)):
             continue
         if f.startswith(EXCLUDE_PREFIXES) or any(EXCLUDE_SEGMENTS.match(s) for s in f.split("/")[:-1]):
             continue

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>vgsim Studio</title>
+<link rel="stylesheet" href="/ui/app.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand">
+      <div class="logo">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6bd45"/><stop offset="1" stop-color="#9b7bff"/></linearGradient></defs><path d="M24 3 43 14v20L24 45 5 34V14z" fill="none" stroke="url(#lg)" stroke-width="3"/><path d="M15 16l9 17 9-17" fill="none" stroke="url(#lg)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div><div class="brand-name">vgsim <span>Studio</span></div><div class="brand-sub">Vanguard rules engine</div></div>
+    </div>
+    <nav class="nav" id="nav">
+      <a href="#home" data-page="home"><i data-icon="home"></i><span>Home</span></a>
+      <a href="#matchups" data-page="matchups"><i data-icon="swords"></i><span>Matchups</span></a>
+      <a href="#check" data-page="check"><i data-icon="shield"></i><span>Card Check</span></a>
+      <a href="#lab" data-page="lab"><i data-icon="flask"></i><span>Card Lab</span></a>
+      <a href="#reports" data-page="reports"><i data-icon="inbox"></i><span>Reports &amp; Claude</span><b class="pill" id="navSent"></b></a>
+      <a href="#ai" data-page="ai"><i data-icon="brain"></i><span>AI Lab</span></a>
+      <a href="#console" data-page="console"><i data-icon="terminal"></i><span>Console</span></a>
+    </nav>
+    <div class="side-foot" id="sideFoot">
+      <div class="sf-row"><span>Engine</span><b id="sfEngine">…</b></div>
+      <div class="sf-row"><span>Cards</span><b id="sfCards">…</b></div>
+      <div class="sf-row"><span>Card data</span><b id="sfDb">…</b></div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="top">
+      <div class="crumb" id="crumb">Home</div>
+      <div class="top-right">
+        <button class="ghost" id="jobsBtn" title="Running and finished jobs"><span class="dot" id="jobsDot"></span><span id="jobsLabel">No jobs running</span></button>
+      </div>
+    </header>
+    <section class="page" id="page"></section>
+  </main>
+</div>
+
+<div class="drawer" id="drawer" hidden>
+  <div class="drawer-head"><h3>Jobs</h3><button class="icon" id="drawerClose" aria-label="Close">✕</button></div>
+  <div class="drawer-body" id="drawerBody"></div>
+</div>
+<div class="modal" id="modal" hidden><div class="modal-card" id="modalCard"></div></div>
+<div class="toasts" id="toasts"></div>
+<script src="/ui/app.js"></script>
+</body>
+</html>

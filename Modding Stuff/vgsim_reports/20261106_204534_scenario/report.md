@@ -1,0 +1,87 @@
+# Scenario test: 471 abilities
+
+- printed effect did not happen: **83**; simulator gaps 0; as printed 388
+
+- [PROBLEM] BT10/001 Pure Heart Jewel Knight, Ashlei #2: missing: status
+- [PROBLEM] BT10/008 Beast Deity, Ethics Buster #2: missing: status
+- [PROBLEM] BT10/011 Halo Liberator, Mark #1: missing: status
+- [PROBLEM] BT11/001 Prophecy Celestial, Ramiel #2: missing: status
+- [PROBLEM] BT11/005 Dauntless Drive Dragon #2: missing: status
+- [PROBLEM] BT11/007 Blue Flight Dragon, Trans-core Dragon #2: missing: status
+- [PROBLEM] BT11/009 Adamantine Celestial, Aniel #1: missing: status
+- [PROBLEM] BT11/011 Seal Dragon, Rinocross #1: missing: status
+- [PROBLEM] BT11/020 Emerald Shield, Paschal #1: missing: status
+- [PROBLEM] BT12/001 Revenger, Raging Form Dragon #2: missing: status
+- [PROBLEM] BT12/011 Dark Revenger, Mac Lir #1: missing: status
+- [PROBLEM] BT12/014 Barrier Star-vader, Promethium #1: missing: status
+- [PROBLEM] BT12/018 Miracle Pop, Eva #2: missing: status
+- [PROBLEM] BT12/020 Silver Thorn Hypnos, Lydia #1: missing: status
+- [PROBLEM] BT13/001 Cleanup Celestial, Ramiel "Яeverse" #2: missing: status
+- [PROBLEM] BT13/002 Shura Stealth Dragon, Kujikiricongo #2: missing: status
+- [PROBLEM] BT13/003 Strongest Beast Deity, Ethics Buster Extreme #2: missing: status
+- [PROBLEM] BT13/004 Deadliest Beast Deity, Ethics Buster "Яeverse" #2: missing: status
+- [PROBLEM] BT13/005 Dark Dimensional Robo, "Яeverse" Daiyusha #2: missing: status
+- [PROBLEM] BT13/007 Star-vader, Chaos Breaker Dragon #2: missing: status
+- [PROBLEM] BT13/008 Blue Wave Dragon, Tetra-drive Dragon #2: missing: status
+- [PROBLEM] BT13/010 Shura Stealth Dragon, Kabukicongo #2: missing: status
+- [PROBLEM] BT13/011 Stealth Beast, Mijingakure #1: missing: status
+- [PROBLEM] BT13/013 Beast Deity, Solar Falcon #1: missing: status
+- [PROBLEM] BT13/014 Dimensional Robo, Daishield #1: missing: status
+- [PROBLEM] BT13/016 Lord of the Seven Seas, Nightmist #2: missing: status
+- [PROBLEM] BT13/017 Ice Prison Hades Emperor, Cocytus "Яeverse" #2: missing: status
+- [PROBLEM] BT13/019 School Punisher, Leo-pald "Яeverse" #2: missing: status
+- [PROBLEM] BT13/020 Honorary Professor, Chatnoir #2: missing: status
+- [PROBLEM] BT13/042 Wash Up Racoon #0: missing: to drop
+- [PROBLEM] BT14/001 Broken Heart Jewel Knight, Ashlei "Яeverse" #2: missing: status
+- [PROBLEM] BT14/002 Liberator of Bonds, Gancelot Zenith #2: missing: status
+- [PROBLEM] BT14/003 Salvation Lion, Grand Ezel Scissors #2: missing: status
+- [PROBLEM] BT14/004 Sunlight Goddess, Yatagarasu #1: missing: to soul
+- [PROBLEM] BT14/004 Sunlight Goddess, Yatagarasu #2: missing: status
+- [PROBLEM] BT14/005 Omniscience Regalia, Minerva #2: missing: status
+- [PROBLEM] BT14/006 Dauntless Dominate Dragon "Яeverse" #2: missing: status
+- [PROBLEM] BT14/007 Eradicator, Ignition Dragon #2: missing: status
+- [PROBLEM] BT14/008 Eradicator, Tempest Bolt Dragon #2: missing: status
+- [PROBLEM] BT14/011 Summoning Jewel Knight, Gloria #1: missing: to gc
+- [PROBLEM] BT14/012 Sword Formation Liberator, Igraine #1: missing: to gc
+- [PROBLEM] BT14/013 Shield Goddess, Aegis #1: missing: to gc
+- [PROBLEM] BT14/014 Covert Demonic Dragon, Kagura Bloome #2: missing: status
+- [PROBLEM] BT14/015 Covert Demonic Dragon, Hyakki Vogue "Яeverse" #2: missing: status
+- [PROBLEM] BT14/016 Silver Snow, Sasame #1: missing: to gc
+- [PROBLEM] BT14/018 Maiden of Venus Trap "Яeverse" #2: missing: status
+- [PROBLEM] BT14/019 Deep Green Lord, Master Wisteria #2: missing: status
+- [PROBLEM] BT14/020 Red Rose Musketeer, Antonio #1: missing: status
+- [PROBLEM] BT14/040 White Rose Musketeer, Alberto #0: missing: counter charge
+- [PROBLEM] BT14/062 Knife Throwing Knight, Maleagant #0: missing: counter charge
+- [PROBLEM] BT14/093 Thundering Bow, Zahraa #0: missing: counter charge
+- [PROBLEM] BT15/002 Revenger, Dragruler Phantom #2: missing: status
+- [PROBLEM] BT15/003 Liberator, Monarch Sanctuary Alfred #3: missing: status
+- [PROBLEM] BT15/004 Dragonic Overlord #2: missing: status
+- [PROBLEM] BT15/006 Star-vader, "Яeverse" Cradle #2: missing: status
+- [PROBLEM] BT15/007 Silver Thorn Dragon Empress, Venus Luquier #2: missing: status
+- [PROBLEM] BT15/018 Machining Spark Hercules #2: missing: status
+- [PROBLEM] BT15/019 Unrivaled Blade Rogue, Cyclomatooth #2: missing: status
+- [PROBLEM] BT15/026 White Rainbow Liberator, Balan #0: missing: counter charge
+- [PROBLEM] BT15/072 Engraving Star-vader, Praseodymium #0: missing: counter charge
+- [PROBLEM] EB06/001 Eternal Idol, Pacifica #2: missing: status
+- [PROBLEM] EB06/002 PR♥ISM-Promise, Labrador #2: missing: status
+- [PROBLEM] EB06/003 PR♥ISM-Image, Vert #2: missing: status
+- [PROBLEM] EB06/007 Mermaid Idol, Elly #1: missing: status
+- [PROBLEM] EB08/002 Galaxy Blaukluger #2: missing: status
+- [PROBLEM] EB08/003 Mond Blaukluger #2: missing: status
+- [PROBLEM] EB08/008 Blau Dunkelheit #1: missing: status
+- [PROBLEM] EB08/014 Blaukluger #1: missing: counter charge
+- [PROBLEM] EB08/023 Clay-doll Mechanic #0: missing: counter charge
+- [PROBLEM] EB09/001 Transcendence Dragon, Dragonic Nouvelle Vague #2: missing: to gc
+- [PROBLEM] EB09/001 Transcendence Dragon, Dragonic Nouvelle Vague #4: missing: status
+- [PROBLEM] EB09/002 Cruel Dragon #2: missing: status
+- [PROBLEM] EB09/003 Blast Bulk Dragon #2: missing: status
+- [PROBLEM] EB09/008 Dragon Dancer, Maria #1: missing: status
+- [PROBLEM] EB09/012 Bellicosity Dragon #0: missing: counter charge
+- [PROBLEM] TD08/001 Solitary Liberator, Gancelot #2: missing: status
+- [PROBLEM] TD10/001 Illusionary Revenger, Mordred Phantom #2: missing: status
+- [PROBLEM] TD11/001 Star-vader, Infinite Zero Dragon #2: missing: status
+- [PROBLEM] TD12/001 Super Dimensional Robo, Daikaiser #0: missing: status
+- [PROBLEM] TD12/001 Super Dimensional Robo, Daikaiser #2: missing: status
+- [PROBLEM] TD13/001 Regalia of Wisdom, Angelica #2: missing: status
+- [PROBLEM] TD14/001 Seeker, Sacred Wingal #0: missing: legion
+- [PROBLEM] TD14/002 Secret Sword Seeker, Vortigern #0: missing: legion

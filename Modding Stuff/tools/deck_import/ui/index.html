@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DD2 Deck Import</title>
+  <link rel="stylesheet" href="/app.css" />
+</head>
+<body>
+  <div class="shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <rect x="2" y="2" width="32" height="32" rx="10" fill="url(#brandBg)" stroke="url(#brandStroke)" stroke-width="1.5"/>
+            <path d="M11 11.5h7.2c3.8 0 6.3 2.5 6.3 6.5s-2.5 6.5-6.3 6.5H11V11.5Z" stroke="#ffd36b" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M15 15.5h3c1.6 0 2.6 1 2.6 2.5s-1 2.5-2.6 2.5h-3v-5Z" fill="#ffd36b" fill-opacity="0.22"/>
+            <path d="M24.5 11.5v13m0 0-2.6-2.6m2.6 2.6 2.6-2.6" stroke="#9b7bff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <defs>
+              <linearGradient id="brandBg" x1="2" y1="2" x2="34" y2="34" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#1b2236"/>
+                <stop offset="1" stop-color="#111522"/>
+              </linearGradient>
+              <linearGradient id="brandStroke" x1="2" y1="2" x2="34" y2="34" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#f6bd45" stop-opacity="0.7"/>
+                <stop offset="1" stop-color="#9b7bff" stop-opacity="0.5"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">DD2 Deck Import</div>
+          <div class="brand-sub">Decklog &amp; Official Recipes → Dear Days 2</div>
+        </div>
+      </div>
+
+      <nav class="tabs" role="tablist" aria-label="Main views">
+        <button class="tab active" data-tab="import" role="tab" aria-selected="true">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M10 3v9m0 0-3.5-3.5M10 12l3.5-3.5M4 14.5v1A1.5 1.5 0 0 0 5.5 17h9a1.5 1.5 0 0 0 1.5-1.5v-1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Import
+        </button>
+        <button class="tab" data-tab="library" role="tab" aria-selected="false">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M4.5 4.5h11a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-11a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1Zm3 0v11m-4-7.5h13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Library
+          <span class="tab-badge" id="libCountBadge">0</span>
+        </button>
+      </nav>
+
+      <div class="status-pills">
+        <div class="pill" id="dbPill" title="Game card database">
+          <span class="dot busy"></span>
+          <span>Loading cards…</span>
+        </div>
+        <div class="pill" id="slotPill" title="Active save slot">
+          <span class="dot"></span>
+          <span>Main Save</span>
+        </div>
+        <button class="pill pill-btn" id="gamePill" title="Click to refresh status">
+          <span class="dot good"></span>
+          <span>Game Closed</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- IMPORT VIEW -->
+    <main class="view active" id="view-import">
+      <section class="command-card">
+        <div class="command-top">
+          <label class="field-label" for="deckInput">DECKLOG CODE / LINK · OFFICIAL RECIPE URL (EN / JP) · DECK JSON</label>
+          <div class="site-switch" role="group" aria-label="Decklog site">
+            <button type="button" class="seg active" data-site="any" title="Try English Decklog first, then Japanese">Auto</button>
+            <button type="button" class="seg" data-site="en" title="English Decklog (decklog-en.bushiroad.com)">EN</button>
+            <button type="button" class="seg" data-site="jp" title="Japanese Decklog (decklog.bushiroad.com)">JP</button>
+          </div>
+        </div>
+
+        <div class="input-row">
+          <div class="input-wrap">
+            <input id="deckInput" type="text" autocomplete="off" spellcheck="false"
+                   placeholder="e.g. 50Y33, https://decklog-en.bushiroad.com/view/50Y33, or official recipe link…" />
+            <button type="button" class="icon-clear" id="clearInputBtn" title="Clear input" hidden>&times;</button>
+          </div>
+          <button type="button" class="btn ghost" id="pasteBtn" title="Paste from clipboard">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M8 4.5h4m-5.5 1H5.5A1.5 1.5 0 0 0 4 7v9.5A1.5 1.5 0 0 0 5.5 18h9a1.5 1.5 0 0 0 1.5-1.5V7a1.5 1.5 0 0 0-1.5-1.5h-1M8 3h4a1 1 0 0 1 1 1v1.5a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+            Paste
+          </button>
+          <button type="button" class="btn secondary" id="previewBtn" title="Inspect cards without adding to library">
+            Preview
+          </button>
+          <button type="button" class="btn primary" id="importBtn">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M10 3.5v9.5m0 0-3.5-3.5M10 13l3.5-3.5M4 15.5h12" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Import
+          </button>
+          <button type="button" class="btn danger" id="cancelBtn" hidden>Cancel</button>
+        </div>
+
+        <div class="options-row">
+          <div class="name-box">
+            <label for="nameInput">Custom name</label>
+            <input id="nameInput" type="text" maxlength="21" autocomplete="off" placeholder="Auto (Ride line G3)" />
+            <span class="char-count" id="nameCount">0/21</span>
+          </div>
+
+          <label class="toggle">
+            <input type="checkbox" id="forceCheck" />
+            <span class="switch"></span>
+            <span class="toggle-text">Add even with problems</span>
+          </label>
+
+          <label class="toggle">
+            <input type="checkbox" id="replaceCheck" />
+            <span class="switch"></span>
+            <span class="toggle-text">Replace same-name deck</span>
+          </label>
+
+          <label class="toggle" title="Automatically pick Fighter, Sleeves, Deck Holder, Playmat, and Circles matching the deck's Vanguard">
+            <input type="checkbox" id="autoAccCheck" checked />
+            <span class="switch"></span>
+            <span class="toggle-text">✨ AI Match Accessories</span>
+          </label>
+        </div>
+
+        <div class="recent-row" id="recentRow" hidden>
+          <span class="recent-label">Recent:</span>
+          <div class="recent-chips" id="recentChips"></div>
+        </div>
+      </section>
+
+      <!-- Live Status Banner -->
+      <section class="status-banner idle" id="statusBanner" role="status" aria-live="polite">
+        <div class="status-left">
+          <span class="status-icon" id="statusIcon">●</span>
+          <div class="status-copy">
+            <div class="status-msg" id="statusMsg">Ready. Close Vanguard Dear Days 2, enter a Decklog code or link, and click Import.</div>
+            <div class="status-sub" id="statusSub" hidden></div>
+          </div>
+        </div>
+        <div class="status-actions" id="statusActions"></div>
+      </section>
+
+      <!-- Multi-deck selector (for official recipe pages with multiple decks) -->
+      <section class="multi-bar" id="multiBar" hidden>
+        <div class="multi-tabs" id="multiTabs"></div>
+        <button type="button" class="btn primary sm" id="commitAllBtn" hidden>Add All Decks</button>
+      </section>
+
+      <!-- Deck Inspector (Import) -->
+      <section class="inspector" id="importInspector">
+        <div class="empty-state" id="importEmpty">
+          <div class="empty-art" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none">
+              <rect x="10" y="14" width="30" height="42" rx="6" fill="#171d2c" stroke="#2c3652" stroke-width="2"/>
+              <rect x="24" y="8" width="30" height="42" rx="6" fill="#1b2236" stroke="#f6bd45" stroke-opacity="0.55" stroke-width="2"/>
+              <path d="M32 24h14M32 30h10M32 36h12" stroke="#9b7bff" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h2>No deck loaded yet</h2>
+          <p>Paste a Decklog code (like <code>50Y33</code>), a Decklog URL, or an official Bushiroad deck recipe link above. Use <strong>Preview</strong> to inspect cards, grade curve, and stand-in triggers before saving.</p>
+        </div>
+        <div class="deck-view" id="importDeckView" hidden></div>
+      </section>
+    </main>
+
+    <!-- LIBRARY VIEW -->
+    <main class="view" id="view-library">
+      <div class="library-layout">
+        <aside class="lib-sidebar">
+          <div class="lib-controls">
+            <input id="libSearch" type="search" placeholder="Filter library decks…" autocomplete="off" />
+            <div class="lib-filter-row">
+              <div class="site-switch" id="libRegFilter">
+                <button type="button" class="seg active" data-reg="all">All</button>
+                <button type="button" class="seg" data-reg="1">Standard</button>
+                <button type="button" class="seg" data-reg="2">Vintage</button>
+              </div>
+              <button type="button" class="btn ghost sm" id="libRefreshBtn" title="Reload library.bin">Refresh</button>
+            </div>
+          </div>
+          <div class="lib-list" id="libList"></div>
+        </aside>
+
+        <section class="lib-detail" id="libDetail">
+          <div class="empty-state" id="libEmpty">
+            <h2>Select a deck</h2>
+            <p>Choose any deck from your library on the left to inspect its ride deck, main deck, G zone, grade curve, and trigger lineup.</p>
+          </div>
+          <div class="deck-view" id="libDeckView" hidden></div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footbar">
+      <span id="footLibrary">Deck library: —</span>
+      <span id="footGame">Card source: —</span>
+    </footer>
+  </div>
+
+  <!-- Confirmation Modal -->
+  <div class="modal-backdrop" id="confirmModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <h3 id="modalTitle">Delete deck?</h3>
+      <p id="modalBody"></p>
+      <div class="modal-actions">
+        <button type="button" class="btn ghost" id="modalCancel">Cancel</button>
+        <button type="button" class="btn danger" id="modalConfirm">Delete Deck</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Rename Modal -->
+  <div class="modal-backdrop" id="renameModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="renameTitle">
+      <h3 id="renameTitle">Rename deck</h3>
+      <p>Enter a new name (up to 21 characters). Both <code>library.bin</code> and any matching save slot are updated with an automatic backup.</p>
+      <div class="name-box" style="margin-bottom:16px">
+        <label for="renameInput">New name</label>
+        <input id="renameInput" type="text" maxlength="21" autocomplete="off" style="flex:1;width:auto" />
+        <span class="char-count" id="renameCount">0/21</span>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn ghost" id="renameCancel">Cancel</button>
+        <button type="button" class="btn primary" id="renameConfirm">Save Name</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Accessories Modal -->
+  <div class="modal-backdrop" id="accModal" hidden>
+    <div class="modal modal-wide" role="dialog" aria-modal="true" aria-labelledby="accTitle">
+      <div class="modal-head-row">
+        <h3 id="accTitle">Fighter &amp; Accessories</h3>
+        <button type="button" class="btn secondary sm" id="accAiBtn">✨ AI Best Match</button>
+      </div>
+      <div class="acc-reason" id="accReason" hidden></div>
+      <div class="acc-grid">
+        <label class="acc-field"><span>Fighter</span><select id="accFighter"></select></label>
+        <label class="acc-field"><span>Main Sleeves</span><select id="accSleeve"></select></label>
+        <label class="acc-field"><span>Deck Holder</span><select id="accHolder"></select></label>
+        <label class="acc-field"><span>Playmat</span><select id="accMat"></select></label>
+        <label class="acc-field"><span>V-Circle</span><select id="accVc"></select></label>
+        <label class="acc-field"><span>R-Circle</span><select id="accRc"></select></label>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn ghost" id="accCancel">Cancel</button>
+        <button type="button" class="btn primary" id="accSave">Save Accessories</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
